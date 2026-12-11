@@ -1,15 +1,16 @@
 <?xml version='1.0' encoding='UTF-8' standalone='no'?>
-<doxygen xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="compound.xsd" version="1.8.17">
+<doxygen xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="compound.xsd" version="1.9.8" xml:lang="en-US">
   <compounddef id="classgraphene_1_1chain_1_1account__statistics__object" kind="class" language="C++" prot="public">
     <compoundname>graphene::chain::account_statistics_object</compoundname>
     <basecompoundref refid="classgraphene_1_1db_1_1abstract__object" prot="public" virt="non-virtual">graphene::db::abstract_object&lt; account_statistics_object, implementation_ids, impl_account_statistics_object_type &gt;</basecompoundref>
     <includes refid="account__object_8hpp" local="no">account_object.hpp</includes>
-      <sectiondef kind="user-defined">
+    <sectiondef kind="user-defined">
       <memberdef kind="variable" id="classgraphene_1_1chain_1_1account__statistics__object_1aa0e5c0f0b079ff2a307a9d0fa87fc2ee" prot="public" static="no" mutable="no">
         <type>uint64_t</type>
         <definition>uint64_t graphene::chain::account_statistics_object::vp_all</definition>
         <argsstring></argsstring>
         <name>vp_all</name>
+        <qualifiedname>graphene::chain::account_statistics_object::vp_all</qualifiedname>
         <initializer>= 0</initializer>
         <briefdescription>
 <para>all voting power. </para>
@@ -26,6 +27,7 @@
         <definition>uint64_t graphene::chain::account_statistics_object::vp_active</definition>
         <argsstring></argsstring>
         <name>vp_active</name>
+        <qualifiedname>graphene::chain::account_statistics_object::vp_active</qualifiedname>
         <initializer>= 0</initializer>
         <briefdescription>
 <para>active voting power, if there is no attenuation, it is equal to vp_all. </para>
@@ -41,6 +43,7 @@
         <definition>uint64_t graphene::chain::account_statistics_object::vp_committee</definition>
         <argsstring></argsstring>
         <name>vp_committee</name>
+        <qualifiedname>graphene::chain::account_statistics_object::vp_committee</qualifiedname>
         <initializer>= 0</initializer>
         <briefdescription>
 <para>the final voting power for the committees. </para>
@@ -56,6 +59,7 @@
         <definition>uint64_t graphene::chain::account_statistics_object::vp_witness</definition>
         <argsstring></argsstring>
         <name>vp_witness</name>
+        <qualifiedname>graphene::chain::account_statistics_object::vp_witness</qualifiedname>
         <initializer>= 0</initializer>
         <briefdescription>
 <para>the final voting power for the witnesses. </para>
@@ -71,6 +75,7 @@
         <definition>uint64_t graphene::chain::account_statistics_object::vp_worker</definition>
         <argsstring></argsstring>
         <name>vp_worker</name>
+        <qualifiedname>graphene::chain::account_statistics_object::vp_worker</qualifiedname>
         <initializer>= 0</initializer>
         <briefdescription>
         </briefdescription>
@@ -82,10 +87,11 @@
         <location file="libraries/chain/include/graphene/chain/account_object.hpp" line="101" column="19" bodyfile="libraries/chain/include/graphene/chain/account_object.hpp" bodystart="101" bodyend="-1"/>
       </memberdef>
       <memberdef kind="variable" id="classgraphene_1_1chain_1_1account__statistics__object_1ac941c0ffc81ff687e18234b82b619c2c" prot="public" static="no" mutable="no">
-        <type>time_point_sec</type>
+        <type><ref refid="classfc_1_1time__point__sec" kindref="compound">time_point_sec</ref></type>
         <definition>time_point_sec graphene::chain::account_statistics_object::vote_tally_time</definition>
         <argsstring></argsstring>
         <name>vote_tally_time</name>
+        <qualifiedname>graphene::chain::account_statistics_object::vote_tally_time</qualifiedname>
         <briefdescription>
         </briefdescription>
         <detaileddescription>
@@ -95,13 +101,14 @@
         </inbodydescription>
         <location file="libraries/chain/include/graphene/chain/account_object.hpp" line="105" column="25" bodyfile="libraries/chain/include/graphene/chain/account_object.hpp" bodystart="105" bodyend="-1"/>
       </memberdef>
-      </sectiondef>
-      <sectiondef kind="public-attrib">
+    </sectiondef>
+    <sectiondef kind="public-attrib">
       <memberdef kind="variable" id="classgraphene_1_1chain_1_1account__statistics__object_1a5f945466aa5eab68d95956d8f776e1d8" prot="public" static="no" mutable="no">
         <type>account_id_type</type>
         <definition>account_id_type graphene::chain::account_statistics_object::owner</definition>
         <argsstring></argsstring>
         <name>owner</name>
+        <qualifiedname>graphene::chain::account_statistics_object::owner</qualifiedname>
         <briefdescription>
         </briefdescription>
         <detaileddescription>
@@ -115,6 +122,7 @@
         <definition>string graphene::chain::account_statistics_object::name</definition>
         <argsstring></argsstring>
         <name>name</name>
+        <qualifiedname>graphene::chain::account_statistics_object::name</qualifiedname>
         <briefdescription>
 <para>redundantly store account name here for better maintenance performance </para>
         </briefdescription>
@@ -129,6 +137,7 @@
         <definition>account_history_id_type graphene::chain::account_statistics_object::most_recent_op</definition>
         <argsstring></argsstring>
         <name>most_recent_op</name>
+        <qualifiedname>graphene::chain::account_statistics_object::most_recent_op</qualifiedname>
         <briefdescription>
         </briefdescription>
         <detaileddescription>
@@ -143,6 +152,7 @@
         <definition>uint64_t graphene::chain::account_statistics_object::total_ops</definition>
         <argsstring></argsstring>
         <name>total_ops</name>
+        <qualifiedname>graphene::chain::account_statistics_object::total_ops</qualifiedname>
         <initializer>= 0</initializer>
         <briefdescription>
         </briefdescription>
@@ -158,6 +168,7 @@
         <definition>uint64_t graphene::chain::account_statistics_object::removed_ops</definition>
         <argsstring></argsstring>
         <name>removed_ops</name>
+        <qualifiedname>graphene::chain::account_statistics_object::removed_ops</qualifiedname>
         <initializer>= 0</initializer>
         <briefdescription>
         </briefdescription>
@@ -173,6 +184,7 @@
         <definition>share_type graphene::chain::account_statistics_object::total_core_in_orders</definition>
         <argsstring></argsstring>
         <name>total_core_in_orders</name>
+        <qualifiedname>graphene::chain::account_statistics_object::total_core_in_orders</qualifiedname>
         <briefdescription>
         </briefdescription>
         <detaileddescription>
@@ -187,6 +199,7 @@
         <definition>share_type graphene::chain::account_statistics_object::total_core_inactive</definition>
         <argsstring></argsstring>
         <name>total_core_inactive</name>
+        <qualifiedname>graphene::chain::account_statistics_object::total_core_inactive</qualifiedname>
         <briefdescription>
 <para>Total amount of core token in inactive lock_forever tickets. </para>
         </briefdescription>
@@ -201,6 +214,7 @@
         <definition>share_type graphene::chain::account_statistics_object::total_core_pob</definition>
         <argsstring></argsstring>
         <name>total_core_pob</name>
+        <qualifiedname>graphene::chain::account_statistics_object::total_core_pob</qualifiedname>
         <briefdescription>
 <para>Total amount of core token in active lock_forever tickets. </para>
         </briefdescription>
@@ -215,6 +229,7 @@
         <definition>share_type graphene::chain::account_statistics_object::total_core_pol</definition>
         <argsstring></argsstring>
         <name>total_core_pol</name>
+        <qualifiedname>graphene::chain::account_statistics_object::total_core_pol</qualifiedname>
         <briefdescription>
 <para>Total amount of core token in other tickets. </para>
         </briefdescription>
@@ -229,6 +244,7 @@
         <definition>share_type graphene::chain::account_statistics_object::total_pob_value</definition>
         <argsstring></argsstring>
         <name>total_pob_value</name>
+        <qualifiedname>graphene::chain::account_statistics_object::total_pob_value</qualifiedname>
         <briefdescription>
 <para>Total value of tickets whose current type is lock_forever. </para>
         </briefdescription>
@@ -243,6 +259,7 @@
         <definition>share_type graphene::chain::account_statistics_object::total_pol_value</definition>
         <argsstring></argsstring>
         <name>total_pol_value</name>
+        <qualifiedname>graphene::chain::account_statistics_object::total_pol_value</qualifiedname>
         <briefdescription>
 <para>Total value of tickets whose current type is not lock_forever. </para>
         </briefdescription>
@@ -257,6 +274,7 @@
         <definition>share_type graphene::chain::account_statistics_object::core_in_balance</definition>
         <argsstring></argsstring>
         <name>core_in_balance</name>
+        <qualifiedname>graphene::chain::account_statistics_object::core_in_balance</qualifiedname>
         <briefdescription>
         </briefdescription>
         <detaileddescription>
@@ -271,6 +289,7 @@
         <definition>bool graphene::chain::account_statistics_object::has_cashback_vb</definition>
         <argsstring></argsstring>
         <name>has_cashback_vb</name>
+        <qualifiedname>graphene::chain::account_statistics_object::has_cashback_vb</qualifiedname>
         <initializer>= false</initializer>
         <briefdescription>
 <para>redundantly store this for better maintenance performance </para>
@@ -286,6 +305,7 @@
         <definition>bool graphene::chain::account_statistics_object::is_voting</definition>
         <argsstring></argsstring>
         <name>is_voting</name>
+        <qualifiedname>graphene::chain::account_statistics_object::is_voting</qualifiedname>
         <initializer>= false</initializer>
         <briefdescription>
 <para>redundately store &quot;if this account is voting&quot; for better maintenance performance </para>
@@ -297,10 +317,11 @@
         <location file="libraries/chain/include/graphene/chain/account_object.hpp" line="91" column="15" bodyfile="libraries/chain/include/graphene/chain/account_object.hpp" bodystart="91" bodyend="-1"/>
       </memberdef>
       <memberdef kind="variable" id="classgraphene_1_1chain_1_1account__statistics__object_1acccc9ad8c3bbd69b889d53c3c8d5cfc7" prot="public" static="no" mutable="no">
-        <type>time_point_sec</type>
+        <type><ref refid="classfc_1_1time__point__sec" kindref="compound">time_point_sec</ref></type>
         <definition>time_point_sec graphene::chain::account_statistics_object::last_vote_time</definition>
         <argsstring></argsstring>
         <name>last_vote_time</name>
+        <qualifiedname>graphene::chain::account_statistics_object::last_vote_time</qualifiedname>
         <briefdescription>
 <para>last time voted </para>
         </briefdescription>
@@ -315,6 +336,7 @@
         <definition>share_type graphene::chain::account_statistics_object::lifetime_fees_paid</definition>
         <argsstring></argsstring>
         <name>lifetime_fees_paid</name>
+        <qualifiedname>graphene::chain::account_statistics_object::lifetime_fees_paid</qualifiedname>
         <briefdescription>
         </briefdescription>
         <detaileddescription>
@@ -329,6 +351,7 @@
         <definition>share_type graphene::chain::account_statistics_object::pending_fees</definition>
         <argsstring></argsstring>
         <name>pending_fees</name>
+        <qualifiedname>graphene::chain::account_statistics_object::pending_fees</qualifiedname>
         <briefdescription>
         </briefdescription>
         <detaileddescription>
@@ -344,6 +367,7 @@
         <definition>share_type graphene::chain::account_statistics_object::pending_vested_fees</definition>
         <argsstring></argsstring>
         <name>pending_vested_fees</name>
+        <qualifiedname>graphene::chain::account_statistics_object::pending_vested_fees</qualifiedname>
         <briefdescription>
         </briefdescription>
         <detaileddescription>
@@ -353,13 +377,14 @@
         </inbodydescription>
         <location file="libraries/chain/include/graphene/chain/account_object.hpp" line="133" column="21" bodyfile="libraries/chain/include/graphene/chain/account_object.hpp" bodystart="133" bodyend="-1"/>
       </memberdef>
-      </sectiondef>
-      <sectiondef kind="public-func">
+    </sectiondef>
+    <sectiondef kind="public-func">
       <memberdef kind="function" id="classgraphene_1_1chain_1_1account__statistics__object_1a93f954f415fb48954070e750f945bbb6" prot="public" static="no" const="yes" explicit="no" inline="yes" virt="non-virtual">
         <type>bool</type>
         <definition>bool graphene::chain::account_statistics_object::has_some_core_voting</definition>
         <argsstring>() const</argsstring>
         <name>has_some_core_voting</name>
+        <qualifiedname>graphene::chain::account_statistics_object::has_some_core_voting</qualifiedname>
         <briefdescription>
 <para>Whether this account owns some CORE asset and is voting. </para>
         </briefdescription>
@@ -374,6 +399,7 @@
         <definition>bool graphene::chain::account_statistics_object::has_pending_fees</definition>
         <argsstring>() const</argsstring>
         <name>has_pending_fees</name>
+        <qualifiedname>graphene::chain::account_statistics_object::has_pending_fees</qualifiedname>
         <briefdescription>
 <para>Whether this account has pending fees, no matter vested or not. </para>
         </briefdescription>
@@ -388,6 +414,7 @@
         <definition>bool graphene::chain::account_statistics_object::need_maintenance</definition>
         <argsstring>() const</argsstring>
         <name>need_maintenance</name>
+        <qualifiedname>graphene::chain::account_statistics_object::need_maintenance</qualifiedname>
         <briefdescription>
 <para>Whether need to process this account during the maintenance interval. </para>
         </briefdescription>
@@ -402,6 +429,7 @@
         <definition>void graphene::chain::account_statistics_object::process_fees</definition>
         <argsstring>(const account_object &amp;a, database &amp;d) const</argsstring>
         <name>process_fees</name>
+        <qualifiedname>graphene::chain::account_statistics_object::process_fees</qualifiedname>
         <param>
           <type>const <ref refid="classgraphene_1_1chain_1_1account__object" kindref="compound">account_object</ref> &amp;</type>
           <declname>a</declname>
@@ -424,6 +452,7 @@
         <definition>void graphene::chain::account_statistics_object::pay_fee</definition>
         <argsstring>(share_type core_fee, share_type cashback_vesting_threshold)</argsstring>
         <name>pay_fee</name>
+        <qualifiedname>graphene::chain::account_statistics_object::pay_fee</qualifiedname>
         <param>
           <type><ref refid="namespacegraphene_1_1protocol_1a69b2104c1c11eed2d17bd29b86713347" kindref="member">share_type</ref></type>
           <declname>core_fee</declname>
@@ -441,7 +470,7 @@
         </inbodydescription>
         <location file="libraries/chain/include/graphene/chain/account_object.hpp" line="147" column="15" bodyfile="libraries/chain/account_object.cpp" bodystart="100" bodyend="106"/>
       </memberdef>
-      </sectiondef>
+    </sectiondef>
     <briefdescription>
     </briefdescription>
     <detaileddescription>
@@ -454,8 +483,14 @@
         <childnode refid="3" relation="public-inheritance">
         </childnode>
       </node>
+      <node id="1">
+        <label>graphene::chain::account_statistics_object</label>
+        <link refid="classgraphene_1_1chain_1_1account__statistics__object"/>
+        <childnode refid="2" relation="public-inheritance">
+        </childnode>
+      </node>
       <node id="3">
-        <label>graphene::db::base_abstract_object&lt; account_statistics_object &gt;</label>
+        <label>graphene::db::base_abstract_object&lt; DerivedClass &gt;</label>
         <link refid="classgraphene_1_1db_1_1base__abstract__object"/>
         <childnode refid="4" relation="public-inheritance">
         </childnode>
@@ -463,12 +498,6 @@
       <node id="4">
         <label>graphene::db::object</label>
         <link refid="classgraphene_1_1db_1_1object"/>
-      </node>
-      <node id="1">
-        <label>graphene::chain::account_statistics_object</label>
-        <link refid="classgraphene_1_1chain_1_1account__statistics__object"/>
-        <childnode refid="2" relation="public-inheritance">
-        </childnode>
       </node>
     </inheritancegraph>
     <collaborationgraph>
@@ -478,28 +507,37 @@
         <childnode refid="3" relation="public-inheritance">
         </childnode>
       </node>
-      <node id="8">
-        <label>fc::safe_base&lt; int64_t &gt;</label>
+      <node id="9">
+        <label>fc::safe_base&lt; T, &gt;</label>
         <link refid="structfc_1_1safe__base"/>
       </node>
-      <node id="9">
-        <label>string</label>
-      </node>
-      <node id="6">
-        <label>account_id_type</label>
-      </node>
-      <node id="7">
-        <label>fc::safe&lt; int64_t &gt;</label>
-        <link refid="structfc_1_1safe"/>
-        <childnode refid="8" relation="public-inheritance">
+      <node id="1">
+        <label>graphene::chain::account_statistics_object</label>
+        <link refid="classgraphene_1_1chain_1_1account__statistics__object"/>
+        <childnode refid="2" relation="public-inheritance">
+        </childnode>
+        <childnode refid="6" relation="usage">
+          <edgelabel>owner</edgelabel>
+        </childnode>
+        <childnode refid="7" relation="usage">
+          <edgelabel>name</edgelabel>
+        </childnode>
+        <childnode refid="8" relation="usage">
+          <edgelabel>core_in_balance</edgelabel>
+          <edgelabel>lifetime_fees_paid</edgelabel>
+          <edgelabel>pending_fees</edgelabel>
+          <edgelabel>pending_vested_fees</edgelabel>
+          <edgelabel>total_core_in_orders</edgelabel>
+          <edgelabel>total_core_inactive</edgelabel>
+          <edgelabel>total_core_pob</edgelabel>
+          <edgelabel>total_core_pol</edgelabel>
+          <edgelabel>total_pob_value</edgelabel>
+          <edgelabel>total_pol_value</edgelabel>
+          <edgelabel>...</edgelabel>
         </childnode>
       </node>
-      <node id="5">
-        <label>graphene::db::object_id_type</label>
-        <link refid="structgraphene_1_1db_1_1object__id__type"/>
-      </node>
       <node id="3">
-        <label>graphene::db::base_abstract_object&lt; account_statistics_object &gt;</label>
+        <label>graphene::db::base_abstract_object&lt; DerivedClass &gt;</label>
         <link refid="classgraphene_1_1db_1_1base__abstract__object"/>
         <childnode refid="4" relation="public-inheritance">
         </childnode>
@@ -511,39 +549,29 @@
           <edgelabel>id</edgelabel>
         </childnode>
       </node>
-      <node id="1">
-        <label>graphene::chain::account_statistics_object</label>
-        <link refid="classgraphene_1_1chain_1_1account__statistics__object"/>
-        <childnode refid="2" relation="public-inheritance">
-        </childnode>
-        <childnode refid="6" relation="usage">
-          <edgelabel>owner</edgelabel>
-        </childnode>
-        <childnode refid="7" relation="usage">
-          <edgelabel>total_pob_value</edgelabel>
-          <edgelabel>pending_fees</edgelabel>
-          <edgelabel>core_in_balance</edgelabel>
-          <edgelabel>total_pol_value</edgelabel>
-          <edgelabel>total_core_pol</edgelabel>
-          <edgelabel>total_core_inactive</edgelabel>
-          <edgelabel>lifetime_fees_paid</edgelabel>
-          <edgelabel>pending_vested_fees</edgelabel>
-          <edgelabel>total_core_in_orders</edgelabel>
-          <edgelabel>total_core_pob</edgelabel>
-          <edgelabel>...</edgelabel>
-        </childnode>
-        <childnode refid="9" relation="usage">
-          <edgelabel>name</edgelabel>
+      <node id="5">
+        <label>graphene::db::object_id_type</label>
+        <link refid="structgraphene_1_1db_1_1object__id__type"/>
+      </node>
+      <node id="6">
+        <label>account_id_type</label>
+      </node>
+      <node id="8">
+        <label>fc::safe&lt; int64_t &gt;</label>
+        <link refid="structfc_1_1safe"/>
+        <childnode refid="9" relation="public-inheritance">
         </childnode>
       </node>
+      <node id="7">
+        <label>string</label>
+      </node>
     </collaborationgraph>
-    <location file="libraries/chain/include/graphene/chain/account_object.hpp" line="48" column="1" bodyfile="libraries/chain/include/graphene/chain/account_object.hpp" bodystart="46" bodyend="148"/>
+    <location file="libraries/chain/include/graphene/chain/account_object.hpp" line="46" column="4" bodyfile="libraries/chain/include/graphene/chain/account_object.hpp" bodystart="48" bodyend="148"/>
     <listofallmembers>
       <member refid="classgraphene_1_1db_1_1abstract__object_1a62b6a9a9290a38dc05763d920186872c" prot="public" virt="non-virtual"><scope>graphene::chain::account_statistics_object</scope><name>abstract_object</name></member>
-      <member refid="classgraphene_1_1db_1_1base__abstract__object_1af3a4c0e78138f72a0e5fd120f4105488" prot="public" virt="non-virtual"><scope>graphene::chain::account_statistics_object</scope><name>clone</name></member>
-      <member refid="classgraphene_1_1db_1_1object_1a338c362d7ad8dec65847ed1621b0364a" prot="public" virt="pure-virtual" ambiguityscope="graphene::db::object::"><scope>graphene::chain::account_statistics_object</scope><name>clone</name></member>
+      <member refid="classgraphene_1_1db_1_1base__abstract__object_1a32b25226081a4f28a1f0a45d78d037e9" prot="public" virt="virtual"><scope>graphene::chain::account_statistics_object</scope><name>clone</name></member>
       <member refid="classgraphene_1_1chain_1_1account__statistics__object_1aadca0c129effcdbd4a6403cfbb1bd6fd" prot="public" virt="non-virtual"><scope>graphene::chain::account_statistics_object</scope><name>core_in_balance</name></member>
-      <member refid="classgraphene_1_1db_1_1abstract__object_1abdd95dc811d3bf7dbdc9aa0251129f81" prot="public" virt="non-virtual"><scope>graphene::chain::account_statistics_object</scope><name>get_id</name></member>
+      <member refid="classgraphene_1_1db_1_1abstract__object_1a2b7b4acd9b0a2166b51e89eca89910f8" prot="public" virt="non-virtual"><scope>graphene::chain::account_statistics_object</scope><name>get_id</name></member>
       <member refid="classgraphene_1_1chain_1_1account__statistics__object_1a12abb14fcb4e077b979f1f2a97c94727" prot="public" virt="non-virtual"><scope>graphene::chain::account_statistics_object</scope><name>has_cashback_vb</name></member>
       <member refid="classgraphene_1_1chain_1_1account__statistics__object_1a79fbf67d52919358dc2650f2ab37e728" prot="public" virt="non-virtual"><scope>graphene::chain::account_statistics_object</scope><name>has_pending_fees</name></member>
       <member refid="classgraphene_1_1chain_1_1account__statistics__object_1a93f954f415fb48954070e750f945bbb6" prot="public" virt="non-virtual"><scope>graphene::chain::account_statistics_object</scope><name>has_some_core_voting</name></member>
@@ -557,18 +585,15 @@
       <member refid="classgraphene_1_1chain_1_1account__statistics__object_1a35c6972742b9310c97e77836516d17b3" prot="public" virt="non-virtual"><scope>graphene::chain::account_statistics_object</scope><name>need_maintenance</name></member>
       <member refid="classgraphene_1_1db_1_1base__abstract__object_1ae57a6f64a9444b2f0fa0c937be480f54" prot="public" virt="non-virtual"><scope>graphene::chain::account_statistics_object</scope><name>object</name></member>
       <member refid="classgraphene_1_1db_1_1base__abstract__object_1abc6d16d10de6c2e780d62918a458276f" prot="public" virt="non-virtual"><scope>graphene::chain::account_statistics_object</scope><name>object</name></member>
-      <member refid="classgraphene_1_1db_1_1object_1abc6d16d10de6c2e780d62918a458276f" prot="public" virt="non-virtual" ambiguityscope="graphene::db::object::"><scope>graphene::chain::account_statistics_object</scope><name>object</name></member>
       <member refid="classgraphene_1_1chain_1_1account__statistics__object_1a5f945466aa5eab68d95956d8f776e1d8" prot="public" virt="non-virtual"><scope>graphene::chain::account_statistics_object</scope><name>owner</name></member>
-      <member refid="classgraphene_1_1db_1_1base__abstract__object_1a9ba1e81bf5d130ad4f61cc95c8c9861f" prot="public" virt="non-virtual"><scope>graphene::chain::account_statistics_object</scope><name>pack</name></member>
-      <member refid="classgraphene_1_1db_1_1object_1ae0ac940716e76ee0876fbfc3023b26eb" prot="public" virt="pure-virtual" ambiguityscope="graphene::db::object::"><scope>graphene::chain::account_statistics_object</scope><name>pack</name></member>
+      <member refid="classgraphene_1_1db_1_1base__abstract__object_1aaf29b584b66304ef97e11eb45cc39b31" prot="public" virt="virtual"><scope>graphene::chain::account_statistics_object</scope><name>pack</name></member>
       <member refid="classgraphene_1_1chain_1_1account__statistics__object_1aa09fea72ba6d68dc0b50a823f4fa838b" prot="public" virt="non-virtual"><scope>graphene::chain::account_statistics_object</scope><name>pay_fee</name></member>
       <member refid="classgraphene_1_1chain_1_1account__statistics__object_1a6e24bf9caed87ca04ade5361a0b2b818" prot="public" virt="non-virtual"><scope>graphene::chain::account_statistics_object</scope><name>pending_fees</name></member>
       <member refid="classgraphene_1_1chain_1_1account__statistics__object_1a1bf6b14fa88cc2bfac01861c2d896db8" prot="public" virt="non-virtual"><scope>graphene::chain::account_statistics_object</scope><name>pending_vested_fees</name></member>
       <member refid="classgraphene_1_1chain_1_1account__statistics__object_1a541251fa37ad3a13a6644365119341e4" prot="public" virt="non-virtual"><scope>graphene::chain::account_statistics_object</scope><name>process_fees</name></member>
       <member refid="classgraphene_1_1chain_1_1account__statistics__object_1aa0643a4b44f06ace7886893b5da661c3" prot="public" virt="non-virtual"><scope>graphene::chain::account_statistics_object</scope><name>removed_ops</name></member>
       <member refid="classgraphene_1_1db_1_1abstract__object_1afb1fe30941a4e9e6d3ca3f4a55c9e59b" prot="public" virt="non-virtual"><scope>graphene::chain::account_statistics_object</scope><name>space_id</name></member>
-      <member refid="classgraphene_1_1db_1_1base__abstract__object_1a7dd7f3ea796b0f3ec9b4899b3e33e4b2" prot="public" virt="non-virtual"><scope>graphene::chain::account_statistics_object</scope><name>to_variant</name></member>
-      <member refid="classgraphene_1_1db_1_1object_1aca896a32d67ffbcddd2a831c87c24644" prot="public" virt="pure-virtual" ambiguityscope="graphene::db::object::"><scope>graphene::chain::account_statistics_object</scope><name>to_variant</name></member>
+      <member refid="classgraphene_1_1db_1_1base__abstract__object_1a7dd7f3ea796b0f3ec9b4899b3e33e4b2" prot="public" virt="virtual"><scope>graphene::chain::account_statistics_object</scope><name>to_variant</name></member>
       <member refid="classgraphene_1_1chain_1_1account__statistics__object_1a3d24f49bd8bccd624bc91fd55e33e25e" prot="public" virt="non-virtual"><scope>graphene::chain::account_statistics_object</scope><name>total_core_in_orders</name></member>
       <member refid="classgraphene_1_1chain_1_1account__statistics__object_1a5a6584a783d9e2513e92ef4b221b4a4f" prot="public" virt="non-virtual"><scope>graphene::chain::account_statistics_object</scope><name>total_core_inactive</name></member>
       <member refid="classgraphene_1_1chain_1_1account__statistics__object_1aec4b64808f089871732c82754b584fb3" prot="public" virt="non-virtual"><scope>graphene::chain::account_statistics_object</scope><name>total_core_pob</name></member>

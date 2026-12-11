@@ -1,5 +1,5 @@
 <?xml version='1.0' encoding='UTF-8' standalone='no'?>
-<doxygen xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="compound.xsd" version="1.8.17">
+<doxygen xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="compound.xsd" version="1.9.8" xml:lang="en-US">
   <compounddef id="structfc_1_1detail_1_1sub" kind="struct" language="C++" prot="public">
     <compoundname>fc::detail::sub</compoundname>
     <includes refid="fwd__impl_8hpp" local="no">fwd_impl.hpp</includes>
@@ -11,12 +11,13 @@
         <type>typename U</type>
       </param>
     </templateparamlist>
-      <sectiondef kind="public-attrib">
-      <memberdef kind="variable" id="structfc_1_1detail_1_1sub_1a5ba25ffaf0eebfa440a3990b5827bcc6" prot="public" static="no" mutable="no">
-        <type>decltype(*((A *) 0) - *((typename std::remove_reference&lt; U &gt;::type *) 0)) typede</type>
-        <definition>decltype( *((A*)0) - *((typename std::remove_reference&lt;U&gt;::type*)0) ) typede fc::detail::sub&lt; A, U &gt;::type) </definition>
+    <sectiondef kind="public-type">
+      <memberdef kind="typedef" id="structfc_1_1detail_1_1sub_1a048634ad178c5d10f7f42b9365e508bc" prot="public" static="no">
+        <type>decltype(*((A *) 0) - *((typename std::remove_reference&lt; U &gt;::type *) 0)</type>
+        <definition>typedef decltype( *((A*)0) - *((typename std::remove_reference&lt;U&gt;::type*)0) fc::detail::sub&lt; A, U &gt;::type) </definition>
         <argsstring>)</argsstring>
         <name>type</name>
+        <qualifiedname>fc::detail::sub::type</qualifiedname>
         <briefdescription>
         </briefdescription>
         <detaileddescription>
@@ -25,14 +26,14 @@
         </inbodydescription>
         <location file="libraries/fc/include/fc/fwd_impl.hpp" line="23" column="26" bodyfile="libraries/fc/include/fc/fwd_impl.hpp" bodystart="23" bodyend="-1"/>
       </memberdef>
-      </sectiondef>
+    </sectiondef>
     <briefdescription>
     </briefdescription>
     <detaileddescription>
     </detaileddescription>
-    <location file="libraries/fc/include/fc/fwd_impl.hpp" line="22" column="16" bodyfile="libraries/fc/include/fc/fwd_impl.hpp" bodystart="22" bodyend="24"/>
+    <location file="libraries/fc/include/fc/fwd_impl.hpp" line="22" column="7" bodyfile="libraries/fc/include/fc/fwd_impl.hpp" bodystart="22" bodyend="24"/>
     <listofallmembers>
-      <member refid="structfc_1_1detail_1_1sub_1a5ba25ffaf0eebfa440a3990b5827bcc6" prot="public" virt="non-virtual"><scope>fc::detail::sub</scope><name>type</name></member>
+      <member refid="structfc_1_1detail_1_1sub_1a048634ad178c5d10f7f42b9365e508bc" prot="public" virt="non-virtual"><scope>fc::detail::sub</scope><name>type</name></member>
     </listofallmembers>
   </compounddef>
 </doxygen>

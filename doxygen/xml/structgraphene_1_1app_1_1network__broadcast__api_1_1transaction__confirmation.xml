@@ -1,67 +1,140 @@
 <?xml version='1.0' encoding='UTF-8' standalone='no'?>
-<doxygen xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="compound.xsd" version="1.8.17">
+<doxygen xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="compound.xsd" version="1.9.8" xml:lang="en-US">
   <compounddef id="structgraphene_1_1app_1_1network__broadcast__api_1_1transaction__confirmation" kind="struct" language="C++" prot="public">
     <compoundname>graphene::app::network_broadcast_api::transaction_confirmation</compoundname>
     <includes refid="app_2include_2graphene_2app_2api_8hpp" local="no">api.hpp</includes>
-      <sectiondef kind="public-attrib">
+    <sectiondef kind="public-attrib">
       <memberdef kind="variable" id="structgraphene_1_1app_1_1network__broadcast__api_1_1transaction__confirmation_1a29c7cc4e034c9cf708417135792736db" prot="public" static="no" mutable="no">
-        <type>transaction_id_type</type>
+        <type><ref refid="namespacegraphene_1_1protocol_1a040f9f71bff896e89dc9ee3ff92bb076" kindref="member">transaction_id_type</ref></type>
         <definition>transaction_id_type graphene::app::network_broadcast_api::transaction_confirmation::id</definition>
         <argsstring></argsstring>
         <name>id</name>
+        <qualifiedname>graphene::app::network_broadcast_api::transaction_confirmation::id</qualifiedname>
         <briefdescription>
         </briefdescription>
         <detaileddescription>
         </detaileddescription>
         <inbodydescription>
         </inbodydescription>
-        <location file="libraries/app/include/graphene/app/api.hpp" line="337" column="35" bodyfile="libraries/app/include/graphene/app/api.hpp" bodystart="337" bodyend="-1"/>
+        <location file="libraries/app/include/graphene/app/api.hpp" line="349" column="35" bodyfile="libraries/app/include/graphene/app/api.hpp" bodystart="349" bodyend="-1"/>
       </memberdef>
       <memberdef kind="variable" id="structgraphene_1_1app_1_1network__broadcast__api_1_1transaction__confirmation_1a408d15e9cba4daf26519245b1d0c57d8" prot="public" static="no" mutable="no">
         <type>uint32_t</type>
         <definition>uint32_t graphene::app::network_broadcast_api::transaction_confirmation::block_num</definition>
         <argsstring></argsstring>
         <name>block_num</name>
+        <qualifiedname>graphene::app::network_broadcast_api::transaction_confirmation::block_num</qualifiedname>
         <briefdescription>
         </briefdescription>
         <detaileddescription>
         </detaileddescription>
         <inbodydescription>
         </inbodydescription>
-        <location file="libraries/app/include/graphene/app/api.hpp" line="338" column="35" bodyfile="libraries/app/include/graphene/app/api.hpp" bodystart="338" bodyend="-1"/>
+        <location file="libraries/app/include/graphene/app/api.hpp" line="350" column="35" bodyfile="libraries/app/include/graphene/app/api.hpp" bodystart="350" bodyend="-1"/>
       </memberdef>
       <memberdef kind="variable" id="structgraphene_1_1app_1_1network__broadcast__api_1_1transaction__confirmation_1aa3f6b7380a51ff5356fade8c8bc3b52a" prot="public" static="no" mutable="no">
         <type>uint32_t</type>
         <definition>uint32_t graphene::app::network_broadcast_api::transaction_confirmation::trx_num</definition>
         <argsstring></argsstring>
         <name>trx_num</name>
+        <qualifiedname>graphene::app::network_broadcast_api::transaction_confirmation::trx_num</qualifiedname>
         <briefdescription>
         </briefdescription>
         <detaileddescription>
         </detaileddescription>
         <inbodydescription>
         </inbodydescription>
-        <location file="libraries/app/include/graphene/app/api.hpp" line="339" column="35" bodyfile="libraries/app/include/graphene/app/api.hpp" bodystart="339" bodyend="-1"/>
+        <location file="libraries/app/include/graphene/app/api.hpp" line="351" column="35" bodyfile="libraries/app/include/graphene/app/api.hpp" bodystart="351" bodyend="-1"/>
       </memberdef>
       <memberdef kind="variable" id="structgraphene_1_1app_1_1network__broadcast__api_1_1transaction__confirmation_1af0db052dc5b9c4768ae6416606637949" prot="public" static="no" mutable="no">
-        <type>processed_transaction</type>
+        <type><ref refid="structgraphene_1_1protocol_1_1processed__transaction" kindref="compound">processed_transaction</ref></type>
         <definition>processed_transaction graphene::app::network_broadcast_api::transaction_confirmation::trx</definition>
         <argsstring></argsstring>
         <name>trx</name>
+        <qualifiedname>graphene::app::network_broadcast_api::transaction_confirmation::trx</qualifiedname>
         <briefdescription>
         </briefdescription>
         <detaileddescription>
         </detaileddescription>
         <inbodydescription>
         </inbodydescription>
-        <location file="libraries/app/include/graphene/app/api.hpp" line="340" column="35" bodyfile="libraries/app/include/graphene/app/api.hpp" bodystart="340" bodyend="-1"/>
+        <location file="libraries/app/include/graphene/app/api.hpp" line="352" column="35" bodyfile="libraries/app/include/graphene/app/api.hpp" bodystart="352" bodyend="-1"/>
       </memberdef>
-      </sectiondef>
+    </sectiondef>
     <briefdescription>
     </briefdescription>
     <detaileddescription>
     </detaileddescription>
-    <location file="libraries/app/include/graphene/app/api.hpp" line="336" column="1" bodyfile="libraries/app/include/graphene/app/api.hpp" bodystart="335" bodyend="341"/>
+    <collaborationgraph>
+      <node id="2">
+        <label>fc::ripemd160</label>
+        <link refid="classfc_1_1ripemd160"/>
+      </node>
+      <node id="7">
+        <label>fc::time_point_sec</label>
+        <link refid="classfc_1_1time__point__sec"/>
+      </node>
+      <node id="10">
+        <label>flat_set&lt; graphene::protocol::public_key_type &gt;</label>
+      </node>
+      <node id="1">
+        <label>graphene::app::network_broadcast_api::transaction_confirmation</label>
+        <link refid="structgraphene_1_1app_1_1network__broadcast__api_1_1transaction__confirmation"/>
+        <childnode refid="2" relation="usage">
+          <edgelabel>id</edgelabel>
+        </childnode>
+        <childnode refid="3" relation="usage">
+          <edgelabel>trx</edgelabel>
+        </childnode>
+      </node>
+      <node id="4">
+        <label>graphene::protocol::precomputable_transaction</label>
+        <link refid="classgraphene_1_1protocol_1_1precomputable__transaction"/>
+        <childnode refid="5" relation="public-inheritance">
+        </childnode>
+      </node>
+      <node id="3">
+        <label>graphene::protocol::processed_transaction</label>
+        <link refid="structgraphene_1_1protocol_1_1processed__transaction"/>
+        <childnode refid="4" relation="public-inheritance">
+        </childnode>
+        <childnode refid="8" relation="usage">
+          <edgelabel>operation_results</edgelabel>
+        </childnode>
+      </node>
+      <node id="5">
+        <label>graphene::protocol::signed_transaction</label>
+        <link refid="classgraphene_1_1protocol_1_1signed__transaction"/>
+        <childnode refid="6" relation="public-inheritance">
+        </childnode>
+        <childnode refid="9" relation="usage">
+          <edgelabel>signatures</edgelabel>
+        </childnode>
+        <childnode refid="10" relation="usage">
+          <edgelabel>_signees</edgelabel>
+        </childnode>
+      </node>
+      <node id="6">
+        <label>graphene::protocol::transaction</label>
+        <link refid="classgraphene_1_1protocol_1_1transaction"/>
+        <childnode refid="7" relation="usage">
+          <edgelabel>expiration</edgelabel>
+        </childnode>
+        <childnode refid="8" relation="usage">
+          <edgelabel>operations</edgelabel>
+        </childnode>
+        <childnode refid="2" relation="usage">
+          <edgelabel>_tx_id_buffer</edgelabel>
+        </childnode>
+      </node>
+      <node id="8">
+        <label>vector&lt; fc::static_variant &gt;</label>
+      </node>
+      <node id="9">
+        <label>vector&lt; fc::zero_initialized_array &gt;</label>
+      </node>
+    </collaborationgraph>
+    <location file="libraries/app/include/graphene/app/api.hpp" line="347" column="10" bodyfile="libraries/app/include/graphene/app/api.hpp" bodystart="348" bodyend="353"/>
     <listofallmembers>
       <member refid="structgraphene_1_1app_1_1network__broadcast__api_1_1transaction__confirmation_1a408d15e9cba4daf26519245b1d0c57d8" prot="public" virt="non-virtual"><scope>graphene::app::network_broadcast_api::transaction_confirmation</scope><name>block_num</name></member>
       <member refid="structgraphene_1_1app_1_1network__broadcast__api_1_1transaction__confirmation_1a29c7cc4e034c9cf708417135792736db" prot="public" virt="non-virtual"><scope>graphene::app::network_broadcast_api::transaction_confirmation</scope><name>id</name></member>

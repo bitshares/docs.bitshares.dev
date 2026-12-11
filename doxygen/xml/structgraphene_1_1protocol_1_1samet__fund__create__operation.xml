@@ -1,16 +1,17 @@
 <?xml version='1.0' encoding='UTF-8' standalone='no'?>
-<doxygen xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="compound.xsd" version="1.8.17">
+<doxygen xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="compound.xsd" version="1.9.8" xml:lang="en-US">
   <compounddef id="structgraphene_1_1protocol_1_1samet__fund__create__operation" kind="struct" language="C++" prot="public">
     <compoundname>graphene::protocol::samet_fund_create_operation</compoundname>
     <basecompoundref refid="structgraphene_1_1protocol_1_1base__operation" prot="public" virt="non-virtual">graphene::protocol::base_operation</basecompoundref>
     <includes refid="samet__fund_8hpp" local="no">samet_fund.hpp</includes>
     <innerclass refid="structgraphene_1_1protocol_1_1samet__fund__create__operation_1_1fee__params__t" prot="public">graphene::protocol::samet_fund_create_operation::fee_params_t</innerclass>
-      <sectiondef kind="public-attrib">
+    <sectiondef kind="public-attrib">
       <memberdef kind="variable" id="structgraphene_1_1protocol_1_1samet__fund__create__operation_1a0dfa7a9775564e80197184ac74bd52b3" prot="public" static="no" mutable="no">
         <type><ref refid="structgraphene_1_1protocol_1_1asset" kindref="compound">asset</ref></type>
         <definition>asset graphene::protocol::samet_fund_create_operation::fee</definition>
         <argsstring></argsstring>
         <name>fee</name>
+        <qualifiedname>graphene::protocol::samet_fund_create_operation::fee</qualifiedname>
         <briefdescription>
 <para>Operation fee. </para>
         </briefdescription>
@@ -25,6 +26,7 @@
         <definition>account_id_type graphene::protocol::samet_fund_create_operation::owner_account</definition>
         <argsstring></argsstring>
         <name>owner_account</name>
+        <qualifiedname>graphene::protocol::samet_fund_create_operation::owner_account</qualifiedname>
         <briefdescription>
 <para>Owner of the fund. </para>
         </briefdescription>
@@ -39,6 +41,7 @@
         <definition>asset_id_type graphene::protocol::samet_fund_create_operation::asset_type</definition>
         <argsstring></argsstring>
         <name>asset_type</name>
+        <qualifiedname>graphene::protocol::samet_fund_create_operation::asset_type</qualifiedname>
         <briefdescription>
 <para>Asset type in the fund. </para>
         </briefdescription>
@@ -53,6 +56,7 @@
         <definition>share_type graphene::protocol::samet_fund_create_operation::balance</definition>
         <argsstring></argsstring>
         <name>balance</name>
+        <qualifiedname>graphene::protocol::samet_fund_create_operation::balance</qualifiedname>
         <briefdescription>
 <para>Usable amount in the fund. </para>
         </briefdescription>
@@ -67,6 +71,7 @@
         <definition>uint32_t graphene::protocol::samet_fund_create_operation::fee_rate</definition>
         <argsstring></argsstring>
         <name>fee_rate</name>
+        <qualifiedname>graphene::protocol::samet_fund_create_operation::fee_rate</qualifiedname>
         <initializer>= 0</initializer>
         <briefdescription>
 <para>Fee rate, the demominator is GRAPHENE_FEE_RATE_DENOM. </para>
@@ -82,6 +87,7 @@
         <definition>extensions_type graphene::protocol::samet_fund_create_operation::extensions</definition>
         <argsstring></argsstring>
         <name>extensions</name>
+        <qualifiedname>graphene::protocol::samet_fund_create_operation::extensions</qualifiedname>
         <briefdescription>
 <para>Unused. Reserved for future use. </para>
         </briefdescription>
@@ -91,13 +97,14 @@
         </inbodydescription>
         <location file="libraries/protocol/include/graphene/protocol/samet_fund.hpp" line="46" column="23" bodyfile="libraries/protocol/include/graphene/protocol/samet_fund.hpp" bodystart="46" bodyend="-1"/>
       </memberdef>
-      </sectiondef>
-      <sectiondef kind="public-func">
+    </sectiondef>
+    <sectiondef kind="public-func">
       <memberdef kind="function" id="structgraphene_1_1protocol_1_1samet__fund__create__operation_1a067f3d1a0dd1c18b83793ac0dc74d12e" prot="public" static="no" const="yes" explicit="no" inline="yes" virt="non-virtual">
         <type>account_id_type</type>
         <definition>account_id_type graphene::protocol::samet_fund_create_operation::fee_payer</definition>
         <argsstring>() const</argsstring>
         <name>fee_payer</name>
+        <qualifiedname>graphene::protocol::samet_fund_create_operation::fee_payer</qualifiedname>
         <briefdescription>
         </briefdescription>
         <detaileddescription>
@@ -111,6 +118,7 @@
         <definition>void graphene::protocol::samet_fund_create_operation::validate</definition>
         <argsstring>() const override</argsstring>
         <name>validate</name>
+        <qualifiedname>graphene::protocol::samet_fund_create_operation::validate</qualifiedname>
         <reimplements refid="structgraphene_1_1protocol_1_1base__operation_1a23d617a6fa0921d3f5b51dd5167e7a29">validate</reimplements>
         <briefdescription>
         </briefdescription>
@@ -120,7 +128,7 @@
         </inbodydescription>
         <location file="libraries/protocol/include/graphene/protocol/samet_fund.hpp" line="49" column="23" bodyfile="libraries/protocol/samet_fund.cpp" bodystart="30" bodyend="34"/>
       </memberdef>
-      </sectiondef>
+    </sectiondef>
     <briefdescription>
 <para>Create a new SameT Fund object. </para>
     </briefdescription>
@@ -128,18 +136,36 @@
 <para>A SameT Fund is a fund which can be used by a borrower and have to be repaid in the same transaction. </para>
     </detaileddescription>
     <inheritancegraph>
+      <node id="2">
+        <label>graphene::protocol::base_operation</label>
+        <link refid="structgraphene_1_1protocol_1_1base__operation"/>
+      </node>
       <node id="1">
         <label>graphene::protocol::samet_fund_create_operation</label>
         <link refid="structgraphene_1_1protocol_1_1samet__fund__create__operation"/>
         <childnode refid="2" relation="public-inheritance">
         </childnode>
       </node>
+    </inheritancegraph>
+    <collaborationgraph>
+      <node id="5">
+        <label>fc::safe_base&lt; T, &gt;</label>
+        <link refid="structfc_1_1safe__base"/>
+      </node>
+      <node id="6">
+        <label>account_id_type</label>
+      </node>
+      <node id="3">
+        <label>graphene::protocol::asset</label>
+        <link refid="structgraphene_1_1protocol_1_1asset"/>
+        <childnode refid="4" relation="usage">
+          <edgelabel>amount</edgelabel>
+        </childnode>
+      </node>
       <node id="2">
         <label>graphene::protocol::base_operation</label>
         <link refid="structgraphene_1_1protocol_1_1base__operation"/>
       </node>
-    </inheritancegraph>
-    <collaborationgraph>
       <node id="1">
         <label>graphene::protocol::samet_fund_create_operation</label>
         <link refid="structgraphene_1_1protocol_1_1samet__fund__create__operation"/>
@@ -155,32 +181,14 @@
           <edgelabel>balance</edgelabel>
         </childnode>
       </node>
-      <node id="5">
-        <label>fc::safe_base&lt; int64_t &gt;</label>
-        <link refid="structfc_1_1safe__base"/>
-      </node>
-      <node id="6">
-        <label>account_id_type</label>
-      </node>
       <node id="4">
         <label>fc::safe&lt; int64_t &gt;</label>
         <link refid="structfc_1_1safe"/>
         <childnode refid="5" relation="public-inheritance">
         </childnode>
       </node>
-      <node id="2">
-        <label>graphene::protocol::base_operation</label>
-        <link refid="structgraphene_1_1protocol_1_1base__operation"/>
-      </node>
-      <node id="3">
-        <label>graphene::protocol::asset</label>
-        <link refid="structgraphene_1_1protocol_1_1asset"/>
-        <childnode refid="4" relation="usage">
-          <edgelabel>amount</edgelabel>
-        </childnode>
-      </node>
     </collaborationgraph>
-    <location file="libraries/protocol/include/graphene/protocol/samet_fund.hpp" line="37" column="1" bodyfile="libraries/protocol/include/graphene/protocol/samet_fund.hpp" bodystart="36" bodyend="50"/>
+    <location file="libraries/protocol/include/graphene/protocol/samet_fund.hpp" line="36" column="4" bodyfile="libraries/protocol/include/graphene/protocol/samet_fund.hpp" bodystart="37" bodyend="50"/>
     <listofallmembers>
       <member refid="structgraphene_1_1protocol_1_1samet__fund__create__operation_1ad337f5540dd9d3c6afc89806118a0a3a" prot="public" virt="non-virtual"><scope>graphene::protocol::samet_fund_create_operation</scope><name>asset_type</name></member>
       <member refid="structgraphene_1_1protocol_1_1samet__fund__create__operation_1a8a29402307e7ba34396635ffa36dcdeb" prot="public" virt="non-virtual"><scope>graphene::protocol::samet_fund_create_operation</scope><name>balance</name></member>

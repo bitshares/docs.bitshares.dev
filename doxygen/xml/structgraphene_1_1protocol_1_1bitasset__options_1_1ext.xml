@@ -1,14 +1,15 @@
 <?xml version='1.0' encoding='UTF-8' standalone='no'?>
-<doxygen xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="compound.xsd" version="1.8.17">
+<doxygen xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="compound.xsd" version="1.9.8" xml:lang="en-US">
   <compounddef id="structgraphene_1_1protocol_1_1bitasset__options_1_1ext" kind="struct" language="C++" prot="public">
     <compoundname>graphene::protocol::bitasset_options::ext</compoundname>
     <includes refid="asset__ops_8hpp" local="no">asset_ops.hpp</includes>
-      <sectiondef kind="public-attrib">
+    <sectiondef kind="public-attrib">
       <memberdef kind="variable" id="structgraphene_1_1protocol_1_1bitasset__options_1_1ext_1a4066069d72d51c64be44add0a2846ec9" prot="public" static="no" mutable="no">
         <type><ref refid="classfc_1_1optional" kindref="compound">fc::optional</ref>&lt; uint16_t &gt;</type>
         <definition>fc::optional&lt;uint16_t&gt; graphene::protocol::bitasset_options::ext::initial_collateral_ratio</definition>
         <argsstring></argsstring>
         <name>initial_collateral_ratio</name>
+        <qualifiedname>graphene::protocol::bitasset_options::ext::initial_collateral_ratio</qualifiedname>
         <briefdescription>
         </briefdescription>
         <detaileddescription>
@@ -23,6 +24,7 @@
         <definition>fc::optional&lt;uint16_t&gt; graphene::protocol::bitasset_options::ext::maintenance_collateral_ratio</definition>
         <argsstring></argsstring>
         <name>maintenance_collateral_ratio</name>
+        <qualifiedname>graphene::protocol::bitasset_options::ext::maintenance_collateral_ratio</qualifiedname>
         <briefdescription>
 <para>After BSIP75, the asset owner can update MCR directly. </para>
         </briefdescription>
@@ -37,6 +39,7 @@
         <definition>fc::optional&lt;uint16_t&gt; graphene::protocol::bitasset_options::ext::maximum_short_squeeze_ratio</definition>
         <argsstring></argsstring>
         <name>maximum_short_squeeze_ratio</name>
+        <qualifiedname>graphene::protocol::bitasset_options::ext::maximum_short_squeeze_ratio</qualifiedname>
         <briefdescription>
 <para>After BSIP75, the asset owner can update MSSR directly. </para>
         </briefdescription>
@@ -51,6 +54,7 @@
         <definition>fc::optional&lt;uint16_t&gt; graphene::protocol::bitasset_options::ext::margin_call_fee_ratio</definition>
         <argsstring></argsstring>
         <name>margin_call_fee_ratio</name>
+        <qualifiedname>graphene::protocol::bitasset_options::ext::margin_call_fee_ratio</qualifiedname>
         <briefdescription>
         </briefdescription>
         <detaileddescription>
@@ -64,6 +68,7 @@
         <definition>fc::optional&lt;uint16_t&gt; graphene::protocol::bitasset_options::ext::force_settle_fee_percent</definition>
         <argsstring></argsstring>
         <name>force_settle_fee_percent</name>
+        <qualifiedname>graphene::protocol::bitasset_options::ext::force_settle_fee_percent</qualifiedname>
         <briefdescription>
         </briefdescription>
         <detaileddescription>
@@ -77,6 +82,7 @@
         <definition>fc::optional&lt;uint8_t&gt; graphene::protocol::bitasset_options::ext::black_swan_response_method</definition>
         <argsstring></argsstring>
         <name>black_swan_response_method</name>
+        <qualifiedname>graphene::protocol::bitasset_options::ext::black_swan_response_method</qualifiedname>
         <briefdescription>
         </briefdescription>
         <detaileddescription>
@@ -85,25 +91,21 @@
         </inbodydescription>
         <location file="libraries/protocol/include/graphene/protocol/asset_ops.hpp" line="152" column="23" bodyfile="libraries/protocol/include/graphene/protocol/asset_ops.hpp" bodystart="152" bodyend="-1"/>
       </memberdef>
-      </sectiondef>
+    </sectiondef>
     <briefdescription>
     </briefdescription>
     <detaileddescription>
     </detaileddescription>
     <collaborationgraph>
-      <node id="3">
-        <label>fc::optional&lt; uint8_t &gt;</label>
-        <link refid="classfc_1_1optional"/>
-      </node>
       <node id="1">
         <label>graphene::protocol::bitasset_options::ext</label>
         <link refid="structgraphene_1_1protocol_1_1bitasset__options_1_1ext"/>
         <childnode refid="2" relation="usage">
-          <edgelabel>maximum_short_squeeze_ratio</edgelabel>
-          <edgelabel>initial_collateral_ratio</edgelabel>
-          <edgelabel>margin_call_fee_ratio</edgelabel>
           <edgelabel>force_settle_fee_percent</edgelabel>
+          <edgelabel>initial_collateral_ratio</edgelabel>
           <edgelabel>maintenance_collateral_ratio</edgelabel>
+          <edgelabel>margin_call_fee_ratio</edgelabel>
+          <edgelabel>maximum_short_squeeze_ratio</edgelabel>
         </childnode>
         <childnode refid="3" relation="usage">
           <edgelabel>black_swan_response_method</edgelabel>
@@ -113,8 +115,12 @@
         <label>fc::optional&lt; uint16_t &gt;</label>
         <link refid="classfc_1_1optional"/>
       </node>
+      <node id="3">
+        <label>fc::optional&lt; uint8_t &gt;</label>
+        <link refid="classfc_1_1optional"/>
+      </node>
     </collaborationgraph>
-    <location file="libraries/protocol/include/graphene/protocol/asset_ops.hpp" line="140" column="1" bodyfile="libraries/protocol/include/graphene/protocol/asset_ops.hpp" bodystart="139" bodyend="153"/>
+    <location file="libraries/protocol/include/graphene/protocol/asset_ops.hpp" line="139" column="7" bodyfile="libraries/protocol/include/graphene/protocol/asset_ops.hpp" bodystart="140" bodyend="153"/>
     <listofallmembers>
       <member refid="structgraphene_1_1protocol_1_1bitasset__options_1_1ext_1acedd29f03271f7eac4fd62449ba2e490" prot="public" virt="non-virtual"><scope>graphene::protocol::bitasset_options::ext</scope><name>black_swan_response_method</name></member>
       <member refid="structgraphene_1_1protocol_1_1bitasset__options_1_1ext_1ae4c1c191dff61c359de163a9e1b23213" prot="public" virt="non-virtual"><scope>graphene::protocol::bitasset_options::ext</scope><name>force_settle_fee_percent</name></member>

@@ -1,14 +1,15 @@
 <?xml version='1.0' encoding='UTF-8' standalone='no'?>
-<doxygen xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="compound.xsd" version="1.8.17">
+<doxygen xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="compound.xsd" version="1.9.8" xml:lang="en-US">
   <compounddef id="structgraphene_1_1grouped__orders_1_1limit__order__group__data" kind="struct" language="C++" prot="public">
     <compoundname>graphene::grouped_orders::limit_order_group_data</compoundname>
     <includes refid="grouped__orders__plugin_8hpp" local="no">grouped_orders_plugin.hpp</includes>
-      <sectiondef kind="public-attrib">
+    <sectiondef kind="public-attrib">
       <memberdef kind="variable" id="structgraphene_1_1grouped__orders_1_1limit__order__group__data_1a56f8e823ac882f1d348c4c149149309b" prot="public" static="no" mutable="no">
         <type><ref refid="structgraphene_1_1protocol_1_1price" kindref="compound">price</ref></type>
         <definition>price graphene::grouped_orders::limit_order_group_data::max_price</definition>
         <argsstring></argsstring>
         <name>max_price</name>
+        <qualifiedname>graphene::grouped_orders::limit_order_group_data::max_price</qualifiedname>
         <briefdescription>
         </briefdescription>
         <detaileddescription>
@@ -18,10 +19,11 @@
         <location file="libraries/plugins/grouped_orders/include/graphene/grouped_orders/grouped_orders_plugin.hpp" line="56" column="18" bodyfile="libraries/plugins/grouped_orders/include/graphene/grouped_orders/grouped_orders_plugin.hpp" bodystart="56" bodyend="-1"/>
       </memberdef>
       <memberdef kind="variable" id="structgraphene_1_1grouped__orders_1_1limit__order__group__data_1a4cc6eed3014e8d80ef1ae5dc70403598" prot="public" static="no" mutable="no">
-        <type>share_type</type>
+        <type><ref refid="namespacegraphene_1_1protocol_1a69b2104c1c11eed2d17bd29b86713347" kindref="member">share_type</ref></type>
         <definition>share_type graphene::grouped_orders::limit_order_group_data::total_for_sale</definition>
         <argsstring></argsstring>
         <name>total_for_sale</name>
+        <qualifiedname>graphene::grouped_orders::limit_order_group_data::total_for_sale</qualifiedname>
         <briefdescription>
 <para>asset id is min_price.base.asset_id </para>
         </briefdescription>
@@ -31,19 +33,20 @@
         </inbodydescription>
         <location file="libraries/plugins/grouped_orders/include/graphene/grouped_orders/grouped_orders_plugin.hpp" line="57" column="18" bodyfile="libraries/plugins/grouped_orders/include/graphene/grouped_orders/grouped_orders_plugin.hpp" bodystart="57" bodyend="-1"/>
       </memberdef>
-      </sectiondef>
-      <sectiondef kind="public-func">
+    </sectiondef>
+    <sectiondef kind="public-func">
       <memberdef kind="function" id="structgraphene_1_1grouped__orders_1_1limit__order__group__data_1a109b23258e8a896415b7939c083b4bdc" prot="public" static="no" const="no" explicit="no" inline="yes" virt="non-virtual">
         <type></type>
         <definition>graphene::grouped_orders::limit_order_group_data::limit_order_group_data</definition>
         <argsstring>(const price &amp;p, const share_type s)</argsstring>
         <name>limit_order_group_data</name>
+        <qualifiedname>graphene::grouped_orders::limit_order_group_data::limit_order_group_data</qualifiedname>
         <param>
           <type>const <ref refid="structgraphene_1_1protocol_1_1price" kindref="compound">price</ref> &amp;</type>
           <declname>p</declname>
         </param>
         <param>
-          <type>const share_type</type>
+          <type>const <ref refid="namespacegraphene_1_1protocol_1a69b2104c1c11eed2d17bd29b86713347" kindref="member">share_type</ref></type>
           <declname>s</declname>
         </param>
         <briefdescription>
@@ -59,6 +62,7 @@
         <definition>graphene::grouped_orders::limit_order_group_data::limit_order_group_data</definition>
         <argsstring>()</argsstring>
         <name>limit_order_group_data</name>
+        <qualifiedname>graphene::grouped_orders::limit_order_group_data::limit_order_group_data</qualifiedname>
         <briefdescription>
         </briefdescription>
         <detaileddescription>
@@ -67,12 +71,49 @@
         </inbodydescription>
         <location file="libraries/plugins/grouped_orders/include/graphene/grouped_orders/grouped_orders_plugin.hpp" line="54" column="4" bodyfile="libraries/plugins/grouped_orders/include/graphene/grouped_orders/grouped_orders_plugin.hpp" bodystart="54" bodyend="54"/>
       </memberdef>
-      </sectiondef>
+    </sectiondef>
     <briefdescription>
     </briefdescription>
     <detaileddescription>
     </detaileddescription>
-    <location file="libraries/plugins/grouped_orders/include/graphene/grouped_orders/grouped_orders_plugin.hpp" line="52" column="1" bodyfile="libraries/plugins/grouped_orders/include/graphene/grouped_orders/grouped_orders_plugin.hpp" bodystart="51" bodyend="58"/>
+    <collaborationgraph>
+      <node id="5">
+        <label>fc::safe_base&lt; T, &gt;</label>
+        <link refid="structfc_1_1safe__base"/>
+      </node>
+      <node id="1">
+        <label>graphene::grouped_orders::limit_order_group_data</label>
+        <link refid="structgraphene_1_1grouped__orders_1_1limit__order__group__data"/>
+        <childnode refid="2" relation="usage">
+          <edgelabel>max_price</edgelabel>
+        </childnode>
+        <childnode refid="4" relation="usage">
+          <edgelabel>total_for_sale</edgelabel>
+        </childnode>
+      </node>
+      <node id="3">
+        <label>graphene::protocol::asset</label>
+        <link refid="structgraphene_1_1protocol_1_1asset"/>
+        <childnode refid="4" relation="usage">
+          <edgelabel>amount</edgelabel>
+        </childnode>
+      </node>
+      <node id="2">
+        <label>graphene::protocol::price</label>
+        <link refid="structgraphene_1_1protocol_1_1price"/>
+        <childnode refid="3" relation="usage">
+          <edgelabel>base</edgelabel>
+          <edgelabel>quote</edgelabel>
+        </childnode>
+      </node>
+      <node id="4">
+        <label>fc::safe&lt; int64_t &gt;</label>
+        <link refid="structfc_1_1safe"/>
+        <childnode refid="5" relation="public-inheritance">
+        </childnode>
+      </node>
+    </collaborationgraph>
+    <location file="libraries/plugins/grouped_orders/include/graphene/grouped_orders/grouped_orders_plugin.hpp" line="51" column="1" bodyfile="libraries/plugins/grouped_orders/include/graphene/grouped_orders/grouped_orders_plugin.hpp" bodystart="52" bodyend="58"/>
     <listofallmembers>
       <member refid="structgraphene_1_1grouped__orders_1_1limit__order__group__data_1a109b23258e8a896415b7939c083b4bdc" prot="public" virt="non-virtual"><scope>graphene::grouped_orders::limit_order_group_data</scope><name>limit_order_group_data</name></member>
       <member refid="structgraphene_1_1grouped__orders_1_1limit__order__group__data_1a64877c702b4789fd3d8f8ff2fdfa6f7b" prot="public" virt="non-virtual"><scope>graphene::grouped_orders::limit_order_group_data</scope><name>limit_order_group_data</name></member>

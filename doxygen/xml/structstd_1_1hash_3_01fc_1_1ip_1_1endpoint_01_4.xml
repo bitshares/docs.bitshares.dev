@@ -1,16 +1,16 @@
 <?xml version='1.0' encoding='UTF-8' standalone='no'?>
-<doxygen xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="compound.xsd" version="1.8.17">
-  <compounddef id="structstd_1_1hash_3_01fc_1_1ip_1_1endpoint_01_4" kind="struct" language="C++" prot="public">
+<doxygen xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="compound.xsd" version="1.9.8" xml:lang="en-US">
+  <compounddef id="structstd_1_1hash_3_01fc_1_1ip_1_1endpoint_01_4" kind="struct" language="C++" prot="private">
     <compoundname>std::hash&lt; fc::ip::endpoint &gt;</compoundname>
-    <includes refid="ip_8hpp" local="no">ip.hpp</includes>
     <templateparamlist>
     </templateparamlist>
-      <sectiondef kind="public-func">
+    <sectiondef kind="public-func">
       <memberdef kind="function" id="structstd_1_1hash_3_01fc_1_1ip_1_1endpoint_01_4_1a7d874df3e01cdb82556249143b8b2219" prot="public" static="no" const="yes" explicit="no" inline="yes" virt="non-virtual">
         <type>size_t</type>
         <definition>size_t std::hash&lt; fc::ip::endpoint &gt;::operator()</definition>
         <argsstring>(const fc::ip::endpoint &amp;e) const</argsstring>
         <name>operator()</name>
+        <qualifiedname>std::hash&lt; fc::ip::endpoint &gt;::operator()</qualifiedname>
         <param>
           <type>const <ref refid="classfc_1_1ip_1_1endpoint" kindref="compound">fc::ip::endpoint</ref> &amp;</type>
           <declname>e</declname>
@@ -23,12 +23,12 @@
         </inbodydescription>
         <location file="libraries/fc/include/fc/network/ip.hpp" line="151" column="15" bodyfile="libraries/fc/include/fc/network/ip.hpp" bodystart="151" bodyend="154"/>
       </memberdef>
-      </sectiondef>
+    </sectiondef>
     <briefdescription>
     </briefdescription>
     <detaileddescription>
     </detaileddescription>
-    <location file="libraries/fc/include/fc/network/ip.hpp" line="150" column="1" bodyfile="libraries/fc/include/fc/network/ip.hpp" bodystart="149" bodyend="155"/>
+    <location file="libraries/fc/include/fc/network/ip.hpp" line="149" column="5" bodyfile="libraries/fc/include/fc/network/ip.hpp" bodystart="150" bodyend="155"/>
     <listofallmembers>
       <member refid="structstd_1_1hash_3_01fc_1_1ip_1_1endpoint_01_4_1a7d874df3e01cdb82556249143b8b2219" prot="public" virt="non-virtual"><scope>std::hash&lt; fc::ip::endpoint &gt;</scope><name>operator()</name></member>
     </listofallmembers>

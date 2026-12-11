@@ -1,5 +1,5 @@
 <?xml version='1.0' encoding='UTF-8' standalone='no'?>
-<doxygen xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="compound.xsd" version="1.8.17">
+<doxygen xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="compound.xsd" version="1.9.8" xml:lang="en-US">
   <compounddef id="classgraphene_1_1db_1_1secondary__index" kind="class" language="C++" prot="public">
     <compoundname>graphene::db::secondary_index</compoundname>
     <derivedcompoundref refid="classgraphene_1_1db_1_1direct__index" prot="public" virt="non-virtual">graphene::db::direct_index&lt; object_type, 0 &gt;</derivedcompoundref>
@@ -12,12 +12,13 @@
     <derivedcompoundref refid="classgraphene_1_1db_1_1direct__index" prot="public" virt="non-virtual">graphene::db::direct_index&lt; Object, chunkbits &gt;</derivedcompoundref>
     <derivedcompoundref refid="classgraphene_1_1grouped__orders_1_1detail_1_1limit__order__group__index" prot="public" virt="non-virtual">graphene::grouped_orders::detail::limit_order_group_index</derivedcompoundref>
     <includes refid="index_8hpp" local="no">index.hpp</includes>
-      <sectiondef kind="public-func">
+    <sectiondef kind="public-func">
       <memberdef kind="function" id="classgraphene_1_1db_1_1secondary__index_1a36f99cc527570ba65ba6856e66edef2c" prot="public" static="no" const="no" explicit="no" inline="no" virt="virtual">
         <type></type>
         <definition>virtual graphene::db::secondary_index::~secondary_index</definition>
         <argsstring>()=default</argsstring>
         <name>~secondary_index</name>
+        <qualifiedname>graphene::db::secondary_index::~secondary_index</qualifiedname>
         <briefdescription>
         </briefdescription>
         <detaileddescription>
@@ -31,11 +32,15 @@
         <definition>virtual void graphene::db::secondary_index::object_inserted</definition>
         <argsstring>(const object &amp;obj)</argsstring>
         <name>object_inserted</name>
+        <qualifiedname>graphene::db::secondary_index::object_inserted</qualifiedname>
+        <reimplementedby refid="classgraphene_1_1chain_1_1account__member__index_1a1fc6394bcaee29e672305a4b9cdcee57">object_inserted</reimplementedby>
+        <reimplementedby refid="classgraphene_1_1chain_1_1balances__by__account__index_1aa08b58598300b14cd728fbfd0288a5f1">object_inserted</reimplementedby>
         <reimplementedby refid="classgraphene_1_1chain_1_1required__approval__index_1a279d0b55a651894574a62e49db0ac260">object_inserted</reimplementedby>
         <reimplementedby refid="classgraphene_1_1db_1_1direct__index_1a3600dd2be6add8bdc66da2288cda4e58">object_inserted</reimplementedby>
         <reimplementedby refid="classgraphene_1_1db_1_1direct__index_1a3600dd2be6add8bdc66da2288cda4e58">object_inserted</reimplementedby>
-        <reimplementedby refid="classgraphene_1_1chain_1_1account__member__index_1a1fc6394bcaee29e672305a4b9cdcee57">object_inserted</reimplementedby>
-        <reimplementedby refid="classgraphene_1_1chain_1_1balances__by__account__index_1aa08b58598300b14cd728fbfd0288a5f1">object_inserted</reimplementedby>
+        <reimplementedby refid="classgraphene_1_1api__helper__indexes_1_1amount__in__collateral__index_1accd80b6facd2c187c1e7085d0487aba5">object_inserted</reimplementedby>
+        <reimplementedby refid="classgraphene_1_1api__helper__indexes_1_1asset__in__liquidity__pools__index_1a54865eea1f9c735ae87de482b283ff2c">object_inserted</reimplementedby>
+        <reimplementedby refid="classgraphene_1_1grouped__orders_1_1detail_1_1limit__order__group__index_1a949beb638ea2457e410104a89f3e6ea8">object_inserted</reimplementedby>
         <param>
           <type>const <ref refid="classgraphene_1_1db_1_1object" kindref="compound">object</ref> &amp;</type>
           <declname>obj</declname>
@@ -53,11 +58,15 @@
         <definition>virtual void graphene::db::secondary_index::object_removed</definition>
         <argsstring>(const object &amp;obj)</argsstring>
         <name>object_removed</name>
+        <qualifiedname>graphene::db::secondary_index::object_removed</qualifiedname>
+        <reimplementedby refid="classgraphene_1_1chain_1_1account__member__index_1a289cbc24df1a0c582079c491cb6d795f">object_removed</reimplementedby>
+        <reimplementedby refid="classgraphene_1_1chain_1_1balances__by__account__index_1a11bea578dbc56c2dca72a6cafedbe366">object_removed</reimplementedby>
         <reimplementedby refid="classgraphene_1_1chain_1_1required__approval__index_1aedceac62ad3a5954c03e057ee25598e5">object_removed</reimplementedby>
         <reimplementedby refid="classgraphene_1_1db_1_1direct__index_1aa144b0e1a1924235af9ec258fa658578">object_removed</reimplementedby>
         <reimplementedby refid="classgraphene_1_1db_1_1direct__index_1aa144b0e1a1924235af9ec258fa658578">object_removed</reimplementedby>
-        <reimplementedby refid="classgraphene_1_1chain_1_1account__member__index_1a289cbc24df1a0c582079c491cb6d795f">object_removed</reimplementedby>
-        <reimplementedby refid="classgraphene_1_1chain_1_1balances__by__account__index_1a11bea578dbc56c2dca72a6cafedbe366">object_removed</reimplementedby>
+        <reimplementedby refid="classgraphene_1_1api__helper__indexes_1_1amount__in__collateral__index_1a8a4ababe9039e81893916a4b45c34296">object_removed</reimplementedby>
+        <reimplementedby refid="classgraphene_1_1api__helper__indexes_1_1asset__in__liquidity__pools__index_1a81f3dd863e8f1f1a0cd846f3e331a026">object_removed</reimplementedby>
+        <reimplementedby refid="classgraphene_1_1grouped__orders_1_1detail_1_1limit__order__group__index_1afa8b7efb8cd16080daaec2093d6af1e2">object_removed</reimplementedby>
         <param>
           <type>const <ref refid="classgraphene_1_1db_1_1object" kindref="compound">object</ref> &amp;</type>
           <declname>obj</declname>
@@ -75,11 +84,15 @@
         <definition>virtual void graphene::db::secondary_index::about_to_modify</definition>
         <argsstring>(const object &amp;before)</argsstring>
         <name>about_to_modify</name>
+        <qualifiedname>graphene::db::secondary_index::about_to_modify</qualifiedname>
+        <reimplementedby refid="classgraphene_1_1chain_1_1account__member__index_1ace7d6747f95ae350e5a07fb1324ddfa3">about_to_modify</reimplementedby>
+        <reimplementedby refid="classgraphene_1_1chain_1_1balances__by__account__index_1ae8d313e9878995bd04ae05fc89e5297a">about_to_modify</reimplementedby>
         <reimplementedby refid="classgraphene_1_1chain_1_1required__approval__index_1ac34bdc32c68f7b36a3ab90bc4b743fe7">about_to_modify</reimplementedby>
         <reimplementedby refid="classgraphene_1_1db_1_1direct__index_1a161584634658231069f2c501b43674ca">about_to_modify</reimplementedby>
         <reimplementedby refid="classgraphene_1_1db_1_1direct__index_1a161584634658231069f2c501b43674ca">about_to_modify</reimplementedby>
-        <reimplementedby refid="classgraphene_1_1chain_1_1account__member__index_1ace7d6747f95ae350e5a07fb1324ddfa3">about_to_modify</reimplementedby>
-        <reimplementedby refid="classgraphene_1_1chain_1_1balances__by__account__index_1ae8d313e9878995bd04ae05fc89e5297a">about_to_modify</reimplementedby>
+        <reimplementedby refid="classgraphene_1_1api__helper__indexes_1_1amount__in__collateral__index_1ad90fd94c1f922240f4fd8645219c45bf">about_to_modify</reimplementedby>
+        <reimplementedby refid="classgraphene_1_1api__helper__indexes_1_1asset__in__liquidity__pools__index_1a51a199f4cb47aabecf56c8e5afe7ae27">about_to_modify</reimplementedby>
+        <reimplementedby refid="classgraphene_1_1grouped__orders_1_1detail_1_1limit__order__group__index_1a78fd232a3827d54df36c13ea2245dc65">about_to_modify</reimplementedby>
         <param>
           <type>const <ref refid="classgraphene_1_1db_1_1object" kindref="compound">object</ref> &amp;</type>
           <declname>before</declname>
@@ -97,11 +110,15 @@
         <definition>virtual void graphene::db::secondary_index::object_modified</definition>
         <argsstring>(const object &amp;after)</argsstring>
         <name>object_modified</name>
+        <qualifiedname>graphene::db::secondary_index::object_modified</qualifiedname>
+        <reimplementedby refid="classgraphene_1_1chain_1_1account__member__index_1aa469fb8cc93d67ec3e8a25b814d54418">object_modified</reimplementedby>
+        <reimplementedby refid="classgraphene_1_1chain_1_1balances__by__account__index_1ad1dc2668025ed93dac936a944c89d50d">object_modified</reimplementedby>
         <reimplementedby refid="classgraphene_1_1chain_1_1required__approval__index_1a9c17955bbff402db635689184caa222a">object_modified</reimplementedby>
         <reimplementedby refid="classgraphene_1_1db_1_1direct__index_1a8203c94692cb76b7d844a86868b8476d">object_modified</reimplementedby>
         <reimplementedby refid="classgraphene_1_1db_1_1direct__index_1a8203c94692cb76b7d844a86868b8476d">object_modified</reimplementedby>
-        <reimplementedby refid="classgraphene_1_1chain_1_1account__member__index_1aa469fb8cc93d67ec3e8a25b814d54418">object_modified</reimplementedby>
-        <reimplementedby refid="classgraphene_1_1chain_1_1balances__by__account__index_1ad1dc2668025ed93dac936a944c89d50d">object_modified</reimplementedby>
+        <reimplementedby refid="classgraphene_1_1api__helper__indexes_1_1amount__in__collateral__index_1a609d8a7c8dbe592d9cf643e2a3227470">object_modified</reimplementedby>
+        <reimplementedby refid="classgraphene_1_1api__helper__indexes_1_1asset__in__liquidity__pools__index_1a2e133f39a826b2463af625cf5f4ee5f4">object_modified</reimplementedby>
+        <reimplementedby refid="classgraphene_1_1grouped__orders_1_1detail_1_1limit__order__group__index_1ac0dfd223d4218feba4c8923604905e14">object_modified</reimplementedby>
         <param>
           <type>const <ref refid="classgraphene_1_1db_1_1object" kindref="compound">object</ref> &amp;</type>
           <declname>after</declname>
@@ -114,26 +131,14 @@
         </inbodydescription>
         <location file="libraries/db/include/graphene/db/index.hpp" line="146" column="23" bodyfile="libraries/db/include/graphene/db/index.hpp" bodystart="146" bodyend="146"/>
       </memberdef>
-      </sectiondef>
+    </sectiondef>
     <briefdescription>
     </briefdescription>
     <detaileddescription>
     </detaileddescription>
     <inheritancegraph>
-      <node id="10">
-        <label>graphene::grouped_orders::detail::limit_order_group_index</label>
-        <link refid="classgraphene_1_1grouped__orders_1_1detail_1_1limit__order__group__index"/>
-        <childnode refid="1" relation="public-inheritance">
-        </childnode>
-      </node>
       <node id="2">
         <label>graphene::db::direct_index&lt; object_type, 0 &gt;</label>
-        <link refid="classgraphene_1_1db_1_1direct__index"/>
-        <childnode refid="1" relation="public-inheritance">
-        </childnode>
-      </node>
-      <node id="9">
-        <label>graphene::db::direct_index&lt; Object, chunkbits &gt;</label>
         <link refid="classgraphene_1_1db_1_1direct__index"/>
         <childnode refid="1" relation="public-inheritance">
         </childnode>
@@ -144,9 +149,9 @@
         <childnode refid="1" relation="public-inheritance">
         </childnode>
       </node>
-      <node id="6">
-        <label>graphene::chain::account_member_index</label>
-        <link refid="classgraphene_1_1chain_1_1account__member__index"/>
+      <node id="4">
+        <label>graphene::api_helper_indexes::asset_in_liquidity_pools_index</label>
+        <link refid="classgraphene_1_1api__helper__indexes_1_1asset__in__liquidity__pools__index"/>
         <childnode refid="1" relation="public-inheritance">
         </childnode>
       </node>
@@ -156,9 +161,15 @@
         <childnode refid="1" relation="public-inheritance">
         </childnode>
       </node>
-      <node id="4">
-        <label>graphene::api_helper_indexes::asset_in_liquidity_pools_index</label>
-        <link refid="classgraphene_1_1api__helper__indexes_1_1asset__in__liquidity__pools__index"/>
+      <node id="6">
+        <label>graphene::chain::account_member_index</label>
+        <link refid="classgraphene_1_1chain_1_1account__member__index"/>
+        <childnode refid="1" relation="public-inheritance">
+        </childnode>
+      </node>
+      <node id="7">
+        <label>graphene::chain::balances_by_account_index</label>
+        <link refid="classgraphene_1_1chain_1_1balances__by__account__index"/>
         <childnode refid="1" relation="public-inheritance">
         </childnode>
       </node>
@@ -168,18 +179,24 @@
         <childnode refid="1" relation="public-inheritance">
         </childnode>
       </node>
+      <node id="9">
+        <label>graphene::db::direct_index&lt; Object, chunkbits &gt;</label>
+        <link refid="classgraphene_1_1db_1_1direct__index"/>
+        <childnode refid="1" relation="public-inheritance">
+        </childnode>
+      </node>
       <node id="1">
         <label>graphene::db::secondary_index</label>
         <link refid="classgraphene_1_1db_1_1secondary__index"/>
       </node>
-      <node id="7">
-        <label>graphene::chain::balances_by_account_index</label>
-        <link refid="classgraphene_1_1chain_1_1balances__by__account__index"/>
+      <node id="10">
+        <label>graphene::grouped_orders::detail::limit_order_group_index</label>
+        <link refid="classgraphene_1_1grouped__orders_1_1detail_1_1limit__order__group__index"/>
         <childnode refid="1" relation="public-inheritance">
         </childnode>
       </node>
     </inheritancegraph>
-    <location file="libraries/db/include/graphene/db/index.hpp" line="140" column="1" bodyfile="libraries/db/include/graphene/db/index.hpp" bodystart="139" bodyend="147"/>
+    <location file="libraries/db/include/graphene/db/index.hpp" line="139" column="4" bodyfile="libraries/db/include/graphene/db/index.hpp" bodystart="140" bodyend="147"/>
     <listofallmembers>
       <member refid="classgraphene_1_1db_1_1secondary__index_1a7818dbe861f44645884766c3b125856d" prot="public" virt="virtual"><scope>graphene::db::secondary_index</scope><name>about_to_modify</name></member>
       <member refid="classgraphene_1_1db_1_1secondary__index_1a1547c2ff1f51b54cc58fa35c458f0b88" prot="public" virt="virtual"><scope>graphene::db::secondary_index</scope><name>object_inserted</name></member>

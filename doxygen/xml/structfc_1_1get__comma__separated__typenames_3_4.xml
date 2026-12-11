@@ -1,16 +1,17 @@
 <?xml version='1.0' encoding='UTF-8' standalone='no'?>
-<doxygen xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="compound.xsd" version="1.8.17">
+<doxygen xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="compound.xsd" version="1.9.8" xml:lang="en-US">
   <compounddef id="structfc_1_1get__comma__separated__typenames_3_4" kind="struct" language="C++" prot="public">
     <compoundname>fc::get_comma_separated_typenames&lt;&gt;</compoundname>
     <includes refid="static__variant_8hpp" local="no">static_variant.hpp</includes>
     <templateparamlist>
     </templateparamlist>
-      <sectiondef kind="public-static-func">
-      <memberdef kind="function" id="structfc_1_1get__comma__separated__typenames_3_4_1a720e5e2873477cc256ca17cdcc2ad3cc" prot="public" static="yes" const="no" explicit="no" inline="yes" virt="non-virtual">
+    <sectiondef kind="public-static-func">
+      <memberdef kind="function" id="structfc_1_1get__comma__separated__typenames_3_4_1a6c57e897ad73de341ef24a1895fb58bd" prot="public" static="yes" const="no" explicit="no" inline="yes" virt="non-virtual">
         <type>const char *</type>
-        <definition>static const char* fc::get_comma_separated_typenames&lt;&gt;::names</definition>
+        <definition>static const char * fc::get_comma_separated_typenames&lt;&gt;::names</definition>
         <argsstring>()</argsstring>
         <name>names</name>
+        <qualifiedname>fc::get_comma_separated_typenames&lt;&gt;::names</qualifiedname>
         <briefdescription>
         </briefdescription>
         <detaileddescription>
@@ -19,14 +20,14 @@
         </inbodydescription>
         <location file="libraries/fc/include/fc/static_variant.hpp" line="390" column="25" bodyfile="libraries/fc/include/fc/static_variant.hpp" bodystart="390" bodyend="390"/>
       </memberdef>
-      </sectiondef>
+    </sectiondef>
     <briefdescription>
     </briefdescription>
     <detaileddescription>
     </detaileddescription>
-    <location file="libraries/fc/include/fc/static_variant.hpp" line="389" column="1" bodyfile="libraries/fc/include/fc/static_variant.hpp" bodystart="388" bodyend="391"/>
+    <location file="libraries/fc/include/fc/static_variant.hpp" line="388" column="4" bodyfile="libraries/fc/include/fc/static_variant.hpp" bodystart="389" bodyend="391"/>
     <listofallmembers>
-      <member refid="structfc_1_1get__comma__separated__typenames_3_4_1a720e5e2873477cc256ca17cdcc2ad3cc" prot="public" virt="non-virtual"><scope>fc::get_comma_separated_typenames&lt;&gt;</scope><name>names</name></member>
+      <member refid="structfc_1_1get__comma__separated__typenames_3_4_1a6c57e897ad73de341ef24a1895fb58bd" prot="public" virt="non-virtual"><scope>fc::get_comma_separated_typenames&lt;&gt;</scope><name>names</name></member>
     </listofallmembers>
   </compounddef>
 </doxygen>

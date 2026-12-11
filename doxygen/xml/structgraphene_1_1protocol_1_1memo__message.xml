@@ -1,14 +1,15 @@
 <?xml version='1.0' encoding='UTF-8' standalone='no'?>
-<doxygen xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="compound.xsd" version="1.8.17">
+<doxygen xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="compound.xsd" version="1.9.8" xml:lang="en-US">
   <compounddef id="structgraphene_1_1protocol_1_1memo__message" kind="struct" language="C++" prot="public">
     <compoundname>graphene::protocol::memo_message</compoundname>
     <includes refid="memo_8hpp" local="no">memo.hpp</includes>
-      <sectiondef kind="public-attrib">
+    <sectiondef kind="public-attrib">
       <memberdef kind="variable" id="structgraphene_1_1protocol_1_1memo__message_1ac3197a7c7b0285e00fed1202417cb0b7" prot="public" static="no" mutable="no">
         <type>uint32_t</type>
         <definition>uint32_t graphene::protocol::memo_message::checksum</definition>
         <argsstring></argsstring>
         <name>checksum</name>
+        <qualifiedname>graphene::protocol::memo_message::checksum</qualifiedname>
         <initializer>= 0</initializer>
         <briefdescription>
         </briefdescription>
@@ -23,6 +24,7 @@
         <definition>std::string graphene::protocol::memo_message::text</definition>
         <argsstring></argsstring>
         <name>text</name>
+        <qualifiedname>graphene::protocol::memo_message::text</qualifiedname>
         <briefdescription>
         </briefdescription>
         <detaileddescription>
@@ -31,13 +33,14 @@
         </inbodydescription>
         <location file="libraries/protocol/include/graphene/protocol/memo.hpp" line="82" column="19" bodyfile="libraries/protocol/include/graphene/protocol/memo.hpp" bodystart="82" bodyend="-1"/>
       </memberdef>
-      </sectiondef>
-      <sectiondef kind="public-func">
+    </sectiondef>
+    <sectiondef kind="public-func">
       <memberdef kind="function" id="structgraphene_1_1protocol_1_1memo__message_1a51dd3865d5deccf1537d85b097628cf9" prot="public" static="no" const="no" explicit="no" inline="yes" virt="non-virtual">
         <type></type>
         <definition>graphene::protocol::memo_message::memo_message</definition>
         <argsstring>()</argsstring>
         <name>memo_message</name>
+        <qualifiedname>graphene::protocol::memo_message::memo_message</qualifiedname>
         <briefdescription>
         </briefdescription>
         <detaileddescription>
@@ -51,6 +54,7 @@
         <definition>graphene::protocol::memo_message::memo_message</definition>
         <argsstring>(uint32_t checksum, const std::string &amp;text)</argsstring>
         <name>memo_message</name>
+        <qualifiedname>graphene::protocol::memo_message::memo_message</qualifiedname>
         <param>
           <type>uint32_t</type>
           <declname>checksum</declname>
@@ -72,6 +76,7 @@
         <definition>string graphene::protocol::memo_message::serialize</definition>
         <argsstring>() const</argsstring>
         <name>serialize</name>
+        <qualifiedname>graphene::protocol::memo_message::serialize</qualifiedname>
         <briefdescription>
         </briefdescription>
         <detaileddescription>
@@ -80,13 +85,14 @@
         </inbodydescription>
         <location file="libraries/protocol/include/graphene/protocol/memo.hpp" line="84" column="14" bodyfile="libraries/protocol/memo.cpp" bodystart="79" bodyend="84"/>
       </memberdef>
-      </sectiondef>
-      <sectiondef kind="public-static-func">
+    </sectiondef>
+    <sectiondef kind="public-static-func">
       <memberdef kind="function" id="structgraphene_1_1protocol_1_1memo__message_1a18aec85f11072927bfbbe623530ba9ba" prot="public" static="yes" const="no" explicit="no" inline="no" virt="non-virtual">
         <type><ref refid="structgraphene_1_1protocol_1_1memo__message" kindref="compound">memo_message</ref></type>
         <definition>memo_message graphene::protocol::memo_message::deserialize</definition>
         <argsstring>(const string &amp;serial)</argsstring>
         <name>deserialize</name>
+        <qualifiedname>graphene::protocol::memo_message::deserialize</qualifiedname>
         <param>
           <type>const string &amp;</type>
           <declname>serial</declname>
@@ -99,7 +105,7 @@
         </inbodydescription>
         <location file="libraries/protocol/include/graphene/protocol/memo.hpp" line="85" column="27" bodyfile="libraries/protocol/memo.cpp" bodystart="86" bodyend="93"/>
       </memberdef>
-      </sectiondef>
+    </sectiondef>
     <briefdescription>
 <para>defines a message and checksum to enable validation of successful decryption </para>
     </briefdescription>
@@ -107,9 +113,6 @@
 <para>When encrypting/decrypting a checksum is required to determine whether or not decryption was successful. </para>
     </detaileddescription>
     <collaborationgraph>
-      <node id="2">
-        <label>string</label>
-      </node>
       <node id="1">
         <label>graphene::protocol::memo_message</label>
         <link refid="structgraphene_1_1protocol_1_1memo__message"/>
@@ -117,8 +120,11 @@
           <edgelabel>text</edgelabel>
         </childnode>
       </node>
+      <node id="2">
+        <label>string</label>
+      </node>
     </collaborationgraph>
-    <location file="libraries/protocol/include/graphene/protocol/memo.hpp" line="76" column="1" bodyfile="libraries/protocol/include/graphene/protocol/memo.hpp" bodystart="75" bodyend="86"/>
+    <location file="libraries/protocol/include/graphene/protocol/memo.hpp" line="75" column="4" bodyfile="libraries/protocol/include/graphene/protocol/memo.hpp" bodystart="76" bodyend="86"/>
     <listofallmembers>
       <member refid="structgraphene_1_1protocol_1_1memo__message_1ac3197a7c7b0285e00fed1202417cb0b7" prot="public" virt="non-virtual"><scope>graphene::protocol::memo_message</scope><name>checksum</name></member>
       <member refid="structgraphene_1_1protocol_1_1memo__message_1a18aec85f11072927bfbbe623530ba9ba" prot="public" virt="non-virtual"><scope>graphene::protocol::memo_message</scope><name>deserialize</name></member>

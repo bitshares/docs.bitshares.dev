@@ -1,7 +1,9 @@
 <?xml version='1.0' encoding='UTF-8' standalone='no'?>
-<doxygen xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="compound.xsd" version="1.8.17">
+<doxygen xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="compound.xsd" version="1.9.8" xml:lang="en-US">
   <compounddef id="structfc_1_1safe__base" kind="struct" language="C++" prot="public">
     <compoundname>fc::safe_base</compoundname>
+    <derivedcompoundref refid="structfc_1_1safe" prot="public" virt="non-virtual">fc::safe&lt; int64_t &gt;</derivedcompoundref>
+    <derivedcompoundref refid="structfc_1_1safe" prot="public" virt="non-virtual">fc::safe&lt; T &gt;</derivedcompoundref>
     <includes refid="safe_8hpp" local="no">safe.hpp</includes>
     <templateparamlist>
       <param>
@@ -16,7 +18,25 @@
     </briefdescription>
     <detaileddescription>
     </detaileddescription>
-    <location file="libraries/fc/include/fc/safe.hpp" line="11" column="1" bodyfile="libraries/fc/include/fc/safe.hpp" bodystart="10" bodyend="13"/>
+    <inheritancegraph>
+      <node id="3">
+        <label>fc::safe&lt; T &gt;</label>
+        <link refid="structfc_1_1safe"/>
+        <childnode refid="1" relation="public-inheritance">
+        </childnode>
+      </node>
+      <node id="1">
+        <label>fc::safe_base&lt; T, &gt;</label>
+        <link refid="structfc_1_1safe__base"/>
+      </node>
+      <node id="2">
+        <label>fc::safe&lt; int64_t &gt;</label>
+        <link refid="structfc_1_1safe"/>
+        <childnode refid="1" relation="public-inheritance">
+        </childnode>
+      </node>
+    </inheritancegraph>
+    <location file="libraries/fc/include/fc/safe.hpp" line="10" column="4" bodyfile="libraries/fc/include/fc/safe.hpp" bodystart="11" bodyend="13"/>
     <listofallmembers>
     </listofallmembers>
   </compounddef>

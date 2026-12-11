@@ -1,14 +1,15 @@
 <?xml version='1.0' encoding='UTF-8' standalone='no'?>
-<doxygen xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="compound.xsd" version="1.8.17">
+<doxygen xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="compound.xsd" version="1.9.8" xml:lang="en-US">
   <compounddef id="structfc_1_1from__static__variant" kind="struct" language="C++" prot="public">
     <compoundname>fc::from_static_variant</compoundname>
     <includes refid="static__variant_8hpp" local="no">static_variant.hpp</includes>
-      <sectiondef kind="public-type">
+    <sectiondef kind="public-type">
       <memberdef kind="typedef" id="structfc_1_1from__static__variant_1a08770618b1964ef79c910c2313ed446b" prot="public" static="no">
         <type>void</type>
         <definition>typedef void fc::from_static_variant::result_type</definition>
         <argsstring></argsstring>
         <name>result_type</name>
+        <qualifiedname>fc::from_static_variant::result_type</qualifiedname>
         <briefdescription>
         </briefdescription>
         <detaileddescription>
@@ -17,13 +18,14 @@
         </inbodydescription>
         <location file="libraries/fc/include/fc/static_variant.hpp" line="347" column="20" bodyfile="libraries/fc/include/fc/static_variant.hpp" bodystart="347" bodyend="-1"/>
       </memberdef>
-      </sectiondef>
-      <sectiondef kind="public-attrib">
+    </sectiondef>
+    <sectiondef kind="public-attrib">
       <memberdef kind="variable" id="structfc_1_1from__static__variant_1a34dd5e7c8d969e29d1d1992ec1293230" prot="public" static="no" mutable="no">
         <type><ref refid="classfc_1_1variant" kindref="compound">variant</ref> &amp;</type>
         <definition>variant&amp; fc::from_static_variant::var</definition>
         <argsstring></argsstring>
         <name>var</name>
+        <qualifiedname>fc::from_static_variant::var</qualifiedname>
         <briefdescription>
         </briefdescription>
         <detaileddescription>
@@ -37,6 +39,7 @@
         <definition>const uint32_t fc::from_static_variant::_max_depth</definition>
         <argsstring></argsstring>
         <name>_max_depth</name>
+        <qualifiedname>fc::from_static_variant::_max_depth</qualifiedname>
         <briefdescription>
         </briefdescription>
         <detaileddescription>
@@ -45,13 +48,14 @@
         </inbodydescription>
         <location file="libraries/fc/include/fc/static_variant.hpp" line="344" column="22" bodyfile="libraries/fc/include/fc/static_variant.hpp" bodystart="344" bodyend="-1"/>
       </memberdef>
-      </sectiondef>
-      <sectiondef kind="public-func">
+    </sectiondef>
+    <sectiondef kind="public-func">
       <memberdef kind="function" id="structfc_1_1from__static__variant_1a9cc9fb19ac186eca65e9cbd26476ae4a" prot="public" static="no" const="no" explicit="no" inline="yes" virt="non-virtual">
         <type></type>
         <definition>fc::from_static_variant::from_static_variant</definition>
         <argsstring>(variant &amp;dv, uint32_t max_depth)</argsstring>
         <name>from_static_variant</name>
+        <qualifiedname>fc::from_static_variant::from_static_variant</qualifiedname>
         <param>
           <type><ref refid="classfc_1_1variant" kindref="compound">variant</ref> &amp;</type>
           <declname>dv</declname>
@@ -78,6 +82,7 @@
         <definition>void fc::from_static_variant::operator()</definition>
         <argsstring>(const T &amp;v) const</argsstring>
         <name>operator()</name>
+        <qualifiedname>fc::from_static_variant::operator()</qualifiedname>
         <param>
           <type>const T &amp;</type>
           <declname>v</declname>
@@ -90,7 +95,7 @@
         </inbodydescription>
         <location file="libraries/fc/include/fc/static_variant.hpp" line="348" column="23" bodyfile="libraries/fc/include/fc/static_variant.hpp" bodystart="348" bodyend="351"/>
       </memberdef>
-      </sectiondef>
+    </sectiondef>
     <briefdescription>
     </briefdescription>
     <detaileddescription>
@@ -108,7 +113,7 @@
         <link refid="classfc_1_1variant"/>
       </node>
     </collaborationgraph>
-    <location file="libraries/fc/include/fc/static_variant.hpp" line="342" column="1" bodyfile="libraries/fc/include/fc/static_variant.hpp" bodystart="341" bodyend="352"/>
+    <location file="libraries/fc/include/fc/static_variant.hpp" line="341" column="4" bodyfile="libraries/fc/include/fc/static_variant.hpp" bodystart="342" bodyend="352"/>
     <listofallmembers>
       <member refid="structfc_1_1from__static__variant_1a71035e1f94386969b971c464a60e279c" prot="public" virt="non-virtual"><scope>fc::from_static_variant</scope><name>_max_depth</name></member>
       <member refid="structfc_1_1from__static__variant_1a9cc9fb19ac186eca65e9cbd26476ae4a" prot="public" virt="non-virtual"><scope>fc::from_static_variant</scope><name>from_static_variant</name></member>

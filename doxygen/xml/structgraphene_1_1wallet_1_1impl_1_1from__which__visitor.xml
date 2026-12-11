@@ -1,5 +1,5 @@
 <?xml version='1.0' encoding='UTF-8' standalone='no'?>
-<doxygen xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="compound.xsd" version="1.8.17">
+<doxygen xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="compound.xsd" version="1.9.8" xml:lang="en-US">
   <compounddef id="structgraphene_1_1wallet_1_1impl_1_1from__which__visitor" kind="struct" language="C++" prot="public">
     <compoundname>graphene::wallet::impl::from_which_visitor</compoundname>
     <includes refid="reflect__util_8hpp" local="no">reflect_util.hpp</includes>
@@ -8,12 +8,13 @@
         <type>typename StaticVariant</type>
       </param>
     </templateparamlist>
-      <sectiondef kind="public-type">
+    <sectiondef kind="public-type">
       <memberdef kind="typedef" id="structgraphene_1_1wallet_1_1impl_1_1from__which__visitor_1aa9e97f8952e599ddc3386d2932994f23" prot="public" static="no">
         <type>StaticVariant</type>
         <definition>typedef StaticVariant graphene::wallet::impl::from_which_visitor&lt; StaticVariant &gt;::result_type</definition>
         <argsstring></argsstring>
         <name>result_type</name>
+        <qualifiedname>graphene::wallet::impl::from_which_visitor::result_type</qualifiedname>
         <briefdescription>
         </briefdescription>
         <detaileddescription>
@@ -22,13 +23,14 @@
         </inbodydescription>
         <location file="libraries/wallet/include/graphene/wallet/reflect_util.hpp" line="75" column="26" bodyfile="libraries/wallet/include/graphene/wallet/reflect_util.hpp" bodystart="75" bodyend="-1"/>
       </memberdef>
-      </sectiondef>
-      <sectiondef kind="public-attrib">
+    </sectiondef>
+    <sectiondef kind="public-attrib">
       <memberdef kind="variable" id="structgraphene_1_1wallet_1_1impl_1_1from__which__visitor_1ae854cb4a331be97c950012e982841bf2" prot="public" static="no" mutable="no">
         <type>const <ref refid="classfc_1_1variant" kindref="compound">variant</ref> &amp;</type>
         <definition>const variant&amp; graphene::wallet::impl::from_which_visitor&lt; StaticVariant &gt;::v</definition>
         <argsstring></argsstring>
         <name>v</name>
+        <qualifiedname>graphene::wallet::impl::from_which_visitor::v</qualifiedname>
         <briefdescription>
         </briefdescription>
         <detaileddescription>
@@ -42,6 +44,7 @@
         <definition>const uint32_t graphene::wallet::impl::from_which_visitor&lt; StaticVariant &gt;::_max_depth</definition>
         <argsstring></argsstring>
         <name>_max_depth</name>
+        <qualifiedname>graphene::wallet::impl::from_which_visitor::_max_depth</qualifiedname>
         <briefdescription>
         </briefdescription>
         <detaileddescription>
@@ -50,8 +53,8 @@
         </inbodydescription>
         <location file="libraries/wallet/include/graphene/wallet/reflect_util.hpp" line="86" column="19" bodyfile="libraries/wallet/include/graphene/wallet/reflect_util.hpp" bodystart="86" bodyend="-1"/>
       </memberdef>
-      </sectiondef>
-      <sectiondef kind="public-func">
+    </sectiondef>
+    <sectiondef kind="public-func">
       <memberdef kind="function" id="structgraphene_1_1wallet_1_1impl_1_1from__which__visitor_1aca4809ecb40146a57b2e3f26ac4991b4" prot="public" static="no" const="no" explicit="no" inline="yes" virt="non-virtual">
         <templateparamlist>
           <param>
@@ -62,6 +65,7 @@
         <definition>result_type graphene::wallet::impl::from_which_visitor&lt; StaticVariant &gt;::operator()</definition>
         <argsstring>(const Member &amp;dummy)</argsstring>
         <name>operator()</name>
+        <qualifiedname>graphene::wallet::impl::from_which_visitor::operator()</qualifiedname>
         <param>
           <type>const Member &amp;</type>
           <declname>dummy</declname>
@@ -79,6 +83,7 @@
         <definition>graphene::wallet::impl::from_which_visitor&lt; StaticVariant &gt;::from_which_visitor</definition>
         <argsstring>(const variant &amp;_v, uint32_t max_depth)</argsstring>
         <name>from_which_visitor</name>
+        <qualifiedname>graphene::wallet::impl::from_which_visitor::from_which_visitor</qualifiedname>
         <param>
           <type>const <ref refid="classfc_1_1variant" kindref="compound">variant</ref> &amp;</type>
           <declname>_v</declname>
@@ -95,12 +100,16 @@
         </inbodydescription>
         <location file="libraries/wallet/include/graphene/wallet/reflect_util.hpp" line="88" column="4" bodyfile="libraries/wallet/include/graphene/wallet/reflect_util.hpp" bodystart="88" bodyend="88"/>
       </memberdef>
-      </sectiondef>
+    </sectiondef>
     <briefdescription>
     </briefdescription>
     <detaileddescription>
     </detaileddescription>
     <collaborationgraph>
+      <node id="2">
+        <label>fc::variant</label>
+        <link refid="classfc_1_1variant"/>
+      </node>
       <node id="1">
         <label>graphene::wallet::impl::from_which_visitor&lt; StaticVariant &gt;</label>
         <link refid="structgraphene_1_1wallet_1_1impl_1_1from__which__visitor"/>
@@ -108,12 +117,8 @@
           <edgelabel>v</edgelabel>
         </childnode>
       </node>
-      <node id="2">
-        <label>fc::variant</label>
-        <link refid="classfc_1_1variant"/>
-      </node>
     </collaborationgraph>
-    <location file="libraries/wallet/include/graphene/wallet/reflect_util.hpp" line="74" column="1" bodyfile="libraries/wallet/include/graphene/wallet/reflect_util.hpp" bodystart="73" bodyend="89"/>
+    <location file="libraries/wallet/include/graphene/wallet/reflect_util.hpp" line="73" column="1" bodyfile="libraries/wallet/include/graphene/wallet/reflect_util.hpp" bodystart="74" bodyend="89"/>
     <listofallmembers>
       <member refid="structgraphene_1_1wallet_1_1impl_1_1from__which__visitor_1a4812c4e0fe8bec37fefca0e68d5f1490" prot="public" virt="non-virtual"><scope>graphene::wallet::impl::from_which_visitor</scope><name>_max_depth</name></member>
       <member refid="structgraphene_1_1wallet_1_1impl_1_1from__which__visitor_1a243ec4648a7c80a92796a98a138831db" prot="public" virt="non-virtual"><scope>graphene::wallet::impl::from_which_visitor</scope><name>from_which_visitor</name></member>

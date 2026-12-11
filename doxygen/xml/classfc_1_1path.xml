@@ -1,14 +1,15 @@
 <?xml version='1.0' encoding='UTF-8' standalone='no'?>
-<doxygen xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="compound.xsd" version="1.8.17">
+<doxygen xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="compound.xsd" version="1.9.8" xml:lang="en-US">
   <compounddef id="classfc_1_1path" kind="class" language="C++" prot="public">
     <compoundname>fc::path</compoundname>
     <includes refid="filesystem_8hpp" local="no">filesystem.hpp</includes>
-      <sectiondef kind="public-static-attrib">
+    <sectiondef kind="public-static-attrib">
       <memberdef kind="variable" id="classfc_1_1path_1a613fc8b20159868e1aa62670d81a0aad" prot="public" static="yes" mutable="no">
         <type>char</type>
         <definition>char fc::path::separator_char</definition>
         <argsstring></argsstring>
         <name>separator_char</name>
+        <qualifiedname>fc::path::separator_char</qualifiedname>
         <initializer>= static_cast&lt;char&gt;(boost::filesystem::path(&quot;/&quot;).make_preferred().native()[0])</initializer>
         <briefdescription>
         </briefdescription>
@@ -18,13 +19,14 @@
         </inbodydescription>
         <location file="libraries/fc/include/fc/filesystem.hpp" line="84" column="22" bodyfile="libraries/fc/include/fc/filesystem.hpp" bodystart="84" bodyend="-1"/>
       </memberdef>
-      </sectiondef>
-      <sectiondef kind="private-attrib">
+    </sectiondef>
+    <sectiondef kind="private-attrib">
       <memberdef kind="variable" id="classfc_1_1path_1ab5d00eb8d3feae8609cf71dc56432792" prot="private" static="no" mutable="no">
         <type><ref refid="classfc_1_1fwd" kindref="compound">fwd</ref>&lt; boost::filesystem::path, 32 &gt;</type>
         <definition>fwd&lt;boost::filesystem::path,32&gt; fc::path::_p</definition>
         <argsstring></argsstring>
         <name>_p</name>
+        <qualifiedname>fc::path::_p</qualifiedname>
         <briefdescription>
         </briefdescription>
         <detaileddescription>
@@ -33,13 +35,14 @@
         </inbodydescription>
         <location file="libraries/fc/include/fc/filesystem.hpp" line="90" column="11" bodyfile="libraries/fc/include/fc/filesystem.hpp" bodystart="90" bodyend="-1"/>
       </memberdef>
-      </sectiondef>
-      <sectiondef kind="public-func">
+    </sectiondef>
+    <sectiondef kind="public-func">
       <memberdef kind="function" id="classfc_1_1path_1a2eac01e2a01fae18aa931c4b9369db08" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
         <type></type>
         <definition>fc::path::path</definition>
         <argsstring>()</argsstring>
         <name>path</name>
+        <qualifiedname>fc::path::path</qualifiedname>
         <briefdescription>
         </briefdescription>
         <detaileddescription>
@@ -53,6 +56,7 @@
         <definition>fc::path::~path</definition>
         <argsstring>()</argsstring>
         <name>~path</name>
+        <qualifiedname>fc::path::~path</qualifiedname>
         <briefdescription>
         </briefdescription>
         <detaileddescription>
@@ -66,6 +70,7 @@
         <definition>fc::path::path</definition>
         <argsstring>(const boost::filesystem::path &amp;)</argsstring>
         <name>path</name>
+        <qualifiedname>fc::path::path</qualifiedname>
         <param>
           <type>const boost::filesystem::path &amp;</type>
           <defname>p</defname>
@@ -83,6 +88,7 @@
         <definition>fc::path::path</definition>
         <argsstring>(const std::string &amp;p)</argsstring>
         <name>path</name>
+        <qualifiedname>fc::path::path</qualifiedname>
         <param>
           <type>const std::string &amp;</type>
           <declname>p</declname>
@@ -100,6 +106,7 @@
         <definition>fc::path::path</definition>
         <argsstring>(const std::wstring &amp;p)</argsstring>
         <name>path</name>
+        <qualifiedname>fc::path::path</qualifiedname>
         <param>
           <type>const std::wstring &amp;</type>
           <declname>p</declname>
@@ -118,6 +125,7 @@
         <definition>fc::path::path</definition>
         <argsstring>(const char *)</argsstring>
         <name>path</name>
+        <qualifiedname>fc::path::path</qualifiedname>
         <param>
           <type>const char *</type>
           <defname>p</defname>
@@ -135,6 +143,7 @@
         <definition>fc::path::path</definition>
         <argsstring>(const path &amp;p)</argsstring>
         <name>path</name>
+        <qualifiedname>fc::path::path</qualifiedname>
         <param>
           <type>const <ref refid="classfc_1_1path" kindref="compound">path</ref> &amp;</type>
           <declname>p</declname>
@@ -152,6 +161,7 @@
         <definition>fc::path::path</definition>
         <argsstring>(path &amp;&amp;p)</argsstring>
         <name>path</name>
+        <qualifiedname>fc::path::path</qualifiedname>
         <param>
           <type><ref refid="classfc_1_1path" kindref="compound">path</ref> &amp;&amp;</type>
           <declname>p</declname>
@@ -169,6 +179,7 @@
         <definition>path &amp; fc::path::operator=</definition>
         <argsstring>(const path &amp;)</argsstring>
         <name>operator=</name>
+        <qualifiedname>fc::path::operator=</qualifiedname>
         <param>
           <type>const <ref refid="classfc_1_1path" kindref="compound">path</ref> &amp;</type>
           <defname>p</defname>
@@ -186,6 +197,7 @@
         <definition>path &amp; fc::path::operator=</definition>
         <argsstring>(path &amp;&amp;)</argsstring>
         <name>operator=</name>
+        <qualifiedname>fc::path::operator=</qualifiedname>
         <param>
           <type><ref refid="classfc_1_1path" kindref="compound">path</ref> &amp;&amp;</type>
           <defname>p</defname>
@@ -203,6 +215,7 @@
         <definition>path &amp; fc::path::operator/=</definition>
         <argsstring>(const fc::path &amp;)</argsstring>
         <name>operator/=</name>
+        <qualifiedname>fc::path::operator/=</qualifiedname>
         <param>
           <type>const <ref refid="classfc_1_1path" kindref="compound">fc::path</ref> &amp;</type>
           <defname>p</defname>
@@ -220,6 +233,7 @@
         <definition>void fc::path::replace_extension</definition>
         <argsstring>(const fc::path &amp;e)</argsstring>
         <name>replace_extension</name>
+        <qualifiedname>fc::path::replace_extension</qualifiedname>
         <param>
           <type>const <ref refid="classfc_1_1path" kindref="compound">fc::path</ref> &amp;</type>
           <declname>e</declname>
@@ -237,6 +251,7 @@
         <definition>fc::path fc::path::stem</definition>
         <argsstring>() const</argsstring>
         <name>stem</name>
+        <qualifiedname>fc::path::stem</qualifiedname>
         <briefdescription>
         </briefdescription>
         <detaileddescription>
@@ -250,6 +265,7 @@
         <definition>fc::path fc::path::extension</definition>
         <argsstring>() const</argsstring>
         <name>extension</name>
+        <qualifiedname>fc::path::extension</qualifiedname>
         <briefdescription>
         </briefdescription>
         <detaileddescription>
@@ -263,6 +279,7 @@
         <definition>fc::path fc::path::filename</definition>
         <argsstring>() const</argsstring>
         <name>filename</name>
+        <qualifiedname>fc::path::filename</qualifiedname>
         <briefdescription>
         </briefdescription>
         <detaileddescription>
@@ -276,6 +293,7 @@
         <definition>fc::path fc::path::parent_path</definition>
         <argsstring>() const</argsstring>
         <name>parent_path</name>
+        <qualifiedname>fc::path::parent_path</qualifiedname>
         <briefdescription>
         </briefdescription>
         <detaileddescription>
@@ -289,6 +307,7 @@
         <definition>std::string fc::path::string</definition>
         <argsstring>() const</argsstring>
         <name>string</name>
+        <qualifiedname>fc::path::string</qualifiedname>
         <briefdescription>
         </briefdescription>
         <detaileddescription>
@@ -302,6 +321,7 @@
         <definition>std::string fc::path::generic_string</definition>
         <argsstring>() const</argsstring>
         <name>generic_string</name>
+        <qualifiedname>fc::path::generic_string</qualifiedname>
         <briefdescription>
         </briefdescription>
         <detaileddescription>
@@ -315,6 +335,7 @@
         <definition>std::string fc::path::preferred_string</definition>
         <argsstring>() const</argsstring>
         <name>preferred_string</name>
+        <qualifiedname>fc::path::preferred_string</qualifiedname>
         <briefdescription>
         </briefdescription>
         <detaileddescription>
@@ -329,6 +350,7 @@
         <definition>std::wstring fc::path::wstring</definition>
         <argsstring>() const</argsstring>
         <name>wstring</name>
+        <qualifiedname>fc::path::wstring</qualifiedname>
         <briefdescription>
         </briefdescription>
         <detaileddescription>
@@ -342,6 +364,7 @@
         <definition>std::wstring fc::path::generic_wstring</definition>
         <argsstring>() const</argsstring>
         <name>generic_wstring</name>
+        <qualifiedname>fc::path::generic_wstring</qualifiedname>
         <briefdescription>
         </briefdescription>
         <detaileddescription>
@@ -355,6 +378,7 @@
         <definition>std::wstring fc::path::preferred_wstring</definition>
         <argsstring>() const</argsstring>
         <name>preferred_wstring</name>
+        <qualifiedname>fc::path::preferred_wstring</qualifiedname>
         <briefdescription>
         </briefdescription>
         <detaileddescription>
@@ -368,6 +392,7 @@
         <definition>std::string fc::path::to_native_ansi_path</definition>
         <argsstring>() const</argsstring>
         <name>to_native_ansi_path</name>
+        <qualifiedname>fc::path::to_native_ansi_path</qualifiedname>
         <briefdescription>
         </briefdescription>
         <detaileddescription>
@@ -382,6 +407,7 @@
         <definition>std::string fc::path::windows_string</definition>
         <argsstring>() const</argsstring>
         <name>windows_string</name>
+        <qualifiedname>fc::path::windows_string</qualifiedname>
         <briefdescription>
 <para>replaces &apos;/&apos; with &apos;\&apos; in the result of <ref refid="classfc_1_1path_1adb64b74a55a575d51120d9ca4c2b3461" kindref="member">generic_string()</ref> </para>
         </briefdescription>
@@ -400,6 +426,7 @@
         <definition>bool fc::path::is_relative</definition>
         <argsstring>() const</argsstring>
         <name>is_relative</name>
+        <qualifiedname>fc::path::is_relative</qualifiedname>
         <briefdescription>
         </briefdescription>
         <detaileddescription>
@@ -413,6 +440,7 @@
         <definition>bool fc::path::is_absolute</definition>
         <argsstring>() const</argsstring>
         <name>is_absolute</name>
+        <qualifiedname>fc::path::is_absolute</qualifiedname>
         <briefdescription>
         </briefdescription>
         <detaileddescription>
@@ -421,13 +449,14 @@
         </inbodydescription>
         <location file="libraries/fc/include/fc/filesystem.hpp" line="82" column="18" bodyfile="libraries/fc/src/filesystem.cpp" bodystart="167" bodyend="167"/>
       </memberdef>
-      </sectiondef>
-      <sectiondef kind="friend">
+    </sectiondef>
+    <sectiondef kind="friend">
       <memberdef kind="friend" id="classfc_1_1path_1af45dc6cd4ecfc8ca7d0d76fa394e7c3d" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
-        <type>friend <ref refid="classfc_1_1path" kindref="compound">path</ref></type>
+        <type><ref refid="classfc_1_1path" kindref="compound">path</ref></type>
         <definition>path operator/</definition>
         <argsstring>(const fc::path &amp;p, const fc::path &amp;)</argsstring>
         <name>operator/</name>
+        <qualifiedname>fc::path::operator/</qualifiedname>
         <param>
           <type>const <ref refid="classfc_1_1path" kindref="compound">fc::path</ref> &amp;</type>
           <declname>p</declname>
@@ -445,10 +474,11 @@
         <location file="libraries/fc/include/fc/filesystem.hpp" line="43" column="19" bodyfile="libraries/fc/src/filesystem.cpp" bodystart="83" bodyend="87"/>
       </memberdef>
       <memberdef kind="friend" id="classfc_1_1path_1afd02e7ea89cb6a2b81d8bc4369e9636b" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
-        <type>friend bool</type>
+        <type>bool</type>
         <definition>bool operator==</definition>
         <argsstring>(const fc::path &amp;p, const fc::path &amp;)</argsstring>
         <name>operator==</name>
+        <qualifiedname>fc::path::operator==</qualifiedname>
         <param>
           <type>const <ref refid="classfc_1_1path" kindref="compound">fc::path</ref> &amp;</type>
           <declname>p</declname>
@@ -466,10 +496,11 @@
         <location file="libraries/fc/include/fc/filesystem.hpp" line="44" column="19" bodyfile="libraries/fc/src/filesystem.cpp" bodystart="76" bodyend="76"/>
       </memberdef>
       <memberdef kind="friend" id="classfc_1_1path_1a8f32b11a97d3c20600c24dc2d0f31643" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
-        <type>friend bool</type>
+        <type>bool</type>
         <definition>bool operator!=</definition>
         <argsstring>(const fc::path &amp;p, const fc::path &amp;)</argsstring>
         <name>operator!=</name>
+        <qualifiedname>fc::path::operator!=</qualifiedname>
         <param>
           <type>const <ref refid="classfc_1_1path" kindref="compound">fc::path</ref> &amp;</type>
           <declname>p</declname>
@@ -487,10 +518,11 @@
         <location file="libraries/fc/include/fc/filesystem.hpp" line="45" column="19" bodyfile="libraries/fc/src/filesystem.cpp" bodystart="77" bodyend="77"/>
       </memberdef>
       <memberdef kind="friend" id="classfc_1_1path_1ad90b5a13641f4566ff587ee41dc964a8" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
-        <type>friend bool</type>
+        <type>bool</type>
         <definition>bool operator&lt;</definition>
         <argsstring>(const fc::path &amp;p, const fc::path &amp;)</argsstring>
         <name>operator&lt;</name>
+        <qualifiedname>fc::path::operator&lt;</qualifiedname>
         <param>
           <type>const <ref refid="classfc_1_1path" kindref="compound">fc::path</ref> &amp;</type>
           <declname>p</declname>
@@ -507,7 +539,7 @@
         </inbodydescription>
         <location file="libraries/fc/include/fc/filesystem.hpp" line="46" column="14" bodyfile="libraries/fc/src/filesystem.cpp" bodystart="75" bodyend="75"/>
       </memberdef>
-      </sectiondef>
+    </sectiondef>
     <briefdescription>
 <para>wraps boost::filesystem::path to provide platform independent path manipulation. </para>
     </briefdescription>
@@ -517,7 +549,7 @@
 </simplesect>
 </para>
     </detaileddescription>
-    <location file="libraries/fc/include/fc/filesystem.hpp" line="28" column="13" bodyfile="libraries/fc/include/fc/filesystem.hpp" bodystart="28" bodyend="92"/>
+    <location file="libraries/fc/include/fc/filesystem.hpp" line="28" column="3" bodyfile="libraries/fc/include/fc/filesystem.hpp" bodystart="28" bodyend="92"/>
     <listofallmembers>
       <member refid="classfc_1_1path_1ab5d00eb8d3feae8609cf71dc56432792" prot="private" virt="non-virtual"><scope>fc::path</scope><name>_p</name></member>
       <member refid="classfc_1_1path_1ab0d2cca0994e599a7d65a89c5c8f9e54" prot="public" virt="non-virtual"><scope>fc::path</scope><name>extension</name></member>

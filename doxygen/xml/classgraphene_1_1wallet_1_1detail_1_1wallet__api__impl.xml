@@ -1,16 +1,17 @@
 <?xml version='1.0' encoding='UTF-8' standalone='no'?>
-<doxygen xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="compound.xsd" version="1.8.17">
+<doxygen xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="compound.xsd" version="1.9.8" xml:lang="en-US">
   <compounddef id="classgraphene_1_1wallet_1_1detail_1_1wallet__api__impl" kind="class" language="C++" prot="public">
     <compoundname>graphene::wallet::detail::wallet_api_impl</compoundname>
     <includes refid="wallet__api__impl_8hpp" local="no">wallet_api_impl.hpp</includes>
     <innerclass refid="structgraphene_1_1wallet_1_1detail_1_1wallet__api__impl_1_1recently__generated__transaction__record" prot="private">graphene::wallet::detail::wallet_api_impl::recently_generated_transaction_record</innerclass>
     <innerclass refid="structgraphene_1_1wallet_1_1detail_1_1wallet__api__impl_1_1timestamp__index" prot="private">graphene::wallet::detail::wallet_api_impl::timestamp_index</innerclass>
-      <sectiondef kind="private-type">
+    <sectiondef kind="private-type">
       <memberdef kind="typedef" id="classgraphene_1_1wallet_1_1detail_1_1wallet__api__impl_1a299eb65d90e1cb542225e9d9eb166605" prot="private" static="no">
         <type>boost::multi_index_container&lt; recently_generated_transaction_record, boost::multi_index::indexed_by&lt; boost::multi_index::hashed_unique&lt; boost::multi_index::member&lt; recently_generated_transaction_record, <ref refid="namespacegraphene_1_1protocol_1a040f9f71bff896e89dc9ee3ff92bb076" kindref="member">graphene::chain::transaction_id_type</ref>, &amp;recently_generated_transaction_record::transaction_id &gt;, std::hash&lt; <ref refid="namespacegraphene_1_1protocol_1a040f9f71bff896e89dc9ee3ff92bb076" kindref="member">graphene::chain::transaction_id_type</ref> &gt; &gt;, boost::multi_index::ordered_non_unique&lt; boost::multi_index::tag&lt; timestamp_index &gt;, boost::multi_index::member&lt; recently_generated_transaction_record, <ref refid="classfc_1_1time__point__sec" kindref="compound">fc::time_point_sec</ref>, &amp;recently_generated_transaction_record::generation_time &gt; &gt; &gt; &gt;</type>
         <definition>typedef boost::multi_index_container&lt; recently_generated_transaction_record, boost::multi_index::indexed_by&lt; boost::multi_index::hashed_unique&lt; boost::multi_index::member&lt; recently_generated_transaction_record, graphene::chain::transaction_id_type, &amp;recently_generated_transaction_record::transaction_id &gt;, std::hash&lt;graphene::chain::transaction_id_type&gt; &gt;, boost::multi_index::ordered_non_unique&lt; boost::multi_index::tag&lt;timestamp_index&gt;, boost::multi_index::member&lt; recently_generated_transaction_record, fc::time_point_sec, &amp;recently_generated_transaction_record::generation_time &gt; &gt; &gt; &gt; graphene::wallet::detail::wallet_api_impl::recently_generated_transaction_set_type</definition>
         <argsstring></argsstring>
         <name>recently_generated_transaction_set_type</name>
+        <qualifiedname>graphene::wallet::detail::wallet_api_impl::recently_generated_transaction_set_type</qualifiedname>
         <briefdescription>
         </briefdescription>
         <detaileddescription>
@@ -19,13 +20,14 @@
         </inbodydescription>
         <location file="libraries/wallet/wallet_api_impl.hpp" line="483" column="2" bodyfile="libraries/wallet/wallet_api_impl.hpp" bodystart="483" bodyend="-1"/>
       </memberdef>
-      </sectiondef>
-      <sectiondef kind="public-attrib">
+    </sectiondef>
+    <sectiondef kind="public-attrib">
       <memberdef kind="variable" id="classgraphene_1_1wallet_1_1detail_1_1wallet__api__impl_1a832e03516d209b51d7fc53295235f88b" prot="public" static="no" mutable="no">
         <type><ref refid="classgraphene_1_1wallet_1_1api__documentation" kindref="compound">api_documentation</ref></type>
         <definition>api_documentation graphene::wallet::detail::wallet_api_impl::method_documentation</definition>
         <argsstring></argsstring>
         <name>method_documentation</name>
+        <qualifiedname>graphene::wallet::detail::wallet_api_impl::method_documentation</qualifiedname>
         <briefdescription>
         </briefdescription>
         <detaileddescription>
@@ -39,6 +41,7 @@
         <definition>wallet_api&amp; graphene::wallet::detail::wallet_api_impl::self</definition>
         <argsstring></argsstring>
         <name>self</name>
+        <qualifiedname>graphene::wallet::detail::wallet_api_impl::self</qualifiedname>
         <briefdescription>
         </briefdescription>
         <detaileddescription>
@@ -52,6 +55,7 @@
         <definition>string graphene::wallet::detail::wallet_api_impl::_wallet_filename</definition>
         <argsstring></argsstring>
         <name>_wallet_filename</name>
+        <qualifiedname>graphene::wallet::detail::wallet_api_impl::_wallet_filename</qualifiedname>
         <briefdescription>
         </briefdescription>
         <detaileddescription>
@@ -65,6 +69,7 @@
         <definition>wallet_data graphene::wallet::detail::wallet_api_impl::_wallet</definition>
         <argsstring></argsstring>
         <name>_wallet</name>
+        <qualifiedname>graphene::wallet::detail::wallet_api_impl::_wallet</qualifiedname>
         <briefdescription>
         </briefdescription>
         <detaileddescription>
@@ -78,6 +83,7 @@
         <definition>map&lt;public_key_type,string&gt; graphene::wallet::detail::wallet_api_impl::_keys</definition>
         <argsstring></argsstring>
         <name>_keys</name>
+        <qualifiedname>graphene::wallet::detail::wallet_api_impl::_keys</qualifiedname>
         <briefdescription>
         </briefdescription>
         <detaileddescription>
@@ -91,6 +97,7 @@
         <definition>fc::sha512 graphene::wallet::detail::wallet_api_impl::_checksum</definition>
         <argsstring></argsstring>
         <name>_checksum</name>
+        <qualifiedname>graphene::wallet::detail::wallet_api_impl::_checksum</qualifiedname>
         <briefdescription>
         </briefdescription>
         <detaileddescription>
@@ -104,6 +111,7 @@
         <definition>chain_id_type graphene::wallet::detail::wallet_api_impl::_chain_id</definition>
         <argsstring></argsstring>
         <name>_chain_id</name>
+        <qualifiedname>graphene::wallet::detail::wallet_api_impl::_chain_id</qualifiedname>
         <briefdescription>
         </briefdescription>
         <detaileddescription>
@@ -117,6 +125,7 @@
         <definition>fc::api&lt;login_api&gt; graphene::wallet::detail::wallet_api_impl::_remote_api</definition>
         <argsstring></argsstring>
         <name>_remote_api</name>
+        <qualifiedname>graphene::wallet::detail::wallet_api_impl::_remote_api</qualifiedname>
         <briefdescription>
         </briefdescription>
         <detaileddescription>
@@ -130,6 +139,7 @@
         <definition>fc::api&lt;database_api&gt; graphene::wallet::detail::wallet_api_impl::_remote_db</definition>
         <argsstring></argsstring>
         <name>_remote_db</name>
+        <qualifiedname>graphene::wallet::detail::wallet_api_impl::_remote_db</qualifiedname>
         <briefdescription>
         </briefdescription>
         <detaileddescription>
@@ -143,6 +153,7 @@
         <definition>fc::api&lt;network_broadcast_api&gt; graphene::wallet::detail::wallet_api_impl::_remote_net_broadcast</definition>
         <argsstring></argsstring>
         <name>_remote_net_broadcast</name>
+        <qualifiedname>graphene::wallet::detail::wallet_api_impl::_remote_net_broadcast</qualifiedname>
         <briefdescription>
         </briefdescription>
         <detaileddescription>
@@ -156,6 +167,7 @@
         <definition>fc::api&lt;history_api&gt; graphene::wallet::detail::wallet_api_impl::_remote_hist</definition>
         <argsstring></argsstring>
         <name>_remote_hist</name>
+        <qualifiedname>graphene::wallet::detail::wallet_api_impl::_remote_hist</qualifiedname>
         <briefdescription>
         </briefdescription>
         <detaileddescription>
@@ -169,6 +181,7 @@
         <definition>fc::api&lt;custom_operations_api&gt; graphene::wallet::detail::wallet_api_impl::_custom_operations</definition>
         <argsstring></argsstring>
         <name>_custom_operations</name>
+        <qualifiedname>graphene::wallet::detail::wallet_api_impl::_custom_operations</qualifiedname>
         <briefdescription>
         </briefdescription>
         <detaileddescription>
@@ -178,10 +191,11 @@
         <location file="libraries/wallet/wallet_api_impl.hpp" line="417" column="15" bodyfile="libraries/wallet/wallet_api_impl.hpp" bodystart="417" bodyend="-1"/>
       </memberdef>
       <memberdef kind="variable" id="classgraphene_1_1wallet_1_1detail_1_1wallet__api__impl_1abfa8b5314825c438b499f730033b7fc4" prot="public" static="no" mutable="no">
-        <type>optional&lt; <ref refid="classfc_1_1api" kindref="compound">fc::api</ref>&lt; <ref refid="classgraphene_1_1app_1_1network__node__api" kindref="compound">network_node_api</ref> &gt; &gt;</type>
+        <type><ref refid="classfc_1_1optional" kindref="compound">optional</ref>&lt; <ref refid="classfc_1_1api" kindref="compound">fc::api</ref>&lt; <ref refid="classgraphene_1_1app_1_1network__node__api" kindref="compound">network_node_api</ref> &gt; &gt;</type>
         <definition>optional&lt; fc::api&lt;network_node_api&gt; &gt; graphene::wallet::detail::wallet_api_impl::_remote_net_node</definition>
         <argsstring></argsstring>
         <name>_remote_net_node</name>
+        <qualifiedname>graphene::wallet::detail::wallet_api_impl::_remote_net_node</qualifiedname>
         <briefdescription>
         </briefdescription>
         <detaileddescription>
@@ -191,10 +205,11 @@
         <location file="libraries/wallet/wallet_api_impl.hpp" line="418" column="13" bodyfile="libraries/wallet/wallet_api_impl.hpp" bodystart="418" bodyend="-1"/>
       </memberdef>
       <memberdef kind="variable" id="classgraphene_1_1wallet_1_1detail_1_1wallet__api__impl_1a1de9eb4bc4efc580999ac41df0ff038f" prot="public" static="no" mutable="no">
-        <type>optional&lt; <ref refid="classfc_1_1api" kindref="compound">fc::api</ref>&lt; <ref refid="classgraphene_1_1debug__witness_1_1debug__api" kindref="compound">graphene::debug_witness::debug_api</ref> &gt; &gt;</type>
+        <type><ref refid="classfc_1_1optional" kindref="compound">optional</ref>&lt; <ref refid="classfc_1_1api" kindref="compound">fc::api</ref>&lt; <ref refid="classgraphene_1_1debug__witness_1_1debug__api" kindref="compound">graphene::debug_witness::debug_api</ref> &gt; &gt;</type>
         <definition>optional&lt; fc::api&lt;graphene::debug_witness::debug_api&gt; &gt; graphene::wallet::detail::wallet_api_impl::_remote_debug</definition>
         <argsstring></argsstring>
         <name>_remote_debug</name>
+        <qualifiedname>graphene::wallet::detail::wallet_api_impl::_remote_debug</qualifiedname>
         <briefdescription>
         </briefdescription>
         <detaileddescription>
@@ -208,6 +223,7 @@
         <definition>flat_map&lt;string, operation&gt; graphene::wallet::detail::wallet_api_impl::_prototype_ops</definition>
         <argsstring></argsstring>
         <name>_prototype_ops</name>
+        <qualifiedname>graphene::wallet::detail::wallet_api_impl::_prototype_ops</qualifiedname>
         <briefdescription>
         </briefdescription>
         <detaileddescription>
@@ -221,6 +237,7 @@
         <definition>static_variant_map graphene::wallet::detail::wallet_api_impl::_operation_which_map</definition>
         <argsstring></argsstring>
         <name>_operation_which_map</name>
+        <qualifiedname>graphene::wallet::detail::wallet_api_impl::_operation_which_map</qualifiedname>
         <initializer>= <ref refid="namespacegraphene_1_1wallet_1a94323616e1c511ee95bfc69f073b397d" kindref="member">create_static_variant_map</ref>&lt; <ref refid="group__operations_1gad4674c1a800a9c624a13e1243dcbe967" kindref="member">operation</ref> &gt;()</initializer>
         <briefdescription>
         </briefdescription>
@@ -230,13 +247,14 @@
         </inbodydescription>
         <location file="libraries/wallet/wallet_api_impl.hpp" line="423" column="23" bodyfile="libraries/wallet/wallet_api_impl.hpp" bodystart="423" bodyend="-1"/>
       </memberdef>
-      </sectiondef>
-      <sectiondef kind="private-attrib">
+    </sectiondef>
+    <sectiondef kind="private-attrib">
       <memberdef kind="variable" id="classgraphene_1_1wallet_1_1detail_1_1wallet__api__impl_1aa32b458c75542b144243b4e183c46616" prot="private" static="no" mutable="no">
         <type><ref refid="classfc_1_1mutex" kindref="compound">fc::mutex</ref></type>
         <definition>fc::mutex graphene::wallet::detail::wallet_api_impl::_resync_mutex</definition>
         <argsstring></argsstring>
         <name>_resync_mutex</name>
+        <qualifiedname>graphene::wallet::detail::wallet_api_impl::_resync_mutex</qualifiedname>
         <briefdescription>
         </briefdescription>
         <detaileddescription>
@@ -250,6 +268,7 @@
         <definition>map&lt;transaction_handle_type, signed_transaction&gt; graphene::wallet::detail::wallet_api_impl::_builder_transactions</definition>
         <argsstring></argsstring>
         <name>_builder_transactions</name>
+        <qualifiedname>graphene::wallet::detail::wallet_api_impl::_builder_transactions</qualifiedname>
         <briefdescription>
         </briefdescription>
         <detaileddescription>
@@ -263,6 +282,7 @@
         <definition>recently_generated_transaction_set_type graphene::wallet::detail::wallet_api_impl::_recently_generated_transactions</definition>
         <argsstring></argsstring>
         <name>_recently_generated_transactions</name>
+        <qualifiedname>graphene::wallet::detail::wallet_api_impl::_recently_generated_transactions</qualifiedname>
         <briefdescription>
         </briefdescription>
         <detaileddescription>
@@ -276,6 +296,7 @@
         <definition>const string graphene::wallet::detail::wallet_api_impl::_wallet_filename_extension</definition>
         <argsstring></argsstring>
         <name>_wallet_filename_extension</name>
+        <qualifiedname>graphene::wallet::detail::wallet_api_impl::_wallet_filename_extension</qualifiedname>
         <initializer>= &quot;.wallet&quot;</initializer>
         <briefdescription>
         </briefdescription>
@@ -285,13 +306,14 @@
         </inbodydescription>
         <location file="libraries/wallet/wallet_api_impl.hpp" line="489" column="17" bodyfile="libraries/wallet/wallet_api_impl.hpp" bodystart="489" bodyend="-1"/>
       </memberdef>
-      </sectiondef>
-      <sectiondef kind="public-func">
+    </sectiondef>
+    <sectiondef kind="public-func">
       <memberdef kind="function" id="classgraphene_1_1wallet_1_1detail_1_1wallet__api__impl_1aa265449207ba861fc203b6f2c8bc8969" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
         <type></type>
         <definition>graphene::wallet::detail::wallet_api_impl::wallet_api_impl</definition>
         <argsstring>(wallet_api &amp;s, const wallet_data &amp;initial_data, fc::api&lt; login_api &gt; rapi)</argsstring>
         <name>wallet_api_impl</name>
+        <qualifiedname>graphene::wallet::detail::wallet_api_impl::wallet_api_impl</qualifiedname>
         <param>
           <type><ref refid="classgraphene_1_1wallet_1_1wallet__api" kindref="compound">wallet_api</ref> &amp;</type>
           <declname>s</declname>
@@ -310,39 +332,42 @@
         </detaileddescription>
         <inbodydescription>
         </inbodydescription>
-        <location file="libraries/wallet/wallet_api_impl.hpp" line="100" column="4" bodyfile="libraries/wallet/wallet_api_impl.cpp" bodystart="59" bodyend="92"/>
+        <location file="libraries/wallet/wallet_api_impl.hpp" line="100" column="4" bodyfile="libraries/wallet/wallet_api_impl.cpp" bodystart="55" bodyend="88"/>
       </memberdef>
       <memberdef kind="function" id="classgraphene_1_1wallet_1_1detail_1_1wallet__api__impl_1adeb79195630522979c66101777ac4ed1" prot="public" static="no" const="no" explicit="no" inline="no" virt="virtual">
         <type></type>
         <definition>graphene::wallet::detail::wallet_api_impl::~wallet_api_impl</definition>
         <argsstring>()</argsstring>
         <name>~wallet_api_impl</name>
+        <qualifiedname>graphene::wallet::detail::wallet_api_impl::~wallet_api_impl</qualifiedname>
         <briefdescription>
         </briefdescription>
         <detaileddescription>
         </detaileddescription>
         <inbodydescription>
         </inbodydescription>
-        <location file="libraries/wallet/wallet_api_impl.hpp" line="102" column="12" bodyfile="libraries/wallet/wallet_api_impl.cpp" bodystart="94" bodyend="108"/>
+        <location file="libraries/wallet/wallet_api_impl.hpp" line="102" column="12" bodyfile="libraries/wallet/wallet_api_impl.cpp" bodystart="90" bodyend="104"/>
       </memberdef>
       <memberdef kind="function" id="classgraphene_1_1wallet_1_1detail_1_1wallet__api__impl_1a730cd01003bd09e6f4d6308b2528a813" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
         <type>void</type>
         <definition>void graphene::wallet::detail::wallet_api_impl::encrypt_keys</definition>
         <argsstring>()</argsstring>
         <name>encrypt_keys</name>
+        <qualifiedname>graphene::wallet::detail::wallet_api_impl::encrypt_keys</qualifiedname>
         <briefdescription>
         </briefdescription>
         <detaileddescription>
         </detaileddescription>
         <inbodydescription>
         </inbodydescription>
-        <location file="libraries/wallet/wallet_api_impl.hpp" line="108" column="9" bodyfile="libraries/wallet/wallet_sign.cpp" bodystart="125" bodyend="135"/>
+        <location file="libraries/wallet/wallet_api_impl.hpp" line="108" column="9" bodyfile="libraries/wallet/wallet_sign.cpp" bodystart="121" bodyend="131"/>
       </memberdef>
       <memberdef kind="function" id="classgraphene_1_1wallet_1_1detail_1_1wallet__api__impl_1a5393053e219946a56bf5e4b83f5c9d1d" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
         <type>void</type>
         <definition>void graphene::wallet::detail::wallet_api_impl::on_block_applied</definition>
         <argsstring>(const variant &amp;block_id)</argsstring>
         <name>on_block_applied</name>
+        <qualifiedname>graphene::wallet::detail::wallet_api_impl::on_block_applied</qualifiedname>
         <param>
           <type>const <ref refid="classfc_1_1variant" kindref="compound">variant</ref> &amp;</type>
           <declname>block_id</declname>
@@ -353,13 +378,14 @@
         </detaileddescription>
         <inbodydescription>
         </inbodydescription>
-        <location file="libraries/wallet/wallet_api_impl.hpp" line="113" column="9" bodyfile="libraries/wallet/wallet_api_impl.cpp" bodystart="192" bodyend="195"/>
+        <location file="libraries/wallet/wallet_api_impl.hpp" line="113" column="9" bodyfile="libraries/wallet/wallet_api_impl.cpp" bodystart="188" bodyend="191"/>
       </memberdef>
       <memberdef kind="function" id="classgraphene_1_1wallet_1_1detail_1_1wallet__api__impl_1ae0964b39f0b10a9a34408c1fd026fa09" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
         <type>bool</type>
         <definition>bool graphene::wallet::detail::wallet_api_impl::copy_wallet_file</definition>
         <argsstring>(string destination_filename)</argsstring>
         <name>copy_wallet_file</name>
+        <qualifiedname>graphene::wallet::detail::wallet_api_impl::copy_wallet_file</qualifiedname>
         <param>
           <type>string</type>
           <declname>destination_filename</declname>
@@ -381,31 +407,33 @@
         </detaileddescription>
         <inbodydescription>
         </inbodydescription>
-        <location file="libraries/wallet/wallet_api_impl.hpp" line="121" column="9" bodyfile="libraries/wallet/wallet_api_impl.cpp" bodystart="268" bodyend="299"/>
+        <location file="libraries/wallet/wallet_api_impl.hpp" line="121" column="9" bodyfile="libraries/wallet/wallet_api_impl.cpp" bodystart="264" bodyend="295"/>
       </memberdef>
       <memberdef kind="function" id="classgraphene_1_1wallet_1_1detail_1_1wallet__api__impl_1a230d0940176aac4069cb7db61a98ab28" prot="public" static="no" const="yes" explicit="no" inline="no" virt="non-virtual">
         <type>bool</type>
         <definition>bool graphene::wallet::detail::wallet_api_impl::is_locked</definition>
         <argsstring>() const</argsstring>
         <name>is_locked</name>
+        <qualifiedname>graphene::wallet::detail::wallet_api_impl::is_locked</qualifiedname>
         <briefdescription>
         </briefdescription>
         <detaileddescription>
         </detaileddescription>
         <inbodydescription>
         </inbodydescription>
-        <location file="libraries/wallet/wallet_api_impl.hpp" line="126" column="9" bodyfile="libraries/wallet/wallet_api_impl.cpp" bodystart="304" bodyend="307"/>
+        <location file="libraries/wallet/wallet_api_impl.hpp" line="126" column="9" bodyfile="libraries/wallet/wallet_api_impl.cpp" bodystart="300" bodyend="303"/>
       </memberdef>
-      <memberdef kind="function" id="classgraphene_1_1wallet_1_1detail_1_1wallet__api__impl_1ad0c7ab7181ad9298acfde2d94a189b51" prot="public" static="no" const="yes" explicit="no" inline="yes" virt="non-virtual">
+      <memberdef kind="function" id="classgraphene_1_1wallet_1_1detail_1_1wallet__api__impl_1adba887b3d249b19a20604fd90553be66" prot="public" static="no" const="yes" explicit="no" inline="yes" virt="non-virtual">
         <templateparamlist>
           <param>
             <type>typename ID</type>
           </param>
         </templateparamlist>
         <type><ref refid="namespacegraphene_1_1db_1abb11826d88001d85931beeca2eff73f9" kindref="member">graphene::db::object_downcast_t</ref>&lt; const ID &amp; &gt;</type>
-        <definition>graphene::db::object_downcast_t&lt;const ID&amp;&gt; graphene::wallet::detail::wallet_api_impl::get_object</definition>
+        <definition>graphene::db::object_downcast_t&lt; const ID &amp; &gt; graphene::wallet::detail::wallet_api_impl::get_object</definition>
         <argsstring>(const ID &amp;id) const</argsstring>
         <name>get_object</name>
+        <qualifiedname>graphene::wallet::detail::wallet_api_impl::get_object</qualifiedname>
         <param>
           <type>const ID &amp;</type>
           <declname>id</declname>
@@ -423,6 +451,7 @@
         <definition>void graphene::wallet::detail::wallet_api_impl::set_operation_fees</definition>
         <argsstring>(signed_transaction &amp;tx, const fee_schedule &amp;s) const</argsstring>
         <name>set_operation_fees</name>
+        <qualifiedname>graphene::wallet::detail::wallet_api_impl::set_operation_fees</qualifiedname>
         <param>
           <type><ref refid="classgraphene_1_1protocol_1_1signed__transaction" kindref="compound">signed_transaction</ref> &amp;</type>
           <declname>tx</declname>
@@ -437,78 +466,84 @@
         </detaileddescription>
         <inbodydescription>
         </inbodydescription>
-        <location file="libraries/wallet/wallet_api_impl.hpp" line="140" column="9" bodyfile="libraries/wallet/wallet_api_impl.cpp" bodystart="197" bodyend="201"/>
+        <location file="libraries/wallet/wallet_api_impl.hpp" line="140" column="9" bodyfile="libraries/wallet/wallet_api_impl.cpp" bodystart="193" bodyend="197"/>
       </memberdef>
       <memberdef kind="function" id="classgraphene_1_1wallet_1_1detail_1_1wallet__api__impl_1a69d6a15b58ea25e0bac5f7000081a0d1" prot="public" static="no" const="yes" explicit="no" inline="no" virt="non-virtual">
         <type><ref refid="classfc_1_1variant" kindref="compound">variant</ref></type>
         <definition>fc::variant graphene::wallet::detail::wallet_api_impl::info</definition>
         <argsstring>() const</argsstring>
         <name>info</name>
+        <qualifiedname>graphene::wallet::detail::wallet_api_impl::info</qualifiedname>
         <briefdescription>
         </briefdescription>
         <detaileddescription>
         </detaileddescription>
         <inbodydescription>
         </inbodydescription>
-        <location file="libraries/wallet/wallet_api_impl.hpp" line="145" column="12" bodyfile="libraries/wallet/wallet_api_impl.cpp" bodystart="110" bodyend="131"/>
+        <location file="libraries/wallet/wallet_api_impl.hpp" line="145" column="12" bodyfile="libraries/wallet/wallet_api_impl.cpp" bodystart="106" bodyend="127"/>
       </memberdef>
       <memberdef kind="function" id="classgraphene_1_1wallet_1_1detail_1_1wallet__api__impl_1ab311e00acb4e7f76bf40c76cf8b67acb" prot="public" static="no" const="yes" explicit="no" inline="no" virt="non-virtual">
         <type><ref refid="classfc_1_1variant__object" kindref="compound">variant_object</ref></type>
         <definition>fc::variant_object graphene::wallet::detail::wallet_api_impl::about</definition>
         <argsstring>() const</argsstring>
         <name>about</name>
+        <qualifiedname>graphene::wallet::detail::wallet_api_impl::about</qualifiedname>
         <briefdescription>
         </briefdescription>
         <detaileddescription>
         </detaileddescription>
         <inbodydescription>
         </inbodydescription>
-        <location file="libraries/wallet/wallet_api_impl.hpp" line="150" column="19" bodyfile="libraries/wallet/wallet_api_impl.cpp" bodystart="136" bodyend="170"/>
+        <location file="libraries/wallet/wallet_api_impl.hpp" line="150" column="19" bodyfile="libraries/wallet/wallet_api_impl.cpp" bodystart="132" bodyend="166"/>
       </memberdef>
       <memberdef kind="function" id="classgraphene_1_1wallet_1_1detail_1_1wallet__api__impl_1a1f212ebc4494b924766ee7c051e09190" prot="public" static="no" const="yes" explicit="no" inline="no" virt="non-virtual">
         <type><ref refid="classgraphene_1_1chain_1_1chain__property__object" kindref="compound">chain_property_object</ref></type>
         <definition>chain_property_object graphene::wallet::detail::wallet_api_impl::get_chain_properties</definition>
         <argsstring>() const</argsstring>
         <name>get_chain_properties</name>
+        <qualifiedname>graphene::wallet::detail::wallet_api_impl::get_chain_properties</qualifiedname>
         <briefdescription>
         </briefdescription>
         <detaileddescription>
         </detaileddescription>
         <inbodydescription>
         </inbodydescription>
-        <location file="libraries/wallet/wallet_api_impl.hpp" line="152" column="26" bodyfile="libraries/wallet/wallet_api_impl.cpp" bodystart="179" bodyend="182"/>
+        <location file="libraries/wallet/wallet_api_impl.hpp" line="152" column="26" bodyfile="libraries/wallet/wallet_api_impl.cpp" bodystart="175" bodyend="178"/>
       </memberdef>
       <memberdef kind="function" id="classgraphene_1_1wallet_1_1detail_1_1wallet__api__impl_1aba92882190358cfd4a7657ac3806a9da" prot="public" static="no" const="yes" explicit="no" inline="no" virt="non-virtual">
         <type><ref refid="classgraphene_1_1chain_1_1global__property__object" kindref="compound">global_property_object</ref></type>
         <definition>global_property_object graphene::wallet::detail::wallet_api_impl::get_global_properties</definition>
         <argsstring>() const</argsstring>
         <name>get_global_properties</name>
+        <qualifiedname>graphene::wallet::detail::wallet_api_impl::get_global_properties</qualifiedname>
         <briefdescription>
         </briefdescription>
         <detaileddescription>
         </detaileddescription>
         <inbodydescription>
         </inbodydescription>
-        <location file="libraries/wallet/wallet_api_impl.hpp" line="153" column="27" bodyfile="libraries/wallet/wallet_api_impl.cpp" bodystart="183" bodyend="186"/>
+        <location file="libraries/wallet/wallet_api_impl.hpp" line="153" column="27" bodyfile="libraries/wallet/wallet_api_impl.cpp" bodystart="179" bodyend="182"/>
       </memberdef>
       <memberdef kind="function" id="classgraphene_1_1wallet_1_1detail_1_1wallet__api__impl_1a14cf29413ee050b1b80641565dd7e9ac" prot="public" static="no" const="yes" explicit="no" inline="no" virt="non-virtual">
         <type><ref refid="classgraphene_1_1chain_1_1dynamic__global__property__object" kindref="compound">dynamic_global_property_object</ref></type>
         <definition>dynamic_global_property_object graphene::wallet::detail::wallet_api_impl::get_dynamic_global_properties</definition>
         <argsstring>() const</argsstring>
         <name>get_dynamic_global_properties</name>
+        <qualifiedname>graphene::wallet::detail::wallet_api_impl::get_dynamic_global_properties</qualifiedname>
         <briefdescription>
         </briefdescription>
         <detaileddescription>
         </detaileddescription>
         <inbodydescription>
         </inbodydescription>
-        <location file="libraries/wallet/wallet_api_impl.hpp" line="154" column="35" bodyfile="libraries/wallet/wallet_api_impl.cpp" bodystart="187" bodyend="190"/>
+        <location file="libraries/wallet/wallet_api_impl.hpp" line="154" column="35" bodyfile="libraries/wallet/wallet_api_impl.cpp" bodystart="183" bodyend="186"/>
       </memberdef>
       <memberdef kind="function" id="classgraphene_1_1wallet_1_1detail_1_1wallet__api__impl_1adbd558f9ed259c066bb6c17a21052e77" prot="public" static="no" const="yes" explicit="no" inline="no" virt="non-virtual">
         <type><ref refid="classgraphene_1_1chain_1_1account__object" kindref="compound">account_object</ref></type>
         <definition>account_object graphene::wallet::detail::wallet_api_impl::get_account</definition>
         <argsstring>(account_id_type id) const</argsstring>
         <name>get_account</name>
+        <qualifiedname>graphene::wallet::detail::wallet_api_impl::get_account</qualifiedname>
         <param>
           <type>account_id_type</type>
           <declname>id</declname>
@@ -519,13 +554,14 @@
         </detaileddescription>
         <inbodydescription>
         </inbodydescription>
-        <location file="libraries/wallet/wallet_api_impl.hpp" line="156" column="19" bodyfile="libraries/wallet/wallet_account.cpp" bodystart="193" bodyend="200"/>
+        <location file="libraries/wallet/wallet_api_impl.hpp" line="156" column="19" bodyfile="libraries/wallet/wallet_account.cpp" bodystart="190" bodyend="197"/>
       </memberdef>
       <memberdef kind="function" id="classgraphene_1_1wallet_1_1detail_1_1wallet__api__impl_1a815bf79bb6e6a574234554d37bea7d82" prot="public" static="no" const="yes" explicit="no" inline="no" virt="non-virtual">
         <type><ref refid="classgraphene_1_1chain_1_1account__object" kindref="compound">account_object</ref></type>
         <definition>account_object graphene::wallet::detail::wallet_api_impl::get_account</definition>
         <argsstring>(string account_name_or_id) const</argsstring>
         <name>get_account</name>
+        <qualifiedname>graphene::wallet::detail::wallet_api_impl::get_account</qualifiedname>
         <param>
           <type>string</type>
           <declname>account_name_or_id</declname>
@@ -536,13 +572,14 @@
         </detaileddescription>
         <inbodydescription>
         </inbodydescription>
-        <location file="libraries/wallet/wallet_api_impl.hpp" line="157" column="19" bodyfile="libraries/wallet/wallet_account.cpp" bodystart="202" bodyend="215"/>
+        <location file="libraries/wallet/wallet_api_impl.hpp" line="157" column="19" bodyfile="libraries/wallet/wallet_account.cpp" bodystart="199" bodyend="212"/>
       </memberdef>
       <memberdef kind="function" id="classgraphene_1_1wallet_1_1detail_1_1wallet__api__impl_1abbfeb54a873d9a9be931130d578e6c14" prot="public" static="no" const="yes" explicit="no" inline="no" virt="non-virtual">
         <type>account_id_type</type>
         <definition>account_id_type graphene::wallet::detail::wallet_api_impl::get_account_id</definition>
         <argsstring>(string account_name_or_id) const</argsstring>
         <name>get_account_id</name>
+        <qualifiedname>graphene::wallet::detail::wallet_api_impl::get_account_id</qualifiedname>
         <param>
           <type>string</type>
           <declname>account_name_or_id</declname>
@@ -553,13 +590,14 @@
         </detaileddescription>
         <inbodydescription>
         </inbodydescription>
-        <location file="libraries/wallet/wallet_api_impl.hpp" line="158" column="20" bodyfile="libraries/wallet/wallet_account.cpp" bodystart="217" bodyend="220"/>
+        <location file="libraries/wallet/wallet_api_impl.hpp" line="158" column="20" bodyfile="libraries/wallet/wallet_account.cpp" bodystart="214" bodyend="217"/>
       </memberdef>
       <memberdef kind="function" id="classgraphene_1_1wallet_1_1detail_1_1wallet__api__impl_1aa03005237feac6fad6d84ce30d6c3142" prot="public" static="no" const="yes" explicit="no" inline="no" virt="non-virtual">
         <type>std::string</type>
         <definition>std::string graphene::wallet::detail::wallet_api_impl::asset_id_to_string</definition>
         <argsstring>(asset_id_type id) const</argsstring>
         <name>asset_id_to_string</name>
+        <qualifiedname>graphene::wallet::detail::wallet_api_impl::asset_id_to_string</qualifiedname>
         <param>
           <type>asset_id_type</type>
           <declname>id</declname>
@@ -577,6 +615,7 @@
         <definition>optional&lt; extended_asset_object &gt; graphene::wallet::detail::wallet_api_impl::find_asset</definition>
         <argsstring>(asset_id_type id) const</argsstring>
         <name>find_asset</name>
+        <qualifiedname>graphene::wallet::detail::wallet_api_impl::find_asset</qualifiedname>
         <param>
           <type>asset_id_type</type>
           <declname>id</declname>
@@ -594,6 +633,7 @@
         <definition>optional&lt; extended_asset_object &gt; graphene::wallet::detail::wallet_api_impl::find_asset</definition>
         <argsstring>(string asset_symbol_or_id) const</argsstring>
         <name>find_asset</name>
+        <qualifiedname>graphene::wallet::detail::wallet_api_impl::find_asset</qualifiedname>
         <param>
           <type>string</type>
           <declname>asset_symbol_or_id</declname>
@@ -611,6 +651,7 @@
         <definition>extended_asset_object graphene::wallet::detail::wallet_api_impl::get_asset</definition>
         <argsstring>(asset_id_type id) const</argsstring>
         <name>get_asset</name>
+        <qualifiedname>graphene::wallet::detail::wallet_api_impl::get_asset</qualifiedname>
         <param>
           <type>asset_id_type</type>
           <declname>id</declname>
@@ -628,6 +669,7 @@
         <definition>extended_asset_object graphene::wallet::detail::wallet_api_impl::get_asset</definition>
         <argsstring>(string asset_symbol_or_id) const</argsstring>
         <name>get_asset</name>
+        <qualifiedname>graphene::wallet::detail::wallet_api_impl::get_asset</qualifiedname>
         <param>
           <type>string</type>
           <declname>asset_symbol_or_id</declname>
@@ -645,6 +687,7 @@
         <definition>fc::optional&lt; htlc_object &gt; graphene::wallet::detail::wallet_api_impl::get_htlc</definition>
         <argsstring>(const htlc_id_type &amp;htlc_id) const</argsstring>
         <name>get_htlc</name>
+        <qualifiedname>graphene::wallet::detail::wallet_api_impl::get_htlc</qualifiedname>
         <param>
           <type>const htlc_id_type &amp;</type>
           <declname>htlc_id</declname>
@@ -655,13 +698,14 @@
         </detaileddescription>
         <inbodydescription>
         </inbodydescription>
-        <location file="libraries/wallet/wallet_api_impl.hpp" line="170" column="17" bodyfile="libraries/wallet/wallet_transfer.cpp" bodystart="182" bodyend="190"/>
+        <location file="libraries/wallet/wallet_api_impl.hpp" line="170" column="17" bodyfile="libraries/wallet/wallet_transfer.cpp" bodystart="176" bodyend="184"/>
       </memberdef>
       <memberdef kind="function" id="classgraphene_1_1wallet_1_1detail_1_1wallet__api__impl_1a0f99496d825981e3216556d32aa3a47b" prot="public" static="no" const="yes" explicit="no" inline="no" virt="non-virtual">
         <type>asset_id_type</type>
         <definition>asset_id_type graphene::wallet::detail::wallet_api_impl::get_asset_id</definition>
         <argsstring>(const string &amp;asset_symbol_or_id) const</argsstring>
         <name>get_asset_id</name>
+        <qualifiedname>graphene::wallet::detail::wallet_api_impl::get_asset_id</qualifiedname>
         <param>
           <type>const string &amp;</type>
           <declname>asset_symbol_or_id</declname>
@@ -679,19 +723,21 @@
         <definition>string graphene::wallet::detail::wallet_api_impl::get_wallet_filename</definition>
         <argsstring>() const</argsstring>
         <name>get_wallet_filename</name>
+        <qualifiedname>graphene::wallet::detail::wallet_api_impl::get_wallet_filename</qualifiedname>
         <briefdescription>
         </briefdescription>
         <detaileddescription>
         </detaileddescription>
         <inbodydescription>
         </inbodydescription>
-        <location file="libraries/wallet/wallet_api_impl.hpp" line="174" column="11" bodyfile="libraries/wallet/wallet_api_impl.cpp" bodystart="358" bodyend="361"/>
+        <location file="libraries/wallet/wallet_api_impl.hpp" line="174" column="11" bodyfile="libraries/wallet/wallet_api_impl.cpp" bodystart="354" bodyend="357"/>
       </memberdef>
       <memberdef kind="function" id="classgraphene_1_1wallet_1_1detail_1_1wallet__api__impl_1af03b3f5acc342f611b07bba39b74f2ea" prot="public" static="no" const="yes" explicit="no" inline="no" virt="non-virtual">
         <type><ref refid="classfc_1_1ecc_1_1private__key" kindref="compound">fc::ecc::private_key</ref></type>
         <definition>fc::ecc::private_key graphene::wallet::detail::wallet_api_impl::get_private_key</definition>
         <argsstring>(const public_key_type &amp;id) const</argsstring>
         <name>get_private_key</name>
+        <qualifiedname>graphene::wallet::detail::wallet_api_impl::get_private_key</qualifiedname>
         <param>
           <type>const <ref refid="structgraphene_1_1protocol_1_1public__key__type" kindref="compound">public_key_type</ref> &amp;</type>
           <declname>id</declname>
@@ -702,13 +748,14 @@
         </detaileddescription>
         <inbodydescription>
         </inbodydescription>
-        <location file="libraries/wallet/wallet_api_impl.hpp" line="176" column="25" bodyfile="libraries/wallet/wallet_sign.cpp" bodystart="406" bodyend="414"/>
+        <location file="libraries/wallet/wallet_api_impl.hpp" line="176" column="25" bodyfile="libraries/wallet/wallet_sign.cpp" bodystart="402" bodyend="410"/>
       </memberdef>
       <memberdef kind="function" id="classgraphene_1_1wallet_1_1detail_1_1wallet__api__impl_1afd758e9c804bdf9826fe89fd8ac934ba" prot="public" static="no" const="yes" explicit="no" inline="no" virt="non-virtual">
         <type><ref refid="classfc_1_1ecc_1_1private__key" kindref="compound">fc::ecc::private_key</ref></type>
         <definition>fc::ecc::private_key graphene::wallet::detail::wallet_api_impl::get_private_key_for_account</definition>
         <argsstring>(const account_object &amp;account) const</argsstring>
         <name>get_private_key_for_account</name>
+        <qualifiedname>graphene::wallet::detail::wallet_api_impl::get_private_key_for_account</qualifiedname>
         <param>
           <type>const <ref refid="classgraphene_1_1chain_1_1account__object" kindref="compound">account_object</ref> &amp;</type>
           <declname>account</declname>
@@ -719,13 +766,14 @@
         </detaileddescription>
         <inbodydescription>
         </inbodydescription>
-        <location file="libraries/wallet/wallet_api_impl.hpp" line="178" column="25" bodyfile="libraries/wallet/wallet_sign.cpp" bodystart="416" bodyend="422"/>
+        <location file="libraries/wallet/wallet_api_impl.hpp" line="178" column="25" bodyfile="libraries/wallet/wallet_sign.cpp" bodystart="412" bodyend="418"/>
       </memberdef>
       <memberdef kind="function" id="classgraphene_1_1wallet_1_1detail_1_1wallet__api__impl_1ad0f54ef0b0c6d560193ac73310cbb960" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
         <type>bool</type>
         <definition>bool graphene::wallet::detail::wallet_api_impl::import_key</definition>
         <argsstring>(string account_name_or_id, string wif_key)</argsstring>
         <name>import_key</name>
+        <qualifiedname>graphene::wallet::detail::wallet_api_impl::import_key</qualifiedname>
         <param>
           <type>string</type>
           <declname>account_name_or_id</declname>
@@ -740,13 +788,14 @@
         </detaileddescription>
         <inbodydescription>
         </inbodydescription>
-        <location file="libraries/wallet/wallet_api_impl.hpp" line="184" column="9" bodyfile="libraries/wallet/wallet_sign.cpp" bodystart="428" bodyend="454"/>
+        <location file="libraries/wallet/wallet_api_impl.hpp" line="184" column="9" bodyfile="libraries/wallet/wallet_sign.cpp" bodystart="424" bodyend="450"/>
       </memberdef>
       <memberdef kind="function" id="classgraphene_1_1wallet_1_1detail_1_1wallet__api__impl_1ab704e6571ccbbefe2bd222e6c050f63d" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
         <type>vector&lt; <ref refid="classgraphene_1_1protocol_1_1signed__transaction" kindref="compound">signed_transaction</ref> &gt;</type>
         <definition>vector&lt; signed_transaction &gt; graphene::wallet::detail::wallet_api_impl::import_balance</definition>
         <argsstring>(string name_or_id, const vector&lt; string &gt; &amp;wif_keys, bool broadcast)</argsstring>
         <name>import_balance</name>
+        <qualifiedname>graphene::wallet::detail::wallet_api_impl::import_balance</qualifiedname>
         <param>
           <type>string</type>
           <declname>name_or_id</declname>
@@ -765,13 +814,14 @@
         </detaileddescription>
         <inbodydescription>
         </inbodydescription>
-        <location file="libraries/wallet/wallet_api_impl.hpp" line="186" column="11" bodyfile="libraries/wallet/wallet_account.cpp" bodystart="312" bodyend="422"/>
+        <location file="libraries/wallet/wallet_api_impl.hpp" line="186" column="11" bodyfile="libraries/wallet/wallet_account.cpp" bodystart="309" bodyend="419"/>
       </memberdef>
       <memberdef kind="function" id="classgraphene_1_1wallet_1_1detail_1_1wallet__api__impl_1a014d840a64df24c0b628698545b5e9ad" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
         <type>bool</type>
         <definition>bool graphene::wallet::detail::wallet_api_impl::load_wallet_file</definition>
         <argsstring>(string wallet_filename=&quot;&quot;)</argsstring>
         <name>load_wallet_file</name>
+        <qualifiedname>graphene::wallet::detail::wallet_api_impl::load_wallet_file</qualifiedname>
         <param>
           <type>string</type>
           <declname>wallet_filename</declname>
@@ -783,13 +833,14 @@
         </detaileddescription>
         <inbodydescription>
         </inbodydescription>
-        <location file="libraries/wallet/wallet_api_impl.hpp" line="188" column="9" bodyfile="libraries/wallet/wallet_api_impl.cpp" bodystart="363" bodyend="426"/>
+        <location file="libraries/wallet/wallet_api_impl.hpp" line="188" column="9" bodyfile="libraries/wallet/wallet_api_impl.cpp" bodystart="359" bodyend="422"/>
       </memberdef>
       <memberdef kind="function" id="classgraphene_1_1wallet_1_1detail_1_1wallet__api__impl_1aa29b9baec2fe430eccbeb8118fce4af3" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
         <type>set&lt; <ref refid="structgraphene_1_1protocol_1_1public__key__type" kindref="compound">public_key_type</ref> &gt;</type>
         <definition>set&lt; public_key_type &gt; graphene::wallet::detail::wallet_api_impl::get_owned_required_keys</definition>
         <argsstring>(signed_transaction &amp;tx, bool erase_existing_sigs=true)</argsstring>
         <name>get_owned_required_keys</name>
+        <qualifiedname>graphene::wallet::detail::wallet_api_impl::get_owned_required_keys</qualifiedname>
         <param>
           <type><ref refid="classgraphene_1_1protocol_1_1signed__transaction" kindref="compound">signed_transaction</ref> &amp;</type>
           <declname>tx</declname>
@@ -825,13 +876,14 @@
         </detaileddescription>
         <inbodydescription>
         </inbodydescription>
-        <location file="libraries/wallet/wallet_api_impl.hpp" line="205" column="8" bodyfile="libraries/wallet/wallet_sign.cpp" bodystart="471" bodyend="487"/>
+        <location file="libraries/wallet/wallet_api_impl.hpp" line="205" column="8" bodyfile="libraries/wallet/wallet_sign.cpp" bodystart="467" bodyend="483"/>
       </memberdef>
       <memberdef kind="function" id="classgraphene_1_1wallet_1_1detail_1_1wallet__api__impl_1aae66516cbe631b25484765c715d16524" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
         <type><ref refid="classgraphene_1_1protocol_1_1signed__transaction" kindref="compound">signed_transaction</ref></type>
         <definition>signed_transaction graphene::wallet::detail::wallet_api_impl::add_transaction_signature</definition>
         <argsstring>(signed_transaction tx, bool broadcast)</argsstring>
         <name>add_transaction_signature</name>
+        <qualifiedname>graphene::wallet::detail::wallet_api_impl::add_transaction_signature</qualifiedname>
         <param>
           <type><ref refid="classgraphene_1_1protocol_1_1signed__transaction" kindref="compound">signed_transaction</ref></type>
           <declname>tx</declname>
@@ -846,26 +898,28 @@
         </detaileddescription>
         <inbodydescription>
         </inbodydescription>
-        <location file="libraries/wallet/wallet_api_impl.hpp" line="208" column="23" bodyfile="libraries/wallet/wallet_sign.cpp" bodystart="301" bodyend="334"/>
+        <location file="libraries/wallet/wallet_api_impl.hpp" line="208" column="23" bodyfile="libraries/wallet/wallet_sign.cpp" bodystart="297" bodyend="330"/>
       </memberdef>
       <memberdef kind="function" id="classgraphene_1_1wallet_1_1detail_1_1wallet__api__impl_1aa2d159b43467e907fb7a544791fcdd09" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
         <type>void</type>
         <definition>void graphene::wallet::detail::wallet_api_impl::quit</definition>
         <argsstring>()</argsstring>
         <name>quit</name>
+        <qualifiedname>graphene::wallet::detail::wallet_api_impl::quit</qualifiedname>
         <briefdescription>
         </briefdescription>
         <detaileddescription>
         </detaileddescription>
         <inbodydescription>
         </inbodydescription>
-        <location file="libraries/wallet/wallet_api_impl.hpp" line="211" column="9" bodyfile="libraries/wallet/wallet_api_impl.cpp" bodystart="172" bodyend="177"/>
+        <location file="libraries/wallet/wallet_api_impl.hpp" line="211" column="9" bodyfile="libraries/wallet/wallet_api_impl.cpp" bodystart="168" bodyend="173"/>
       </memberdef>
       <memberdef kind="function" id="classgraphene_1_1wallet_1_1detail_1_1wallet__api__impl_1af91e375d363fb2d2e7a10d81addc8d17" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
         <type>void</type>
         <definition>void graphene::wallet::detail::wallet_api_impl::save_wallet_file</definition>
         <argsstring>(string wallet_filename=&quot;&quot;)</argsstring>
         <name>save_wallet_file</name>
+        <qualifiedname>graphene::wallet::detail::wallet_api_impl::save_wallet_file</qualifiedname>
         <param>
           <type>string</type>
           <declname>wallet_filename</declname>
@@ -877,13 +931,14 @@
         </detaileddescription>
         <inbodydescription>
         </inbodydescription>
-        <location file="libraries/wallet/wallet_api_impl.hpp" line="213" column="9" bodyfile="libraries/wallet/wallet_api_impl.cpp" bodystart="428" bodyend="492"/>
+        <location file="libraries/wallet/wallet_api_impl.hpp" line="213" column="9" bodyfile="libraries/wallet/wallet_api_impl.cpp" bodystart="424" bodyend="488"/>
       </memberdef>
       <memberdef kind="function" id="classgraphene_1_1wallet_1_1detail_1_1wallet__api__impl_1adce35015195130ba4f62b7ba32cf95d7" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
         <type><ref refid="namespacegraphene_1_1wallet_1aa742c71f07f1fa8b09fe8801b5c5055a" kindref="member">transaction_handle_type</ref></type>
         <definition>transaction_handle_type graphene::wallet::detail::wallet_api_impl::begin_builder_transaction</definition>
         <argsstring>()</argsstring>
         <name>begin_builder_transaction</name>
+        <qualifiedname>graphene::wallet::detail::wallet_api_impl::begin_builder_transaction</qualifiedname>
         <briefdescription>
         </briefdescription>
         <detaileddescription>
@@ -897,6 +952,7 @@
         <definition>void graphene::wallet::detail::wallet_api_impl::add_operation_to_builder_transaction</definition>
         <argsstring>(transaction_handle_type transaction_handle, const operation &amp;op)</argsstring>
         <name>add_operation_to_builder_transaction</name>
+        <qualifiedname>graphene::wallet::detail::wallet_api_impl::add_operation_to_builder_transaction</qualifiedname>
         <param>
           <type><ref refid="namespacegraphene_1_1wallet_1aa742c71f07f1fa8b09fe8801b5c5055a" kindref="member">transaction_handle_type</ref></type>
           <declname>transaction_handle</declname>
@@ -918,6 +974,7 @@
         <definition>void graphene::wallet::detail::wallet_api_impl::replace_operation_in_builder_transaction</definition>
         <argsstring>(transaction_handle_type handle, uint32_t operation_index, const operation &amp;new_op)</argsstring>
         <name>replace_operation_in_builder_transaction</name>
+        <qualifiedname>graphene::wallet::detail::wallet_api_impl::replace_operation_in_builder_transaction</qualifiedname>
         <param>
           <type><ref refid="namespacegraphene_1_1wallet_1aa742c71f07f1fa8b09fe8801b5c5055a" kindref="member">transaction_handle_type</ref></type>
           <declname>handle</declname>
@@ -943,6 +1000,7 @@
         <definition>asset graphene::wallet::detail::wallet_api_impl::set_fees_on_builder_transaction</definition>
         <argsstring>(transaction_handle_type handle, string fee_asset=GRAPHENE_SYMBOL)</argsstring>
         <name>set_fees_on_builder_transaction</name>
+        <qualifiedname>graphene::wallet::detail::wallet_api_impl::set_fees_on_builder_transaction</qualifiedname>
         <param>
           <type><ref refid="namespacegraphene_1_1wallet_1aa742c71f07f1fa8b09fe8801b5c5055a" kindref="member">transaction_handle_type</ref></type>
           <declname>handle</declname>
@@ -965,6 +1023,7 @@
         <definition>transaction graphene::wallet::detail::wallet_api_impl::preview_builder_transaction</definition>
         <argsstring>(transaction_handle_type handle)</argsstring>
         <name>preview_builder_transaction</name>
+        <qualifiedname>graphene::wallet::detail::wallet_api_impl::preview_builder_transaction</qualifiedname>
         <param>
           <type><ref refid="namespacegraphene_1_1wallet_1aa742c71f07f1fa8b09fe8801b5c5055a" kindref="member">transaction_handle_type</ref></type>
           <declname>handle</declname>
@@ -982,6 +1041,7 @@
         <definition>signed_transaction graphene::wallet::detail::wallet_api_impl::sign_builder_transaction</definition>
         <argsstring>(transaction_handle_type transaction_handle, bool broadcast=true)</argsstring>
         <name>sign_builder_transaction</name>
+        <qualifiedname>graphene::wallet::detail::wallet_api_impl::sign_builder_transaction</qualifiedname>
         <param>
           <type><ref refid="namespacegraphene_1_1wallet_1aa742c71f07f1fa8b09fe8801b5c5055a" kindref="member">transaction_handle_type</ref></type>
           <declname>transaction_handle</declname>
@@ -1004,6 +1064,7 @@
         <definition>signed_transaction graphene::wallet::detail::wallet_api_impl::sign_builder_transaction2</definition>
         <argsstring>(transaction_handle_type transaction_handle, const vector&lt; public_key_type &gt; &amp;signing_keys=vector&lt; public_key_type &gt;(), bool broadcast=true)</argsstring>
         <name>sign_builder_transaction2</name>
+        <qualifiedname>graphene::wallet::detail::wallet_api_impl::sign_builder_transaction2</qualifiedname>
         <param>
           <type><ref refid="namespacegraphene_1_1wallet_1aa742c71f07f1fa8b09fe8801b5c5055a" kindref="member">transaction_handle_type</ref></type>
           <declname>transaction_handle</declname>
@@ -1031,6 +1092,7 @@
         <definition>pair&lt; transaction_id_type, signed_transaction &gt; graphene::wallet::detail::wallet_api_impl::broadcast_transaction</definition>
         <argsstring>(signed_transaction tx)</argsstring>
         <name>broadcast_transaction</name>
+        <qualifiedname>graphene::wallet::detail::wallet_api_impl::broadcast_transaction</qualifiedname>
         <param>
           <type><ref refid="classgraphene_1_1protocol_1_1signed__transaction" kindref="compound">signed_transaction</ref></type>
           <declname>tx</declname>
@@ -1041,13 +1103,14 @@
         </detaileddescription>
         <inbodydescription>
         </inbodydescription>
-        <location file="libraries/wallet/wallet_api_impl.hpp" line="225" column="9" bodyfile="libraries/wallet/wallet_network.cpp" bodystart="112" bodyend="123"/>
+        <location file="libraries/wallet/wallet_api_impl.hpp" line="225" column="9" bodyfile="libraries/wallet/wallet_network.cpp" bodystart="106" bodyend="117"/>
       </memberdef>
       <memberdef kind="function" id="classgraphene_1_1wallet_1_1detail_1_1wallet__api__impl_1a084750c429ac65ba074ee63b1e339f3c" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
         <type><ref refid="classgraphene_1_1protocol_1_1signed__transaction" kindref="compound">signed_transaction</ref></type>
         <definition>signed_transaction graphene::wallet::detail::wallet_api_impl::propose_builder_transaction</definition>
         <argsstring>(transaction_handle_type handle, time_point_sec expiration=time_point::now()+fc::minutes(1), uint32_t review_period_seconds=0, bool broadcast=true)</argsstring>
         <name>propose_builder_transaction</name>
+        <qualifiedname>graphene::wallet::detail::wallet_api_impl::propose_builder_transaction</qualifiedname>
         <param>
           <type><ref refid="namespacegraphene_1_1wallet_1aa742c71f07f1fa8b09fe8801b5c5055a" kindref="member">transaction_handle_type</ref></type>
           <declname>handle</declname>
@@ -1080,6 +1143,7 @@
         <definition>signed_transaction graphene::wallet::detail::wallet_api_impl::propose_builder_transaction2</definition>
         <argsstring>(transaction_handle_type handle, string account_name_or_id, time_point_sec expiration=time_point::now()+fc::minutes(1), uint32_t review_period_seconds=0, bool broadcast=true)</argsstring>
         <name>propose_builder_transaction2</name>
+        <qualifiedname>graphene::wallet::detail::wallet_api_impl::propose_builder_transaction2</qualifiedname>
         <param>
           <type><ref refid="namespacegraphene_1_1wallet_1aa742c71f07f1fa8b09fe8801b5c5055a" kindref="member">transaction_handle_type</ref></type>
           <declname>handle</declname>
@@ -1116,6 +1180,7 @@
         <definition>void graphene::wallet::detail::wallet_api_impl::remove_builder_transaction</definition>
         <argsstring>(transaction_handle_type handle)</argsstring>
         <name>remove_builder_transaction</name>
+        <qualifiedname>graphene::wallet::detail::wallet_api_impl::remove_builder_transaction</qualifiedname>
         <param>
           <type><ref refid="namespacegraphene_1_1wallet_1aa742c71f07f1fa8b09fe8801b5c5055a" kindref="member">transaction_handle_type</ref></type>
           <declname>handle</declname>
@@ -1133,6 +1198,7 @@
         <definition>signed_transaction graphene::wallet::detail::wallet_api_impl::register_account</definition>
         <argsstring>(string name, public_key_type owner, public_key_type active, string registrar_account, string referrer_account, uint32_t referrer_percent, bool broadcast=false)</argsstring>
         <name>register_account</name>
+        <qualifiedname>graphene::wallet::detail::wallet_api_impl::register_account</qualifiedname>
         <param>
           <type>string</type>
           <declname>name</declname>
@@ -1168,13 +1234,14 @@
         </detaileddescription>
         <inbodydescription>
         </inbodydescription>
-        <location file="libraries/wallet/wallet_api_impl.hpp" line="237" column="23" bodyfile="libraries/wallet/wallet_account.cpp" bodystart="44" bodyend="82"/>
+        <location file="libraries/wallet/wallet_api_impl.hpp" line="237" column="23" bodyfile="libraries/wallet/wallet_account.cpp" bodystart="41" bodyend="79"/>
       </memberdef>
       <memberdef kind="function" id="classgraphene_1_1wallet_1_1detail_1_1wallet__api__impl_1a3a998b0aa403a0c4643d7b8ecc6c3296" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
         <type><ref refid="classgraphene_1_1protocol_1_1signed__transaction" kindref="compound">signed_transaction</ref></type>
         <definition>signed_transaction graphene::wallet::detail::wallet_api_impl::upgrade_account</definition>
         <argsstring>(string name, bool broadcast)</argsstring>
         <name>upgrade_account</name>
+        <qualifiedname>graphene::wallet::detail::wallet_api_impl::upgrade_account</qualifiedname>
         <param>
           <type>string</type>
           <declname>name</declname>
@@ -1189,13 +1256,14 @@
         </detaileddescription>
         <inbodydescription>
         </inbodydescription>
-        <location file="libraries/wallet/wallet_api_impl.hpp" line="241" column="23" bodyfile="libraries/wallet/wallet_account.cpp" bodystart="84" bodyend="99"/>
+        <location file="libraries/wallet/wallet_api_impl.hpp" line="241" column="23" bodyfile="libraries/wallet/wallet_account.cpp" bodystart="81" bodyend="96"/>
       </memberdef>
       <memberdef kind="function" id="classgraphene_1_1wallet_1_1detail_1_1wallet__api__impl_1af8778b031938d2bc69423188b7e85763" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
         <type><ref refid="classgraphene_1_1protocol_1_1signed__transaction" kindref="compound">signed_transaction</ref></type>
         <definition>signed_transaction graphene::wallet::detail::wallet_api_impl::create_account_with_private_key</definition>
         <argsstring>(fc::ecc::private_key owner_privkey, string account_name, string registrar_account, string referrer_account, bool broadcast=false, bool save_wallet=true)</argsstring>
         <name>create_account_with_private_key</name>
+        <qualifiedname>graphene::wallet::detail::wallet_api_impl::create_account_with_private_key</qualifiedname>
         <param>
           <type><ref refid="classfc_1_1ecc_1_1private__key" kindref="compound">fc::ecc::private_key</ref></type>
           <declname>owner_privkey</declname>
@@ -1228,13 +1296,14 @@
         </detaileddescription>
         <inbodydescription>
         </inbodydescription>
-        <location file="libraries/wallet/wallet_api_impl.hpp" line="243" column="23" bodyfile="libraries/wallet/wallet_account.cpp" bodystart="222" bodyend="271"/>
+        <location file="libraries/wallet/wallet_api_impl.hpp" line="243" column="23" bodyfile="libraries/wallet/wallet_account.cpp" bodystart="219" bodyend="268"/>
       </memberdef>
       <memberdef kind="function" id="classgraphene_1_1wallet_1_1detail_1_1wallet__api__impl_1a70387f10574b627ff6bdfc904d1a86e8" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
         <type><ref refid="classgraphene_1_1protocol_1_1signed__transaction" kindref="compound">signed_transaction</ref></type>
         <definition>signed_transaction graphene::wallet::detail::wallet_api_impl::create_account_with_brain_key</definition>
         <argsstring>(string brain_key, string account_name, string registrar_account, string referrer_account, bool broadcast=false, bool save_wallet=true)</argsstring>
         <name>create_account_with_brain_key</name>
+        <qualifiedname>graphene::wallet::detail::wallet_api_impl::create_account_with_brain_key</qualifiedname>
         <param>
           <type>string</type>
           <declname>brain_key</declname>
@@ -1267,13 +1336,14 @@
         </detaileddescription>
         <inbodydescription>
         </inbodydescription>
-        <location file="libraries/wallet/wallet_api_impl.hpp" line="247" column="23" bodyfile="libraries/wallet/wallet_account.cpp" bodystart="101" bodyend="114"/>
+        <location file="libraries/wallet/wallet_api_impl.hpp" line="247" column="23" bodyfile="libraries/wallet/wallet_account.cpp" bodystart="98" bodyend="111"/>
       </memberdef>
       <memberdef kind="function" id="classgraphene_1_1wallet_1_1detail_1_1wallet__api__impl_1af19c2b3a8a8a5d6b054cef895625281b" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
         <type><ref refid="classgraphene_1_1protocol_1_1signed__transaction" kindref="compound">signed_transaction</ref></type>
         <definition>signed_transaction graphene::wallet::detail::wallet_api_impl::create_asset</definition>
         <argsstring>(string issuer, string symbol, uint8_t precision, asset_options common, fc::optional&lt; bitasset_options &gt; bitasset_opts, bool broadcast=false)</argsstring>
         <name>create_asset</name>
+        <qualifiedname>graphene::wallet::detail::wallet_api_impl::create_asset</qualifiedname>
         <param>
           <type>string</type>
           <declname>issuer</declname>
@@ -1312,6 +1382,7 @@
         <definition>signed_transaction graphene::wallet::detail::wallet_api_impl::update_asset</definition>
         <argsstring>(string symbol, optional&lt; string &gt; new_issuer, asset_options new_options, bool broadcast)</argsstring>
         <name>update_asset</name>
+        <qualifiedname>graphene::wallet::detail::wallet_api_impl::update_asset</qualifiedname>
         <param>
           <type>string</type>
           <declname>symbol</declname>
@@ -1341,6 +1412,7 @@
         <definition>signed_transaction graphene::wallet::detail::wallet_api_impl::update_asset_issuer</definition>
         <argsstring>(string symbol, string new_issuer, bool broadcast)</argsstring>
         <name>update_asset_issuer</name>
+        <qualifiedname>graphene::wallet::detail::wallet_api_impl::update_asset_issuer</qualifiedname>
         <param>
           <type>string</type>
           <declname>symbol</declname>
@@ -1366,6 +1438,7 @@
         <definition>signed_transaction graphene::wallet::detail::wallet_api_impl::update_bitasset</definition>
         <argsstring>(string symbol, bitasset_options new_options, bool broadcast)</argsstring>
         <name>update_bitasset</name>
+        <qualifiedname>graphene::wallet::detail::wallet_api_impl::update_bitasset</qualifiedname>
         <param>
           <type>string</type>
           <declname>symbol</declname>
@@ -1391,6 +1464,7 @@
         <definition>signed_transaction graphene::wallet::detail::wallet_api_impl::update_asset_feed_producers</definition>
         <argsstring>(string symbol, flat_set&lt; string &gt; new_feed_producers, bool broadcast)</argsstring>
         <name>update_asset_feed_producers</name>
+        <qualifiedname>graphene::wallet::detail::wallet_api_impl::update_asset_feed_producers</qualifiedname>
         <param>
           <type>string</type>
           <declname>symbol</declname>
@@ -1416,6 +1490,7 @@
         <definition>signed_transaction graphene::wallet::detail::wallet_api_impl::publish_asset_feed</definition>
         <argsstring>(string publishing_account, string symbol, price_feed feed, bool broadcast)</argsstring>
         <name>publish_asset_feed</name>
+        <qualifiedname>graphene::wallet::detail::wallet_api_impl::publish_asset_feed</qualifiedname>
         <param>
           <type>string</type>
           <declname>publishing_account</declname>
@@ -1445,6 +1520,7 @@
         <definition>signed_transaction graphene::wallet::detail::wallet_api_impl::fund_asset_fee_pool</definition>
         <argsstring>(string from, string symbol, string amount, bool broadcast)</argsstring>
         <name>fund_asset_fee_pool</name>
+        <qualifiedname>graphene::wallet::detail::wallet_api_impl::fund_asset_fee_pool</qualifiedname>
         <param>
           <type>string</type>
           <declname>from</declname>
@@ -1474,6 +1550,7 @@
         <definition>signed_transaction graphene::wallet::detail::wallet_api_impl::claim_asset_fee_pool</definition>
         <argsstring>(string symbol, string amount, bool broadcast)</argsstring>
         <name>claim_asset_fee_pool</name>
+        <qualifiedname>graphene::wallet::detail::wallet_api_impl::claim_asset_fee_pool</qualifiedname>
         <param>
           <type>string</type>
           <declname>symbol</declname>
@@ -1499,6 +1576,7 @@
         <definition>signed_transaction graphene::wallet::detail::wallet_api_impl::reserve_asset</definition>
         <argsstring>(string from, string amount, string symbol, bool broadcast)</argsstring>
         <name>reserve_asset</name>
+        <qualifiedname>graphene::wallet::detail::wallet_api_impl::reserve_asset</qualifiedname>
         <param>
           <type>string</type>
           <declname>from</declname>
@@ -1528,6 +1606,7 @@
         <definition>signed_transaction graphene::wallet::detail::wallet_api_impl::global_settle_asset</definition>
         <argsstring>(string symbol, price settle_price, bool broadcast)</argsstring>
         <name>global_settle_asset</name>
+        <qualifiedname>graphene::wallet::detail::wallet_api_impl::global_settle_asset</qualifiedname>
         <param>
           <type>string</type>
           <declname>symbol</declname>
@@ -1553,6 +1632,7 @@
         <definition>signed_transaction graphene::wallet::detail::wallet_api_impl::settle_asset</definition>
         <argsstring>(string account_to_settle, string amount_to_settle, string symbol, bool broadcast)</argsstring>
         <name>settle_asset</name>
+        <qualifiedname>graphene::wallet::detail::wallet_api_impl::settle_asset</qualifiedname>
         <param>
           <type>string</type>
           <declname>account_to_settle</declname>
@@ -1582,6 +1662,7 @@
         <definition>signed_transaction graphene::wallet::detail::wallet_api_impl::bid_collateral</definition>
         <argsstring>(string bidder_name, string debt_amount, string debt_symbol, string additional_collateral, bool broadcast)</argsstring>
         <name>bid_collateral</name>
+        <qualifiedname>graphene::wallet::detail::wallet_api_impl::bid_collateral</qualifiedname>
         <param>
           <type>string</type>
           <declname>bidder_name</declname>
@@ -1615,6 +1696,7 @@
         <definition>signed_transaction graphene::wallet::detail::wallet_api_impl::whitelist_account</definition>
         <argsstring>(string authorizing_account, string account_to_list, account_whitelist_operation::account_listing new_listing_status, bool broadcast)</argsstring>
         <name>whitelist_account</name>
+        <qualifiedname>graphene::wallet::detail::wallet_api_impl::whitelist_account</qualifiedname>
         <param>
           <type>string</type>
           <declname>authorizing_account</declname>
@@ -1637,13 +1719,14 @@
         </detaileddescription>
         <inbodydescription>
         </inbodydescription>
-        <location file="libraries/wallet/wallet_api_impl.hpp" line="280" column="23" bodyfile="libraries/wallet/wallet_account.cpp" bodystart="273" bodyend="287"/>
+        <location file="libraries/wallet/wallet_api_impl.hpp" line="280" column="23" bodyfile="libraries/wallet/wallet_account.cpp" bodystart="270" bodyend="284"/>
       </memberdef>
       <memberdef kind="function" id="classgraphene_1_1wallet_1_1detail_1_1wallet__api__impl_1a665798eb5f5a588e966ff4315aa6785a" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
         <type><ref refid="classgraphene_1_1protocol_1_1signed__transaction" kindref="compound">signed_transaction</ref></type>
         <definition>signed_transaction graphene::wallet::detail::wallet_api_impl::create_committee_member</definition>
         <argsstring>(string owner_account, string url, bool broadcast)</argsstring>
         <name>create_committee_member</name>
+        <qualifiedname>graphene::wallet::detail::wallet_api_impl::create_committee_member</qualifiedname>
         <param>
           <type>string</type>
           <declname>owner_account</declname>
@@ -1662,13 +1745,14 @@
         </detaileddescription>
         <inbodydescription>
         </inbodydescription>
-        <location file="libraries/wallet/wallet_api_impl.hpp" line="283" column="23" bodyfile="libraries/wallet/wallet_voting.cpp" bodystart="106" bodyend="122"/>
+        <location file="libraries/wallet/wallet_api_impl.hpp" line="283" column="23" bodyfile="libraries/wallet/wallet_voting.cpp" bodystart="108" bodyend="124"/>
       </memberdef>
       <memberdef kind="function" id="classgraphene_1_1wallet_1_1detail_1_1wallet__api__impl_1ac7599dbe2dc0063d6d1cee5869301e0f" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
         <type><ref refid="classgraphene_1_1chain_1_1witness__object" kindref="compound">witness_object</ref></type>
         <definition>witness_object graphene::wallet::detail::wallet_api_impl::get_witness</definition>
         <argsstring>(string owner_account)</argsstring>
         <name>get_witness</name>
+        <qualifiedname>graphene::wallet::detail::wallet_api_impl::get_witness</qualifiedname>
         <param>
           <type>string</type>
           <declname>owner_account</declname>
@@ -1679,13 +1763,14 @@
         </detaileddescription>
         <inbodydescription>
         </inbodydescription>
-        <location file="libraries/wallet/wallet_api_impl.hpp" line="285" column="19" bodyfile="libraries/wallet/wallet_voting.cpp" bodystart="124" bodyend="157"/>
+        <location file="libraries/wallet/wallet_api_impl.hpp" line="285" column="19" bodyfile="libraries/wallet/wallet_voting.cpp" bodystart="126" bodyend="159"/>
       </memberdef>
       <memberdef kind="function" id="classgraphene_1_1wallet_1_1detail_1_1wallet__api__impl_1ad9495c1a3bfaf6e656cbded14bc8bdec" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
         <type><ref refid="classgraphene_1_1chain_1_1committee__member__object" kindref="compound">committee_member_object</ref></type>
         <definition>committee_member_object graphene::wallet::detail::wallet_api_impl::get_committee_member</definition>
         <argsstring>(string owner_account)</argsstring>
         <name>get_committee_member</name>
+        <qualifiedname>graphene::wallet::detail::wallet_api_impl::get_committee_member</qualifiedname>
         <param>
           <type>string</type>
           <declname>owner_account</declname>
@@ -1696,13 +1781,14 @@
         </detaileddescription>
         <inbodydescription>
         </inbodydescription>
-        <location file="libraries/wallet/wallet_api_impl.hpp" line="287" column="28" bodyfile="libraries/wallet/wallet_voting.cpp" bodystart="159" bodyend="194"/>
+        <location file="libraries/wallet/wallet_api_impl.hpp" line="287" column="28" bodyfile="libraries/wallet/wallet_voting.cpp" bodystart="161" bodyend="196"/>
       </memberdef>
       <memberdef kind="function" id="classgraphene_1_1wallet_1_1detail_1_1wallet__api__impl_1aa6c205d2b1cebdb0ce2b2a50341b0861" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
         <type><ref refid="classgraphene_1_1protocol_1_1signed__transaction" kindref="compound">signed_transaction</ref></type>
         <definition>signed_transaction graphene::wallet::detail::wallet_api_impl::create_witness</definition>
         <argsstring>(string owner_account, string url, bool broadcast)</argsstring>
         <name>create_witness</name>
+        <qualifiedname>graphene::wallet::detail::wallet_api_impl::create_witness</qualifiedname>
         <param>
           <type>string</type>
           <declname>owner_account</declname>
@@ -1721,13 +1807,14 @@
         </detaileddescription>
         <inbodydescription>
         </inbodydescription>
-        <location file="libraries/wallet/wallet_api_impl.hpp" line="289" column="23" bodyfile="libraries/wallet/wallet_voting.cpp" bodystart="196" bodyend="222"/>
+        <location file="libraries/wallet/wallet_api_impl.hpp" line="289" column="23" bodyfile="libraries/wallet/wallet_voting.cpp" bodystart="198" bodyend="224"/>
       </memberdef>
       <memberdef kind="function" id="classgraphene_1_1wallet_1_1detail_1_1wallet__api__impl_1a4f96e0f9b30a1a6ceacd604571df8ffa" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
         <type><ref refid="classgraphene_1_1protocol_1_1signed__transaction" kindref="compound">signed_transaction</ref></type>
         <definition>signed_transaction graphene::wallet::detail::wallet_api_impl::update_witness</definition>
         <argsstring>(string witness_name, string url, string block_signing_key, bool broadcast)</argsstring>
         <name>update_witness</name>
+        <qualifiedname>graphene::wallet::detail::wallet_api_impl::update_witness</qualifiedname>
         <param>
           <type>string</type>
           <declname>witness_name</declname>
@@ -1750,23 +1837,24 @@
         </detaileddescription>
         <inbodydescription>
         </inbodydescription>
-        <location file="libraries/wallet/wallet_api_impl.hpp" line="291" column="23" bodyfile="libraries/wallet/wallet_voting.cpp" bodystart="224" bodyend="244"/>
+        <location file="libraries/wallet/wallet_api_impl.hpp" line="291" column="23" bodyfile="libraries/wallet/wallet_voting.cpp" bodystart="226" bodyend="246"/>
       </memberdef>
       <memberdef kind="function" id="classgraphene_1_1wallet_1_1detail_1_1wallet__api__impl_1a794e23ef7f8e4777e317a4c6b5aa1dc8" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
         <type><ref refid="classgraphene_1_1protocol_1_1signed__transaction" kindref="compound">signed_transaction</ref></type>
         <definition>signed_transaction graphene::wallet::detail::wallet_api_impl::create_worker</definition>
         <argsstring>(string owner_account, time_point_sec work_begin_date, time_point_sec work_end_date, share_type daily_pay, string name, string url, variant worker_settings, bool broadcast)</argsstring>
         <name>create_worker</name>
+        <qualifiedname>graphene::wallet::detail::wallet_api_impl::create_worker</qualifiedname>
         <param>
           <type>string</type>
           <declname>owner_account</declname>
         </param>
         <param>
-          <type>time_point_sec</type>
+          <type><ref refid="classfc_1_1time__point__sec" kindref="compound">time_point_sec</ref></type>
           <declname>work_begin_date</declname>
         </param>
         <param>
-          <type>time_point_sec</type>
+          <type><ref refid="classfc_1_1time__point__sec" kindref="compound">time_point_sec</ref></type>
           <declname>work_end_date</declname>
         </param>
         <param>
@@ -1795,13 +1883,14 @@
         </detaileddescription>
         <inbodydescription>
         </inbodydescription>
-        <location file="libraries/wallet/wallet_api_impl.hpp" line="294" column="23" bodyfile="libraries/wallet/wallet_voting.cpp" bodystart="246" bodyend="280"/>
+        <location file="libraries/wallet/wallet_api_impl.hpp" line="294" column="23" bodyfile="libraries/wallet/wallet_voting.cpp" bodystart="248" bodyend="282"/>
       </memberdef>
       <memberdef kind="function" id="classgraphene_1_1wallet_1_1detail_1_1wallet__api__impl_1a858a14216aac8f920ba838c6d2149ca3" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
         <type><ref refid="classgraphene_1_1protocol_1_1signed__transaction" kindref="compound">signed_transaction</ref></type>
         <definition>signed_transaction graphene::wallet::detail::wallet_api_impl::update_worker_votes</definition>
         <argsstring>(string account, worker_vote_delta delta, bool broadcast)</argsstring>
         <name>update_worker_votes</name>
+        <qualifiedname>graphene::wallet::detail::wallet_api_impl::update_worker_votes</qualifiedname>
         <param>
           <type>string</type>
           <declname>account</declname>
@@ -1820,13 +1909,14 @@
         </detaileddescription>
         <inbodydescription>
         </inbodydescription>
-        <location file="libraries/wallet/wallet_api_impl.hpp" line="298" column="23" bodyfile="libraries/wallet/wallet_voting.cpp" bodystart="41" bodyend="104"/>
+        <location file="libraries/wallet/wallet_api_impl.hpp" line="298" column="23" bodyfile="libraries/wallet/wallet_voting.cpp" bodystart="43" bodyend="106"/>
       </memberdef>
       <memberdef kind="function" id="classgraphene_1_1wallet_1_1detail_1_1wallet__api__impl_1acb0d09f1ebbb2c6a7c2a20b4ca620370" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
         <type><ref refid="classgraphene_1_1protocol_1_1signed__transaction" kindref="compound">signed_transaction</ref></type>
         <definition>signed_transaction graphene::wallet::detail::wallet_api_impl::htlc_create</definition>
         <argsstring>(const string &amp;source, const string &amp;destination, const string &amp;amount, const string &amp;asset_symbol, const string &amp;hash_algorithm, const string &amp;preimage_hash, uint32_t preimage_size, uint32_t claim_period_seconds, const string &amp;memo, bool broadcast=false)</argsstring>
         <name>htlc_create</name>
+        <qualifiedname>graphene::wallet::detail::wallet_api_impl::htlc_create</qualifiedname>
         <param>
           <type>const string &amp;</type>
           <declname>source</declname>
@@ -1874,13 +1964,14 @@
         </detaileddescription>
         <inbodydescription>
         </inbodydescription>
-        <location file="libraries/wallet/wallet_api_impl.hpp" line="300" column="23" bodyfile="libraries/wallet/wallet_transfer.cpp" bodystart="92" bodyend="130"/>
+        <location file="libraries/wallet/wallet_api_impl.hpp" line="300" column="23" bodyfile="libraries/wallet/wallet_transfer.cpp" bodystart="86" bodyend="124"/>
       </memberdef>
       <memberdef kind="function" id="classgraphene_1_1wallet_1_1detail_1_1wallet__api__impl_1ab46aeaf8aa2ce4ec55b5cc8cfdd61608" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
         <type><ref refid="classgraphene_1_1protocol_1_1signed__transaction" kindref="compound">signed_transaction</ref></type>
         <definition>signed_transaction graphene::wallet::detail::wallet_api_impl::htlc_redeem</definition>
         <argsstring>(const htlc_id_type &amp;htlc_id, const string &amp;issuer, const std::vector&lt; char &gt; &amp;preimage, bool broadcast)</argsstring>
         <name>htlc_redeem</name>
+        <qualifiedname>graphene::wallet::detail::wallet_api_impl::htlc_redeem</qualifiedname>
         <param>
           <type>const htlc_id_type &amp;</type>
           <declname>htlc_id</declname>
@@ -1903,13 +1994,14 @@
         </detaileddescription>
         <inbodydescription>
         </inbodydescription>
-        <location file="libraries/wallet/wallet_api_impl.hpp" line="305" column="23" bodyfile="libraries/wallet/wallet_transfer.cpp" bodystart="132" bodyend="155"/>
+        <location file="libraries/wallet/wallet_api_impl.hpp" line="305" column="23" bodyfile="libraries/wallet/wallet_transfer.cpp" bodystart="126" bodyend="149"/>
       </memberdef>
       <memberdef kind="function" id="classgraphene_1_1wallet_1_1detail_1_1wallet__api__impl_1a7f53bf8b39b12428f9ffb87d481d617d" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
         <type><ref refid="classgraphene_1_1protocol_1_1signed__transaction" kindref="compound">signed_transaction</ref></type>
         <definition>signed_transaction graphene::wallet::detail::wallet_api_impl::htlc_extend</definition>
         <argsstring>(const htlc_id_type &amp;htlc_id, const string &amp;issuer, uint32_t seconds_to_add, bool broadcast)</argsstring>
         <name>htlc_extend</name>
+        <qualifiedname>graphene::wallet::detail::wallet_api_impl::htlc_extend</qualifiedname>
         <param>
           <type>const htlc_id_type &amp;</type>
           <declname>htlc_id</declname>
@@ -1932,13 +2024,14 @@
         </detaileddescription>
         <inbodydescription>
         </inbodydescription>
-        <location file="libraries/wallet/wallet_api_impl.hpp" line="308" column="23" bodyfile="libraries/wallet/wallet_transfer.cpp" bodystart="157" bodyend="180"/>
+        <location file="libraries/wallet/wallet_api_impl.hpp" line="308" column="23" bodyfile="libraries/wallet/wallet_transfer.cpp" bodystart="151" bodyend="174"/>
       </memberdef>
-      <memberdef kind="function" id="classgraphene_1_1wallet_1_1detail_1_1wallet__api__impl_1adad8fbd29126fe7068d0002f7b6e97a4" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+      <memberdef kind="function" id="classgraphene_1_1wallet_1_1detail_1_1wallet__api__impl_1a473e48c78ab92e8ee04f4ccc148b9ad2" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
         <type><ref refid="classgraphene_1_1protocol_1_1signed__transaction" kindref="compound">signed_transaction</ref></type>
         <definition>signed_transaction graphene::wallet::detail::wallet_api_impl::account_store_map</definition>
-        <argsstring>(string account, string catalog, bool remove, flat_map&lt; string, optional&lt; string &gt;&gt; key_values, bool broadcast)</argsstring>
+        <argsstring>(string account, string catalog, bool remove, flat_map&lt; string, optional&lt; string &gt; &gt; key_values, bool broadcast)</argsstring>
         <name>account_store_map</name>
+        <qualifiedname>graphene::wallet::detail::wallet_api_impl::account_store_map</qualifiedname>
         <param>
           <type>string</type>
           <declname>account</declname>
@@ -1952,7 +2045,7 @@
           <declname>remove</declname>
         </param>
         <param>
-          <type>flat_map&lt; string, optional&lt; string &gt;&gt;</type>
+          <type>flat_map&lt; string, <ref refid="classfc_1_1optional" kindref="compound">optional</ref>&lt; string &gt; &gt;</type>
           <declname>key_values</declname>
         </param>
         <param>
@@ -1965,13 +2058,14 @@
         </detaileddescription>
         <inbodydescription>
         </inbodydescription>
-        <location file="libraries/wallet/wallet_api_impl.hpp" line="311" column="23" bodyfile="libraries/wallet/wallet_account.cpp" bodystart="116" bodyend="145"/>
+        <location file="libraries/wallet/wallet_api_impl.hpp" line="311" column="23" bodyfile="libraries/wallet/wallet_account.cpp" bodystart="113" bodyend="142"/>
       </memberdef>
       <memberdef kind="function" id="classgraphene_1_1wallet_1_1detail_1_1wallet__api__impl_1a95e4740b14b17939ac075d94a0f2bdf6" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
         <type>vector&lt; <ref refid="structgraphene_1_1wallet_1_1vesting__balance__object__with__info" kindref="compound">vesting_balance_object_with_info</ref> &gt;</type>
         <definition>vector&lt; vesting_balance_object_with_info &gt; graphene::wallet::detail::wallet_api_impl::get_vesting_balances</definition>
         <argsstring>(string account_name)</argsstring>
         <name>get_vesting_balances</name>
+        <qualifiedname>graphene::wallet::detail::wallet_api_impl::get_vesting_balances</qualifiedname>
         <param>
           <type>string</type>
           <declname>account_name</declname>
@@ -1982,13 +2076,14 @@
         </detaileddescription>
         <inbodydescription>
         </inbodydescription>
-        <location file="libraries/wallet/wallet_api_impl.hpp" line="314" column="11" bodyfile="libraries/wallet/wallet_account.cpp" bodystart="289" bodyend="310"/>
+        <location file="libraries/wallet/wallet_api_impl.hpp" line="314" column="11" bodyfile="libraries/wallet/wallet_account.cpp" bodystart="286" bodyend="307"/>
       </memberdef>
       <memberdef kind="function" id="classgraphene_1_1wallet_1_1detail_1_1wallet__api__impl_1a378454a0c1c492849073878453c2d1a1" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
         <type><ref refid="classgraphene_1_1protocol_1_1signed__transaction" kindref="compound">signed_transaction</ref></type>
         <definition>signed_transaction graphene::wallet::detail::wallet_api_impl::withdraw_vesting</definition>
         <argsstring>(string witness_name, string amount, string asset_symbol, bool broadcast=false)</argsstring>
         <name>withdraw_vesting</name>
+        <qualifiedname>graphene::wallet::detail::wallet_api_impl::withdraw_vesting</qualifiedname>
         <param>
           <type>string</type>
           <declname>witness_name</declname>
@@ -2012,13 +2107,14 @@
         </detaileddescription>
         <inbodydescription>
         </inbodydescription>
-        <location file="libraries/wallet/wallet_api_impl.hpp" line="316" column="23" bodyfile="libraries/wallet/wallet_transfer.cpp" bodystart="252" bodyend="278"/>
+        <location file="libraries/wallet/wallet_api_impl.hpp" line="316" column="23" bodyfile="libraries/wallet/wallet_transfer.cpp" bodystart="246" bodyend="272"/>
       </memberdef>
       <memberdef kind="function" id="classgraphene_1_1wallet_1_1detail_1_1wallet__api__impl_1a66773548a1eff4ea04415ed1ecca13f6" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
         <type><ref refid="classgraphene_1_1protocol_1_1signed__transaction" kindref="compound">signed_transaction</ref></type>
         <definition>signed_transaction graphene::wallet::detail::wallet_api_impl::vote_for_committee_member</definition>
         <argsstring>(string voting_account, string committee_member, bool approve, bool broadcast)</argsstring>
         <name>vote_for_committee_member</name>
+        <qualifiedname>graphene::wallet::detail::wallet_api_impl::vote_for_committee_member</qualifiedname>
         <param>
           <type>string</type>
           <declname>voting_account</declname>
@@ -2041,13 +2137,14 @@
         </detaileddescription>
         <inbodydescription>
         </inbodydescription>
-        <location file="libraries/wallet/wallet_api_impl.hpp" line="319" column="23" bodyfile="libraries/wallet/wallet_voting.cpp" bodystart="282" bodyend="315"/>
+        <location file="libraries/wallet/wallet_api_impl.hpp" line="319" column="23" bodyfile="libraries/wallet/wallet_voting.cpp" bodystart="284" bodyend="317"/>
       </memberdef>
       <memberdef kind="function" id="classgraphene_1_1wallet_1_1detail_1_1wallet__api__impl_1a2f85c2938a3a15591a887788dc167f1b" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
         <type><ref refid="classgraphene_1_1protocol_1_1signed__transaction" kindref="compound">signed_transaction</ref></type>
         <definition>signed_transaction graphene::wallet::detail::wallet_api_impl::vote_for_witness</definition>
         <argsstring>(string voting_account, string witness, bool approve, bool broadcast)</argsstring>
         <name>vote_for_witness</name>
+        <qualifiedname>graphene::wallet::detail::wallet_api_impl::vote_for_witness</qualifiedname>
         <param>
           <type>string</type>
           <declname>voting_account</declname>
@@ -2070,13 +2167,14 @@
         </detaileddescription>
         <inbodydescription>
         </inbodydescription>
-        <location file="libraries/wallet/wallet_api_impl.hpp" line="322" column="23" bodyfile="libraries/wallet/wallet_voting.cpp" bodystart="317" bodyend="349"/>
+        <location file="libraries/wallet/wallet_api_impl.hpp" line="322" column="23" bodyfile="libraries/wallet/wallet_voting.cpp" bodystart="319" bodyend="351"/>
       </memberdef>
       <memberdef kind="function" id="classgraphene_1_1wallet_1_1detail_1_1wallet__api__impl_1a1e14932cd46b96429f80735965a7512f" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
         <type><ref refid="classgraphene_1_1protocol_1_1signed__transaction" kindref="compound">signed_transaction</ref></type>
         <definition>signed_transaction graphene::wallet::detail::wallet_api_impl::set_voting_proxy</definition>
         <argsstring>(string account_to_modify, optional&lt; string &gt; voting_account, bool broadcast)</argsstring>
         <name>set_voting_proxy</name>
+        <qualifiedname>graphene::wallet::detail::wallet_api_impl::set_voting_proxy</qualifiedname>
         <param>
           <type>string</type>
           <declname>account_to_modify</declname>
@@ -2095,13 +2193,14 @@
         </detaileddescription>
         <inbodydescription>
         </inbodydescription>
-        <location file="libraries/wallet/wallet_api_impl.hpp" line="325" column="23" bodyfile="libraries/wallet/wallet_voting.cpp" bodystart="351" bodyend="380"/>
+        <location file="libraries/wallet/wallet_api_impl.hpp" line="325" column="23" bodyfile="libraries/wallet/wallet_voting.cpp" bodystart="353" bodyend="382"/>
       </memberdef>
       <memberdef kind="function" id="classgraphene_1_1wallet_1_1detail_1_1wallet__api__impl_1a71b313bf560330cf76ffd6402f866d7b" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
         <type><ref refid="classgraphene_1_1protocol_1_1signed__transaction" kindref="compound">signed_transaction</ref></type>
         <definition>signed_transaction graphene::wallet::detail::wallet_api_impl::set_desired_witness_and_committee_member_count</definition>
         <argsstring>(string account_to_modify, uint16_t desired_number_of_witnesses, uint16_t desired_number_of_committee_members, bool broadcast)</argsstring>
         <name>set_desired_witness_and_committee_member_count</name>
+        <qualifiedname>graphene::wallet::detail::wallet_api_impl::set_desired_witness_and_committee_member_count</qualifiedname>
         <param>
           <type>string</type>
           <declname>account_to_modify</declname>
@@ -2124,13 +2223,14 @@
         </detaileddescription>
         <inbodydescription>
         </inbodydescription>
-        <location file="libraries/wallet/wallet_api_impl.hpp" line="328" column="23" bodyfile="libraries/wallet/wallet_voting.cpp" bodystart="382" bodyend="408"/>
+        <location file="libraries/wallet/wallet_api_impl.hpp" line="328" column="23" bodyfile="libraries/wallet/wallet_voting.cpp" bodystart="384" bodyend="410"/>
       </memberdef>
       <memberdef kind="function" id="classgraphene_1_1wallet_1_1detail_1_1wallet__api__impl_1aca6e575c034edbc7a374f2346e2f4a06" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
         <type><ref refid="classgraphene_1_1protocol_1_1signed__transaction" kindref="compound">signed_transaction</ref></type>
         <definition>signed_transaction graphene::wallet::detail::wallet_api_impl::sign_transaction</definition>
         <argsstring>(signed_transaction tx, bool broadcast=false)</argsstring>
         <name>sign_transaction</name>
+        <qualifiedname>graphene::wallet::detail::wallet_api_impl::sign_transaction</qualifiedname>
         <param>
           <type><ref refid="classgraphene_1_1protocol_1_1signed__transaction" kindref="compound">signed_transaction</ref></type>
           <declname>tx</declname>
@@ -2146,13 +2246,14 @@
         </detaileddescription>
         <inbodydescription>
         </inbodydescription>
-        <location file="libraries/wallet/wallet_api_impl.hpp" line="332" column="23" bodyfile="libraries/wallet/wallet_sign.cpp" bodystart="336" bodyend="339"/>
+        <location file="libraries/wallet/wallet_api_impl.hpp" line="332" column="23" bodyfile="libraries/wallet/wallet_sign.cpp" bodystart="332" bodyend="335"/>
       </memberdef>
       <memberdef kind="function" id="classgraphene_1_1wallet_1_1detail_1_1wallet__api__impl_1a7e493c130d7df4be8ae35d7a06505034" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
         <type><ref refid="classgraphene_1_1protocol_1_1signed__transaction" kindref="compound">signed_transaction</ref></type>
         <definition>signed_transaction graphene::wallet::detail::wallet_api_impl::sign_transaction2</definition>
         <argsstring>(signed_transaction tx, const vector&lt; public_key_type &gt; &amp;signing_keys=vector&lt; public_key_type &gt;(), bool broadcast=false)</argsstring>
         <name>sign_transaction2</name>
+        <qualifiedname>graphene::wallet::detail::wallet_api_impl::sign_transaction2</qualifiedname>
         <param>
           <type><ref refid="classgraphene_1_1protocol_1_1signed__transaction" kindref="compound">signed_transaction</ref></type>
           <declname>tx</declname>
@@ -2173,13 +2274,14 @@
         </detaileddescription>
         <inbodydescription>
         </inbodydescription>
-        <location file="libraries/wallet/wallet_api_impl.hpp" line="333" column="23" bodyfile="libraries/wallet/wallet_sign.cpp" bodystart="341" bodyend="404"/>
+        <location file="libraries/wallet/wallet_api_impl.hpp" line="333" column="23" bodyfile="libraries/wallet/wallet_sign.cpp" bodystart="337" bodyend="400"/>
       </memberdef>
       <memberdef kind="function" id="classgraphene_1_1wallet_1_1detail_1_1wallet__api__impl_1afbcf4c51890ab9bff70d6b99935326e3" prot="public" static="no" const="yes" explicit="no" inline="no" virt="non-virtual">
         <type>flat_set&lt; <ref refid="structgraphene_1_1protocol_1_1public__key__type" kindref="compound">public_key_type</ref> &gt;</type>
         <definition>flat_set&lt; public_key_type &gt; graphene::wallet::detail::wallet_api_impl::get_transaction_signers</definition>
         <argsstring>(const signed_transaction &amp;tx) const</argsstring>
         <name>get_transaction_signers</name>
+        <qualifiedname>graphene::wallet::detail::wallet_api_impl::get_transaction_signers</qualifiedname>
         <param>
           <type>const <ref refid="classgraphene_1_1protocol_1_1signed__transaction" kindref="compound">signed_transaction</ref> &amp;</type>
           <declname>tx</declname>
@@ -2190,13 +2292,14 @@
         </detaileddescription>
         <inbodydescription>
         </inbodydescription>
-        <location file="libraries/wallet/wallet_api_impl.hpp" line="337" column="13" bodyfile="libraries/wallet/wallet_sign.cpp" bodystart="489" bodyend="492"/>
+        <location file="libraries/wallet/wallet_api_impl.hpp" line="337" column="13" bodyfile="libraries/wallet/wallet_sign.cpp" bodystart="485" bodyend="488"/>
       </memberdef>
       <memberdef kind="function" id="classgraphene_1_1wallet_1_1detail_1_1wallet__api__impl_1a9de54a1db2fdf056a92f5d89ea967a41" prot="public" static="no" const="yes" explicit="no" inline="no" virt="non-virtual">
         <type>vector&lt; flat_set&lt; account_id_type &gt; &gt;</type>
         <definition>vector&lt; flat_set&lt; account_id_type &gt; &gt; graphene::wallet::detail::wallet_api_impl::get_key_references</definition>
         <argsstring>(const vector&lt; public_key_type &gt; &amp;keys) const</argsstring>
         <name>get_key_references</name>
+        <qualifiedname>graphene::wallet::detail::wallet_api_impl::get_key_references</qualifiedname>
         <param>
           <type>const vector&lt; <ref refid="structgraphene_1_1protocol_1_1public__key__type" kindref="compound">public_key_type</ref> &gt; &amp;</type>
           <declname>keys</declname>
@@ -2207,13 +2310,14 @@
         </detaileddescription>
         <inbodydescription>
         </inbodydescription>
-        <location file="libraries/wallet/wallet_api_impl.hpp" line="339" column="11" bodyfile="libraries/wallet/wallet_account.cpp" bodystart="424" bodyend="427"/>
+        <location file="libraries/wallet/wallet_api_impl.hpp" line="339" column="11" bodyfile="libraries/wallet/wallet_account.cpp" bodystart="421" bodyend="424"/>
       </memberdef>
       <memberdef kind="function" id="classgraphene_1_1wallet_1_1detail_1_1wallet__api__impl_1ad83302c62c1727b3db0573d6e3d84acf" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
         <type><ref refid="structgraphene_1_1protocol_1_1memo__data" kindref="compound">memo_data</ref></type>
         <definition>memo_data graphene::wallet::detail::wallet_api_impl::sign_memo</definition>
         <argsstring>(string from, string to, string memo)</argsstring>
         <name>sign_memo</name>
+        <qualifiedname>graphene::wallet::detail::wallet_api_impl::sign_memo</qualifiedname>
         <param>
           <type>string</type>
           <declname>from</declname>
@@ -2232,13 +2336,14 @@
         </detaileddescription>
         <inbodydescription>
         </inbodydescription>
-        <location file="libraries/wallet/wallet_api_impl.hpp" line="341" column="14" bodyfile="libraries/wallet/wallet_sign.cpp" bodystart="137" bodyend="177"/>
+        <location file="libraries/wallet/wallet_api_impl.hpp" line="341" column="14" bodyfile="libraries/wallet/wallet_sign.cpp" bodystart="133" bodyend="173"/>
       </memberdef>
       <memberdef kind="function" id="classgraphene_1_1wallet_1_1detail_1_1wallet__api__impl_1a6db86a275243dab75d2962d58fbb2f78" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
         <type>string</type>
         <definition>string graphene::wallet::detail::wallet_api_impl::read_memo</definition>
         <argsstring>(const memo_data &amp;md)</argsstring>
         <name>read_memo</name>
+        <qualifiedname>graphene::wallet::detail::wallet_api_impl::read_memo</qualifiedname>
         <param>
           <type>const <ref refid="structgraphene_1_1protocol_1_1memo__data" kindref="compound">memo_data</ref> &amp;</type>
           <declname>md</declname>
@@ -2249,13 +2354,14 @@
         </detaileddescription>
         <inbodydescription>
         </inbodydescription>
-        <location file="libraries/wallet/wallet_api_impl.hpp" line="343" column="11" bodyfile="libraries/wallet/wallet_sign.cpp" bodystart="179" bodyend="204"/>
+        <location file="libraries/wallet/wallet_api_impl.hpp" line="343" column="11" bodyfile="libraries/wallet/wallet_sign.cpp" bodystart="175" bodyend="200"/>
       </memberdef>
       <memberdef kind="function" id="classgraphene_1_1wallet_1_1detail_1_1wallet__api__impl_1a149a78921ff4bc29fe7066e032fb4be8" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
         <type><ref refid="classgraphene_1_1wallet_1_1signed__message" kindref="compound">signed_message</ref></type>
         <definition>signed_message graphene::wallet::detail::wallet_api_impl::sign_message</definition>
         <argsstring>(string signer, string message)</argsstring>
         <name>sign_message</name>
+        <qualifiedname>graphene::wallet::detail::wallet_api_impl::sign_message</qualifiedname>
         <param>
           <type>string</type>
           <declname>signer</declname>
@@ -2270,13 +2376,14 @@
         </detaileddescription>
         <inbodydescription>
         </inbodydescription>
-        <location file="libraries/wallet/wallet_api_impl.hpp" line="345" column="19" bodyfile="libraries/wallet/wallet_sign.cpp" bodystart="206" bodyend="221"/>
+        <location file="libraries/wallet/wallet_api_impl.hpp" line="345" column="19" bodyfile="libraries/wallet/wallet_sign.cpp" bodystart="202" bodyend="217"/>
       </memberdef>
       <memberdef kind="function" id="classgraphene_1_1wallet_1_1detail_1_1wallet__api__impl_1a6510f52df093595f6994cc8e71499bfa" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
         <type>bool</type>
         <definition>bool graphene::wallet::detail::wallet_api_impl::verify_message</definition>
         <argsstring>(const string &amp;message, const string &amp;account, int32_t block, const string &amp;msg_time, const fc::ecc::compact_signature &amp;sig)</argsstring>
         <name>verify_message</name>
+        <qualifiedname>graphene::wallet::detail::wallet_api_impl::verify_message</qualifiedname>
         <param>
           <type>const string &amp;</type>
           <declname>message</declname>
@@ -2303,13 +2410,14 @@
         </detaileddescription>
         <inbodydescription>
         </inbodydescription>
-        <location file="libraries/wallet/wallet_api_impl.hpp" line="347" column="9" bodyfile="libraries/wallet/wallet_sign.cpp" bodystart="223" bodyend="237"/>
+        <location file="libraries/wallet/wallet_api_impl.hpp" line="347" column="9" bodyfile="libraries/wallet/wallet_sign.cpp" bodystart="219" bodyend="233"/>
       </memberdef>
       <memberdef kind="function" id="classgraphene_1_1wallet_1_1detail_1_1wallet__api__impl_1abfc8978e080651b694c567b841135ea5" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
         <type>bool</type>
         <definition>bool graphene::wallet::detail::wallet_api_impl::verify_signed_message</definition>
         <argsstring>(const signed_message &amp;message)</argsstring>
         <name>verify_signed_message</name>
+        <qualifiedname>graphene::wallet::detail::wallet_api_impl::verify_signed_message</qualifiedname>
         <param>
           <type>const <ref refid="classgraphene_1_1wallet_1_1signed__message" kindref="compound">signed_message</ref> &amp;</type>
           <declname>message</declname>
@@ -2320,13 +2428,14 @@
         </detaileddescription>
         <inbodydescription>
         </inbodydescription>
-        <location file="libraries/wallet/wallet_api_impl.hpp" line="350" column="9" bodyfile="libraries/wallet/wallet_sign.cpp" bodystart="239" bodyend="251"/>
+        <location file="libraries/wallet/wallet_api_impl.hpp" line="350" column="9" bodyfile="libraries/wallet/wallet_sign.cpp" bodystart="235" bodyend="247"/>
       </memberdef>
       <memberdef kind="function" id="classgraphene_1_1wallet_1_1detail_1_1wallet__api__impl_1a1d3766af056e10a9d0a0622e43df89ec" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
         <type>bool</type>
         <definition>bool graphene::wallet::detail::wallet_api_impl::verify_encapsulated_message</definition>
         <argsstring>(const string &amp;message)</argsstring>
         <name>verify_encapsulated_message</name>
+        <qualifiedname>graphene::wallet::detail::wallet_api_impl::verify_encapsulated_message</qualifiedname>
         <param>
           <type>const string &amp;</type>
           <declname>message</declname>
@@ -2337,13 +2446,14 @@
         </detaileddescription>
         <inbodydescription>
         </inbodydescription>
-        <location file="libraries/wallet/wallet_api_impl.hpp" line="352" column="9" bodyfile="libraries/wallet/wallet_sign.cpp" bodystart="273" bodyend="299"/>
+        <location file="libraries/wallet/wallet_api_impl.hpp" line="352" column="9" bodyfile="libraries/wallet/wallet_sign.cpp" bodystart="269" bodyend="295"/>
       </memberdef>
       <memberdef kind="function" id="classgraphene_1_1wallet_1_1detail_1_1wallet__api__impl_1ab8136d37177f8d25c6f425065d12abdc" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
         <type><ref refid="classgraphene_1_1protocol_1_1signed__transaction" kindref="compound">signed_transaction</ref></type>
         <definition>signed_transaction graphene::wallet::detail::wallet_api_impl::sell_asset</definition>
         <argsstring>(string seller_account, string amount_to_sell, string symbol_to_sell, string min_to_receive, string symbol_to_receive, uint32_t timeout_sec=0, bool fill_or_kill=false, bool broadcast=false)</argsstring>
         <name>sell_asset</name>
+        <qualifiedname>graphene::wallet::detail::wallet_api_impl::sell_asset</qualifiedname>
         <param>
           <type>string</type>
           <declname>seller_account</declname>
@@ -2385,13 +2495,14 @@
         </detaileddescription>
         <inbodydescription>
         </inbodydescription>
-        <location file="libraries/wallet/wallet_api_impl.hpp" line="354" column="23" bodyfile="libraries/wallet/wallet_transfer.cpp" bodystart="192" bodyend="212"/>
+        <location file="libraries/wallet/wallet_api_impl.hpp" line="354" column="23" bodyfile="libraries/wallet/wallet_transfer.cpp" bodystart="186" bodyend="206"/>
       </memberdef>
       <memberdef kind="function" id="classgraphene_1_1wallet_1_1detail_1_1wallet__api__impl_1a748967f0609e58e2f9ac49b0a5d49145" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
         <type><ref refid="classgraphene_1_1protocol_1_1signed__transaction" kindref="compound">signed_transaction</ref></type>
         <definition>signed_transaction graphene::wallet::detail::wallet_api_impl::borrow_asset_ext</definition>
         <argsstring>(string seller_name, string amount_to_borrow, string asset_symbol, string amount_of_collateral, call_order_update_operation::extensions_type extensions, bool broadcast=false)</argsstring>
         <name>borrow_asset_ext</name>
+        <qualifiedname>graphene::wallet::detail::wallet_api_impl::borrow_asset_ext</qualifiedname>
         <param>
           <type>string</type>
           <declname>seller_name</declname>
@@ -2423,13 +2534,14 @@
         </detaileddescription>
         <inbodydescription>
         </inbodydescription>
-        <location file="libraries/wallet/wallet_api_impl.hpp" line="358" column="23" bodyfile="libraries/wallet/wallet_transfer.cpp" bodystart="214" bodyend="235"/>
+        <location file="libraries/wallet/wallet_api_impl.hpp" line="358" column="23" bodyfile="libraries/wallet/wallet_transfer.cpp" bodystart="208" bodyend="229"/>
       </memberdef>
       <memberdef kind="function" id="classgraphene_1_1wallet_1_1detail_1_1wallet__api__impl_1a2fd9d442d40beb793d585e3779c593ef" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
         <type><ref refid="classgraphene_1_1protocol_1_1signed__transaction" kindref="compound">signed_transaction</ref></type>
         <definition>signed_transaction graphene::wallet::detail::wallet_api_impl::cancel_order</definition>
         <argsstring>(const limit_order_id_type &amp;order_id, bool broadcast=false)</argsstring>
         <name>cancel_order</name>
+        <qualifiedname>graphene::wallet::detail::wallet_api_impl::cancel_order</qualifiedname>
         <param>
           <type>const limit_order_id_type &amp;</type>
           <declname>order_id</declname>
@@ -2445,13 +2557,14 @@
         </detaileddescription>
         <inbodydescription>
         </inbodydescription>
-        <location file="libraries/wallet/wallet_api_impl.hpp" line="362" column="23" bodyfile="libraries/wallet/wallet_transfer.cpp" bodystart="237" bodyend="250"/>
+        <location file="libraries/wallet/wallet_api_impl.hpp" line="362" column="23" bodyfile="libraries/wallet/wallet_transfer.cpp" bodystart="231" bodyend="244"/>
       </memberdef>
       <memberdef kind="function" id="classgraphene_1_1wallet_1_1detail_1_1wallet__api__impl_1af6a4a05a1af2471c2f0d55827c1c1e64" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
         <type><ref refid="classgraphene_1_1protocol_1_1signed__transaction" kindref="compound">signed_transaction</ref></type>
         <definition>signed_transaction graphene::wallet::detail::wallet_api_impl::transfer</definition>
         <argsstring>(string from, string to, string amount, string asset_symbol, string memo, bool broadcast=false)</argsstring>
         <name>transfer</name>
+        <qualifiedname>graphene::wallet::detail::wallet_api_impl::transfer</qualifiedname>
         <param>
           <type>string</type>
           <declname>from</declname>
@@ -2483,13 +2596,14 @@
         </detaileddescription>
         <inbodydescription>
         </inbodydescription>
-        <location file="libraries/wallet/wallet_api_impl.hpp" line="364" column="23" bodyfile="libraries/wallet/wallet_transfer.cpp" bodystart="57" bodyend="90"/>
+        <location file="libraries/wallet/wallet_api_impl.hpp" line="364" column="23" bodyfile="libraries/wallet/wallet_transfer.cpp" bodystart="51" bodyend="84"/>
       </memberdef>
       <memberdef kind="function" id="classgraphene_1_1wallet_1_1detail_1_1wallet__api__impl_1aaf20ad4b3c3c4d51d2a09f4ed3ed8e6a" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
         <type><ref refid="classgraphene_1_1protocol_1_1signed__transaction" kindref="compound">signed_transaction</ref></type>
         <definition>signed_transaction graphene::wallet::detail::wallet_api_impl::issue_asset</definition>
         <argsstring>(string to_account, string amount, string symbol, string memo, bool broadcast=false)</argsstring>
         <name>issue_asset</name>
+        <qualifiedname>graphene::wallet::detail::wallet_api_impl::issue_asset</qualifiedname>
         <param>
           <type>string</type>
           <declname>to_account</declname>
@@ -2524,6 +2638,7 @@
         <definition>std::map&lt; string, std::function&lt; string(const fc::variant &amp;, const fc::variants &amp;) &gt;, std::less&lt;&gt; &gt; graphene::wallet::detail::wallet_api_impl::get_result_formatters</definition>
         <argsstring>() const</argsstring>
         <name>get_result_formatters</name>
+        <qualifiedname>graphene::wallet::detail::wallet_api_impl::get_result_formatters</qualifiedname>
         <briefdescription>
         </briefdescription>
         <detaileddescription>
@@ -2537,6 +2652,7 @@
         <definition>signed_transaction graphene::wallet::detail::wallet_api_impl::propose_parameter_change</definition>
         <argsstring>(const string &amp;proposing_account, fc::time_point_sec expiration_time, const variant_object &amp;changed_values, bool broadcast=false)</argsstring>
         <name>propose_parameter_change</name>
+        <qualifiedname>graphene::wallet::detail::wallet_api_impl::propose_parameter_change</qualifiedname>
         <param>
           <type>const string &amp;</type>
           <declname>proposing_account</declname>
@@ -2546,7 +2662,7 @@
           <declname>expiration_time</declname>
         </param>
         <param>
-          <type>const variant_object &amp;</type>
+          <type>const <ref refid="classfc_1_1variant__object" kindref="compound">variant_object</ref> &amp;</type>
           <declname>changed_values</declname>
         </param>
         <param>
@@ -2560,13 +2676,14 @@
         </detaileddescription>
         <inbodydescription>
         </inbodydescription>
-        <location file="libraries/wallet/wallet_api_impl.hpp" line="373" column="23" bodyfile="libraries/wallet/wallet_voting.cpp" bodystart="410" bodyend="439"/>
+        <location file="libraries/wallet/wallet_api_impl.hpp" line="373" column="23" bodyfile="libraries/wallet/wallet_voting.cpp" bodystart="412" bodyend="441"/>
       </memberdef>
       <memberdef kind="function" id="classgraphene_1_1wallet_1_1detail_1_1wallet__api__impl_1a463772cd2a9b5cbe7526d9ac5ace630b" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
         <type><ref refid="classgraphene_1_1protocol_1_1signed__transaction" kindref="compound">signed_transaction</ref></type>
         <definition>signed_transaction graphene::wallet::detail::wallet_api_impl::propose_fee_change</definition>
         <argsstring>(const string &amp;proposing_account, fc::time_point_sec expiration_time, const variant_object &amp;changed_fees, bool broadcast=false)</argsstring>
         <name>propose_fee_change</name>
+        <qualifiedname>graphene::wallet::detail::wallet_api_impl::propose_fee_change</qualifiedname>
         <param>
           <type>const string &amp;</type>
           <declname>proposing_account</declname>
@@ -2576,7 +2693,7 @@
           <declname>expiration_time</declname>
         </param>
         <param>
-          <type>const variant_object &amp;</type>
+          <type>const <ref refid="classfc_1_1variant__object" kindref="compound">variant_object</ref> &amp;</type>
           <declname>changed_fees</declname>
         </param>
         <param>
@@ -2590,13 +2707,14 @@
         </detaileddescription>
         <inbodydescription>
         </inbodydescription>
-        <location file="libraries/wallet/wallet_api_impl.hpp" line="376" column="23" bodyfile="libraries/wallet/wallet_voting.cpp" bodystart="441" bodyend="518"/>
+        <location file="libraries/wallet/wallet_api_impl.hpp" line="376" column="23" bodyfile="libraries/wallet/wallet_voting.cpp" bodystart="443" bodyend="520"/>
       </memberdef>
       <memberdef kind="function" id="classgraphene_1_1wallet_1_1detail_1_1wallet__api__impl_1ac5c00d5de5f1e93f6d1c636a83bf1605" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
         <type><ref refid="classgraphene_1_1protocol_1_1signed__transaction" kindref="compound">signed_transaction</ref></type>
         <definition>signed_transaction graphene::wallet::detail::wallet_api_impl::approve_proposal</definition>
         <argsstring>(const string &amp;fee_paying_account, const string &amp;proposal_id, const approval_delta &amp;delta, bool broadcast=false)</argsstring>
         <name>approve_proposal</name>
+        <qualifiedname>graphene::wallet::detail::wallet_api_impl::approve_proposal</qualifiedname>
         <param>
           <type>const string &amp;</type>
           <declname>fee_paying_account</declname>
@@ -2620,13 +2738,14 @@
         </detaileddescription>
         <inbodydescription>
         </inbodydescription>
-        <location file="libraries/wallet/wallet_api_impl.hpp" line="379" column="23" bodyfile="libraries/wallet/wallet_sign.cpp" bodystart="494" bodyend="522"/>
+        <location file="libraries/wallet/wallet_api_impl.hpp" line="379" column="23" bodyfile="libraries/wallet/wallet_sign.cpp" bodystart="490" bodyend="518"/>
       </memberdef>
       <memberdef kind="function" id="classgraphene_1_1wallet_1_1detail_1_1wallet__api__impl_1ace09876139ef11b893a9e579299089ff" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
         <type>void</type>
         <definition>void graphene::wallet::detail::wallet_api_impl::dbg_make_uia</definition>
         <argsstring>(string creator, string symbol)</argsstring>
         <name>dbg_make_uia</name>
+        <qualifiedname>graphene::wallet::detail::wallet_api_impl::dbg_make_uia</qualifiedname>
         <param>
           <type>string</type>
           <declname>creator</declname>
@@ -2648,6 +2767,7 @@
         <definition>void graphene::wallet::detail::wallet_api_impl::dbg_make_mia</definition>
         <argsstring>(string creator, string symbol)</argsstring>
         <name>dbg_make_mia</name>
+        <qualifiedname>graphene::wallet::detail::wallet_api_impl::dbg_make_mia</qualifiedname>
         <param>
           <type>string</type>
           <declname>creator</declname>
@@ -2669,6 +2789,7 @@
         <definition>void graphene::wallet::detail::wallet_api_impl::dbg_push_blocks</definition>
         <argsstring>(const std::string &amp;src_filename, uint32_t count)</argsstring>
         <name>dbg_push_blocks</name>
+        <qualifiedname>graphene::wallet::detail::wallet_api_impl::dbg_push_blocks</qualifiedname>
         <param>
           <type>const std::string &amp;</type>
           <declname>src_filename</declname>
@@ -2690,6 +2811,7 @@
         <definition>void graphene::wallet::detail::wallet_api_impl::dbg_generate_blocks</definition>
         <argsstring>(const std::string &amp;debug_wif_key, uint32_t count)</argsstring>
         <name>dbg_generate_blocks</name>
+        <qualifiedname>graphene::wallet::detail::wallet_api_impl::dbg_generate_blocks</qualifiedname>
         <param>
           <type>const std::string &amp;</type>
           <declname>debug_wif_key</declname>
@@ -2711,6 +2833,7 @@
         <definition>void graphene::wallet::detail::wallet_api_impl::dbg_stream_json_objects</definition>
         <argsstring>(const std::string &amp;filename)</argsstring>
         <name>dbg_stream_json_objects</name>
+        <qualifiedname>graphene::wallet::detail::wallet_api_impl::dbg_stream_json_objects</qualifiedname>
         <param>
           <type>const std::string &amp;</type>
           <declname>filename</declname>
@@ -2728,6 +2851,7 @@
         <definition>void graphene::wallet::detail::wallet_api_impl::dbg_update_object</definition>
         <argsstring>(const fc::variant_object &amp;update)</argsstring>
         <name>dbg_update_object</name>
+        <qualifiedname>graphene::wallet::detail::wallet_api_impl::dbg_update_object</qualifiedname>
         <param>
           <type>const <ref refid="classfc_1_1variant__object" kindref="compound">fc::variant_object</ref> &amp;</type>
           <declname>update</declname>
@@ -2745,19 +2869,21 @@
         <definition>void graphene::wallet::detail::wallet_api_impl::use_network_node_api</definition>
         <argsstring>()</argsstring>
         <name>use_network_node_api</name>
+        <qualifiedname>graphene::wallet::detail::wallet_api_impl::use_network_node_api</qualifiedname>
         <briefdescription>
         </briefdescription>
         <detaileddescription>
         </detaileddescription>
         <inbodydescription>
         </inbodydescription>
-        <location file="libraries/wallet/wallet_api_impl.hpp" line="394" column="9" bodyfile="libraries/wallet/wallet_network.cpp" bodystart="125" bodyend="141"/>
+        <location file="libraries/wallet/wallet_api_impl.hpp" line="394" column="9" bodyfile="libraries/wallet/wallet_network.cpp" bodystart="119" bodyend="135"/>
       </memberdef>
       <memberdef kind="function" id="classgraphene_1_1wallet_1_1detail_1_1wallet__api__impl_1a6aff9e87dc4fbc78419cabb67d8a3b31" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
         <type>void</type>
         <definition>void graphene::wallet::detail::wallet_api_impl::use_debug_api</definition>
         <argsstring>()</argsstring>
         <name>use_debug_api</name>
+        <qualifiedname>graphene::wallet::detail::wallet_api_impl::use_debug_api</qualifiedname>
         <briefdescription>
         </briefdescription>
         <detaileddescription>
@@ -2771,6 +2897,7 @@
         <definition>void graphene::wallet::detail::wallet_api_impl::network_add_nodes</definition>
         <argsstring>(const vector&lt; string &gt; &amp;nodes)</argsstring>
         <name>network_add_nodes</name>
+        <qualifiedname>graphene::wallet::detail::wallet_api_impl::network_add_nodes</qualifiedname>
         <param>
           <type>const vector&lt; string &gt; &amp;</type>
           <declname>nodes</declname>
@@ -2781,26 +2908,28 @@
         </detaileddescription>
         <inbodydescription>
         </inbodydescription>
-        <location file="libraries/wallet/wallet_api_impl.hpp" line="398" column="9" bodyfile="libraries/wallet/wallet_network.cpp" bodystart="38" bodyend="45"/>
+        <location file="libraries/wallet/wallet_api_impl.hpp" line="398" column="9" bodyfile="libraries/wallet/wallet_network.cpp" bodystart="32" bodyend="39"/>
       </memberdef>
       <memberdef kind="function" id="classgraphene_1_1wallet_1_1detail_1_1wallet__api__impl_1a17b042fbe5e18f3ceb85c889bff679a2" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
         <type>vector&lt; <ref refid="classfc_1_1variant" kindref="compound">variant</ref> &gt;</type>
         <definition>vector&lt; variant &gt; graphene::wallet::detail::wallet_api_impl::network_get_connected_peers</definition>
         <argsstring>()</argsstring>
         <name>network_get_connected_peers</name>
+        <qualifiedname>graphene::wallet::detail::wallet_api_impl::network_get_connected_peers</qualifiedname>
         <briefdescription>
         </briefdescription>
         <detaileddescription>
         </detaileddescription>
         <inbodydescription>
         </inbodydescription>
-        <location file="libraries/wallet/wallet_api_impl.hpp" line="400" column="11" bodyfile="libraries/wallet/wallet_network.cpp" bodystart="47" bodyend="60"/>
+        <location file="libraries/wallet/wallet_api_impl.hpp" line="400" column="11" bodyfile="libraries/wallet/wallet_network.cpp" bodystart="41" bodyend="54"/>
       </memberdef>
       <memberdef kind="function" id="classgraphene_1_1wallet_1_1detail_1_1wallet__api__impl_1ac2a27e6fb5d8d57eb69b15b4dde6e081" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
         <type>void</type>
         <definition>void graphene::wallet::detail::wallet_api_impl::flood_network</definition>
         <argsstring>(string prefix, uint32_t number_of_transactions)</argsstring>
         <name>flood_network</name>
+        <qualifiedname>graphene::wallet::detail::wallet_api_impl::flood_network</qualifiedname>
         <param>
           <type>string</type>
           <declname>prefix</declname>
@@ -2815,13 +2944,14 @@
         </detaileddescription>
         <inbodydescription>
         </inbodydescription>
-        <location file="libraries/wallet/wallet_api_impl.hpp" line="402" column="9" bodyfile="libraries/wallet/wallet_network.cpp" bodystart="62" bodyend="110"/>
+        <location file="libraries/wallet/wallet_api_impl.hpp" line="402" column="9" bodyfile="libraries/wallet/wallet_network.cpp" bodystart="56" bodyend="104"/>
       </memberdef>
       <memberdef kind="function" id="classgraphene_1_1wallet_1_1detail_1_1wallet__api__impl_1a465f82f5e3c7834b969f8041520d27b5" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
         <type><ref refid="group__operations_1gad4674c1a800a9c624a13e1243dcbe967" kindref="member">operation</ref></type>
         <definition>operation graphene::wallet::detail::wallet_api_impl::get_prototype_operation</definition>
         <argsstring>(string operation_name)</argsstring>
         <name>get_prototype_operation</name>
+        <qualifiedname>graphene::wallet::detail::wallet_api_impl::get_prototype_operation</qualifiedname>
         <param>
           <type>string</type>
           <declname>operation_name</declname>
@@ -2832,15 +2962,16 @@
         </detaileddescription>
         <inbodydescription>
         </inbodydescription>
-        <location file="libraries/wallet/wallet_api_impl.hpp" line="404" column="14" bodyfile="libraries/wallet/wallet_api_impl.cpp" bodystart="203" bodyend="209"/>
+        <location file="libraries/wallet/wallet_api_impl.hpp" line="404" column="14" bodyfile="libraries/wallet/wallet_api_impl.cpp" bodystart="199" bodyend="205"/>
       </memberdef>
-      </sectiondef>
-      <sectiondef kind="private-static-func">
+    </sectiondef>
+    <sectiondef kind="private-static-func">
       <memberdef kind="function" id="classgraphene_1_1wallet_1_1detail_1_1wallet__api__impl_1a46dc6eca464d3fc8810806b43681d569" prot="private" static="yes" const="no" explicit="no" inline="no" virt="non-virtual">
         <type><ref refid="namespacegraphene_1_1protocol_1a8edbef4035c72a541a106ad51d004606" kindref="member">htlc_hash</ref></type>
         <definition>htlc_hash graphene::wallet::detail::wallet_api_impl::do_hash</definition>
         <argsstring>(const string &amp;algorithm, const std::string &amp;hash)</argsstring>
         <name>do_hash</name>
+        <qualifiedname>graphene::wallet::detail::wallet_api_impl::do_hash</qualifiedname>
         <param>
           <type>const string &amp;</type>
           <declname>algorithm</declname>
@@ -2855,41 +2986,44 @@
         </detaileddescription>
         <inbodydescription>
         </inbodydescription>
-        <location file="libraries/wallet/wallet_api_impl.hpp" line="426" column="21" bodyfile="libraries/wallet/wallet_transfer.cpp" bodystart="42" bodyend="55"/>
+        <location file="libraries/wallet/wallet_api_impl.hpp" line="426" column="21" bodyfile="libraries/wallet/wallet_transfer.cpp" bodystart="36" bodyend="49"/>
       </memberdef>
-      </sectiondef>
-      <sectiondef kind="private-func">
+    </sectiondef>
+    <sectiondef kind="private-func">
       <memberdef kind="function" id="classgraphene_1_1wallet_1_1detail_1_1wallet__api__impl_1a77382a587689218a206bcfb9935c6a7f" prot="private" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
         <type>void</type>
         <definition>void graphene::wallet::detail::wallet_api_impl::enable_umask_protection</definition>
         <argsstring>()</argsstring>
         <name>enable_umask_protection</name>
+        <qualifiedname>graphene::wallet::detail::wallet_api_impl::enable_umask_protection</qualifiedname>
         <briefdescription>
         </briefdescription>
         <detaileddescription>
         </detaileddescription>
         <inbodydescription>
         </inbodydescription>
-        <location file="libraries/wallet/wallet_api_impl.hpp" line="428" column="9" bodyfile="libraries/wallet/wallet_api_impl.cpp" bodystart="254" bodyend="259"/>
+        <location file="libraries/wallet/wallet_api_impl.hpp" line="428" column="9" bodyfile="libraries/wallet/wallet_api_impl.cpp" bodystart="250" bodyend="255"/>
       </memberdef>
       <memberdef kind="function" id="classgraphene_1_1wallet_1_1detail_1_1wallet__api__impl_1a904bcfbec959c02f1c36695096696d49" prot="private" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
         <type>void</type>
         <definition>void graphene::wallet::detail::wallet_api_impl::disable_umask_protection</definition>
         <argsstring>()</argsstring>
         <name>disable_umask_protection</name>
+        <qualifiedname>graphene::wallet::detail::wallet_api_impl::disable_umask_protection</qualifiedname>
         <briefdescription>
         </briefdescription>
         <detaileddescription>
         </detaileddescription>
         <inbodydescription>
         </inbodydescription>
-        <location file="libraries/wallet/wallet_api_impl.hpp" line="430" column="9" bodyfile="libraries/wallet/wallet_api_impl.cpp" bodystart="261" bodyend="266"/>
+        <location file="libraries/wallet/wallet_api_impl.hpp" line="430" column="9" bodyfile="libraries/wallet/wallet_api_impl.cpp" bodystart="257" bodyend="262"/>
       </memberdef>
       <memberdef kind="function" id="classgraphene_1_1wallet_1_1detail_1_1wallet__api__impl_1ae90d1f7262f7d568668dd8cbe6afabf7" prot="private" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
         <type>int</type>
         <definition>int graphene::wallet::detail::wallet_api_impl::find_first_unused_derived_key_index</definition>
         <argsstring>(const fc::ecc::private_key &amp;parent_key)</argsstring>
         <name>find_first_unused_derived_key_index</name>
+        <qualifiedname>graphene::wallet::detail::wallet_api_impl::find_first_unused_derived_key_index</qualifiedname>
         <param>
           <type>const <ref refid="classfc_1_1ecc_1_1private__key" kindref="compound">fc::ecc::private_key</ref> &amp;</type>
           <declname>parent_key</declname>
@@ -2900,13 +3034,14 @@
         </detaileddescription>
         <inbodydescription>
         </inbodydescription>
-        <location file="libraries/wallet/wallet_api_impl.hpp" line="436" column="8" bodyfile="libraries/wallet/wallet_api_impl.cpp" bodystart="223" bodyend="252"/>
+        <location file="libraries/wallet/wallet_api_impl.hpp" line="436" column="8" bodyfile="libraries/wallet/wallet_api_impl.cpp" bodystart="219" bodyend="248"/>
       </memberdef>
       <memberdef kind="function" id="classgraphene_1_1wallet_1_1detail_1_1wallet__api__impl_1a4fafaaad328e0c949c8b04b2422e9caa" prot="private" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
         <type>void</type>
         <definition>void graphene::wallet::detail::wallet_api_impl::claim_registered_account</definition>
         <argsstring>(const graphene::chain::account_object &amp;account)</argsstring>
         <name>claim_registered_account</name>
+        <qualifiedname>graphene::wallet::detail::wallet_api_impl::claim_registered_account</qualifiedname>
         <param>
           <type>const <ref refid="classgraphene_1_1chain_1_1account__object" kindref="compound">graphene::chain::account_object</ref> &amp;</type>
           <declname>account</declname>
@@ -2917,13 +3052,14 @@
         </detaileddescription>
         <inbodydescription>
         </inbodydescription>
-        <location file="libraries/wallet/wallet_api_impl.hpp" line="438" column="9" bodyfile="libraries/wallet/wallet_account.cpp" bodystart="147" bodyend="174"/>
+        <location file="libraries/wallet/wallet_api_impl.hpp" line="438" column="9" bodyfile="libraries/wallet/wallet_account.cpp" bodystart="144" bodyend="171"/>
       </memberdef>
       <memberdef kind="function" id="classgraphene_1_1wallet_1_1detail_1_1wallet__api__impl_1ac3875698d5f8040f633191d6659890dd" prot="private" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
         <type>void</type>
         <definition>void graphene::wallet::detail::wallet_api_impl::claim_registered_witness</definition>
         <argsstring>(const std::string &amp;witness_name)</argsstring>
         <name>claim_registered_witness</name>
+        <qualifiedname>graphene::wallet::detail::wallet_api_impl::claim_registered_witness</qualifiedname>
         <param>
           <type>const std::string &amp;</type>
           <declname>witness_name</declname>
@@ -2934,184 +3070,203 @@
         </detaileddescription>
         <inbodydescription>
         </inbodydescription>
-        <location file="libraries/wallet/wallet_api_impl.hpp" line="442" column="9" bodyfile="libraries/wallet/wallet_account.cpp" bodystart="178" bodyend="191"/>
+        <location file="libraries/wallet/wallet_api_impl.hpp" line="442" column="9" bodyfile="libraries/wallet/wallet_account.cpp" bodystart="175" bodyend="188"/>
       </memberdef>
       <memberdef kind="function" id="classgraphene_1_1wallet_1_1detail_1_1wallet__api__impl_1a90981cfa47e79a5007ec6181443eef30" prot="private" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
         <type>void</type>
         <definition>void graphene::wallet::detail::wallet_api_impl::resync</definition>
         <argsstring>()</argsstring>
         <name>resync</name>
+        <qualifiedname>graphene::wallet::detail::wallet_api_impl::resync</qualifiedname>
         <briefdescription>
         </briefdescription>
         <detaileddescription>
         </detaileddescription>
         <inbodydescription>
         </inbodydescription>
-        <location file="libraries/wallet/wallet_api_impl.hpp" line="445" column="9" bodyfile="libraries/wallet/wallet_api_impl.cpp" bodystart="309" bodyend="356"/>
+        <location file="libraries/wallet/wallet_api_impl.hpp" line="445" column="9" bodyfile="libraries/wallet/wallet_api_impl.cpp" bodystart="305" bodyend="352"/>
       </memberdef>
       <memberdef kind="function" id="classgraphene_1_1wallet_1_1detail_1_1wallet__api__impl_1adbde996c4e8e734e8c719d6e890d1522" prot="private" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
         <type>void</type>
         <definition>void graphene::wallet::detail::wallet_api_impl::init_prototype_ops</definition>
         <argsstring>()</argsstring>
         <name>init_prototype_ops</name>
+        <qualifiedname>graphene::wallet::detail::wallet_api_impl::init_prototype_ops</qualifiedname>
         <briefdescription>
         </briefdescription>
         <detaileddescription>
         </detaileddescription>
         <inbodydescription>
         </inbodydescription>
-        <location file="libraries/wallet/wallet_api_impl.hpp" line="447" column="9" bodyfile="libraries/wallet/wallet_api_impl.cpp" bodystart="211" bodyend="221"/>
+        <location file="libraries/wallet/wallet_api_impl.hpp" line="447" column="9" bodyfile="libraries/wallet/wallet_api_impl.cpp" bodystart="207" bodyend="217"/>
       </memberdef>
-      </sectiondef>
+    </sectiondef>
     <briefdescription>
     </briefdescription>
     <detaileddescription>
     </detaileddescription>
     <collaborationgraph>
-      <node id="10">
-        <label>fc::api&lt; graphene::app::history_api &gt;</label>
-        <link refid="classfc_1_1api"/>
-      </node>
-      <node id="9">
+      <node id="18">
         <label>fc::api&lt; graphene::app::custom_operations_api &gt;</label>
         <link refid="classfc_1_1api"/>
-      </node>
-      <node id="19">
-        <label>vector&lt; string &gt;</label>
-      </node>
-      <node id="5">
-        <label>vector&lt; char &gt;</label>
-      </node>
-      <node id="14">
-        <label>fc::optional&lt; fc::api&lt; graphene::app::network_node_api &gt; &gt;</label>
-        <link refid="classfc_1_1optional"/>
-      </node>
-      <node id="6">
-        <label>string</label>
-      </node>
-      <node id="21">
-        <label>map&lt; graphene::protocol::public_key_type, string &gt;</label>
-      </node>
-      <node id="4">
-        <label>map&lt; account_id_type, set&lt; public_key_type &gt; &gt;</label>
-      </node>
-      <node id="12">
-        <label>fc::api&lt; graphene::app::login_api &gt;</label>
-        <link refid="classfc_1_1api"/>
-      </node>
-      <node id="20">
-        <label>fc::sha512</label>
-        <link refid="classfc_1_1sha512"/>
-      </node>
-      <node id="3">
-        <label>graphene::wallet::wallet_data</label>
-        <link refid="structgraphene_1_1wallet_1_1wallet__data"/>
-        <childnode refid="4" relation="usage">
-          <edgelabel>extra_keys</edgelabel>
-        </childnode>
-        <childnode refid="5" relation="usage">
-          <edgelabel>cipher_keys</edgelabel>
-        </childnode>
-        <childnode refid="6" relation="usage">
-          <edgelabel>ws_password</edgelabel>
-          <edgelabel>ws_server</edgelabel>
-          <edgelabel>ws_user</edgelabel>
-        </childnode>
-        <childnode refid="7" relation="usage">
-          <edgelabel>pending_witness_registrations</edgelabel>
-        </childnode>
-        <childnode refid="8" relation="usage">
-          <edgelabel>pending_account_registrations</edgelabel>
-        </childnode>
-      </node>
-      <node id="2">
-        <label>fc::api&lt; graphene::app::network_broadcast_api &gt;</label>
-        <link refid="classfc_1_1api"/>
-      </node>
-      <node id="11">
-        <label>fc::optional&lt; fc::api&lt; graphene::debug_witness::debug_api &gt; &gt;</label>
-        <link refid="classfc_1_1optional"/>
-      </node>
-      <node id="16">
-        <label>graphene::wallet::wallet_api</label>
-        <link refid="classgraphene_1_1wallet_1_1wallet__api"/>
-      </node>
-      <node id="17">
-        <label>fc::sha256</label>
-        <link refid="classfc_1_1sha256"/>
-      </node>
-      <node id="1">
-        <label>graphene::wallet::detail::wallet_api_impl</label>
-        <link refid="classgraphene_1_1wallet_1_1detail_1_1wallet__api__impl"/>
-        <childnode refid="2" relation="usage">
-          <edgelabel>_remote_net_broadcast</edgelabel>
-        </childnode>
-        <childnode refid="3" relation="usage">
-          <edgelabel>_wallet</edgelabel>
-        </childnode>
-        <childnode refid="9" relation="usage">
-          <edgelabel>_custom_operations</edgelabel>
-        </childnode>
-        <childnode refid="10" relation="usage">
-          <edgelabel>_remote_hist</edgelabel>
-        </childnode>
-        <childnode refid="11" relation="usage">
-          <edgelabel>_remote_debug</edgelabel>
-        </childnode>
-        <childnode refid="12" relation="usage">
-          <edgelabel>_remote_api</edgelabel>
-        </childnode>
-        <childnode refid="13" relation="usage">
-          <edgelabel>method_documentation</edgelabel>
-        </childnode>
-        <childnode refid="14" relation="usage">
-          <edgelabel>_remote_net_node</edgelabel>
-        </childnode>
-        <childnode refid="15" relation="usage">
-          <edgelabel>_remote_db</edgelabel>
-        </childnode>
-        <childnode refid="16" relation="usage">
-          <edgelabel>self</edgelabel>
-        </childnode>
-        <childnode refid="6" relation="usage">
-          <edgelabel>_wallet_filename</edgelabel>
-        </childnode>
-        <childnode refid="17" relation="usage">
-          <edgelabel>_chain_id</edgelabel>
-        </childnode>
-        <childnode refid="18" relation="usage">
-          <edgelabel>_operation_which_map</edgelabel>
-        </childnode>
-        <childnode refid="20" relation="usage">
-          <edgelabel>_checksum</edgelabel>
-        </childnode>
-        <childnode refid="21" relation="usage">
-          <edgelabel>_keys</edgelabel>
+        <childnode refid="14" relation="public-inheritance">
         </childnode>
       </node>
       <node id="15">
         <label>fc::api&lt; graphene::app::database_api &gt;</label>
         <link refid="classfc_1_1api"/>
+        <childnode refid="14" relation="public-inheritance">
+        </childnode>
       </node>
-      <node id="8">
-        <label>map&lt; string, vector&lt; string &gt; &gt;</label>
-      </node>
-      <node id="7">
-        <label>map&lt; string, string &gt;</label>
-      </node>
-      <node id="18">
-        <label>graphene::wallet::static_variant_map</label>
-        <link refid="structgraphene_1_1wallet_1_1static__variant__map"/>
-        <childnode refid="19" relation="usage">
-          <edgelabel>which_to_name</edgelabel>
+      <node id="17">
+        <label>fc::api&lt; graphene::app::history_api &gt;</label>
+        <link refid="classfc_1_1api"/>
+        <childnode refid="14" relation="public-inheritance">
         </childnode>
       </node>
       <node id="13">
+        <label>fc::api&lt; graphene::app::login_api &gt;</label>
+        <link refid="classfc_1_1api"/>
+        <childnode refid="14" relation="public-inheritance">
+        </childnode>
+      </node>
+      <node id="16">
+        <label>fc::api&lt; graphene::app::network_broadcast_api &gt;</label>
+        <link refid="classfc_1_1api"/>
+        <childnode refid="14" relation="public-inheritance">
+        </childnode>
+      </node>
+      <node id="14">
+        <label>fc::api_base</label>
+        <link refid="classfc_1_1api__base"/>
+      </node>
+      <node id="6">
+        <label>fc::sha256</label>
+        <link refid="classfc_1_1sha256"/>
+      </node>
+      <node id="12">
+        <label>fc::sha512</label>
+        <link refid="classfc_1_1sha512"/>
+      </node>
+      <node id="2">
         <label>graphene::wallet::api_documentation</label>
         <link refid="classgraphene_1_1wallet_1_1api__documentation"/>
       </node>
+      <node id="1">
+        <label>graphene::wallet::detail::wallet_api_impl</label>
+        <link refid="classgraphene_1_1wallet_1_1detail_1_1wallet__api__impl"/>
+        <childnode refid="2" relation="usage">
+          <edgelabel>method_documentation</edgelabel>
+        </childnode>
+        <childnode refid="3" relation="usage">
+          <edgelabel>self</edgelabel>
+        </childnode>
+        <childnode refid="4" relation="usage">
+          <edgelabel>_wallet_filename</edgelabel>
+        </childnode>
+        <childnode refid="5" relation="usage">
+          <edgelabel>_wallet</edgelabel>
+        </childnode>
+        <childnode refid="11" relation="usage">
+          <edgelabel>_keys</edgelabel>
+        </childnode>
+        <childnode refid="12" relation="usage">
+          <edgelabel>_checksum</edgelabel>
+        </childnode>
+        <childnode refid="6" relation="usage">
+          <edgelabel>_chain_id</edgelabel>
+        </childnode>
+        <childnode refid="13" relation="usage">
+          <edgelabel>_remote_api</edgelabel>
+        </childnode>
+        <childnode refid="15" relation="usage">
+          <edgelabel>_remote_db</edgelabel>
+        </childnode>
+        <childnode refid="16" relation="usage">
+          <edgelabel>_remote_net_broadcast</edgelabel>
+        </childnode>
+        <childnode refid="17" relation="usage">
+          <edgelabel>_remote_hist</edgelabel>
+        </childnode>
+        <childnode refid="18" relation="usage">
+          <edgelabel>_custom_operations</edgelabel>
+        </childnode>
+        <childnode refid="19" relation="usage">
+          <edgelabel>_remote_net_node</edgelabel>
+        </childnode>
+        <childnode refid="20" relation="usage">
+          <edgelabel>_remote_debug</edgelabel>
+        </childnode>
+        <childnode refid="21" relation="usage">
+          <edgelabel>_operation_which_map</edgelabel>
+        </childnode>
+      </node>
+      <node id="21">
+        <label>graphene::wallet::static_variant_map</label>
+        <link refid="structgraphene_1_1wallet_1_1static__variant__map"/>
+        <childnode refid="22" relation="usage">
+          <edgelabel>which_to_name</edgelabel>
+        </childnode>
+      </node>
+      <node id="3">
+        <label>graphene::wallet::wallet_api</label>
+        <link refid="classgraphene_1_1wallet_1_1wallet__api"/>
+      </node>
+      <node id="5">
+        <label>graphene::wallet::wallet_data</label>
+        <link refid="structgraphene_1_1wallet_1_1wallet__data"/>
+        <childnode refid="6" relation="usage">
+          <edgelabel>chain_id</edgelabel>
+        </childnode>
+        <childnode refid="7" relation="usage">
+          <edgelabel>cipher_keys</edgelabel>
+        </childnode>
+        <childnode refid="8" relation="usage">
+          <edgelabel>extra_keys</edgelabel>
+        </childnode>
+        <childnode refid="9" relation="usage">
+          <edgelabel>pending_account_registrations</edgelabel>
+        </childnode>
+        <childnode refid="10" relation="usage">
+          <edgelabel>pending_witness_registrations</edgelabel>
+        </childnode>
+        <childnode refid="4" relation="usage">
+          <edgelabel>ws_password</edgelabel>
+          <edgelabel>ws_server</edgelabel>
+          <edgelabel>ws_user</edgelabel>
+        </childnode>
+      </node>
+      <node id="8">
+        <label>map&lt; account_id_type, set&lt; public_key_type &gt; &gt;</label>
+      </node>
+      <node id="11">
+        <label>map&lt; graphene::protocol::public_key_type, string &gt;</label>
+      </node>
+      <node id="10">
+        <label>map&lt; string, string &gt;</label>
+      </node>
+      <node id="9">
+        <label>map&lt; string, vector&lt; string &gt; &gt;</label>
+      </node>
+      <node id="19">
+        <label>fc::optional&lt; fc::api&lt; graphene::app::network_node_api &gt; &gt;</label>
+        <link refid="classfc_1_1optional"/>
+      </node>
+      <node id="20">
+        <label>fc::optional&lt; fc::api&lt; graphene::debug_witness::debug_api &gt; &gt;</label>
+        <link refid="classfc_1_1optional"/>
+      </node>
+      <node id="4">
+        <label>string</label>
+      </node>
+      <node id="7">
+        <label>vector&lt; char &gt;</label>
+      </node>
+      <node id="22">
+        <label>vector&lt; string &gt;</label>
+      </node>
     </collaborationgraph>
-    <location file="libraries/wallet/wallet_api_impl.hpp" line="95" column="1" bodyfile="libraries/wallet/wallet_api_impl.hpp" bodystart="94" bodyend="490"/>
+    <location file="libraries/wallet/wallet_api_impl.hpp" line="94" column="1" bodyfile="libraries/wallet/wallet_api_impl.hpp" bodystart="95" bodyend="490"/>
     <listofallmembers>
       <member refid="classgraphene_1_1wallet_1_1detail_1_1wallet__api__impl_1a2c053f405008be43b3a9f147c96f18e1" prot="private" virt="non-virtual"><scope>graphene::wallet::detail::wallet_api_impl</scope><name>_builder_transactions</name></member>
       <member refid="classgraphene_1_1wallet_1_1detail_1_1wallet__api__impl_1a0f3c8c4427dc5f5643bda65f50bd60f3" prot="public" virt="non-virtual"><scope>graphene::wallet::detail::wallet_api_impl</scope><name>_chain_id</name></member>
@@ -3132,7 +3287,7 @@
       <member refid="classgraphene_1_1wallet_1_1detail_1_1wallet__api__impl_1aa47d3f711c8faf3e86ba6d081a31e37a" prot="public" virt="non-virtual"><scope>graphene::wallet::detail::wallet_api_impl</scope><name>_wallet_filename</name></member>
       <member refid="classgraphene_1_1wallet_1_1detail_1_1wallet__api__impl_1a3d34ecb787a5b9775264e72de8f7f24e" prot="private" virt="non-virtual"><scope>graphene::wallet::detail::wallet_api_impl</scope><name>_wallet_filename_extension</name></member>
       <member refid="classgraphene_1_1wallet_1_1detail_1_1wallet__api__impl_1ab311e00acb4e7f76bf40c76cf8b67acb" prot="public" virt="non-virtual"><scope>graphene::wallet::detail::wallet_api_impl</scope><name>about</name></member>
-      <member refid="classgraphene_1_1wallet_1_1detail_1_1wallet__api__impl_1adad8fbd29126fe7068d0002f7b6e97a4" prot="public" virt="non-virtual"><scope>graphene::wallet::detail::wallet_api_impl</scope><name>account_store_map</name></member>
+      <member refid="classgraphene_1_1wallet_1_1detail_1_1wallet__api__impl_1a473e48c78ab92e8ee04f4ccc148b9ad2" prot="public" virt="non-virtual"><scope>graphene::wallet::detail::wallet_api_impl</scope><name>account_store_map</name></member>
       <member refid="classgraphene_1_1wallet_1_1detail_1_1wallet__api__impl_1a74b7dfa835a2e35bc33a6892d6fa1cfa" prot="public" virt="non-virtual"><scope>graphene::wallet::detail::wallet_api_impl</scope><name>add_operation_to_builder_transaction</name></member>
       <member refid="classgraphene_1_1wallet_1_1detail_1_1wallet__api__impl_1aae66516cbe631b25484765c715d16524" prot="public" virt="non-virtual"><scope>graphene::wallet::detail::wallet_api_impl</scope><name>add_transaction_signature</name></member>
       <member refid="classgraphene_1_1wallet_1_1detail_1_1wallet__api__impl_1ac5c00d5de5f1e93f6d1c636a83bf1605" prot="public" virt="non-virtual"><scope>graphene::wallet::detail::wallet_api_impl</scope><name>approve_proposal</name></member>
@@ -3179,7 +3334,7 @@
       <member refid="classgraphene_1_1wallet_1_1detail_1_1wallet__api__impl_1aba92882190358cfd4a7657ac3806a9da" prot="public" virt="non-virtual"><scope>graphene::wallet::detail::wallet_api_impl</scope><name>get_global_properties</name></member>
       <member refid="classgraphene_1_1wallet_1_1detail_1_1wallet__api__impl_1a0750aa66114203ec529f05a65ab91ea0" prot="public" virt="non-virtual"><scope>graphene::wallet::detail::wallet_api_impl</scope><name>get_htlc</name></member>
       <member refid="classgraphene_1_1wallet_1_1detail_1_1wallet__api__impl_1a9de54a1db2fdf056a92f5d89ea967a41" prot="public" virt="non-virtual"><scope>graphene::wallet::detail::wallet_api_impl</scope><name>get_key_references</name></member>
-      <member refid="classgraphene_1_1wallet_1_1detail_1_1wallet__api__impl_1ad0c7ab7181ad9298acfde2d94a189b51" prot="public" virt="non-virtual"><scope>graphene::wallet::detail::wallet_api_impl</scope><name>get_object</name></member>
+      <member refid="classgraphene_1_1wallet_1_1detail_1_1wallet__api__impl_1adba887b3d249b19a20604fd90553be66" prot="public" virt="non-virtual"><scope>graphene::wallet::detail::wallet_api_impl</scope><name>get_object</name></member>
       <member refid="classgraphene_1_1wallet_1_1detail_1_1wallet__api__impl_1aa29b9baec2fe430eccbeb8118fce4af3" prot="public" virt="non-virtual"><scope>graphene::wallet::detail::wallet_api_impl</scope><name>get_owned_required_keys</name></member>
       <member refid="classgraphene_1_1wallet_1_1detail_1_1wallet__api__impl_1af03b3f5acc342f611b07bba39b74f2ea" prot="public" virt="non-virtual"><scope>graphene::wallet::detail::wallet_api_impl</scope><name>get_private_key</name></member>
       <member refid="classgraphene_1_1wallet_1_1detail_1_1wallet__api__impl_1afd758e9c804bdf9826fe89fd8ac934ba" prot="public" virt="non-virtual"><scope>graphene::wallet::detail::wallet_api_impl</scope><name>get_private_key_for_account</name></member>

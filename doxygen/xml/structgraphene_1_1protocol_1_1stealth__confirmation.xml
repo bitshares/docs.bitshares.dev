@@ -1,15 +1,16 @@
 <?xml version='1.0' encoding='UTF-8' standalone='no'?>
-<doxygen xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="compound.xsd" version="1.8.17">
+<doxygen xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="compound.xsd" version="1.9.8" xml:lang="en-US">
   <compounddef id="structgraphene_1_1protocol_1_1stealth__confirmation" kind="struct" language="C++" prot="public">
     <compoundname>graphene::protocol::stealth_confirmation</compoundname>
     <includes refid="confidential_8hpp" local="no">confidential.hpp</includes>
     <innerclass refid="structgraphene_1_1protocol_1_1stealth__confirmation_1_1memo__data" prot="public">graphene::protocol::stealth_confirmation::memo_data</innerclass>
-      <sectiondef kind="public-attrib">
+    <sectiondef kind="public-attrib">
       <memberdef kind="variable" id="structgraphene_1_1protocol_1_1stealth__confirmation_1a8eae77603fde36e8810d0d39a420dd0c" prot="public" static="no" mutable="no">
         <type><ref refid="structgraphene_1_1protocol_1_1public__key__type" kindref="compound">public_key_type</ref></type>
         <definition>public_key_type graphene::protocol::stealth_confirmation::one_time_key</definition>
         <argsstring></argsstring>
         <name>one_time_key</name>
+        <qualifiedname>graphene::protocol::stealth_confirmation::one_time_key</qualifiedname>
         <briefdescription>
         </briefdescription>
         <detaileddescription>
@@ -23,6 +24,7 @@
         <definition>optional&lt;public_key_type&gt; graphene::protocol::stealth_confirmation::to</definition>
         <argsstring></argsstring>
         <name>to</name>
+        <qualifiedname>graphene::protocol::stealth_confirmation::to</qualifiedname>
         <briefdescription>
         </briefdescription>
         <detaileddescription>
@@ -36,6 +38,7 @@
         <definition>vector&lt;char&gt; graphene::protocol::stealth_confirmation::encrypted_memo</definition>
         <argsstring></argsstring>
         <name>encrypted_memo</name>
+        <qualifiedname>graphene::protocol::stealth_confirmation::encrypted_memo</qualifiedname>
         <briefdescription>
         </briefdescription>
         <detaileddescription>
@@ -44,13 +47,14 @@
         </inbodydescription>
         <location file="libraries/protocol/include/graphene/protocol/confidential.hpp" line="125" column="24" bodyfile="libraries/protocol/include/graphene/protocol/confidential.hpp" bodystart="125" bodyend="-1"/>
       </memberdef>
-      </sectiondef>
-      <sectiondef kind="public-func">
+    </sectiondef>
+    <sectiondef kind="public-func">
       <memberdef kind="function" id="structgraphene_1_1protocol_1_1stealth__confirmation_1a6d7274152aaa2dc60aa8ce33f9b3c5b5" prot="public" static="no" const="yes" explicit="no" inline="no" virt="non-virtual">
         <type></type>
         <definition>graphene::protocol::stealth_confirmation::operator string</definition>
         <argsstring>() const</argsstring>
         <name>operator string</name>
+        <qualifiedname>graphene::protocol::stealth_confirmation::operator string</qualifiedname>
         <briefdescription>
         </briefdescription>
         <detaileddescription>
@@ -65,6 +69,7 @@
         <definition>graphene::protocol::stealth_confirmation::stealth_confirmation</definition>
         <argsstring>(const std::string &amp;base58)</argsstring>
         <name>stealth_confirmation</name>
+        <qualifiedname>graphene::protocol::stealth_confirmation::stealth_confirmation</qualifiedname>
         <param>
           <type>const std::string &amp;</type>
           <declname>base58</declname>
@@ -83,6 +88,7 @@
         <definition>graphene::protocol::stealth_confirmation::stealth_confirmation</definition>
         <argsstring>()</argsstring>
         <name>stealth_confirmation</name>
+        <qualifiedname>graphene::protocol::stealth_confirmation::stealth_confirmation</qualifiedname>
         <briefdescription>
         </briefdescription>
         <detaileddescription>
@@ -91,7 +97,7 @@
         </inbodydescription>
         <location file="libraries/protocol/include/graphene/protocol/confidential.hpp" line="121" column="4" bodyfile="libraries/protocol/include/graphene/protocol/confidential.hpp" bodystart="121" bodyend="121"/>
       </memberdef>
-      </sectiondef>
+    </sectiondef>
     <briefdescription>
     </briefdescription>
     <detaileddescription>
@@ -99,38 +105,38 @@
     </detaileddescription>
     <collaborationgraph>
       <node id="2">
-        <label>vector&lt; char &gt;</label>
+        <label>graphene::protocol::public_key_type</label>
+        <link refid="structgraphene_1_1protocol_1_1public__key__type"/>
+        <childnode refid="3" relation="usage">
+          <edgelabel>key_data</edgelabel>
+        </childnode>
       </node>
       <node id="1">
         <label>graphene::protocol::stealth_confirmation</label>
         <link refid="structgraphene_1_1protocol_1_1stealth__confirmation"/>
         <childnode refid="2" relation="usage">
-          <edgelabel>encrypted_memo</edgelabel>
-        </childnode>
-        <childnode refid="3" relation="usage">
           <edgelabel>one_time_key</edgelabel>
         </childnode>
-        <childnode refid="5" relation="usage">
+        <childnode refid="4" relation="usage">
           <edgelabel>to</edgelabel>
+        </childnode>
+        <childnode refid="5" relation="usage">
+          <edgelabel>encrypted_memo</edgelabel>
         </childnode>
       </node>
       <node id="4">
-        <label>fc::zero_initialized_array&lt; unsigned char, 33 &gt;</label>
-        <link refid="classfc_1_1zero__initialized__array"/>
-      </node>
-      <node id="3">
-        <label>graphene::protocol::public_key_type</label>
-        <link refid="structgraphene_1_1protocol_1_1public__key__type"/>
-        <childnode refid="4" relation="usage">
-          <edgelabel>key_data</edgelabel>
-        </childnode>
-      </node>
-      <node id="5">
         <label>fc::optional&lt; graphene::protocol::public_key_type &gt;</label>
         <link refid="classfc_1_1optional"/>
       </node>
+      <node id="5">
+        <label>vector&lt; char &gt;</label>
+      </node>
+      <node id="3">
+        <label>fc::zero_initialized_array&lt; unsigned char, 33 &gt;</label>
+        <link refid="classfc_1_1zero__initialized__array"/>
+      </node>
     </collaborationgraph>
-    <location file="libraries/protocol/include/graphene/protocol/confidential.hpp" line="103" column="1" bodyfile="libraries/protocol/include/graphene/protocol/confidential.hpp" bodystart="102" bodyend="126"/>
+    <location file="libraries/protocol/include/graphene/protocol/confidential.hpp" line="102" column="1" bodyfile="libraries/protocol/include/graphene/protocol/confidential.hpp" bodystart="103" bodyend="126"/>
     <listofallmembers>
       <member refid="structgraphene_1_1protocol_1_1stealth__confirmation_1a69c9082b72157f95c138cd3797e54ef4" prot="public" virt="non-virtual"><scope>graphene::protocol::stealth_confirmation</scope><name>encrypted_memo</name></member>
       <member refid="structgraphene_1_1protocol_1_1stealth__confirmation_1a8eae77603fde36e8810d0d39a420dd0c" prot="public" virt="non-virtual"><scope>graphene::protocol::stealth_confirmation</scope><name>one_time_key</name></member>

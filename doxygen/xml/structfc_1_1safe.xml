@@ -1,5 +1,5 @@
 <?xml version='1.0' encoding='UTF-8' standalone='no'?>
-<doxygen xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="compound.xsd" version="1.8.17">
+<doxygen xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="compound.xsd" version="1.9.8" xml:lang="en-US">
   <compounddef id="structfc_1_1safe" kind="struct" language="C++" prot="public">
     <compoundname>fc::safe</compoundname>
     <basecompoundref refid="structfc_1_1safe__base" prot="public" virt="non-virtual">fc::safe_base&lt; T &gt;</basecompoundref>
@@ -9,12 +9,13 @@
         <type>typename T</type>
       </param>
     </templateparamlist>
-      <sectiondef kind="public-attrib">
+    <sectiondef kind="public-attrib">
       <memberdef kind="variable" id="structfc_1_1safe_1a6bb99e2058adab1fef1f6b9df91006c9" prot="public" static="no" mutable="no">
         <type>T</type>
         <definition>T fc::safe&lt; T &gt;::value</definition>
         <argsstring></argsstring>
         <name>value</name>
+        <qualifiedname>fc::safe::value</qualifiedname>
         <initializer>= 0</initializer>
         <briefdescription>
         </briefdescription>
@@ -24,13 +25,14 @@
         </inbodydescription>
         <location file="libraries/fc/include/fc/safe.hpp" line="28" column="9" bodyfile="libraries/fc/include/fc/safe.hpp" bodystart="28" bodyend="-1"/>
       </memberdef>
-      </sectiondef>
-      <sectiondef kind="public-func">
+    </sectiondef>
+    <sectiondef kind="public-func">
       <memberdef kind="function" id="structfc_1_1safe_1aaf3331456912ffa2afc8f24dbbfe437e" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
         <type></type>
         <definition>fc::safe&lt; T &gt;::safe</definition>
         <argsstring>()=default</argsstring>
         <name>safe</name>
+        <qualifiedname>fc::safe::safe</qualifiedname>
         <briefdescription>
         </briefdescription>
         <detaileddescription>
@@ -49,6 +51,7 @@
         <definition>fc::safe&lt; T &gt;::safe</definition>
         <argsstring>(V v)</argsstring>
         <name>safe</name>
+        <qualifiedname>fc::safe::safe</qualifiedname>
         <param>
           <type>V</type>
           <declname>v</declname>
@@ -61,16 +64,17 @@
         </inbodydescription>
         <location file="libraries/fc/include/fc/safe.hpp" line="89" column="7" bodyfile="libraries/fc/include/fc/safe.hpp" bodystart="89" bodyend="92"/>
       </memberdef>
-      <memberdef kind="function" id="structfc_1_1safe_1a46c3e2b112a3ff380950ae72b9884451" prot="public" static="no" const="no" explicit="no" inline="yes" virt="non-virtual">
+      <memberdef kind="function" id="structfc_1_1safe_1a5b9280de13660801c200c69e2eb2ab4a" prot="public" static="no" const="no" explicit="no" inline="yes" virt="non-virtual">
         <templateparamlist>
           <param>
             <type>typename V</type>
           </param>
         </templateparamlist>
         <type><ref refid="structfc_1_1safe" kindref="compound">safe</ref> &amp;</type>
-        <definition>safe&amp; fc::safe&lt; T &gt;::operator=</definition>
+        <definition>safe &amp; fc::safe&lt; T &gt;::operator=</definition>
         <argsstring>(V v)</argsstring>
         <name>operator=</name>
+        <qualifiedname>fc::safe::operator=</qualifiedname>
         <param>
           <type>V</type>
           <declname>v</declname>
@@ -95,7 +99,7 @@
             <defval>T</defval>
           </param>
           <param>
-            <type>std::enable_if_t&lt; std::is_signed&lt; X &gt;::<ref refid="structfc_1_1safe_1a6bb99e2058adab1fef1f6b9df91006c9" kindref="member">value</ref>, bool &gt;</type>
+            <type>std::enable_if_t&lt; std::is_signed&lt; X &gt;<ref refid="structfc_1_1safe_1a6bb99e2058adab1fef1f6b9df91006c9" kindref="member">::value</ref>, bool &gt;</type>
             <defval>true</defval>
           </param>
         </templateparamlist>
@@ -103,6 +107,7 @@
         <definition>safe fc::safe&lt; T &gt;::operator-</definition>
         <argsstring>() const</argsstring>
         <name>operator-</name>
+        <qualifiedname>fc::safe::operator-</qualifiedname>
         <briefdescription>
         </briefdescription>
         <detaileddescription>
@@ -123,7 +128,7 @@
             <defval>T</defval>
           </param>
           <param>
-            <type>std::enable_if_t&lt; std::is_unsigned&lt; X &gt;::<ref refid="structfc_1_1safe_1a6bb99e2058adab1fef1f6b9df91006c9" kindref="member">value</ref>, bool &gt;</type>
+            <type>std::enable_if_t&lt; std::is_unsigned&lt; X &gt;<ref refid="structfc_1_1safe_1a6bb99e2058adab1fef1f6b9df91006c9" kindref="member">::value</ref>, bool &gt;</type>
             <defval>true</defval>
           </param>
         </templateparamlist>
@@ -131,6 +136,7 @@
         <definition>safe fc::safe&lt; T &gt;::operator-</definition>
         <argsstring>() const</argsstring>
         <name>operator-</name>
+        <qualifiedname>fc::safe::operator-</qualifiedname>
         <briefdescription>
         </briefdescription>
         <detaileddescription>
@@ -139,11 +145,12 @@
         </inbodydescription>
         <location file="libraries/fc/include/fc/safe.hpp" line="213" column="12" bodyfile="libraries/fc/include/fc/safe.hpp" bodystart="213" bodyend="218"/>
       </memberdef>
-      <memberdef kind="function" id="structfc_1_1safe_1a25e4c7a4c87c1186e0032541f223aeb4" prot="public" static="no" const="no" explicit="no" inline="yes" virt="non-virtual">
+      <memberdef kind="function" id="structfc_1_1safe_1a1a4991e7a4c6a38d89883ba436a58c9d" prot="public" static="no" const="no" explicit="no" inline="yes" virt="non-virtual">
         <type><ref refid="structfc_1_1safe" kindref="compound">safe</ref> &amp;</type>
-        <definition>safe&amp; fc::safe&lt; T &gt;::operator+=</definition>
+        <definition>safe &amp; fc::safe&lt; T &gt;::operator+=</definition>
         <argsstring>(const safe &amp;b)</argsstring>
         <name>operator+=</name>
+        <qualifiedname>fc::safe::operator+=</qualifiedname>
         <param>
           <type>const <ref refid="structfc_1_1safe" kindref="compound">safe</ref> &amp;</type>
           <declname>b</declname>
@@ -156,11 +163,12 @@
         </inbodydescription>
         <location file="libraries/fc/include/fc/safe.hpp" line="220" column="12" bodyfile="libraries/fc/include/fc/safe.hpp" bodystart="220" bodyend="224"/>
       </memberdef>
-      <memberdef kind="function" id="structfc_1_1safe_1a1494539bb9d6fa9204d38b776a36fe07" prot="public" static="no" const="no" explicit="no" inline="yes" virt="non-virtual">
+      <memberdef kind="function" id="structfc_1_1safe_1a7402502e40a075f1778fd9eb78f34787" prot="public" static="no" const="no" explicit="no" inline="yes" virt="non-virtual">
         <type><ref refid="structfc_1_1safe" kindref="compound">safe</ref> &amp;</type>
-        <definition>safe&amp; fc::safe&lt; T &gt;::operator-=</definition>
+        <definition>safe &amp; fc::safe&lt; T &gt;::operator-=</definition>
         <argsstring>(const safe &amp;b)</argsstring>
         <name>operator-=</name>
+        <qualifiedname>fc::safe::operator-=</qualifiedname>
         <param>
           <type>const <ref refid="structfc_1_1safe" kindref="compound">safe</ref> &amp;</type>
           <declname>b</declname>
@@ -173,11 +181,12 @@
         </inbodydescription>
         <location file="libraries/fc/include/fc/safe.hpp" line="225" column="12" bodyfile="libraries/fc/include/fc/safe.hpp" bodystart="225" bodyend="229"/>
       </memberdef>
-      <memberdef kind="function" id="structfc_1_1safe_1a0657fe2766175a3bebdce27df39d05b3" prot="public" static="no" const="no" explicit="no" inline="yes" virt="non-virtual">
+      <memberdef kind="function" id="structfc_1_1safe_1a526b5e9aaf0113f7b61b1c80fd44d011" prot="public" static="no" const="no" explicit="no" inline="yes" virt="non-virtual">
         <type><ref refid="structfc_1_1safe" kindref="compound">safe</ref> &amp;</type>
-        <definition>safe&amp; fc::safe&lt; T &gt;::operator*=</definition>
+        <definition>safe &amp; fc::safe&lt; T &gt;::operator*=</definition>
         <argsstring>(const safe &amp;b)</argsstring>
         <name>operator*=</name>
+        <qualifiedname>fc::safe::operator*=</qualifiedname>
         <param>
           <type>const <ref refid="structfc_1_1safe" kindref="compound">safe</ref> &amp;</type>
           <declname>b</declname>
@@ -190,11 +199,12 @@
         </inbodydescription>
         <location file="libraries/fc/include/fc/safe.hpp" line="230" column="12" bodyfile="libraries/fc/include/fc/safe.hpp" bodystart="230" bodyend="234"/>
       </memberdef>
-      <memberdef kind="function" id="structfc_1_1safe_1af4e60fa3a585c1dcb5dd96b43d09dc01" prot="public" static="no" const="no" explicit="no" inline="yes" virt="non-virtual">
+      <memberdef kind="function" id="structfc_1_1safe_1a83b998ae1ffb70f3716b8211fde4ea91" prot="public" static="no" const="no" explicit="no" inline="yes" virt="non-virtual">
         <type><ref refid="structfc_1_1safe" kindref="compound">safe</ref> &amp;</type>
-        <definition>safe&amp; fc::safe&lt; T &gt;::operator/=</definition>
+        <definition>safe &amp; fc::safe&lt; T &gt;::operator/=</definition>
         <argsstring>(const safe &amp;b)</argsstring>
         <name>operator/=</name>
+        <qualifiedname>fc::safe::operator/=</qualifiedname>
         <param>
           <type>const <ref refid="structfc_1_1safe" kindref="compound">safe</ref> &amp;</type>
           <declname>b</declname>
@@ -207,11 +217,12 @@
         </inbodydescription>
         <location file="libraries/fc/include/fc/safe.hpp" line="235" column="12" bodyfile="libraries/fc/include/fc/safe.hpp" bodystart="235" bodyend="239"/>
       </memberdef>
-      <memberdef kind="function" id="structfc_1_1safe_1aa7cbd15964373b0131abf421074cbd71" prot="public" static="no" const="no" explicit="no" inline="yes" virt="non-virtual">
+      <memberdef kind="function" id="structfc_1_1safe_1aaa9c22422a2637e84dd9e20f727a4f02" prot="public" static="no" const="no" explicit="no" inline="yes" virt="non-virtual">
         <type><ref refid="structfc_1_1safe" kindref="compound">safe</ref> &amp;</type>
-        <definition>safe&amp; fc::safe&lt; T &gt;::operator%=</definition>
+        <definition>safe &amp; fc::safe&lt; T &gt;::operator%=</definition>
         <argsstring>(const safe &amp;b)</argsstring>
         <name>operator%=</name>
+        <qualifiedname>fc::safe::operator%=</qualifiedname>
         <param>
           <type>const <ref refid="structfc_1_1safe" kindref="compound">safe</ref> &amp;</type>
           <declname>b</declname>
@@ -224,11 +235,12 @@
         </inbodydescription>
         <location file="libraries/fc/include/fc/safe.hpp" line="240" column="12" bodyfile="libraries/fc/include/fc/safe.hpp" bodystart="240" bodyend="244"/>
       </memberdef>
-      <memberdef kind="function" id="structfc_1_1safe_1af1c879152b3d86f7e30a706555268b2c" prot="public" static="no" const="no" explicit="no" inline="yes" virt="non-virtual">
+      <memberdef kind="function" id="structfc_1_1safe_1a4b64624a178b1b00a210c19f05c3ef90" prot="public" static="no" const="no" explicit="no" inline="yes" virt="non-virtual">
         <type><ref refid="structfc_1_1safe" kindref="compound">safe</ref> &amp;</type>
-        <definition>safe&amp; fc::safe&lt; T &gt;::operator++</definition>
+        <definition>safe &amp; fc::safe&lt; T &gt;::operator++</definition>
         <argsstring>()</argsstring>
         <name>operator++</name>
+        <qualifiedname>fc::safe::operator++</qualifiedname>
         <briefdescription>
         </briefdescription>
         <detaileddescription>
@@ -242,6 +254,7 @@
         <definition>safe fc::safe&lt; T &gt;::operator++</definition>
         <argsstring>(int)</argsstring>
         <name>operator++</name>
+        <qualifiedname>fc::safe::operator++</qualifiedname>
         <param>
           <type>int</type>
         </param>
@@ -253,11 +266,12 @@
         </inbodydescription>
         <location file="libraries/fc/include/fc/safe.hpp" line="251" column="12" bodyfile="libraries/fc/include/fc/safe.hpp" bodystart="251" bodyend="256"/>
       </memberdef>
-      <memberdef kind="function" id="structfc_1_1safe_1a05d910ac6feda1016cfa2f98edc0ee00" prot="public" static="no" const="no" explicit="no" inline="yes" virt="non-virtual">
+      <memberdef kind="function" id="structfc_1_1safe_1a0f40e94677dfa482a2aa0e40d97f3298" prot="public" static="no" const="no" explicit="no" inline="yes" virt="non-virtual">
         <type><ref refid="structfc_1_1safe" kindref="compound">safe</ref> &amp;</type>
-        <definition>safe&amp; fc::safe&lt; T &gt;::operator--</definition>
+        <definition>safe &amp; fc::safe&lt; T &gt;::operator--</definition>
         <argsstring>()</argsstring>
         <name>operator--</name>
+        <qualifiedname>fc::safe::operator--</qualifiedname>
         <briefdescription>
         </briefdescription>
         <detaileddescription>
@@ -271,6 +285,7 @@
         <definition>safe fc::safe&lt; T &gt;::operator--</definition>
         <argsstring>(int)</argsstring>
         <name>operator--</name>
+        <qualifiedname>fc::safe::operator--</qualifiedname>
         <param>
           <type>int</type>
         </param>
@@ -282,8 +297,8 @@
         </inbodydescription>
         <location file="libraries/fc/include/fc/safe.hpp" line="263" column="12" bodyfile="libraries/fc/include/fc/safe.hpp" bodystart="263" bodyend="268"/>
       </memberdef>
-      </sectiondef>
-      <sectiondef kind="public-static-func">
+    </sectiondef>
+    <sectiondef kind="public-static-func">
       <memberdef kind="function" id="structfc_1_1safe_1a13202811a1d35e266eb0c33ed8afa392" prot="public" static="yes" const="no" explicit="no" inline="yes" virt="non-virtual">
         <templateparamlist>
           <param>
@@ -299,15 +314,15 @@
             <defval>T</defval>
           </param>
           <param>
-            <type>std::enable_if_t&lt; std::is_signed&lt; X &gt;::<ref refid="structfc_1_1safe_1a6bb99e2058adab1fef1f6b9df91006c9" kindref="member">value</ref>, bool &gt;</type>
+            <type>std::enable_if_t&lt; std::is_signed&lt; X &gt;<ref refid="structfc_1_1safe_1a6bb99e2058adab1fef1f6b9df91006c9" kindref="member">::value</ref>, bool &gt;</type>
             <defval>true</defval>
           </param>
           <param>
-            <type>std::enable_if_t&lt; std::is_integral&lt; V &gt;::<ref refid="structfc_1_1safe_1a6bb99e2058adab1fef1f6b9df91006c9" kindref="member">value</ref>, bool &gt;</type>
+            <type>std::enable_if_t&lt; std::is_integral&lt; V &gt;<ref refid="structfc_1_1safe_1a6bb99e2058adab1fef1f6b9df91006c9" kindref="member">::value</ref>, bool &gt;</type>
             <defval>true</defval>
           </param>
           <param>
-            <type>std::enable_if_t&lt; std::is_signed&lt; V &gt;::<ref refid="structfc_1_1safe_1a6bb99e2058adab1fef1f6b9df91006c9" kindref="member">value</ref>, bool &gt;</type>
+            <type>std::enable_if_t&lt; std::is_signed&lt; V &gt;<ref refid="structfc_1_1safe_1a6bb99e2058adab1fef1f6b9df91006c9" kindref="member">::value</ref>, bool &gt;</type>
             <defval>true</defval>
           </param>
         </templateparamlist>
@@ -315,6 +330,7 @@
         <definition>static T fc::safe&lt; T &gt;::check</definition>
         <argsstring>(V v)</argsstring>
         <name>check</name>
+        <qualifiedname>fc::safe::check</qualifiedname>
         <param>
           <type>V</type>
           <declname>v</declname>
@@ -342,15 +358,15 @@
             <defval>T</defval>
           </param>
           <param>
-            <type>std::enable_if_t&lt; std::is_unsigned&lt; X &gt;::<ref refid="structfc_1_1safe_1a6bb99e2058adab1fef1f6b9df91006c9" kindref="member">value</ref>, bool &gt;</type>
+            <type>std::enable_if_t&lt; std::is_unsigned&lt; X &gt;<ref refid="structfc_1_1safe_1a6bb99e2058adab1fef1f6b9df91006c9" kindref="member">::value</ref>, bool &gt;</type>
             <defval>true</defval>
           </param>
           <param>
-            <type>std::enable_if_t&lt; std::is_integral&lt; V &gt;::<ref refid="structfc_1_1safe_1a6bb99e2058adab1fef1f6b9df91006c9" kindref="member">value</ref>, bool &gt;</type>
+            <type>std::enable_if_t&lt; std::is_integral&lt; V &gt;<ref refid="structfc_1_1safe_1a6bb99e2058adab1fef1f6b9df91006c9" kindref="member">::value</ref>, bool &gt;</type>
             <defval>true</defval>
           </param>
           <param>
-            <type>std::enable_if_t&lt; std::is_unsigned&lt; V &gt;::<ref refid="structfc_1_1safe_1a6bb99e2058adab1fef1f6b9df91006c9" kindref="member">value</ref>, bool &gt;</type>
+            <type>std::enable_if_t&lt; std::is_unsigned&lt; V &gt;<ref refid="structfc_1_1safe_1a6bb99e2058adab1fef1f6b9df91006c9" kindref="member">::value</ref>, bool &gt;</type>
             <defval>true</defval>
           </param>
         </templateparamlist>
@@ -358,6 +374,7 @@
         <definition>static T fc::safe&lt; T &gt;::check</definition>
         <argsstring>(V v)</argsstring>
         <name>check</name>
+        <qualifiedname>fc::safe::check</qualifiedname>
         <param>
           <type>V</type>
           <declname>v</declname>
@@ -385,15 +402,15 @@
             <defval>T</defval>
           </param>
           <param>
-            <type>std::enable_if_t&lt; std::is_unsigned&lt; X &gt;::<ref refid="structfc_1_1safe_1a6bb99e2058adab1fef1f6b9df91006c9" kindref="member">value</ref>, bool &gt;</type>
+            <type>std::enable_if_t&lt; std::is_unsigned&lt; X &gt;<ref refid="structfc_1_1safe_1a6bb99e2058adab1fef1f6b9df91006c9" kindref="member">::value</ref>, bool &gt;</type>
             <defval>true</defval>
           </param>
           <param>
-            <type>std::enable_if_t&lt; std::is_integral&lt; V &gt;::<ref refid="structfc_1_1safe_1a6bb99e2058adab1fef1f6b9df91006c9" kindref="member">value</ref>, bool &gt;</type>
+            <type>std::enable_if_t&lt; std::is_integral&lt; V &gt;<ref refid="structfc_1_1safe_1a6bb99e2058adab1fef1f6b9df91006c9" kindref="member">::value</ref>, bool &gt;</type>
             <defval>true</defval>
           </param>
           <param>
-            <type>std::enable_if_t&lt; std::is_signed&lt; V &gt;::<ref refid="structfc_1_1safe_1a6bb99e2058adab1fef1f6b9df91006c9" kindref="member">value</ref>, bool &gt;</type>
+            <type>std::enable_if_t&lt; std::is_signed&lt; V &gt;<ref refid="structfc_1_1safe_1a6bb99e2058adab1fef1f6b9df91006c9" kindref="member">::value</ref>, bool &gt;</type>
             <defval>true</defval>
           </param>
         </templateparamlist>
@@ -401,6 +418,7 @@
         <definition>static T fc::safe&lt; T &gt;::check</definition>
         <argsstring>(V v)</argsstring>
         <name>check</name>
+        <qualifiedname>fc::safe::check</qualifiedname>
         <param>
           <type>V</type>
           <declname>v</declname>
@@ -428,15 +446,15 @@
             <defval>T</defval>
           </param>
           <param>
-            <type>std::enable_if_t&lt; std::is_signed&lt; X &gt;::<ref refid="structfc_1_1safe_1a6bb99e2058adab1fef1f6b9df91006c9" kindref="member">value</ref>, bool &gt;</type>
+            <type>std::enable_if_t&lt; std::is_signed&lt; X &gt;<ref refid="structfc_1_1safe_1a6bb99e2058adab1fef1f6b9df91006c9" kindref="member">::value</ref>, bool &gt;</type>
             <defval>true</defval>
           </param>
           <param>
-            <type>std::enable_if_t&lt; std::is_integral&lt; V &gt;::<ref refid="structfc_1_1safe_1a6bb99e2058adab1fef1f6b9df91006c9" kindref="member">value</ref>, bool &gt;</type>
+            <type>std::enable_if_t&lt; std::is_integral&lt; V &gt;<ref refid="structfc_1_1safe_1a6bb99e2058adab1fef1f6b9df91006c9" kindref="member">::value</ref>, bool &gt;</type>
             <defval>true</defval>
           </param>
           <param>
-            <type>std::enable_if_t&lt; std::is_unsigned&lt; V &gt;::<ref refid="structfc_1_1safe_1a6bb99e2058adab1fef1f6b9df91006c9" kindref="member">value</ref>, bool &gt;</type>
+            <type>std::enable_if_t&lt; std::is_unsigned&lt; V &gt;<ref refid="structfc_1_1safe_1a6bb99e2058adab1fef1f6b9df91006c9" kindref="member">::value</ref>, bool &gt;</type>
             <defval>true</defval>
           </param>
         </templateparamlist>
@@ -444,6 +462,7 @@
         <definition>static T fc::safe&lt; T &gt;::check</definition>
         <argsstring>(V v)</argsstring>
         <name>check</name>
+        <qualifiedname>fc::safe::check</qualifiedname>
         <param>
           <type>V</type>
           <declname>v</declname>
@@ -461,6 +480,7 @@
         <definition>static constexpr safe fc::safe&lt; T &gt;::min</definition>
         <argsstring>()</argsstring>
         <name>min</name>
+        <qualifiedname>fc::safe::min</qualifiedname>
         <briefdescription>
         </briefdescription>
         <detaileddescription>
@@ -474,6 +494,7 @@
         <definition>static constexpr safe fc::safe&lt; T &gt;::max</definition>
         <argsstring>()</argsstring>
         <name>max</name>
+        <qualifiedname>fc::safe::max</qualifiedname>
         <briefdescription>
         </briefdescription>
         <detaileddescription>
@@ -482,13 +503,14 @@
         </inbodydescription>
         <location file="libraries/fc/include/fc/safe.hpp" line="105" column="29" bodyfile="libraries/fc/include/fc/safe.hpp" bodystart="105" bodyend="108"/>
       </memberdef>
-      </sectiondef>
-      <sectiondef kind="friend">
+    </sectiondef>
+    <sectiondef kind="friend">
       <memberdef kind="friend" id="structfc_1_1safe_1a73925fc0d0bee9b4c5e5120c38105aa9" prot="public" static="no" const="no" explicit="no" inline="yes" virt="non-virtual">
-        <type>friend <ref refid="structfc_1_1safe" kindref="compound">safe</ref></type>
+        <type><ref refid="structfc_1_1safe" kindref="compound">safe</ref></type>
         <definition>safe operator+</definition>
         <argsstring>(const safe &amp;a, const safe &amp;b)</argsstring>
         <name>operator+</name>
+        <qualifiedname>fc::safe::operator+</qualifiedname>
         <param>
           <type>const <ref refid="structfc_1_1safe" kindref="compound">safe</ref> &amp;</type>
           <declname>a</declname>
@@ -506,10 +528,11 @@
         <location file="libraries/fc/include/fc/safe.hpp" line="110" column="19" bodyfile="libraries/fc/include/fc/safe.hpp" bodystart="110" bodyend="117"/>
       </memberdef>
       <memberdef kind="friend" id="structfc_1_1safe_1a207f3bc22ef71357cec46322252fd35c" prot="public" static="no" const="no" explicit="no" inline="yes" virt="non-virtual">
-        <type>friend <ref refid="structfc_1_1safe" kindref="compound">safe</ref></type>
+        <type><ref refid="structfc_1_1safe" kindref="compound">safe</ref></type>
         <definition>safe operator-</definition>
         <argsstring>(const safe &amp;a, const safe &amp;b)</argsstring>
         <name>operator-</name>
+        <qualifiedname>fc::safe::operator-</qualifiedname>
         <param>
           <type>const <ref refid="structfc_1_1safe" kindref="compound">safe</ref> &amp;</type>
           <declname>a</declname>
@@ -527,10 +550,11 @@
         <location file="libraries/fc/include/fc/safe.hpp" line="118" column="19" bodyfile="libraries/fc/include/fc/safe.hpp" bodystart="118" bodyend="125"/>
       </memberdef>
       <memberdef kind="friend" id="structfc_1_1safe_1a2bcc04a45f973728648f7e774338372a" prot="public" static="no" const="no" explicit="no" inline="yes" virt="non-virtual">
-        <type>friend <ref refid="structfc_1_1safe" kindref="compound">safe</ref></type>
+        <type><ref refid="structfc_1_1safe" kindref="compound">safe</ref></type>
         <definition>safe operator*</definition>
         <argsstring>(const safe &amp;a, const safe &amp;b)</argsstring>
         <name>operator*</name>
+        <qualifiedname>fc::safe::operator*</qualifiedname>
         <param>
           <type>const <ref refid="structfc_1_1safe" kindref="compound">safe</ref> &amp;</type>
           <declname>a</declname>
@@ -559,14 +583,15 @@
             <defval>T</defval>
           </param>
           <param>
-            <type>std::enable_if_t&lt; std::is_signed&lt; X &gt;::<ref refid="structfc_1_1safe_1a6bb99e2058adab1fef1f6b9df91006c9" kindref="member">value</ref>, bool &gt;</type>
+            <type>std::enable_if_t&lt; std::is_signed&lt; X &gt;<ref refid="structfc_1_1safe_1a6bb99e2058adab1fef1f6b9df91006c9" kindref="member">::value</ref>, bool &gt;</type>
             <defval>true</defval>
           </param>
         </templateparamlist>
-        <type>friend <ref refid="structfc_1_1safe" kindref="compound">safe</ref></type>
+        <type><ref refid="structfc_1_1safe" kindref="compound">safe</ref></type>
         <definition>safe operator/</definition>
         <argsstring>(const safe &amp;a, const safe &amp;b)</argsstring>
         <name>operator/</name>
+        <qualifiedname>fc::safe::operator/</qualifiedname>
         <param>
           <type>const <ref refid="structfc_1_1safe" kindref="compound">safe</ref> &amp;</type>
           <declname>a</declname>
@@ -595,14 +620,15 @@
             <defval>T</defval>
           </param>
           <param>
-            <type>std::enable_if_t&lt; std::is_unsigned&lt; X &gt;::<ref refid="structfc_1_1safe_1a6bb99e2058adab1fef1f6b9df91006c9" kindref="member">value</ref>, bool &gt;</type>
+            <type>std::enable_if_t&lt; std::is_unsigned&lt; X &gt;<ref refid="structfc_1_1safe_1a6bb99e2058adab1fef1f6b9df91006c9" kindref="member">::value</ref>, bool &gt;</type>
             <defval>true</defval>
           </param>
         </templateparamlist>
-        <type>friend <ref refid="structfc_1_1safe" kindref="compound">safe</ref></type>
+        <type><ref refid="structfc_1_1safe" kindref="compound">safe</ref></type>
         <definition>safe operator/</definition>
         <argsstring>(const safe &amp;a, const safe &amp;b)</argsstring>
         <name>operator/</name>
+        <qualifiedname>fc::safe::operator/</qualifiedname>
         <param>
           <type>const <ref refid="structfc_1_1safe" kindref="compound">safe</ref> &amp;</type>
           <declname>a</declname>
@@ -631,14 +657,15 @@
             <defval>T</defval>
           </param>
           <param>
-            <type>std::enable_if_t&lt; std::is_signed&lt; X &gt;::<ref refid="structfc_1_1safe_1a6bb99e2058adab1fef1f6b9df91006c9" kindref="member">value</ref>, bool &gt;</type>
+            <type>std::enable_if_t&lt; std::is_signed&lt; X &gt;<ref refid="structfc_1_1safe_1a6bb99e2058adab1fef1f6b9df91006c9" kindref="member">::value</ref>, bool &gt;</type>
             <defval>true</defval>
           </param>
         </templateparamlist>
-        <type>friend <ref refid="structfc_1_1safe" kindref="compound">safe</ref></type>
+        <type><ref refid="structfc_1_1safe" kindref="compound">safe</ref></type>
         <definition>safe operator%</definition>
         <argsstring>(const safe &amp;a, const safe &amp;b)</argsstring>
         <name>operator%</name>
+        <qualifiedname>fc::safe::operator%</qualifiedname>
         <param>
           <type>const <ref refid="structfc_1_1safe" kindref="compound">safe</ref> &amp;</type>
           <declname>a</declname>
@@ -667,14 +694,15 @@
             <defval>T</defval>
           </param>
           <param>
-            <type>std::enable_if_t&lt; std::is_unsigned&lt; X &gt;::<ref refid="structfc_1_1safe_1a6bb99e2058adab1fef1f6b9df91006c9" kindref="member">value</ref>, bool &gt;</type>
+            <type>std::enable_if_t&lt; std::is_unsigned&lt; X &gt;<ref refid="structfc_1_1safe_1a6bb99e2058adab1fef1f6b9df91006c9" kindref="member">::value</ref>, bool &gt;</type>
             <defval>true</defval>
           </param>
         </templateparamlist>
-        <type>friend <ref refid="structfc_1_1safe" kindref="compound">safe</ref></type>
+        <type><ref refid="structfc_1_1safe" kindref="compound">safe</ref></type>
         <definition>safe operator%</definition>
         <argsstring>(const safe &amp;a, const safe &amp;b)</argsstring>
         <name>operator%</name>
+        <qualifiedname>fc::safe::operator%</qualifiedname>
         <param>
           <type>const <ref refid="structfc_1_1safe" kindref="compound">safe</ref> &amp;</type>
           <declname>a</declname>
@@ -692,10 +720,11 @@
         <location file="libraries/fc/include/fc/safe.hpp" line="194" column="19" bodyfile="libraries/fc/include/fc/safe.hpp" bodystart="194" bodyend="199"/>
       </memberdef>
       <memberdef kind="friend" id="structfc_1_1safe_1a2c9bfcc98dc3983a839601190a4c9290" prot="public" static="no" const="no" explicit="no" inline="yes" virt="non-virtual">
-        <type>friend bool</type>
+        <type>bool</type>
         <definition>bool operator==</definition>
         <argsstring>(const safe &amp;a, const safe &amp;b)</argsstring>
         <name>operator==</name>
+        <qualifiedname>fc::safe::operator==</qualifiedname>
         <param>
           <type>const <ref refid="structfc_1_1safe" kindref="compound">safe</ref> &amp;</type>
           <declname>a</declname>
@@ -713,10 +742,11 @@
         <location file="libraries/fc/include/fc/safe.hpp" line="270" column="19" bodyfile="libraries/fc/include/fc/safe.hpp" bodystart="270" bodyend="273"/>
       </memberdef>
       <memberdef kind="friend" id="structfc_1_1safe_1aca1feec6eb2122b912f8699800182ec6" prot="public" static="no" const="no" explicit="no" inline="yes" virt="non-virtual">
-        <type>friend bool</type>
+        <type>bool</type>
         <definition>bool operator==</definition>
         <argsstring>(const safe &amp;a, T b)</argsstring>
         <name>operator==</name>
+        <qualifiedname>fc::safe::operator==</qualifiedname>
         <param>
           <type>const <ref refid="structfc_1_1safe" kindref="compound">safe</ref> &amp;</type>
           <declname>a</declname>
@@ -734,10 +764,11 @@
         <location file="libraries/fc/include/fc/safe.hpp" line="274" column="19" bodyfile="libraries/fc/include/fc/safe.hpp" bodystart="274" bodyend="277"/>
       </memberdef>
       <memberdef kind="friend" id="structfc_1_1safe_1a8995a2ceee0c88727af2933e13dc209a" prot="public" static="no" const="no" explicit="no" inline="yes" virt="non-virtual">
-        <type>friend bool</type>
+        <type>bool</type>
         <definition>bool operator==</definition>
         <argsstring>(T a, const safe &amp;b)</argsstring>
         <name>operator==</name>
+        <qualifiedname>fc::safe::operator==</qualifiedname>
         <param>
           <type>T</type>
           <declname>a</declname>
@@ -755,10 +786,11 @@
         <location file="libraries/fc/include/fc/safe.hpp" line="278" column="19" bodyfile="libraries/fc/include/fc/safe.hpp" bodystart="278" bodyend="281"/>
       </memberdef>
       <memberdef kind="friend" id="structfc_1_1safe_1aa9804000cf7ba52e2de6a3ead10ac2bf" prot="public" static="no" const="no" explicit="no" inline="yes" virt="non-virtual">
-        <type>friend bool</type>
+        <type>bool</type>
         <definition>bool operator&lt;</definition>
         <argsstring>(const safe &amp;a, const safe &amp;b)</argsstring>
         <name>operator&lt;</name>
+        <qualifiedname>fc::safe::operator&lt;</qualifiedname>
         <param>
           <type>const <ref refid="structfc_1_1safe" kindref="compound">safe</ref> &amp;</type>
           <declname>a</declname>
@@ -776,10 +808,11 @@
         <location file="libraries/fc/include/fc/safe.hpp" line="283" column="14" bodyfile="libraries/fc/include/fc/safe.hpp" bodystart="283" bodyend="286"/>
       </memberdef>
       <memberdef kind="friend" id="structfc_1_1safe_1ad75dfda911e8721f5ca98f4dc93fc6f4" prot="public" static="no" const="no" explicit="no" inline="yes" virt="non-virtual">
-        <type>friend bool</type>
+        <type>bool</type>
         <definition>bool operator&lt;</definition>
         <argsstring>(const safe &amp;a, T b)</argsstring>
         <name>operator&lt;</name>
+        <qualifiedname>fc::safe::operator&lt;</qualifiedname>
         <param>
           <type>const <ref refid="structfc_1_1safe" kindref="compound">safe</ref> &amp;</type>
           <declname>a</declname>
@@ -797,10 +830,11 @@
         <location file="libraries/fc/include/fc/safe.hpp" line="287" column="14" bodyfile="libraries/fc/include/fc/safe.hpp" bodystart="287" bodyend="290"/>
       </memberdef>
       <memberdef kind="friend" id="structfc_1_1safe_1a0c08376f1e02c288ae1c9730ec234911" prot="public" static="no" const="no" explicit="no" inline="yes" virt="non-virtual">
-        <type>friend bool</type>
+        <type>bool</type>
         <definition>bool operator&lt;</definition>
         <argsstring>(T a, const safe &amp;b)</argsstring>
         <name>operator&lt;</name>
+        <qualifiedname>fc::safe::operator&lt;</qualifiedname>
         <param>
           <type>T</type>
           <declname>a</declname>
@@ -818,10 +852,11 @@
         <location file="libraries/fc/include/fc/safe.hpp" line="291" column="14" bodyfile="libraries/fc/include/fc/safe.hpp" bodystart="291" bodyend="294"/>
       </memberdef>
       <memberdef kind="friend" id="structfc_1_1safe_1a1ef40780fa4629bc15d048bb49dba951" prot="public" static="no" const="no" explicit="no" inline="yes" virt="non-virtual">
-        <type>friend bool</type>
+        <type>bool</type>
         <definition>bool operator&gt;</definition>
         <argsstring>(const safe &amp;a, const safe &amp;b)</argsstring>
         <name>operator&gt;</name>
+        <qualifiedname>fc::safe::operator&gt;</qualifiedname>
         <param>
           <type>const <ref refid="structfc_1_1safe" kindref="compound">safe</ref> &amp;</type>
           <declname>a</declname>
@@ -839,10 +874,11 @@
         <location file="libraries/fc/include/fc/safe.hpp" line="296" column="19" bodyfile="libraries/fc/include/fc/safe.hpp" bodystart="296" bodyend="299"/>
       </memberdef>
       <memberdef kind="friend" id="structfc_1_1safe_1abf00c6c3e24c1c037103689c5765b2b8" prot="public" static="no" const="no" explicit="no" inline="yes" virt="non-virtual">
-        <type>friend bool</type>
+        <type>bool</type>
         <definition>bool operator&gt;</definition>
         <argsstring>(const safe &amp;a, T b)</argsstring>
         <name>operator&gt;</name>
+        <qualifiedname>fc::safe::operator&gt;</qualifiedname>
         <param>
           <type>const <ref refid="structfc_1_1safe" kindref="compound">safe</ref> &amp;</type>
           <declname>a</declname>
@@ -860,10 +896,11 @@
         <location file="libraries/fc/include/fc/safe.hpp" line="300" column="19" bodyfile="libraries/fc/include/fc/safe.hpp" bodystart="300" bodyend="303"/>
       </memberdef>
       <memberdef kind="friend" id="structfc_1_1safe_1a1681c7824a74a277f26b1fd1903935fc" prot="public" static="no" const="no" explicit="no" inline="yes" virt="non-virtual">
-        <type>friend bool</type>
+        <type>bool</type>
         <definition>bool operator&gt;</definition>
         <argsstring>(T a, const safe &amp;b)</argsstring>
         <name>operator&gt;</name>
+        <qualifiedname>fc::safe::operator&gt;</qualifiedname>
         <param>
           <type>T</type>
           <declname>a</declname>
@@ -881,10 +918,11 @@
         <location file="libraries/fc/include/fc/safe.hpp" line="304" column="19" bodyfile="libraries/fc/include/fc/safe.hpp" bodystart="304" bodyend="307"/>
       </memberdef>
       <memberdef kind="friend" id="structfc_1_1safe_1a3981463f6c2ca6ae699a2dca23d05124" prot="public" static="no" const="no" explicit="no" inline="yes" virt="non-virtual">
-        <type>friend bool</type>
+        <type>bool</type>
         <definition>bool operator!=</definition>
         <argsstring>(const safe &amp;a, const safe &amp;b)</argsstring>
         <name>operator!=</name>
+        <qualifiedname>fc::safe::operator!=</qualifiedname>
         <param>
           <type>const <ref refid="structfc_1_1safe" kindref="compound">safe</ref> &amp;</type>
           <declname>a</declname>
@@ -902,10 +940,11 @@
         <location file="libraries/fc/include/fc/safe.hpp" line="309" column="19" bodyfile="libraries/fc/include/fc/safe.hpp" bodystart="309" bodyend="312"/>
       </memberdef>
       <memberdef kind="friend" id="structfc_1_1safe_1a369551ebdb97e9e14c49fd4dfe521614" prot="public" static="no" const="no" explicit="no" inline="yes" virt="non-virtual">
-        <type>friend bool</type>
+        <type>bool</type>
         <definition>bool operator!=</definition>
         <argsstring>(const safe &amp;a, T b)</argsstring>
         <name>operator!=</name>
+        <qualifiedname>fc::safe::operator!=</qualifiedname>
         <param>
           <type>const <ref refid="structfc_1_1safe" kindref="compound">safe</ref> &amp;</type>
           <declname>a</declname>
@@ -923,10 +962,11 @@
         <location file="libraries/fc/include/fc/safe.hpp" line="313" column="19" bodyfile="libraries/fc/include/fc/safe.hpp" bodystart="313" bodyend="316"/>
       </memberdef>
       <memberdef kind="friend" id="structfc_1_1safe_1a46c923b7bb7f70331b3e96ced73a472c" prot="public" static="no" const="no" explicit="no" inline="yes" virt="non-virtual">
-        <type>friend bool</type>
+        <type>bool</type>
         <definition>bool operator!=</definition>
         <argsstring>(T a, const safe &amp;b)</argsstring>
         <name>operator!=</name>
+        <qualifiedname>fc::safe::operator!=</qualifiedname>
         <param>
           <type>T</type>
           <declname>a</declname>
@@ -944,10 +984,11 @@
         <location file="libraries/fc/include/fc/safe.hpp" line="317" column="19" bodyfile="libraries/fc/include/fc/safe.hpp" bodystart="317" bodyend="320"/>
       </memberdef>
       <memberdef kind="friend" id="structfc_1_1safe_1ad6e5d8dbdd72dd886d8f3d443d609da2" prot="public" static="no" const="no" explicit="no" inline="yes" virt="non-virtual">
-        <type>friend bool</type>
+        <type>bool</type>
         <definition>bool operator&lt;=</definition>
         <argsstring>(const safe &amp;a, const safe &amp;b)</argsstring>
         <name>operator&lt;=</name>
+        <qualifiedname>fc::safe::operator&lt;=</qualifiedname>
         <param>
           <type>const <ref refid="structfc_1_1safe" kindref="compound">safe</ref> &amp;</type>
           <declname>a</declname>
@@ -965,10 +1006,11 @@
         <location file="libraries/fc/include/fc/safe.hpp" line="322" column="14" bodyfile="libraries/fc/include/fc/safe.hpp" bodystart="322" bodyend="325"/>
       </memberdef>
       <memberdef kind="friend" id="structfc_1_1safe_1ac6d21b21fb8f627b5200bfb3da55a00f" prot="public" static="no" const="no" explicit="no" inline="yes" virt="non-virtual">
-        <type>friend bool</type>
+        <type>bool</type>
         <definition>bool operator&lt;=</definition>
         <argsstring>(const safe &amp;a, T b)</argsstring>
         <name>operator&lt;=</name>
+        <qualifiedname>fc::safe::operator&lt;=</qualifiedname>
         <param>
           <type>const <ref refid="structfc_1_1safe" kindref="compound">safe</ref> &amp;</type>
           <declname>a</declname>
@@ -986,10 +1028,11 @@
         <location file="libraries/fc/include/fc/safe.hpp" line="326" column="14" bodyfile="libraries/fc/include/fc/safe.hpp" bodystart="326" bodyend="329"/>
       </memberdef>
       <memberdef kind="friend" id="structfc_1_1safe_1ae4068de9078c4585127de64cacc92b31" prot="public" static="no" const="no" explicit="no" inline="yes" virt="non-virtual">
-        <type>friend bool</type>
+        <type>bool</type>
         <definition>bool operator&lt;=</definition>
         <argsstring>(T a, const safe &amp;b)</argsstring>
         <name>operator&lt;=</name>
+        <qualifiedname>fc::safe::operator&lt;=</qualifiedname>
         <param>
           <type>T</type>
           <declname>a</declname>
@@ -1007,10 +1050,11 @@
         <location file="libraries/fc/include/fc/safe.hpp" line="330" column="14" bodyfile="libraries/fc/include/fc/safe.hpp" bodystart="330" bodyend="333"/>
       </memberdef>
       <memberdef kind="friend" id="structfc_1_1safe_1a67037c5c209828dc12e923644d4d2e03" prot="public" static="no" const="no" explicit="no" inline="yes" virt="non-virtual">
-        <type>friend bool</type>
+        <type>bool</type>
         <definition>bool operator&gt;=</definition>
         <argsstring>(const safe &amp;a, const safe &amp;b)</argsstring>
         <name>operator&gt;=</name>
+        <qualifiedname>fc::safe::operator&gt;=</qualifiedname>
         <param>
           <type>const <ref refid="structfc_1_1safe" kindref="compound">safe</ref> &amp;</type>
           <declname>a</declname>
@@ -1028,10 +1072,11 @@
         <location file="libraries/fc/include/fc/safe.hpp" line="335" column="19" bodyfile="libraries/fc/include/fc/safe.hpp" bodystart="335" bodyend="338"/>
       </memberdef>
       <memberdef kind="friend" id="structfc_1_1safe_1a1ab207afafd1b6cdc90d9a39ec3317e4" prot="public" static="no" const="no" explicit="no" inline="yes" virt="non-virtual">
-        <type>friend bool</type>
+        <type>bool</type>
         <definition>bool operator&gt;=</definition>
         <argsstring>(const safe &amp;a, T b)</argsstring>
         <name>operator&gt;=</name>
+        <qualifiedname>fc::safe::operator&gt;=</qualifiedname>
         <param>
           <type>const <ref refid="structfc_1_1safe" kindref="compound">safe</ref> &amp;</type>
           <declname>a</declname>
@@ -1049,10 +1094,11 @@
         <location file="libraries/fc/include/fc/safe.hpp" line="339" column="19" bodyfile="libraries/fc/include/fc/safe.hpp" bodystart="339" bodyend="342"/>
       </memberdef>
       <memberdef kind="friend" id="structfc_1_1safe_1acb9bbe4c0b1825556908e903f53c2030" prot="public" static="no" const="no" explicit="no" inline="yes" virt="non-virtual">
-        <type>friend bool</type>
+        <type>bool</type>
         <definition>bool operator&gt;=</definition>
         <argsstring>(T a, const safe &amp;b)</argsstring>
         <name>operator&gt;=</name>
+        <qualifiedname>fc::safe::operator&gt;=</qualifiedname>
         <param>
           <type>T</type>
           <declname>a</declname>
@@ -1069,7 +1115,7 @@
         </inbodydescription>
         <location file="libraries/fc/include/fc/safe.hpp" line="343" column="19" bodyfile="libraries/fc/include/fc/safe.hpp" bodystart="343" bodyend="346"/>
       </memberdef>
-      </sectiondef>
+    </sectiondef>
     <briefdescription>
     </briefdescription>
     <detaileddescription>
@@ -1085,7 +1131,7 @@
         </childnode>
       </node>
       <node id="2">
-        <label>fc::safe_base&lt; T &gt;</label>
+        <label>fc::safe_base&lt; T, &gt;</label>
         <link refid="structfc_1_1safe__base"/>
       </node>
     </inheritancegraph>
@@ -1097,11 +1143,11 @@
         </childnode>
       </node>
       <node id="2">
-        <label>fc::safe_base&lt; T &gt;</label>
+        <label>fc::safe_base&lt; T, &gt;</label>
         <link refid="structfc_1_1safe__base"/>
       </node>
     </collaborationgraph>
-    <location file="libraries/fc/include/fc/safe.hpp" line="27" column="1" bodyfile="libraries/fc/include/fc/safe.hpp" bodystart="26" bodyend="347"/>
+    <location file="libraries/fc/include/fc/safe.hpp" line="26" column="4" bodyfile="libraries/fc/include/fc/safe.hpp" bodystart="27" bodyend="347"/>
     <listofallmembers>
       <member refid="structfc_1_1safe_1a13202811a1d35e266eb0c33ed8afa392" prot="public" virt="non-virtual"><scope>fc::safe</scope><name>check</name></member>
       <member refid="structfc_1_1safe_1a13202811a1d35e266eb0c33ed8afa392" prot="public" virt="non-virtual"><scope>fc::safe</scope><name>check</name></member>
@@ -1114,29 +1160,29 @@
       <member refid="structfc_1_1safe_1a46c923b7bb7f70331b3e96ced73a472c" prot="public" virt="non-virtual"><scope>fc::safe</scope><name>operator!=</name></member>
       <member refid="structfc_1_1safe_1a210fd7feb990ca60c62b48b6767934b1" prot="public" virt="non-virtual"><scope>fc::safe</scope><name>operator%</name></member>
       <member refid="structfc_1_1safe_1a210fd7feb990ca60c62b48b6767934b1" prot="public" virt="non-virtual"><scope>fc::safe</scope><name>operator%</name></member>
-      <member refid="structfc_1_1safe_1aa7cbd15964373b0131abf421074cbd71" prot="public" virt="non-virtual"><scope>fc::safe</scope><name>operator%=</name></member>
+      <member refid="structfc_1_1safe_1aaa9c22422a2637e84dd9e20f727a4f02" prot="public" virt="non-virtual"><scope>fc::safe</scope><name>operator%=</name></member>
       <member refid="structfc_1_1safe_1a2bcc04a45f973728648f7e774338372a" prot="public" virt="non-virtual"><scope>fc::safe</scope><name>operator*</name></member>
-      <member refid="structfc_1_1safe_1a0657fe2766175a3bebdce27df39d05b3" prot="public" virt="non-virtual"><scope>fc::safe</scope><name>operator*=</name></member>
+      <member refid="structfc_1_1safe_1a526b5e9aaf0113f7b61b1c80fd44d011" prot="public" virt="non-virtual"><scope>fc::safe</scope><name>operator*=</name></member>
       <member refid="structfc_1_1safe_1a73925fc0d0bee9b4c5e5120c38105aa9" prot="public" virt="non-virtual"><scope>fc::safe</scope><name>operator+</name></member>
-      <member refid="structfc_1_1safe_1af1c879152b3d86f7e30a706555268b2c" prot="public" virt="non-virtual"><scope>fc::safe</scope><name>operator++</name></member>
+      <member refid="structfc_1_1safe_1a4b64624a178b1b00a210c19f05c3ef90" prot="public" virt="non-virtual"><scope>fc::safe</scope><name>operator++</name></member>
       <member refid="structfc_1_1safe_1afb19032269d97385e234e770939508b8" prot="public" virt="non-virtual"><scope>fc::safe</scope><name>operator++</name></member>
-      <member refid="structfc_1_1safe_1a25e4c7a4c87c1186e0032541f223aeb4" prot="public" virt="non-virtual"><scope>fc::safe</scope><name>operator+=</name></member>
+      <member refid="structfc_1_1safe_1a1a4991e7a4c6a38d89883ba436a58c9d" prot="public" virt="non-virtual"><scope>fc::safe</scope><name>operator+=</name></member>
       <member refid="structfc_1_1safe_1a207f3bc22ef71357cec46322252fd35c" prot="public" virt="non-virtual"><scope>fc::safe</scope><name>operator-</name></member>
       <member refid="structfc_1_1safe_1aa8a8f8129dc815b7a5cde65dabd3a2b5" prot="public" virt="non-virtual"><scope>fc::safe</scope><name>operator-</name></member>
       <member refid="structfc_1_1safe_1aa8a8f8129dc815b7a5cde65dabd3a2b5" prot="public" virt="non-virtual"><scope>fc::safe</scope><name>operator-</name></member>
-      <member refid="structfc_1_1safe_1a05d910ac6feda1016cfa2f98edc0ee00" prot="public" virt="non-virtual"><scope>fc::safe</scope><name>operator--</name></member>
+      <member refid="structfc_1_1safe_1a0f40e94677dfa482a2aa0e40d97f3298" prot="public" virt="non-virtual"><scope>fc::safe</scope><name>operator--</name></member>
       <member refid="structfc_1_1safe_1a9a4c3650a4eb50d58381a1b23d66ff8f" prot="public" virt="non-virtual"><scope>fc::safe</scope><name>operator--</name></member>
-      <member refid="structfc_1_1safe_1a1494539bb9d6fa9204d38b776a36fe07" prot="public" virt="non-virtual"><scope>fc::safe</scope><name>operator-=</name></member>
+      <member refid="structfc_1_1safe_1a7402502e40a075f1778fd9eb78f34787" prot="public" virt="non-virtual"><scope>fc::safe</scope><name>operator-=</name></member>
       <member refid="structfc_1_1safe_1af98c54bed90329b6ed7390a4470e8856" prot="public" virt="non-virtual"><scope>fc::safe</scope><name>operator/</name></member>
       <member refid="structfc_1_1safe_1af98c54bed90329b6ed7390a4470e8856" prot="public" virt="non-virtual"><scope>fc::safe</scope><name>operator/</name></member>
-      <member refid="structfc_1_1safe_1af4e60fa3a585c1dcb5dd96b43d09dc01" prot="public" virt="non-virtual"><scope>fc::safe</scope><name>operator/=</name></member>
+      <member refid="structfc_1_1safe_1a83b998ae1ffb70f3716b8211fde4ea91" prot="public" virt="non-virtual"><scope>fc::safe</scope><name>operator/=</name></member>
       <member refid="structfc_1_1safe_1aa9804000cf7ba52e2de6a3ead10ac2bf" prot="public" virt="non-virtual"><scope>fc::safe</scope><name>operator&lt;</name></member>
       <member refid="structfc_1_1safe_1ad75dfda911e8721f5ca98f4dc93fc6f4" prot="public" virt="non-virtual"><scope>fc::safe</scope><name>operator&lt;</name></member>
       <member refid="structfc_1_1safe_1a0c08376f1e02c288ae1c9730ec234911" prot="public" virt="non-virtual"><scope>fc::safe</scope><name>operator&lt;</name></member>
       <member refid="structfc_1_1safe_1ad6e5d8dbdd72dd886d8f3d443d609da2" prot="public" virt="non-virtual"><scope>fc::safe</scope><name>operator&lt;=</name></member>
       <member refid="structfc_1_1safe_1ac6d21b21fb8f627b5200bfb3da55a00f" prot="public" virt="non-virtual"><scope>fc::safe</scope><name>operator&lt;=</name></member>
       <member refid="structfc_1_1safe_1ae4068de9078c4585127de64cacc92b31" prot="public" virt="non-virtual"><scope>fc::safe</scope><name>operator&lt;=</name></member>
-      <member refid="structfc_1_1safe_1a46c3e2b112a3ff380950ae72b9884451" prot="public" virt="non-virtual"><scope>fc::safe</scope><name>operator=</name></member>
+      <member refid="structfc_1_1safe_1a5b9280de13660801c200c69e2eb2ab4a" prot="public" virt="non-virtual"><scope>fc::safe</scope><name>operator=</name></member>
       <member refid="structfc_1_1safe_1a2c9bfcc98dc3983a839601190a4c9290" prot="public" virt="non-virtual"><scope>fc::safe</scope><name>operator==</name></member>
       <member refid="structfc_1_1safe_1aca1feec6eb2122b912f8699800182ec6" prot="public" virt="non-virtual"><scope>fc::safe</scope><name>operator==</name></member>
       <member refid="structfc_1_1safe_1a8995a2ceee0c88727af2933e13dc209a" prot="public" virt="non-virtual"><scope>fc::safe</scope><name>operator==</name></member>

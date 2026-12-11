@@ -1,13 +1,14 @@
 <?xml version='1.0' encoding='UTF-8' standalone='no'?>
-<doxygen xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="compound.xsd" version="1.8.17">
+<doxygen xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="compound.xsd" version="1.9.8" xml:lang="en-US">
   <compounddef id="structgraphene_1_1protocol_1_1set__fee__visitor" kind="struct" language="C++" prot="public">
     <compoundname>graphene::protocol::set_fee_visitor</compoundname>
-      <sectiondef kind="public-type">
+    <sectiondef kind="public-type">
       <memberdef kind="typedef" id="structgraphene_1_1protocol_1_1set__fee__visitor_1a1a76d208f75a053b9330f3a94eeca9a8" prot="public" static="no">
         <type>void</type>
         <definition>using graphene::protocol::set_fee_visitor::result_type =  void</definition>
         <argsstring></argsstring>
         <name>result_type</name>
+        <qualifiedname>graphene::protocol::set_fee_visitor::result_type</qualifiedname>
         <briefdescription>
         </briefdescription>
         <detaileddescription>
@@ -16,13 +17,14 @@
         </inbodydescription>
         <location file="libraries/protocol/fee_schedule_set_fee.cpp" line="30" column="7" bodyfile="libraries/protocol/fee_schedule_set_fee.cpp" bodystart="30" bodyend="-1"/>
       </memberdef>
-      </sectiondef>
-      <sectiondef kind="public-attrib">
+    </sectiondef>
+    <sectiondef kind="public-attrib">
       <memberdef kind="variable" id="structgraphene_1_1protocol_1_1set__fee__visitor_1a148e9c25514b2c5fdee87bd5b3ab4402" prot="public" static="no" mutable="no">
         <type><ref refid="structgraphene_1_1protocol_1_1asset" kindref="compound">asset</ref></type>
         <definition>asset graphene::protocol::set_fee_visitor::_fee</definition>
         <argsstring></argsstring>
         <name>_fee</name>
+        <qualifiedname>graphene::protocol::set_fee_visitor::_fee</qualifiedname>
         <briefdescription>
         </briefdescription>
         <detaileddescription>
@@ -31,13 +33,14 @@
         </inbodydescription>
         <location file="libraries/protocol/fee_schedule_set_fee.cpp" line="32" column="13" bodyfile="libraries/protocol/fee_schedule_set_fee.cpp" bodystart="32" bodyend="-1"/>
       </memberdef>
-      </sectiondef>
-      <sectiondef kind="public-func">
+    </sectiondef>
+    <sectiondef kind="public-func">
       <memberdef kind="function" id="structgraphene_1_1protocol_1_1set__fee__visitor_1ae720f417b96002b938c838661d9ab6df" prot="public" static="no" const="no" explicit="yes" inline="yes" virt="non-virtual">
         <type></type>
         <definition>graphene::protocol::set_fee_visitor::set_fee_visitor</definition>
         <argsstring>(const asset &amp;f)</argsstring>
         <name>set_fee_visitor</name>
+        <qualifiedname>graphene::protocol::set_fee_visitor::set_fee_visitor</qualifiedname>
         <param>
           <type>const <ref refid="structgraphene_1_1protocol_1_1asset" kindref="compound">asset</ref> &amp;</type>
           <declname>f</declname>
@@ -60,6 +63,7 @@
         <definition>void graphene::protocol::set_fee_visitor::operator()</definition>
         <argsstring>(OpType &amp;op) const</argsstring>
         <name>operator()</name>
+        <qualifiedname>graphene::protocol::set_fee_visitor::operator()</qualifiedname>
         <param>
           <type>OpType &amp;</type>
           <declname>op</declname>
@@ -72,21 +76,15 @@
         </inbodydescription>
         <location file="libraries/protocol/fee_schedule_set_fee.cpp" line="37" column="12" bodyfile="libraries/protocol/fee_schedule_set_fee.cpp" bodystart="37" bodyend="40"/>
       </memberdef>
-      </sectiondef>
+    </sectiondef>
     <briefdescription>
     </briefdescription>
     <detaileddescription>
     </detaileddescription>
     <collaborationgraph>
       <node id="4">
-        <label>fc::safe_base&lt; int64_t &gt;</label>
+        <label>fc::safe_base&lt; T, &gt;</label>
         <link refid="structfc_1_1safe__base"/>
-      </node>
-      <node id="3">
-        <label>fc::safe&lt; int64_t &gt;</label>
-        <link refid="structfc_1_1safe"/>
-        <childnode refid="4" relation="public-inheritance">
-        </childnode>
       </node>
       <node id="2">
         <label>graphene::protocol::asset</label>
@@ -102,8 +100,14 @@
           <edgelabel>_fee</edgelabel>
         </childnode>
       </node>
+      <node id="3">
+        <label>fc::safe&lt; int64_t &gt;</label>
+        <link refid="structfc_1_1safe"/>
+        <childnode refid="4" relation="public-inheritance">
+        </childnode>
+      </node>
     </collaborationgraph>
-    <location file="libraries/protocol/fee_schedule_set_fee.cpp" line="29" column="1" bodyfile="libraries/protocol/fee_schedule_set_fee.cpp" bodystart="28" bodyend="41"/>
+    <location file="libraries/protocol/fee_schedule_set_fee.cpp" line="28" column="4" bodyfile="libraries/protocol/fee_schedule_set_fee.cpp" bodystart="29" bodyend="41"/>
     <listofallmembers>
       <member refid="structgraphene_1_1protocol_1_1set__fee__visitor_1a148e9c25514b2c5fdee87bd5b3ab4402" prot="public" virt="non-virtual"><scope>graphene::protocol::set_fee_visitor</scope><name>_fee</name></member>
       <member refid="structgraphene_1_1protocol_1_1set__fee__visitor_1a851431cbd99ce3c51349e394fd0f95f0" prot="public" virt="non-virtual"><scope>graphene::protocol::set_fee_visitor</scope><name>operator()</name></member>

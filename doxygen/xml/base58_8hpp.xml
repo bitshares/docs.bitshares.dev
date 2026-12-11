@@ -1,5 +1,5 @@
 <?xml version='1.0' encoding='UTF-8' standalone='no'?>
-<doxygen xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="compound.xsd" version="1.8.17">
+<doxygen xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="compound.xsd" version="1.9.8" xml:lang="en-US">
   <compounddef id="base58_8hpp" kind="file" language="C++">
     <compoundname>base58.hpp</compoundname>
     <includes local="no">string</includes>
@@ -13,12 +13,6 @@
     <includedby refid="key__conversion_8cpp" local="no">libraries/utilities/key_conversion.cpp</includedby>
     <includedby refid="wallet_8cpp" local="no">libraries/wallet/wallet.cpp</includedby>
     <incdepgraph>
-      <node id="2">
-        <label>string</label>
-      </node>
-      <node id="3">
-        <label>vector</label>
-      </node>
       <node id="1">
         <label>libraries/fc/include/fc/crypto/base58.hpp</label>
         <link refid="base58_8hpp"/>
@@ -27,20 +21,14 @@
         <childnode refid="3" relation="include">
         </childnode>
       </node>
-    </incdepgraph>
-    <invincdepgraph>
-      <node id="6">
-        <label>libraries/protocol/pts_address.cpp</label>
-        <link refid="pts__address_8cpp"/>
+      <node id="2">
+        <label>string</label>
       </node>
       <node id="3">
-        <label>libraries/fc/src/crypto/elliptic_secp256k1.cpp</label>
-        <link refid="elliptic__secp256k1_8cpp"/>
+        <label>vector</label>
       </node>
-      <node id="2">
-        <label>libraries/fc/src/crypto/elliptic_common.cpp</label>
-        <link refid="elliptic__common_8cpp"/>
-      </node>
+    </incdepgraph>
+    <invincdepgraph>
       <node id="1">
         <label>libraries/fc/include/fc/crypto/base58.hpp</label>
         <link refid="base58_8hpp"/>
@@ -61,13 +49,25 @@
         <childnode refid="9" relation="include">
         </childnode>
       </node>
+      <node id="2">
+        <label>libraries/fc/src/crypto/elliptic_common.cpp</label>
+        <link refid="elliptic__common_8cpp"/>
+      </node>
+      <node id="3">
+        <label>libraries/fc/src/crypto/elliptic_secp256k1.cpp</label>
+        <link refid="elliptic__secp256k1_8cpp"/>
+      </node>
       <node id="4">
         <label>libraries/protocol/address.cpp</label>
         <link refid="address_8cpp"/>
       </node>
-      <node id="9">
-        <label>libraries/wallet/wallet.cpp</label>
-        <link refid="wallet_8cpp"/>
+      <node id="5">
+        <label>libraries/protocol/confidential.cpp</label>
+        <link refid="confidential_8cpp"/>
+      </node>
+      <node id="6">
+        <label>libraries/protocol/pts_address.cpp</label>
+        <link refid="pts__address_8cpp"/>
       </node>
       <node id="7">
         <label>libraries/protocol/types.cpp</label>
@@ -77,9 +77,9 @@
         <label>libraries/utilities/key_conversion.cpp</label>
         <link refid="key__conversion_8cpp"/>
       </node>
-      <node id="5">
-        <label>libraries/protocol/confidential.cpp</label>
-        <link refid="confidential_8cpp"/>
+      <node id="9">
+        <label>libraries/wallet/wallet.cpp</label>
+        <link refid="wallet_8cpp"/>
       </node>
     </invincdepgraph>
     <innernamespace refid="namespacefc">fc</innernamespace>

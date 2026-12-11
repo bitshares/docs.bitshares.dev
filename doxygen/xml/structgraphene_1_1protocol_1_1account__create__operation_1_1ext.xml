@@ -1,14 +1,15 @@
 <?xml version='1.0' encoding='UTF-8' standalone='no'?>
-<doxygen xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="compound.xsd" version="1.8.17">
+<doxygen xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="compound.xsd" version="1.9.8" xml:lang="en-US">
   <compounddef id="structgraphene_1_1protocol_1_1account__create__operation_1_1ext" kind="struct" language="C++" prot="public">
     <compoundname>graphene::protocol::account_create_operation::ext</compoundname>
     <includes refid="account_8hpp" local="no">account.hpp</includes>
-      <sectiondef kind="public-attrib">
+    <sectiondef kind="public-attrib">
       <memberdef kind="variable" id="structgraphene_1_1protocol_1_1account__create__operation_1_1ext_1a1e3a0508a57b73d4f0e57aefabd536c7" prot="public" static="no" mutable="no">
         <type><ref refid="classfc_1_1optional" kindref="compound">optional</ref>&lt; <ref refid="structgraphene_1_1protocol_1_1void__t" kindref="compound">void_t</ref> &gt;</type>
         <definition>optional&lt; void_t &gt; graphene::protocol::account_create_operation::ext::null_ext</definition>
         <argsstring></argsstring>
         <name>null_ext</name>
+        <qualifiedname>graphene::protocol::account_create_operation::ext::null_ext</qualifiedname>
         <briefdescription>
         </briefdescription>
         <detaileddescription>
@@ -22,6 +23,7 @@
         <definition>optional&lt; special_authority &gt; graphene::protocol::account_create_operation::ext::owner_special_authority</definition>
         <argsstring></argsstring>
         <name>owner_special_authority</name>
+        <qualifiedname>graphene::protocol::account_create_operation::ext::owner_special_authority</qualifiedname>
         <briefdescription>
         </briefdescription>
         <detaileddescription>
@@ -35,6 +37,7 @@
         <definition>optional&lt; special_authority &gt; graphene::protocol::account_create_operation::ext::active_special_authority</definition>
         <argsstring></argsstring>
         <name>active_special_authority</name>
+        <qualifiedname>graphene::protocol::account_create_operation::ext::active_special_authority</qualifiedname>
         <briefdescription>
         </briefdescription>
         <detaileddescription>
@@ -48,6 +51,7 @@
         <definition>optional&lt; buyback_account_options &gt; graphene::protocol::account_create_operation::ext::buyback_options</definition>
         <argsstring></argsstring>
         <name>buyback_options</name>
+        <qualifiedname>graphene::protocol::account_create_operation::ext::buyback_options</qualifiedname>
         <briefdescription>
         </briefdescription>
         <detaileddescription>
@@ -56,40 +60,40 @@
         </inbodydescription>
         <location file="libraries/protocol/include/graphene/protocol/account.hpp" line="88" column="19" bodyfile="libraries/protocol/include/graphene/protocol/account.hpp" bodystart="88" bodyend="-1"/>
       </memberdef>
-      </sectiondef>
+    </sectiondef>
     <briefdescription>
     </briefdescription>
     <detaileddescription>
     </detaileddescription>
     <collaborationgraph>
-      <node id="3">
-        <label>fc::optional&lt; graphene::protocol::void_t &gt;</label>
-        <link refid="classfc_1_1optional"/>
-      </node>
       <node id="1">
         <label>graphene::protocol::account_create_operation::ext</label>
         <link refid="structgraphene_1_1protocol_1_1account__create__operation_1_1ext"/>
         <childnode refid="2" relation="usage">
-          <edgelabel>buyback_options</edgelabel>
-        </childnode>
-        <childnode refid="3" relation="usage">
           <edgelabel>null_ext</edgelabel>
         </childnode>
-        <childnode refid="4" relation="usage">
-          <edgelabel>owner_special_authority</edgelabel>
+        <childnode refid="3" relation="usage">
           <edgelabel>active_special_authority</edgelabel>
+          <edgelabel>owner_special_authority</edgelabel>
+        </childnode>
+        <childnode refid="4" relation="usage">
+          <edgelabel>buyback_options</edgelabel>
         </childnode>
       </node>
-      <node id="2">
-        <label>fc::optional&lt; graphene::protocol::buyback_account_options &gt;</label>
-        <link refid="classfc_1_1optional"/>
-      </node>
-      <node id="4">
+      <node id="3">
         <label>fc::optional&lt; fc::static_variant &gt;</label>
         <link refid="classfc_1_1optional"/>
       </node>
+      <node id="4">
+        <label>fc::optional&lt; graphene::protocol::buyback_account_options &gt;</label>
+        <link refid="classfc_1_1optional"/>
+      </node>
+      <node id="2">
+        <label>fc::optional&lt; graphene::protocol::void_t &gt;</label>
+        <link refid="classfc_1_1optional"/>
+      </node>
     </collaborationgraph>
-    <location file="libraries/protocol/include/graphene/protocol/account.hpp" line="84" column="1" bodyfile="libraries/protocol/include/graphene/protocol/account.hpp" bodystart="83" bodyend="89"/>
+    <location file="libraries/protocol/include/graphene/protocol/account.hpp" line="83" column="7" bodyfile="libraries/protocol/include/graphene/protocol/account.hpp" bodystart="84" bodyend="89"/>
     <listofallmembers>
       <member refid="structgraphene_1_1protocol_1_1account__create__operation_1_1ext_1a0a39fdc6fab45b33dc276f56e71a546f" prot="public" virt="non-virtual"><scope>graphene::protocol::account_create_operation::ext</scope><name>active_special_authority</name></member>
       <member refid="structgraphene_1_1protocol_1_1account__create__operation_1_1ext_1ad387e631c7d6ad2173cf9d028f8fe856" prot="public" virt="non-virtual"><scope>graphene::protocol::account_create_operation::ext</scope><name>buyback_options</name></member>

@@ -1,15 +1,16 @@
 <?xml version='1.0' encoding='UTF-8' standalone='no'?>
-<doxygen xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="compound.xsd" version="1.8.17">
+<doxygen xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="compound.xsd" version="1.9.8" xml:lang="en-US">
   <compounddef id="classgraphene_1_1net_1_1stcp__socket" kind="class" language="C++" prot="public">
     <compoundname>graphene::net::stcp_socket</compoundname>
     <basecompoundref refid="classfc_1_1iostream" prot="public" virt="virtual">fc::iostream</basecompoundref>
     <includes refid="stcp__socket_8hpp" local="no">stcp_socket.hpp</includes>
-      <sectiondef kind="private-attrib">
+    <sectiondef kind="private-attrib">
       <memberdef kind="variable" id="classgraphene_1_1net_1_1stcp__socket_1a8513eef2568468c64933af6212802844" prot="private" static="no" mutable="no">
         <type><ref refid="classfc_1_1sha512" kindref="compound">fc::sha512</ref></type>
         <definition>fc::sha512 graphene::net::stcp_socket::_shared_secret</definition>
         <argsstring></argsstring>
         <name>_shared_secret</name>
+        <qualifiedname>graphene::net::stcp_socket::_shared_secret</qualifiedname>
         <briefdescription>
         </briefdescription>
         <detaileddescription>
@@ -23,6 +24,7 @@
         <definition>fc::ecc::private_key graphene::net::stcp_socket::_priv_key</definition>
         <argsstring></argsstring>
         <name>_priv_key</name>
+        <qualifiedname>graphene::net::stcp_socket::_priv_key</qualifiedname>
         <briefdescription>
         </briefdescription>
         <detaileddescription>
@@ -36,6 +38,7 @@
         <definition>fc::tcp_socket graphene::net::stcp_socket::_sock</definition>
         <argsstring></argsstring>
         <name>_sock</name>
+        <qualifiedname>graphene::net::stcp_socket::_sock</qualifiedname>
         <briefdescription>
         </briefdescription>
         <detaileddescription>
@@ -49,6 +52,7 @@
         <definition>fc::aes_encoder graphene::net::stcp_socket::_send_aes</definition>
         <argsstring></argsstring>
         <name>_send_aes</name>
+        <qualifiedname>graphene::net::stcp_socket::_send_aes</qualifiedname>
         <briefdescription>
         </briefdescription>
         <detaileddescription>
@@ -62,6 +66,7 @@
         <definition>fc::aes_decoder graphene::net::stcp_socket::_recv_aes</definition>
         <argsstring></argsstring>
         <name>_recv_aes</name>
+        <qualifiedname>graphene::net::stcp_socket::_recv_aes</qualifiedname>
         <briefdescription>
         </briefdescription>
         <detaileddescription>
@@ -75,6 +80,7 @@
         <definition>std::shared_ptr&lt;char&gt; graphene::net::stcp_socket::_read_buffer</definition>
         <argsstring></argsstring>
         <name>_read_buffer</name>
+        <qualifiedname>graphene::net::stcp_socket::_read_buffer</qualifiedname>
         <briefdescription>
         </briefdescription>
         <detaileddescription>
@@ -88,6 +94,7 @@
         <definition>std::shared_ptr&lt;char&gt; graphene::net::stcp_socket::_write_buffer</definition>
         <argsstring></argsstring>
         <name>_write_buffer</name>
+        <qualifiedname>graphene::net::stcp_socket::_write_buffer</qualifiedname>
         <briefdescription>
         </briefdescription>
         <detaileddescription>
@@ -101,6 +108,7 @@
         <definition>bool graphene::net::stcp_socket::_read_buffer_in_use</definition>
         <argsstring></argsstring>
         <name>_read_buffer_in_use</name>
+        <qualifiedname>graphene::net::stcp_socket::_read_buffer_in_use</qualifiedname>
         <briefdescription>
         </briefdescription>
         <detaileddescription>
@@ -114,6 +122,7 @@
         <definition>bool graphene::net::stcp_socket::_write_buffer_in_use</definition>
         <argsstring></argsstring>
         <name>_write_buffer_in_use</name>
+        <qualifiedname>graphene::net::stcp_socket::_write_buffer_in_use</qualifiedname>
         <briefdescription>
         </briefdescription>
         <detaileddescription>
@@ -122,13 +131,14 @@
         </inbodydescription>
         <location file="libraries/net/include/graphene/net/stcp_socket.hpp" line="71" column="10" bodyfile="libraries/net/include/graphene/net/stcp_socket.hpp" bodystart="71" bodyend="-1"/>
       </memberdef>
-      </sectiondef>
-      <sectiondef kind="public-func">
+    </sectiondef>
+    <sectiondef kind="public-func">
       <memberdef kind="function" id="classgraphene_1_1net_1_1stcp__socket_1a4df64c50ef3a4ae776bb868dfd0b1592" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
         <type></type>
         <definition>graphene::net::stcp_socket::stcp_socket</definition>
         <argsstring>()</argsstring>
         <name>stcp_socket</name>
+        <qualifiedname>graphene::net::stcp_socket::stcp_socket</qualifiedname>
         <briefdescription>
         </briefdescription>
         <detaileddescription>
@@ -142,6 +152,7 @@
         <definition>graphene::net::stcp_socket::~stcp_socket</definition>
         <argsstring>()</argsstring>
         <name>~stcp_socket</name>
+        <qualifiedname>graphene::net::stcp_socket::~stcp_socket</qualifiedname>
         <briefdescription>
         </briefdescription>
         <detaileddescription>
@@ -150,11 +161,12 @@
         </inbodydescription>
         <location file="libraries/net/include/graphene/net/stcp_socket.hpp" line="39" column="5" bodyfile="libraries/net/stcp_socket.cpp" bodystart="47" bodyend="49"/>
       </memberdef>
-      <memberdef kind="function" id="classgraphene_1_1net_1_1stcp__socket_1a04b9cdf23d11f863190cbe5de277ca3a" prot="public" static="no" const="no" explicit="no" inline="yes" virt="non-virtual">
+      <memberdef kind="function" id="classgraphene_1_1net_1_1stcp__socket_1a1cff06bb0a33ecf6a92fab90017e2d5b" prot="public" static="no" const="no" explicit="no" inline="yes" virt="non-virtual">
         <type><ref refid="classfc_1_1tcp__socket" kindref="compound">fc::tcp_socket</ref> &amp;</type>
-        <definition>fc::tcp_socket&amp; graphene::net::stcp_socket::get_socket</definition>
+        <definition>fc::tcp_socket &amp; graphene::net::stcp_socket::get_socket</definition>
         <argsstring>()</argsstring>
         <name>get_socket</name>
+        <qualifiedname>graphene::net::stcp_socket::get_socket</qualifiedname>
         <briefdescription>
         </briefdescription>
         <detaileddescription>
@@ -168,6 +180,7 @@
         <definition>void graphene::net::stcp_socket::accept</definition>
         <argsstring>()</argsstring>
         <name>accept</name>
+        <qualifiedname>graphene::net::stcp_socket::accept</qualifiedname>
         <briefdescription>
         </briefdescription>
         <detaileddescription>
@@ -181,6 +194,7 @@
         <definition>void graphene::net::stcp_socket::connect_to</definition>
         <argsstring>(const fc::ip::endpoint &amp;remote_endpoint)</argsstring>
         <name>connect_to</name>
+        <qualifiedname>graphene::net::stcp_socket::connect_to</qualifiedname>
         <param>
           <type>const <ref refid="classfc_1_1ip_1_1endpoint" kindref="compound">fc::ip::endpoint</ref> &amp;</type>
           <declname>remote_endpoint</declname>
@@ -198,6 +212,7 @@
         <definition>void graphene::net::stcp_socket::bind</definition>
         <argsstring>(const fc::ip::endpoint &amp;local_endpoint)</argsstring>
         <name>bind</name>
+        <qualifiedname>graphene::net::stcp_socket::bind</qualifiedname>
         <param>
           <type>const <ref refid="classfc_1_1ip_1_1endpoint" kindref="compound">fc::ip::endpoint</ref> &amp;</type>
           <declname>local_endpoint</declname>
@@ -215,6 +230,7 @@
         <definition>size_t graphene::net::stcp_socket::readsome</definition>
         <argsstring>(char *buffer, size_t max)</argsstring>
         <name>readsome</name>
+        <qualifiedname>graphene::net::stcp_socket::readsome</qualifiedname>
         <reimplements refid="classfc_1_1istream_1a2d8500cfafdd8ee8134a6dbe30ffbc57">readsome</reimplements>
         <param>
           <type>char *</type>
@@ -239,6 +255,7 @@
         <definition>size_t graphene::net::stcp_socket::readsome</definition>
         <argsstring>(const std::shared_ptr&lt; char &gt; &amp;buf, size_t len, size_t offset)</argsstring>
         <name>readsome</name>
+        <qualifiedname>graphene::net::stcp_socket::readsome</qualifiedname>
         <reimplements refid="classfc_1_1istream_1a1480e604a53bd3f92f44c217a472fed0">readsome</reimplements>
         <param>
           <type>const std::shared_ptr&lt; char &gt; &amp;</type>
@@ -265,6 +282,7 @@
         <definition>bool graphene::net::stcp_socket::eof</definition>
         <argsstring>() const</argsstring>
         <name>eof</name>
+        <qualifiedname>graphene::net::stcp_socket::eof</qualifiedname>
         <briefdescription>
         </briefdescription>
         <detaileddescription>
@@ -278,6 +296,7 @@
         <definition>size_t graphene::net::stcp_socket::writesome</definition>
         <argsstring>(const char *buffer, size_t len)</argsstring>
         <name>writesome</name>
+        <qualifiedname>graphene::net::stcp_socket::writesome</qualifiedname>
         <reimplements refid="classfc_1_1ostream_1aac50b472ffc544ec0b171c5df21f4505">writesome</reimplements>
         <param>
           <type>const char *</type>
@@ -301,6 +320,7 @@
         <definition>size_t graphene::net::stcp_socket::writesome</definition>
         <argsstring>(const std::shared_ptr&lt; const char &gt; &amp;buf, size_t len, size_t offset)</argsstring>
         <name>writesome</name>
+        <qualifiedname>graphene::net::stcp_socket::writesome</qualifiedname>
         <reimplements refid="classfc_1_1ostream_1acb234eb77ec18eef2c2aeef8f645a862">writesome</reimplements>
         <param>
           <type>const std::shared_ptr&lt; const char &gt; &amp;</type>
@@ -327,6 +347,7 @@
         <definition>void graphene::net::stcp_socket::flush</definition>
         <argsstring>()</argsstring>
         <name>flush</name>
+        <qualifiedname>graphene::net::stcp_socket::flush</qualifiedname>
         <reimplements refid="classfc_1_1ostream_1af0a9d82410120b00b036462594f05549">flush</reimplements>
         <briefdescription>
         </briefdescription>
@@ -341,6 +362,7 @@
         <definition>void graphene::net::stcp_socket::close</definition>
         <argsstring>()</argsstring>
         <name>close</name>
+        <qualifiedname>graphene::net::stcp_socket::close</qualifiedname>
         <reimplements refid="classfc_1_1ostream_1ab0055550951d519b5cf95c2f4d07379c">close</reimplements>
         <briefdescription>
         </briefdescription>
@@ -355,6 +377,7 @@
         <definition>void graphene::net::stcp_socket::get</definition>
         <argsstring>(char &amp;c)</argsstring>
         <name>get</name>
+        <qualifiedname>graphene::net::stcp_socket::get</qualifiedname>
         <param>
           <type>char &amp;</type>
           <declname>c</declname>
@@ -372,6 +395,7 @@
         <definition>fc::sha512 graphene::net::stcp_socket::get_shared_secret</definition>
         <argsstring>() const</argsstring>
         <name>get_shared_secret</name>
+        <qualifiedname>graphene::net::stcp_socket::get_shared_secret</qualifiedname>
         <briefdescription>
         </briefdescription>
         <detaileddescription>
@@ -380,13 +404,14 @@
         </inbodydescription>
         <location file="libraries/net/include/graphene/net/stcp_socket.hpp" line="58" column="22" bodyfile="libraries/net/include/graphene/net/stcp_socket.hpp" bodystart="58" bodyend="58"/>
       </memberdef>
-      </sectiondef>
-      <sectiondef kind="private-func">
+    </sectiondef>
+    <sectiondef kind="private-func">
       <memberdef kind="function" id="classgraphene_1_1net_1_1stcp__socket_1a91d1117fcefec51495d07ac07a0b93f8" prot="private" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
         <type>void</type>
         <definition>void graphene::net::stcp_socket::do_key_exchange</definition>
         <argsstring>()</argsstring>
         <name>do_key_exchange</name>
+        <qualifiedname>graphene::net::stcp_socket::do_key_exchange</qualifiedname>
         <briefdescription>
         </briefdescription>
         <detaileddescription>
@@ -395,23 +420,13 @@
         </inbodydescription>
         <location file="libraries/net/include/graphene/net/stcp_socket.hpp" line="60" column="10" bodyfile="libraries/net/stcp_socket.cpp" bodystart="51" bodyend="69"/>
       </memberdef>
-      </sectiondef>
+    </sectiondef>
     <briefdescription>
     </briefdescription>
     <detaileddescription>
 <para>Uses ECDH to negotiate a aes key for communicating with other nodes on the network. </para>
     </detaileddescription>
     <inheritancegraph>
-      <node id="1">
-        <label>graphene::net::stcp_socket</label>
-        <link refid="classgraphene_1_1net_1_1stcp__socket"/>
-        <childnode refid="2" relation="public-inheritance">
-        </childnode>
-      </node>
-      <node id="4">
-        <label>fc::istream</label>
-        <link refid="classfc_1_1istream"/>
-      </node>
       <node id="2">
         <label>fc::iostream</label>
         <link refid="classfc_1_1iostream"/>
@@ -420,22 +435,22 @@
         <childnode refid="4" relation="public-inheritance">
         </childnode>
       </node>
+      <node id="4">
+        <label>fc::istream</label>
+        <link refid="classfc_1_1istream"/>
+      </node>
       <node id="3">
         <label>fc::ostream</label>
         <link refid="classfc_1_1ostream"/>
+      </node>
+      <node id="1">
+        <label>graphene::net::stcp_socket</label>
+        <link refid="classgraphene_1_1net_1_1stcp__socket"/>
+        <childnode refid="2" relation="public-inheritance">
+        </childnode>
       </node>
     </inheritancegraph>
     <collaborationgraph>
-      <node id="1">
-        <label>graphene::net::stcp_socket</label>
-        <link refid="classgraphene_1_1net_1_1stcp__socket"/>
-        <childnode refid="2" relation="public-inheritance">
-        </childnode>
-      </node>
-      <node id="4">
-        <label>fc::istream</label>
-        <link refid="classfc_1_1istream"/>
-      </node>
       <node id="2">
         <label>fc::iostream</label>
         <link refid="classfc_1_1iostream"/>
@@ -444,12 +459,22 @@
         <childnode refid="4" relation="public-inheritance">
         </childnode>
       </node>
+      <node id="4">
+        <label>fc::istream</label>
+        <link refid="classfc_1_1istream"/>
+      </node>
       <node id="3">
         <label>fc::ostream</label>
         <link refid="classfc_1_1ostream"/>
       </node>
+      <node id="1">
+        <label>graphene::net::stcp_socket</label>
+        <link refid="classgraphene_1_1net_1_1stcp__socket"/>
+        <childnode refid="2" relation="public-inheritance">
+        </childnode>
+      </node>
     </collaborationgraph>
-    <location file="libraries/net/include/graphene/net/stcp_socket.hpp" line="36" column="1" bodyfile="libraries/net/include/graphene/net/stcp_socket.hpp" bodystart="35" bodyend="73"/>
+    <location file="libraries/net/include/graphene/net/stcp_socket.hpp" line="35" column="1" bodyfile="libraries/net/include/graphene/net/stcp_socket.hpp" bodystart="36" bodyend="73"/>
     <listofallmembers>
       <member refid="classgraphene_1_1net_1_1stcp__socket_1a3399eb1656d460422b54704e97af3f32" prot="private" virt="non-virtual"><scope>graphene::net::stcp_socket</scope><name>_priv_key</name></member>
       <member refid="classgraphene_1_1net_1_1stcp__socket_1add3b03753cf4726d3918a41c223db1ba" prot="private" virt="non-virtual"><scope>graphene::net::stcp_socket</scope><name>_read_buffer</name></member>
@@ -470,7 +495,7 @@
       <member refid="classgraphene_1_1net_1_1stcp__socket_1a89e78a66acad2d7a8336dd99e33631ca" prot="public" virt="non-virtual"><scope>graphene::net::stcp_socket</scope><name>get</name></member>
       <member refid="classfc_1_1istream_1ac217a213d8fe2554eaba25b7daf6c9b2" prot="public" virt="virtual" ambiguityscope="fc::iostream::"><scope>graphene::net::stcp_socket</scope><name>get</name></member>
       <member refid="classgraphene_1_1net_1_1stcp__socket_1af6e00cd877432a37673f25cb7558dde3" prot="public" virt="non-virtual"><scope>graphene::net::stcp_socket</scope><name>get_shared_secret</name></member>
-      <member refid="classgraphene_1_1net_1_1stcp__socket_1a04b9cdf23d11f863190cbe5de277ca3a" prot="public" virt="non-virtual"><scope>graphene::net::stcp_socket</scope><name>get_socket</name></member>
+      <member refid="classgraphene_1_1net_1_1stcp__socket_1a1cff06bb0a33ecf6a92fab90017e2d5b" prot="public" virt="non-virtual"><scope>graphene::net::stcp_socket</scope><name>get_socket</name></member>
       <member refid="classfc_1_1ostream_1a5eb546403297f3a0124af202d9544fc4" prot="public" virt="non-virtual"><scope>graphene::net::stcp_socket</scope><name>put</name></member>
       <member refid="classfc_1_1istream_1ad7f71af193e4aa4c2efaab0ca22b1b86" prot="public" virt="non-virtual"><scope>graphene::net::stcp_socket</scope><name>read</name></member>
       <member refid="classfc_1_1istream_1a94e767f126e952db54be791ee0cc6d1e" prot="public" virt="non-virtual"><scope>graphene::net::stcp_socket</scope><name>read</name></member>

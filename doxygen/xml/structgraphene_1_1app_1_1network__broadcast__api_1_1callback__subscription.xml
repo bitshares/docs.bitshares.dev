@@ -1,0 +1,57 @@
+<?xml version='1.0' encoding='UTF-8' standalone='no'?>
+<doxygen xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="compound.xsd" version="1.9.8" xml:lang="en-US">
+  <compounddef id="structgraphene_1_1app_1_1network__broadcast__api_1_1callback__subscription" kind="struct" language="C++" prot="private">
+    <compoundname>graphene::app::network_broadcast_api::callback_subscription</compoundname>
+    <sectiondef kind="public-attrib">
+      <memberdef kind="variable" id="structgraphene_1_1app_1_1network__broadcast__api_1_1callback__subscription_1a32220068cba8a28e8e677c81de446048" prot="public" static="no" mutable="no">
+        <type><ref refid="classfc_1_1time__point__sec" kindref="compound">time_point_sec</ref></type>
+        <definition>time_point_sec graphene::app::network_broadcast_api::callback_subscription::expiration</definition>
+        <argsstring></argsstring>
+        <name>expiration</name>
+        <qualifiedname>graphene::app::network_broadcast_api::callback_subscription::expiration</qualifiedname>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="libraries/app/include/graphene/app/api.hpp" line="425" column="38" bodyfile="libraries/app/include/graphene/app/api.hpp" bodystart="425" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="variable" id="structgraphene_1_1app_1_1network__broadcast__api_1_1callback__subscription_1ad16f183d6ba41e3665b2ed31585e1f88" prot="public" static="no" mutable="no">
+        <type>vector&lt; callback_entry &gt;</type>
+        <definition>vector&lt;callback_entry&gt; graphene::app::network_broadcast_api::callback_subscription::entries</definition>
+        <argsstring></argsstring>
+        <name>entries</name>
+        <qualifiedname>graphene::app::network_broadcast_api::callback_subscription::entries</qualifiedname>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="libraries/app/include/graphene/app/api.hpp" line="426" column="22" bodyfile="libraries/app/include/graphene/app/api.hpp" bodystart="426" bodyend="-1"/>
+      </memberdef>
+    </sectiondef>
+    <briefdescription>
+<para>Every registration for one transaction id, dropped together once the id is resolved. </para>
+    </briefdescription>
+    <detaileddescription>
+    </detaileddescription>
+    <collaborationgraph>
+      <node id="1">
+        <label>graphene::app::network_broadcast_api::callback_subscription</label>
+        <childnode refid="2" relation="usage">
+          <edgelabel>entries</edgelabel>
+        </childnode>
+      </node>
+      <node id="2">
+        <label>vector&lt; callback_entry &gt;</label>
+      </node>
+    </collaborationgraph>
+    <location file="libraries/app/include/graphene/app/api.hpp" line="423" column="10" bodyfile="libraries/app/include/graphene/app/api.hpp" bodystart="424" bodyend="427"/>
+    <listofallmembers>
+      <member refid="structgraphene_1_1app_1_1network__broadcast__api_1_1callback__subscription_1ad16f183d6ba41e3665b2ed31585e1f88" prot="public" virt="non-virtual"><scope>graphene::app::network_broadcast_api::callback_subscription</scope><name>entries</name></member>
+      <member refid="structgraphene_1_1app_1_1network__broadcast__api_1_1callback__subscription_1a32220068cba8a28e8e677c81de446048" prot="public" virt="non-virtual"><scope>graphene::app::network_broadcast_api::callback_subscription</scope><name>expiration</name></member>
+    </listofallmembers>
+  </compounddef>
+</doxygen>

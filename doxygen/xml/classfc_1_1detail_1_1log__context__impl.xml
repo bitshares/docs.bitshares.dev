@@ -1,13 +1,14 @@
 <?xml version='1.0' encoding='UTF-8' standalone='no'?>
-<doxygen xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="compound.xsd" version="1.8.17">
+<doxygen xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="compound.xsd" version="1.9.8" xml:lang="en-US">
   <compounddef id="classfc_1_1detail_1_1log__context__impl" kind="class" language="C++" prot="public">
     <compoundname>fc::detail::log_context_impl</compoundname>
-      <sectiondef kind="public-attrib">
+    <sectiondef kind="public-attrib">
       <memberdef kind="variable" id="classfc_1_1detail_1_1log__context__impl_1a23a661d71fa37497ac1e4517cd04b082" prot="public" static="no" mutable="no">
         <type><ref refid="classfc_1_1log__level" kindref="compound">log_level</ref></type>
         <definition>log_level fc::detail::log_context_impl::level</definition>
         <argsstring></argsstring>
         <name>level</name>
+        <qualifiedname>fc::detail::log_context_impl::level</qualifiedname>
         <briefdescription>
         </briefdescription>
         <detaileddescription>
@@ -21,6 +22,7 @@
         <definition>string fc::detail::log_context_impl::file</definition>
         <argsstring></argsstring>
         <name>file</name>
+        <qualifiedname>fc::detail::log_context_impl::file</qualifiedname>
         <briefdescription>
         </briefdescription>
         <detaileddescription>
@@ -34,6 +36,7 @@
         <definition>uint64_t fc::detail::log_context_impl::line</definition>
         <argsstring></argsstring>
         <name>line</name>
+        <qualifiedname>fc::detail::log_context_impl::line</qualifiedname>
         <briefdescription>
         </briefdescription>
         <detaileddescription>
@@ -47,6 +50,7 @@
         <definition>string fc::detail::log_context_impl::method</definition>
         <argsstring></argsstring>
         <name>method</name>
+        <qualifiedname>fc::detail::log_context_impl::method</qualifiedname>
         <briefdescription>
         </briefdescription>
         <detaileddescription>
@@ -60,6 +64,7 @@
         <definition>string fc::detail::log_context_impl::thread_name</definition>
         <argsstring></argsstring>
         <name>thread_name</name>
+        <qualifiedname>fc::detail::log_context_impl::thread_name</qualifiedname>
         <briefdescription>
         </briefdescription>
         <detaileddescription>
@@ -73,6 +78,7 @@
         <definition>string fc::detail::log_context_impl::task_name</definition>
         <argsstring></argsstring>
         <name>task_name</name>
+        <qualifiedname>fc::detail::log_context_impl::task_name</qualifiedname>
         <briefdescription>
         </briefdescription>
         <detaileddescription>
@@ -86,6 +92,7 @@
         <definition>string fc::detail::log_context_impl::hostname</definition>
         <argsstring></argsstring>
         <name>hostname</name>
+        <qualifiedname>fc::detail::log_context_impl::hostname</qualifiedname>
         <briefdescription>
         </briefdescription>
         <detaileddescription>
@@ -99,6 +106,7 @@
         <definition>string fc::detail::log_context_impl::context</definition>
         <argsstring></argsstring>
         <name>context</name>
+        <qualifiedname>fc::detail::log_context_impl::context</qualifiedname>
         <briefdescription>
         </briefdescription>
         <detaileddescription>
@@ -112,6 +120,7 @@
         <definition>time_point fc::detail::log_context_impl::timestamp</definition>
         <argsstring></argsstring>
         <name>timestamp</name>
+        <qualifiedname>fc::detail::log_context_impl::timestamp</qualifiedname>
         <briefdescription>
         </briefdescription>
         <detaileddescription>
@@ -120,43 +129,43 @@
         </inbodydescription>
         <location file="libraries/fc/src/log/log_message.cpp" line="26" column="26" bodyfile="libraries/fc/src/log/log_message.cpp" bodystart="26" bodyend="-1"/>
       </memberdef>
-      </sectiondef>
+    </sectiondef>
     <briefdescription>
     </briefdescription>
     <detaileddescription>
     </detaileddescription>
     <collaborationgraph>
-      <node id="2">
-        <label>string</label>
-      </node>
-      <node id="3">
-        <label>fc::time_point</label>
-        <link refid="classfc_1_1time__point"/>
-      </node>
       <node id="1">
         <label>fc::detail::log_context_impl</label>
         <link refid="classfc_1_1detail_1_1log__context__impl"/>
         <childnode refid="2" relation="usage">
-          <edgelabel>task_name</edgelabel>
-          <edgelabel>method</edgelabel>
-          <edgelabel>context</edgelabel>
-          <edgelabel>thread_name</edgelabel>
-          <edgelabel>file</edgelabel>
-          <edgelabel>hostname</edgelabel>
-        </childnode>
-        <childnode refid="3" relation="usage">
-          <edgelabel>timestamp</edgelabel>
-        </childnode>
-        <childnode refid="4" relation="usage">
           <edgelabel>level</edgelabel>
         </childnode>
+        <childnode refid="3" relation="usage">
+          <edgelabel>context</edgelabel>
+          <edgelabel>file</edgelabel>
+          <edgelabel>hostname</edgelabel>
+          <edgelabel>method</edgelabel>
+          <edgelabel>task_name</edgelabel>
+          <edgelabel>thread_name</edgelabel>
+        </childnode>
+        <childnode refid="4" relation="usage">
+          <edgelabel>timestamp</edgelabel>
+        </childnode>
       </node>
-      <node id="4">
+      <node id="2">
         <label>fc::log_level</label>
         <link refid="classfc_1_1log__level"/>
       </node>
+      <node id="4">
+        <label>fc::time_point</label>
+        <link refid="classfc_1_1time__point"/>
+      </node>
+      <node id="3">
+        <label>string</label>
+      </node>
     </collaborationgraph>
-    <location file="libraries/fc/src/log/log_message.cpp" line="16" column="1" bodyfile="libraries/fc/src/log/log_message.cpp" bodystart="15" bodyend="27"/>
+    <location file="libraries/fc/src/log/log_message.cpp" line="15" column="7" bodyfile="libraries/fc/src/log/log_message.cpp" bodystart="16" bodyend="27"/>
     <listofallmembers>
       <member refid="classfc_1_1detail_1_1log__context__impl_1a57787e0ab473e6aa785081f401990637" prot="public" virt="non-virtual"><scope>fc::detail::log_context_impl</scope><name>context</name></member>
       <member refid="classfc_1_1detail_1_1log__context__impl_1a2f670d8155dcbc65950d7bf16726f78c" prot="public" virt="non-virtual"><scope>fc::detail::log_context_impl</scope><name>file</name></member>

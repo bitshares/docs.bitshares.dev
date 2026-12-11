@@ -1,15 +1,16 @@
 <?xml version='1.0' encoding='UTF-8' standalone='no'?>
-<doxygen xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="compound.xsd" version="1.8.17">
+<doxygen xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="compound.xsd" version="1.9.8" xml:lang="en-US">
   <compounddef id="classgraphene_1_1chain_1_1withdraw__permission__object" kind="class" language="C++" prot="public">
     <compoundname>graphene::chain::withdraw_permission_object</compoundname>
     <basecompoundref refid="classgraphene_1_1db_1_1abstract__object" prot="public" virt="non-virtual">graphene::db::abstract_object&lt; withdraw_permission_object, protocol_ids, withdraw_permission_object_type &gt;</basecompoundref>
     <includes refid="withdraw__permission__object_8hpp" local="no">withdraw_permission_object.hpp</includes>
-      <sectiondef kind="public-attrib">
+    <sectiondef kind="public-attrib">
       <memberdef kind="variable" id="classgraphene_1_1chain_1_1withdraw__permission__object_1ad0625fbe1d350edecf66799080675dc6" prot="public" static="no" mutable="no">
         <type>account_id_type</type>
         <definition>account_id_type graphene::chain::withdraw_permission_object::withdraw_from_account</definition>
         <argsstring></argsstring>
         <name>withdraw_from_account</name>
+        <qualifiedname>graphene::chain::withdraw_permission_object::withdraw_from_account</qualifiedname>
         <briefdescription>
 <para>The account authorizing <ref refid="classgraphene_1_1chain_1_1withdraw__permission__object_1a08e2473a992ea8090180c8a9705abd95" kindref="member">authorized_account</ref> to withdraw from it. </para>
         </briefdescription>
@@ -24,6 +25,7 @@
         <definition>account_id_type graphene::chain::withdraw_permission_object::authorized_account</definition>
         <argsstring></argsstring>
         <name>authorized_account</name>
+        <qualifiedname>graphene::chain::withdraw_permission_object::authorized_account</qualifiedname>
         <briefdescription>
 <para>The account authorized to make withdrawals from <ref refid="classgraphene_1_1chain_1_1withdraw__permission__object_1ad0625fbe1d350edecf66799080675dc6" kindref="member">withdraw_from_account</ref>. </para>
         </briefdescription>
@@ -38,6 +40,7 @@
         <definition>asset graphene::chain::withdraw_permission_object::withdrawal_limit</definition>
         <argsstring></argsstring>
         <name>withdrawal_limit</name>
+        <qualifiedname>graphene::chain::withdraw_permission_object::withdrawal_limit</qualifiedname>
         <briefdescription>
 <para>The maximum amount which may be withdrawn per period. All withdrawals must be of this asset type. </para>
         </briefdescription>
@@ -52,6 +55,7 @@
         <definition>uint32_t graphene::chain::withdraw_permission_object::withdrawal_period_sec</definition>
         <argsstring></argsstring>
         <name>withdrawal_period_sec</name>
+        <qualifiedname>graphene::chain::withdraw_permission_object::withdrawal_period_sec</qualifiedname>
         <initializer>= 0</initializer>
         <briefdescription>
 <para>The duration of a withdrawal period in seconds. </para>
@@ -67,6 +71,7 @@
         <definition>time_point_sec graphene::chain::withdraw_permission_object::period_start_time</definition>
         <argsstring></argsstring>
         <name>period_start_time</name>
+        <qualifiedname>graphene::chain::withdraw_permission_object::period_start_time</qualifiedname>
         <briefdescription>
         </briefdescription>
         <detaileddescription>
@@ -81,6 +86,7 @@
         <definition>time_point_sec graphene::chain::withdraw_permission_object::expiration</definition>
         <argsstring></argsstring>
         <name>expiration</name>
+        <qualifiedname>graphene::chain::withdraw_permission_object::expiration</qualifiedname>
         <briefdescription>
 <para>The time at which this withdraw permission expires. </para>
         </briefdescription>
@@ -95,6 +101,7 @@
         <definition>share_type graphene::chain::withdraw_permission_object::claimed_this_period</definition>
         <argsstring></argsstring>
         <name>claimed_this_period</name>
+        <qualifiedname>graphene::chain::withdraw_permission_object::claimed_this_period</qualifiedname>
         <briefdescription>
         </briefdescription>
         <detaileddescription>
@@ -104,13 +111,14 @@
         </inbodydescription>
         <location file="libraries/chain/include/graphene/chain/withdraw_permission_object.hpp" line="74" column="28" bodyfile="libraries/chain/include/graphene/chain/withdraw_permission_object.hpp" bodystart="74" bodyend="-1"/>
       </memberdef>
-      </sectiondef>
-      <sectiondef kind="public-func">
+    </sectiondef>
+    <sectiondef kind="public-func">
       <memberdef kind="function" id="classgraphene_1_1chain_1_1withdraw__permission__object_1aa70296c7cc6e7acf0d6f3b7dbe299081" prot="public" static="no" const="yes" explicit="no" inline="yes" virt="non-virtual">
         <type><ref refid="structgraphene_1_1protocol_1_1asset" kindref="compound">asset</ref></type>
         <definition>asset graphene::chain::withdraw_permission_object::available_this_period</definition>
         <argsstring>(fc::time_point_sec current_time) const</argsstring>
         <name>available_this_period</name>
+        <qualifiedname>graphene::chain::withdraw_permission_object::available_this_period</qualifiedname>
         <param>
           <type><ref refid="classfc_1_1time__point__sec" kindref="compound">fc::time_point_sec</ref></type>
           <declname>current_time</declname>
@@ -123,7 +131,7 @@
         </inbodydescription>
         <location file="libraries/chain/include/graphene/chain/withdraw_permission_object.hpp" line="81" column="28" bodyfile="libraries/chain/include/graphene/chain/withdraw_permission_object.hpp" bodystart="81" bodyend="88"/>
       </memberdef>
-      </sectiondef>
+    </sectiondef>
     <briefdescription>
 <para>Grants another account authority to withdraw a limited amount of funds per interval. </para>
     </briefdescription>
@@ -144,7 +152,7 @@
         </childnode>
       </node>
       <node id="3">
-        <label>graphene::db::base_abstract_object&lt; withdraw_permission_object &gt;</label>
+        <label>graphene::db::base_abstract_object&lt; DerivedClass &gt;</label>
         <link refid="classgraphene_1_1db_1_1base__abstract__object"/>
         <childnode refid="4" relation="public-inheritance">
         </childnode>
@@ -161,12 +169,9 @@
         <childnode refid="3" relation="public-inheritance">
         </childnode>
       </node>
-      <node id="8">
-        <label>fc::safe_base&lt; int64_t &gt;</label>
-        <link refid="structfc_1_1safe__base"/>
-      </node>
       <node id="9">
-        <label>account_id_type</label>
+        <label>fc::safe_base&lt; T, &gt;</label>
+        <link refid="structfc_1_1safe__base"/>
       </node>
       <node id="1">
         <label>graphene::chain::withdraw_permission_object</label>
@@ -174,35 +179,18 @@
         <childnode refid="2" relation="public-inheritance">
         </childnode>
         <childnode refid="6" relation="usage">
-          <edgelabel>withdrawal_limit</edgelabel>
-        </childnode>
-        <childnode refid="9" relation="usage">
           <edgelabel>authorized_account</edgelabel>
           <edgelabel>withdraw_from_account</edgelabel>
         </childnode>
         <childnode refid="7" relation="usage">
+          <edgelabel>withdrawal_limit</edgelabel>
+        </childnode>
+        <childnode refid="8" relation="usage">
           <edgelabel>claimed_this_period</edgelabel>
         </childnode>
       </node>
-      <node id="7">
-        <label>fc::safe&lt; int64_t &gt;</label>
-        <link refid="structfc_1_1safe"/>
-        <childnode refid="8" relation="public-inheritance">
-        </childnode>
-      </node>
-      <node id="6">
-        <label>graphene::protocol::asset</label>
-        <link refid="structgraphene_1_1protocol_1_1asset"/>
-        <childnode refid="7" relation="usage">
-          <edgelabel>amount</edgelabel>
-        </childnode>
-      </node>
-      <node id="5">
-        <label>graphene::db::object_id_type</label>
-        <link refid="structgraphene_1_1db_1_1object__id__type"/>
-      </node>
       <node id="3">
-        <label>graphene::db::base_abstract_object&lt; withdraw_permission_object &gt;</label>
+        <label>graphene::db::base_abstract_object&lt; DerivedClass &gt;</label>
         <link refid="classgraphene_1_1db_1_1base__abstract__object"/>
         <childnode refid="4" relation="public-inheritance">
         </childnode>
@@ -214,28 +202,44 @@
           <edgelabel>id</edgelabel>
         </childnode>
       </node>
+      <node id="5">
+        <label>graphene::db::object_id_type</label>
+        <link refid="structgraphene_1_1db_1_1object__id__type"/>
+      </node>
+      <node id="6">
+        <label>account_id_type</label>
+      </node>
+      <node id="7">
+        <label>graphene::protocol::asset</label>
+        <link refid="structgraphene_1_1protocol_1_1asset"/>
+        <childnode refid="8" relation="usage">
+          <edgelabel>amount</edgelabel>
+        </childnode>
+      </node>
+      <node id="8">
+        <label>fc::safe&lt; int64_t &gt;</label>
+        <link refid="structfc_1_1safe"/>
+        <childnode refid="9" relation="public-inheritance">
+        </childnode>
+      </node>
     </collaborationgraph>
-    <location file="libraries/chain/include/graphene/chain/withdraw_permission_object.hpp" line="47" column="1" bodyfile="libraries/chain/include/graphene/chain/withdraw_permission_object.hpp" bodystart="45" bodyend="89"/>
+    <location file="libraries/chain/include/graphene/chain/withdraw_permission_object.hpp" line="45" column="3" bodyfile="libraries/chain/include/graphene/chain/withdraw_permission_object.hpp" bodystart="47" bodyend="89"/>
     <listofallmembers>
       <member refid="classgraphene_1_1db_1_1abstract__object_1a62b6a9a9290a38dc05763d920186872c" prot="public" virt="non-virtual"><scope>graphene::chain::withdraw_permission_object</scope><name>abstract_object</name></member>
       <member refid="classgraphene_1_1chain_1_1withdraw__permission__object_1a08e2473a992ea8090180c8a9705abd95" prot="public" virt="non-virtual"><scope>graphene::chain::withdraw_permission_object</scope><name>authorized_account</name></member>
       <member refid="classgraphene_1_1chain_1_1withdraw__permission__object_1aa70296c7cc6e7acf0d6f3b7dbe299081" prot="public" virt="non-virtual"><scope>graphene::chain::withdraw_permission_object</scope><name>available_this_period</name></member>
       <member refid="classgraphene_1_1chain_1_1withdraw__permission__object_1ab3e615c1854f48684c2988c1b0ad2971" prot="public" virt="non-virtual"><scope>graphene::chain::withdraw_permission_object</scope><name>claimed_this_period</name></member>
-      <member refid="classgraphene_1_1db_1_1base__abstract__object_1af3a4c0e78138f72a0e5fd120f4105488" prot="public" virt="non-virtual"><scope>graphene::chain::withdraw_permission_object</scope><name>clone</name></member>
-      <member refid="classgraphene_1_1db_1_1object_1a338c362d7ad8dec65847ed1621b0364a" prot="public" virt="pure-virtual" ambiguityscope="graphene::db::object::"><scope>graphene::chain::withdraw_permission_object</scope><name>clone</name></member>
+      <member refid="classgraphene_1_1db_1_1base__abstract__object_1a32b25226081a4f28a1f0a45d78d037e9" prot="public" virt="virtual"><scope>graphene::chain::withdraw_permission_object</scope><name>clone</name></member>
       <member refid="classgraphene_1_1chain_1_1withdraw__permission__object_1aee496512e5274d67e09bb0071c001a82" prot="public" virt="non-virtual"><scope>graphene::chain::withdraw_permission_object</scope><name>expiration</name></member>
-      <member refid="classgraphene_1_1db_1_1abstract__object_1abdd95dc811d3bf7dbdc9aa0251129f81" prot="public" virt="non-virtual"><scope>graphene::chain::withdraw_permission_object</scope><name>get_id</name></member>
+      <member refid="classgraphene_1_1db_1_1abstract__object_1a2b7b4acd9b0a2166b51e89eca89910f8" prot="public" virt="non-virtual"><scope>graphene::chain::withdraw_permission_object</scope><name>get_id</name></member>
       <member refid="classgraphene_1_1db_1_1object_1a2ce812569d565a45dda1420cfbdf79ad" prot="public" virt="non-virtual"><scope>graphene::chain::withdraw_permission_object</scope><name>id</name></member>
       <member refid="classgraphene_1_1db_1_1base__abstract__object_1ae411f8719b1a5d32781c71a06c2b9386" prot="public" virt="virtual"><scope>graphene::chain::withdraw_permission_object</scope><name>move_from</name></member>
       <member refid="classgraphene_1_1db_1_1base__abstract__object_1ae57a6f64a9444b2f0fa0c937be480f54" prot="public" virt="non-virtual"><scope>graphene::chain::withdraw_permission_object</scope><name>object</name></member>
       <member refid="classgraphene_1_1db_1_1base__abstract__object_1abc6d16d10de6c2e780d62918a458276f" prot="public" virt="non-virtual"><scope>graphene::chain::withdraw_permission_object</scope><name>object</name></member>
-      <member refid="classgraphene_1_1db_1_1object_1abc6d16d10de6c2e780d62918a458276f" prot="public" virt="non-virtual" ambiguityscope="graphene::db::object::"><scope>graphene::chain::withdraw_permission_object</scope><name>object</name></member>
-      <member refid="classgraphene_1_1db_1_1base__abstract__object_1a9ba1e81bf5d130ad4f61cc95c8c9861f" prot="public" virt="non-virtual"><scope>graphene::chain::withdraw_permission_object</scope><name>pack</name></member>
-      <member refid="classgraphene_1_1db_1_1object_1ae0ac940716e76ee0876fbfc3023b26eb" prot="public" virt="pure-virtual" ambiguityscope="graphene::db::object::"><scope>graphene::chain::withdraw_permission_object</scope><name>pack</name></member>
+      <member refid="classgraphene_1_1db_1_1base__abstract__object_1aaf29b584b66304ef97e11eb45cc39b31" prot="public" virt="virtual"><scope>graphene::chain::withdraw_permission_object</scope><name>pack</name></member>
       <member refid="classgraphene_1_1chain_1_1withdraw__permission__object_1aedb247706c383a90c0122a25a0d54930" prot="public" virt="non-virtual"><scope>graphene::chain::withdraw_permission_object</scope><name>period_start_time</name></member>
       <member refid="classgraphene_1_1db_1_1abstract__object_1afb1fe30941a4e9e6d3ca3f4a55c9e59b" prot="public" virt="non-virtual"><scope>graphene::chain::withdraw_permission_object</scope><name>space_id</name></member>
-      <member refid="classgraphene_1_1db_1_1base__abstract__object_1a7dd7f3ea796b0f3ec9b4899b3e33e4b2" prot="public" virt="non-virtual"><scope>graphene::chain::withdraw_permission_object</scope><name>to_variant</name></member>
-      <member refid="classgraphene_1_1db_1_1object_1aca896a32d67ffbcddd2a831c87c24644" prot="public" virt="pure-virtual" ambiguityscope="graphene::db::object::"><scope>graphene::chain::withdraw_permission_object</scope><name>to_variant</name></member>
+      <member refid="classgraphene_1_1db_1_1base__abstract__object_1a7dd7f3ea796b0f3ec9b4899b3e33e4b2" prot="public" virt="virtual"><scope>graphene::chain::withdraw_permission_object</scope><name>to_variant</name></member>
       <member refid="classgraphene_1_1db_1_1abstract__object_1ab3d8c613dd39c1b04abfb7ac758246e6" prot="public" virt="non-virtual"><scope>graphene::chain::withdraw_permission_object</scope><name>type_id</name></member>
       <member refid="classgraphene_1_1chain_1_1withdraw__permission__object_1ad0625fbe1d350edecf66799080675dc6" prot="public" virt="non-virtual"><scope>graphene::chain::withdraw_permission_object</scope><name>withdraw_from_account</name></member>
       <member refid="classgraphene_1_1chain_1_1withdraw__permission__object_1a913df749570eb66da566c0ba830356a7" prot="public" virt="non-virtual"><scope>graphene::chain::withdraw_permission_object</scope><name>withdrawal_limit</name></member>

@@ -1,5 +1,5 @@
 <?xml version='1.0' encoding='UTF-8' standalone='no'?>
-<doxygen xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="compound.xsd" version="1.8.17">
+<doxygen xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="compound.xsd" version="1.9.8" xml:lang="en-US">
   <compounddef id="group__transactions" kind="group">
     <compoundname>transactions</compoundname>
     <title>Transactions</title>
@@ -8,12 +8,13 @@
     <innerclass refid="classgraphene_1_1protocol_1_1precomputable__transaction" prot="public">graphene::protocol::precomputable_transaction</innerclass>
     <innerclass refid="structgraphene_1_1protocol_1_1processed__transaction" prot="public">graphene::protocol::processed_transaction</innerclass>
     <innergroup refid="group__operations">Operations</innergroup>
-      <sectiondef kind="func">
+    <sectiondef kind="func">
       <memberdef kind="function" id="group__transactions_1ga8e37fc0fd4bd5f02a34b0e766f8bbad8" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
         <type>void</type>
         <definition>void graphene::protocol::verify_authority</definition>
         <argsstring>(const vector&lt; operation &gt; &amp;ops, const flat_set&lt; public_key_type &gt; &amp;sigs, const std::function&lt; const authority *(account_id_type)&gt; &amp;get_active, const std::function&lt; const authority *(account_id_type)&gt; &amp;get_owner, const custom_authority_lookup &amp;get_custom, bool allow_non_immediate_owner, bool ignore_custom_operation_required_auths, uint32_t max_recursion=GRAPHENE_MAX_SIG_CHECK_DEPTH, bool allow_committee=false, const flat_set&lt; account_id_type &gt; &amp;active_approvals=flat_set&lt; account_id_type &gt;(), const flat_set&lt; account_id_type &gt; &amp;owner_approvals=flat_set&lt; account_id_type &gt;())</argsstring>
         <name>verify_authority</name>
+        <qualifiedname>graphene::protocol::verify_authority</qualifiedname>
         <param>
           <type>const vector&lt; operation &gt; &amp;</type>
           <declname>ops</declname>
@@ -161,11 +162,11 @@
         </inbodydescription>
         <location file="libraries/protocol/transaction.cpp" line="269" column="6" bodyfile="libraries/protocol/transaction.cpp" bodystart="269" bodyend="347" declfile="libraries/protocol/include/graphene/protocol/transaction.hpp" declline="268" declcolumn="9"/>
       </memberdef>
-      </sectiondef>
+    </sectiondef>
     <briefdescription>
-<para>All transactions are sets of operations that must be applied atomically. Transactions must refer to a recent block that defines the context of the operation so that they assert a known binding to the object id&apos;s referenced in the transaction. </para>
     </briefdescription>
     <detaileddescription>
+<para>All transactions are sets of operations that must be applied atomically. Transactions must refer to a recent block that defines the context of the operation so that they assert a known binding to the object id&apos;s referenced in the transaction.</para>
 <para>Rather than specify a full block number, we only specify the lower 16 bits of the block number which means you can reference any block within the last 65,536 blocks which is 3.5 days with a 5 second block interval or 18 hours with a 1 second interval.</para>
 <para>All transactions must expire so that the network does not have to maintain a permanent record of all transactions ever published. A transaction may not have an expiration date too far in the future because this would require keeping too much transaction history in memory.</para>
 <para>The block prefix is the first 4 bytes of the block hash of the reference block number, which is the second 4 bytes of the <ref refid="namespacegraphene_1_1protocol_1a32e784a8edceba5506db2c130ed9cb9c" kindref="member">block_id_type</ref> (the first 4 bytes of the block ID are the block number)</para>

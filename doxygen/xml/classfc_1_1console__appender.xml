@@ -1,5 +1,5 @@
 <?xml version='1.0' encoding='UTF-8' standalone='no'?>
-<doxygen xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="compound.xsd" version="1.8.17">
+<doxygen xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="compound.xsd" version="1.9.8" xml:lang="en-US">
   <compounddef id="classfc_1_1console__appender" kind="class" language="C++" prot="public">
     <compoundname>fc::console_appender</compoundname>
     <basecompoundref refid="classfc_1_1appender" prot="public" virt="non-virtual">fc::appender</basecompoundref>
@@ -9,27 +9,29 @@
     <innerclass refid="classfc_1_1console__appender_1_1impl" prot="public">fc::console_appender::impl</innerclass>
     <innerclass refid="structfc_1_1console__appender_1_1level__color" prot="public">fc::console_appender::level_color</innerclass>
     <innerclass refid="structfc_1_1console__appender_1_1stream" prot="public">fc::console_appender::stream</innerclass>
-      <sectiondef kind="private-attrib">
+    <sectiondef kind="private-attrib">
       <memberdef kind="variable" id="classfc_1_1console__appender_1a9e9d0e5e618acd93387a1af0fda1fb9e" prot="private" static="no" mutable="no">
         <type>std::unique_ptr&lt; <ref refid="classfc_1_1console__appender_1_1impl" kindref="compound">impl</ref> &gt;</type>
         <definition>std::unique_ptr&lt;impl&gt; fc::console_appender::my</definition>
         <argsstring></argsstring>
         <name>my</name>
+        <qualifiedname>fc::console_appender::my</qualifiedname>
         <briefdescription>
         </briefdescription>
         <detaileddescription>
         </detaileddescription>
         <inbodydescription>
         </inbodydescription>
-        <location file="libraries/fc/include/fc/log/console_appender.hpp" line="65" column="29" bodyfile="libraries/fc/include/fc/log/console_appender.hpp" bodystart="64" bodyend="-1"/>
+        <location file="libraries/fc/include/fc/log/console_appender.hpp" line="65" column="29" bodyfile="libraries/fc/include/fc/log/console_appender.hpp" bodystart="65" bodyend="-1"/>
       </memberdef>
-      </sectiondef>
-      <sectiondef kind="public-func">
+    </sectiondef>
+    <sectiondef kind="public-func">
       <memberdef kind="function" id="classfc_1_1console__appender_1a0a006a1985fca8fa9168d983d2be0030" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
         <type></type>
         <definition>fc::console_appender::console_appender</definition>
         <argsstring>(const variant &amp;args)</argsstring>
         <name>console_appender</name>
+        <qualifiedname>fc::console_appender::console_appender</qualifiedname>
         <param>
           <type>const <ref refid="classfc_1_1variant" kindref="compound">variant</ref> &amp;</type>
           <declname>args</declname>
@@ -47,6 +49,7 @@
         <definition>fc::console_appender::console_appender</definition>
         <argsstring>(const config &amp;cfg)</argsstring>
         <name>console_appender</name>
+        <qualifiedname>fc::console_appender::console_appender</qualifiedname>
         <param>
           <type>const <ref refid="structfc_1_1console__appender_1_1config" kindref="compound">config</ref> &amp;</type>
           <declname>cfg</declname>
@@ -64,6 +67,7 @@
         <definition>fc::console_appender::console_appender</definition>
         <argsstring>()</argsstring>
         <name>console_appender</name>
+        <qualifiedname>fc::console_appender::console_appender</qualifiedname>
         <briefdescription>
         </briefdescription>
         <detaileddescription>
@@ -77,6 +81,7 @@
         <definition>fc::console_appender::~console_appender</definition>
         <argsstring>()</argsstring>
         <name>~console_appender</name>
+        <qualifiedname>fc::console_appender::~console_appender</qualifiedname>
         <briefdescription>
         </briefdescription>
         <detaileddescription>
@@ -90,6 +95,7 @@
         <definition>void fc::console_appender::log</definition>
         <argsstring>(const log_message &amp;m)</argsstring>
         <name>log</name>
+        <qualifiedname>fc::console_appender::log</qualifiedname>
         <reimplements refid="classfc_1_1appender_1a2c7c23788e18c882ced73b8a6f24e3c9">log</reimplements>
         <param>
           <type>const <ref refid="classfc_1_1log__message" kindref="compound">log_message</ref> &amp;</type>
@@ -108,6 +114,7 @@
         <definition>void fc::console_appender::print</definition>
         <argsstring>(const std::string &amp;text_to_print, color::type text_color=color::console_default)</argsstring>
         <name>print</name>
+        <qualifiedname>fc::console_appender::print</qualifiedname>
         <param>
           <type>const std::string &amp;</type>
           <declname>text_to_print</declname>
@@ -130,6 +137,7 @@
         <definition>void fc::console_appender::configure</definition>
         <argsstring>(const config &amp;cfg)</argsstring>
         <name>configure</name>
+        <qualifiedname>fc::console_appender::configure</qualifiedname>
         <param>
           <type>const <ref refid="structfc_1_1console__appender_1_1config" kindref="compound">config</ref> &amp;</type>
           <declname>cfg</declname>
@@ -142,36 +150,36 @@
         </inbodydescription>
         <location file="libraries/fc/include/fc/log/console_appender.hpp" line="61" column="18" bodyfile="libraries/fc/src/log/console_appender.cpp" bodystart="45" bodyend="62"/>
       </memberdef>
-      </sectiondef>
+    </sectiondef>
     <briefdescription>
     </briefdescription>
     <detaileddescription>
     </detaileddescription>
     <inheritancegraph>
+      <node id="2">
+        <label>fc::appender</label>
+        <link refid="classfc_1_1appender"/>
+      </node>
       <node id="1">
         <label>fc::console_appender</label>
         <link refid="classfc_1_1console__appender"/>
         <childnode refid="2" relation="public-inheritance">
         </childnode>
-      </node>
-      <node id="2">
-        <label>fc::appender</label>
-        <link refid="classfc_1_1appender"/>
       </node>
     </inheritancegraph>
     <collaborationgraph>
+      <node id="2">
+        <label>fc::appender</label>
+        <link refid="classfc_1_1appender"/>
+      </node>
       <node id="1">
         <label>fc::console_appender</label>
         <link refid="classfc_1_1console__appender"/>
         <childnode refid="2" relation="public-inheritance">
         </childnode>
       </node>
-      <node id="2">
-        <label>fc::appender</label>
-        <link refid="classfc_1_1appender"/>
-      </node>
     </collaborationgraph>
-    <location file="libraries/fc/include/fc/log/console_appender.hpp" line="9" column="1" bodyfile="libraries/fc/include/fc/log/console_appender.hpp" bodystart="8" bodyend="66"/>
+    <location file="libraries/fc/include/fc/log/console_appender.hpp" line="8" column="4" bodyfile="libraries/fc/include/fc/log/console_appender.hpp" bodystart="9" bodyend="66"/>
     <listofallmembers>
       <member refid="classfc_1_1console__appender_1ab859b37eea5c803c674ce786f0fa64c5" prot="public" virt="non-virtual"><scope>fc::console_appender</scope><name>configure</name></member>
       <member refid="classfc_1_1console__appender_1a0a006a1985fca8fa9168d983d2be0030" prot="public" virt="non-virtual"><scope>fc::console_appender</scope><name>console_appender</name></member>

@@ -1,14 +1,15 @@
 <?xml version='1.0' encoding='UTF-8' standalone='no'?>
-<doxygen xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="compound.xsd" version="1.8.17">
+<doxygen xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="compound.xsd" version="1.9.8" xml:lang="en-US">
   <compounddef id="classfc_1_1asio_1_1detail_1_1read__write__handler" kind="class" language="C++" prot="public">
     <compoundname>fc::asio::detail::read_write_handler</compoundname>
     <includes refid="asio_8hpp" local="no">asio.hpp</includes>
-      <sectiondef kind="private-attrib">
+    <sectiondef kind="private-attrib">
       <memberdef kind="variable" id="classfc_1_1asio_1_1detail_1_1read__write__handler_1a6344fc8ea250e6bbef4f368dcd4199bb" prot="private" static="no" mutable="no">
         <type><ref refid="classfc_1_1promise" kindref="compound">promise</ref>&lt; size_t &gt;::ptr</type>
         <definition>promise&lt;size_t&gt;::ptr fc::asio::detail::read_write_handler::_completion_promise</definition>
         <argsstring></argsstring>
         <name>_completion_promise</name>
+        <qualifiedname>fc::asio::detail::read_write_handler::_completion_promise</qualifiedname>
         <briefdescription>
         </briefdescription>
         <detaileddescription>
@@ -17,13 +18,14 @@
         </inbodydescription>
         <location file="libraries/fc/include/fc/asio.hpp" line="28" column="25" bodyfile="libraries/fc/include/fc/asio.hpp" bodystart="28" bodyend="-1"/>
       </memberdef>
-      </sectiondef>
-      <sectiondef kind="public-func">
+    </sectiondef>
+    <sectiondef kind="public-func">
       <memberdef kind="function" id="classfc_1_1asio_1_1detail_1_1read__write__handler_1ae5fc60961e720495a0dc796be9144a80" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
         <type></type>
         <definition>fc::asio::detail::read_write_handler::read_write_handler</definition>
         <argsstring>(const promise&lt; size_t &gt;::ptr &amp;p)</argsstring>
         <name>read_write_handler</name>
+        <qualifiedname>fc::asio::detail::read_write_handler::read_write_handler</qualifiedname>
         <param>
           <type>const <ref refid="classfc_1_1promise" kindref="compound">promise</ref>&lt; size_t &gt;::ptr &amp;</type>
           <declname>p</declname>
@@ -41,6 +43,7 @@
         <definition>void fc::asio::detail::read_write_handler::operator()</definition>
         <argsstring>(const boost::system::error_code &amp;ec, size_t bytes_transferred)</argsstring>
         <name>operator()</name>
+        <qualifiedname>fc::asio::detail::read_write_handler::operator()</qualifiedname>
         <param>
           <type>const boost::system::error_code &amp;</type>
           <declname>ec</declname>
@@ -57,12 +60,12 @@
         </inbodydescription>
         <location file="libraries/fc/include/fc/asio.hpp" line="26" column="16" bodyfile="libraries/fc/src/asio.cpp" bodystart="19" bodyend="42"/>
       </memberdef>
-      </sectiondef>
+    </sectiondef>
     <briefdescription>
     </briefdescription>
     <detaileddescription>
     </detaileddescription>
-    <location file="libraries/fc/include/fc/asio.hpp" line="23" column="1" bodyfile="libraries/fc/include/fc/asio.hpp" bodystart="22" bodyend="29"/>
+    <location file="libraries/fc/include/fc/asio.hpp" line="22" column="9" bodyfile="libraries/fc/include/fc/asio.hpp" bodystart="23" bodyend="29"/>
     <listofallmembers>
       <member refid="classfc_1_1asio_1_1detail_1_1read__write__handler_1a6344fc8ea250e6bbef4f368dcd4199bb" prot="private" virt="non-virtual"><scope>fc::asio::detail::read_write_handler</scope><name>_completion_promise</name></member>
       <member refid="classfc_1_1asio_1_1detail_1_1read__write__handler_1a3e6ace1937a754a57e5dce0eec0d93d3" prot="public" virt="non-virtual"><scope>fc::asio::detail::read_write_handler</scope><name>operator()</name></member>

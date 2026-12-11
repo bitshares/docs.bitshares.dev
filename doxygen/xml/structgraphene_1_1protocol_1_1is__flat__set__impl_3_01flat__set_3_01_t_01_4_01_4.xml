@@ -1,8 +1,8 @@
 <?xml version='1.0' encoding='UTF-8' standalone='no'?>
-<doxygen xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="compound.xsd" version="1.8.17">
+<doxygen xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="compound.xsd" version="1.9.8" xml:lang="en-US">
   <compounddef id="structgraphene_1_1protocol_1_1is__flat__set__impl_3_01flat__set_3_01_t_01_4_01_4" kind="struct" language="C++" prot="public">
     <compoundname>graphene::protocol::is_flat_set_impl&lt; flat_set&lt; T &gt; &gt;</compoundname>
-    <basecompoundref prot="public" virt="non-virtual">true_type</basecompoundref>
+    <basecompoundref prot="public" virt="non-virtual">std::true_type</basecompoundref>
     <includes refid="restriction__predicate_8hxx" local="no">restriction_predicate.hxx</includes>
     <templateparamlist>
       <param>
@@ -21,7 +21,7 @@
         </childnode>
       </node>
       <node id="2">
-        <label>true_type</label>
+        <label>std::true_type</label>
       </node>
     </inheritancegraph>
     <collaborationgraph>
@@ -32,10 +32,10 @@
         </childnode>
       </node>
       <node id="2">
-        <label>true_type</label>
+        <label>std::true_type</label>
       </node>
     </collaborationgraph>
-    <location file="libraries/protocol/custom_authorities/restriction_predicate.hxx" line="47" column="51" bodyfile="libraries/protocol/custom_authorities/restriction_predicate.hxx" bodystart="47" bodyend="47"/>
+    <location file="libraries/protocol/custom_authorities/restriction_predicate.hxx" line="47" column="11" bodyfile="libraries/protocol/custom_authorities/restriction_predicate.hxx" bodystart="47" bodyend="47"/>
     <listofallmembers>
     </listofallmembers>
   </compounddef>

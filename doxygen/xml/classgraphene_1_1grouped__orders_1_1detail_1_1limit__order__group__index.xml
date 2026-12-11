@@ -1,14 +1,15 @@
 <?xml version='1.0' encoding='UTF-8' standalone='no'?>
-<doxygen xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="compound.xsd" version="1.8.17">
+<doxygen xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="compound.xsd" version="1.9.8" xml:lang="en-US">
   <compounddef id="classgraphene_1_1grouped__orders_1_1detail_1_1limit__order__group__index" kind="class" language="C++" prot="public">
     <compoundname>graphene::grouped_orders::detail::limit_order_group_index</compoundname>
     <basecompoundref refid="classgraphene_1_1db_1_1secondary__index" prot="public" virt="non-virtual">graphene::db::secondary_index</basecompoundref>
-      <sectiondef kind="private-attrib">
+    <sectiondef kind="private-attrib">
       <memberdef kind="variable" id="classgraphene_1_1grouped__orders_1_1detail_1_1limit__order__group__index_1a1c6d6d8539bdc4228d265bf955a8ad2e" prot="private" static="no" mutable="no">
         <type>flat_set&lt; uint16_t &gt;</type>
         <definition>flat_set&lt;uint16_t&gt; graphene::grouped_orders::detail::limit_order_group_index::_tracked_groups</definition>
         <argsstring></argsstring>
         <name>_tracked_groups</name>
+        <qualifiedname>graphene::grouped_orders::detail::limit_order_group_index::_tracked_groups</qualifiedname>
         <briefdescription>
         </briefdescription>
         <detaileddescription>
@@ -23,6 +24,7 @@
         <definition>map&lt; limit_order_group_key, limit_order_group_data &gt; graphene::grouped_orders::detail::limit_order_group_index::_og_data</definition>
         <argsstring></argsstring>
         <name>_og_data</name>
+        <qualifiedname>graphene::grouped_orders::detail::limit_order_group_index::_og_data</qualifiedname>
         <briefdescription>
         </briefdescription>
         <detaileddescription>
@@ -32,13 +34,14 @@
         </inbodydescription>
         <location file="libraries/plugins/grouped_orders/grouped_orders_plugin.cpp" line="75" column="11" bodyfile="libraries/plugins/grouped_orders/grouped_orders_plugin.cpp" bodystart="75" bodyend="-1"/>
       </memberdef>
-      </sectiondef>
-      <sectiondef kind="public-func">
+    </sectiondef>
+    <sectiondef kind="public-func">
       <memberdef kind="function" id="classgraphene_1_1grouped__orders_1_1detail_1_1limit__order__group__index_1a904e2aa744a273d62db06e45f5261b25" prot="public" static="no" const="no" explicit="no" inline="yes" virt="non-virtual">
         <type></type>
         <definition>graphene::grouped_orders::detail::limit_order_group_index::limit_order_group_index</definition>
         <argsstring>(const flat_set&lt; uint16_t &gt; &amp;groups)</argsstring>
         <name>limit_order_group_index</name>
+        <qualifiedname>graphene::grouped_orders::detail::limit_order_group_index::limit_order_group_index</qualifiedname>
         <param>
           <type>const flat_set&lt; uint16_t &gt; &amp;</type>
           <declname>groups</declname>
@@ -56,8 +59,10 @@
         <definition>void graphene::grouped_orders::detail::limit_order_group_index::object_inserted</definition>
         <argsstring>(const object &amp;obj) override</argsstring>
         <name>object_inserted</name>
+        <qualifiedname>graphene::grouped_orders::detail::limit_order_group_index::object_inserted</qualifiedname>
+        <reimplements refid="classgraphene_1_1db_1_1secondary__index_1a1547c2ff1f51b54cc58fa35c458f0b88">object_inserted</reimplements>
         <param>
-          <type>const object &amp;</type>
+          <type>const <ref refid="classgraphene_1_1db_1_1object" kindref="compound">object</ref> &amp;</type>
           <declname>obj</declname>
         </param>
         <briefdescription>
@@ -73,8 +78,10 @@
         <definition>void graphene::grouped_orders::detail::limit_order_group_index::object_removed</definition>
         <argsstring>(const object &amp;obj) override</argsstring>
         <name>object_removed</name>
+        <qualifiedname>graphene::grouped_orders::detail::limit_order_group_index::object_removed</qualifiedname>
+        <reimplements refid="classgraphene_1_1db_1_1secondary__index_1ab0fb2b00a61cf3c56525bc4c11307493">object_removed</reimplements>
         <param>
-          <type>const object &amp;</type>
+          <type>const <ref refid="classgraphene_1_1db_1_1object" kindref="compound">object</ref> &amp;</type>
           <declname>obj</declname>
         </param>
         <briefdescription>
@@ -90,8 +97,10 @@
         <definition>void graphene::grouped_orders::detail::limit_order_group_index::about_to_modify</definition>
         <argsstring>(const object &amp;before) override</argsstring>
         <name>about_to_modify</name>
+        <qualifiedname>graphene::grouped_orders::detail::limit_order_group_index::about_to_modify</qualifiedname>
+        <reimplements refid="classgraphene_1_1db_1_1secondary__index_1a7818dbe861f44645884766c3b125856d">about_to_modify</reimplements>
         <param>
-          <type>const object &amp;</type>
+          <type>const <ref refid="classgraphene_1_1db_1_1object" kindref="compound">object</ref> &amp;</type>
           <declname>before</declname>
         </param>
         <briefdescription>
@@ -107,8 +116,10 @@
         <definition>void graphene::grouped_orders::detail::limit_order_group_index::object_modified</definition>
         <argsstring>(const object &amp;after) override</argsstring>
         <name>object_modified</name>
+        <qualifiedname>graphene::grouped_orders::detail::limit_order_group_index::object_modified</qualifiedname>
+        <reimplements refid="classgraphene_1_1db_1_1secondary__index_1a3e21e2a429a0993b9c14052451c6d549">object_modified</reimplements>
         <param>
-          <type>const object &amp;</type>
+          <type>const <ref refid="classgraphene_1_1db_1_1object" kindref="compound">object</ref> &amp;</type>
           <declname>after</declname>
         </param>
         <briefdescription>
@@ -119,11 +130,12 @@
         </inbodydescription>
         <location file="libraries/plugins/grouped_orders/grouped_orders_plugin.cpp" line="60" column="20" bodyfile="libraries/plugins/grouped_orders/grouped_orders_plugin.cpp" bodystart="201" bodyend="204"/>
       </memberdef>
-      <memberdef kind="function" id="classgraphene_1_1grouped__orders_1_1detail_1_1limit__order__group__index_1a2d36358c75d79041d163f294e249ffa7" prot="public" static="no" const="yes" explicit="no" inline="yes" virt="non-virtual">
+      <memberdef kind="function" id="classgraphene_1_1grouped__orders_1_1detail_1_1limit__order__group__index_1aa1186c1ae409feaf7518aca759240ae8" prot="public" static="no" const="yes" explicit="no" inline="yes" virt="non-virtual">
         <type>const flat_set&lt; uint16_t &gt; &amp;</type>
-        <definition>const flat_set&lt;uint16_t&gt;&amp; graphene::grouped_orders::detail::limit_order_group_index::get_tracked_groups</definition>
+        <definition>const flat_set&lt; uint16_t &gt; &amp; graphene::grouped_orders::detail::limit_order_group_index::get_tracked_groups</definition>
         <argsstring>() const</argsstring>
         <name>get_tracked_groups</name>
+        <qualifiedname>graphene::grouped_orders::detail::limit_order_group_index::get_tracked_groups</qualifiedname>
         <briefdescription>
         </briefdescription>
         <detaileddescription>
@@ -132,11 +144,12 @@
         </inbodydescription>
         <location file="libraries/plugins/grouped_orders/grouped_orders_plugin.cpp" line="62" column="22" bodyfile="libraries/plugins/grouped_orders/grouped_orders_plugin.cpp" bodystart="62" bodyend="63"/>
       </memberdef>
-      <memberdef kind="function" id="classgraphene_1_1grouped__orders_1_1detail_1_1limit__order__group__index_1abb065ee1e58c3f00cb0112f2b81bc9b5" prot="public" static="no" const="yes" explicit="no" inline="yes" virt="non-virtual">
+      <memberdef kind="function" id="classgraphene_1_1grouped__orders_1_1detail_1_1limit__order__group__index_1a3015074e6a748dc116647daefd62e40b" prot="public" static="no" const="yes" explicit="no" inline="yes" virt="non-virtual">
         <type>const map&lt; <ref refid="structgraphene_1_1grouped__orders_1_1limit__order__group__key" kindref="compound">limit_order_group_key</ref>, <ref refid="structgraphene_1_1grouped__orders_1_1limit__order__group__data" kindref="compound">limit_order_group_data</ref> &gt; &amp;</type>
-        <definition>const map&lt; limit_order_group_key, limit_order_group_data &gt;&amp; graphene::grouped_orders::detail::limit_order_group_index::get_order_groups</definition>
+        <definition>const map&lt; limit_order_group_key, limit_order_group_data &gt; &amp; graphene::grouped_orders::detail::limit_order_group_index::get_order_groups</definition>
         <argsstring>() const</argsstring>
         <name>get_order_groups</name>
+        <qualifiedname>graphene::grouped_orders::detail::limit_order_group_index::get_order_groups</qualifiedname>
         <briefdescription>
         </briefdescription>
         <detaileddescription>
@@ -145,13 +158,14 @@
         </inbodydescription>
         <location file="libraries/plugins/grouped_orders/grouped_orders_plugin.cpp" line="65" column="17" bodyfile="libraries/plugins/grouped_orders/grouped_orders_plugin.cpp" bodystart="65" bodyend="66"/>
       </memberdef>
-      </sectiondef>
-      <sectiondef kind="private-func">
+    </sectiondef>
+    <sectiondef kind="private-func">
       <memberdef kind="function" id="classgraphene_1_1grouped__orders_1_1detail_1_1limit__order__group__index_1a1e65b085aa81801adb3a18457f313df4" prot="private" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
         <type>void</type>
         <definition>void graphene::grouped_orders::detail::limit_order_group_index::remove_order</definition>
         <argsstring>(const limit_order_object &amp;obj, bool remove_empty=true)</argsstring>
         <name>remove_order</name>
+        <qualifiedname>graphene::grouped_orders::detail::limit_order_group_index::remove_order</qualifiedname>
         <param>
           <type>const <ref refid="classgraphene_1_1chain_1_1limit__order__object" kindref="compound">limit_order_object</ref> &amp;</type>
           <declname>obj</declname>
@@ -169,51 +183,47 @@
         </inbodydescription>
         <location file="libraries/plugins/grouped_orders/grouped_orders_plugin.cpp" line="69" column="12" bodyfile="libraries/plugins/grouped_orders/grouped_orders_plugin.cpp" bodystart="206" bodyend="235"/>
       </memberdef>
-      </sectiondef>
+    </sectiondef>
     <briefdescription>
 <para>This secondary index is used to track changes on limit order objects. </para>
     </briefdescription>
     <detaileddescription>
     </detaileddescription>
     <inheritancegraph>
+      <node id="2">
+        <label>graphene::db::secondary_index</label>
+        <link refid="classgraphene_1_1db_1_1secondary__index"/>
+      </node>
       <node id="1">
         <label>graphene::grouped_orders::detail::limit_order_group_index</label>
         <link refid="classgraphene_1_1grouped__orders_1_1detail_1_1limit__order__group__index"/>
         <childnode refid="2" relation="public-inheritance">
         </childnode>
-      </node>
-      <node id="2">
-        <label>graphene::db::secondary_index</label>
-        <link refid="classgraphene_1_1db_1_1secondary__index"/>
       </node>
     </inheritancegraph>
     <collaborationgraph>
+      <node id="2">
+        <label>graphene::db::secondary_index</label>
+        <link refid="classgraphene_1_1db_1_1secondary__index"/>
+      </node>
       <node id="1">
         <label>graphene::grouped_orders::detail::limit_order_group_index</label>
         <link refid="classgraphene_1_1grouped__orders_1_1detail_1_1limit__order__group__index"/>
         <childnode refid="2" relation="public-inheritance">
         </childnode>
       </node>
-      <node id="2">
-        <label>graphene::db::secondary_index</label>
-        <link refid="classgraphene_1_1db_1_1secondary__index"/>
-      </node>
     </collaborationgraph>
-    <location file="libraries/plugins/grouped_orders/grouped_orders_plugin.cpp" line="53" column="1" bodyfile="libraries/plugins/grouped_orders/grouped_orders_plugin.cpp" bodystart="52" bodyend="76"/>
+    <location file="libraries/plugins/grouped_orders/grouped_orders_plugin.cpp" line="52" column="1" bodyfile="libraries/plugins/grouped_orders/grouped_orders_plugin.cpp" bodystart="53" bodyend="76"/>
     <listofallmembers>
       <member refid="classgraphene_1_1grouped__orders_1_1detail_1_1limit__order__group__index_1a7d662328c7c9d8189d3c0ad16962e38d" prot="private" virt="non-virtual"><scope>graphene::grouped_orders::detail::limit_order_group_index</scope><name>_og_data</name></member>
       <member refid="classgraphene_1_1grouped__orders_1_1detail_1_1limit__order__group__index_1a1c6d6d8539bdc4228d265bf955a8ad2e" prot="private" virt="non-virtual"><scope>graphene::grouped_orders::detail::limit_order_group_index</scope><name>_tracked_groups</name></member>
       <member refid="classgraphene_1_1grouped__orders_1_1detail_1_1limit__order__group__index_1a78fd232a3827d54df36c13ea2245dc65" prot="public" virt="virtual"><scope>graphene::grouped_orders::detail::limit_order_group_index</scope><name>about_to_modify</name></member>
-      <member refid="classgraphene_1_1db_1_1secondary__index_1a7818dbe861f44645884766c3b125856d" prot="public" virt="virtual" ambiguityscope="graphene::db::secondary_index::"><scope>graphene::grouped_orders::detail::limit_order_group_index</scope><name>about_to_modify</name></member>
-      <member refid="classgraphene_1_1grouped__orders_1_1detail_1_1limit__order__group__index_1abb065ee1e58c3f00cb0112f2b81bc9b5" prot="public" virt="non-virtual"><scope>graphene::grouped_orders::detail::limit_order_group_index</scope><name>get_order_groups</name></member>
-      <member refid="classgraphene_1_1grouped__orders_1_1detail_1_1limit__order__group__index_1a2d36358c75d79041d163f294e249ffa7" prot="public" virt="non-virtual"><scope>graphene::grouped_orders::detail::limit_order_group_index</scope><name>get_tracked_groups</name></member>
+      <member refid="classgraphene_1_1grouped__orders_1_1detail_1_1limit__order__group__index_1a3015074e6a748dc116647daefd62e40b" prot="public" virt="non-virtual"><scope>graphene::grouped_orders::detail::limit_order_group_index</scope><name>get_order_groups</name></member>
+      <member refid="classgraphene_1_1grouped__orders_1_1detail_1_1limit__order__group__index_1aa1186c1ae409feaf7518aca759240ae8" prot="public" virt="non-virtual"><scope>graphene::grouped_orders::detail::limit_order_group_index</scope><name>get_tracked_groups</name></member>
       <member refid="classgraphene_1_1grouped__orders_1_1detail_1_1limit__order__group__index_1a904e2aa744a273d62db06e45f5261b25" prot="public" virt="non-virtual"><scope>graphene::grouped_orders::detail::limit_order_group_index</scope><name>limit_order_group_index</name></member>
       <member refid="classgraphene_1_1grouped__orders_1_1detail_1_1limit__order__group__index_1a949beb638ea2457e410104a89f3e6ea8" prot="public" virt="virtual"><scope>graphene::grouped_orders::detail::limit_order_group_index</scope><name>object_inserted</name></member>
-      <member refid="classgraphene_1_1db_1_1secondary__index_1a1547c2ff1f51b54cc58fa35c458f0b88" prot="public" virt="virtual" ambiguityscope="graphene::db::secondary_index::"><scope>graphene::grouped_orders::detail::limit_order_group_index</scope><name>object_inserted</name></member>
       <member refid="classgraphene_1_1grouped__orders_1_1detail_1_1limit__order__group__index_1ac0dfd223d4218feba4c8923604905e14" prot="public" virt="virtual"><scope>graphene::grouped_orders::detail::limit_order_group_index</scope><name>object_modified</name></member>
-      <member refid="classgraphene_1_1db_1_1secondary__index_1a3e21e2a429a0993b9c14052451c6d549" prot="public" virt="virtual" ambiguityscope="graphene::db::secondary_index::"><scope>graphene::grouped_orders::detail::limit_order_group_index</scope><name>object_modified</name></member>
       <member refid="classgraphene_1_1grouped__orders_1_1detail_1_1limit__order__group__index_1afa8b7efb8cd16080daaec2093d6af1e2" prot="public" virt="virtual"><scope>graphene::grouped_orders::detail::limit_order_group_index</scope><name>object_removed</name></member>
-      <member refid="classgraphene_1_1db_1_1secondary__index_1ab0fb2b00a61cf3c56525bc4c11307493" prot="public" virt="virtual" ambiguityscope="graphene::db::secondary_index::"><scope>graphene::grouped_orders::detail::limit_order_group_index</scope><name>object_removed</name></member>
       <member refid="classgraphene_1_1grouped__orders_1_1detail_1_1limit__order__group__index_1a1e65b085aa81801adb3a18457f313df4" prot="private" virt="non-virtual"><scope>graphene::grouped_orders::detail::limit_order_group_index</scope><name>remove_order</name></member>
       <member refid="classgraphene_1_1db_1_1secondary__index_1a36f99cc527570ba65ba6856e66edef2c" prot="public" virt="virtual"><scope>graphene::grouped_orders::detail::limit_order_group_index</scope><name>~secondary_index</name></member>
     </listofallmembers>

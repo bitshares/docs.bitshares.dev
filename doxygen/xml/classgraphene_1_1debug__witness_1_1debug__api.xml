@@ -1,14 +1,15 @@
 <?xml version='1.0' encoding='UTF-8' standalone='no'?>
-<doxygen xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="compound.xsd" version="1.8.17">
+<doxygen xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="compound.xsd" version="1.9.8" xml:lang="en-US">
   <compounddef id="classgraphene_1_1debug__witness_1_1debug__api" kind="class" language="C++" prot="public">
     <compoundname>graphene::debug_witness::debug_api</compoundname>
     <includes refid="debug__api_8hpp" local="no">debug_api.hpp</includes>
-      <sectiondef kind="public-attrib">
+    <sectiondef kind="public-attrib">
       <memberdef kind="variable" id="classgraphene_1_1debug__witness_1_1debug__api_1a3983668c7bcfc255a25ee5d836e5d39d" prot="public" static="no" mutable="no">
         <type>std::shared_ptr&lt; <ref refid="classgraphene_1_1debug__witness_1_1detail_1_1debug__api__impl" kindref="compound">detail::debug_api_impl</ref> &gt;</type>
         <definition>std::shared_ptr&lt; detail::debug_api_impl &gt; graphene::debug_witness::debug_api::my</definition>
         <argsstring></argsstring>
         <name>my</name>
+        <qualifiedname>graphene::debug_witness::debug_api::my</qualifiedname>
         <briefdescription>
         </briefdescription>
         <detaileddescription>
@@ -17,13 +18,14 @@
         </inbodydescription>
         <location file="libraries/plugins/debug_witness/include/graphene/debug_witness/debug_api.hpp" line="85" column="23" bodyfile="libraries/plugins/debug_witness/include/graphene/debug_witness/debug_api.hpp" bodystart="85" bodyend="-1"/>
       </memberdef>
-      </sectiondef>
-      <sectiondef kind="public-func">
+    </sectiondef>
+    <sectiondef kind="public-func">
       <memberdef kind="function" id="classgraphene_1_1debug__witness_1_1debug__api_1a58dc2ef694cb443d94fce6ee578ab22c" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
         <type></type>
         <definition>graphene::debug_witness::debug_api::debug_api</definition>
         <argsstring>(graphene::app::application &amp;app)</argsstring>
         <name>debug_api</name>
+        <qualifiedname>graphene::debug_witness::debug_api::debug_api</qualifiedname>
         <param>
           <type><ref refid="classgraphene_1_1app_1_1application" kindref="compound">graphene::app::application</ref> &amp;</type>
           <declname>app</declname>
@@ -41,6 +43,7 @@
         <definition>void graphene::debug_witness::debug_api::debug_push_blocks</definition>
         <argsstring>(std::string src_filename, uint32_t count)</argsstring>
         <name>debug_push_blocks</name>
+        <qualifiedname>graphene::debug_witness::debug_api::debug_push_blocks</qualifiedname>
         <param>
           <type>std::string</type>
           <declname>src_filename</declname>
@@ -63,6 +66,7 @@
         <definition>void graphene::debug_witness::debug_api::debug_generate_blocks</definition>
         <argsstring>(std::string debug_key, uint32_t count)</argsstring>
         <name>debug_generate_blocks</name>
+        <qualifiedname>graphene::debug_witness::debug_api::debug_generate_blocks</qualifiedname>
         <param>
           <type>std::string</type>
           <declname>debug_key</declname>
@@ -85,6 +89,7 @@
         <definition>void graphene::debug_witness::debug_api::debug_update_object</definition>
         <argsstring>(fc::variant_object update)</argsstring>
         <name>debug_update_object</name>
+        <qualifiedname>graphene::debug_witness::debug_api::debug_update_object</qualifiedname>
         <param>
           <type><ref refid="classfc_1_1variant__object" kindref="compound">fc::variant_object</ref></type>
           <declname>update</declname>
@@ -103,6 +108,7 @@
         <definition>void graphene::debug_witness::debug_api::debug_stream_json_objects</definition>
         <argsstring>(std::string filename)</argsstring>
         <name>debug_stream_json_objects</name>
+        <qualifiedname>graphene::debug_witness::debug_api::debug_stream_json_objects</qualifiedname>
         <param>
           <type>std::string</type>
           <declname>filename</declname>
@@ -121,6 +127,7 @@
         <definition>void graphene::debug_witness::debug_api::debug_stream_json_objects_flush</definition>
         <argsstring>()</argsstring>
         <name>debug_stream_json_objects_flush</name>
+        <qualifiedname>graphene::debug_witness::debug_api::debug_stream_json_objects_flush</qualifiedname>
         <briefdescription>
         </briefdescription>
         <detaileddescription>
@@ -130,12 +137,12 @@
         </inbodydescription>
         <location file="libraries/plugins/debug_witness/include/graphene/debug_witness/debug_api.hpp" line="83" column="12" bodyfile="libraries/plugins/debug_witness/debug_api.cpp" bodystart="151" bodyend="154"/>
       </memberdef>
-      </sectiondef>
+    </sectiondef>
     <briefdescription>
     </briefdescription>
     <detaileddescription>
     </detaileddescription>
-    <location file="libraries/plugins/debug_witness/include/graphene/debug_witness/debug_api.hpp" line="43" column="1" bodyfile="libraries/plugins/debug_witness/include/graphene/debug_witness/debug_api.hpp" bodystart="42" bodyend="86"/>
+    <location file="libraries/plugins/debug_witness/include/graphene/debug_witness/debug_api.hpp" line="42" column="1" bodyfile="libraries/plugins/debug_witness/include/graphene/debug_witness/debug_api.hpp" bodystart="43" bodyend="86"/>
     <listofallmembers>
       <member refid="classgraphene_1_1debug__witness_1_1debug__api_1a58dc2ef694cb443d94fce6ee578ab22c" prot="public" virt="non-virtual"><scope>graphene::debug_witness::debug_api</scope><name>debug_api</name></member>
       <member refid="classgraphene_1_1debug__witness_1_1debug__api_1a52ba1a397120e4c911b3f91426a5f786" prot="public" virt="non-virtual"><scope>graphene::debug_witness::debug_api</scope><name>debug_generate_blocks</name></member>

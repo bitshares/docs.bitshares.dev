@@ -1,14 +1,15 @@
 <?xml version='1.0' encoding='UTF-8' standalone='no'?>
-<doxygen xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="compound.xsd" version="1.8.17">
+<doxygen xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="compound.xsd" version="1.9.8" xml:lang="en-US">
   <compounddef id="structgraphene_1_1chain_1_1htlc__object_1_1condition__info_1_1hash__lock__info" kind="struct" language="C++" prot="public">
     <compoundname>graphene::chain::htlc_object::condition_info::hash_lock_info</compoundname>
     <includes refid="htlc__object_8hpp" local="no">htlc_object.hpp</includes>
-      <sectiondef kind="public-attrib">
+    <sectiondef kind="public-attrib">
       <memberdef kind="variable" id="structgraphene_1_1chain_1_1htlc__object_1_1condition__info_1_1hash__lock__info_1a1407d717e30789808705dbd986bd53dc" prot="public" static="no" mutable="no">
         <type><ref refid="namespacegraphene_1_1protocol_1a8edbef4035c72a541a106ad51d004606" kindref="member">htlc_hash</ref></type>
         <definition>htlc_hash graphene::chain::htlc_object::condition_info::hash_lock_info::preimage_hash</definition>
         <argsstring></argsstring>
         <name>preimage_hash</name>
+        <qualifiedname>graphene::chain::htlc_object::condition_info::hash_lock_info::preimage_hash</qualifiedname>
         <briefdescription>
         </briefdescription>
         <detaileddescription>
@@ -22,6 +23,7 @@
         <definition>uint16_t graphene::chain::htlc_object::condition_info::hash_lock_info::preimage_size</definition>
         <argsstring></argsstring>
         <name>preimage_size</name>
+        <qualifiedname>graphene::chain::htlc_object::condition_info::hash_lock_info::preimage_size</qualifiedname>
         <briefdescription>
         </briefdescription>
         <detaileddescription>
@@ -30,12 +32,16 @@
         </inbodydescription>
         <location file="libraries/chain/include/graphene/chain/htlc_object.hpp" line="55" column="22" bodyfile="libraries/chain/include/graphene/chain/htlc_object.hpp" bodystart="55" bodyend="-1"/>
       </memberdef>
-      </sectiondef>
+    </sectiondef>
     <briefdescription>
     </briefdescription>
     <detaileddescription>
     </detaileddescription>
     <collaborationgraph>
+      <node id="3">
+        <label>fc::impl::dynamic_storage</label>
+        <link refid="classfc_1_1impl_1_1dynamic__storage"/>
+      </node>
       <node id="1">
         <label>graphene::chain::htlc_object::condition_info::hash_lock_info</label>
         <link refid="structgraphene_1_1chain_1_1htlc__object_1_1condition__info_1_1hash__lock__info"/>
@@ -50,12 +56,8 @@
           <edgelabel>storage</edgelabel>
         </childnode>
       </node>
-      <node id="3">
-        <label>fc::impl::dynamic_storage</label>
-        <link refid="classfc_1_1impl_1_1dynamic__storage"/>
-      </node>
     </collaborationgraph>
-    <location file="libraries/chain/include/graphene/chain/htlc_object.hpp" line="53" column="1" bodyfile="libraries/chain/include/graphene/chain/htlc_object.hpp" bodystart="52" bodyend="56"/>
+    <location file="libraries/chain/include/graphene/chain/htlc_object.hpp" line="52" column="10" bodyfile="libraries/chain/include/graphene/chain/htlc_object.hpp" bodystart="53" bodyend="56"/>
     <listofallmembers>
       <member refid="structgraphene_1_1chain_1_1htlc__object_1_1condition__info_1_1hash__lock__info_1a1407d717e30789808705dbd986bd53dc" prot="public" virt="non-virtual"><scope>graphene::chain::htlc_object::condition_info::hash_lock_info</scope><name>preimage_hash</name></member>
       <member refid="structgraphene_1_1chain_1_1htlc__object_1_1condition__info_1_1hash__lock__info_1a3f30919e73358329bdf45df531776be4" prot="public" virt="non-virtual"><scope>graphene::chain::htlc_object::condition_info::hash_lock_info</scope><name>preimage_size</name></member>

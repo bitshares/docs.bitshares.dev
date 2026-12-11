@@ -1,9 +1,9 @@
 <?xml version='1.0' encoding='UTF-8' standalone='no'?>
-<doxygen xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="compound.xsd" version="1.8.17">
+<doxygen xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="compound.xsd" version="1.9.8" xml:lang="en-US">
   <compounddef id="namespacefc_1_1json__relaxed" kind="namespace" language="C++">
     <compoundname>fc::json_relaxed</compoundname>
     <innerclass refid="structfc_1_1json__relaxed_1_1_char_value_table" prot="public">fc::json_relaxed::CharValueTable</innerclass>
-      <sectiondef kind="func">
+    <sectiondef kind="func">
       <memberdef kind="function" id="namespacefc_1_1json__relaxed_1a93f8ed4a8dfc1215a360508b01460758" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
         <templateparamlist>
           <param>
@@ -19,6 +19,7 @@
         <definition>variant fc::json_relaxed::variant_from_stream</definition>
         <argsstring>(T &amp;in, uint32_t max_depth)</argsstring>
         <name>variant_from_stream</name>
+        <qualifiedname>fc::json_relaxed::variant_from_stream</qualifiedname>
         <param>
           <type>T &amp;</type>
           <declname>in</declname>
@@ -45,6 +46,7 @@
         <definition>std::string fc::json_relaxed::tokenFromStream</definition>
         <argsstring>(T &amp;in)</argsstring>
         <name>tokenFromStream</name>
+        <qualifiedname>fc::json_relaxed::tokenFromStream</qualifiedname>
         <param>
           <type>T &amp;</type>
           <declname>in</declname>
@@ -77,6 +79,7 @@
         <definition>std::string fc::json_relaxed::quoteStringFromStream</definition>
         <argsstring>(T &amp;in)</argsstring>
         <name>quoteStringFromStream</name>
+        <qualifiedname>fc::json_relaxed::quoteStringFromStream</qualifiedname>
         <param>
           <type>T &amp;</type>
           <declname>in</declname>
@@ -104,6 +107,7 @@
         <definition>std::string fc::json_relaxed::stringFromStream</definition>
         <argsstring>(T &amp;in)</argsstring>
         <name>stringFromStream</name>
+        <qualifiedname>fc::json_relaxed::stringFromStream</qualifiedname>
         <param>
           <type>T &amp;</type>
           <declname>in</declname>
@@ -128,6 +132,7 @@
         <definition>fc::variant fc::json_relaxed::parseInt</definition>
         <argsstring>(const std::string &amp;token, size_t start)</argsstring>
         <name>parseInt</name>
+        <qualifiedname>fc::json_relaxed::parseInt</qualifiedname>
         <param>
           <type>const std::string &amp;</type>
           <declname>token</declname>
@@ -161,6 +166,7 @@
         <definition>fc::variant fc::json_relaxed::maybeParseInt</definition>
         <argsstring>(const std::string &amp;token, size_t start)</argsstring>
         <name>maybeParseInt</name>
+        <qualifiedname>fc::json_relaxed::maybeParseInt</qualifiedname>
         <param>
           <type>const std::string &amp;</type>
           <declname>token</declname>
@@ -189,6 +195,7 @@
         <definition>fc::variant fc::json_relaxed::parseNumberOrStr</definition>
         <argsstring>(const std::string &amp;token)</argsstring>
         <name>parseNumberOrStr</name>
+        <qualifiedname>fc::json_relaxed::parseNumberOrStr</qualifiedname>
         <param>
           <type>const std::string &amp;</type>
           <declname>token</declname>
@@ -216,6 +223,7 @@
         <definition>variant_object fc::json_relaxed::objectFromStream</definition>
         <argsstring>(T &amp;in, uint32_t max_depth)</argsstring>
         <name>objectFromStream</name>
+        <qualifiedname>fc::json_relaxed::objectFromStream</qualifiedname>
         <param>
           <type>T &amp;</type>
           <declname>in</declname>
@@ -247,6 +255,7 @@
         <definition>variants fc::json_relaxed::arrayFromStream</definition>
         <argsstring>(T &amp;in, uint32_t max_depth)</argsstring>
         <name>arrayFromStream</name>
+        <qualifiedname>fc::json_relaxed::arrayFromStream</qualifiedname>
         <param>
           <type>T &amp;</type>
           <declname>in</declname>
@@ -278,6 +287,7 @@
         <definition>variant fc::json_relaxed::numberFromStream</definition>
         <argsstring>(T &amp;in)</argsstring>
         <name>numberFromStream</name>
+        <qualifiedname>fc::json_relaxed::numberFromStream</qualifiedname>
         <param>
           <type>T &amp;</type>
           <declname>in</declname>
@@ -305,6 +315,7 @@
         <definition>variant fc::json_relaxed::wordFromStream</definition>
         <argsstring>(T &amp;in)</argsstring>
         <name>wordFromStream</name>
+        <qualifiedname>fc::json_relaxed::wordFromStream</qualifiedname>
         <param>
           <type>T &amp;</type>
           <declname>in</declname>
@@ -317,11 +328,11 @@
         </inbodydescription>
         <location file="libraries/fc/include/fc/io/json_relaxed.hpp" line="598" column="12" bodyfile="libraries/fc/include/fc/io/json_relaxed.hpp" bodystart="598" bodyend="626"/>
       </memberdef>
-      </sectiondef>
+    </sectiondef>
     <briefdescription>
     </briefdescription>
     <detaileddescription>
     </detaileddescription>
-    <location file="libraries/fc/include/fc/io/json_relaxed.hpp" line="21" column="1"/>
+    <location file="libraries/fc/include/fc/io/json_relaxed.hpp" line="20" column="12"/>
   </compounddef>
 </doxygen>

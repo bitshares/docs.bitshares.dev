@@ -1,15 +1,16 @@
 <?xml version='1.0' encoding='UTF-8' standalone='no'?>
-<doxygen xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="compound.xsd" version="1.8.17">
+<doxygen xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="compound.xsd" version="1.9.8" xml:lang="en-US">
   <compounddef id="classgraphene_1_1api__helper__indexes_1_1asset__in__liquidity__pools__index" kind="class" language="C++" prot="public">
     <compoundname>graphene::api_helper_indexes::asset_in_liquidity_pools_index</compoundname>
     <basecompoundref refid="classgraphene_1_1db_1_1secondary__index" prot="public" virt="non-virtual">graphene::db::secondary_index</basecompoundref>
     <includes refid="api__helper__indexes_8hpp" local="no">api_helper_indexes.hpp</includes>
-      <sectiondef kind="private-attrib">
+    <sectiondef kind="private-attrib">
       <memberdef kind="variable" id="classgraphene_1_1api__helper__indexes_1_1asset__in__liquidity__pools__index_1a84db0219f4ba5f82d0142b8697fc166a" prot="private" static="no" mutable="no">
         <type>flat_set&lt; liquidity_pool_id_type &gt;</type>
         <definition>flat_set&lt;liquidity_pool_id_type&gt; graphene::api_helper_indexes::asset_in_liquidity_pools_index::empty_set</definition>
         <argsstring></argsstring>
         <name>empty_set</name>
+        <qualifiedname>graphene::api_helper_indexes::asset_in_liquidity_pools_index::empty_set</qualifiedname>
         <briefdescription>
         </briefdescription>
         <detaileddescription>
@@ -23,6 +24,7 @@
         <definition>flat_map&lt;asset_id_type, flat_set&lt;liquidity_pool_id_type&gt; &gt; graphene::api_helper_indexes::asset_in_liquidity_pools_index::asset_in_pools_map</definition>
         <argsstring></argsstring>
         <name>asset_in_pools_map</name>
+        <qualifiedname>graphene::api_helper_indexes::asset_in_liquidity_pools_index::asset_in_pools_map</qualifiedname>
         <briefdescription>
         </briefdescription>
         <detaileddescription>
@@ -31,15 +33,17 @@
         </inbodydescription>
         <location file="libraries/plugins/api_helper_indexes/include/graphene/api_helper_indexes/api_helper_indexes.hpp" line="71" column="16" bodyfile="libraries/plugins/api_helper_indexes/include/graphene/api_helper_indexes/api_helper_indexes.hpp" bodystart="71" bodyend="-1"/>
       </memberdef>
-      </sectiondef>
-      <sectiondef kind="public-func">
-      <memberdef kind="function" id="classgraphene_1_1api__helper__indexes_1_1asset__in__liquidity__pools__index_1a54865eea1f9c735ae87de482b283ff2c" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+    </sectiondef>
+    <sectiondef kind="public-func">
+      <memberdef kind="function" id="classgraphene_1_1api__helper__indexes_1_1asset__in__liquidity__pools__index_1a54865eea1f9c735ae87de482b283ff2c" prot="public" static="no" const="no" explicit="no" inline="no" virt="virtual">
         <type>void</type>
         <definition>void graphene::api_helper_indexes::asset_in_liquidity_pools_index::object_inserted</definition>
         <argsstring>(const object &amp;obj) override</argsstring>
         <name>object_inserted</name>
+        <qualifiedname>graphene::api_helper_indexes::asset_in_liquidity_pools_index::object_inserted</qualifiedname>
+        <reimplements refid="classgraphene_1_1db_1_1secondary__index_1a1547c2ff1f51b54cc58fa35c458f0b88">object_inserted</reimplements>
         <param>
-          <type>const object &amp;</type>
+          <type>const <ref refid="classgraphene_1_1db_1_1object" kindref="compound">object</ref> &amp;</type>
           <declname>obj</declname>
         </param>
         <briefdescription>
@@ -50,13 +54,15 @@
         </inbodydescription>
         <location file="libraries/plugins/api_helper_indexes/include/graphene/api_helper_indexes/api_helper_indexes.hpp" line="62" column="12" bodyfile="libraries/plugins/api_helper_indexes/api_helper_indexes.cpp" bodystart="97" bodyend="103"/>
       </memberdef>
-      <memberdef kind="function" id="classgraphene_1_1api__helper__indexes_1_1asset__in__liquidity__pools__index_1a81f3dd863e8f1f1a0cd846f3e331a026" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+      <memberdef kind="function" id="classgraphene_1_1api__helper__indexes_1_1asset__in__liquidity__pools__index_1a81f3dd863e8f1f1a0cd846f3e331a026" prot="public" static="no" const="no" explicit="no" inline="no" virt="virtual">
         <type>void</type>
         <definition>void graphene::api_helper_indexes::asset_in_liquidity_pools_index::object_removed</definition>
         <argsstring>(const object &amp;obj) override</argsstring>
         <name>object_removed</name>
+        <qualifiedname>graphene::api_helper_indexes::asset_in_liquidity_pools_index::object_removed</qualifiedname>
+        <reimplements refid="classgraphene_1_1db_1_1secondary__index_1ab0fb2b00a61cf3c56525bc4c11307493">object_removed</reimplements>
         <param>
-          <type>const object &amp;</type>
+          <type>const <ref refid="classgraphene_1_1db_1_1object" kindref="compound">object</ref> &amp;</type>
           <declname>obj</declname>
         </param>
         <briefdescription>
@@ -67,13 +73,15 @@
         </inbodydescription>
         <location file="libraries/plugins/api_helper_indexes/include/graphene/api_helper_indexes/api_helper_indexes.hpp" line="63" column="12" bodyfile="libraries/plugins/api_helper_indexes/api_helper_indexes.cpp" bodystart="105" bodyend="112"/>
       </memberdef>
-      <memberdef kind="function" id="classgraphene_1_1api__helper__indexes_1_1asset__in__liquidity__pools__index_1a51a199f4cb47aabecf56c8e5afe7ae27" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+      <memberdef kind="function" id="classgraphene_1_1api__helper__indexes_1_1asset__in__liquidity__pools__index_1a51a199f4cb47aabecf56c8e5afe7ae27" prot="public" static="no" const="no" explicit="no" inline="no" virt="virtual">
         <type>void</type>
         <definition>void graphene::api_helper_indexes::asset_in_liquidity_pools_index::about_to_modify</definition>
         <argsstring>(const object &amp;before) override</argsstring>
         <name>about_to_modify</name>
+        <qualifiedname>graphene::api_helper_indexes::asset_in_liquidity_pools_index::about_to_modify</qualifiedname>
+        <reimplements refid="classgraphene_1_1db_1_1secondary__index_1a7818dbe861f44645884766c3b125856d">about_to_modify</reimplements>
         <param>
-          <type>const object &amp;</type>
+          <type>const <ref refid="classgraphene_1_1db_1_1object" kindref="compound">object</ref> &amp;</type>
           <declname>before</declname>
         </param>
         <briefdescription>
@@ -84,13 +92,15 @@
         </inbodydescription>
         <location file="libraries/plugins/api_helper_indexes/include/graphene/api_helper_indexes/api_helper_indexes.hpp" line="64" column="12" bodyfile="libraries/plugins/api_helper_indexes/api_helper_indexes.cpp" bodystart="114" bodyend="117"/>
       </memberdef>
-      <memberdef kind="function" id="classgraphene_1_1api__helper__indexes_1_1asset__in__liquidity__pools__index_1a2e133f39a826b2463af625cf5f4ee5f4" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+      <memberdef kind="function" id="classgraphene_1_1api__helper__indexes_1_1asset__in__liquidity__pools__index_1a2e133f39a826b2463af625cf5f4ee5f4" prot="public" static="no" const="no" explicit="no" inline="no" virt="virtual">
         <type>void</type>
         <definition>void graphene::api_helper_indexes::asset_in_liquidity_pools_index::object_modified</definition>
         <argsstring>(const object &amp;after) override</argsstring>
         <name>object_modified</name>
+        <qualifiedname>graphene::api_helper_indexes::asset_in_liquidity_pools_index::object_modified</qualifiedname>
+        <reimplements refid="classgraphene_1_1db_1_1secondary__index_1a3e21e2a429a0993b9c14052451c6d549">object_modified</reimplements>
         <param>
-          <type>const object &amp;</type>
+          <type>const <ref refid="classgraphene_1_1db_1_1object" kindref="compound">object</ref> &amp;</type>
           <declname>after</declname>
         </param>
         <briefdescription>
@@ -106,6 +116,7 @@
         <definition>const flat_set&lt; liquidity_pool_id_type &gt; &amp; graphene::api_helper_indexes::asset_in_liquidity_pools_index::get_liquidity_pools_by_asset</definition>
         <argsstring>(const asset_id_type &amp;a) const</argsstring>
         <name>get_liquidity_pools_by_asset</name>
+        <qualifiedname>graphene::api_helper_indexes::asset_in_liquidity_pools_index::get_liquidity_pools_by_asset</qualifiedname>
         <param>
           <type>const asset_id_type &amp;</type>
           <declname>a</declname>
@@ -118,7 +129,7 @@
         </inbodydescription>
         <location file="libraries/plugins/api_helper_indexes/include/graphene/api_helper_indexes/api_helper_indexes.hpp" line="67" column="22" bodyfile="libraries/plugins/api_helper_indexes/api_helper_indexes.cpp" bodystart="124" bodyend="131"/>
       </memberdef>
-      </sectiondef>
+    </sectiondef>
     <briefdescription>
 <para>This secondary index maintains a map to make it easier to find liquidity pools by any asset in the pool. </para>
     </briefdescription>
@@ -151,19 +162,15 @@
         <link refid="classgraphene_1_1db_1_1secondary__index"/>
       </node>
     </collaborationgraph>
-    <location file="libraries/plugins/api_helper_indexes/include/graphene/api_helper_indexes/api_helper_indexes.hpp" line="60" column="1" bodyfile="libraries/plugins/api_helper_indexes/include/graphene/api_helper_indexes/api_helper_indexes.hpp" bodystart="59" bodyend="72"/>
+    <location file="libraries/plugins/api_helper_indexes/include/graphene/api_helper_indexes/api_helper_indexes.hpp" line="59" column="1" bodyfile="libraries/plugins/api_helper_indexes/include/graphene/api_helper_indexes/api_helper_indexes.hpp" bodystart="60" bodyend="72"/>
     <listofallmembers>
-      <member refid="classgraphene_1_1api__helper__indexes_1_1asset__in__liquidity__pools__index_1a51a199f4cb47aabecf56c8e5afe7ae27" prot="public" virt="non-virtual"><scope>graphene::api_helper_indexes::asset_in_liquidity_pools_index</scope><name>about_to_modify</name></member>
-      <member refid="classgraphene_1_1db_1_1secondary__index_1a7818dbe861f44645884766c3b125856d" prot="public" virt="virtual" ambiguityscope="graphene::db::secondary_index::"><scope>graphene::api_helper_indexes::asset_in_liquidity_pools_index</scope><name>about_to_modify</name></member>
+      <member refid="classgraphene_1_1api__helper__indexes_1_1asset__in__liquidity__pools__index_1a51a199f4cb47aabecf56c8e5afe7ae27" prot="public" virt="virtual"><scope>graphene::api_helper_indexes::asset_in_liquidity_pools_index</scope><name>about_to_modify</name></member>
       <member refid="classgraphene_1_1api__helper__indexes_1_1asset__in__liquidity__pools__index_1a54a066d2fc3cda4d3fc242ea19aa3bae" prot="private" virt="non-virtual"><scope>graphene::api_helper_indexes::asset_in_liquidity_pools_index</scope><name>asset_in_pools_map</name></member>
       <member refid="classgraphene_1_1api__helper__indexes_1_1asset__in__liquidity__pools__index_1a84db0219f4ba5f82d0142b8697fc166a" prot="private" virt="non-virtual"><scope>graphene::api_helper_indexes::asset_in_liquidity_pools_index</scope><name>empty_set</name></member>
       <member refid="classgraphene_1_1api__helper__indexes_1_1asset__in__liquidity__pools__index_1ab7305e28d44f5ba082273805badb78cb" prot="public" virt="non-virtual"><scope>graphene::api_helper_indexes::asset_in_liquidity_pools_index</scope><name>get_liquidity_pools_by_asset</name></member>
-      <member refid="classgraphene_1_1api__helper__indexes_1_1asset__in__liquidity__pools__index_1a54865eea1f9c735ae87de482b283ff2c" prot="public" virt="non-virtual"><scope>graphene::api_helper_indexes::asset_in_liquidity_pools_index</scope><name>object_inserted</name></member>
-      <member refid="classgraphene_1_1db_1_1secondary__index_1a1547c2ff1f51b54cc58fa35c458f0b88" prot="public" virt="virtual" ambiguityscope="graphene::db::secondary_index::"><scope>graphene::api_helper_indexes::asset_in_liquidity_pools_index</scope><name>object_inserted</name></member>
-      <member refid="classgraphene_1_1api__helper__indexes_1_1asset__in__liquidity__pools__index_1a2e133f39a826b2463af625cf5f4ee5f4" prot="public" virt="non-virtual"><scope>graphene::api_helper_indexes::asset_in_liquidity_pools_index</scope><name>object_modified</name></member>
-      <member refid="classgraphene_1_1db_1_1secondary__index_1a3e21e2a429a0993b9c14052451c6d549" prot="public" virt="virtual" ambiguityscope="graphene::db::secondary_index::"><scope>graphene::api_helper_indexes::asset_in_liquidity_pools_index</scope><name>object_modified</name></member>
-      <member refid="classgraphene_1_1api__helper__indexes_1_1asset__in__liquidity__pools__index_1a81f3dd863e8f1f1a0cd846f3e331a026" prot="public" virt="non-virtual"><scope>graphene::api_helper_indexes::asset_in_liquidity_pools_index</scope><name>object_removed</name></member>
-      <member refid="classgraphene_1_1db_1_1secondary__index_1ab0fb2b00a61cf3c56525bc4c11307493" prot="public" virt="virtual" ambiguityscope="graphene::db::secondary_index::"><scope>graphene::api_helper_indexes::asset_in_liquidity_pools_index</scope><name>object_removed</name></member>
+      <member refid="classgraphene_1_1api__helper__indexes_1_1asset__in__liquidity__pools__index_1a54865eea1f9c735ae87de482b283ff2c" prot="public" virt="virtual"><scope>graphene::api_helper_indexes::asset_in_liquidity_pools_index</scope><name>object_inserted</name></member>
+      <member refid="classgraphene_1_1api__helper__indexes_1_1asset__in__liquidity__pools__index_1a2e133f39a826b2463af625cf5f4ee5f4" prot="public" virt="virtual"><scope>graphene::api_helper_indexes::asset_in_liquidity_pools_index</scope><name>object_modified</name></member>
+      <member refid="classgraphene_1_1api__helper__indexes_1_1asset__in__liquidity__pools__index_1a81f3dd863e8f1f1a0cd846f3e331a026" prot="public" virt="virtual"><scope>graphene::api_helper_indexes::asset_in_liquidity_pools_index</scope><name>object_removed</name></member>
       <member refid="classgraphene_1_1db_1_1secondary__index_1a36f99cc527570ba65ba6856e66edef2c" prot="public" virt="virtual"><scope>graphene::api_helper_indexes::asset_in_liquidity_pools_index</scope><name>~secondary_index</name></member>
     </listofallmembers>
   </compounddef>

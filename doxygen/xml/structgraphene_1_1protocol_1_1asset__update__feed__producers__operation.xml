@@ -1,16 +1,17 @@
 <?xml version='1.0' encoding='UTF-8' standalone='no'?>
-<doxygen xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="compound.xsd" version="1.8.17">
+<doxygen xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="compound.xsd" version="1.9.8" xml:lang="en-US">
   <compounddef id="structgraphene_1_1protocol_1_1asset__update__feed__producers__operation" kind="struct" language="C++" prot="public">
     <compoundname>graphene::protocol::asset_update_feed_producers_operation</compoundname>
     <basecompoundref refid="structgraphene_1_1protocol_1_1base__operation" prot="public" virt="non-virtual">graphene::protocol::base_operation</basecompoundref>
     <includes refid="asset__ops_8hpp" local="no">asset_ops.hpp</includes>
     <innerclass refid="structgraphene_1_1protocol_1_1asset__update__feed__producers__operation_1_1fee__params__t" prot="public">graphene::protocol::asset_update_feed_producers_operation::fee_params_t</innerclass>
-      <sectiondef kind="public-attrib">
+    <sectiondef kind="public-attrib">
       <memberdef kind="variable" id="structgraphene_1_1protocol_1_1asset__update__feed__producers__operation_1a8be78e1bc4a182d1e9efc99013bd4587" prot="public" static="no" mutable="no">
         <type><ref refid="structgraphene_1_1protocol_1_1asset" kindref="compound">asset</ref></type>
         <definition>asset graphene::protocol::asset_update_feed_producers_operation::fee</definition>
         <argsstring></argsstring>
         <name>fee</name>
+        <qualifiedname>graphene::protocol::asset_update_feed_producers_operation::fee</qualifiedname>
         <briefdescription>
         </briefdescription>
         <detaileddescription>
@@ -24,6 +25,7 @@
         <definition>account_id_type graphene::protocol::asset_update_feed_producers_operation::issuer</definition>
         <argsstring></argsstring>
         <name>issuer</name>
+        <qualifiedname>graphene::protocol::asset_update_feed_producers_operation::issuer</qualifiedname>
         <briefdescription>
         </briefdescription>
         <detaileddescription>
@@ -37,6 +39,7 @@
         <definition>asset_id_type graphene::protocol::asset_update_feed_producers_operation::asset_to_update</definition>
         <argsstring></argsstring>
         <name>asset_to_update</name>
+        <qualifiedname>graphene::protocol::asset_update_feed_producers_operation::asset_to_update</qualifiedname>
         <briefdescription>
         </briefdescription>
         <detaileddescription>
@@ -50,6 +53,7 @@
         <definition>flat_set&lt;account_id_type&gt; graphene::protocol::asset_update_feed_producers_operation::new_feed_producers</definition>
         <argsstring></argsstring>
         <name>new_feed_producers</name>
+        <qualifiedname>graphene::protocol::asset_update_feed_producers_operation::new_feed_producers</qualifiedname>
         <briefdescription>
         </briefdescription>
         <detaileddescription>
@@ -63,6 +67,7 @@
         <definition>extensions_type graphene::protocol::asset_update_feed_producers_operation::extensions</definition>
         <argsstring></argsstring>
         <name>extensions</name>
+        <qualifiedname>graphene::protocol::asset_update_feed_producers_operation::extensions</qualifiedname>
         <briefdescription>
         </briefdescription>
         <detaileddescription>
@@ -71,13 +76,14 @@
         </inbodydescription>
         <location file="libraries/protocol/include/graphene/protocol/asset_ops.hpp" line="439" column="33" bodyfile="libraries/protocol/include/graphene/protocol/asset_ops.hpp" bodystart="439" bodyend="-1"/>
       </memberdef>
-      </sectiondef>
-      <sectiondef kind="public-func">
+    </sectiondef>
+    <sectiondef kind="public-func">
       <memberdef kind="function" id="structgraphene_1_1protocol_1_1asset__update__feed__producers__operation_1a457541146da9753ac8b58021068edcc0" prot="public" static="no" const="yes" explicit="no" inline="yes" virt="non-virtual">
         <type>account_id_type</type>
         <definition>account_id_type graphene::protocol::asset_update_feed_producers_operation::fee_payer</definition>
         <argsstring>() const</argsstring>
         <name>fee_payer</name>
+        <qualifiedname>graphene::protocol::asset_update_feed_producers_operation::fee_payer</qualifiedname>
         <briefdescription>
         </briefdescription>
         <detaileddescription>
@@ -91,6 +97,7 @@
         <definition>void graphene::protocol::asset_update_feed_producers_operation::validate</definition>
         <argsstring>() const</argsstring>
         <name>validate</name>
+        <qualifiedname>graphene::protocol::asset_update_feed_producers_operation::validate</qualifiedname>
         <reimplements refid="structgraphene_1_1protocol_1_1base__operation_1a23d617a6fa0921d3f5b51dd5167e7a29">validate</reimplements>
         <briefdescription>
         </briefdescription>
@@ -100,7 +107,7 @@
         </inbodydescription>
         <location file="libraries/protocol/include/graphene/protocol/asset_ops.hpp" line="442" column="23" bodyfile="libraries/protocol/asset_ops.cpp" bodystart="226" bodyend="229"/>
       </memberdef>
-      </sectiondef>
+    </sectiondef>
     <briefdescription>
 <para>Update the set of feed-producing accounts for a BitAsset. </para>
     </briefdescription>
@@ -136,8 +143,21 @@
     </inheritancegraph>
     <collaborationgraph>
       <node id="5">
-        <label>fc::safe_base&lt; int64_t &gt;</label>
+        <label>fc::safe_base&lt; T, &gt;</label>
         <link refid="structfc_1_1safe__base"/>
+      </node>
+      <node id="7">
+        <label>flat_set&lt; account_id_type &gt;</label>
+      </node>
+      <node id="6">
+        <label>account_id_type</label>
+      </node>
+      <node id="3">
+        <label>graphene::protocol::asset</label>
+        <link refid="structgraphene_1_1protocol_1_1asset"/>
+        <childnode refid="4" relation="usage">
+          <edgelabel>amount</edgelabel>
+        </childnode>
       </node>
       <node id="1">
         <label>graphene::protocol::asset_update_feed_producers_operation</label>
@@ -154,11 +174,9 @@
           <edgelabel>new_feed_producers</edgelabel>
         </childnode>
       </node>
-      <node id="6">
-        <label>account_id_type</label>
-      </node>
-      <node id="7">
-        <label>flat_set&lt; account_id_type &gt;</label>
+      <node id="2">
+        <label>graphene::protocol::base_operation</label>
+        <link refid="structgraphene_1_1protocol_1_1base__operation"/>
       </node>
       <node id="4">
         <label>fc::safe&lt; int64_t &gt;</label>
@@ -166,19 +184,8 @@
         <childnode refid="5" relation="public-inheritance">
         </childnode>
       </node>
-      <node id="2">
-        <label>graphene::protocol::base_operation</label>
-        <link refid="structgraphene_1_1protocol_1_1base__operation"/>
-      </node>
-      <node id="3">
-        <label>graphene::protocol::asset</label>
-        <link refid="structgraphene_1_1protocol_1_1asset"/>
-        <childnode refid="4" relation="usage">
-          <edgelabel>amount</edgelabel>
-        </childnode>
-      </node>
     </collaborationgraph>
-    <location file="libraries/protocol/include/graphene/protocol/asset_ops.hpp" line="431" column="1" bodyfile="libraries/protocol/include/graphene/protocol/asset_ops.hpp" bodystart="430" bodyend="443"/>
+    <location file="libraries/protocol/include/graphene/protocol/asset_ops.hpp" line="430" column="4" bodyfile="libraries/protocol/include/graphene/protocol/asset_ops.hpp" bodystart="431" bodyend="443"/>
     <listofallmembers>
       <member refid="structgraphene_1_1protocol_1_1asset__update__feed__producers__operation_1a4e9d53d9d0692af78a8bc193e5334e6e" prot="public" virt="non-virtual"><scope>graphene::protocol::asset_update_feed_producers_operation</scope><name>asset_to_update</name></member>
       <member refid="structgraphene_1_1protocol_1_1base__operation_1aaccb0fa71ee529cf62324baaa99988fe" prot="public" virt="non-virtual"><scope>graphene::protocol::asset_update_feed_producers_operation</scope><name>calculate_data_fee</name></member>

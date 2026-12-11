@@ -1,5 +1,5 @@
 <?xml version='1.0' encoding='UTF-8' standalone='no'?>
-<doxygen xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="compound.xsd" version="1.8.17">
+<doxygen xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="compound.xsd" version="1.9.8" xml:lang="en-US">
   <compounddef id="classfc_1_1asio_1_1ostream" kind="class" language="C++" prot="public">
     <compoundname>fc::asio::ostream</compoundname>
     <basecompoundref refid="classfc_1_1ostream" prot="public" virt="virtual">fc::ostream</basecompoundref>
@@ -9,12 +9,13 @@
         <type>typename AsyncWriteStream</type>
       </param>
     </templateparamlist>
-      <sectiondef kind="private-attrib">
+    <sectiondef kind="private-attrib">
       <memberdef kind="variable" id="classfc_1_1asio_1_1ostream_1a2ddf24f004de1651a1eb2f8507a5d66b" prot="private" static="no" mutable="no">
         <type>std::shared_ptr&lt; AsyncWriteStream &gt;</type>
         <definition>std::shared_ptr&lt;AsyncWriteStream&gt; fc::asio::ostream&lt; AsyncWriteStream &gt;::_stream</definition>
         <argsstring></argsstring>
         <name>_stream</name>
+        <qualifiedname>fc::asio::ostream::_stream</qualifiedname>
         <briefdescription>
         </briefdescription>
         <detaileddescription>
@@ -23,13 +24,14 @@
         </inbodydescription>
         <location file="libraries/fc/include/fc/asio.hpp" line="318" column="27" bodyfile="libraries/fc/include/fc/asio.hpp" bodystart="318" bodyend="-1"/>
       </memberdef>
-      </sectiondef>
-      <sectiondef kind="public-func">
+    </sectiondef>
+    <sectiondef kind="public-func">
       <memberdef kind="function" id="classfc_1_1asio_1_1ostream_1ae5076dce37cc78c9cad73b5aa0357e3d" prot="public" static="no" const="no" explicit="no" inline="yes" virt="non-virtual">
         <type></type>
         <definition>fc::asio::ostream&lt; AsyncWriteStream &gt;::ostream</definition>
         <argsstring>(std::shared_ptr&lt; AsyncWriteStream &gt; str)</argsstring>
         <name>ostream</name>
+        <qualifiedname>fc::asio::ostream::ostream</qualifiedname>
         <param>
           <type>std::shared_ptr&lt; AsyncWriteStream &gt;</type>
           <declname>str</declname>
@@ -47,6 +49,7 @@
         <definition>virtual size_t fc::asio::ostream&lt; AsyncWriteStream &gt;::writesome</definition>
         <argsstring>(const char *buf, size_t len)</argsstring>
         <name>writesome</name>
+        <qualifiedname>fc::asio::ostream::writesome</qualifiedname>
         <reimplements refid="classfc_1_1ostream_1aac50b472ffc544ec0b171c5df21f4505">writesome</reimplements>
         <param>
           <type>const char *</type>
@@ -69,6 +72,7 @@
         <definition>virtual size_t fc::asio::ostream&lt; AsyncWriteStream &gt;::writesome</definition>
         <argsstring>(const std::shared_ptr&lt; const char &gt; &amp;buf, size_t len, size_t offset)</argsstring>
         <name>writesome</name>
+        <qualifiedname>fc::asio::ostream::writesome</qualifiedname>
         <reimplements refid="classfc_1_1ostream_1acb234eb77ec18eef2c2aeef8f645a862">writesome</reimplements>
         <param>
           <type>const std::shared_ptr&lt; const char &gt; &amp;</type>
@@ -95,6 +99,7 @@
         <definition>virtual void fc::asio::ostream&lt; AsyncWriteStream &gt;::close</definition>
         <argsstring>()</argsstring>
         <name>close</name>
+        <qualifiedname>fc::asio::ostream::close</qualifiedname>
         <reimplements refid="classfc_1_1ostream_1ab0055550951d519b5cf95c2f4d07379c">close</reimplements>
         <briefdescription>
         </briefdescription>
@@ -109,6 +114,7 @@
         <definition>virtual void fc::asio::ostream&lt; AsyncWriteStream &gt;::flush</definition>
         <argsstring>()</argsstring>
         <name>flush</name>
+        <qualifiedname>fc::asio::ostream::flush</qualifiedname>
         <reimplements refid="classfc_1_1ostream_1af0a9d82410120b00b036462594f05549">flush</reimplements>
         <briefdescription>
         </briefdescription>
@@ -118,7 +124,7 @@
         </inbodydescription>
         <location file="libraries/fc/include/fc/asio.hpp" line="316" column="30" bodyfile="libraries/fc/include/fc/asio.hpp" bodystart="316" bodyend="316"/>
       </memberdef>
-      </sectiondef>
+    </sectiondef>
     <briefdescription>
     </briefdescription>
     <detaileddescription>
@@ -147,7 +153,7 @@
         <link refid="classfc_1_1ostream"/>
       </node>
     </collaborationgraph>
-    <location file="libraries/fc/include/fc/asio.hpp" line="300" column="1" bodyfile="libraries/fc/include/fc/asio.hpp" bodystart="299" bodyend="319"/>
+    <location file="libraries/fc/include/fc/asio.hpp" line="299" column="5" bodyfile="libraries/fc/include/fc/asio.hpp" bodystart="300" bodyend="319"/>
     <listofallmembers>
       <member refid="classfc_1_1asio_1_1ostream_1a2ddf24f004de1651a1eb2f8507a5d66b" prot="private" virt="non-virtual"><scope>fc::asio::ostream</scope><name>_stream</name></member>
       <member refid="classfc_1_1asio_1_1ostream_1a452ac1d8b8be67a81ebc9d9f79f12bf1" prot="public" virt="virtual"><scope>fc::asio::ostream</scope><name>close</name></member>

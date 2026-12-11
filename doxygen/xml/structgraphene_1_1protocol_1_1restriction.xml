@@ -1,12 +1,13 @@
 <?xml version='1.0' encoding='UTF-8' standalone='no'?>
-<doxygen xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="compound.xsd" version="1.8.17">
+<doxygen xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="compound.xsd" version="1.9.8" xml:lang="en-US">
   <compounddef id="structgraphene_1_1protocol_1_1restriction" kind="struct" language="C++" prot="public">
     <compoundname>graphene::protocol::restriction</compoundname>
     <includes refid="restriction_8hpp" local="no">restriction.hpp</includes>
-      <sectiondef kind="public-type">
+    <sectiondef kind="public-type">
       <memberdef kind="enum" id="structgraphene_1_1protocol_1_1restriction_1a1a4815353982e8a48101c3b3d1c84da9" prot="public" static="no" strong="no">
         <type></type>
         <name>function_type</name>
+        <qualifiedname>graphene::protocol::restriction::function_type</qualifiedname>
         <enumvalue id="structgraphene_1_1protocol_1_1restriction_1a1a4815353982e8a48101c3b3d1c84da9a428a36a6e7ec5f4a65e235dfee2fe3be" prot="public">
           <name>func_eq</name>
           <briefdescription>
@@ -112,13 +113,14 @@
         </detaileddescription>
         <inbodydescription>
         </inbodydescription>
-        <location file="libraries/protocol/include/graphene/protocol/restriction.hpp" line="34" column="22" bodyfile="libraries/protocol/include/graphene/protocol/restriction.hpp" bodystart="34" bodyend="49"/>
+        <location file="libraries/protocol/include/graphene/protocol/restriction.hpp" line="34" column="4" bodyfile="libraries/protocol/include/graphene/protocol/restriction.hpp" bodystart="34" bodyend="49"/>
       </memberdef>
       <memberdef kind="typedef" id="structgraphene_1_1protocol_1_1restriction_1a4793cdff7586b6e4619a64954d9897ca" prot="public" static="no">
         <type>pair&lt; int64_t, vector&lt; <ref refid="structgraphene_1_1protocol_1_1restriction" kindref="compound">restriction</ref> &gt; &gt;</type>
         <definition>using graphene::protocol::restriction::variant_assert_argument_type =  pair&lt;int64_t, vector&lt;restriction&gt; &gt;</definition>
         <argsstring></argsstring>
         <name>variant_assert_argument_type</name>
+        <qualifiedname>graphene::protocol::restriction::variant_assert_argument_type</qualifiedname>
         <briefdescription>
         </briefdescription>
         <detaileddescription>
@@ -132,6 +134,7 @@
         <definition>using graphene::protocol::restriction::argument_type =  fc::static_variant&lt;GRAPHENE_OP_RESTRICTION_ARGUMENTS_VARIADIC&gt;</definition>
         <argsstring></argsstring>
         <name>argument_type</name>
+        <qualifiedname>graphene::protocol::restriction::argument_type</qualifiedname>
         <briefdescription>
         </briefdescription>
         <detaileddescription>
@@ -140,13 +143,14 @@
         </inbodydescription>
         <location file="libraries/protocol/include/graphene/protocol/restriction.hpp" line="99" column="4" bodyfile="libraries/protocol/include/graphene/protocol/restriction.hpp" bodystart="99" bodyend="-1"/>
       </memberdef>
-      </sectiondef>
-      <sectiondef kind="public-attrib">
+    </sectiondef>
+    <sectiondef kind="public-attrib">
       <memberdef kind="variable" id="structgraphene_1_1protocol_1_1restriction_1a8447c641d3ffe8b5c75224607ce5d569" prot="public" static="no" mutable="no">
         <type><ref refid="structfc_1_1unsigned__int" kindref="compound">unsigned_int</ref></type>
         <definition>unsigned_int graphene::protocol::restriction::member_index</definition>
         <argsstring></argsstring>
         <name>member_index</name>
+        <qualifiedname>graphene::protocol::restriction::member_index</qualifiedname>
         <briefdescription>
         </briefdescription>
         <detaileddescription>
@@ -160,6 +164,7 @@
         <definition>unsigned_int graphene::protocol::restriction::restriction_type</definition>
         <argsstring></argsstring>
         <name>restriction_type</name>
+        <qualifiedname>graphene::protocol::restriction::restriction_type</qualifiedname>
         <briefdescription>
         </briefdescription>
         <detaileddescription>
@@ -173,6 +178,7 @@
         <definition>argument_type graphene::protocol::restriction::argument</definition>
         <argsstring></argsstring>
         <name>argument</name>
+        <qualifiedname>graphene::protocol::restriction::argument</qualifiedname>
         <briefdescription>
         </briefdescription>
         <detaileddescription>
@@ -186,6 +192,7 @@
         <definition>extensions_type graphene::protocol::restriction::extensions</definition>
         <argsstring></argsstring>
         <name>extensions</name>
+        <qualifiedname>graphene::protocol::restriction::extensions</qualifiedname>
         <briefdescription>
         </briefdescription>
         <detaileddescription>
@@ -194,13 +201,14 @@
         </inbodydescription>
         <location file="libraries/protocol/include/graphene/protocol/restriction.hpp" line="105" column="20" bodyfile="libraries/protocol/include/graphene/protocol/restriction.hpp" bodystart="105" bodyend="-1"/>
       </memberdef>
-      </sectiondef>
-      <sectiondef kind="public-func">
+    </sectiondef>
+    <sectiondef kind="public-func">
       <memberdef kind="function" id="structgraphene_1_1protocol_1_1restriction_1a7802092ed44c65c5fb7f699e40811a9f" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
         <type></type>
         <definition>graphene::protocol::restriction::restriction</definition>
         <argsstring>()=default</argsstring>
         <name>restriction</name>
+        <qualifiedname>graphene::protocol::restriction::restriction</qualifiedname>
         <briefdescription>
         </briefdescription>
         <detaileddescription>
@@ -214,6 +222,7 @@
         <definition>graphene::protocol::restriction::restriction</definition>
         <argsstring>(const unsigned_int &amp;member_index, function_type type, const argument_type &amp;argument)</argsstring>
         <name>restriction</name>
+        <qualifiedname>graphene::protocol::restriction::restriction</qualifiedname>
         <param>
           <type>const <ref refid="structfc_1_1unsigned__int" kindref="compound">unsigned_int</ref> &amp;</type>
           <declname>member_index</declname>
@@ -239,6 +248,7 @@
         <definition>size_t graphene::protocol::restriction::restriction_count</definition>
         <argsstring>() const</argsstring>
         <name>restriction_count</name>
+        <qualifiedname>graphene::protocol::restriction::restriction_count</qualifiedname>
         <briefdescription>
         </briefdescription>
         <detaileddescription>
@@ -247,13 +257,14 @@
         </inbodydescription>
         <location file="libraries/protocol/include/graphene/protocol/restriction.hpp" line="112" column="11" bodyfile="libraries/protocol/restriction.cpp" bodystart="39" bodyend="51"/>
       </memberdef>
-      </sectiondef>
-      <sectiondef kind="public-static-func">
+    </sectiondef>
+    <sectiondef kind="public-static-func">
       <memberdef kind="function" id="structgraphene_1_1protocol_1_1restriction_1a155e378e3caee9bb9ec578da59ae368c" prot="public" static="yes" const="no" explicit="no" inline="no" virt="non-virtual">
         <type>size_t</type>
         <definition>size_t graphene::protocol::restriction::restriction_count</definition>
         <argsstring>(const vector&lt; restriction &gt; &amp;restrictions)</argsstring>
         <name>restriction_count</name>
+        <qualifiedname>graphene::protocol::restriction::restriction_count</qualifiedname>
         <param>
           <type>const vector&lt; <ref refid="structgraphene_1_1protocol_1_1restriction" kindref="compound">restriction</ref> &gt; &amp;</type>
           <declname>restrictions</declname>
@@ -266,13 +277,32 @@
         </inbodydescription>
         <location file="libraries/protocol/include/graphene/protocol/restriction.hpp" line="111" column="18" bodyfile="libraries/protocol/restriction.cpp" bodystart="35" bodyend="37"/>
       </memberdef>
-      </sectiondef>
+    </sectiondef>
     <briefdescription>
     </briefdescription>
     <detaileddescription>
 <para>Defines the set of valid operation restritions as a discriminated union type. </para>
     </detaileddescription>
     <collaborationgraph>
+      <node id="4">
+        <label>fc::impl::dynamic_storage</label>
+        <link refid="classfc_1_1impl_1_1dynamic__storage"/>
+      </node>
+      <node id="2">
+        <label>fc::unsigned_int</label>
+        <link refid="structfc_1_1unsigned__int"/>
+      </node>
+      <node id="1">
+        <label>graphene::protocol::restriction</label>
+        <link refid="structgraphene_1_1protocol_1_1restriction"/>
+        <childnode refid="2" relation="usage">
+          <edgelabel>member_index</edgelabel>
+          <edgelabel>restriction_type</edgelabel>
+        </childnode>
+        <childnode refid="3" relation="usage">
+          <edgelabel>argument</edgelabel>
+        </childnode>
+      </node>
       <node id="3">
         <label>fc::static_variant&lt; GRAPHENE_OP_RESTRICTION_ARGUMENTS_VARIADIC &gt;</label>
         <link refid="classfc_1_1static__variant"/>
@@ -280,27 +310,8 @@
           <edgelabel>storage</edgelabel>
         </childnode>
       </node>
-      <node id="2">
-        <label>fc::unsigned_int</label>
-        <link refid="structfc_1_1unsigned__int"/>
-      </node>
-      <node id="4">
-        <label>fc::impl::dynamic_storage</label>
-        <link refid="classfc_1_1impl_1_1dynamic__storage"/>
-      </node>
-      <node id="1">
-        <label>graphene::protocol::restriction</label>
-        <link refid="structgraphene_1_1protocol_1_1restriction"/>
-        <childnode refid="2" relation="usage">
-          <edgelabel>restriction_type</edgelabel>
-          <edgelabel>member_index</edgelabel>
-        </childnode>
-        <childnode refid="3" relation="usage">
-          <edgelabel>argument</edgelabel>
-        </childnode>
-      </node>
     </collaborationgraph>
-    <location file="libraries/protocol/include/graphene/protocol/restriction.hpp" line="33" column="18" bodyfile="libraries/protocol/include/graphene/protocol/restriction.hpp" bodystart="33" bodyend="113"/>
+    <location file="libraries/protocol/include/graphene/protocol/restriction.hpp" line="33" column="1" bodyfile="libraries/protocol/include/graphene/protocol/restriction.hpp" bodystart="33" bodyend="113"/>
     <listofallmembers>
       <member refid="structgraphene_1_1protocol_1_1restriction_1a6fe2c500b027046d904055d639fc6690" prot="public" virt="non-virtual"><scope>graphene::protocol::restriction</scope><name>argument</name></member>
       <member refid="structgraphene_1_1protocol_1_1restriction_1ac5f168eff38ae367a88c400cf0e416d4" prot="public" virt="non-virtual"><scope>graphene::protocol::restriction</scope><name>argument_type</name></member>

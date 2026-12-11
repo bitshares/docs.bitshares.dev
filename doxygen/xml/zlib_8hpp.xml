@@ -1,30 +1,22 @@
 <?xml version='1.0' encoding='UTF-8' standalone='no'?>
-<doxygen xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="compound.xsd" version="1.8.17">
+<doxygen xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="compound.xsd" version="1.9.8" xml:lang="en-US">
   <compounddef id="zlib_8hpp" kind="file" language="C++">
     <compoundname>zlib.hpp</compoundname>
     <includes local="no">string</includes>
     <includedby refid="zlib_8cpp" local="no">libraries/fc/src/compress/zlib.cpp</includedby>
     <includedby refid="gelf__appender_8cpp" local="no">libraries/fc/src/log/gelf_appender.cpp</includedby>
     <incdepgraph>
-      <node id="2">
-        <label>string</label>
-      </node>
       <node id="1">
         <label>libraries/fc/include/fc/compress/zlib.hpp</label>
         <link refid="zlib_8hpp"/>
         <childnode refid="2" relation="include">
         </childnode>
       </node>
+      <node id="2">
+        <label>string</label>
+      </node>
     </incdepgraph>
     <invincdepgraph>
-      <node id="3">
-        <label>libraries/fc/src/log/gelf_appender.cpp</label>
-        <link refid="gelf__appender_8cpp"/>
-      </node>
-      <node id="2">
-        <label>libraries/fc/src/compress/zlib.cpp</label>
-        <link refid="zlib_8cpp"/>
-      </node>
       <node id="1">
         <label>libraries/fc/include/fc/compress/zlib.hpp</label>
         <link refid="zlib_8hpp"/>
@@ -32,6 +24,14 @@
         </childnode>
         <childnode refid="3" relation="include">
         </childnode>
+      </node>
+      <node id="2">
+        <label>libraries/fc/src/compress/zlib.cpp</label>
+        <link refid="zlib_8cpp"/>
+      </node>
+      <node id="3">
+        <label>libraries/fc/src/log/gelf_appender.cpp</label>
+        <link refid="gelf__appender_8cpp"/>
       </node>
     </invincdepgraph>
     <innernamespace refid="namespacefc">fc</innernamespace>

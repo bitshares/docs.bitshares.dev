@@ -1,29 +1,34 @@
 <?xml version='1.0' encoding='UTF-8' standalone='no'?>
-<doxygen xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="compound.xsd" version="1.8.17">
+<doxygen xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="compound.xsd" version="1.9.8" xml:lang="en-US">
   <compounddef id="classfc_1_1url" kind="class" language="C++" prot="public">
     <compoundname>fc::url</compoundname>
     <includes refid="url_8hpp" local="no">url.hpp</includes>
-      <sectiondef kind="friend">
+    <sectiondef kind="friend">
       <memberdef kind="friend" id="classfc_1_1url_1a8fcf17901a1b195dcdf8f64c90b86e6e" prot="private" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
-        <type>friend class</type>
+        <type>class</type>
         <definition>friend class mutable_url</definition>
         <argsstring></argsstring>
         <name>mutable_url</name>
+        <qualifiedname>fc::url::mutable_url</qualifiedname>
+        <param>
+          <type><ref refid="classfc_1_1mutable__url" kindref="compound">mutable_url</ref></type>
+        </param>
         <briefdescription>
         </briefdescription>
         <detaileddescription>
         </detaileddescription>
         <inbodydescription>
         </inbodydescription>
-        <location file="libraries/fc/include/fc/network/url.hpp" line="53" column="7" bodyfile="libraries/fc/include/fc/network/url.hpp" bodystart="53" bodyend="-1"/>
+        <location file="libraries/fc/include/fc/network/url.hpp" line="53" column="20" bodyfile="libraries/fc/include/fc/network/url.hpp" bodystart="53" bodyend="-1"/>
       </memberdef>
-      </sectiondef>
-      <sectiondef kind="private-attrib">
+    </sectiondef>
+    <sectiondef kind="private-attrib">
       <memberdef kind="variable" id="classfc_1_1url_1ad0f2f2a1f819d1f3ea350918981634b0" prot="private" static="no" mutable="no">
         <type>std::shared_ptr&lt; <ref refid="classfc_1_1detail_1_1url__impl" kindref="compound">detail::url_impl</ref> &gt;</type>
         <definition>std::shared_ptr&lt;detail::url_impl&gt; fc::url::my</definition>
         <argsstring></argsstring>
         <name>my</name>
+        <qualifiedname>fc::url::my</qualifiedname>
         <briefdescription>
         </briefdescription>
         <detaileddescription>
@@ -32,13 +37,14 @@
         </inbodydescription>
         <location file="libraries/fc/include/fc/network/url.hpp" line="54" column="23" bodyfile="libraries/fc/include/fc/network/url.hpp" bodystart="54" bodyend="-1"/>
       </memberdef>
-      </sectiondef>
-      <sectiondef kind="public-func">
+    </sectiondef>
+    <sectiondef kind="public-func">
       <memberdef kind="function" id="classfc_1_1url_1adf20d82c41215765f09b9b8e5379777f" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
         <type></type>
         <definition>fc::url::url</definition>
         <argsstring>()</argsstring>
         <name>url</name>
+        <qualifiedname>fc::url::url</qualifiedname>
         <briefdescription>
         </briefdescription>
         <detaileddescription>
@@ -52,6 +58,7 @@
         <definition>fc::url::url</definition>
         <argsstring>(const string &amp;u)</argsstring>
         <name>url</name>
+        <qualifiedname>fc::url::url</qualifiedname>
         <param>
           <type>const string &amp;</type>
           <declname>u</declname>
@@ -69,6 +76,7 @@
         <definition>fc::url::url</definition>
         <argsstring>(const url &amp;c)</argsstring>
         <name>url</name>
+        <qualifiedname>fc::url::url</qualifiedname>
         <param>
           <type>const <ref refid="classfc_1_1url" kindref="compound">url</ref> &amp;</type>
           <declname>c</declname>
@@ -86,6 +94,7 @@
         <definition>fc::url::url</definition>
         <argsstring>(url &amp;&amp;c)</argsstring>
         <name>url</name>
+        <qualifiedname>fc::url::url</qualifiedname>
         <param>
           <type><ref refid="classfc_1_1url" kindref="compound">url</ref> &amp;&amp;</type>
           <declname>c</declname>
@@ -103,6 +112,7 @@
         <definition>fc::url::url</definition>
         <argsstring>(mutable_url &amp;&amp;c)</argsstring>
         <name>url</name>
+        <qualifiedname>fc::url::url</qualifiedname>
         <param>
           <type><ref refid="classfc_1_1mutable__url" kindref="compound">mutable_url</ref> &amp;&amp;</type>
           <declname>c</declname>
@@ -120,6 +130,7 @@
         <definition>fc::url::url</definition>
         <argsstring>(const mutable_url &amp;c)</argsstring>
         <name>url</name>
+        <qualifiedname>fc::url::url</qualifiedname>
         <param>
           <type>const <ref refid="classfc_1_1mutable__url" kindref="compound">mutable_url</ref> &amp;</type>
           <declname>c</declname>
@@ -137,6 +148,7 @@
         <definition>fc::url::~url</definition>
         <argsstring>()</argsstring>
         <name>~url</name>
+        <qualifiedname>fc::url::~url</qualifiedname>
         <briefdescription>
         </briefdescription>
         <detaileddescription>
@@ -150,6 +162,7 @@
         <definition>url &amp; fc::url::operator=</definition>
         <argsstring>(const url &amp;c)</argsstring>
         <name>operator=</name>
+        <qualifiedname>fc::url::operator=</qualifiedname>
         <param>
           <type>const <ref refid="classfc_1_1url" kindref="compound">url</ref> &amp;</type>
           <declname>c</declname>
@@ -167,6 +180,7 @@
         <definition>url &amp; fc::url::operator=</definition>
         <argsstring>(url &amp;&amp;c)</argsstring>
         <name>operator=</name>
+        <qualifiedname>fc::url::operator=</qualifiedname>
         <param>
           <type><ref refid="classfc_1_1url" kindref="compound">url</ref> &amp;&amp;</type>
           <declname>c</declname>
@@ -184,6 +198,7 @@
         <definition>url &amp; fc::url::operator=</definition>
         <argsstring>(const mutable_url &amp;c)</argsstring>
         <name>operator=</name>
+        <qualifiedname>fc::url::operator=</qualifiedname>
         <param>
           <type>const <ref refid="classfc_1_1mutable__url" kindref="compound">mutable_url</ref> &amp;</type>
           <declname>c</declname>
@@ -201,6 +216,7 @@
         <definition>url &amp; fc::url::operator=</definition>
         <argsstring>(mutable_url &amp;&amp;c)</argsstring>
         <name>operator=</name>
+        <qualifiedname>fc::url::operator=</qualifiedname>
         <param>
           <type><ref refid="classfc_1_1mutable__url" kindref="compound">mutable_url</ref> &amp;&amp;</type>
           <declname>c</declname>
@@ -218,6 +234,7 @@
         <definition>bool fc::url::operator==</definition>
         <argsstring>(const url &amp;cmp) const</argsstring>
         <name>operator==</name>
+        <qualifiedname>fc::url::operator==</qualifiedname>
         <param>
           <type>const <ref refid="classfc_1_1url" kindref="compound">url</ref> &amp;</type>
           <declname>cmp</declname>
@@ -235,6 +252,7 @@
         <definition>fc::url::operator string</definition>
         <argsstring>() const</argsstring>
         <name>operator string</name>
+        <qualifiedname>fc::url::operator string</qualifiedname>
         <briefdescription>
         </briefdescription>
         <detaileddescription>
@@ -248,6 +266,7 @@
         <definition>string fc::url::proto</definition>
         <argsstring>() const</argsstring>
         <name>proto</name>
+        <qualifiedname>fc::url::proto</qualifiedname>
         <briefdescription>
         </briefdescription>
         <detaileddescription>
@@ -261,6 +280,7 @@
         <definition>ostring fc::url::host</definition>
         <argsstring>() const</argsstring>
         <name>host</name>
+        <qualifiedname>fc::url::host</qualifiedname>
         <briefdescription>
         </briefdescription>
         <detaileddescription>
@@ -274,6 +294,7 @@
         <definition>ostring fc::url::user</definition>
         <argsstring>() const</argsstring>
         <name>user</name>
+        <qualifiedname>fc::url::user</qualifiedname>
         <briefdescription>
         </briefdescription>
         <detaileddescription>
@@ -287,6 +308,7 @@
         <definition>ostring fc::url::pass</definition>
         <argsstring>() const</argsstring>
         <name>pass</name>
+        <qualifiedname>fc::url::pass</qualifiedname>
         <briefdescription>
         </briefdescription>
         <detaileddescription>
@@ -300,6 +322,7 @@
         <definition>opath fc::url::path</definition>
         <argsstring>() const</argsstring>
         <name>path</name>
+        <qualifiedname>fc::url::path</qualifiedname>
         <briefdescription>
         </briefdescription>
         <detaileddescription>
@@ -313,6 +336,7 @@
         <definition>ovariant_object fc::url::args</definition>
         <argsstring>() const</argsstring>
         <name>args</name>
+        <qualifiedname>fc::url::args</qualifiedname>
         <briefdescription>
         </briefdescription>
         <detaileddescription>
@@ -326,6 +350,7 @@
         <definition>fc::optional&lt; uint16_t &gt; fc::url::port</definition>
         <argsstring>() const</argsstring>
         <name>port</name>
+        <qualifiedname>fc::url::port</qualifiedname>
         <briefdescription>
         </briefdescription>
         <detaileddescription>
@@ -334,13 +359,13 @@
         </inbodydescription>
         <location file="libraries/fc/include/fc/network/url.hpp" line="50" column="23" bodyfile="libraries/fc/src/network/url.cpp" bodystart="190" bodyend="193"/>
       </memberdef>
-      </sectiondef>
+    </sectiondef>
     <briefdescription>
     </briefdescription>
     <detaileddescription>
 <para>Used to pass an immutable URL and query its parts. </para>
     </detaileddescription>
-    <location file="libraries/fc/include/fc/network/url.hpp" line="23" column="1" bodyfile="libraries/fc/include/fc/network/url.hpp" bodystart="22" bodyend="55"/>
+    <location file="libraries/fc/include/fc/network/url.hpp" line="22" column="3" bodyfile="libraries/fc/include/fc/network/url.hpp" bodystart="23" bodyend="55"/>
     <listofallmembers>
       <member refid="classfc_1_1url_1aab56124d8e19579c35bda1e56d6811f6" prot="public" virt="non-virtual"><scope>fc::url</scope><name>args</name></member>
       <member refid="classfc_1_1url_1a195a2322d4ed37d3a6a8be6e5144473c" prot="public" virt="non-virtual"><scope>fc::url</scope><name>host</name></member>

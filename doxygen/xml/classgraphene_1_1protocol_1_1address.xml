@@ -1,14 +1,15 @@
 <?xml version='1.0' encoding='UTF-8' standalone='no'?>
-<doxygen xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="compound.xsd" version="1.8.17">
+<doxygen xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="compound.xsd" version="1.9.8" xml:lang="en-US">
   <compounddef id="classgraphene_1_1protocol_1_1address" kind="class" language="C++" prot="public">
     <compoundname>graphene::protocol::address</compoundname>
     <includes refid="address_8hpp" local="no">address.hpp</includes>
-      <sectiondef kind="public-attrib">
+    <sectiondef kind="public-attrib">
       <memberdef kind="variable" id="classgraphene_1_1protocol_1_1address_1a9f4aa58a58d011bc2ae7e3efcbda2e3f" prot="public" static="no" mutable="no">
         <type><ref refid="classfc_1_1ripemd160" kindref="compound">fc::ripemd160</ref></type>
         <definition>fc::ripemd160 graphene::protocol::address::addr</definition>
         <argsstring></argsstring>
         <name>addr</name>
+        <qualifiedname>graphene::protocol::address::addr</qualifiedname>
         <briefdescription>
         </briefdescription>
         <detaileddescription>
@@ -17,13 +18,29 @@
         </inbodydescription>
         <location file="libraries/protocol/include/graphene/protocol/address.hpp" line="58" column="22" bodyfile="libraries/protocol/include/graphene/protocol/address.hpp" bodystart="58" bodyend="-1"/>
       </memberdef>
-      </sectiondef>
-      <sectiondef kind="public-func">
+    </sectiondef>
+    <sectiondef kind="public-func">
+      <memberdef kind="function" id="classgraphene_1_1protocol_1_1address_1aa5f893a66b09052a4cf9157b4304fa8a" prot="public" static="no" const="no" explicit="no" inline="yes" virt="non-virtual">
+        <type></type>
+        <definition>graphene::protocol::address::address</definition>
+        <argsstring>()</argsstring>
+        <name>address</name>
+        <qualifiedname>graphene::protocol::address::address</qualifiedname>
+        <briefdescription>
+<para>constructs empty / null address </para>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="libraries/protocol/include/graphene/protocol/address.hpp" line="47" column="8" bodyfile="libraries/protocol/include/graphene/protocol/address.hpp" bodystart="47" bodyend="-1"/>
+      </memberdef>
       <memberdef kind="function" id="classgraphene_1_1protocol_1_1address_1ab797445b64e4d94963ed31ede172cb11" prot="public" static="no" const="no" explicit="yes" inline="no" virt="non-virtual">
         <type></type>
         <definition>graphene::protocol::address::address</definition>
         <argsstring>(const std::string &amp;base58str)</argsstring>
         <name>address</name>
+        <qualifiedname>graphene::protocol::address::address</qualifiedname>
         <param>
           <type>const std::string &amp;</type>
           <declname>base58str</declname>
@@ -42,6 +59,7 @@
         <definition>graphene::protocol::address::address</definition>
         <argsstring>(const fc::ecc::public_key &amp;pub)</argsstring>
         <name>address</name>
+        <qualifiedname>graphene::protocol::address::address</qualifiedname>
         <param>
           <type>const <ref refid="classfc_1_1ecc_1_1public__key" kindref="compound">fc::ecc::public_key</ref> &amp;</type>
           <declname>pub</declname>
@@ -60,6 +78,7 @@
         <definition>graphene::protocol::address::address</definition>
         <argsstring>(const fc::ecc::public_key_data &amp;pub)</argsstring>
         <name>address</name>
+        <qualifiedname>graphene::protocol::address::address</qualifiedname>
         <param>
           <type>const <ref refid="namespacefc_1_1ecc_1a050b3233b3000ad6098af37f768aae7a" kindref="member">fc::ecc::public_key_data</ref> &amp;</type>
           <declname>pub</declname>
@@ -78,6 +97,7 @@
         <definition>graphene::protocol::address::address</definition>
         <argsstring>(const pts_address &amp;pub)</argsstring>
         <name>address</name>
+        <qualifiedname>graphene::protocol::address::address</qualifiedname>
         <param>
           <type>const <ref refid="structgraphene_1_1protocol_1_1pts__address" kindref="compound">pts_address</ref> &amp;</type>
           <declname>pub</declname>
@@ -96,6 +116,7 @@
         <definition>graphene::protocol::address::address</definition>
         <argsstring>(const public_key_type &amp;pubkey)</argsstring>
         <name>address</name>
+        <qualifiedname>graphene::protocol::address::address</qualifiedname>
         <param>
           <type>const <ref refid="structgraphene_1_1protocol_1_1public__key__type" kindref="compound">public_key_type</ref> &amp;</type>
           <declname>pubkey</declname>
@@ -114,6 +135,7 @@
         <definition>graphene::protocol::address::operator std::string</definition>
         <argsstring>() const</argsstring>
         <name>operator std::string</name>
+        <qualifiedname>graphene::protocol::address::string</qualifiedname>
         <briefdescription>
 <para>converts to base58 + checksum </para>
         </briefdescription>
@@ -123,13 +145,14 @@
         </inbodydescription>
         <location file="libraries/protocol/include/graphene/protocol/address.hpp" line="56" column="17" bodyfile="libraries/protocol/address.cpp" bodystart="90" bodyend="98"/>
       </memberdef>
-      </sectiondef>
-      <sectiondef kind="public-static-func">
+    </sectiondef>
+    <sectiondef kind="public-static-func">
       <memberdef kind="function" id="classgraphene_1_1protocol_1_1address_1a30ade2db47029e4eac7b45dd3a05d573" prot="public" static="yes" const="no" explicit="no" inline="no" virt="non-virtual">
         <type>bool</type>
         <definition>bool graphene::protocol::address::is_valid</definition>
         <argsstring>(const std::string &amp;base58str, const std::string &amp;prefix=GRAPHENE_ADDRESS_PREFIX)</argsstring>
         <name>is_valid</name>
+        <qualifiedname>graphene::protocol::address::is_valid</qualifiedname>
         <param>
           <type>const std::string &amp;</type>
           <declname>base58str</declname>
@@ -147,7 +170,7 @@
         </inbodydescription>
         <location file="libraries/protocol/include/graphene/protocol/address.hpp" line="54" column="20" bodyfile="libraries/protocol/address.cpp" bodystart="42" bodyend="67"/>
       </memberdef>
-      </sectiondef>
+    </sectiondef>
     <briefdescription>
 <para>a 160 bit hash of a public key </para>
     </briefdescription>
@@ -169,9 +192,10 @@
         </childnode>
       </node>
     </collaborationgraph>
-    <location file="libraries/protocol/include/graphene/protocol/address.hpp" line="45" column="1" bodyfile="libraries/protocol/include/graphene/protocol/address.hpp" bodystart="44" bodyend="59"/>
+    <location file="libraries/protocol/include/graphene/protocol/address.hpp" line="44" column="4" bodyfile="libraries/protocol/include/graphene/protocol/address.hpp" bodystart="45" bodyend="59"/>
     <listofallmembers>
       <member refid="classgraphene_1_1protocol_1_1address_1a9f4aa58a58d011bc2ae7e3efcbda2e3f" prot="public" virt="non-virtual"><scope>graphene::protocol::address</scope><name>addr</name></member>
+      <member refid="classgraphene_1_1protocol_1_1address_1aa5f893a66b09052a4cf9157b4304fa8a" prot="public" virt="non-virtual"><scope>graphene::protocol::address</scope><name>address</name></member>
       <member refid="classgraphene_1_1protocol_1_1address_1ab797445b64e4d94963ed31ede172cb11" prot="public" virt="non-virtual"><scope>graphene::protocol::address</scope><name>address</name></member>
       <member refid="classgraphene_1_1protocol_1_1address_1af4517d975e3eb5dfe65694c1ef65d866" prot="public" virt="non-virtual"><scope>graphene::protocol::address</scope><name>address</name></member>
       <member refid="classgraphene_1_1protocol_1_1address_1ab712532b3425b3b9882d76c9fbb9637c" prot="public" virt="non-virtual"><scope>graphene::protocol::address</scope><name>address</name></member>

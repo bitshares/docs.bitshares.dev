@@ -1,16 +1,17 @@
 <?xml version='1.0' encoding='UTF-8' standalone='no'?>
-<doxygen xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="compound.xsd" version="1.8.17">
+<doxygen xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="compound.xsd" version="1.9.8" xml:lang="en-US">
   <compounddef id="structfc_1_1get__typename_3_01variant__object_01_4" kind="struct" language="C++" prot="public">
     <compoundname>fc::get_typename&lt; variant_object &gt;</compoundname>
     <includes refid="typename_8hpp" local="no">typename.hpp</includes>
     <templateparamlist>
     </templateparamlist>
-      <sectiondef kind="public-static-func">
-      <memberdef kind="function" id="structfc_1_1get__typename_3_01variant__object_01_4_1ab82ca84c33d9aa2f56a6fa0933dee413" prot="public" static="yes" const="no" explicit="no" inline="yes" virt="non-virtual">
+    <sectiondef kind="public-static-func">
+      <memberdef kind="function" id="structfc_1_1get__typename_3_01variant__object_01_4_1acbed924dc1aae40a144033139ddadbb8" prot="public" static="yes" const="no" explicit="no" inline="yes" virt="non-virtual">
         <type>const char *</type>
-        <definition>static const char* fc::get_typename&lt; variant_object &gt;::name</definition>
+        <definition>static const char * fc::get_typename&lt; variant_object &gt;::name</definition>
         <argsstring>()</argsstring>
         <name>name</name>
+        <qualifiedname>fc::get_typename&lt; variant_object &gt;::name</qualifiedname>
         <briefdescription>
         </briefdescription>
         <detaileddescription>
@@ -19,14 +20,14 @@
         </inbodydescription>
         <location file="libraries/fc/include/fc/reflect/typename.hpp" line="148" column="50" bodyfile="libraries/fc/include/fc/reflect/typename.hpp" bodystart="148" bodyend="148"/>
       </memberdef>
-      </sectiondef>
+    </sectiondef>
     <briefdescription>
     </briefdescription>
     <detaileddescription>
     </detaileddescription>
-    <location file="libraries/fc/include/fc/reflect/typename.hpp" line="148" column="32" bodyfile="libraries/fc/include/fc/reflect/typename.hpp" bodystart="148" bodyend="148"/>
+    <location file="libraries/fc/include/fc/reflect/typename.hpp" line="148" column="12" bodyfile="libraries/fc/include/fc/reflect/typename.hpp" bodystart="148" bodyend="148"/>
     <listofallmembers>
-      <member refid="structfc_1_1get__typename_3_01variant__object_01_4_1ab82ca84c33d9aa2f56a6fa0933dee413" prot="public" virt="non-virtual"><scope>fc::get_typename&lt; variant_object &gt;</scope><name>name</name></member>
+      <member refid="structfc_1_1get__typename_3_01variant__object_01_4_1acbed924dc1aae40a144033139ddadbb8" prot="public" virt="non-virtual"><scope>fc::get_typename&lt; variant_object &gt;</scope><name>name</name></member>
     </listofallmembers>
   </compounddef>
 </doxygen>

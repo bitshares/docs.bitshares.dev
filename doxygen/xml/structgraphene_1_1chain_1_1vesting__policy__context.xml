@@ -1,14 +1,15 @@
 <?xml version='1.0' encoding='UTF-8' standalone='no'?>
-<doxygen xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="compound.xsd" version="1.8.17">
+<doxygen xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="compound.xsd" version="1.9.8" xml:lang="en-US">
   <compounddef id="structgraphene_1_1chain_1_1vesting__policy__context" kind="struct" language="C++" prot="public">
     <compoundname>graphene::chain::vesting_policy_context</compoundname>
     <includes refid="vesting__balance__object_8hpp" local="no">vesting_balance_object.hpp</includes>
-      <sectiondef kind="public-attrib">
+    <sectiondef kind="public-attrib">
       <memberdef kind="variable" id="structgraphene_1_1chain_1_1vesting__policy__context_1a7b82c68fef82acb24b0a7bde5a0f3850" prot="public" static="no" mutable="no">
         <type><ref refid="structgraphene_1_1protocol_1_1asset" kindref="compound">asset</ref></type>
         <definition>asset graphene::chain::vesting_policy_context::balance</definition>
         <argsstring></argsstring>
         <name>balance</name>
+        <qualifiedname>graphene::chain::vesting_policy_context::balance</qualifiedname>
         <briefdescription>
         </briefdescription>
         <detaileddescription>
@@ -22,6 +23,7 @@
         <definition>fc::time_point_sec graphene::chain::vesting_policy_context::now</definition>
         <argsstring></argsstring>
         <name>now</name>
+        <qualifiedname>graphene::chain::vesting_policy_context::now</qualifiedname>
         <briefdescription>
         </briefdescription>
         <detaileddescription>
@@ -35,6 +37,7 @@
         <definition>asset graphene::chain::vesting_policy_context::amount</definition>
         <argsstring></argsstring>
         <name>amount</name>
+        <qualifiedname>graphene::chain::vesting_policy_context::amount</qualifiedname>
         <briefdescription>
         </briefdescription>
         <detaileddescription>
@@ -43,13 +46,14 @@
         </inbodydescription>
         <location file="libraries/chain/include/graphene/chain/vesting_balance_object.hpp" line="50" column="26" bodyfile="libraries/chain/include/graphene/chain/vesting_balance_object.hpp" bodystart="50" bodyend="-1"/>
       </memberdef>
-      </sectiondef>
-      <sectiondef kind="public-func">
+    </sectiondef>
+    <sectiondef kind="public-func">
       <memberdef kind="function" id="structgraphene_1_1chain_1_1vesting__policy__context_1a8aa9cd02f8add028a21b601508199d0d" prot="public" static="no" const="no" explicit="no" inline="yes" virt="non-virtual">
         <type></type>
         <definition>graphene::chain::vesting_policy_context::vesting_policy_context</definition>
         <argsstring>(asset _balance, fc::time_point_sec _now, asset _amount)</argsstring>
         <name>vesting_policy_context</name>
+        <qualifiedname>graphene::chain::vesting_policy_context::vesting_policy_context</qualifiedname>
         <param>
           <type><ref refid="structgraphene_1_1protocol_1_1asset" kindref="compound">asset</ref></type>
           <declname>_balance</declname>
@@ -70,36 +74,30 @@
         </inbodydescription>
         <location file="libraries/chain/include/graphene/chain/vesting_balance_object.hpp" line="42" column="7" bodyfile="libraries/chain/include/graphene/chain/vesting_balance_object.hpp" bodystart="42" bodyend="46"/>
       </memberdef>
-      </sectiondef>
+    </sectiondef>
     <briefdescription>
     </briefdescription>
     <detaileddescription>
     </detaileddescription>
     <collaborationgraph>
-      <node id="1">
-        <label>graphene::chain::vesting_policy_context</label>
-        <link refid="structgraphene_1_1chain_1_1vesting__policy__context"/>
-        <childnode refid="2" relation="usage">
-          <edgelabel>balance</edgelabel>
-          <edgelabel>amount</edgelabel>
-        </childnode>
-        <childnode refid="5" relation="usage">
-          <edgelabel>now</edgelabel>
-        </childnode>
-      </node>
       <node id="4">
-        <label>fc::safe_base&lt; int64_t &gt;</label>
+        <label>fc::safe_base&lt; T, &gt;</label>
         <link refid="structfc_1_1safe__base"/>
-      </node>
-      <node id="3">
-        <label>fc::safe&lt; int64_t &gt;</label>
-        <link refid="structfc_1_1safe"/>
-        <childnode refid="4" relation="public-inheritance">
-        </childnode>
       </node>
       <node id="5">
         <label>fc::time_point_sec</label>
         <link refid="classfc_1_1time__point__sec"/>
+      </node>
+      <node id="1">
+        <label>graphene::chain::vesting_policy_context</label>
+        <link refid="structgraphene_1_1chain_1_1vesting__policy__context"/>
+        <childnode refid="2" relation="usage">
+          <edgelabel>amount</edgelabel>
+          <edgelabel>balance</edgelabel>
+        </childnode>
+        <childnode refid="5" relation="usage">
+          <edgelabel>now</edgelabel>
+        </childnode>
       </node>
       <node id="2">
         <label>graphene::protocol::asset</label>
@@ -108,8 +106,14 @@
           <edgelabel>amount</edgelabel>
         </childnode>
       </node>
+      <node id="3">
+        <label>fc::safe&lt; int64_t &gt;</label>
+        <link refid="structfc_1_1safe"/>
+        <childnode refid="4" relation="public-inheritance">
+        </childnode>
+      </node>
     </collaborationgraph>
-    <location file="libraries/chain/include/graphene/chain/vesting_balance_object.hpp" line="41" column="1" bodyfile="libraries/chain/include/graphene/chain/vesting_balance_object.hpp" bodystart="40" bodyend="51"/>
+    <location file="libraries/chain/include/graphene/chain/vesting_balance_object.hpp" line="40" column="4" bodyfile="libraries/chain/include/graphene/chain/vesting_balance_object.hpp" bodystart="41" bodyend="51"/>
     <listofallmembers>
       <member refid="structgraphene_1_1chain_1_1vesting__policy__context_1af5da5ef34878534263341d212197af4d" prot="public" virt="non-virtual"><scope>graphene::chain::vesting_policy_context</scope><name>amount</name></member>
       <member refid="structgraphene_1_1chain_1_1vesting__policy__context_1a7b82c68fef82acb24b0a7bde5a0f3850" prot="public" virt="non-virtual"><scope>graphene::chain::vesting_policy_context</scope><name>balance</name></member>

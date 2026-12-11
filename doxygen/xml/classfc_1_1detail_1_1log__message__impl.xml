@@ -1,13 +1,14 @@
 <?xml version='1.0' encoding='UTF-8' standalone='no'?>
-<doxygen xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="compound.xsd" version="1.8.17">
+<doxygen xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="compound.xsd" version="1.9.8" xml:lang="en-US">
   <compounddef id="classfc_1_1detail_1_1log__message__impl" kind="class" language="C++" prot="public">
     <compoundname>fc::detail::log_message_impl</compoundname>
-      <sectiondef kind="public-attrib">
+    <sectiondef kind="public-attrib">
       <memberdef kind="variable" id="classfc_1_1detail_1_1log__message__impl_1a1981b1d549f2fb9b687366ec62ad9499" prot="public" static="no" mutable="no">
         <type><ref refid="classfc_1_1log__context" kindref="compound">log_context</ref></type>
         <definition>log_context fc::detail::log_message_impl::context</definition>
         <argsstring></argsstring>
         <name>context</name>
+        <qualifiedname>fc::detail::log_message_impl::context</qualifiedname>
         <briefdescription>
         </briefdescription>
         <detaileddescription>
@@ -21,6 +22,7 @@
         <definition>string fc::detail::log_message_impl::format</definition>
         <argsstring></argsstring>
         <name>format</name>
+        <qualifiedname>fc::detail::log_message_impl::format</qualifiedname>
         <briefdescription>
         </briefdescription>
         <detaileddescription>
@@ -34,6 +36,7 @@
         <definition>variant_object fc::detail::log_message_impl::args</definition>
         <argsstring></argsstring>
         <name>args</name>
+        <qualifiedname>fc::detail::log_message_impl::args</qualifiedname>
         <briefdescription>
         </briefdescription>
         <detaileddescription>
@@ -42,13 +45,14 @@
         </inbodydescription>
         <location file="libraries/fc/src/log/log_message.cpp" line="38" column="29" bodyfile="libraries/fc/src/log/log_message.cpp" bodystart="38" bodyend="-1"/>
       </memberdef>
-      </sectiondef>
-      <sectiondef kind="public-func">
+    </sectiondef>
+    <sectiondef kind="public-func">
       <memberdef kind="function" id="classfc_1_1detail_1_1log__message__impl_1aaa31093e872a3323ea953c1aeaa05bd6" prot="public" static="no" const="no" explicit="no" inline="yes" virt="non-virtual">
         <type></type>
         <definition>fc::detail::log_message_impl::log_message_impl</definition>
         <argsstring>(log_context &amp;&amp;ctx)</argsstring>
         <name>log_message_impl</name>
+        <qualifiedname>fc::detail::log_message_impl::log_message_impl</qualifiedname>
         <param>
           <type><ref refid="classfc_1_1log__context" kindref="compound">log_context</ref> &amp;&amp;</type>
           <declname>ctx</declname>
@@ -66,6 +70,7 @@
         <definition>fc::detail::log_message_impl::log_message_impl</definition>
         <argsstring>()</argsstring>
         <name>log_message_impl</name>
+        <qualifiedname>fc::detail::log_message_impl::log_message_impl</qualifiedname>
         <briefdescription>
         </briefdescription>
         <detaileddescription>
@@ -74,15 +79,12 @@
         </inbodydescription>
         <location file="libraries/fc/src/log/log_message.cpp" line="34" column="13" bodyfile="libraries/fc/src/log/log_message.cpp" bodystart="34" bodyend="34"/>
       </memberdef>
-      </sectiondef>
+    </sectiondef>
     <briefdescription>
     </briefdescription>
     <detaileddescription>
     </detaileddescription>
     <collaborationgraph>
-      <node id="4">
-        <label>string</label>
-      </node>
       <node id="1">
         <label>fc::detail::log_message_impl</label>
         <link refid="classfc_1_1detail_1_1log__message__impl"/>
@@ -90,22 +92,25 @@
           <edgelabel>context</edgelabel>
         </childnode>
         <childnode refid="3" relation="usage">
-          <edgelabel>args</edgelabel>
+          <edgelabel>format</edgelabel>
         </childnode>
         <childnode refid="4" relation="usage">
-          <edgelabel>format</edgelabel>
+          <edgelabel>args</edgelabel>
         </childnode>
       </node>
       <node id="2">
         <label>fc::log_context</label>
         <link refid="classfc_1_1log__context"/>
       </node>
-      <node id="3">
+      <node id="4">
         <label>fc::variant_object</label>
         <link refid="classfc_1_1variant__object"/>
       </node>
+      <node id="3">
+        <label>string</label>
+      </node>
     </collaborationgraph>
-    <location file="libraries/fc/src/log/log_message.cpp" line="30" column="1" bodyfile="libraries/fc/src/log/log_message.cpp" bodystart="29" bodyend="39"/>
+    <location file="libraries/fc/src/log/log_message.cpp" line="29" column="7" bodyfile="libraries/fc/src/log/log_message.cpp" bodystart="30" bodyend="39"/>
     <listofallmembers>
       <member refid="classfc_1_1detail_1_1log__message__impl_1a2fbb0632fc59675d54685e953bc91c8b" prot="public" virt="non-virtual"><scope>fc::detail::log_message_impl</scope><name>args</name></member>
       <member refid="classfc_1_1detail_1_1log__message__impl_1a1981b1d549f2fb9b687366ec62ad9499" prot="public" virt="non-virtual"><scope>fc::detail::log_message_impl</scope><name>context</name></member>

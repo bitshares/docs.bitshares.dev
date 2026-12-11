@@ -1,5 +1,5 @@
 <?xml version='1.0' encoding='UTF-8' standalone='no'?>
-<doxygen xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="compound.xsd" version="1.8.17">
+<doxygen xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="compound.xsd" version="1.9.8" xml:lang="en-US">
   <compounddef id="namespacegraphene_1_1custom__operations" kind="namespace" language="C++">
     <compoundname>graphene::custom_operations</compoundname>
     <innerclass refid="structgraphene_1_1custom__operations_1_1account__storage__map" prot="public">graphene::custom_operations::account_storage_map</innerclass>
@@ -7,10 +7,11 @@
     <innerclass refid="classgraphene_1_1custom__operations_1_1custom__generic__evaluator" prot="public">graphene::custom_operations::custom_generic_evaluator</innerclass>
     <innerclass refid="classgraphene_1_1custom__operations_1_1custom__operations__plugin" prot="public">graphene::custom_operations::custom_operations_plugin</innerclass>
     <innernamespace refid="namespacegraphene_1_1custom__operations_1_1detail">graphene::custom_operations::detail</innernamespace>
-      <sectiondef kind="enum">
+    <sectiondef kind="enum">
       <memberdef kind="enum" id="namespacegraphene_1_1custom__operations_1ab15543ada193df05267afeba9688fe4c" prot="public" static="no" strong="yes">
         <type></type>
         <name>custom_operations_object_types</name>
+        <qualifiedname>graphene::custom_operations::custom_operations_object_types</qualifiedname>
         <enumvalue id="namespacegraphene_1_1custom__operations_1ab15543ada193df05267afeba9688fe4ca5c68783c08cf845d2bffae57ab658a1f" prot="public">
           <name>account_map</name>
           <initializer>= 0</initializer>
@@ -25,15 +26,16 @@
         </detaileddescription>
         <inbodydescription>
         </inbodydescription>
-        <location file="libraries/plugins/custom_operations/include/graphene/custom_operations/custom_objects.hpp" line="37" column="42" bodyfile="libraries/plugins/custom_operations/include/graphene/custom_operations/custom_objects.hpp" bodystart="37" bodyend="39"/>
+        <location file="libraries/plugins/custom_operations/include/graphene/custom_operations/custom_objects.hpp" line="37" column="1" bodyfile="libraries/plugins/custom_operations/include/graphene/custom_operations/custom_objects.hpp" bodystart="37" bodyend="39"/>
       </memberdef>
-      </sectiondef>
-      <sectiondef kind="typedef">
+    </sectiondef>
+    <sectiondef kind="typedef">
       <memberdef kind="typedef" id="namespacegraphene_1_1custom__operations_1a639ae05bfff17329c510a477617b05b2" prot="public" static="no">
         <type>multi_index_container&lt; <ref refid="structgraphene_1_1custom__operations_1_1account__storage__object" kindref="compound">account_storage_object</ref>, indexed_by&lt; ordered_unique&lt; tag&lt; by_id &gt;, member&lt; <ref refid="classgraphene_1_1db_1_1object" kindref="compound">object</ref>, <ref refid="structgraphene_1_1db_1_1object__id__type" kindref="compound">object_id_type</ref>, &amp;<ref refid="classgraphene_1_1db_1_1object_1a2ce812569d565a45dda1420cfbdf79ad" kindref="member">object::id</ref> &gt; &gt;, ordered_unique&lt; tag&lt; by_account_catalog_key &gt;, composite_key&lt; <ref refid="structgraphene_1_1custom__operations_1_1account__storage__object" kindref="compound">account_storage_object</ref>, member&lt; <ref refid="structgraphene_1_1custom__operations_1_1account__storage__object" kindref="compound">account_storage_object</ref>, account_id_type, &amp;<ref refid="structgraphene_1_1custom__operations_1_1account__storage__object_1a32e728f392e9021fb65e5b795df525d9" kindref="member">account_storage_object::account</ref> &gt;, member&lt; <ref refid="structgraphene_1_1custom__operations_1_1account__storage__object" kindref="compound">account_storage_object</ref>, string, &amp;<ref refid="structgraphene_1_1custom__operations_1_1account__storage__object_1a7ea20aadf67848b1c8c3eced7b5dd277" kindref="member">account_storage_object::catalog</ref> &gt;, member&lt; <ref refid="structgraphene_1_1custom__operations_1_1account__storage__object" kindref="compound">account_storage_object</ref>, string, &amp;<ref refid="structgraphene_1_1custom__operations_1_1account__storage__object_1a49ae6c4600805968cf29b1eb991eb50d" kindref="member">account_storage_object::key</ref> &gt; &gt; &gt;, ordered_unique&lt; tag&lt; by_account_catalog &gt;, composite_key&lt; <ref refid="structgraphene_1_1custom__operations_1_1account__storage__object" kindref="compound">account_storage_object</ref>, member&lt; <ref refid="structgraphene_1_1custom__operations_1_1account__storage__object" kindref="compound">account_storage_object</ref>, account_id_type, &amp;<ref refid="structgraphene_1_1custom__operations_1_1account__storage__object_1a32e728f392e9021fb65e5b795df525d9" kindref="member">account_storage_object::account</ref> &gt;, member&lt; <ref refid="structgraphene_1_1custom__operations_1_1account__storage__object" kindref="compound">account_storage_object</ref>, string, &amp;<ref refid="structgraphene_1_1custom__operations_1_1account__storage__object_1a7ea20aadf67848b1c8c3eced7b5dd277" kindref="member">account_storage_object::catalog</ref> &gt;, member&lt; <ref refid="classgraphene_1_1db_1_1object" kindref="compound">object</ref>, <ref refid="structgraphene_1_1db_1_1object__id__type" kindref="compound">object_id_type</ref>, &amp;<ref refid="classgraphene_1_1db_1_1object_1a2ce812569d565a45dda1420cfbdf79ad" kindref="member">object::id</ref> &gt; &gt; &gt;, ordered_unique&lt; tag&lt; by_account &gt;, composite_key&lt; <ref refid="structgraphene_1_1custom__operations_1_1account__storage__object" kindref="compound">account_storage_object</ref>, member&lt; <ref refid="structgraphene_1_1custom__operations_1_1account__storage__object" kindref="compound">account_storage_object</ref>, account_id_type, &amp;<ref refid="structgraphene_1_1custom__operations_1_1account__storage__object_1a32e728f392e9021fb65e5b795df525d9" kindref="member">account_storage_object::account</ref> &gt;, member&lt; <ref refid="classgraphene_1_1db_1_1object" kindref="compound">object</ref>, <ref refid="structgraphene_1_1db_1_1object__id__type" kindref="compound">object_id_type</ref>, &amp;<ref refid="classgraphene_1_1db_1_1object_1a2ce812569d565a45dda1420cfbdf79ad" kindref="member">object::id</ref> &gt; &gt; &gt;, ordered_unique&lt; tag&lt; by_catalog_key &gt;, composite_key&lt; <ref refid="structgraphene_1_1custom__operations_1_1account__storage__object" kindref="compound">account_storage_object</ref>, member&lt; <ref refid="structgraphene_1_1custom__operations_1_1account__storage__object" kindref="compound">account_storage_object</ref>, string, &amp;<ref refid="structgraphene_1_1custom__operations_1_1account__storage__object_1a7ea20aadf67848b1c8c3eced7b5dd277" kindref="member">account_storage_object::catalog</ref> &gt;, member&lt; <ref refid="structgraphene_1_1custom__operations_1_1account__storage__object" kindref="compound">account_storage_object</ref>, string, &amp;<ref refid="structgraphene_1_1custom__operations_1_1account__storage__object_1a49ae6c4600805968cf29b1eb991eb50d" kindref="member">account_storage_object::key</ref> &gt;, member&lt; <ref refid="classgraphene_1_1db_1_1object" kindref="compound">object</ref>, <ref refid="structgraphene_1_1db_1_1object__id__type" kindref="compound">object_id_type</ref>, &amp;<ref refid="classgraphene_1_1db_1_1object_1a2ce812569d565a45dda1420cfbdf79ad" kindref="member">object::id</ref> &gt; &gt; &gt;, ordered_unique&lt; tag&lt; by_catalog &gt;, composite_key&lt; <ref refid="structgraphene_1_1custom__operations_1_1account__storage__object" kindref="compound">account_storage_object</ref>, member&lt; <ref refid="structgraphene_1_1custom__operations_1_1account__storage__object" kindref="compound">account_storage_object</ref>, string, &amp;<ref refid="structgraphene_1_1custom__operations_1_1account__storage__object_1a7ea20aadf67848b1c8c3eced7b5dd277" kindref="member">account_storage_object::catalog</ref> &gt;, member&lt; <ref refid="classgraphene_1_1db_1_1object" kindref="compound">object</ref>, <ref refid="structgraphene_1_1db_1_1object__id__type" kindref="compound">object_id_type</ref>, &amp;<ref refid="classgraphene_1_1db_1_1object_1a2ce812569d565a45dda1420cfbdf79ad" kindref="member">object::id</ref> &gt; &gt; &gt; &gt; &gt;</type>
         <definition>using graphene::custom_operations::account_storage_multi_idx_type = typedef multi_index_container&lt; account_storage_object, indexed_by&lt; ordered_unique&lt; tag&lt;by_id&gt;, member&lt; object, object_id_type, &amp;object::id &gt; &gt;, ordered_unique&lt; tag&lt;by_account_catalog_key&gt;, composite_key&lt; account_storage_object, member&lt; account_storage_object, account_id_type, &amp;account_storage_object::account &gt;, member&lt; account_storage_object, string, &amp;account_storage_object::catalog &gt;, member&lt; account_storage_object, string, &amp;account_storage_object::key &gt; &gt; &gt;, ordered_unique&lt; tag&lt;by_account_catalog&gt;, composite_key&lt; account_storage_object, member&lt; account_storage_object, account_id_type, &amp;account_storage_object::account &gt;, member&lt; account_storage_object, string, &amp;account_storage_object::catalog &gt;, member&lt; object, object_id_type, &amp;object::id &gt; &gt; &gt;, ordered_unique&lt; tag&lt;by_account&gt;, composite_key&lt; account_storage_object, member&lt; account_storage_object, account_id_type, &amp;account_storage_object::account &gt;, member&lt; object, object_id_type, &amp;object::id &gt; &gt; &gt;, ordered_unique&lt; tag&lt;by_catalog_key&gt;, composite_key&lt; account_storage_object, member&lt; account_storage_object, string, &amp;account_storage_object::catalog &gt;, member&lt; account_storage_object, string, &amp;account_storage_object::key &gt;, member&lt; object, object_id_type, &amp;object::id &gt; &gt; &gt;, ordered_unique&lt; tag&lt;by_catalog&gt;, composite_key&lt; account_storage_object, member&lt; account_storage_object, string, &amp;account_storage_object::catalog &gt;, member&lt; object, object_id_type, &amp;object::id &gt; &gt; &gt; &gt; &gt;</definition>
         <argsstring></argsstring>
         <name>account_storage_multi_idx_type</name>
+        <qualifiedname>graphene::custom_operations::account_storage_multi_idx_type</qualifiedname>
         <briefdescription>
         </briefdescription>
         <detaileddescription>
@@ -47,6 +49,7 @@
         <definition>using graphene::custom_operations::account_storage_index = typedef generic_index&lt;account_storage_object, account_storage_multi_idx_type&gt;</definition>
         <argsstring></argsstring>
         <name>account_storage_index</name>
+        <qualifiedname>graphene::custom_operations::account_storage_index</qualifiedname>
         <briefdescription>
         </briefdescription>
         <detaileddescription>
@@ -60,6 +63,7 @@
         <definition>using graphene::custom_operations::account_storage_id_type = typedef object_id&lt;account_storage_object::space_id, account_storage_object::type_id&gt;</definition>
         <argsstring></argsstring>
         <name>account_storage_id_type</name>
+        <qualifiedname>graphene::custom_operations::account_storage_id_type</qualifiedname>
         <briefdescription>
         </briefdescription>
         <detaileddescription>
@@ -73,6 +77,7 @@
         <definition>typedef fc::static_variant&lt;account_storage_map&gt; graphene::custom_operations::custom_plugin_operation</definition>
         <argsstring></argsstring>
         <name>custom_plugin_operation</name>
+        <qualifiedname>graphene::custom_operations::custom_plugin_operation</qualifiedname>
         <briefdescription>
         </briefdescription>
         <detaileddescription>
@@ -81,13 +86,14 @@
         </inbodydescription>
         <location file="libraries/plugins/custom_operations/include/graphene/custom_operations/custom_operations_plugin.hpp" line="59" column="28" bodyfile="libraries/plugins/custom_operations/include/graphene/custom_operations/custom_operations_plugin.hpp" bodystart="59" bodyend="-1"/>
       </memberdef>
-      </sectiondef>
-      <sectiondef kind="var">
+    </sectiondef>
+    <sectiondef kind="var">
       <memberdef kind="variable" id="namespacegraphene_1_1custom__operations_1a38a2bbc9707f81894e6208d620dfc8fe" prot="public" static="no" constexpr="yes" mutable="no">
         <type>constexpr uint8_t</type>
         <definition>constexpr uint8_t graphene::custom_operations::CUSTOM_OPERATIONS_SPACE_ID</definition>
         <argsstring></argsstring>
         <name>CUSTOM_OPERATIONS_SPACE_ID</name>
+        <qualifiedname>graphene::custom_operations::CUSTOM_OPERATIONS_SPACE_ID</qualifiedname>
         <initializer>= 7</initializer>
         <briefdescription>
         </briefdescription>
@@ -102,6 +108,7 @@
         <definition>constexpr uint16_t graphene::custom_operations::CUSTOM_OPERATIONS_MAX_KEY_SIZE</definition>
         <argsstring></argsstring>
         <name>CUSTOM_OPERATIONS_MAX_KEY_SIZE</name>
+        <qualifiedname>graphene::custom_operations::CUSTOM_OPERATIONS_MAX_KEY_SIZE</qualifiedname>
         <initializer>= 200</initializer>
         <briefdescription>
         </briefdescription>
@@ -111,11 +118,11 @@
         </inbodydescription>
         <location file="libraries/plugins/custom_operations/include/graphene/custom_operations/custom_objects.hpp" line="35" column="20" bodyfile="libraries/plugins/custom_operations/include/graphene/custom_operations/custom_objects.hpp" bodystart="35" bodyend="-1"/>
       </memberdef>
-      </sectiondef>
+    </sectiondef>
     <briefdescription>
     </briefdescription>
     <detaileddescription>
     </detaileddescription>
-    <location file="libraries/plugins/custom_operations/custom_evaluators.cpp" line="30" column="44"/>
+    <location file="libraries/plugins/custom_operations/custom_evaluators.cpp" line="30" column="18"/>
   </compounddef>
 </doxygen>

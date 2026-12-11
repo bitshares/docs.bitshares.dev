@@ -1,13 +1,14 @@
 <?xml version='1.0' encoding='UTF-8' standalone='no'?>
-<doxygen xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="compound.xsd" version="1.8.17">
+<doxygen xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="compound.xsd" version="1.9.8" xml:lang="en-US">
   <compounddef id="structfc_1_1api__connection_1_1api__visitor" kind="struct" language="C++" prot="private">
     <compoundname>fc::api_connection::api_visitor</compoundname>
-      <sectiondef kind="public-attrib">
+    <sectiondef kind="public-attrib">
       <memberdef kind="variable" id="structfc_1_1api__connection_1_1api__visitor_1a04d219a6fa671c7a46443cbbf8177207" prot="public" static="no" mutable="no">
         <type>uint32_t</type>
         <definition>uint32_t fc::api_connection::api_visitor::_api_id</definition>
         <argsstring></argsstring>
         <name>_api_id</name>
+        <qualifiedname>fc::api_connection::api_visitor::_api_id</qualifiedname>
         <briefdescription>
         </briefdescription>
         <detaileddescription>
@@ -21,6 +22,7 @@
         <definition>std::shared_ptr&lt;fc::api_connection&gt; fc::api_connection::api_visitor::_connection</definition>
         <argsstring></argsstring>
         <name>_connection</name>
+        <qualifiedname>fc::api_connection::api_visitor::_connection</qualifiedname>
         <briefdescription>
         </briefdescription>
         <detaileddescription>
@@ -29,13 +31,14 @@
         </inbodydescription>
         <location file="libraries/fc/include/fc/rpc/api_connection.hpp" line="308" column="29" bodyfile="libraries/fc/include/fc/rpc/api_connection.hpp" bodystart="308" bodyend="-1"/>
       </memberdef>
-      </sectiondef>
-      <sectiondef kind="public-func">
+    </sectiondef>
+    <sectiondef kind="public-func">
       <memberdef kind="function" id="structfc_1_1api__connection_1_1api__visitor_1a03f4265c8ace7597b54e87097320900a" prot="public" static="no" const="no" explicit="no" inline="yes" virt="non-virtual">
         <type></type>
         <definition>fc::api_connection::api_visitor::api_visitor</definition>
         <argsstring>(uint32_t api_id, std::shared_ptr&lt; fc::api_connection &gt; con)</argsstring>
         <name>api_visitor</name>
+        <qualifiedname>fc::api_connection::api_visitor::api_visitor</qualifiedname>
         <param>
           <type>uint32_t</type>
           <declname>api_id</declname>
@@ -57,6 +60,7 @@
         <definition>fc::api_connection::api_visitor::api_visitor</definition>
         <argsstring>()=delete</argsstring>
         <name>api_visitor</name>
+        <qualifiedname>fc::api_connection::api_visitor::api_visitor</qualifiedname>
         <briefdescription>
         </briefdescription>
         <detaileddescription>
@@ -80,6 +84,7 @@
         <definition>void fc::api_connection::api_visitor::operator()</definition>
         <argsstring>(const char *name, std::function&lt; Result(Args...)&gt; &amp;memb) const</argsstring>
         <name>operator()</name>
+        <qualifiedname>fc::api_connection::api_visitor::operator()</qualifiedname>
         <param>
           <type>const char *</type>
           <declname>name</declname>
@@ -108,6 +113,7 @@
         <definition>void fc::api_connection::api_visitor::operator()</definition>
         <argsstring>(const char *name, std::function&lt; void(Args...)&gt; &amp;memb) const</argsstring>
         <name>operator()</name>
+        <qualifiedname>fc::api_connection::api_visitor::operator()</qualifiedname>
         <param>
           <type>const char *</type>
           <declname>name</declname>
@@ -124,8 +130,8 @@
         </inbodydescription>
         <location file="libraries/fc/include/fc/rpc/api_connection.hpp" line="368" column="18" bodyfile="libraries/fc/include/fc/rpc/api_connection.hpp" bodystart="368" bodyend="375"/>
       </memberdef>
-      </sectiondef>
-      <sectiondef kind="public-static-func">
+    </sectiondef>
+    <sectiondef kind="public-static-func">
       <memberdef kind="function" id="structfc_1_1api__connection_1_1api__visitor_1ade1ecee0c774610b999aa36d46f982ed" prot="public" static="yes" const="no" explicit="no" inline="yes" virt="non-virtual">
         <templateparamlist>
           <param>
@@ -136,6 +142,7 @@
         <definition>static Result fc::api_connection::api_visitor::from_variant</definition>
         <argsstring>(const variant &amp;v, Result *, const std::shared_ptr&lt; fc::api_connection &gt; &amp;, uint32_t max_depth)</argsstring>
         <name>from_variant</name>
+        <qualifiedname>fc::api_connection::api_visitor::from_variant</qualifiedname>
         <param>
           <type>const <ref refid="classfc_1_1variant" kindref="compound">variant</ref> &amp;</type>
           <declname>v</declname>
@@ -158,16 +165,17 @@
         </inbodydescription>
         <location file="libraries/fc/include/fc/rpc/api_connection.hpp" line="318" column="27" bodyfile="libraries/fc/include/fc/rpc/api_connection.hpp" bodystart="318" bodyend="321"/>
       </memberdef>
-      <memberdef kind="function" id="structfc_1_1api__connection_1_1api__visitor_1a3c4596098f75f4a14c96396c0fe7f10e" prot="public" static="yes" const="no" explicit="no" inline="yes" virt="non-virtual">
+      <memberdef kind="function" id="structfc_1_1api__connection_1_1api__visitor_1a99b34af7fcb168590f0dd2f873dcb3eb" prot="public" static="yes" const="no" explicit="no" inline="yes" virt="non-virtual">
         <templateparamlist>
           <param>
             <type>typename ResultInterface</type>
           </param>
         </templateparamlist>
         <type><ref refid="classfc_1_1api" kindref="compound">fc::api</ref>&lt; ResultInterface &gt;</type>
-        <definition>static fc::api&lt;ResultInterface&gt; fc::api_connection::api_visitor::from_variant</definition>
+        <definition>static fc::api&lt; ResultInterface &gt; fc::api_connection::api_visitor::from_variant</definition>
         <argsstring>(const variant &amp;v, fc::api&lt; ResultInterface &gt; *, const std::shared_ptr&lt; fc::api_connection &gt; &amp;con, uint32_t max_depth=1)</argsstring>
         <name>from_variant</name>
+        <qualifiedname>fc::api_connection::api_visitor::from_variant</qualifiedname>
         <param>
           <type>const <ref refid="classfc_1_1variant" kindref="compound">variant</ref> &amp;</type>
           <declname>v</declname>
@@ -197,6 +205,7 @@
         <definition>static fc::api_ptr fc::api_connection::api_visitor::from_variant</definition>
         <argsstring>(const variant &amp;v, fc::api_ptr *, const std::shared_ptr&lt; fc::api_connection &gt; &amp;con, uint32_t max_depth=1)</argsstring>
         <name>from_variant</name>
+        <qualifiedname>fc::api_connection::api_visitor::from_variant</qualifiedname>
         <param>
           <type>const <ref refid="classfc_1_1variant" kindref="compound">variant</ref> &amp;</type>
           <declname>v</declname>
@@ -231,6 +240,7 @@
         <definition>static fc::variant fc::api_connection::api_visitor::convert_callbacks</definition>
         <argsstring>(const std::shared_ptr&lt; fc::api_connection &gt; &amp;con, const T &amp;v)</argsstring>
         <name>convert_callbacks</name>
+        <qualifiedname>fc::api_connection::api_visitor::convert_callbacks</qualifiedname>
         <param>
           <type>const std::shared_ptr&lt; <ref refid="classfc_1_1api__connection" kindref="compound">fc::api_connection</ref> &gt; &amp;</type>
           <declname>con</declname>
@@ -257,6 +267,7 @@
         <definition>static fc::variant fc::api_connection::api_visitor::convert_callbacks</definition>
         <argsstring>(const std::shared_ptr&lt; fc::api_connection &gt; &amp;con, const std::function&lt; Signature &gt; &amp;v)</argsstring>
         <name>convert_callbacks</name>
+        <qualifiedname>fc::api_connection::api_visitor::convert_callbacks</qualifiedname>
         <param>
           <type>const std::shared_ptr&lt; <ref refid="classfc_1_1api__connection" kindref="compound">fc::api_connection</ref> &gt; &amp;</type>
           <declname>con</declname>
@@ -273,12 +284,12 @@
         </inbodydescription>
         <location file="libraries/fc/include/fc/rpc/api_connection.hpp" line="352" column="32" bodyfile="libraries/fc/include/fc/rpc/api_connection.hpp" bodystart="352" bodyend="355"/>
       </memberdef>
-      </sectiondef>
+    </sectiondef>
     <briefdescription>
     </briefdescription>
     <detaileddescription>
     </detaileddescription>
-    <location file="libraries/fc/include/fc/rpc/api_connection.hpp" line="306" column="1" bodyfile="libraries/fc/include/fc/rpc/api_connection.hpp" bodystart="305" bodyend="376"/>
+    <location file="libraries/fc/include/fc/rpc/api_connection.hpp" line="305" column="10" bodyfile="libraries/fc/include/fc/rpc/api_connection.hpp" bodystart="306" bodyend="376"/>
     <listofallmembers>
       <member refid="structfc_1_1api__connection_1_1api__visitor_1a04d219a6fa671c7a46443cbbf8177207" prot="public" virt="non-virtual"><scope>fc::api_connection::api_visitor</scope><name>_api_id</name></member>
       <member refid="structfc_1_1api__connection_1_1api__visitor_1a485417cb687f56fa49f39d6a68446103" prot="public" virt="non-virtual"><scope>fc::api_connection::api_visitor</scope><name>_connection</name></member>
@@ -287,7 +298,7 @@
       <member refid="structfc_1_1api__connection_1_1api__visitor_1ac2c32ac3db764af2a57266e33eb45d92" prot="public" virt="non-virtual"><scope>fc::api_connection::api_visitor</scope><name>convert_callbacks</name></member>
       <member refid="structfc_1_1api__connection_1_1api__visitor_1a2fdb78b915e6661561b13866fd4a952e" prot="public" virt="non-virtual"><scope>fc::api_connection::api_visitor</scope><name>convert_callbacks</name></member>
       <member refid="structfc_1_1api__connection_1_1api__visitor_1ade1ecee0c774610b999aa36d46f982ed" prot="public" virt="non-virtual"><scope>fc::api_connection::api_visitor</scope><name>from_variant</name></member>
-      <member refid="structfc_1_1api__connection_1_1api__visitor_1a3c4596098f75f4a14c96396c0fe7f10e" prot="public" virt="non-virtual"><scope>fc::api_connection::api_visitor</scope><name>from_variant</name></member>
+      <member refid="structfc_1_1api__connection_1_1api__visitor_1a99b34af7fcb168590f0dd2f873dcb3eb" prot="public" virt="non-virtual"><scope>fc::api_connection::api_visitor</scope><name>from_variant</name></member>
       <member refid="structfc_1_1api__connection_1_1api__visitor_1a7f15329b257f29bbfe38b021f4579e84" prot="public" virt="non-virtual"><scope>fc::api_connection::api_visitor</scope><name>from_variant</name></member>
       <member refid="structfc_1_1api__connection_1_1api__visitor_1a490a6a2e84b004ec6a1ccfd0afcccacd" prot="public" virt="non-virtual"><scope>fc::api_connection::api_visitor</scope><name>operator()</name></member>
       <member refid="structfc_1_1api__connection_1_1api__visitor_1a2baac681d413a8eb3d02e1b9d5c26f6d" prot="public" virt="non-virtual"><scope>fc::api_connection::api_visitor</scope><name>operator()</name></member>

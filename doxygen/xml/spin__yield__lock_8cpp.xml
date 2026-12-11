@@ -1,5 +1,5 @@
 <?xml version='1.0' encoding='UTF-8' standalone='no'?>
-<doxygen xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="compound.xsd" version="1.8.17">
+<doxygen xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="compound.xsd" version="1.9.8" xml:lang="en-US">
   <compounddef id="spin__yield__lock_8cpp" kind="file" language="C++">
     <compoundname>spin_yield_lock.cpp</compoundname>
     <includes refid="spin__yield__lock_8hpp" local="no">fc/thread/spin_yield_lock.hpp</includes>
@@ -8,129 +8,38 @@
     <includes local="no">boost/memory_order.hpp</includes>
     <includes local="no">new</includes>
     <incdepgraph>
-      <node id="32">
-        <label>functional</label>
-      </node>
-      <node id="16">
-        <label>boost/preprocessor/seq/seq.hpp</label>
-      </node>
-      <node id="30">
+      <node id="31">
         <label>fc/config.hpp</label>
         <link refid="fc_2include_2fc_2config_8hpp"/>
       </node>
-      <node id="7">
-        <label>assert.h</label>
-      </node>
-      <node id="12">
-        <label>boost/lexical_cast.hpp</label>
-      </node>
-      <node id="10">
-        <label>fc/string.hpp</label>
-        <link refid="string_8hpp"/>
-        <childnode refid="11" relation="include">
-        </childnode>
-        <childnode refid="6" relation="include">
-        </childnode>
-        <childnode refid="5" relation="include">
-        </childnode>
-      </node>
-      <node id="4">
-        <label>stdint.h</label>
-      </node>
-      <node id="11">
-        <label>fc/fwd.hpp</label>
-        <link refid="fwd_8hpp"/>
-      </node>
-      <node id="2">
-        <label>fc/thread/spin_yield_lock.hpp</label>
-        <link refid="spin__yield__lock_8hpp"/>
-      </node>
-      <node id="5">
-        <label>string</label>
-      </node>
-      <node id="23">
-        <label>map</label>
-      </node>
-      <node id="31">
-        <label>fc/reflect/typelist.hpp</label>
-        <link refid="typelist_8hpp"/>
-        <childnode refid="19" relation="include">
-        </childnode>
-        <childnode refid="32" relation="include">
-        </childnode>
-      </node>
-      <node id="33">
-        <label>boost/atomic.hpp</label>
-      </node>
-      <node id="17">
-        <label>boost/preprocessor/stringize.hpp</label>
-      </node>
-      <node id="15">
-        <label>boost/preprocessor/seq/size.hpp</label>
-      </node>
-      <node id="29">
-        <label>boost/interprocess/containers/vector.hpp</label>
-      </node>
-      <node id="26">
+      <node id="27">
         <label>fc/container/flat_fwd.hpp</label>
         <link refid="flat__fwd_8hpp"/>
-        <childnode refid="27" relation="include">
-        </childnode>
         <childnode refid="28" relation="include">
         </childnode>
         <childnode refid="29" relation="include">
         </childnode>
         <childnode refid="30" relation="include">
         </childnode>
-      </node>
-      <node id="20">
-        <label>fc/reflect/typename.hpp</label>
-        <link refid="typename_8hpp"/>
-        <childnode refid="21" relation="include">
-        </childnode>
-        <childnode refid="22" relation="include">
-        </childnode>
-        <childnode refid="23" relation="include">
-        </childnode>
-        <childnode refid="24" relation="include">
-        </childnode>
-        <childnode refid="5" relation="include">
-        </childnode>
-        <childnode refid="25" relation="include">
-        </childnode>
-        <childnode refid="6" relation="include">
-        </childnode>
-        <childnode refid="10" relation="include">
-        </childnode>
-        <childnode refid="26" relation="include">
+        <childnode refid="31" relation="include">
         </childnode>
       </node>
-      <node id="1">
-        <label>libraries/fc/src/thread/spin_yield_lock.cpp</label>
-        <link refid="spin__yield__lock_8cpp"/>
-        <childnode refid="2" relation="include">
-        </childnode>
-        <childnode refid="3" relation="include">
-        </childnode>
-        <childnode refid="33" relation="include">
-        </childnode>
-        <childnode refid="34" relation="include">
-        </childnode>
-        <childnode refid="35" relation="include">
-        </childnode>
+      <node id="11">
+        <label>fc/fwd.hpp</label>
+        <link refid="fwd_8hpp"/>
       </node>
-      <node id="18">
-        <label>string.h</label>
-      </node>
-      <node id="28">
-        <label>boost/container/flat_set.hpp</label>
+      <node id="6">
+        <label>fc/optional.hpp</label>
+        <link refid="optional_8hpp"/>
+        <childnode refid="7" relation="include">
+        </childnode>
+        <childnode refid="8" relation="include">
+        </childnode>
       </node>
       <node id="9">
         <label>fc/reflect/reflect.hpp</label>
         <link refid="reflect_8hpp"/>
         <childnode refid="10" relation="include">
-        </childnode>
-        <childnode refid="12" relation="include">
         </childnode>
         <childnode refid="13" relation="include">
         </childnode>
@@ -142,54 +51,64 @@
         </childnode>
         <childnode refid="17" relation="include">
         </childnode>
-        <childnode refid="4" relation="include">
-        </childnode>
         <childnode refid="18" relation="include">
+        </childnode>
+        <childnode refid="4" relation="include">
         </childnode>
         <childnode refid="19" relation="include">
         </childnode>
         <childnode refid="20" relation="include">
         </childnode>
-        <childnode refid="31" relation="include">
+        <childnode refid="21" relation="include">
+        </childnode>
+        <childnode refid="32" relation="include">
         </childnode>
       </node>
-      <node id="34">
-        <label>boost/memory_order.hpp</label>
-      </node>
-      <node id="25">
-        <label>vector</label>
-      </node>
-      <node id="35">
-        <label>new</label>
-      </node>
-      <node id="8">
-        <label>utility</label>
+      <node id="32">
+        <label>fc/reflect/typelist.hpp</label>
+        <link refid="typelist_8hpp"/>
+        <childnode refid="20" relation="include">
+        </childnode>
+        <childnode refid="33" relation="include">
+        </childnode>
       </node>
       <node id="21">
-        <label>array</label>
-      </node>
-      <node id="22">
-        <label>deque</label>
-      </node>
-      <node id="6">
-        <label>fc/optional.hpp</label>
-        <link refid="optional_8hpp"/>
-        <childnode refid="7" relation="include">
+        <label>fc/reflect/typename.hpp</label>
+        <link refid="typename_8hpp"/>
+        <childnode refid="22" relation="include">
         </childnode>
-        <childnode refid="8" relation="include">
+        <childnode refid="23" relation="include">
+        </childnode>
+        <childnode refid="24" relation="include">
+        </childnode>
+        <childnode refid="25" relation="include">
+        </childnode>
+        <childnode refid="5" relation="include">
+        </childnode>
+        <childnode refid="26" relation="include">
+        </childnode>
+        <childnode refid="6" relation="include">
+        </childnode>
+        <childnode refid="10" relation="include">
+        </childnode>
+        <childnode refid="27" relation="include">
         </childnode>
       </node>
-      <node id="14">
-        <label>boost/preprocessor/seq/enum.hpp</label>
+      <node id="10">
+        <label>fc/string.hpp</label>
+        <link refid="string_8hpp"/>
+        <childnode refid="11" relation="include">
+        </childnode>
+        <childnode refid="6" relation="include">
+        </childnode>
+        <childnode refid="5" relation="include">
+        </childnode>
+        <childnode refid="12" relation="include">
+        </childnode>
       </node>
-      <node id="27">
-        <label>boost/container/flat_map.hpp</label>
-      </node>
-      <node id="19">
-        <label>type_traits</label>
-      </node>
-      <node id="24">
-        <label>set</label>
+      <node id="2">
+        <label>fc/thread/spin_yield_lock.hpp</label>
+        <link refid="spin__yield__lock_8hpp"/>
       </node>
       <node id="3">
         <label>fc/time.hpp</label>
@@ -203,12 +122,98 @@
         <childnode refid="9" relation="include">
         </childnode>
       </node>
+      <node id="1">
+        <label>libraries/fc/src/thread/spin_yield_lock.cpp</label>
+        <link refid="spin__yield__lock_8cpp"/>
+        <childnode refid="2" relation="include">
+        </childnode>
+        <childnode refid="3" relation="include">
+        </childnode>
+        <childnode refid="34" relation="include">
+        </childnode>
+        <childnode refid="35" relation="include">
+        </childnode>
+        <childnode refid="36" relation="include">
+        </childnode>
+      </node>
+      <node id="22">
+        <label>array</label>
+      </node>
+      <node id="7">
+        <label>assert.h</label>
+      </node>
+      <node id="34">
+        <label>boost/atomic.hpp</label>
+      </node>
+      <node id="28">
+        <label>boost/container/flat_map.hpp</label>
+      </node>
+      <node id="29">
+        <label>boost/container/flat_set.hpp</label>
+      </node>
+      <node id="30">
+        <label>boost/interprocess/containers/vector.hpp</label>
+      </node>
       <node id="13">
+        <label>boost/lexical_cast.hpp</label>
+      </node>
+      <node id="35">
+        <label>boost/memory_order.hpp</label>
+      </node>
+      <node id="15">
+        <label>boost/preprocessor/seq/enum.hpp</label>
+      </node>
+      <node id="14">
         <label>boost/preprocessor/seq/for_each.hpp</label>
+      </node>
+      <node id="17">
+        <label>boost/preprocessor/seq/seq.hpp</label>
+      </node>
+      <node id="16">
+        <label>boost/preprocessor/seq/size.hpp</label>
+      </node>
+      <node id="18">
+        <label>boost/preprocessor/stringize.hpp</label>
+      </node>
+      <node id="12">
+        <label>cstdint</label>
+      </node>
+      <node id="23">
+        <label>deque</label>
+      </node>
+      <node id="33">
+        <label>functional</label>
+      </node>
+      <node id="24">
+        <label>map</label>
+      </node>
+      <node id="36">
+        <label>new</label>
+      </node>
+      <node id="25">
+        <label>set</label>
+      </node>
+      <node id="4">
+        <label>stdint.h</label>
+      </node>
+      <node id="5">
+        <label>string</label>
+      </node>
+      <node id="19">
+        <label>string.h</label>
+      </node>
+      <node id="20">
+        <label>type_traits</label>
+      </node>
+      <node id="8">
+        <label>utility</label>
+      </node>
+      <node id="26">
+        <label>vector</label>
       </node>
     </incdepgraph>
     <innernamespace refid="namespacefc">fc</innernamespace>
-      <sectiondef kind="define">
+    <sectiondef kind="define">
       <memberdef kind="define" id="spin__yield__lock_8cpp_1ad9b0a4927e83d89d689e937bdacc3ed5" prot="public" static="no">
         <name>define_self</name>
         <initializer>boost::atomic&lt;int&gt;* self = (boost::atomic&lt;int&gt;*)&amp;_lock</initializer>
@@ -220,7 +225,7 @@
         </inbodydescription>
         <location file="libraries/fc/src/thread/spin_yield_lock.cpp" line="10" column="11" bodyfile="libraries/fc/src/thread/spin_yield_lock.cpp" bodystart="10" bodyend="-1"/>
       </memberdef>
-      </sectiondef>
+    </sectiondef>
     <briefdescription>
     </briefdescription>
     <detaileddescription>

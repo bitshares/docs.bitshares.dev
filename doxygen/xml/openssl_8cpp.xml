@@ -1,5 +1,5 @@
 <?xml version='1.0' encoding='UTF-8' standalone='no'?>
-<doxygen xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="compound.xsd" version="1.8.17">
+<doxygen xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="compound.xsd" version="1.9.8" xml:lang="en-US">
   <compounddef id="openssl_8cpp" kind="file" language="C++">
     <compoundname>openssl.cpp</compoundname>
     <includes refid="openssl_8hpp" local="no">fc/crypto/openssl.hpp</includes>
@@ -9,144 +9,21 @@
     <includes local="no">string</includes>
     <includes local="no">stdlib.h</includes>
     <incdepgraph>
-      <node id="13">
-        <label>fc/filesystem.hpp</label>
-        <link refid="filesystem_8hpp"/>
-        <childnode refid="14" relation="include">
-        </childnode>
-        <childnode refid="15" relation="include">
-        </childnode>
-        <childnode refid="16" relation="include">
-        </childnode>
-        <childnode refid="23" relation="include">
-        </childnode>
-        <childnode refid="26" relation="include">
-        </childnode>
-      </node>
-      <node id="31">
+      <node id="32">
         <label>fc/config.hpp</label>
         <link refid="fc_2include_2fc_2config_8hpp"/>
       </node>
-      <node id="24">
-        <label>assert.h</label>
-      </node>
-      <node id="25">
-        <label>fc/string.hpp</label>
-        <link refid="string_8hpp"/>
-        <childnode refid="26" relation="include">
-        </childnode>
-        <childnode refid="23" relation="include">
-        </childnode>
-        <childnode refid="21" relation="include">
-        </childnode>
-      </node>
-      <node id="10">
-        <label>openssl/ecdh.h</label>
-      </node>
-      <node id="34">
-        <label>stdlib.h</label>
-      </node>
-      <node id="26">
-        <label>fc/fwd.hpp</label>
-        <link refid="fwd_8hpp"/>
-      </node>
-      <node id="4">
-        <label>openssl/crypto.h</label>
-      </node>
-      <node id="12">
-        <label>openssl/obj_mac.h</label>
-      </node>
-      <node id="11">
-        <label>openssl/sha.h</label>
-      </node>
-      <node id="21">
-        <label>string</label>
-      </node>
-      <node id="19">
-        <label>map</label>
-      </node>
-      <node id="5">
-        <label>openssl/dh.h</label>
-      </node>
-      <node id="8">
-        <label>openssl/err.h</label>
-      </node>
-      <node id="30">
-        <label>boost/interprocess/containers/vector.hpp</label>
-      </node>
-      <node id="27">
+      <node id="28">
         <label>fc/container/flat_fwd.hpp</label>
         <link refid="flat__fwd_8hpp"/>
-        <childnode refid="28" relation="include">
-        </childnode>
         <childnode refid="29" relation="include">
         </childnode>
         <childnode refid="30" relation="include">
         </childnode>
         <childnode refid="31" relation="include">
         </childnode>
-      </node>
-      <node id="16">
-        <label>fc/reflect/typename.hpp</label>
-        <link refid="typename_8hpp"/>
-        <childnode refid="17" relation="include">
-        </childnode>
-        <childnode refid="18" relation="include">
-        </childnode>
-        <childnode refid="19" relation="include">
-        </childnode>
-        <childnode refid="20" relation="include">
-        </childnode>
-        <childnode refid="21" relation="include">
-        </childnode>
-        <childnode refid="22" relation="include">
-        </childnode>
-        <childnode refid="23" relation="include">
-        </childnode>
-        <childnode refid="25" relation="include">
-        </childnode>
-        <childnode refid="27" relation="include">
-        </childnode>
-      </node>
-      <node id="29">
-        <label>boost/container/flat_set.hpp</label>
-      </node>
-      <node id="32">
-        <label>boost/filesystem/path.hpp</label>
-      </node>
-      <node id="1">
-        <label>libraries/fc/src/crypto/openssl.cpp</label>
-        <link refid="openssl_8cpp"/>
-        <childnode refid="2" relation="include">
-        </childnode>
-        <childnode refid="13" relation="include">
-        </childnode>
         <childnode refid="32" relation="include">
         </childnode>
-        <childnode refid="33" relation="include">
-        </childnode>
-        <childnode refid="21" relation="include">
-        </childnode>
-        <childnode refid="34" relation="include">
-        </childnode>
-      </node>
-      <node id="22">
-        <label>vector</label>
-      </node>
-      <node id="14">
-        <label>utility</label>
-      </node>
-      <node id="17">
-        <label>array</label>
-      </node>
-      <node id="6">
-        <label>openssl/evp.h</label>
-      </node>
-      <node id="3">
-        <label>openssl/ec.h</label>
-      </node>
-      <node id="33">
-        <label>cstdlib</label>
       </node>
       <node id="2">
         <label>fc/crypto/openssl.hpp</label>
@@ -172,8 +49,23 @@
         <childnode refid="12" relation="include">
         </childnode>
       </node>
-      <node id="18">
-        <label>deque</label>
+      <node id="13">
+        <label>fc/filesystem.hpp</label>
+        <link refid="filesystem_8hpp"/>
+        <childnode refid="14" relation="include">
+        </childnode>
+        <childnode refid="15" relation="include">
+        </childnode>
+        <childnode refid="16" relation="include">
+        </childnode>
+        <childnode refid="23" relation="include">
+        </childnode>
+        <childnode refid="26" relation="include">
+        </childnode>
+      </node>
+      <node id="26">
+        <label>fc/fwd.hpp</label>
+        <link refid="fwd_8hpp"/>
       </node>
       <node id="23">
         <label>fc/optional.hpp</label>
@@ -183,25 +75,138 @@
         <childnode refid="14" relation="include">
         </childnode>
       </node>
-      <node id="7">
-        <label>openssl/conf.h</label>
+      <node id="16">
+        <label>fc/reflect/typename.hpp</label>
+        <link refid="typename_8hpp"/>
+        <childnode refid="17" relation="include">
+        </childnode>
+        <childnode refid="18" relation="include">
+        </childnode>
+        <childnode refid="19" relation="include">
+        </childnode>
+        <childnode refid="20" relation="include">
+        </childnode>
+        <childnode refid="21" relation="include">
+        </childnode>
+        <childnode refid="22" relation="include">
+        </childnode>
+        <childnode refid="23" relation="include">
+        </childnode>
+        <childnode refid="25" relation="include">
+        </childnode>
+        <childnode refid="28" relation="include">
+        </childnode>
       </node>
-      <node id="28">
+      <node id="25">
+        <label>fc/string.hpp</label>
+        <link refid="string_8hpp"/>
+        <childnode refid="26" relation="include">
+        </childnode>
+        <childnode refid="23" relation="include">
+        </childnode>
+        <childnode refid="21" relation="include">
+        </childnode>
+        <childnode refid="27" relation="include">
+        </childnode>
+      </node>
+      <node id="1">
+        <label>libraries/fc/src/crypto/openssl.cpp</label>
+        <link refid="openssl_8cpp"/>
+        <childnode refid="2" relation="include">
+        </childnode>
+        <childnode refid="13" relation="include">
+        </childnode>
+        <childnode refid="33" relation="include">
+        </childnode>
+        <childnode refid="34" relation="include">
+        </childnode>
+        <childnode refid="21" relation="include">
+        </childnode>
+        <childnode refid="35" relation="include">
+        </childnode>
+      </node>
+      <node id="17">
+        <label>array</label>
+      </node>
+      <node id="24">
+        <label>assert.h</label>
+      </node>
+      <node id="29">
         <label>boost/container/flat_map.hpp</label>
       </node>
-      <node id="20">
-        <label>set</label>
+      <node id="30">
+        <label>boost/container/flat_set.hpp</label>
       </node>
-      <node id="9">
-        <label>openssl/ecdsa.h</label>
+      <node id="33">
+        <label>boost/filesystem/path.hpp</label>
+      </node>
+      <node id="31">
+        <label>boost/interprocess/containers/vector.hpp</label>
+      </node>
+      <node id="27">
+        <label>cstdint</label>
+      </node>
+      <node id="34">
+        <label>cstdlib</label>
+      </node>
+      <node id="18">
+        <label>deque</label>
+      </node>
+      <node id="19">
+        <label>map</label>
       </node>
       <node id="15">
         <label>memory</label>
       </node>
+      <node id="7">
+        <label>openssl/conf.h</label>
+      </node>
+      <node id="4">
+        <label>openssl/crypto.h</label>
+      </node>
+      <node id="5">
+        <label>openssl/dh.h</label>
+      </node>
+      <node id="3">
+        <label>openssl/ec.h</label>
+      </node>
+      <node id="10">
+        <label>openssl/ecdh.h</label>
+      </node>
+      <node id="9">
+        <label>openssl/ecdsa.h</label>
+      </node>
+      <node id="8">
+        <label>openssl/err.h</label>
+      </node>
+      <node id="6">
+        <label>openssl/evp.h</label>
+      </node>
+      <node id="12">
+        <label>openssl/obj_mac.h</label>
+      </node>
+      <node id="11">
+        <label>openssl/sha.h</label>
+      </node>
+      <node id="20">
+        <label>set</label>
+      </node>
+      <node id="35">
+        <label>stdlib.h</label>
+      </node>
+      <node id="21">
+        <label>string</label>
+      </node>
+      <node id="14">
+        <label>utility</label>
+      </node>
+      <node id="22">
+        <label>vector</label>
+      </node>
     </incdepgraph>
     <innerclass refid="structfc_1_1openssl__scope" prot="public">fc::openssl_scope</innerclass>
     <innernamespace refid="namespacefc">fc</innernamespace>
-      <sectiondef kind="define">
+    <sectiondef kind="define">
       <memberdef kind="define" id="openssl_8cpp_1a92d68a5032d11c7fd9ec0bdc18274ab2" prot="public" static="no">
         <name>SSL_TYPE_IMPL</name>
         <param><defname>name</defname></param>
@@ -234,9 +239,9 @@
         </detaileddescription>
         <inbodydescription>
         </inbodydescription>
-        <location file="libraries/fc/src/crypto/openssl.cpp" line="69" column="13" bodyfile="libraries/fc/src/crypto/openssl.cpp" bodystart="69" bodyend="-1"/>
+        <location file="libraries/fc/src/crypto/openssl.cpp" line="75" column="13" bodyfile="libraries/fc/src/crypto/openssl.cpp" bodystart="75" bodyend="96"/>
       </memberdef>
-      </sectiondef>
+    </sectiondef>
     <briefdescription>
     </briefdescription>
     <detaileddescription>

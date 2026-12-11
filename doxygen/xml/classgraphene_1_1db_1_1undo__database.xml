@@ -1,15 +1,16 @@
 <?xml version='1.0' encoding='UTF-8' standalone='no'?>
-<doxygen xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="compound.xsd" version="1.8.17">
+<doxygen xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="compound.xsd" version="1.9.8" xml:lang="en-US">
   <compounddef id="classgraphene_1_1db_1_1undo__database" kind="class" language="C++" prot="public">
     <compoundname>graphene::db::undo_database</compoundname>
     <includes refid="undo__database_8hpp" local="no">undo_database.hpp</includes>
     <innerclass refid="classgraphene_1_1db_1_1undo__database_1_1session" prot="public">graphene::db::undo_database::session</innerclass>
-      <sectiondef kind="private-attrib">
+    <sectiondef kind="private-attrib">
       <memberdef kind="variable" id="classgraphene_1_1db_1_1undo__database_1a7922cbd4a409e90cbb63074df67b94a5" prot="private" static="no" mutable="no">
         <type>uint32_t</type>
         <definition>uint32_t graphene::db::undo_database::_active_sessions</definition>
         <argsstring></argsstring>
         <name>_active_sessions</name>
+        <qualifiedname>graphene::db::undo_database::_active_sessions</qualifiedname>
         <initializer>= 0</initializer>
         <briefdescription>
         </briefdescription>
@@ -24,6 +25,7 @@
         <definition>bool graphene::db::undo_database::_disabled</definition>
         <argsstring></argsstring>
         <name>_disabled</name>
+        <qualifiedname>graphene::db::undo_database::_disabled</qualifiedname>
         <initializer>= true</initializer>
         <briefdescription>
         </briefdescription>
@@ -38,6 +40,7 @@
         <definition>std::deque&lt;undo_state&gt; graphene::db::undo_database::_stack</definition>
         <argsstring></argsstring>
         <name>_stack</name>
+        <qualifiedname>graphene::db::undo_database::_stack</qualifiedname>
         <briefdescription>
         </briefdescription>
         <detaileddescription>
@@ -51,6 +54,7 @@
         <definition>object_database&amp; graphene::db::undo_database::_db</definition>
         <argsstring></argsstring>
         <name>_db</name>
+        <qualifiedname>graphene::db::undo_database::_db</qualifiedname>
         <briefdescription>
         </briefdescription>
         <detaileddescription>
@@ -64,6 +68,7 @@
         <definition>size_t graphene::db::undo_database::_max_size</definition>
         <argsstring></argsstring>
         <name>_max_size</name>
+        <qualifiedname>graphene::db::undo_database::_max_size</qualifiedname>
         <initializer>= 256</initializer>
         <briefdescription>
         </briefdescription>
@@ -73,13 +78,14 @@
         </inbodydescription>
         <location file="libraries/db/include/graphene/db/undo_database.hpp" line="136" column="34" bodyfile="libraries/db/include/graphene/db/undo_database.hpp" bodystart="136" bodyend="-1"/>
       </memberdef>
-      </sectiondef>
-      <sectiondef kind="public-func">
+    </sectiondef>
+    <sectiondef kind="public-func">
       <memberdef kind="function" id="classgraphene_1_1db_1_1undo__database_1a76e67c5afaea117b87410dc4ceb4bd93" prot="public" static="no" const="no" explicit="yes" inline="yes" virt="non-virtual">
         <type></type>
         <definition>graphene::db::undo_database::undo_database</definition>
         <argsstring>(object_database &amp;db)</argsstring>
         <name>undo_database</name>
+        <qualifiedname>graphene::db::undo_database::undo_database</qualifiedname>
         <param>
           <type><ref refid="classgraphene_1_1db_1_1object__database" kindref="compound">object_database</ref> &amp;</type>
           <declname>db</declname>
@@ -97,6 +103,7 @@
         <definition>void graphene::db::undo_database::disable</definition>
         <argsstring>()</argsstring>
         <name>disable</name>
+        <qualifiedname>graphene::db::undo_database::disable</qualifiedname>
         <briefdescription>
         </briefdescription>
         <detaileddescription>
@@ -110,6 +117,7 @@
         <definition>void graphene::db::undo_database::enable</definition>
         <argsstring>()</argsstring>
         <name>enable</name>
+        <qualifiedname>graphene::db::undo_database::enable</qualifiedname>
         <briefdescription>
         </briefdescription>
         <detaileddescription>
@@ -123,6 +131,7 @@
         <definition>bool graphene::db::undo_database::enabled</definition>
         <argsstring>() const</argsstring>
         <name>enabled</name>
+        <qualifiedname>graphene::db::undo_database::enabled</qualifiedname>
         <briefdescription>
         </briefdescription>
         <detaileddescription>
@@ -136,6 +145,7 @@
         <definition>undo_database::session graphene::db::undo_database::start_undo_session</definition>
         <argsstring>(bool force_enable=false)</argsstring>
         <name>start_undo_session</name>
+        <qualifiedname>graphene::db::undo_database::start_undo_session</qualifiedname>
         <param>
           <type>bool</type>
           <declname>force_enable</declname>
@@ -154,6 +164,7 @@
         <definition>void graphene::db::undo_database::on_create</definition>
         <argsstring>(const object &amp;obj)</argsstring>
         <name>on_create</name>
+        <qualifiedname>graphene::db::undo_database::on_create</qualifiedname>
         <param>
           <type>const <ref refid="classgraphene_1_1db_1_1object" kindref="compound">object</ref> &amp;</type>
           <declname>obj</declname>
@@ -172,6 +183,7 @@
         <definition>void graphene::db::undo_database::on_modify</definition>
         <argsstring>(const object &amp;obj)</argsstring>
         <name>on_modify</name>
+        <qualifiedname>graphene::db::undo_database::on_modify</qualifiedname>
         <param>
           <type>const <ref refid="classgraphene_1_1db_1_1object" kindref="compound">object</ref> &amp;</type>
           <declname>obj</declname>
@@ -191,6 +203,7 @@
         <definition>void graphene::db::undo_database::on_remove</definition>
         <argsstring>(const object &amp;obj)</argsstring>
         <name>on_remove</name>
+        <qualifiedname>graphene::db::undo_database::on_remove</qualifiedname>
         <param>
           <type>const <ref refid="classgraphene_1_1db_1_1object" kindref="compound">object</ref> &amp;</type>
           <declname>obj</declname>
@@ -210,6 +223,7 @@
         <definition>void graphene::db::undo_database::pop_commit</definition>
         <argsstring>()</argsstring>
         <name>pop_commit</name>
+        <qualifiedname>graphene::db::undo_database::pop_commit</qualifiedname>
         <briefdescription>
         </briefdescription>
         <detaileddescription>
@@ -224,6 +238,7 @@
         <definition>std::size_t graphene::db::undo_database::size</definition>
         <argsstring>() const</argsstring>
         <name>size</name>
+        <qualifiedname>graphene::db::undo_database::size</qualifiedname>
         <briefdescription>
         </briefdescription>
         <detaileddescription>
@@ -237,6 +252,7 @@
         <definition>void graphene::db::undo_database::set_max_size</definition>
         <argsstring>(size_t new_max_size)</argsstring>
         <name>set_max_size</name>
+        <qualifiedname>graphene::db::undo_database::set_max_size</qualifiedname>
         <param>
           <type>size_t</type>
           <declname>new_max_size</declname>
@@ -254,6 +270,7 @@
         <definition>size_t graphene::db::undo_database::max_size</definition>
         <argsstring>() const</argsstring>
         <name>max_size</name>
+        <qualifiedname>graphene::db::undo_database::max_size</qualifiedname>
         <briefdescription>
         </briefdescription>
         <detaileddescription>
@@ -267,6 +284,7 @@
         <definition>uint32_t graphene::db::undo_database::active_sessions</definition>
         <argsstring>() const</argsstring>
         <name>active_sessions</name>
+        <qualifiedname>graphene::db::undo_database::active_sessions</qualifiedname>
         <briefdescription>
         </briefdescription>
         <detaileddescription>
@@ -280,6 +298,7 @@
         <definition>const undo_state &amp; graphene::db::undo_database::head</definition>
         <argsstring>() const</argsstring>
         <name>head</name>
+        <qualifiedname>graphene::db::undo_database::head</qualifiedname>
         <briefdescription>
         </briefdescription>
         <detaileddescription>
@@ -288,13 +307,14 @@
         </inbodydescription>
         <location file="libraries/db/include/graphene/db/undo_database.hpp" line="125" column="27" bodyfile="libraries/db/undo_database.cpp" bodystart="301" bodyend="305"/>
       </memberdef>
-      </sectiondef>
-      <sectiondef kind="private-func">
+    </sectiondef>
+    <sectiondef kind="private-func">
       <memberdef kind="function" id="classgraphene_1_1db_1_1undo__database_1a48bc6a31f1b727c50a698c4f67a1fe80" prot="private" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
         <type>void</type>
         <definition>void graphene::db::undo_database::undo</definition>
         <argsstring>()</argsstring>
         <name>undo</name>
+        <qualifiedname>graphene::db::undo_database::undo</qualifiedname>
         <briefdescription>
         </briefdescription>
         <detaileddescription>
@@ -308,6 +328,7 @@
         <definition>void graphene::db::undo_database::merge</definition>
         <argsstring>()</argsstring>
         <name>merge</name>
+        <qualifiedname>graphene::db::undo_database::merge</qualifiedname>
         <briefdescription>
         </briefdescription>
         <detaileddescription>
@@ -321,6 +342,7 @@
         <definition>void graphene::db::undo_database::commit</definition>
         <argsstring>()</argsstring>
         <name>commit</name>
+        <qualifiedname>graphene::db::undo_database::commit</qualifiedname>
         <briefdescription>
         </briefdescription>
         <detaileddescription>
@@ -329,13 +351,13 @@
         </inbodydescription>
         <location file="libraries/db/include/graphene/db/undo_database.hpp" line="130" column="15" bodyfile="libraries/db/undo_database.cpp" bodystart="258" bodyend="262"/>
       </memberdef>
-      </sectiondef>
+    </sectiondef>
     <briefdescription>
 <para>tracks changes to the state and allows changes to be undone </para>
     </briefdescription>
     <detaileddescription>
     </detaileddescription>
-    <location file="libraries/db/include/graphene/db/undo_database.hpp" line="48" column="1" bodyfile="libraries/db/include/graphene/db/undo_database.hpp" bodystart="47" bodyend="137"/>
+    <location file="libraries/db/include/graphene/db/undo_database.hpp" line="47" column="4" bodyfile="libraries/db/include/graphene/db/undo_database.hpp" bodystart="48" bodyend="137"/>
     <listofallmembers>
       <member refid="classgraphene_1_1db_1_1undo__database_1a7922cbd4a409e90cbb63074df67b94a5" prot="private" virt="non-virtual"><scope>graphene::db::undo_database</scope><name>_active_sessions</name></member>
       <member refid="classgraphene_1_1db_1_1undo__database_1a6b8b5fe62154d3962c93290a66dc361b" prot="private" virt="non-virtual"><scope>graphene::db::undo_database</scope><name>_db</name></member>

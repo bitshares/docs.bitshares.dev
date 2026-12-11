@@ -1,14 +1,15 @@
 <?xml version='1.0' encoding='UTF-8' standalone='no'?>
-<doxygen xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="compound.xsd" version="1.8.17">
+<doxygen xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="compound.xsd" version="1.9.8" xml:lang="en-US">
   <compounddef id="structgraphene_1_1app_1_1order__book" kind="struct" language="C++" prot="public">
     <compoundname>graphene::app::order_book</compoundname>
     <includes refid="api__objects_8hpp" local="no">api_objects.hpp</includes>
-      <sectiondef kind="public-attrib">
+    <sectiondef kind="public-attrib">
       <memberdef kind="variable" id="structgraphene_1_1app_1_1order__book_1aea65f25559e299589207051d27f6dc35" prot="public" static="no" mutable="no">
         <type>string</type>
         <definition>string graphene::app::order_book::base</definition>
         <argsstring></argsstring>
         <name>base</name>
+        <qualifiedname>graphene::app::order_book::base</qualifiedname>
         <briefdescription>
         </briefdescription>
         <detaileddescription>
@@ -22,6 +23,7 @@
         <definition>string graphene::app::order_book::quote</definition>
         <argsstring></argsstring>
         <name>quote</name>
+        <qualifiedname>graphene::app::order_book::quote</qualifiedname>
         <briefdescription>
         </briefdescription>
         <detaileddescription>
@@ -35,6 +37,7 @@
         <definition>vector&lt; order &gt; graphene::app::order_book::bids</definition>
         <argsstring></argsstring>
         <name>bids</name>
+        <qualifiedname>graphene::app::order_book::bids</qualifiedname>
         <briefdescription>
         </briefdescription>
         <detaileddescription>
@@ -48,6 +51,7 @@
         <definition>vector&lt; order &gt; graphene::app::order_book::asks</definition>
         <argsstring></argsstring>
         <name>asks</name>
+        <qualifiedname>graphene::app::order_book::asks</qualifiedname>
         <briefdescription>
         </briefdescription>
         <detaileddescription>
@@ -56,13 +60,14 @@
         </inbodydescription>
         <location file="libraries/app/include/graphene/app/api_objects.hpp" line="107" column="25" bodyfile="libraries/app/include/graphene/app/api_objects.hpp" bodystart="107" bodyend="-1"/>
       </memberdef>
-      </sectiondef>
-      <sectiondef kind="public-func">
+    </sectiondef>
+    <sectiondef kind="public-func">
       <memberdef kind="function" id="structgraphene_1_1app_1_1order__book_1a3c70e76daf8593fba2d4b22749c58853" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
         <type></type>
         <definition>graphene::app::order_book::order_book</definition>
         <argsstring>()=default</argsstring>
         <name>order_book</name>
+        <qualifiedname>graphene::app::order_book::order_book</qualifiedname>
         <briefdescription>
         </briefdescription>
         <detaileddescription>
@@ -76,6 +81,7 @@
         <definition>graphene::app::order_book::order_book</definition>
         <argsstring>(const string &amp;_base, const string &amp;_quote)</argsstring>
         <name>order_book</name>
+        <qualifiedname>graphene::app::order_book::order_book</qualifiedname>
         <param>
           <type>const string &amp;</type>
           <declname>_base</declname>
@@ -92,18 +98,12 @@
         </inbodydescription>
         <location file="libraries/app/include/graphene/app/api_objects.hpp" line="109" column="6" bodyfile="libraries/app/api_objects.cpp" bodystart="48" bodyend="52"/>
       </memberdef>
-      </sectiondef>
+    </sectiondef>
     <briefdescription>
     </briefdescription>
     <detaileddescription>
     </detaileddescription>
     <collaborationgraph>
-      <node id="3">
-        <label>vector&lt; graphene::app::order &gt;</label>
-      </node>
-      <node id="2">
-        <label>string</label>
-      </node>
       <node id="1">
         <label>graphene::app::order_book</label>
         <link refid="structgraphene_1_1app_1_1order__book"/>
@@ -112,12 +112,18 @@
           <edgelabel>quote</edgelabel>
         </childnode>
         <childnode refid="3" relation="usage">
-          <edgelabel>bids</edgelabel>
           <edgelabel>asks</edgelabel>
+          <edgelabel>bids</edgelabel>
         </childnode>
       </node>
+      <node id="2">
+        <label>string</label>
+      </node>
+      <node id="3">
+        <label>vector&lt; graphene::app::order &gt;</label>
+      </node>
     </collaborationgraph>
-    <location file="libraries/app/include/graphene/app/api_objects.hpp" line="103" column="1" bodyfile="libraries/app/include/graphene/app/api_objects.hpp" bodystart="102" bodyend="110"/>
+    <location file="libraries/app/include/graphene/app/api_objects.hpp" line="102" column="4" bodyfile="libraries/app/include/graphene/app/api_objects.hpp" bodystart="103" bodyend="110"/>
     <listofallmembers>
       <member refid="structgraphene_1_1app_1_1order__book_1a693612939e9aba2ce06b8739c816a191" prot="public" virt="non-virtual"><scope>graphene::app::order_book</scope><name>asks</name></member>
       <member refid="structgraphene_1_1app_1_1order__book_1aea65f25559e299589207051d27f6dc35" prot="public" virt="non-virtual"><scope>graphene::app::order_book</scope><name>base</name></member>

@@ -1,112 +1,131 @@
 <?xml version='1.0' encoding='UTF-8' standalone='no'?>
-<doxygen xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="compound.xsd" version="1.8.17">
+<doxygen xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="compound.xsd" version="1.9.8" xml:lang="en-US">
   <compounddef id="structgraphene_1_1elasticsearch_1_1transfer__struct" kind="struct" language="C++" prot="public">
     <compoundname>graphene::elasticsearch::transfer_struct</compoundname>
     <includes refid="elasticsearch__plugin_8hpp" local="no">elasticsearch_plugin.hpp</includes>
-      <sectiondef kind="public-attrib">
+    <sectiondef kind="public-attrib">
       <memberdef kind="variable" id="structgraphene_1_1elasticsearch_1_1transfer__struct_1ab74942a17aac4b549e49c95e71e30683" prot="public" static="no" mutable="no">
         <type>asset_id_type</type>
         <definition>asset_id_type graphene::elasticsearch::transfer_struct::asset</definition>
         <argsstring></argsstring>
         <name>asset</name>
+        <qualifiedname>graphene::elasticsearch::transfer_struct::asset</qualifiedname>
         <briefdescription>
         </briefdescription>
         <detaileddescription>
         </detaileddescription>
         <inbodydescription>
         </inbodydescription>
-        <location file="libraries/plugins/elasticsearch/include/graphene/elasticsearch/elasticsearch_plugin.hpp" line="108" column="18" bodyfile="libraries/plugins/elasticsearch/include/graphene/elasticsearch/elasticsearch_plugin.hpp" bodystart="108" bodyend="-1"/>
+        <location file="libraries/plugins/elasticsearch/include/graphene/elasticsearch/elasticsearch_plugin.hpp" line="106" column="18" bodyfile="libraries/plugins/elasticsearch/include/graphene/elasticsearch/elasticsearch_plugin.hpp" bodystart="106" bodyend="-1"/>
       </memberdef>
       <memberdef kind="variable" id="structgraphene_1_1elasticsearch_1_1transfer__struct_1abd5c127cbfaaaa871e95041f0a3b00a2" prot="public" static="no" mutable="no">
         <type>std::string</type>
         <definition>std::string graphene::elasticsearch::transfer_struct::asset_name</definition>
         <argsstring></argsstring>
         <name>asset_name</name>
+        <qualifiedname>graphene::elasticsearch::transfer_struct::asset_name</qualifiedname>
         <briefdescription>
         </briefdescription>
         <detaileddescription>
         </detaileddescription>
         <inbodydescription>
         </inbodydescription>
-        <location file="libraries/plugins/elasticsearch/include/graphene/elasticsearch/elasticsearch_plugin.hpp" line="109" column="16" bodyfile="libraries/plugins/elasticsearch/include/graphene/elasticsearch/elasticsearch_plugin.hpp" bodystart="109" bodyend="-1"/>
+        <location file="libraries/plugins/elasticsearch/include/graphene/elasticsearch/elasticsearch_plugin.hpp" line="107" column="16" bodyfile="libraries/plugins/elasticsearch/include/graphene/elasticsearch/elasticsearch_plugin.hpp" bodystart="107" bodyend="-1"/>
       </memberdef>
       <memberdef kind="variable" id="structgraphene_1_1elasticsearch_1_1transfer__struct_1ad8292fc5a03c23797570c999ebfda58e" prot="public" static="no" mutable="no">
-        <type>share_type</type>
+        <type><ref refid="namespacegraphene_1_1protocol_1a69b2104c1c11eed2d17bd29b86713347" kindref="member">share_type</ref></type>
         <definition>share_type graphene::elasticsearch::transfer_struct::amount</definition>
         <argsstring></argsstring>
         <name>amount</name>
+        <qualifiedname>graphene::elasticsearch::transfer_struct::amount</qualifiedname>
         <briefdescription>
         </briefdescription>
         <detaileddescription>
         </detaileddescription>
         <inbodydescription>
         </inbodydescription>
-        <location file="libraries/plugins/elasticsearch/include/graphene/elasticsearch/elasticsearch_plugin.hpp" line="110" column="15" bodyfile="libraries/plugins/elasticsearch/include/graphene/elasticsearch/elasticsearch_plugin.hpp" bodystart="110" bodyend="-1"/>
+        <location file="libraries/plugins/elasticsearch/include/graphene/elasticsearch/elasticsearch_plugin.hpp" line="108" column="15" bodyfile="libraries/plugins/elasticsearch/include/graphene/elasticsearch/elasticsearch_plugin.hpp" bodystart="108" bodyend="-1"/>
       </memberdef>
       <memberdef kind="variable" id="structgraphene_1_1elasticsearch_1_1transfer__struct_1a3315ad97f4bb7aa48e3b5bae2e2f5de5" prot="public" static="no" mutable="no">
         <type>double</type>
         <definition>double graphene::elasticsearch::transfer_struct::amount_units</definition>
         <argsstring></argsstring>
         <name>amount_units</name>
+        <qualifiedname>graphene::elasticsearch::transfer_struct::amount_units</qualifiedname>
         <briefdescription>
         </briefdescription>
         <detaileddescription>
         </detaileddescription>
         <inbodydescription>
         </inbodydescription>
-        <location file="libraries/plugins/elasticsearch/include/graphene/elasticsearch/elasticsearch_plugin.hpp" line="111" column="11" bodyfile="libraries/plugins/elasticsearch/include/graphene/elasticsearch/elasticsearch_plugin.hpp" bodystart="111" bodyend="-1"/>
+        <location file="libraries/plugins/elasticsearch/include/graphene/elasticsearch/elasticsearch_plugin.hpp" line="109" column="11" bodyfile="libraries/plugins/elasticsearch/include/graphene/elasticsearch/elasticsearch_plugin.hpp" bodystart="109" bodyend="-1"/>
       </memberdef>
       <memberdef kind="variable" id="structgraphene_1_1elasticsearch_1_1transfer__struct_1a225109ea264ff3467b15b167772101ec" prot="public" static="no" mutable="no">
         <type>account_id_type</type>
         <definition>account_id_type graphene::elasticsearch::transfer_struct::from</definition>
         <argsstring></argsstring>
         <name>from</name>
+        <qualifiedname>graphene::elasticsearch::transfer_struct::from</qualifiedname>
         <briefdescription>
         </briefdescription>
         <detaileddescription>
         </detaileddescription>
         <inbodydescription>
         </inbodydescription>
-        <location file="libraries/plugins/elasticsearch/include/graphene/elasticsearch/elasticsearch_plugin.hpp" line="112" column="20" bodyfile="libraries/plugins/elasticsearch/include/graphene/elasticsearch/elasticsearch_plugin.hpp" bodystart="112" bodyend="-1"/>
+        <location file="libraries/plugins/elasticsearch/include/graphene/elasticsearch/elasticsearch_plugin.hpp" line="110" column="20" bodyfile="libraries/plugins/elasticsearch/include/graphene/elasticsearch/elasticsearch_plugin.hpp" bodystart="110" bodyend="-1"/>
       </memberdef>
       <memberdef kind="variable" id="structgraphene_1_1elasticsearch_1_1transfer__struct_1a5bcf87d0df3cd044440ad79972c85653" prot="public" static="no" mutable="no">
         <type>account_id_type</type>
         <definition>account_id_type graphene::elasticsearch::transfer_struct::to</definition>
         <argsstring></argsstring>
         <name>to</name>
+        <qualifiedname>graphene::elasticsearch::transfer_struct::to</qualifiedname>
         <briefdescription>
         </briefdescription>
         <detaileddescription>
         </detaileddescription>
         <inbodydescription>
         </inbodydescription>
-        <location file="libraries/plugins/elasticsearch/include/graphene/elasticsearch/elasticsearch_plugin.hpp" line="113" column="20" bodyfile="libraries/plugins/elasticsearch/include/graphene/elasticsearch/elasticsearch_plugin.hpp" bodystart="113" bodyend="-1"/>
+        <location file="libraries/plugins/elasticsearch/include/graphene/elasticsearch/elasticsearch_plugin.hpp" line="111" column="20" bodyfile="libraries/plugins/elasticsearch/include/graphene/elasticsearch/elasticsearch_plugin.hpp" bodystart="111" bodyend="-1"/>
       </memberdef>
-      </sectiondef>
+    </sectiondef>
     <briefdescription>
     </briefdescription>
     <detaileddescription>
     </detaileddescription>
     <collaborationgraph>
-      <node id="3">
-        <label>string</label>
-      </node>
-      <node id="2">
-        <label>account_id_type</label>
+      <node id="4">
+        <label>fc::safe_base&lt; T, &gt;</label>
+        <link refid="structfc_1_1safe__base"/>
       </node>
       <node id="1">
         <label>graphene::elasticsearch::transfer_struct</label>
         <link refid="structgraphene_1_1elasticsearch_1_1transfer__struct"/>
         <childnode refid="2" relation="usage">
+          <edgelabel>asset_name</edgelabel>
+        </childnode>
+        <childnode refid="3" relation="usage">
+          <edgelabel>amount</edgelabel>
+        </childnode>
+        <childnode refid="5" relation="usage">
           <edgelabel>from</edgelabel>
           <edgelabel>to</edgelabel>
         </childnode>
-        <childnode refid="3" relation="usage">
-          <edgelabel>asset_name</edgelabel>
+      </node>
+      <node id="5">
+        <label>account_id_type</label>
+      </node>
+      <node id="3">
+        <label>fc::safe&lt; int64_t &gt;</label>
+        <link refid="structfc_1_1safe"/>
+        <childnode refid="4" relation="public-inheritance">
         </childnode>
       </node>
+      <node id="2">
+        <label>string</label>
+      </node>
     </collaborationgraph>
-    <location file="libraries/plugins/elasticsearch/include/graphene/elasticsearch/elasticsearch_plugin.hpp" line="107" column="22" bodyfile="libraries/plugins/elasticsearch/include/graphene/elasticsearch/elasticsearch_plugin.hpp" bodystart="107" bodyend="114"/>
+    <location file="libraries/plugins/elasticsearch/include/graphene/elasticsearch/elasticsearch_plugin.hpp" line="105" column="1" bodyfile="libraries/plugins/elasticsearch/include/graphene/elasticsearch/elasticsearch_plugin.hpp" bodystart="105" bodyend="112"/>
     <listofallmembers>
       <member refid="structgraphene_1_1elasticsearch_1_1transfer__struct_1ad8292fc5a03c23797570c999ebfda58e" prot="public" virt="non-virtual"><scope>graphene::elasticsearch::transfer_struct</scope><name>amount</name></member>
       <member refid="structgraphene_1_1elasticsearch_1_1transfer__struct_1a3315ad97f4bb7aa48e3b5bae2e2f5de5" prot="public" virt="non-virtual"><scope>graphene::elasticsearch::transfer_struct</scope><name>amount_units</name></member>

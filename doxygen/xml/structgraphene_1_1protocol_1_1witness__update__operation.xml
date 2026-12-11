@@ -1,16 +1,17 @@
 <?xml version='1.0' encoding='UTF-8' standalone='no'?>
-<doxygen xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="compound.xsd" version="1.8.17">
+<doxygen xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="compound.xsd" version="1.9.8" xml:lang="en-US">
   <compounddef id="structgraphene_1_1protocol_1_1witness__update__operation" kind="struct" language="C++" prot="public">
     <compoundname>graphene::protocol::witness_update_operation</compoundname>
     <basecompoundref refid="structgraphene_1_1protocol_1_1base__operation" prot="public" virt="non-virtual">graphene::protocol::base_operation</basecompoundref>
     <includes refid="protocol_2include_2graphene_2protocol_2witness_8hpp" local="no">witness.hpp</includes>
     <innerclass refid="structgraphene_1_1protocol_1_1witness__update__operation_1_1fee__params__t" prot="public">graphene::protocol::witness_update_operation::fee_params_t</innerclass>
-      <sectiondef kind="public-attrib">
+    <sectiondef kind="public-attrib">
       <memberdef kind="variable" id="structgraphene_1_1protocol_1_1witness__update__operation_1abdd5dd4175e70dbe4f7c45b4f401f1ec" prot="public" static="no" mutable="no">
         <type><ref refid="structgraphene_1_1protocol_1_1asset" kindref="compound">asset</ref></type>
         <definition>asset graphene::protocol::witness_update_operation::fee</definition>
         <argsstring></argsstring>
         <name>fee</name>
+        <qualifiedname>graphene::protocol::witness_update_operation::fee</qualifiedname>
         <briefdescription>
         </briefdescription>
         <detaileddescription>
@@ -24,6 +25,7 @@
         <definition>witness_id_type graphene::protocol::witness_update_operation::witness</definition>
         <argsstring></argsstring>
         <name>witness</name>
+        <qualifiedname>graphene::protocol::witness_update_operation::witness</qualifiedname>
         <briefdescription>
 <para>The witness object to update. </para>
         </briefdescription>
@@ -38,6 +40,7 @@
         <definition>account_id_type graphene::protocol::witness_update_operation::witness_account</definition>
         <argsstring></argsstring>
         <name>witness_account</name>
+        <qualifiedname>graphene::protocol::witness_update_operation::witness_account</qualifiedname>
         <briefdescription>
 <para>The account which owns the witness. This account pays the fee for this operation. </para>
         </briefdescription>
@@ -52,6 +55,7 @@
         <definition>optional&lt; string &gt; graphene::protocol::witness_update_operation::new_url</definition>
         <argsstring></argsstring>
         <name>new_url</name>
+        <qualifiedname>graphene::protocol::witness_update_operation::new_url</qualifiedname>
         <briefdescription>
 <para>The new URL. </para>
         </briefdescription>
@@ -66,6 +70,7 @@
         <definition>optional&lt; public_key_type &gt; graphene::protocol::witness_update_operation::new_signing_key</definition>
         <argsstring></argsstring>
         <name>new_signing_key</name>
+        <qualifiedname>graphene::protocol::witness_update_operation::new_signing_key</qualifiedname>
         <briefdescription>
 <para>The new block signing key. </para>
         </briefdescription>
@@ -75,13 +80,14 @@
         </inbodydescription>
         <location file="libraries/protocol/include/graphene/protocol/witness.hpp" line="70" column="16" bodyfile="libraries/protocol/include/graphene/protocol/witness.hpp" bodystart="70" bodyend="-1"/>
       </memberdef>
-      </sectiondef>
-      <sectiondef kind="public-func">
+    </sectiondef>
+    <sectiondef kind="public-func">
       <memberdef kind="function" id="structgraphene_1_1protocol_1_1witness__update__operation_1a043e74f7cb2114d0bbb44a79be9b373f" prot="public" static="no" const="yes" explicit="no" inline="yes" virt="non-virtual">
         <type>account_id_type</type>
         <definition>account_id_type graphene::protocol::witness_update_operation::fee_payer</definition>
         <argsstring>() const</argsstring>
         <name>fee_payer</name>
+        <qualifiedname>graphene::protocol::witness_update_operation::fee_payer</qualifiedname>
         <briefdescription>
         </briefdescription>
         <detaileddescription>
@@ -95,6 +101,7 @@
         <definition>void graphene::protocol::witness_update_operation::validate</definition>
         <argsstring>() const</argsstring>
         <name>validate</name>
+        <qualifiedname>graphene::protocol::witness_update_operation::validate</qualifiedname>
         <reimplements refid="structgraphene_1_1protocol_1_1base__operation_1a23d617a6fa0921d3f5b51dd5167e7a29">validate</reimplements>
         <briefdescription>
         </briefdescription>
@@ -104,28 +111,42 @@
         </inbodydescription>
         <location file="libraries/protocol/include/graphene/protocol/witness.hpp" line="73" column="23" bodyfile="libraries/protocol/witness.cpp" bodystart="36" bodyend="41"/>
       </memberdef>
-      </sectiondef>
+    </sectiondef>
     <briefdescription>
 <para>Update a witness object&apos;s URL and block signing key. </para>
     </briefdescription>
     <detaileddescription>
     </detaileddescription>
     <inheritancegraph>
+      <node id="2">
+        <label>graphene::protocol::base_operation</label>
+        <link refid="structgraphene_1_1protocol_1_1base__operation"/>
+      </node>
       <node id="1">
         <label>graphene::protocol::witness_update_operation</label>
         <link refid="structgraphene_1_1protocol_1_1witness__update__operation"/>
         <childnode refid="2" relation="public-inheritance">
         </childnode>
       </node>
+    </inheritancegraph>
+    <collaborationgraph>
+      <node id="5">
+        <label>fc::safe_base&lt; T, &gt;</label>
+        <link refid="structfc_1_1safe__base"/>
+      </node>
+      <node id="6">
+        <label>account_id_type</label>
+      </node>
+      <node id="3">
+        <label>graphene::protocol::asset</label>
+        <link refid="structgraphene_1_1protocol_1_1asset"/>
+        <childnode refid="4" relation="usage">
+          <edgelabel>amount</edgelabel>
+        </childnode>
+      </node>
       <node id="2">
         <label>graphene::protocol::base_operation</label>
         <link refid="structgraphene_1_1protocol_1_1base__operation"/>
-      </node>
-    </inheritancegraph>
-    <collaborationgraph>
-      <node id="6">
-        <label>fc::safe_base&lt; int64_t &gt;</label>
-        <link refid="structfc_1_1safe__base"/>
       </node>
       <node id="1">
         <label>graphene::protocol::witness_update_operation</label>
@@ -133,48 +154,34 @@
         <childnode refid="2" relation="public-inheritance">
         </childnode>
         <childnode refid="3" relation="usage">
-          <edgelabel>new_url</edgelabel>
-        </childnode>
-        <childnode refid="4" relation="usage">
           <edgelabel>fee</edgelabel>
         </childnode>
-        <childnode refid="7" relation="usage">
+        <childnode refid="6" relation="usage">
           <edgelabel>witness_account</edgelabel>
+        </childnode>
+        <childnode refid="7" relation="usage">
+          <edgelabel>new_url</edgelabel>
         </childnode>
         <childnode refid="8" relation="usage">
           <edgelabel>new_signing_key</edgelabel>
-        </childnode>
-      </node>
-      <node id="7">
-        <label>account_id_type</label>
-      </node>
-      <node id="5">
-        <label>fc::safe&lt; int64_t &gt;</label>
-        <link refid="structfc_1_1safe"/>
-        <childnode refid="6" relation="public-inheritance">
-        </childnode>
-      </node>
-      <node id="2">
-        <label>graphene::protocol::base_operation</label>
-        <link refid="structgraphene_1_1protocol_1_1base__operation"/>
-      </node>
-      <node id="3">
-        <label>fc::optional&lt; string &gt;</label>
-        <link refid="classfc_1_1optional"/>
-      </node>
-      <node id="4">
-        <label>graphene::protocol::asset</label>
-        <link refid="structgraphene_1_1protocol_1_1asset"/>
-        <childnode refid="5" relation="usage">
-          <edgelabel>amount</edgelabel>
         </childnode>
       </node>
       <node id="8">
         <label>fc::optional&lt; graphene::protocol::public_key_type &gt;</label>
         <link refid="classfc_1_1optional"/>
       </node>
+      <node id="7">
+        <label>fc::optional&lt; string &gt;</label>
+        <link refid="classfc_1_1optional"/>
+      </node>
+      <node id="4">
+        <label>fc::safe&lt; int64_t &gt;</label>
+        <link refid="structfc_1_1safe"/>
+        <childnode refid="5" relation="public-inheritance">
+        </childnode>
+      </node>
     </collaborationgraph>
-    <location file="libraries/protocol/include/graphene/protocol/witness.hpp" line="56" column="1" bodyfile="libraries/protocol/include/graphene/protocol/witness.hpp" bodystart="55" bodyend="74"/>
+    <location file="libraries/protocol/include/graphene/protocol/witness.hpp" line="55" column="4" bodyfile="libraries/protocol/include/graphene/protocol/witness.hpp" bodystart="56" bodyend="74"/>
     <listofallmembers>
       <member refid="structgraphene_1_1protocol_1_1base__operation_1aaccb0fa71ee529cf62324baaa99988fe" prot="public" virt="non-virtual"><scope>graphene::protocol::witness_update_operation</scope><name>calculate_data_fee</name></member>
       <member refid="structgraphene_1_1protocol_1_1base__operation_1a0be44badcee9a648413eb906dac1d3b3" prot="public" virt="non-virtual"><scope>graphene::protocol::witness_update_operation</scope><name>calculate_fee</name></member>

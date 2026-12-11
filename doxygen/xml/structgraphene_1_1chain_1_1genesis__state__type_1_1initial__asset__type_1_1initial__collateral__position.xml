@@ -1,14 +1,15 @@
 <?xml version='1.0' encoding='UTF-8' standalone='no'?>
-<doxygen xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="compound.xsd" version="1.8.17">
+<doxygen xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="compound.xsd" version="1.9.8" xml:lang="en-US">
   <compounddef id="structgraphene_1_1chain_1_1genesis__state__type_1_1initial__asset__type_1_1initial__collateral__position" kind="struct" language="C++" prot="public">
     <compoundname>graphene::chain::genesis_state_type::initial_asset_type::initial_collateral_position</compoundname>
     <includes refid="genesis__state_8hpp" local="no">genesis_state.hpp</includes>
-      <sectiondef kind="public-attrib">
+    <sectiondef kind="public-attrib">
       <memberdef kind="variable" id="structgraphene_1_1chain_1_1genesis__state__type_1_1initial__asset__type_1_1initial__collateral__position_1a188b5339c59eefc0bcd0143596ed80eb" prot="public" static="no" mutable="no">
         <type><ref refid="classgraphene_1_1protocol_1_1address" kindref="compound">address</ref></type>
         <definition>address graphene::chain::genesis_state_type::initial_asset_type::initial_collateral_position::owner</definition>
         <argsstring></argsstring>
         <name>owner</name>
+        <qualifiedname>graphene::chain::genesis_state_type::initial_asset_type::initial_collateral_position::owner</qualifiedname>
         <briefdescription>
         </briefdescription>
         <detaileddescription>
@@ -22,6 +23,7 @@
         <definition>share_type graphene::chain::genesis_state_type::initial_asset_type::initial_collateral_position::collateral</definition>
         <argsstring></argsstring>
         <name>collateral</name>
+        <qualifiedname>graphene::chain::genesis_state_type::initial_asset_type::initial_collateral_position::collateral</qualifiedname>
         <briefdescription>
         </briefdescription>
         <detaileddescription>
@@ -35,6 +37,7 @@
         <definition>share_type graphene::chain::genesis_state_type::initial_asset_type::initial_collateral_position::debt</definition>
         <argsstring></argsstring>
         <name>debt</name>
+        <qualifiedname>graphene::chain::genesis_state_type::initial_asset_type::initial_collateral_position::debt</qualifiedname>
         <briefdescription>
         </briefdescription>
         <detaileddescription>
@@ -43,7 +46,7 @@
         </inbodydescription>
         <location file="libraries/chain/include/graphene/chain/genesis_state.hpp" line="60" column="21" bodyfile="libraries/chain/include/graphene/chain/genesis_state.hpp" bodystart="60" bodyend="-1"/>
       </memberdef>
-      </sectiondef>
+    </sectiondef>
     <briefdescription>
     </briefdescription>
     <detaileddescription>
@@ -54,13 +57,18 @@
         <link refid="classfc_1_1ripemd160"/>
       </node>
       <node id="5">
-        <label>fc::safe_base&lt; int64_t &gt;</label>
+        <label>fc::safe_base&lt; T, &gt;</label>
         <link refid="structfc_1_1safe__base"/>
       </node>
-      <node id="4">
-        <label>fc::safe&lt; int64_t &gt;</label>
-        <link refid="structfc_1_1safe"/>
-        <childnode refid="5" relation="public-inheritance">
+      <node id="1">
+        <label>graphene::chain::genesis_state_type::initial_asset_type::initial_collateral_position</label>
+        <link refid="structgraphene_1_1chain_1_1genesis__state__type_1_1initial__asset__type_1_1initial__collateral__position"/>
+        <childnode refid="2" relation="usage">
+          <edgelabel>owner</edgelabel>
+        </childnode>
+        <childnode refid="4" relation="usage">
+          <edgelabel>collateral</edgelabel>
+          <edgelabel>debt</edgelabel>
         </childnode>
       </node>
       <node id="2">
@@ -70,19 +78,14 @@
           <edgelabel>addr</edgelabel>
         </childnode>
       </node>
-      <node id="1">
-        <label>graphene::chain::genesis_state_type::initial_asset_type::initial_collateral_position</label>
-        <link refid="structgraphene_1_1chain_1_1genesis__state__type_1_1initial__asset__type_1_1initial__collateral__position"/>
-        <childnode refid="2" relation="usage">
-          <edgelabel>owner</edgelabel>
-        </childnode>
-        <childnode refid="4" relation="usage">
-          <edgelabel>debt</edgelabel>
-          <edgelabel>collateral</edgelabel>
+      <node id="4">
+        <label>fc::safe&lt; int64_t &gt;</label>
+        <link refid="structfc_1_1safe"/>
+        <childnode refid="5" relation="public-inheritance">
         </childnode>
       </node>
     </collaborationgraph>
-    <location file="libraries/chain/include/graphene/chain/genesis_state.hpp" line="57" column="40" bodyfile="libraries/chain/include/graphene/chain/genesis_state.hpp" bodystart="57" bodyend="61"/>
+    <location file="libraries/chain/include/graphene/chain/genesis_state.hpp" line="57" column="7" bodyfile="libraries/chain/include/graphene/chain/genesis_state.hpp" bodystart="57" bodyend="61"/>
     <listofallmembers>
       <member refid="structgraphene_1_1chain_1_1genesis__state__type_1_1initial__asset__type_1_1initial__collateral__position_1ad6f9decc268c4f9f193d9d987f204735" prot="public" virt="non-virtual"><scope>graphene::chain::genesis_state_type::initial_asset_type::initial_collateral_position</scope><name>collateral</name></member>
       <member refid="structgraphene_1_1chain_1_1genesis__state__type_1_1initial__asset__type_1_1initial__collateral__position_1ad7a152c243ca4bd0d9b22e780a1950be" prot="public" virt="non-virtual"><scope>graphene::chain::genesis_state_type::initial_asset_type::initial_collateral_position</scope><name>debt</name></member>

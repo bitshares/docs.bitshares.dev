@@ -1,12 +1,13 @@
 <?xml version='1.0' encoding='UTF-8' standalone='no'?>
-<doxygen xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="compound.xsd" version="1.8.17">
+<doxygen xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="compound.xsd" version="1.9.8" xml:lang="en-US">
   <compounddef id="classfc_1_1spin__yield__lock" kind="class" language="C++" prot="public">
     <compoundname>fc::spin_yield_lock</compoundname>
     <includes refid="spin__yield__lock_8hpp" local="no">spin_yield_lock.hpp</includes>
-      <sectiondef kind="private-type">
+    <sectiondef kind="private-type">
       <memberdef kind="enum" id="classfc_1_1spin__yield__lock_1a43fa8d6a058deda213d7c501e2c96b10" prot="private" static="no" strong="no">
         <type></type>
         <name>lock_store</name>
+        <qualifiedname>fc::spin_yield_lock::lock_store</qualifiedname>
         <enumvalue id="classfc_1_1spin__yield__lock_1a43fa8d6a058deda213d7c501e2c96b10a913d91ddbe281204b4762c3a89394c70" prot="private">
           <name>locked</name>
           <briefdescription>
@@ -27,15 +28,16 @@
         </detaileddescription>
         <inbodydescription>
         </inbodydescription>
-        <location file="libraries/fc/include/fc/thread/spin_yield_lock.hpp" line="30" column="22" bodyfile="libraries/fc/include/fc/thread/spin_yield_lock.hpp" bodystart="30" bodyend="30"/>
+        <location file="libraries/fc/include/fc/thread/spin_yield_lock.hpp" line="30" column="7" bodyfile="libraries/fc/include/fc/thread/spin_yield_lock.hpp" bodystart="30" bodyend="30"/>
       </memberdef>
-      </sectiondef>
-      <sectiondef kind="private-attrib">
+    </sectiondef>
+    <sectiondef kind="private-attrib">
       <memberdef kind="variable" id="classfc_1_1spin__yield__lock_1adca9135036a0287c4a2f8573c4f04c10" prot="private" static="no" mutable="no">
         <type>int</type>
         <definition>int fc::spin_yield_lock::_lock</definition>
         <argsstring></argsstring>
         <name>_lock</name>
+        <qualifiedname>fc::spin_yield_lock::_lock</qualifiedname>
         <briefdescription>
         </briefdescription>
         <detaileddescription>
@@ -44,13 +46,14 @@
         </inbodydescription>
         <location file="libraries/fc/include/fc/thread/spin_yield_lock.hpp" line="31" column="11" bodyfile="libraries/fc/include/fc/thread/spin_yield_lock.hpp" bodystart="31" bodyend="-1"/>
       </memberdef>
-      </sectiondef>
-      <sectiondef kind="public-func">
+    </sectiondef>
+    <sectiondef kind="public-func">
       <memberdef kind="function" id="classfc_1_1spin__yield__lock_1a83bdef9ef38336137f76cb7a7898306d" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
         <type></type>
         <definition>fc::spin_yield_lock::spin_yield_lock</definition>
         <argsstring>()</argsstring>
         <name>spin_yield_lock</name>
+        <qualifiedname>fc::spin_yield_lock::spin_yield_lock</qualifiedname>
         <briefdescription>
         </briefdescription>
         <detaileddescription>
@@ -64,6 +67,7 @@
         <definition>bool fc::spin_yield_lock::try_lock</definition>
         <argsstring>()</argsstring>
         <name>try_lock</name>
+        <qualifiedname>fc::spin_yield_lock::try_lock</qualifiedname>
         <briefdescription>
         </briefdescription>
         <detaileddescription>
@@ -77,6 +81,7 @@
         <definition>bool fc::spin_yield_lock::try_lock_for</definition>
         <argsstring>(const microseconds &amp;rel_time)</argsstring>
         <name>try_lock_for</name>
+        <qualifiedname>fc::spin_yield_lock::try_lock_for</qualifiedname>
         <param>
           <type>const <ref refid="classfc_1_1microseconds" kindref="compound">microseconds</ref> &amp;</type>
           <declname>rel_time</declname>
@@ -94,6 +99,7 @@
         <definition>bool fc::spin_yield_lock::try_lock_until</definition>
         <argsstring>(const time_point &amp;abs_time)</argsstring>
         <name>try_lock_until</name>
+        <qualifiedname>fc::spin_yield_lock::try_lock_until</qualifiedname>
         <param>
           <type>const <ref refid="classfc_1_1time__point" kindref="compound">time_point</ref> &amp;</type>
           <declname>abs_time</declname>
@@ -111,6 +117,7 @@
         <definition>void fc::spin_yield_lock::lock</definition>
         <argsstring>()</argsstring>
         <name>lock</name>
+        <qualifiedname>fc::spin_yield_lock::lock</qualifiedname>
         <briefdescription>
         </briefdescription>
         <detaileddescription>
@@ -124,6 +131,7 @@
         <definition>void fc::spin_yield_lock::unlock</definition>
         <argsstring>()</argsstring>
         <name>unlock</name>
+        <qualifiedname>fc::spin_yield_lock::unlock</qualifiedname>
         <briefdescription>
         </briefdescription>
         <detaileddescription>
@@ -132,7 +140,7 @@
         </inbodydescription>
         <location file="libraries/fc/include/fc/thread/spin_yield_lock.hpp" line="27" column="12" bodyfile="libraries/fc/src/thread/spin_yield_lock.cpp" bodystart="45" bodyend="48"/>
       </memberdef>
-      </sectiondef>
+    </sectiondef>
     <briefdescription>
 <para>modified spin-lock that yields on failure, but becomes a &apos;spin lock&apos; if there are no other tasks to yield to. </para>
     </briefdescription>
@@ -141,7 +149,7 @@
 <para>This <ref refid="classfc_1_1spin__yield__lock" kindref="compound">spin_yield_lock</ref> does not block the current thread, but instead attempts to use an atomic operation to aquire the lock. If unsuccessful, then it yields to other tasks before trying again. If there are no other tasks then yield is a no-op and <ref refid="classfc_1_1spin__yield__lock" kindref="compound">spin_yield_lock</ref> becomes a spin-lock. <linebreak/>
  </para>
     </detaileddescription>
-    <location file="libraries/fc/include/fc/thread/spin_yield_lock.hpp" line="20" column="24" bodyfile="libraries/fc/include/fc/thread/spin_yield_lock.hpp" bodystart="20" bodyend="32"/>
+    <location file="libraries/fc/include/fc/thread/spin_yield_lock.hpp" line="20" column="3" bodyfile="libraries/fc/include/fc/thread/spin_yield_lock.hpp" bodystart="20" bodyend="32"/>
     <listofallmembers>
       <member refid="classfc_1_1spin__yield__lock_1adca9135036a0287c4a2f8573c4f04c10" prot="private" virt="non-virtual"><scope>fc::spin_yield_lock</scope><name>_lock</name></member>
       <member refid="classfc_1_1spin__yield__lock_1ac3cd1fdfd2178f1a853b198c0376cce2" prot="public" virt="non-virtual"><scope>fc::spin_yield_lock</scope><name>lock</name></member>

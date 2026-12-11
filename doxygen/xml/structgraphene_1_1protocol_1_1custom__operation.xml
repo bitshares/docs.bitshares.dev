@@ -1,16 +1,17 @@
 <?xml version='1.0' encoding='UTF-8' standalone='no'?>
-<doxygen xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="compound.xsd" version="1.8.17">
+<doxygen xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="compound.xsd" version="1.9.8" xml:lang="en-US">
   <compounddef id="structgraphene_1_1protocol_1_1custom__operation" kind="struct" language="C++" prot="public">
     <compoundname>graphene::protocol::custom_operation</compoundname>
     <basecompoundref refid="structgraphene_1_1protocol_1_1base__operation" prot="public" virt="non-virtual">graphene::protocol::base_operation</basecompoundref>
     <includes refid="custom_8hpp" local="no">custom.hpp</includes>
     <innerclass refid="structgraphene_1_1protocol_1_1custom__operation_1_1fee__params__t" prot="public">graphene::protocol::custom_operation::fee_params_t</innerclass>
-      <sectiondef kind="public-attrib">
+    <sectiondef kind="public-attrib">
       <memberdef kind="variable" id="structgraphene_1_1protocol_1_1custom__operation_1a8caf7ca431eeb2a88f79fa5de9281787" prot="public" static="no" mutable="no">
         <type><ref refid="structgraphene_1_1protocol_1_1asset" kindref="compound">asset</ref></type>
         <definition>asset graphene::protocol::custom_operation::fee</definition>
         <argsstring></argsstring>
         <name>fee</name>
+        <qualifiedname>graphene::protocol::custom_operation::fee</qualifiedname>
         <briefdescription>
         </briefdescription>
         <detaileddescription>
@@ -24,6 +25,7 @@
         <definition>account_id_type graphene::protocol::custom_operation::payer</definition>
         <argsstring></argsstring>
         <name>payer</name>
+        <qualifiedname>graphene::protocol::custom_operation::payer</qualifiedname>
         <briefdescription>
         </briefdescription>
         <detaileddescription>
@@ -37,6 +39,7 @@
         <definition>flat_set&lt;account_id_type&gt; graphene::protocol::custom_operation::required_auths</definition>
         <argsstring></argsstring>
         <name>required_auths</name>
+        <qualifiedname>graphene::protocol::custom_operation::required_auths</qualifiedname>
         <briefdescription>
         </briefdescription>
         <detaileddescription>
@@ -50,6 +53,7 @@
         <definition>uint16_t graphene::protocol::custom_operation::id</definition>
         <argsstring></argsstring>
         <name>id</name>
+        <qualifiedname>graphene::protocol::custom_operation::id</qualifiedname>
         <initializer>= 0</initializer>
         <briefdescription>
         </briefdescription>
@@ -64,6 +68,7 @@
         <definition>vector&lt;char&gt; graphene::protocol::custom_operation::data</definition>
         <argsstring></argsstring>
         <name>data</name>
+        <qualifiedname>graphene::protocol::custom_operation::data</qualifiedname>
         <briefdescription>
         </briefdescription>
         <detaileddescription>
@@ -72,13 +77,14 @@
         </inbodydescription>
         <location file="libraries/protocol/include/graphene/protocol/custom.hpp" line="49" column="27" bodyfile="libraries/protocol/include/graphene/protocol/custom.hpp" bodystart="49" bodyend="-1"/>
       </memberdef>
-      </sectiondef>
-      <sectiondef kind="public-func">
+    </sectiondef>
+    <sectiondef kind="public-func">
       <memberdef kind="function" id="structgraphene_1_1protocol_1_1custom__operation_1a24036f9fb150f0be9babe36776d2363e" prot="public" static="no" const="yes" explicit="no" inline="yes" virt="non-virtual">
         <type>account_id_type</type>
         <definition>account_id_type graphene::protocol::custom_operation::fee_payer</definition>
         <argsstring>() const</argsstring>
         <name>fee_payer</name>
+        <qualifiedname>graphene::protocol::custom_operation::fee_payer</qualifiedname>
         <briefdescription>
         </briefdescription>
         <detaileddescription>
@@ -92,6 +98,7 @@
         <definition>void graphene::protocol::custom_operation::validate</definition>
         <argsstring>() const</argsstring>
         <name>validate</name>
+        <qualifiedname>graphene::protocol::custom_operation::validate</qualifiedname>
         <reimplements refid="structgraphene_1_1protocol_1_1base__operation_1a23d617a6fa0921d3f5b51dd5167e7a29">validate</reimplements>
         <briefdescription>
         </briefdescription>
@@ -106,6 +113,7 @@
         <definition>share_type graphene::protocol::custom_operation::calculate_fee</definition>
         <argsstring>(const fee_params_t &amp;k) const</argsstring>
         <name>calculate_fee</name>
+        <qualifiedname>graphene::protocol::custom_operation::calculate_fee</qualifiedname>
         <param>
           <type>const <ref refid="structgraphene_1_1protocol_1_1custom__operation_1_1fee__params__t" kindref="compound">fee_params_t</ref> &amp;</type>
           <declname>k</declname>
@@ -123,6 +131,7 @@
         <definition>void graphene::protocol::custom_operation::get_required_active_authorities</definition>
         <argsstring>(flat_set&lt; account_id_type &gt; &amp;auths) const</argsstring>
         <name>get_required_active_authorities</name>
+        <qualifiedname>graphene::protocol::custom_operation::get_required_active_authorities</qualifiedname>
         <reimplements refid="structgraphene_1_1protocol_1_1base__operation_1a89ed7c6e7da93cd99bb41bc8d7e2627b">get_required_active_authorities</reimplements>
         <param>
           <type>flat_set&lt; account_id_type &gt; &amp;</type>
@@ -136,7 +145,7 @@
         </inbodydescription>
         <location file="libraries/protocol/include/graphene/protocol/custom.hpp" line="54" column="25" bodyfile="libraries/protocol/include/graphene/protocol/custom.hpp" bodystart="54" bodyend="56"/>
       </memberdef>
-      </sectiondef>
+    </sectiondef>
     <briefdescription>
 <para>provides a generic way to add higher level protocols on top of witness consensus </para>
     </briefdescription>
@@ -156,28 +165,15 @@
       </node>
     </inheritancegraph>
     <collaborationgraph>
-      <node id="6">
-        <label>vector&lt; char &gt;</label>
-      </node>
       <node id="5">
-        <label>fc::safe_base&lt; int64_t &gt;</label>
+        <label>fc::safe_base&lt; T, &gt;</label>
         <link refid="structfc_1_1safe__base"/>
       </node>
       <node id="7">
-        <label>account_id_type</label>
-      </node>
-      <node id="8">
         <label>flat_set&lt; account_id_type &gt;</label>
       </node>
-      <node id="4">
-        <label>fc::safe&lt; int64_t &gt;</label>
-        <link refid="structfc_1_1safe"/>
-        <childnode refid="5" relation="public-inheritance">
-        </childnode>
-      </node>
-      <node id="2">
-        <label>graphene::protocol::base_operation</label>
-        <link refid="structgraphene_1_1protocol_1_1base__operation"/>
+      <node id="6">
+        <label>account_id_type</label>
       </node>
       <node id="3">
         <label>graphene::protocol::asset</label>
@@ -185,6 +181,10 @@
         <childnode refid="4" relation="usage">
           <edgelabel>amount</edgelabel>
         </childnode>
+      </node>
+      <node id="2">
+        <label>graphene::protocol::base_operation</label>
+        <link refid="structgraphene_1_1protocol_1_1base__operation"/>
       </node>
       <node id="1">
         <label>graphene::protocol::custom_operation</label>
@@ -195,17 +195,26 @@
           <edgelabel>fee</edgelabel>
         </childnode>
         <childnode refid="6" relation="usage">
-          <edgelabel>data</edgelabel>
-        </childnode>
-        <childnode refid="7" relation="usage">
           <edgelabel>payer</edgelabel>
         </childnode>
-        <childnode refid="8" relation="usage">
+        <childnode refid="7" relation="usage">
           <edgelabel>required_auths</edgelabel>
         </childnode>
+        <childnode refid="8" relation="usage">
+          <edgelabel>data</edgelabel>
+        </childnode>
+      </node>
+      <node id="4">
+        <label>fc::safe&lt; int64_t &gt;</label>
+        <link refid="structfc_1_1safe"/>
+        <childnode refid="5" relation="public-inheritance">
+        </childnode>
+      </node>
+      <node id="8">
+        <label>vector&lt; char &gt;</label>
       </node>
     </collaborationgraph>
-    <location file="libraries/protocol/include/graphene/protocol/custom.hpp" line="39" column="1" bodyfile="libraries/protocol/include/graphene/protocol/custom.hpp" bodystart="38" bodyend="57"/>
+    <location file="libraries/protocol/include/graphene/protocol/custom.hpp" line="38" column="4" bodyfile="libraries/protocol/include/graphene/protocol/custom.hpp" bodystart="39" bodyend="57"/>
     <listofallmembers>
       <member refid="structgraphene_1_1protocol_1_1base__operation_1aaccb0fa71ee529cf62324baaa99988fe" prot="public" virt="non-virtual"><scope>graphene::protocol::custom_operation</scope><name>calculate_data_fee</name></member>
       <member refid="structgraphene_1_1protocol_1_1custom__operation_1ae7994a2704b854d95125be5ecc70c309" prot="public" virt="non-virtual"><scope>graphene::protocol::custom_operation</scope><name>calculate_fee</name></member>

@@ -1,13 +1,14 @@
 <?xml version='1.0' encoding='UTF-8' standalone='no'?>
-<doxygen xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="compound.xsd" version="1.8.17">
+<doxygen xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="compound.xsd" version="1.9.8" xml:lang="en-US">
   <compounddef id="classgraphene_1_1app_1_1detail_1_1deduplicator" kind="class" language="C++" prot="public">
     <compoundname>graphene::app::detail::deduplicator</compoundname>
-      <sectiondef kind="private-attrib">
+    <sectiondef kind="private-attrib">
       <memberdef kind="variable" id="classgraphene_1_1app_1_1detail_1_1deduplicator_1a99f5d096c5fdafcca2ed52ba4cefb3c6" prot="private" static="no" mutable="no">
         <type>boost::container::flat_set&lt; std::string &gt;</type>
         <definition>boost::container::flat_set&lt;std::string&gt; graphene::app::detail::deduplicator::seen</definition>
         <argsstring></argsstring>
         <name>seen</name>
+        <qualifiedname>graphene::app::detail::deduplicator::seen</qualifiedname>
         <briefdescription>
         </briefdescription>
         <detaileddescription>
@@ -16,26 +17,28 @@
         </inbodydescription>
         <location file="libraries/app/config_util.cpp" line="66" column="31" bodyfile="libraries/app/config_util.cpp" bodystart="66" bodyend="-1"/>
       </memberdef>
-      <memberdef kind="variable" id="classgraphene_1_1app_1_1detail_1_1deduplicator_1a4321600c8f972247afa7e7ac8f06bfb2" prot="private" static="no" mutable="no">
+      <memberdef kind="variable" id="classgraphene_1_1app_1_1detail_1_1deduplicator_1ae5c68a22ba4ae677f11ff14606356b7a" prot="private" static="no" mutable="no">
         <type>const boost::shared_ptr&lt; bpo::option_description &gt;(*</type>
-        <definition>const boost::shared_ptr&lt;bpo::option_description&gt;(* graphene::app::detail::deduplicator::modifier) (const boost::shared_ptr&lt; bpo::option_description &gt; &amp;)</definition>
+        <definition>const boost::shared_ptr&lt; bpo::option_description &gt;(* graphene::app::detail::deduplicator::modifier) (const boost::shared_ptr&lt; bpo::option_description &gt; &amp;)</definition>
         <argsstring>)(const boost::shared_ptr&lt; bpo::option_description &gt; &amp;)</argsstring>
         <name>modifier</name>
+        <qualifiedname>graphene::app::detail::deduplicator::modifier</qualifiedname>
         <briefdescription>
         </briefdescription>
         <detaileddescription>
         </detaileddescription>
         <inbodydescription>
         </inbodydescription>
-        <location file="libraries/app/config_util.cpp" line="66" column="31" bodyfile="libraries/app/config_util.cpp" bodystart="67" bodyend="-1"/>
+        <location file="libraries/app/config_util.cpp" line="67" column="4" bodyfile="libraries/app/config_util.cpp" bodystart="67" bodyend="-1"/>
       </memberdef>
-      </sectiondef>
-      <sectiondef kind="public-func">
+    </sectiondef>
+    <sectiondef kind="public-func">
       <memberdef kind="function" id="classgraphene_1_1app_1_1detail_1_1deduplicator_1af96142723b0211d78abf02550c390dd3" prot="public" static="no" const="no" explicit="no" inline="yes" virt="non-virtual">
         <type></type>
         <definition>graphene::app::detail::deduplicator::deduplicator</definition>
         <argsstring>()</argsstring>
         <name>deduplicator</name>
+        <qualifiedname>graphene::app::detail::deduplicator::deduplicator</qualifiedname>
         <briefdescription>
         </briefdescription>
         <detaileddescription>
@@ -49,6 +52,7 @@
         <definition>graphene::app::detail::deduplicator::deduplicator</definition>
         <argsstring>(const boost::shared_ptr&lt; bpo::option_description &gt;(*mod_fn)(const boost::shared_ptr&lt; bpo::option_description &gt; &amp;))</argsstring>
         <name>deduplicator</name>
+        <qualifiedname>graphene::app::detail::deduplicator::deduplicator</qualifiedname>
         <param>
           <type>const boost::shared_ptr&lt; bpo::option_description &gt;(*)(const boost::shared_ptr&lt; bpo::option_description &gt; &amp;)</type>
           <declname>mod_fn</declname>
@@ -61,11 +65,12 @@
         </inbodydescription>
         <location file="libraries/app/config_util.cpp" line="53" column="4" bodyfile="libraries/app/config_util.cpp" bodystart="53" bodyend="54"/>
       </memberdef>
-      <memberdef kind="function" id="classgraphene_1_1app_1_1detail_1_1deduplicator_1ac5dc9397eab59869a0e834a7618c952c" prot="public" static="no" const="no" explicit="no" inline="yes" virt="non-virtual">
+      <memberdef kind="function" id="classgraphene_1_1app_1_1detail_1_1deduplicator_1ad10b7e9d5b5b3fe56d9b394806ff0c8c" prot="public" static="no" const="no" explicit="no" inline="yes" virt="non-virtual">
         <type>const boost::shared_ptr&lt; bpo::option_description &gt;</type>
-        <definition>const boost::shared_ptr&lt;bpo::option_description&gt; graphene::app::detail::deduplicator::next</definition>
+        <definition>const boost::shared_ptr&lt; bpo::option_description &gt; graphene::app::detail::deduplicator::next</definition>
         <argsstring>(const boost::shared_ptr&lt; bpo::option_description &gt; &amp;o)</argsstring>
         <name>next</name>
+        <qualifiedname>graphene::app::detail::deduplicator::next</qualifiedname>
         <param>
           <type>const boost::shared_ptr&lt; bpo::option_description &gt; &amp;</type>
           <declname>o</declname>
@@ -78,17 +83,17 @@
         </inbodydescription>
         <location file="libraries/app/config_util.cpp" line="56" column="28" bodyfile="libraries/app/config_util.cpp" bodystart="56" bodyend="63"/>
       </memberdef>
-      </sectiondef>
+    </sectiondef>
     <briefdescription>
     </briefdescription>
     <detaileddescription>
     </detaileddescription>
-    <location file="libraries/app/config_util.cpp" line="49" column="1" bodyfile="libraries/app/config_util.cpp" bodystart="48" bodyend="68"/>
+    <location file="libraries/app/config_util.cpp" line="48" column="1" bodyfile="libraries/app/config_util.cpp" bodystart="49" bodyend="68"/>
     <listofallmembers>
       <member refid="classgraphene_1_1app_1_1detail_1_1deduplicator_1af96142723b0211d78abf02550c390dd3" prot="public" virt="non-virtual"><scope>graphene::app::detail::deduplicator</scope><name>deduplicator</name></member>
       <member refid="classgraphene_1_1app_1_1detail_1_1deduplicator_1a9c7d096e78189fcb324a8c97332feede" prot="public" virt="non-virtual"><scope>graphene::app::detail::deduplicator</scope><name>deduplicator</name></member>
-      <member refid="classgraphene_1_1app_1_1detail_1_1deduplicator_1a4321600c8f972247afa7e7ac8f06bfb2" prot="private" virt="non-virtual"><scope>graphene::app::detail::deduplicator</scope><name>modifier</name></member>
-      <member refid="classgraphene_1_1app_1_1detail_1_1deduplicator_1ac5dc9397eab59869a0e834a7618c952c" prot="public" virt="non-virtual"><scope>graphene::app::detail::deduplicator</scope><name>next</name></member>
+      <member refid="classgraphene_1_1app_1_1detail_1_1deduplicator_1ae5c68a22ba4ae677f11ff14606356b7a" prot="private" virt="non-virtual"><scope>graphene::app::detail::deduplicator</scope><name>modifier</name></member>
+      <member refid="classgraphene_1_1app_1_1detail_1_1deduplicator_1ad10b7e9d5b5b3fe56d9b394806ff0c8c" prot="public" virt="non-virtual"><scope>graphene::app::detail::deduplicator</scope><name>next</name></member>
       <member refid="classgraphene_1_1app_1_1detail_1_1deduplicator_1a99f5d096c5fdafcca2ed52ba4cefb3c6" prot="private" virt="non-virtual"><scope>graphene::app::detail::deduplicator</scope><name>seen</name></member>
     </listofallmembers>
   </compounddef>

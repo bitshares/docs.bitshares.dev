@@ -1,14 +1,15 @@
 <?xml version='1.0' encoding='UTF-8' standalone='no'?>
-<doxygen xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="compound.xsd" version="1.8.17">
+<doxygen xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="compound.xsd" version="1.9.8" xml:lang="en-US">
   <compounddef id="structfc_1_1detail_1_1specific__data__info" kind="struct" language="C++" prot="public">
     <compoundname>fc::detail::specific_data_info</compoundname>
     <includes refid="task_8hpp" local="no">task.hpp</includes>
-      <sectiondef kind="public-attrib">
+    <sectiondef kind="public-attrib">
       <memberdef kind="variable" id="structfc_1_1detail_1_1specific__data__info_1a24aa625d5e35ed5c958eeb5435359a5e" prot="public" static="no" mutable="no">
         <type>void *</type>
         <definition>void* fc::detail::specific_data_info::value</definition>
         <argsstring></argsstring>
         <name>value</name>
+        <qualifiedname>fc::detail::specific_data_info::value</qualifiedname>
         <briefdescription>
         </briefdescription>
         <detaileddescription>
@@ -22,6 +23,7 @@
         <definition>void(* fc::detail::specific_data_info::cleanup) (void *)</definition>
         <argsstring>)(void *)</argsstring>
         <name>cleanup</name>
+        <qualifiedname>fc::detail::specific_data_info::cleanup</qualifiedname>
         <briefdescription>
         </briefdescription>
         <detaileddescription>
@@ -30,13 +32,14 @@
         </inbodydescription>
         <location file="libraries/fc/include/fc/thread/task.hpp" line="18" column="10" bodyfile="libraries/fc/include/fc/thread/task.hpp" bodystart="18" bodyend="-1"/>
       </memberdef>
-      </sectiondef>
-      <sectiondef kind="public-func">
+    </sectiondef>
+    <sectiondef kind="public-func">
       <memberdef kind="function" id="structfc_1_1detail_1_1specific__data__info_1a6e3d7ef4905c956ce7aa464a4aabe4e9" prot="public" static="no" const="no" explicit="no" inline="yes" virt="non-virtual">
         <type></type>
         <definition>fc::detail::specific_data_info::specific_data_info</definition>
         <argsstring>()</argsstring>
         <name>specific_data_info</name>
+        <qualifiedname>fc::detail::specific_data_info::specific_data_info</qualifiedname>
         <briefdescription>
         </briefdescription>
         <detaileddescription>
@@ -50,6 +53,7 @@
         <definition>fc::detail::specific_data_info::specific_data_info</definition>
         <argsstring>(void *value, void(*cleanup)(void *))</argsstring>
         <name>specific_data_info</name>
+        <qualifiedname>fc::detail::specific_data_info::specific_data_info</qualifiedname>
         <param>
           <type>void *</type>
           <declname>value</declname>
@@ -66,12 +70,12 @@
         </inbodydescription>
         <location file="libraries/fc/include/fc/thread/task.hpp" line="23" column="10" bodyfile="libraries/fc/include/fc/thread/task.hpp" bodystart="23" bodyend="26"/>
       </memberdef>
-      </sectiondef>
+    </sectiondef>
     <briefdescription>
     </briefdescription>
     <detaileddescription>
     </detaileddescription>
-    <location file="libraries/fc/include/fc/thread/task.hpp" line="16" column="1" bodyfile="libraries/fc/include/fc/thread/task.hpp" bodystart="15" bodyend="27"/>
+    <location file="libraries/fc/include/fc/thread/task.hpp" line="15" column="7" bodyfile="libraries/fc/include/fc/thread/task.hpp" bodystart="16" bodyend="27"/>
     <listofallmembers>
       <member refid="structfc_1_1detail_1_1specific__data__info_1a2b36bc0de39b35b5f42949a3cf9c30a1" prot="public" virt="non-virtual"><scope>fc::detail::specific_data_info</scope><name>cleanup</name></member>
       <member refid="structfc_1_1detail_1_1specific__data__info_1a6e3d7ef4905c956ce7aa464a4aabe4e9" prot="public" virt="non-virtual"><scope>fc::detail::specific_data_info</scope><name>specific_data_info</name></member>

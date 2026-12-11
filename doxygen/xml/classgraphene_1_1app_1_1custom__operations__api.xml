@@ -1,29 +1,31 @@
 <?xml version='1.0' encoding='UTF-8' standalone='no'?>
-<doxygen xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="compound.xsd" version="1.8.17">
+<doxygen xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="compound.xsd" version="1.9.8" xml:lang="en-US">
   <compounddef id="classgraphene_1_1app_1_1custom__operations__api" kind="class" language="C++" prot="public">
     <compoundname>graphene::app::custom_operations_api</compoundname>
     <includes refid="app_2include_2graphene_2app_2api_8hpp" local="no">api.hpp</includes>
-      <sectiondef kind="private-attrib">
+    <sectiondef kind="private-attrib">
       <memberdef kind="variable" id="classgraphene_1_1app_1_1custom__operations__api_1a0d9c0b4a55e27dfa408a03b4757e2264" prot="private" static="no" mutable="no">
         <type><ref refid="classgraphene_1_1app_1_1application" kindref="compound">application</ref> &amp;</type>
         <definition>application&amp; graphene::app::custom_operations_api::_app</definition>
         <argsstring></argsstring>
         <name>_app</name>
+        <qualifiedname>graphene::app::custom_operations_api::_app</qualifiedname>
         <briefdescription>
         </briefdescription>
         <detaileddescription>
         </detaileddescription>
         <inbodydescription>
         </inbodydescription>
-        <location file="libraries/app/include/graphene/app/api.hpp" line="691" column="19" bodyfile="libraries/app/include/graphene/app/api.hpp" bodystart="691" bodyend="-1"/>
+        <location file="libraries/app/include/graphene/app/api.hpp" line="744" column="19" bodyfile="libraries/app/include/graphene/app/api.hpp" bodystart="744" bodyend="-1"/>
       </memberdef>
-      </sectiondef>
-      <sectiondef kind="public-func">
+    </sectiondef>
+    <sectiondef kind="public-func">
       <memberdef kind="function" id="classgraphene_1_1app_1_1custom__operations__api_1a5700459ed2913c05f10ef9e4eacf2b1b" prot="public" static="no" const="no" explicit="yes" inline="no" virt="non-virtual">
         <type></type>
         <definition>graphene::app::custom_operations_api::custom_operations_api</definition>
         <argsstring>(application &amp;app)</argsstring>
         <name>custom_operations_api</name>
+        <qualifiedname>graphene::app::custom_operations_api::custom_operations_api</qualifiedname>
         <param>
           <type><ref refid="classgraphene_1_1app_1_1application" kindref="compound">application</ref> &amp;</type>
           <declname>app</declname>
@@ -34,37 +36,38 @@
         </detaileddescription>
         <inbodydescription>
         </inbodydescription>
-        <location file="libraries/app/include/graphene/app/api.hpp" line="653" column="16" bodyfile="libraries/app/api.cpp" bodystart="1017" bodyend="1020"/>
+        <location file="libraries/app/include/graphene/app/api.hpp" line="706" column="16" bodyfile="libraries/app/api.cpp" bodystart="1186" bodyend="1189"/>
       </memberdef>
       <memberdef kind="function" id="classgraphene_1_1app_1_1custom__operations__api_1a655e79f3314c9e28029e05b3c1d1b050" prot="public" static="no" const="yes" explicit="no" inline="no" virt="non-virtual">
         <type>vector&lt; <ref refid="structgraphene_1_1custom__operations_1_1account__storage__object" kindref="compound">account_storage_object</ref> &gt;</type>
         <definition>vector&lt; account_storage_object &gt; graphene::app::custom_operations_api::get_storage_info</definition>
         <argsstring>(const optional&lt; std::string &gt; &amp;account_name_or_id=optional&lt; std::string &gt;(), const optional&lt; std::string &gt; &amp;catalog=optional&lt; std::string &gt;(), const optional&lt; std::string &gt; &amp;key=optional&lt; std::string &gt;(), const optional&lt; uint32_t &gt; &amp;limit=optional&lt; uint32_t &gt;(), const optional&lt; account_storage_id_type &gt; &amp;start_id=optional&lt; account_storage_id_type &gt;()) const</argsstring>
         <name>get_storage_info</name>
+        <qualifiedname>graphene::app::custom_operations_api::get_storage_info</qualifiedname>
         <param>
-          <type>const optional&lt; std::string &gt; &amp;</type>
+          <type>const <ref refid="classfc_1_1optional" kindref="compound">optional</ref>&lt; std::string &gt; &amp;</type>
           <declname>account_name_or_id</declname>
-          <defval>optional&lt; std::string &gt;()</defval>
+          <defval><ref refid="classfc_1_1optional" kindref="compound">optional</ref>&lt; std::string &gt;()</defval>
         </param>
         <param>
-          <type>const optional&lt; std::string &gt; &amp;</type>
+          <type>const <ref refid="classfc_1_1optional" kindref="compound">optional</ref>&lt; std::string &gt; &amp;</type>
           <declname>catalog</declname>
-          <defval>optional&lt; std::string &gt;()</defval>
+          <defval><ref refid="classfc_1_1optional" kindref="compound">optional</ref>&lt; std::string &gt;()</defval>
         </param>
         <param>
-          <type>const optional&lt; std::string &gt; &amp;</type>
+          <type>const <ref refid="classfc_1_1optional" kindref="compound">optional</ref>&lt; std::string &gt; &amp;</type>
           <declname>key</declname>
-          <defval>optional&lt; std::string &gt;()</defval>
+          <defval><ref refid="classfc_1_1optional" kindref="compound">optional</ref>&lt; std::string &gt;()</defval>
         </param>
         <param>
-          <type>const optional&lt; uint32_t &gt; &amp;</type>
+          <type>const <ref refid="classfc_1_1optional" kindref="compound">optional</ref>&lt; uint32_t &gt; &amp;</type>
           <declname>limit</declname>
-          <defval>optional&lt; uint32_t &gt;()</defval>
+          <defval><ref refid="classfc_1_1optional" kindref="compound">optional</ref>&lt; uint32_t &gt;()</defval>
         </param>
         <param>
-          <type>const optional&lt; <ref refid="namespacegraphene_1_1custom__operations_1ae5f07713b15ad24ba9defe67dd8f3b3e" kindref="member">account_storage_id_type</ref> &gt; &amp;</type>
+          <type>const <ref refid="classfc_1_1optional" kindref="compound">optional</ref>&lt; <ref refid="namespacegraphene_1_1custom__operations_1ae5f07713b15ad24ba9defe67dd8f3b3e" kindref="member">account_storage_id_type</ref> &gt; &amp;</type>
           <declname>start_id</declname>
-          <defval>optional&lt; <ref refid="namespacegraphene_1_1custom__operations_1ae5f07713b15ad24ba9defe67dd8f3b3e" kindref="member">account_storage_id_type</ref> &gt;()</defval>
+          <defval><ref refid="classfc_1_1optional" kindref="compound">optional</ref>&lt; <ref refid="namespacegraphene_1_1custom__operations_1ae5f07713b15ad24ba9defe67dd8f3b3e" kindref="member">account_storage_id_type</ref> &gt;()</defval>
         </param>
         <briefdescription>
 <para>Get stored objects. </para>
@@ -126,15 +129,15 @@
         </detaileddescription>
         <inbodydescription>
         </inbodydescription>
-        <location file="libraries/app/include/graphene/app/api.hpp" line="683" column="14" bodyfile="libraries/app/api.cpp" bodystart="1022" bodyend="1089"/>
+        <location file="libraries/app/include/graphene/app/api.hpp" line="736" column="14" bodyfile="libraries/app/api.cpp" bodystart="1191" bodyend="1258"/>
       </memberdef>
-      </sectiondef>
+    </sectiondef>
     <briefdescription>
 <para>The <ref refid="classgraphene_1_1app_1_1custom__operations__api" kindref="compound">custom_operations_api</ref> class exposes access to standard custom objects parsed by the custom_operations_plugin. </para>
     </briefdescription>
     <detaileddescription>
     </detaileddescription>
-    <location file="libraries/app/include/graphene/app/api.hpp" line="651" column="1" bodyfile="libraries/app/include/graphene/app/api.hpp" bodystart="650" bodyend="692"/>
+    <location file="libraries/app/include/graphene/app/api.hpp" line="703" column="4" bodyfile="libraries/app/include/graphene/app/api.hpp" bodystart="704" bodyend="745"/>
     <listofallmembers>
       <member refid="classgraphene_1_1app_1_1custom__operations__api_1a0d9c0b4a55e27dfa408a03b4757e2264" prot="private" virt="non-virtual"><scope>graphene::app::custom_operations_api</scope><name>_app</name></member>
       <member refid="classgraphene_1_1app_1_1custom__operations__api_1a5700459ed2913c05f10ef9e4eacf2b1b" prot="public" virt="non-virtual"><scope>graphene::app::custom_operations_api</scope><name>custom_operations_api</name></member>

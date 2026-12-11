@@ -1,14 +1,15 @@
 <?xml version='1.0' encoding='UTF-8' standalone='no'?>
-<doxygen xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="compound.xsd" version="1.8.17">
+<doxygen xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="compound.xsd" version="1.9.8" xml:lang="en-US">
   <compounddef id="structgraphene_1_1net_1_1address__info" kind="struct" language="C++" prot="public">
     <compoundname>graphene::net::address_info</compoundname>
     <includes refid="core__messages_8hpp" local="no">core_messages.hpp</includes>
-      <sectiondef kind="public-attrib">
+    <sectiondef kind="public-attrib">
       <memberdef kind="variable" id="structgraphene_1_1net_1_1address__info_1aa6c0e82e6ee58477cd96aa6a6b41e9fa" prot="public" static="no" mutable="no">
         <type><ref refid="classfc_1_1ip_1_1endpoint" kindref="compound">fc::ip::endpoint</ref></type>
         <definition>fc::ip::endpoint graphene::net::address_info::remote_endpoint</definition>
         <argsstring></argsstring>
         <name>remote_endpoint</name>
+        <qualifiedname>graphene::net::address_info::remote_endpoint</qualifiedname>
         <briefdescription>
         </briefdescription>
         <detaileddescription>
@@ -22,6 +23,7 @@
         <definition>fc::time_point_sec graphene::net::address_info::last_seen_time</definition>
         <argsstring></argsstring>
         <name>last_seen_time</name>
+        <qualifiedname>graphene::net::address_info::last_seen_time</qualifiedname>
         <briefdescription>
         </briefdescription>
         <detaileddescription>
@@ -35,6 +37,7 @@
         <definition>fc::microseconds graphene::net::address_info::latency</definition>
         <argsstring></argsstring>
         <name>latency</name>
+        <qualifiedname>graphene::net::address_info::latency</qualifiedname>
         <briefdescription>
         </briefdescription>
         <detaileddescription>
@@ -48,6 +51,7 @@
         <definition>node_id_t graphene::net::address_info::node_id</definition>
         <argsstring></argsstring>
         <name>node_id</name>
+        <qualifiedname>graphene::net::address_info::node_id</qualifiedname>
         <briefdescription>
         </briefdescription>
         <detaileddescription>
@@ -61,6 +65,7 @@
         <definition>fc::enum_type&lt;uint8_t, peer_connection_direction&gt; graphene::net::address_info::direction</definition>
         <argsstring></argsstring>
         <name>direction</name>
+        <qualifiedname>graphene::net::address_info::direction</qualifiedname>
         <briefdescription>
         </briefdescription>
         <detaileddescription>
@@ -74,6 +79,7 @@
         <definition>fc::enum_type&lt;uint8_t, firewalled_state&gt; graphene::net::address_info::firewalled</definition>
         <argsstring></argsstring>
         <name>firewalled</name>
+        <qualifiedname>graphene::net::address_info::firewalled</qualifiedname>
         <briefdescription>
         </briefdescription>
         <detaileddescription>
@@ -82,13 +88,14 @@
         </inbodydescription>
         <location file="libraries/net/include/graphene/net/core_messages.hpp" line="280" column="19" bodyfile="libraries/net/include/graphene/net/core_messages.hpp" bodystart="280" bodyend="-1"/>
       </memberdef>
-      </sectiondef>
-      <sectiondef kind="public-func">
+    </sectiondef>
+    <sectiondef kind="public-func">
       <memberdef kind="function" id="structgraphene_1_1net_1_1address__info_1af540bbdb05ee22e85a458e17925d2875" prot="public" static="no" const="no" explicit="no" inline="yes" virt="non-virtual">
         <type></type>
         <definition>graphene::net::address_info::address_info</definition>
         <argsstring>()</argsstring>
         <name>address_info</name>
+        <qualifiedname>graphene::net::address_info::address_info</qualifiedname>
         <briefdescription>
         </briefdescription>
         <detaileddescription>
@@ -102,6 +109,7 @@
         <definition>graphene::net::address_info::address_info</definition>
         <argsstring>(const fc::ip::endpoint &amp;remote_endpoint, const fc::time_point_sec last_seen_time, const fc::microseconds latency, const node_id_t &amp;node_id, peer_connection_direction direction, firewalled_state firewalled)</argsstring>
         <name>address_info</name>
+        <qualifiedname>graphene::net::address_info::address_info</qualifiedname>
         <param>
           <type>const <ref refid="classfc_1_1ip_1_1endpoint" kindref="compound">fc::ip::endpoint</ref> &amp;</type>
           <declname>remote_endpoint</declname>
@@ -134,23 +142,35 @@
         </inbodydescription>
         <location file="libraries/net/include/graphene/net/core_messages.hpp" line="283" column="5" bodyfile="libraries/net/include/graphene/net/core_messages.hpp" bodystart="283" bodyend="295"/>
       </memberdef>
-      </sectiondef>
+    </sectiondef>
     <briefdescription>
     </briefdescription>
     <detaileddescription>
     </detaileddescription>
     <collaborationgraph>
-      <node id="2">
-        <label>fc::ip::endpoint</label>
-        <link refid="classfc_1_1ip_1_1endpoint"/>
+      <node id="7">
+        <label>fc::enum_type&lt; uint8_t, firewalled_state &gt;</label>
+        <link refid="classfc_1_1enum__type"/>
       </node>
       <node id="6">
         <label>fc::enum_type&lt; uint8_t, peer_connection_direction &gt;</label>
         <link refid="classfc_1_1enum__type"/>
       </node>
-      <node id="5">
+      <node id="2">
+        <label>fc::ip::endpoint</label>
+        <link refid="classfc_1_1ip_1_1endpoint"/>
+      </node>
+      <node id="4">
         <label>fc::microseconds</label>
         <link refid="classfc_1_1microseconds"/>
+      </node>
+      <node id="3">
+        <label>fc::time_point_sec</label>
+        <link refid="classfc_1_1time__point__sec"/>
+      </node>
+      <node id="5">
+        <label>fc::zero_initialized_array&lt; T, N &gt;</label>
+        <link refid="classfc_1_1zero__initialized__array"/>
       </node>
       <node id="1">
         <label>graphene::net::address_info</label>
@@ -159,13 +179,13 @@
           <edgelabel>remote_endpoint</edgelabel>
         </childnode>
         <childnode refid="3" relation="usage">
-          <edgelabel>node_id</edgelabel>
-        </childnode>
-        <childnode refid="4" relation="usage">
           <edgelabel>last_seen_time</edgelabel>
         </childnode>
-        <childnode refid="5" relation="usage">
+        <childnode refid="4" relation="usage">
           <edgelabel>latency</edgelabel>
+        </childnode>
+        <childnode refid="5" relation="usage">
+          <edgelabel>node_id</edgelabel>
         </childnode>
         <childnode refid="6" relation="usage">
           <edgelabel>direction</edgelabel>
@@ -174,20 +194,8 @@
           <edgelabel>firewalled</edgelabel>
         </childnode>
       </node>
-      <node id="4">
-        <label>fc::time_point_sec</label>
-        <link refid="classfc_1_1time__point__sec"/>
-      </node>
-      <node id="7">
-        <label>fc::enum_type&lt; uint8_t, firewalled_state &gt;</label>
-        <link refid="classfc_1_1enum__type"/>
-      </node>
-      <node id="3">
-        <label>fc::zero_initialized_array&lt; T, N &gt;</label>
-        <link refid="classfc_1_1zero__initialized__array"/>
-      </node>
     </collaborationgraph>
-    <location file="libraries/net/include/graphene/net/core_messages.hpp" line="274" column="1" bodyfile="libraries/net/include/graphene/net/core_messages.hpp" bodystart="273" bodyend="296"/>
+    <location file="libraries/net/include/graphene/net/core_messages.hpp" line="273" column="3" bodyfile="libraries/net/include/graphene/net/core_messages.hpp" bodystart="274" bodyend="296"/>
     <listofallmembers>
       <member refid="structgraphene_1_1net_1_1address__info_1af540bbdb05ee22e85a458e17925d2875" prot="public" virt="non-virtual"><scope>graphene::net::address_info</scope><name>address_info</name></member>
       <member refid="structgraphene_1_1net_1_1address__info_1a8669ba846cf8c0bafdc910171329cb8d" prot="public" virt="non-virtual"><scope>graphene::net::address_info</scope><name>address_info</name></member>

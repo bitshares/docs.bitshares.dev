@@ -1,5 +1,5 @@
 <?xml version='1.0' encoding='UTF-8' standalone='no'?>
-<doxygen xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="compound.xsd" version="1.8.17">
+<doxygen xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="compound.xsd" version="1.9.8" xml:lang="en-US">
   <compounddef id="classgraphene_1_1db_1_1primary__index" kind="class" language="C++" prot="public">
     <compoundname>graphene::db::primary_index</compoundname>
     <basecompoundref prot="public" virt="non-virtual">DerivedIndex</basecompoundref>
@@ -16,12 +16,13 @@
         <defval>0</defval>
       </param>
     </templateparamlist>
-      <sectiondef kind="public-type">
+    <sectiondef kind="public-type">
       <memberdef kind="typedef" id="classgraphene_1_1db_1_1primary__index_1a0c4e697423afc424922c06ffdaea9203" prot="public" static="no">
         <type>typename DerivedIndex::object_type</type>
         <definition>using graphene::db::primary_index&lt; DerivedIndex, DirectBits &gt;::object_type =  typename DerivedIndex::object_type</definition>
         <argsstring></argsstring>
         <name>object_type</name>
+        <qualifiedname>graphene::db::primary_index::object_type</qualifiedname>
         <briefdescription>
         </briefdescription>
         <detaileddescription>
@@ -30,13 +31,14 @@
         </inbodydescription>
         <location file="libraries/db/include/graphene/db/index.hpp" line="315" column="10" bodyfile="libraries/db/include/graphene/db/index.hpp" bodystart="315" bodyend="-1"/>
       </memberdef>
-      </sectiondef>
-      <sectiondef kind="private-attrib">
+    </sectiondef>
+    <sectiondef kind="private-attrib">
       <memberdef kind="variable" id="classgraphene_1_1db_1_1primary__index_1a464969b692c0c34f59f324f550a2946e" prot="private" static="no" mutable="no">
         <type><ref refid="structgraphene_1_1db_1_1object__id__type" kindref="compound">object_id_type</ref></type>
         <definition>object_id_type graphene::db::primary_index&lt; DerivedIndex, DirectBits &gt;::_next_id</definition>
         <argsstring></argsstring>
         <name>_next_id</name>
+        <qualifiedname>graphene::db::primary_index::_next_id</qualifiedname>
         <briefdescription>
         </briefdescription>
         <detaileddescription>
@@ -50,6 +52,7 @@
         <definition>const direct_index&lt; object_type, DirectBits &gt;* graphene::db::primary_index&lt; DerivedIndex, DirectBits &gt;::_direct_by_id</definition>
         <argsstring></argsstring>
         <name>_direct_by_id</name>
+        <qualifiedname>graphene::db::primary_index::_direct_by_id</qualifiedname>
         <initializer>= nullptr</initializer>
         <briefdescription>
         </briefdescription>
@@ -59,13 +62,14 @@
         </inbodydescription>
         <location file="libraries/db/include/graphene/db/index.hpp" line="454" column="29" bodyfile="libraries/db/include/graphene/db/index.hpp" bodystart="454" bodyend="-1"/>
       </memberdef>
-      </sectiondef>
-      <sectiondef kind="public-func">
+    </sectiondef>
+    <sectiondef kind="public-func">
       <memberdef kind="function" id="classgraphene_1_1db_1_1primary__index_1a2641422c459497726d962dd9e2270f99" prot="public" static="no" const="no" explicit="yes" inline="yes" virt="non-virtual">
         <type></type>
         <definition>graphene::db::primary_index&lt; DerivedIndex, DirectBits &gt;::primary_index</definition>
         <argsstring>(object_database &amp;db)</argsstring>
         <name>primary_index</name>
+        <qualifiedname>graphene::db::primary_index::primary_index</qualifiedname>
         <param>
           <type><ref refid="classgraphene_1_1db_1_1object__database" kindref="compound">object_database</ref> &amp;</type>
           <declname>db</declname>
@@ -83,6 +87,7 @@
         <definition>uint8_t graphene::db::primary_index&lt; DerivedIndex, DirectBits &gt;::object_space_id</definition>
         <argsstring>() const override</argsstring>
         <name>object_space_id</name>
+        <qualifiedname>graphene::db::primary_index::object_space_id</qualifiedname>
         <briefdescription>
         </briefdescription>
         <detaileddescription>
@@ -96,6 +101,7 @@
         <definition>uint8_t graphene::db::primary_index&lt; DerivedIndex, DirectBits &gt;::object_type_id</definition>
         <argsstring>() const override</argsstring>
         <name>object_type_id</name>
+        <qualifiedname>graphene::db::primary_index::object_type_id</qualifiedname>
         <briefdescription>
         </briefdescription>
         <detaileddescription>
@@ -109,6 +115,7 @@
         <definition>object_id_type graphene::db::primary_index&lt; DerivedIndex, DirectBits &gt;::get_next_id</definition>
         <argsstring>() const override</argsstring>
         <name>get_next_id</name>
+        <qualifiedname>graphene::db::primary_index::get_next_id</qualifiedname>
         <briefdescription>
         </briefdescription>
         <detaileddescription>
@@ -122,6 +129,7 @@
         <definition>void graphene::db::primary_index&lt; DerivedIndex, DirectBits &gt;::use_next_id</definition>
         <argsstring>() override</argsstring>
         <name>use_next_id</name>
+        <qualifiedname>graphene::db::primary_index::use_next_id</qualifiedname>
         <briefdescription>
         </briefdescription>
         <detaileddescription>
@@ -135,6 +143,7 @@
         <definition>void graphene::db::primary_index&lt; DerivedIndex, DirectBits &gt;::set_next_id</definition>
         <argsstring>(object_id_type id) override</argsstring>
         <name>set_next_id</name>
+        <qualifiedname>graphene::db::primary_index::set_next_id</qualifiedname>
         <param>
           <type><ref refid="structgraphene_1_1db_1_1object__id__type" kindref="compound">object_id_type</ref></type>
           <declname>id</declname>
@@ -147,11 +156,12 @@
         </inbodydescription>
         <location file="libraries/db/include/graphene/db/index.hpp" line="332" column="25" bodyfile="libraries/db/include/graphene/db/index.hpp" bodystart="332" bodyend="332"/>
       </memberdef>
-      <memberdef kind="function" id="classgraphene_1_1db_1_1primary__index_1a2bf0dc211d6f130bd6a6c1232a0e5c33" prot="public" static="no" const="yes" explicit="no" inline="yes" virt="non-virtual">
+      <memberdef kind="function" id="classgraphene_1_1db_1_1primary__index_1aa4df665b6bd073ef7549b987fa51fcd6" prot="public" static="no" const="yes" explicit="no" inline="yes" virt="non-virtual">
         <type>const <ref refid="classgraphene_1_1db_1_1object" kindref="compound">object</ref> *</type>
-        <definition>const object* graphene::db::primary_index&lt; DerivedIndex, DirectBits &gt;::find</definition>
+        <definition>const object * graphene::db::primary_index&lt; DerivedIndex, DirectBits &gt;::find</definition>
         <argsstring>(object_id_type id) const override</argsstring>
         <name>find</name>
+        <qualifiedname>graphene::db::primary_index::find</qualifiedname>
         <param>
           <type><ref refid="structgraphene_1_1db_1_1object__id__type" kindref="compound">object_id_type</ref></type>
           <declname>id</declname>
@@ -172,6 +182,7 @@
         <definition>fc::sha256 graphene::db::primary_index&lt; DerivedIndex, DirectBits &gt;::get_object_version</definition>
         <argsstring>() const</argsstring>
         <name>get_object_version</name>
+        <qualifiedname>graphene::db::primary_index::get_object_version</qualifiedname>
         <briefdescription>
         </briefdescription>
         <detaileddescription>
@@ -185,6 +196,7 @@
         <definition>void graphene::db::primary_index&lt; DerivedIndex, DirectBits &gt;::open</definition>
         <argsstring>(const fc::path &amp;db) override</argsstring>
         <name>open</name>
+        <qualifiedname>graphene::db::primary_index::open</qualifiedname>
         <param>
           <type>const <ref refid="classfc_1_1path" kindref="compound">fc::path</ref> &amp;</type>
           <declname>db</declname>
@@ -202,6 +214,7 @@
         <definition>void graphene::db::primary_index&lt; DerivedIndex, DirectBits &gt;::save</definition>
         <argsstring>(const fc::path &amp;db) override</argsstring>
         <name>save</name>
+        <qualifiedname>graphene::db::primary_index::save</qualifiedname>
         <param>
           <type>const <ref refid="classfc_1_1path" kindref="compound">fc::path</ref> &amp;</type>
           <declname>db</declname>
@@ -214,11 +227,12 @@
         </inbodydescription>
         <location file="libraries/db/include/graphene/db/index.hpp" line="368" column="15" bodyfile="libraries/db/include/graphene/db/index.hpp" bodystart="368" bodyend="381"/>
       </memberdef>
-      <memberdef kind="function" id="classgraphene_1_1db_1_1primary__index_1a6983d2f531290bc98f321b0ddd5c3e99" prot="public" static="no" const="no" explicit="no" inline="yes" virt="non-virtual">
+      <memberdef kind="function" id="classgraphene_1_1db_1_1primary__index_1a820a8fbb1795403c61a68e710053be74" prot="public" static="no" const="no" explicit="no" inline="yes" virt="non-virtual">
         <type>const <ref refid="classgraphene_1_1db_1_1object" kindref="compound">object</ref> &amp;</type>
-        <definition>const object&amp; graphene::db::primary_index&lt; DerivedIndex, DirectBits &gt;::load</definition>
+        <definition>const object &amp; graphene::db::primary_index&lt; DerivedIndex, DirectBits &gt;::load</definition>
         <argsstring>(const std::vector&lt; char &gt; &amp;data) override</argsstring>
         <name>load</name>
+        <qualifiedname>graphene::db::primary_index::load</qualifiedname>
         <param>
           <type>const std::vector&lt; char &gt; &amp;</type>
           <declname>data</declname>
@@ -231,11 +245,12 @@
         </inbodydescription>
         <location file="libraries/db/include/graphene/db/index.hpp" line="383" column="24" bodyfile="libraries/db/include/graphene/db/index.hpp" bodystart="383" bodyend="389"/>
       </memberdef>
-      <memberdef kind="function" id="classgraphene_1_1db_1_1primary__index_1a79d8e7f65089a24bdd7cf0cbd364dd45" prot="public" static="no" const="no" explicit="no" inline="yes" virt="non-virtual">
+      <memberdef kind="function" id="classgraphene_1_1db_1_1primary__index_1ac804a93c49d9d28e495378f14061ee64" prot="public" static="no" const="no" explicit="no" inline="yes" virt="non-virtual">
         <type>const <ref refid="classgraphene_1_1db_1_1object" kindref="compound">object</ref> &amp;</type>
-        <definition>const object&amp; graphene::db::primary_index&lt; DerivedIndex, DirectBits &gt;::create</definition>
+        <definition>const object &amp; graphene::db::primary_index&lt; DerivedIndex, DirectBits &gt;::create</definition>
         <argsstring>(const std::function&lt; void(object &amp;)&gt; &amp;constructor) override</argsstring>
         <name>create</name>
+        <qualifiedname>graphene::db::primary_index::create</qualifiedname>
         <param>
           <type>const std::function&lt; void(<ref refid="classgraphene_1_1db_1_1object" kindref="compound">object</ref> &amp;)&gt; &amp;</type>
           <declname>constructor</declname>
@@ -248,11 +263,12 @@
         </inbodydescription>
         <location file="libraries/db/include/graphene/db/index.hpp" line="392" column="24" bodyfile="libraries/db/include/graphene/db/index.hpp" bodystart="392" bodyend="399"/>
       </memberdef>
-      <memberdef kind="function" id="classgraphene_1_1db_1_1primary__index_1af935f5d79721abc5886441caac1620d5" prot="public" static="no" const="no" explicit="no" inline="yes" virt="non-virtual">
+      <memberdef kind="function" id="classgraphene_1_1db_1_1primary__index_1a2774b3e91550f2929afd0b6e000869ef" prot="public" static="no" const="no" explicit="no" inline="yes" virt="non-virtual">
         <type>const <ref refid="classgraphene_1_1db_1_1object" kindref="compound">object</ref> &amp;</type>
-        <definition>const object&amp; graphene::db::primary_index&lt; DerivedIndex, DirectBits &gt;::insert</definition>
+        <definition>const object &amp; graphene::db::primary_index&lt; DerivedIndex, DirectBits &gt;::insert</definition>
         <argsstring>(object &amp;&amp;obj) override</argsstring>
         <name>insert</name>
+        <qualifiedname>graphene::db::primary_index::insert</qualifiedname>
         <param>
           <type><ref refid="classgraphene_1_1db_1_1object" kindref="compound">object</ref> &amp;&amp;</type>
           <declname>obj</declname>
@@ -270,6 +286,7 @@
         <definition>void graphene::db::primary_index&lt; DerivedIndex, DirectBits &gt;::remove</definition>
         <argsstring>(const object &amp;obj) override</argsstring>
         <name>remove</name>
+        <qualifiedname>graphene::db::primary_index::remove</qualifiedname>
         <param>
           <type>const <ref refid="classgraphene_1_1db_1_1object" kindref="compound">object</ref> &amp;</type>
           <declname>obj</declname>
@@ -287,6 +304,7 @@
         <definition>void graphene::db::primary_index&lt; DerivedIndex, DirectBits &gt;::modify</definition>
         <argsstring>(const object &amp;obj, const std::function&lt; void(object &amp;)&gt; &amp;m) override</argsstring>
         <name>modify</name>
+        <qualifiedname>graphene::db::primary_index::modify</qualifiedname>
         <param>
           <type>const <ref refid="classgraphene_1_1db_1_1object" kindref="compound">object</ref> &amp;</type>
           <declname>obj</declname>
@@ -308,6 +326,7 @@
         <definition>void graphene::db::primary_index&lt; DerivedIndex, DirectBits &gt;::add_observer</definition>
         <argsstring>(const std::shared_ptr&lt; index_observer &gt; &amp;o) override</argsstring>
         <name>add_observer</name>
+        <qualifiedname>graphene::db::primary_index::add_observer</qualifiedname>
         <param>
           <type>const std::shared_ptr&lt; <ref refid="classgraphene_1_1db_1_1index__observer" kindref="compound">index_observer</ref> &gt; &amp;</type>
           <declname>o</declname>
@@ -325,6 +344,7 @@
         <definition>void graphene::db::primary_index&lt; DerivedIndex, DirectBits &gt;::object_from_variant</definition>
         <argsstring>(const fc::variant &amp;var, object &amp;obj, uint32_t max_depth) const override</argsstring>
         <name>object_from_variant</name>
+        <qualifiedname>graphene::db::primary_index::object_from_variant</qualifiedname>
         <param>
           <type>const <ref refid="classfc_1_1variant" kindref="compound">fc::variant</ref> &amp;</type>
           <declname>var</declname>
@@ -350,6 +370,7 @@
         <definition>void graphene::db::primary_index&lt; DerivedIndex, DirectBits &gt;::object_default</definition>
         <argsstring>(object &amp;obj) const override</argsstring>
         <name>object_default</name>
+        <qualifiedname>graphene::db::primary_index::object_default</qualifiedname>
         <param>
           <type><ref refid="classgraphene_1_1db_1_1object" kindref="compound">object</ref> &amp;</type>
           <declname>obj</declname>
@@ -362,7 +383,7 @@
         </inbodydescription>
         <location file="libraries/db/include/graphene/db/index.hpp" line="443" column="15" bodyfile="libraries/db/include/graphene/db/index.hpp" bodystart="443" bodyend="450"/>
       </memberdef>
-      </sectiondef>
+    </sectiondef>
     <briefdescription>
 <para>Wraps a derived index to intercept calls to create, modify, and remove so that callbacks may be fired and undo state saved. </para>
     </briefdescription>
@@ -405,22 +426,22 @@
         </childnode>
       </node>
     </collaborationgraph>
-    <location file="libraries/db/include/graphene/db/index.hpp" line="313" column="1" bodyfile="libraries/db/include/graphene/db/index.hpp" bodystart="312" bodyend="455"/>
+    <location file="libraries/db/include/graphene/db/index.hpp" line="312" column="4" bodyfile="libraries/db/include/graphene/db/index.hpp" bodystart="313" bodyend="455"/>
     <listofallmembers>
       <member refid="classgraphene_1_1db_1_1primary__index_1a4ad7de581798a14c489d83b1e889a6cd" prot="private" virt="non-virtual"><scope>graphene::db::primary_index</scope><name>_direct_by_id</name></member>
       <member refid="classgraphene_1_1db_1_1primary__index_1a464969b692c0c34f59f324f550a2946e" prot="private" virt="non-virtual"><scope>graphene::db::primary_index</scope><name>_next_id</name></member>
       <member refid="classgraphene_1_1db_1_1base__primary__index_1a0c3c723d9268e6f9fcaad7094beb1ce1" prot="protected" virt="non-virtual"><scope>graphene::db::primary_index</scope><name>_observers</name></member>
       <member refid="classgraphene_1_1db_1_1base__primary__index_1aa2795c19b379f6c6f412b6b3a4ac962d" prot="protected" virt="non-virtual"><scope>graphene::db::primary_index</scope><name>_sindex</name></member>
       <member refid="classgraphene_1_1db_1_1primary__index_1ab3fcc4934cd9676f2122c303b2463b85" prot="public" virt="non-virtual"><scope>graphene::db::primary_index</scope><name>add_observer</name></member>
-      <member refid="classgraphene_1_1db_1_1base__primary__index_1a43f75cf66b6c6c70cb8da45f861ce853" prot="public" virt="non-virtual"><scope>graphene::db::primary_index</scope><name>add_secondary_index</name></member>
+      <member refid="classgraphene_1_1db_1_1base__primary__index_1ae2e9b9454d60762bdaec76d578c209e1" prot="public" virt="non-virtual"><scope>graphene::db::primary_index</scope><name>add_secondary_index</name></member>
       <member refid="classgraphene_1_1db_1_1base__primary__index_1aae4d25e40d3538e9a7d40054f9ed05e8" prot="public" virt="non-virtual"><scope>graphene::db::primary_index</scope><name>base_primary_index</name></member>
-      <member refid="classgraphene_1_1db_1_1primary__index_1a79d8e7f65089a24bdd7cf0cbd364dd45" prot="public" virt="non-virtual"><scope>graphene::db::primary_index</scope><name>create</name></member>
-      <member refid="classgraphene_1_1db_1_1primary__index_1a2bf0dc211d6f130bd6a6c1232a0e5c33" prot="public" virt="non-virtual"><scope>graphene::db::primary_index</scope><name>find</name></member>
+      <member refid="classgraphene_1_1db_1_1primary__index_1ac804a93c49d9d28e495378f14061ee64" prot="public" virt="non-virtual"><scope>graphene::db::primary_index</scope><name>create</name></member>
+      <member refid="classgraphene_1_1db_1_1primary__index_1aa4df665b6bd073ef7549b987fa51fcd6" prot="public" virt="non-virtual"><scope>graphene::db::primary_index</scope><name>find</name></member>
       <member refid="classgraphene_1_1db_1_1primary__index_1a0b2c7f10b6dcdbd9fd33580a60b57360" prot="public" virt="non-virtual"><scope>graphene::db::primary_index</scope><name>get_next_id</name></member>
       <member refid="classgraphene_1_1db_1_1primary__index_1a9bc442b3d04e890fd96ad1a05d9490c1" prot="public" virt="non-virtual"><scope>graphene::db::primary_index</scope><name>get_object_version</name></member>
-      <member refid="classgraphene_1_1db_1_1base__primary__index_1ab0ec9a110beadd67767cd7b783c69f8f" prot="public" virt="non-virtual"><scope>graphene::db::primary_index</scope><name>get_secondary_index</name></member>
-      <member refid="classgraphene_1_1db_1_1primary__index_1af935f5d79721abc5886441caac1620d5" prot="public" virt="non-virtual"><scope>graphene::db::primary_index</scope><name>insert</name></member>
-      <member refid="classgraphene_1_1db_1_1primary__index_1a6983d2f531290bc98f321b0ddd5c3e99" prot="public" virt="non-virtual"><scope>graphene::db::primary_index</scope><name>load</name></member>
+      <member refid="classgraphene_1_1db_1_1base__primary__index_1a42c3051efc205c8c8379feacac4c6d5e" prot="public" virt="non-virtual"><scope>graphene::db::primary_index</scope><name>get_secondary_index</name></member>
+      <member refid="classgraphene_1_1db_1_1primary__index_1a2774b3e91550f2929afd0b6e000869ef" prot="public" virt="non-virtual"><scope>graphene::db::primary_index</scope><name>insert</name></member>
+      <member refid="classgraphene_1_1db_1_1primary__index_1a820a8fbb1795403c61a68e710053be74" prot="public" virt="non-virtual"><scope>graphene::db::primary_index</scope><name>load</name></member>
       <member refid="classgraphene_1_1db_1_1primary__index_1a4ad117c48ee64123d103d5c2d88a4ccd" prot="public" virt="non-virtual"><scope>graphene::db::primary_index</scope><name>modify</name></member>
       <member refid="classgraphene_1_1db_1_1primary__index_1a7ac0abd3ee7b67c91acb6470d90a36db" prot="public" virt="non-virtual"><scope>graphene::db::primary_index</scope><name>object_default</name></member>
       <member refid="classgraphene_1_1db_1_1primary__index_1a24297ecb6100f75c56512e1b2632a701" prot="public" virt="non-virtual"><scope>graphene::db::primary_index</scope><name>object_from_variant</name></member>

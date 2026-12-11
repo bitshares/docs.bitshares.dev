@@ -1,13 +1,14 @@
 <?xml version='1.0' encoding='UTF-8' standalone='no'?>
-<doxygen xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="compound.xsd" version="1.8.17">
+<doxygen xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="compound.xsd" version="1.9.8" xml:lang="en-US">
   <compounddef id="structgraphene_1_1market__history_1_1detail_1_1operation__process__fill__order" kind="struct" language="C++" prot="public">
     <compoundname>graphene::market_history::detail::operation_process_fill_order</compoundname>
-      <sectiondef kind="public-type">
+    <sectiondef kind="public-type">
       <memberdef kind="typedef" id="structgraphene_1_1market__history_1_1detail_1_1operation__process__fill__order_1a2885926654fa3f65b381bbd288de968f" prot="public" static="no">
         <type>void</type>
         <definition>typedef void graphene::market_history::detail::operation_process_fill_order::result_type</definition>
         <argsstring></argsstring>
         <name>result_type</name>
+        <qualifiedname>graphene::market_history::detail::operation_process_fill_order::result_type</qualifiedname>
         <briefdescription>
         </briefdescription>
         <detaileddescription>
@@ -16,13 +17,14 @@
         </inbodydescription>
         <location file="libraries/plugins/market_history/market_history_plugin.cpp" line="80" column="17" bodyfile="libraries/plugins/market_history/market_history_plugin.cpp" bodystart="80" bodyend="-1"/>
       </memberdef>
-      </sectiondef>
-      <sectiondef kind="public-attrib">
+    </sectiondef>
+    <sectiondef kind="public-attrib">
       <memberdef kind="variable" id="structgraphene_1_1market__history_1_1detail_1_1operation__process__fill__order_1ae22f4a03510950f5ca309010f43c2547" prot="public" static="no" mutable="no">
         <type><ref refid="classgraphene_1_1market__history_1_1market__history__plugin" kindref="compound">market_history_plugin</ref> &amp;</type>
         <definition>market_history_plugin&amp; graphene::market_history::detail::operation_process_fill_order::_plugin</definition>
         <argsstring></argsstring>
         <name>_plugin</name>
+        <qualifiedname>graphene::market_history::detail::operation_process_fill_order::_plugin</qualifiedname>
         <briefdescription>
         </briefdescription>
         <detaileddescription>
@@ -36,6 +38,7 @@
         <definition>fc::time_point_sec graphene::market_history::detail::operation_process_fill_order::_now</definition>
         <argsstring></argsstring>
         <name>_now</name>
+        <qualifiedname>graphene::market_history::detail::operation_process_fill_order::_now</qualifiedname>
         <briefdescription>
         </briefdescription>
         <detaileddescription>
@@ -49,6 +52,7 @@
         <definition>const market_ticker_meta_object*&amp; graphene::market_history::detail::operation_process_fill_order::_meta</definition>
         <argsstring></argsstring>
         <name>_meta</name>
+        <qualifiedname>graphene::market_history::detail::operation_process_fill_order::_meta</qualifiedname>
         <briefdescription>
         </briefdescription>
         <detaileddescription>
@@ -57,13 +61,14 @@
         </inbodydescription>
         <location file="libraries/plugins/market_history/market_history_plugin.cpp" line="75" column="36" bodyfile="libraries/plugins/market_history/market_history_plugin.cpp" bodystart="75" bodyend="-1"/>
       </memberdef>
-      </sectiondef>
-      <sectiondef kind="public-func">
+    </sectiondef>
+    <sectiondef kind="public-func">
       <memberdef kind="function" id="structgraphene_1_1market__history_1_1detail_1_1operation__process__fill__order_1af6c5cc5b3d5e41fc5d27fd2166384aee" prot="public" static="no" const="no" explicit="no" inline="yes" virt="non-virtual">
         <type></type>
         <definition>graphene::market_history::detail::operation_process_fill_order::operation_process_fill_order</definition>
         <argsstring>(market_history_plugin &amp;mhp, fc::time_point_sec n, const market_ticker_meta_object *&amp;meta)</argsstring>
         <name>operation_process_fill_order</name>
+        <qualifiedname>graphene::market_history::detail::operation_process_fill_order::operation_process_fill_order</qualifiedname>
         <param>
           <type><ref refid="classgraphene_1_1market__history_1_1market__history__plugin" kindref="compound">market_history_plugin</ref> &amp;</type>
           <declname>mhp</declname>
@@ -94,6 +99,7 @@
         <definition>void graphene::market_history::detail::operation_process_fill_order::operator()</definition>
         <argsstring>(const T &amp;) const</argsstring>
         <name>operator()</name>
+        <qualifiedname>graphene::market_history::detail::operation_process_fill_order::operator()</qualifiedname>
         <param>
           <type>const T &amp;</type>
         </param>
@@ -111,6 +117,7 @@
         <definition>void graphene::market_history::detail::operation_process_fill_order::operator()</definition>
         <argsstring>(const fill_order_operation &amp;o) const</argsstring>
         <name>operator()</name>
+        <qualifiedname>graphene::market_history::detail::operation_process_fill_order::operator()</qualifiedname>
         <param>
           <type>const <ref refid="structgraphene_1_1protocol_1_1fill__order__operation" kindref="compound">fill_order_operation</ref> &amp;</type>
           <declname>o</declname>
@@ -123,83 +130,86 @@
         </inbodydescription>
         <location file="libraries/plugins/market_history/market_history_plugin.cpp" line="86" column="9" bodyfile="libraries/plugins/market_history/market_history_plugin.cpp" bodystart="86" bodyend="293"/>
       </memberdef>
-      </sectiondef>
+    </sectiondef>
     <briefdescription>
     </briefdescription>
     <detaileddescription>
     </detaileddescription>
     <collaborationgraph>
       <node id="8">
-        <label>graphene::market_history::market_history_plugin</label>
-        <link refid="classgraphene_1_1market__history_1_1market__history__plugin"/>
+        <label>graphene::db::abstract_object&lt; market_ticker_meta_object, MARKET_HISTORY_SPACE_ID, market_ticker_meta_object_type &gt;</label>
+        <link refid="classgraphene_1_1db_1_1abstract__object"/>
         <childnode refid="9" relation="public-inheritance">
         </childnode>
       </node>
-      <node id="9">
+      <node id="6">
+        <label>fc::time_point_sec</label>
+        <link refid="classfc_1_1time__point__sec"/>
+      </node>
+      <node id="4">
+        <label>graphene::app::abstract_plugin</label>
+        <link refid="classgraphene_1_1app_1_1abstract__plugin"/>
+        <childnode refid="5" relation="usage">
+          <edgelabel>_app</edgelabel>
+        </childnode>
+      </node>
+      <node id="5">
+        <label>graphene::app::application</label>
+        <link refid="classgraphene_1_1app_1_1application"/>
+      </node>
+      <node id="3">
         <label>graphene::app::plugin</label>
         <link refid="classgraphene_1_1app_1_1plugin"/>
+        <childnode refid="4" relation="public-inheritance">
+        </childnode>
+      </node>
+      <node id="9">
+        <label>graphene::db::base_abstract_object&lt; DerivedClass &gt;</label>
+        <link refid="classgraphene_1_1db_1_1base__abstract__object"/>
         <childnode refid="10" relation="public-inheritance">
         </childnode>
+      </node>
+      <node id="10">
+        <label>graphene::db::object</label>
+        <link refid="classgraphene_1_1db_1_1object"/>
+        <childnode refid="11" relation="usage">
+          <edgelabel>id</edgelabel>
+        </childnode>
+      </node>
+      <node id="11">
+        <label>graphene::db::object_id_type</label>
+        <link refid="structgraphene_1_1db_1_1object__id__type"/>
       </node>
       <node id="1">
         <label>graphene::market_history::detail::operation_process_fill_order</label>
         <link refid="structgraphene_1_1market__history_1_1detail_1_1operation__process__fill__order"/>
         <childnode refid="2" relation="usage">
-          <edgelabel>_now</edgelabel>
-        </childnode>
-        <childnode refid="3" relation="usage">
-          <edgelabel>_meta</edgelabel>
-        </childnode>
-        <childnode refid="8" relation="usage">
           <edgelabel>_plugin</edgelabel>
         </childnode>
-      </node>
-      <node id="4">
-        <label>graphene::db::abstract_object&lt; market_ticker_meta_object, MARKET_HISTORY_SPACE_ID, market_ticker_meta_object_type &gt;</label>
-        <link refid="classgraphene_1_1db_1_1abstract__object"/>
-        <childnode refid="5" relation="public-inheritance">
+        <childnode refid="6" relation="usage">
+          <edgelabel>_now</edgelabel>
         </childnode>
-      </node>
-      <node id="11">
-        <label>graphene::app::application</label>
-        <link refid="classgraphene_1_1app_1_1application"/>
-      </node>
-      <node id="5">
-        <label>graphene::db::base_abstract_object&lt; market_ticker_meta_object &gt;</label>
-        <link refid="classgraphene_1_1db_1_1base__abstract__object"/>
-        <childnode refid="6" relation="public-inheritance">
+        <childnode refid="7" relation="usage">
+          <edgelabel>_meta</edgelabel>
         </childnode>
       </node>
       <node id="2">
-        <label>fc::time_point_sec</label>
-        <link refid="classfc_1_1time__point__sec"/>
-      </node>
-      <node id="3">
-        <label>graphene::market_history::market_ticker_meta_object</label>
-        <link refid="structgraphene_1_1market__history_1_1market__ticker__meta__object"/>
-        <childnode refid="4" relation="public-inheritance">
+        <label>graphene::market_history::market_history_plugin</label>
+        <link refid="classgraphene_1_1market__history_1_1market__history__plugin"/>
+        <childnode refid="3" relation="public-inheritance">
         </childnode>
       </node>
       <node id="7">
-        <label>graphene::db::object_id_type</label>
-        <link refid="structgraphene_1_1db_1_1object__id__type"/>
-      </node>
-      <node id="6">
-        <label>graphene::db::object</label>
-        <link refid="classgraphene_1_1db_1_1object"/>
-        <childnode refid="7" relation="usage">
-          <edgelabel>id</edgelabel>
+        <label>graphene::market_history::market_ticker_meta_object</label>
+        <link refid="structgraphene_1_1market__history_1_1market__ticker__meta__object"/>
+        <childnode refid="8" relation="public-inheritance">
         </childnode>
-      </node>
-      <node id="10">
-        <label>graphene::app::abstract_plugin</label>
-        <link refid="classgraphene_1_1app_1_1abstract__plugin"/>
         <childnode refid="11" relation="usage">
-          <edgelabel>_app</edgelabel>
+          <edgelabel>rolling_min_order_his_id</edgelabel>
         </childnode>
       </node>
     </collaborationgraph>
-    <location file="libraries/plugins/market_history/market_history_plugin.cpp" line="72" column="1" bodyfile="libraries/plugins/market_history/market_history_plugin.cpp" bodystart="71" bodyend="294"/>
+    <location file="libraries/plugins/market_history/market_history_plugin.cpp" line="71" column="1" bodyfile="libraries/plugins/market_history/market_history_plugin.cpp" bodystart="72" bodyend="294"/>
     <listofallmembers>
       <member refid="structgraphene_1_1market__history_1_1detail_1_1operation__process__fill__order_1acf92fab1c49d2e1dc3949c146870af64" prot="public" virt="non-virtual"><scope>graphene::market_history::detail::operation_process_fill_order</scope><name>_meta</name></member>
       <member refid="structgraphene_1_1market__history_1_1detail_1_1operation__process__fill__order_1ac52431e26f10338d20e41aa45234772e" prot="public" virt="non-virtual"><scope>graphene::market_history::detail::operation_process_fill_order</scope><name>_now</name></member>

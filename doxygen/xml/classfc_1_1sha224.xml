@@ -1,15 +1,16 @@
 <?xml version='1.0' encoding='UTF-8' standalone='no'?>
-<doxygen xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="compound.xsd" version="1.8.17">
+<doxygen xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="compound.xsd" version="1.9.8" xml:lang="en-US">
   <compounddef id="classfc_1_1sha224" kind="class" language="C++" prot="public">
     <compoundname>fc::sha224</compoundname>
     <includes refid="sha224_8hpp" local="no">sha224.hpp</includes>
     <innerclass refid="classfc_1_1sha224_1_1encoder" prot="public">fc::sha224::encoder</innerclass>
-      <sectiondef kind="public-attrib">
+    <sectiondef kind="public-attrib">
       <memberdef kind="variable" id="classfc_1_1sha224_1a25112692ac7906d4fe755fee37ac6d0a" prot="public" static="no" mutable="no">
         <type>boost::endian::little_uint32_buf_t</type>
         <definition>boost::endian::little_uint32_buf_t fc::sha224::_hash[7]</definition>
         <argsstring>[7]</argsstring>
         <name>_hash</name>
+        <qualifiedname>fc::sha224::_hash</qualifiedname>
         <briefdescription>
         </briefdescription>
         <detaileddescription>
@@ -18,13 +19,14 @@
         </inbodydescription>
         <location file="libraries/fc/include/fc/crypto/sha224.hpp" line="68" column="40" bodyfile="libraries/fc/include/fc/crypto/sha224.hpp" bodystart="68" bodyend="-1"/>
       </memberdef>
-      </sectiondef>
-      <sectiondef kind="public-func">
+    </sectiondef>
+    <sectiondef kind="public-func">
       <memberdef kind="function" id="classfc_1_1sha224_1aa57509889f04de3b8a0c1d9d6786d57a" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
         <type></type>
         <definition>fc::sha224::sha224</definition>
         <argsstring>()</argsstring>
         <name>sha224</name>
+        <qualifiedname>fc::sha224::sha224</qualifiedname>
         <briefdescription>
         </briefdescription>
         <detaileddescription>
@@ -38,6 +40,7 @@
         <definition>fc::sha224::sha224</definition>
         <argsstring>(const string &amp;hex_str)</argsstring>
         <name>sha224</name>
+        <qualifiedname>fc::sha224::sha224</qualifiedname>
         <param>
           <type>const string &amp;</type>
           <declname>hex_str</declname>
@@ -55,6 +58,7 @@
         <definition>string fc::sha224::str</definition>
         <argsstring>() const</argsstring>
         <name>str</name>
+        <qualifiedname>fc::sha224::str</qualifiedname>
         <briefdescription>
         </briefdescription>
         <detaileddescription>
@@ -68,6 +72,7 @@
         <definition>fc::sha224::operator string</definition>
         <argsstring>() const</argsstring>
         <name>operator string</name>
+        <qualifiedname>fc::sha224::operator string</qualifiedname>
         <briefdescription>
         </briefdescription>
         <detaileddescription>
@@ -81,6 +86,7 @@
         <definition>char * fc::sha224::data</definition>
         <argsstring>() const</argsstring>
         <name>data</name>
+        <qualifiedname>fc::sha224::data</qualifiedname>
         <briefdescription>
         </briefdescription>
         <detaileddescription>
@@ -89,13 +95,14 @@
         </inbodydescription>
         <location file="libraries/fc/include/fc/crypto/sha224.hpp" line="18" column="13" bodyfile="libraries/fc/src/crypto/sha224.cpp" bodystart="22" bodyend="22"/>
       </memberdef>
-      </sectiondef>
-      <sectiondef kind="public-static-func">
+    </sectiondef>
+    <sectiondef kind="public-static-func">
       <memberdef kind="function" id="classfc_1_1sha224_1ac92fa6cdf15319f958ae9d799bb24001" prot="public" static="yes" constexpr="yes" const="no" explicit="no" inline="yes" virt="non-virtual">
         <type>constexpr size_t</type>
         <definition>static constexpr size_t fc::sha224::data_size</definition>
         <argsstring>()</argsstring>
         <name>data_size</name>
+        <qualifiedname>fc::sha224::data_size</qualifiedname>
         <briefdescription>
         </briefdescription>
         <detaileddescription>
@@ -109,6 +116,7 @@
         <definition>sha224 fc::sha224::hash</definition>
         <argsstring>(const char *d, uint32_t dlen)</argsstring>
         <name>hash</name>
+        <qualifiedname>fc::sha224::hash</qualifiedname>
         <param>
           <type>const char *</type>
           <declname>d</declname>
@@ -130,6 +138,7 @@
         <definition>sha224 fc::sha224::hash</definition>
         <argsstring>(const string &amp;)</argsstring>
         <name>hash</name>
+        <qualifiedname>fc::sha224::hash</qualifiedname>
         <param>
           <type>const string &amp;</type>
           <defname>s</defname>
@@ -152,6 +161,7 @@
         <definition>static sha224 fc::sha224::hash</definition>
         <argsstring>(const T &amp;t)</argsstring>
         <name>hash</name>
+        <qualifiedname>fc::sha224::hash</qualifiedname>
         <param>
           <type>const T &amp;</type>
           <declname>t</declname>
@@ -164,18 +174,19 @@
         </inbodydescription>
         <location file="libraries/fc/include/fc/crypto/sha224.hpp" line="25" column="19" bodyfile="libraries/fc/include/fc/crypto/sha224.hpp" bodystart="25" bodyend="30"/>
       </memberdef>
-      </sectiondef>
-      <sectiondef kind="friend">
-      <memberdef kind="friend" id="classfc_1_1sha224_1aac01e693a7d530d3f4490857224afc5c" prot="public" static="no" const="no" explicit="no" inline="yes" virt="non-virtual">
+    </sectiondef>
+    <sectiondef kind="friend">
+      <memberdef kind="friend" id="classfc_1_1sha224_1a7afe313cb992f45d8568e0a9d5c7daaf" prot="public" static="no" const="no" explicit="no" inline="yes" virt="non-virtual">
         <templateparamlist>
           <param>
             <type>typename T</type>
           </param>
         </templateparamlist>
-        <type>friend T &amp;</type>
-        <definition>T&amp; operator&lt;&lt;</definition>
+        <type>T &amp;</type>
+        <definition>T &amp; operator&lt;&lt;</definition>
         <argsstring>(T &amp;ds, const sha224 &amp;ep)</argsstring>
         <name>operator&lt;&lt;</name>
+        <qualifiedname>fc::sha224::operator&lt;&lt;</qualifiedname>
         <param>
           <type>T &amp;</type>
           <declname>ds</declname>
@@ -192,16 +203,17 @@
         </inbodydescription>
         <location file="libraries/fc/include/fc/crypto/sha224.hpp" line="49" column="19" bodyfile="libraries/fc/include/fc/crypto/sha224.hpp" bodystart="49" bodyend="53"/>
       </memberdef>
-      <memberdef kind="friend" id="classfc_1_1sha224_1ad5c569ab1963f08041de2d7347cb18a6" prot="public" static="no" const="no" explicit="no" inline="yes" virt="non-virtual">
+      <memberdef kind="friend" id="classfc_1_1sha224_1ab135a1de557df9f8a98023f70b9311bf" prot="public" static="no" const="no" explicit="no" inline="yes" virt="non-virtual">
         <templateparamlist>
           <param>
             <type>typename T</type>
           </param>
         </templateparamlist>
-        <type>friend T &amp;</type>
-        <definition>T&amp; operator&gt;&gt;</definition>
+        <type>T &amp;</type>
+        <definition>T &amp; operator&gt;&gt;</definition>
         <argsstring>(T &amp;ds, sha224 &amp;ep)</argsstring>
         <name>operator&gt;&gt;</name>
+        <qualifiedname>fc::sha224::operator&gt;&gt;</qualifiedname>
         <param>
           <type>T &amp;</type>
           <declname>ds</declname>
@@ -219,10 +231,11 @@
         <location file="libraries/fc/include/fc/crypto/sha224.hpp" line="56" column="21" bodyfile="libraries/fc/include/fc/crypto/sha224.hpp" bodystart="56" bodyend="59"/>
       </memberdef>
       <memberdef kind="friend" id="classfc_1_1sha224_1a3a78fb7b9fd8d025d00b7e9f402cc497" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
-        <type>friend <ref refid="classfc_1_1sha224" kindref="compound">sha224</ref></type>
+        <type><ref refid="classfc_1_1sha224" kindref="compound">sha224</ref></type>
         <definition>sha224 operator&lt;&lt;</definition>
         <argsstring>(const sha224 &amp;h1, uint32_t i)</argsstring>
         <name>operator&lt;&lt;</name>
+        <qualifiedname>fc::sha224::operator&lt;&lt;</qualifiedname>
         <param>
           <type>const <ref refid="classfc_1_1sha224" kindref="compound">sha224</ref> &amp;</type>
           <declname>h1</declname>
@@ -240,10 +253,11 @@
         <location file="libraries/fc/include/fc/crypto/sha224.hpp" line="60" column="12" bodyfile="libraries/fc/src/crypto/sha224.cpp" bodystart="55" bodyend="59"/>
       </memberdef>
       <memberdef kind="friend" id="classfc_1_1sha224_1a1a0b7b54c6e6862c90f0fc3f35c0b7ac" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
-        <type>friend bool</type>
+        <type>bool</type>
         <definition>bool operator==</definition>
         <argsstring>(const sha224 &amp;h1, const sha224 &amp;h2)</argsstring>
         <name>operator==</name>
+        <qualifiedname>fc::sha224::operator==</qualifiedname>
         <param>
           <type>const <ref refid="classfc_1_1sha224" kindref="compound">sha224</ref> &amp;</type>
           <declname>h1</declname>
@@ -261,10 +275,11 @@
         <location file="libraries/fc/include/fc/crypto/sha224.hpp" line="61" column="19" bodyfile="libraries/fc/src/crypto/sha224.cpp" bodystart="78" bodyend="80"/>
       </memberdef>
       <memberdef kind="friend" id="classfc_1_1sha224_1a53ec7c3d1dcdbb1a7c894a2eb5e65b9f" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
-        <type>friend bool</type>
+        <type>bool</type>
         <definition>bool operator!=</definition>
         <argsstring>(const sha224 &amp;h1, const sha224 &amp;h2)</argsstring>
         <name>operator!=</name>
+        <qualifiedname>fc::sha224::operator!=</qualifiedname>
         <param>
           <type>const <ref refid="classfc_1_1sha224" kindref="compound">sha224</ref> &amp;</type>
           <declname>h1</declname>
@@ -282,10 +297,11 @@
         <location file="libraries/fc/include/fc/crypto/sha224.hpp" line="62" column="19" bodyfile="libraries/fc/src/crypto/sha224.cpp" bodystart="75" bodyend="77"/>
       </memberdef>
       <memberdef kind="friend" id="classfc_1_1sha224_1ac8de6fb6143a6ac0651b5a609f8e0461" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
-        <type>friend <ref refid="classfc_1_1sha224" kindref="compound">sha224</ref></type>
+        <type><ref refid="classfc_1_1sha224" kindref="compound">sha224</ref></type>
         <definition>sha224 operator^</definition>
         <argsstring>(const sha224 &amp;h1, const sha224 &amp;h2)</argsstring>
         <name>operator^</name>
+        <qualifiedname>fc::sha224::operator^</qualifiedname>
         <param>
           <type>const <ref refid="classfc_1_1sha224" kindref="compound">sha224</ref> &amp;</type>
           <declname>h1</declname>
@@ -303,10 +319,11 @@
         <location file="libraries/fc/include/fc/crypto/sha224.hpp" line="63" column="19" bodyfile="libraries/fc/src/crypto/sha224.cpp" bodystart="60" bodyend="65"/>
       </memberdef>
       <memberdef kind="friend" id="classfc_1_1sha224_1aee14b1d50944d18f5a5945e63caf63c8" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
-        <type>friend bool</type>
+        <type>bool</type>
         <definition>bool operator&gt;=</definition>
         <argsstring>(const sha224 &amp;h1, const sha224 &amp;h2)</argsstring>
         <name>operator&gt;=</name>
+        <qualifiedname>fc::sha224::operator&gt;=</qualifiedname>
         <param>
           <type>const <ref refid="classfc_1_1sha224" kindref="compound">sha224</ref> &amp;</type>
           <declname>h1</declname>
@@ -324,10 +341,11 @@
         <location file="libraries/fc/include/fc/crypto/sha224.hpp" line="64" column="19" bodyfile="libraries/fc/src/crypto/sha224.cpp" bodystart="66" bodyend="68"/>
       </memberdef>
       <memberdef kind="friend" id="classfc_1_1sha224_1a0685326aba8fe1bd639a0ccda85e2fa3" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
-        <type>friend bool</type>
+        <type>bool</type>
         <definition>bool operator&gt;</definition>
         <argsstring>(const sha224 &amp;h1, const sha224 &amp;h2)</argsstring>
         <name>operator&gt;</name>
+        <qualifiedname>fc::sha224::operator&gt;</qualifiedname>
         <param>
           <type>const <ref refid="classfc_1_1sha224" kindref="compound">sha224</ref> &amp;</type>
           <declname>h1</declname>
@@ -345,10 +363,11 @@
         <location file="libraries/fc/include/fc/crypto/sha224.hpp" line="65" column="19" bodyfile="libraries/fc/src/crypto/sha224.cpp" bodystart="69" bodyend="71"/>
       </memberdef>
       <memberdef kind="friend" id="classfc_1_1sha224_1a3b446130a7ac6778ad07a6c3fd3c9e99" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
-        <type>friend bool</type>
+        <type>bool</type>
         <definition>bool operator&lt;</definition>
         <argsstring>(const sha224 &amp;h1, const sha224 &amp;h2)</argsstring>
         <name>operator&lt;</name>
+        <qualifiedname>fc::sha224::operator&lt;</qualifiedname>
         <param>
           <type>const <ref refid="classfc_1_1sha224" kindref="compound">sha224</ref> &amp;</type>
           <declname>h1</declname>
@@ -365,12 +384,12 @@
         </inbodydescription>
         <location file="libraries/fc/include/fc/crypto/sha224.hpp" line="66" column="12" bodyfile="libraries/fc/src/crypto/sha224.cpp" bodystart="72" bodyend="74"/>
       </memberdef>
-      </sectiondef>
+    </sectiondef>
     <briefdescription>
     </briefdescription>
     <detaileddescription>
     </detaileddescription>
-    <location file="libraries/fc/include/fc/crypto/sha224.hpp" line="10" column="1" bodyfile="libraries/fc/include/fc/crypto/sha224.hpp" bodystart="9" bodyend="69"/>
+    <location file="libraries/fc/include/fc/crypto/sha224.hpp" line="9" column="1" bodyfile="libraries/fc/include/fc/crypto/sha224.hpp" bodystart="10" bodyend="69"/>
     <listofallmembers>
       <member refid="classfc_1_1sha224_1a25112692ac7906d4fe755fee37ac6d0a" prot="public" virt="non-virtual"><scope>fc::sha224</scope><name>_hash</name></member>
       <member refid="classfc_1_1sha224_1aba02a2b081db22c601a37876ff2407f0" prot="public" virt="non-virtual"><scope>fc::sha224</scope><name>data</name></member>
@@ -381,12 +400,12 @@
       <member refid="classfc_1_1sha224_1a60dce074da8e4e78283baf7f377b7715" prot="public" virt="non-virtual"><scope>fc::sha224</scope><name>operator string</name></member>
       <member refid="classfc_1_1sha224_1a53ec7c3d1dcdbb1a7c894a2eb5e65b9f" prot="public" virt="non-virtual"><scope>fc::sha224</scope><name>operator!=</name></member>
       <member refid="classfc_1_1sha224_1a3b446130a7ac6778ad07a6c3fd3c9e99" prot="public" virt="non-virtual"><scope>fc::sha224</scope><name>operator&lt;</name></member>
-      <member refid="classfc_1_1sha224_1aac01e693a7d530d3f4490857224afc5c" prot="public" virt="non-virtual"><scope>fc::sha224</scope><name>operator&lt;&lt;</name></member>
+      <member refid="classfc_1_1sha224_1a7afe313cb992f45d8568e0a9d5c7daaf" prot="public" virt="non-virtual"><scope>fc::sha224</scope><name>operator&lt;&lt;</name></member>
       <member refid="classfc_1_1sha224_1a3a78fb7b9fd8d025d00b7e9f402cc497" prot="public" virt="non-virtual"><scope>fc::sha224</scope><name>operator&lt;&lt;</name></member>
       <member refid="classfc_1_1sha224_1a1a0b7b54c6e6862c90f0fc3f35c0b7ac" prot="public" virt="non-virtual"><scope>fc::sha224</scope><name>operator==</name></member>
       <member refid="classfc_1_1sha224_1a0685326aba8fe1bd639a0ccda85e2fa3" prot="public" virt="non-virtual"><scope>fc::sha224</scope><name>operator&gt;</name></member>
       <member refid="classfc_1_1sha224_1aee14b1d50944d18f5a5945e63caf63c8" prot="public" virt="non-virtual"><scope>fc::sha224</scope><name>operator&gt;=</name></member>
-      <member refid="classfc_1_1sha224_1ad5c569ab1963f08041de2d7347cb18a6" prot="public" virt="non-virtual"><scope>fc::sha224</scope><name>operator&gt;&gt;</name></member>
+      <member refid="classfc_1_1sha224_1ab135a1de557df9f8a98023f70b9311bf" prot="public" virt="non-virtual"><scope>fc::sha224</scope><name>operator&gt;&gt;</name></member>
       <member refid="classfc_1_1sha224_1ac8de6fb6143a6ac0651b5a609f8e0461" prot="public" virt="non-virtual"><scope>fc::sha224</scope><name>operator^</name></member>
       <member refid="classfc_1_1sha224_1aa57509889f04de3b8a0c1d9d6786d57a" prot="public" virt="non-virtual"><scope>fc::sha224</scope><name>sha224</name></member>
       <member refid="classfc_1_1sha224_1a528c68a4b7ee5a34a3e3931571a9eb92" prot="public" virt="non-virtual"><scope>fc::sha224</scope><name>sha224</name></member>

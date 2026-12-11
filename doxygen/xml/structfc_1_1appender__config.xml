@@ -1,14 +1,15 @@
 <?xml version='1.0' encoding='UTF-8' standalone='no'?>
-<doxygen xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="compound.xsd" version="1.8.17">
+<doxygen xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="compound.xsd" version="1.9.8" xml:lang="en-US">
   <compounddef id="structfc_1_1appender__config" kind="struct" language="C++" prot="public">
     <compoundname>fc::appender_config</compoundname>
     <includes refid="logger__config_8hpp" local="no">logger_config.hpp</includes>
-      <sectiondef kind="public-attrib">
+    <sectiondef kind="public-attrib">
       <memberdef kind="variable" id="structfc_1_1appender__config_1ab6e6005660d615d49db98177f04f4f7a" prot="public" static="no" mutable="no">
         <type>string</type>
         <definition>string fc::appender_config::name</definition>
         <argsstring></argsstring>
         <name>name</name>
+        <qualifiedname>fc::appender_config::name</qualifiedname>
         <briefdescription>
         </briefdescription>
         <detaileddescription>
@@ -22,6 +23,7 @@
         <definition>string fc::appender_config::type</definition>
         <argsstring></argsstring>
         <name>type</name>
+        <qualifiedname>fc::appender_config::type</qualifiedname>
         <briefdescription>
         </briefdescription>
         <detaileddescription>
@@ -35,6 +37,7 @@
         <definition>variant fc::appender_config::args</definition>
         <argsstring></argsstring>
         <name>args</name>
+        <qualifiedname>fc::appender_config::args</qualifiedname>
         <briefdescription>
         </briefdescription>
         <detaileddescription>
@@ -48,6 +51,7 @@
         <definition>bool fc::appender_config::enabled</definition>
         <argsstring></argsstring>
         <name>enabled</name>
+        <qualifiedname>fc::appender_config::enabled</qualifiedname>
         <briefdescription>
         </briefdescription>
         <detaileddescription>
@@ -56,13 +60,14 @@
         </inbodydescription>
         <location file="libraries/fc/include/fc/log/logger_config.hpp" line="18" column="16" bodyfile="libraries/fc/include/fc/log/logger_config.hpp" bodystart="18" bodyend="-1"/>
       </memberdef>
-      </sectiondef>
-      <sectiondef kind="public-func">
+    </sectiondef>
+    <sectiondef kind="public-func">
       <memberdef kind="function" id="structfc_1_1appender__config_1ab0de6ecf978e99dca0fa194865a8d1e8" prot="public" static="no" const="no" explicit="no" inline="yes" virt="non-virtual">
         <type></type>
         <definition>fc::appender_config::appender_config</definition>
         <argsstring>(const string &amp;name=&quot;&quot;, const string &amp;type=&quot;&quot;, variant args=variant())</argsstring>
         <name>appender_config</name>
+        <qualifiedname>fc::appender_config::appender_config</qualifiedname>
         <param>
           <type>const string &amp;</type>
           <declname>name</declname>
@@ -86,32 +91,32 @@
         </inbodydescription>
         <location file="libraries/fc/include/fc/log/logger_config.hpp" line="7" column="7" bodyfile="libraries/fc/include/fc/log/logger_config.hpp" bodystart="7" bodyend="14"/>
       </memberdef>
-      </sectiondef>
+    </sectiondef>
     <briefdescription>
     </briefdescription>
     <detaileddescription>
     </detaileddescription>
     <collaborationgraph>
-      <node id="3">
-        <label>string</label>
-      </node>
       <node id="1">
         <label>fc::appender_config</label>
         <link refid="structfc_1_1appender__config"/>
         <childnode refid="2" relation="usage">
-          <edgelabel>args</edgelabel>
+          <edgelabel>name</edgelabel>
+          <edgelabel>type</edgelabel>
         </childnode>
         <childnode refid="3" relation="usage">
-          <edgelabel>type</edgelabel>
-          <edgelabel>name</edgelabel>
+          <edgelabel>args</edgelabel>
         </childnode>
       </node>
-      <node id="2">
+      <node id="3">
         <label>fc::variant</label>
         <link refid="classfc_1_1variant"/>
       </node>
+      <node id="2">
+        <label>string</label>
+      </node>
     </collaborationgraph>
-    <location file="libraries/fc/include/fc/log/logger_config.hpp" line="6" column="25" bodyfile="libraries/fc/include/fc/log/logger_config.hpp" bodystart="6" bodyend="19"/>
+    <location file="libraries/fc/include/fc/log/logger_config.hpp" line="6" column="4" bodyfile="libraries/fc/include/fc/log/logger_config.hpp" bodystart="6" bodyend="19"/>
     <listofallmembers>
       <member refid="structfc_1_1appender__config_1ab0de6ecf978e99dca0fa194865a8d1e8" prot="public" virt="non-virtual"><scope>fc::appender_config</scope><name>appender_config</name></member>
       <member refid="structfc_1_1appender__config_1a3bc8f520d2dd16cffab36a927006c74d" prot="public" virt="non-virtual"><scope>fc::appender_config</scope><name>args</name></member>

@@ -1,5 +1,5 @@
 <?xml version='1.0' encoding='UTF-8' standalone='no'?>
-<doxygen xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="compound.xsd" version="1.8.17">
+<doxygen xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="compound.xsd" version="1.9.8" xml:lang="en-US">
   <compounddef id="structfc_1_1raw_1_1detail_1_1unpack__object__visitor" kind="struct" language="C++" prot="public">
     <compoundname>fc::raw::detail::unpack_object_visitor</compoundname>
     <includes refid="raw_8hpp" local="no">raw.hpp</includes>
@@ -11,12 +11,13 @@
         <type>typename Class</type>
       </param>
     </templateparamlist>
-      <sectiondef kind="private-attrib">
+    <sectiondef kind="private-attrib">
       <memberdef kind="variable" id="structfc_1_1raw_1_1detail_1_1unpack__object__visitor_1a34a66caab562feb735fbdeeba408bc14" prot="private" static="no" mutable="no">
         <type>Class &amp;</type>
         <definition>Class&amp; fc::raw::detail::unpack_object_visitor&lt; Stream, Class &gt;::c</definition>
         <argsstring></argsstring>
         <name>c</name>
+        <qualifiedname>fc::raw::detail::unpack_object_visitor::c</qualifiedname>
         <briefdescription>
         </briefdescription>
         <detaileddescription>
@@ -30,6 +31,7 @@
         <definition>Stream&amp; fc::raw::detail::unpack_object_visitor&lt; Stream, Class &gt;::s</definition>
         <argsstring></argsstring>
         <name>s</name>
+        <qualifiedname>fc::raw::detail::unpack_object_visitor::s</qualifiedname>
         <briefdescription>
         </briefdescription>
         <detaileddescription>
@@ -43,6 +45,7 @@
         <definition>const uint32_t fc::raw::detail::unpack_object_visitor&lt; Stream, Class &gt;::max_depth</definition>
         <argsstring></argsstring>
         <name>max_depth</name>
+        <qualifiedname>fc::raw::detail::unpack_object_visitor::max_depth</qualifiedname>
         <briefdescription>
         </briefdescription>
         <detaileddescription>
@@ -51,13 +54,14 @@
         </inbodydescription>
         <location file="libraries/fc/include/fc/io/raw.hpp" line="356" column="26" bodyfile="libraries/fc/include/fc/io/raw.hpp" bodystart="356" bodyend="-1"/>
       </memberdef>
-      </sectiondef>
-      <sectiondef kind="public-func">
+    </sectiondef>
+    <sectiondef kind="public-func">
       <memberdef kind="function" id="structfc_1_1raw_1_1detail_1_1unpack__object__visitor_1a2f8b3588807280fbf195ee29df454ad7" prot="public" static="no" const="no" explicit="no" inline="yes" virt="non-virtual">
         <type></type>
         <definition>fc::raw::detail::unpack_object_visitor&lt; Stream, Class &gt;::unpack_object_visitor</definition>
         <argsstring>(Class &amp;_c, Stream &amp;_s, uint32_t _max_depth)</argsstring>
         <name>unpack_object_visitor</name>
+        <qualifiedname>fc::raw::detail::unpack_object_visitor::unpack_object_visitor</qualifiedname>
         <param>
           <type>Class &amp;</type>
           <declname>_c</declname>
@@ -96,6 +100,7 @@
         <definition>void fc::raw::detail::unpack_object_visitor&lt; Stream, Class &gt;::operator()</definition>
         <argsstring>(const char *name) const</argsstring>
         <name>operator()</name>
+        <qualifiedname>fc::raw::detail::unpack_object_visitor::operator()</qualifiedname>
         <param>
           <type>const char *</type>
           <declname>name</declname>
@@ -108,12 +113,12 @@
         </inbodydescription>
         <location file="libraries/fc/include/fc/io/raw.hpp" line="349" column="21" bodyfile="libraries/fc/include/fc/io/raw.hpp" bodystart="349" bodyend="352"/>
       </memberdef>
-      </sectiondef>
+    </sectiondef>
     <briefdescription>
     </briefdescription>
     <detaileddescription>
     </detaileddescription>
-    <location file="libraries/fc/include/fc/io/raw.hpp" line="342" column="34" bodyfile="libraries/fc/include/fc/io/raw.hpp" bodystart="342" bodyend="357"/>
+    <location file="libraries/fc/include/fc/io/raw.hpp" line="342" column="7" bodyfile="libraries/fc/include/fc/io/raw.hpp" bodystart="342" bodyend="357"/>
     <listofallmembers>
       <member refid="structfc_1_1raw_1_1detail_1_1unpack__object__visitor_1a34a66caab562feb735fbdeeba408bc14" prot="private" virt="non-virtual"><scope>fc::raw::detail::unpack_object_visitor</scope><name>c</name></member>
       <member refid="structfc_1_1raw_1_1detail_1_1unpack__object__visitor_1aaa2421cb201c4c55e258ee37fe303699" prot="private" virt="non-virtual"><scope>fc::raw::detail::unpack_object_visitor</scope><name>max_depth</name></member>

@@ -1,14 +1,15 @@
 <?xml version='1.0' encoding='UTF-8' standalone='no'?>
-<doxygen xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="compound.xsd" version="1.8.17">
+<doxygen xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="compound.xsd" version="1.9.8" xml:lang="en-US">
   <compounddef id="structgraphene_1_1chain_1_1hardfork__visitor" kind="struct" language="C++" prot="public">
     <compoundname>graphene::chain::hardfork_visitor</compoundname>
     <includes refid="hardfork__visitor_8hpp" local="no">hardfork_visitor.hpp</includes>
-      <sectiondef kind="public-type">
+    <sectiondef kind="public-type">
       <memberdef kind="typedef" id="structgraphene_1_1chain_1_1hardfork__visitor_1abfaef500514dba4920f8c1c86d8b46a5" prot="public" static="no">
         <type>bool</type>
         <definition>using graphene::chain::hardfork_visitor::result_type =  bool</definition>
         <argsstring></argsstring>
         <name>result_type</name>
+        <qualifiedname>graphene::chain::hardfork_visitor::result_type</qualifiedname>
         <briefdescription>
         </briefdescription>
         <detaileddescription>
@@ -22,6 +23,7 @@
         <definition>using graphene::chain::hardfork_visitor::first_unforked_op =  protocol::custom_authority_create_operation</definition>
         <argsstring></argsstring>
         <name>first_unforked_op</name>
+        <qualifiedname>graphene::chain::hardfork_visitor::first_unforked_op</qualifiedname>
         <briefdescription>
         </briefdescription>
         <detaileddescription>
@@ -35,6 +37,7 @@
         <definition>using graphene::chain::hardfork_visitor::BSIP_40_ops =  fc::typelist::list&lt; protocol::custom_authority_create_operation, protocol::custom_authority_update_operation, protocol::custom_authority_delete_operation&gt;</definition>
         <argsstring></argsstring>
         <name>BSIP_40_ops</name>
+        <qualifiedname>graphene::chain::hardfork_visitor::BSIP_40_ops</qualifiedname>
         <briefdescription>
         </briefdescription>
         <detaileddescription>
@@ -48,6 +51,7 @@
         <definition>using graphene::chain::hardfork_visitor::hf1604_ops =  fc::typelist::list&lt; protocol::limit_order_update_operation&gt;</definition>
         <argsstring></argsstring>
         <name>hf1604_ops</name>
+        <qualifiedname>graphene::chain::hardfork_visitor::hf1604_ops</qualifiedname>
         <briefdescription>
         </briefdescription>
         <detaileddescription>
@@ -61,6 +65,7 @@
         <definition>using graphene::chain::hardfork_visitor::hf2103_ops =  fc::typelist::list&lt; protocol::ticket_create_operation, protocol::ticket_update_operation&gt;</definition>
         <argsstring></argsstring>
         <name>hf2103_ops</name>
+        <qualifiedname>graphene::chain::hardfork_visitor::hf2103_ops</qualifiedname>
         <briefdescription>
         </briefdescription>
         <detaileddescription>
@@ -74,6 +79,7 @@
         <definition>using graphene::chain::hardfork_visitor::liquidity_pool_ops =  fc::typelist::list&lt; protocol::liquidity_pool_create_operation, protocol::liquidity_pool_delete_operation, protocol::liquidity_pool_deposit_operation, protocol::liquidity_pool_withdraw_operation, protocol::liquidity_pool_exchange_operation &gt;</definition>
         <argsstring></argsstring>
         <name>liquidity_pool_ops</name>
+        <qualifiedname>graphene::chain::hardfork_visitor::liquidity_pool_ops</qualifiedname>
         <briefdescription>
         </briefdescription>
         <detaileddescription>
@@ -87,6 +93,7 @@
         <definition>using graphene::chain::hardfork_visitor::liquidity_pool_update_op =  fc::typelist::list&lt; protocol::liquidity_pool_update_operation &gt;</definition>
         <argsstring></argsstring>
         <name>liquidity_pool_update_op</name>
+        <qualifiedname>graphene::chain::hardfork_visitor::liquidity_pool_update_op</qualifiedname>
         <briefdescription>
         </briefdescription>
         <detaileddescription>
@@ -100,6 +107,7 @@
         <definition>using graphene::chain::hardfork_visitor::samet_fund_ops =  fc::typelist::list&lt; protocol::samet_fund_create_operation, protocol::samet_fund_delete_operation, protocol::samet_fund_update_operation, protocol::samet_fund_borrow_operation, protocol::samet_fund_repay_operation &gt;</definition>
         <argsstring></argsstring>
         <name>samet_fund_ops</name>
+        <qualifiedname>graphene::chain::hardfork_visitor::samet_fund_ops</qualifiedname>
         <briefdescription>
         </briefdescription>
         <detaileddescription>
@@ -113,6 +121,7 @@
         <definition>using graphene::chain::hardfork_visitor::credit_offer_ops =  fc::typelist::list&lt; protocol::credit_offer_create_operation, protocol::credit_offer_delete_operation, protocol::credit_offer_update_operation, protocol::credit_offer_accept_operation, protocol::credit_deal_repay_operation, protocol::credit_deal_expired_operation &gt;</definition>
         <argsstring></argsstring>
         <name>credit_offer_ops</name>
+        <qualifiedname>graphene::chain::hardfork_visitor::credit_offer_ops</qualifiedname>
         <briefdescription>
         </briefdescription>
         <detaileddescription>
@@ -126,6 +135,7 @@
         <definition>using graphene::chain::hardfork_visitor::credit_deal_update_op =  fc::typelist::list&lt; protocol::credit_deal_update_operation &gt;</definition>
         <argsstring></argsstring>
         <name>credit_deal_update_op</name>
+        <qualifiedname>graphene::chain::hardfork_visitor::credit_deal_update_op</qualifiedname>
         <briefdescription>
         </briefdescription>
         <detaileddescription>
@@ -134,13 +144,14 @@
         </inbodydescription>
         <location file="libraries/chain/include/graphene/chain/hardfork_visitor.hpp" line="70" column="4" bodyfile="libraries/chain/include/graphene/chain/hardfork_visitor.hpp" bodystart="70" bodyend="-1"/>
       </memberdef>
-      </sectiondef>
-      <sectiondef kind="public-attrib">
+    </sectiondef>
+    <sectiondef kind="public-attrib">
       <memberdef kind="variable" id="structgraphene_1_1chain_1_1hardfork__visitor_1a253c72355f04b316417b1c44f9060c26" prot="public" static="no" mutable="no">
         <type><ref refid="classfc_1_1time__point__sec" kindref="compound">fc::time_point_sec</ref></type>
         <definition>fc::time_point_sec graphene::chain::hardfork_visitor::now</definition>
         <argsstring></argsstring>
         <name>now</name>
+        <qualifiedname>graphene::chain::hardfork_visitor::now</qualifiedname>
         <briefdescription>
         </briefdescription>
         <detaileddescription>
@@ -149,13 +160,14 @@
         </inbodydescription>
         <location file="libraries/chain/include/graphene/chain/hardfork_visitor.hpp" line="72" column="23" bodyfile="libraries/chain/include/graphene/chain/hardfork_visitor.hpp" bodystart="72" bodyend="-1"/>
       </memberdef>
-      </sectiondef>
-      <sectiondef kind="public-func">
+    </sectiondef>
+    <sectiondef kind="public-func">
       <memberdef kind="function" id="structgraphene_1_1chain_1_1hardfork__visitor_1a5a049ac029c19eb02bc3ac7337f7637c" prot="public" static="no" const="no" explicit="yes" inline="yes" virt="non-virtual">
         <type></type>
         <definition>graphene::chain::hardfork_visitor::hardfork_visitor</definition>
         <argsstring>(const fc::time_point_sec &amp;head_block_time)</argsstring>
         <name>hardfork_visitor</name>
+        <qualifiedname>graphene::chain::hardfork_visitor::hardfork_visitor</qualifiedname>
         <param>
           <type>const <ref refid="classfc_1_1time__point__sec" kindref="compound">fc::time_point_sec</ref> &amp;</type>
           <declname>head_block_time</declname>
@@ -171,7 +183,7 @@
         </inbodydescription>
         <location file="libraries/chain/include/graphene/chain/hardfork_visitor.hpp" line="75" column="13" bodyfile="libraries/chain/include/graphene/chain/hardfork_visitor.hpp" bodystart="75" bodyend="75"/>
       </memberdef>
-      </sectiondef>
+    </sectiondef>
     <briefdescription>
 <para>The <ref refid="structgraphene_1_1chain_1_1hardfork__visitor" kindref="compound">hardfork_visitor</ref> struct checks whether a given operation type has been hardforked in or not. </para>
     </briefdescription>
@@ -179,6 +191,10 @@
 <para>This visitor can be invoked in several different ways, including <ref refid="classfc_1_1static__variant_1a925e65f1cb62cb92e017aa720b66697a" kindref="member">operation::visit</ref>, typelist::runtime::dispatch, or direct invocation by calling the visit() method passing an operation variant, narrow operation type, operation tag, or templating on the narrow operation type </para>
     </detaileddescription>
     <collaborationgraph>
+      <node id="2">
+        <label>fc::time_point_sec</label>
+        <link refid="classfc_1_1time__point__sec"/>
+      </node>
       <node id="1">
         <label>graphene::chain::hardfork_visitor</label>
         <link refid="structgraphene_1_1chain_1_1hardfork__visitor"/>
@@ -186,12 +202,8 @@
           <edgelabel>now</edgelabel>
         </childnode>
       </node>
-      <node id="2">
-        <label>fc::time_point_sec</label>
-        <link refid="classfc_1_1time__point__sec"/>
-      </node>
     </collaborationgraph>
-    <location file="libraries/chain/include/graphene/chain/hardfork_visitor.hpp" line="44" column="23" bodyfile="libraries/chain/include/graphene/chain/hardfork_visitor.hpp" bodystart="44" bodyend="124"/>
+    <location file="libraries/chain/include/graphene/chain/hardfork_visitor.hpp" line="44" column="1" bodyfile="libraries/chain/include/graphene/chain/hardfork_visitor.hpp" bodystart="44" bodyend="124"/>
     <listofallmembers>
       <member refid="structgraphene_1_1chain_1_1hardfork__visitor_1ad6bf855d25ad00e6336049f9c67ea2e4" prot="public" virt="non-virtual"><scope>graphene::chain::hardfork_visitor</scope><name>BSIP_40_ops</name></member>
       <member refid="structgraphene_1_1chain_1_1hardfork__visitor_1a9800ffd931a829b7c47462d00b678676" prot="public" virt="non-virtual"><scope>graphene::chain::hardfork_visitor</scope><name>credit_deal_update_op</name></member>

@@ -1,14 +1,15 @@
 <?xml version='1.0' encoding='UTF-8' standalone='no'?>
-<doxygen xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="compound.xsd" version="1.8.17">
+<doxygen xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="compound.xsd" version="1.9.8" xml:lang="en-US">
   <compounddef id="structgraphene_1_1net_1_1item__id" kind="struct" language="C++" prot="public">
     <compoundname>graphene::net::item_id</compoundname>
     <includes refid="core__messages_8hpp" local="no">core_messages.hpp</includes>
-      <sectiondef kind="public-attrib">
+    <sectiondef kind="public-attrib">
       <memberdef kind="variable" id="structgraphene_1_1net_1_1item__id_1a24750ba25be057e2a42f14f1fb704dd3" prot="public" static="no" mutable="no">
         <type>uint32_t</type>
         <definition>uint32_t graphene::net::item_id::item_type</definition>
         <argsstring></argsstring>
         <name>item_type</name>
+        <qualifiedname>graphene::net::item_id::item_type</qualifiedname>
         <briefdescription>
         </briefdescription>
         <detaileddescription>
@@ -22,6 +23,7 @@
         <definition>item_hash_t graphene::net::item_id::item_hash</definition>
         <argsstring></argsstring>
         <name>item_hash</name>
+        <qualifiedname>graphene::net::item_id::item_hash</qualifiedname>
         <briefdescription>
         </briefdescription>
         <detaileddescription>
@@ -30,13 +32,14 @@
         </inbodydescription>
         <location file="libraries/net/include/graphene/net/core_messages.hpp" line="52" column="21" bodyfile="libraries/net/include/graphene/net/core_messages.hpp" bodystart="52" bodyend="-1"/>
       </memberdef>
-      </sectiondef>
-      <sectiondef kind="public-func">
+    </sectiondef>
+    <sectiondef kind="public-func">
       <memberdef kind="function" id="structgraphene_1_1net_1_1item__id_1a63eb70f378e7926826ff45c59a9a214b" prot="public" static="no" const="no" explicit="no" inline="yes" virt="non-virtual">
         <type></type>
         <definition>graphene::net::item_id::item_id</definition>
         <argsstring>()</argsstring>
         <name>item_id</name>
+        <qualifiedname>graphene::net::item_id::item_id</qualifiedname>
         <briefdescription>
         </briefdescription>
         <detaileddescription>
@@ -50,6 +53,7 @@
         <definition>graphene::net::item_id::item_id</definition>
         <argsstring>(uint32_t type, const item_hash_t &amp;hash)</argsstring>
         <name>item_id</name>
+        <qualifiedname>graphene::net::item_id::item_id</qualifiedname>
         <param>
           <type>uint32_t</type>
           <declname>type</declname>
@@ -71,6 +75,7 @@
         <definition>bool graphene::net::item_id::operator==</definition>
         <argsstring>(const item_id &amp;other) const</argsstring>
         <name>operator==</name>
+        <qualifiedname>graphene::net::item_id::operator==</qualifiedname>
         <param>
           <type>const <ref refid="structgraphene_1_1net_1_1item__id" kindref="compound">item_id</ref> &amp;</type>
           <declname>other</declname>
@@ -83,7 +88,7 @@
         </inbodydescription>
         <location file="libraries/net/include/graphene/net/core_messages.hpp" line="59" column="12" bodyfile="libraries/net/include/graphene/net/core_messages.hpp" bodystart="59" bodyend="63"/>
       </memberdef>
-      </sectiondef>
+    </sectiondef>
     <briefdescription>
     </briefdescription>
     <detaileddescription>
@@ -101,7 +106,7 @@
         </childnode>
       </node>
     </collaborationgraph>
-    <location file="libraries/net/include/graphene/net/core_messages.hpp" line="50" column="1" bodyfile="libraries/net/include/graphene/net/core_messages.hpp" bodystart="49" bodyend="64"/>
+    <location file="libraries/net/include/graphene/net/core_messages.hpp" line="49" column="3" bodyfile="libraries/net/include/graphene/net/core_messages.hpp" bodystart="50" bodyend="64"/>
     <listofallmembers>
       <member refid="structgraphene_1_1net_1_1item__id_1ac91bc16a9eb819f2cac9425d8bdef099" prot="public" virt="non-virtual"><scope>graphene::net::item_id</scope><name>item_hash</name></member>
       <member refid="structgraphene_1_1net_1_1item__id_1a63eb70f378e7926826ff45c59a9a214b" prot="public" virt="non-virtual"><scope>graphene::net::item_id</scope><name>item_id</name></member>

@@ -1,15 +1,16 @@
 <?xml version='1.0' encoding='UTF-8' standalone='no'?>
-<doxygen xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="compound.xsd" version="1.8.17">
+<doxygen xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="compound.xsd" version="1.9.8" xml:lang="en-US">
   <compounddef id="namespacegraphene_1_1app_1_1detail" kind="namespace" language="C++">
     <compoundname>graphene::app::detail</compoundname>
     <innerclass refid="classgraphene_1_1app_1_1detail_1_1application__impl" prot="public">graphene::app::detail::application_impl</innerclass>
     <innerclass refid="classgraphene_1_1app_1_1detail_1_1deduplicator" prot="public">graphene::app::detail::deduplicator</innerclass>
-      <sectiondef kind="func">
+    <sectiondef kind="func">
       <memberdef kind="function" id="namespacegraphene_1_1app_1_1detail_1a6ffeeab5458989981d9dd2acb364904e" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
         <type><ref refid="structgraphene_1_1chain_1_1genesis__state__type" kindref="compound">graphene::chain::genesis_state_type</ref></type>
         <definition>graphene::chain::genesis_state_type graphene::app::detail::create_example_genesis</definition>
         <argsstring>()</argsstring>
         <name>create_example_genesis</name>
+        <qualifiedname>graphene::app::detail::create_example_genesis</qualifiedname>
         <briefdescription>
         </briefdescription>
         <detaileddescription>
@@ -18,11 +19,11 @@
         </inbodydescription>
         <location file="libraries/app/application.cpp" line="79" column="40" bodyfile="libraries/app/application.cpp" bodystart="79" bodyend="106"/>
       </memberdef>
-      </sectiondef>
+    </sectiondef>
     <briefdescription>
     </briefdescription>
     <detaileddescription>
     </detaileddescription>
-    <location file="libraries/app/application.cpp" line="77" column="16"/>
+    <location file="libraries/app/application.cpp" line="77" column="1"/>
   </compounddef>
 </doxygen>

@@ -1,5 +1,5 @@
 <?xml version='1.0' encoding='UTF-8' standalone='no'?>
-<doxygen xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="compound.xsd" version="1.8.17">
+<doxygen xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="compound.xsd" version="1.9.8" xml:lang="en-US">
   <compounddef id="classfc_1_1raw_1_1variant__packer" kind="class" language="C++" prot="public">
     <compoundname>fc::raw::variant_packer</compoundname>
     <basecompoundref refid="classfc_1_1variant_1_1visitor" prot="public" virt="non-virtual">fc::variant::visitor</basecompoundref>
@@ -9,12 +9,13 @@
         <type>typename Stream</type>
       </param>
     </templateparamlist>
-      <sectiondef kind="public-attrib">
+    <sectiondef kind="public-attrib">
       <memberdef kind="variable" id="classfc_1_1raw_1_1variant__packer_1a60302c2f4cc143a5031c00c6ac024391" prot="public" static="no" mutable="no">
         <type>Stream &amp;</type>
         <definition>Stream&amp; fc::raw::variant_packer&lt; Stream &gt;::s</definition>
         <argsstring></argsstring>
         <name>s</name>
+        <qualifiedname>fc::raw::variant_packer::s</qualifiedname>
         <briefdescription>
         </briefdescription>
         <detaileddescription>
@@ -28,6 +29,7 @@
         <definition>const uint32_t fc::raw::variant_packer&lt; Stream &gt;::max_depth</definition>
         <argsstring></argsstring>
         <name>max_depth</name>
+        <qualifiedname>fc::raw::variant_packer::max_depth</qualifiedname>
         <briefdescription>
         </briefdescription>
         <detaileddescription>
@@ -36,13 +38,14 @@
         </inbodydescription>
         <location file="libraries/fc/include/fc/io/raw_variant.hpp" line="49" column="25" bodyfile="libraries/fc/include/fc/io/raw_variant.hpp" bodystart="49" bodyend="-1"/>
       </memberdef>
-      </sectiondef>
-      <sectiondef kind="public-func">
+    </sectiondef>
+    <sectiondef kind="public-func">
       <memberdef kind="function" id="classfc_1_1raw_1_1variant__packer_1adb77005522b204010a8452a0ec7591b6" prot="public" static="no" const="no" explicit="no" inline="yes" virt="non-virtual">
         <type></type>
         <definition>fc::raw::variant_packer&lt; Stream &gt;::variant_packer</definition>
         <argsstring>(Stream &amp;_s, uint32_t _max_depth)</argsstring>
         <name>variant_packer</name>
+        <qualifiedname>fc::raw::variant_packer::variant_packer</qualifiedname>
         <param>
           <type>Stream &amp;</type>
           <declname>_s</declname>
@@ -64,6 +67,7 @@
         <definition>virtual void fc::raw::variant_packer&lt; Stream &gt;::handle</definition>
         <argsstring>() const</argsstring>
         <name>handle</name>
+        <qualifiedname>fc::raw::variant_packer::handle</qualifiedname>
         <reimplements refid="classfc_1_1variant_1_1visitor_1a7916c02372821c928e8ba73e00c34a8b">handle</reimplements>
         <briefdescription>
 <para>handles null_type variants </para>
@@ -79,6 +83,7 @@
         <definition>virtual void fc::raw::variant_packer&lt; Stream &gt;::handle</definition>
         <argsstring>(const int64_t &amp;v) const</argsstring>
         <name>handle</name>
+        <qualifiedname>fc::raw::variant_packer::handle</qualifiedname>
         <reimplements refid="classfc_1_1variant_1_1visitor_1a3de444674517c39351b838d5c97b6084">handle</reimplements>
         <param>
           <type>const int64_t &amp;</type>
@@ -97,6 +102,7 @@
         <definition>virtual void fc::raw::variant_packer&lt; Stream &gt;::handle</definition>
         <argsstring>(const uint64_t &amp;v) const</argsstring>
         <name>handle</name>
+        <qualifiedname>fc::raw::variant_packer::handle</qualifiedname>
         <reimplements refid="classfc_1_1variant_1_1visitor_1aeed35785901d79365f39ff2fc7ed9986">handle</reimplements>
         <param>
           <type>const uint64_t &amp;</type>
@@ -115,6 +121,7 @@
         <definition>virtual void fc::raw::variant_packer&lt; Stream &gt;::handle</definition>
         <argsstring>(const double &amp;v) const</argsstring>
         <name>handle</name>
+        <qualifiedname>fc::raw::variant_packer::handle</qualifiedname>
         <reimplements refid="classfc_1_1variant_1_1visitor_1aa41b4356703ef582cd8241fe1127f1eb">handle</reimplements>
         <param>
           <type>const double &amp;</type>
@@ -133,6 +140,7 @@
         <definition>virtual void fc::raw::variant_packer&lt; Stream &gt;::handle</definition>
         <argsstring>(const bool &amp;v) const</argsstring>
         <name>handle</name>
+        <qualifiedname>fc::raw::variant_packer::handle</qualifiedname>
         <reimplements refid="classfc_1_1variant_1_1visitor_1a654ab380b7f9e8e21189a153ae7968a1">handle</reimplements>
         <param>
           <type>const bool &amp;</type>
@@ -151,6 +159,7 @@
         <definition>virtual void fc::raw::variant_packer&lt; Stream &gt;::handle</definition>
         <argsstring>(const string &amp;v) const</argsstring>
         <name>handle</name>
+        <qualifiedname>fc::raw::variant_packer::handle</qualifiedname>
         <param>
           <type>const string &amp;</type>
           <declname>v</declname>
@@ -168,6 +177,7 @@
         <definition>virtual void fc::raw::variant_packer&lt; Stream &gt;::handle</definition>
         <argsstring>(const variant_object &amp;v) const</argsstring>
         <name>handle</name>
+        <qualifiedname>fc::raw::variant_packer::handle</qualifiedname>
         <reimplements refid="classfc_1_1variant_1_1visitor_1ac6c3149af76d47971353bd495f6f6087">handle</reimplements>
         <param>
           <type>const <ref refid="classfc_1_1variant__object" kindref="compound">variant_object</ref> &amp;</type>
@@ -186,6 +196,7 @@
         <definition>virtual void fc::raw::variant_packer&lt; Stream &gt;::handle</definition>
         <argsstring>(const variants &amp;v) const</argsstring>
         <name>handle</name>
+        <qualifiedname>fc::raw::variant_packer::handle</qualifiedname>
         <reimplements refid="classfc_1_1variant_1_1visitor_1af98ef42aa795f1e00de108e5759f813a">handle</reimplements>
         <param>
           <type>const <ref refid="namespacefc_1a2e5e6bdb302dfb79e684336f3fbbd8bc" kindref="member">variants</ref> &amp;</type>
@@ -199,36 +210,36 @@
         </inbodydescription>
         <location file="libraries/fc/include/fc/io/raw_variant.hpp" line="43" column="23" bodyfile="libraries/fc/include/fc/io/raw_variant.hpp" bodystart="43" bodyend="46"/>
       </memberdef>
-      </sectiondef>
+    </sectiondef>
     <briefdescription>
     </briefdescription>
     <detaileddescription>
     </detaileddescription>
     <inheritancegraph>
-      <node id="2">
-        <label>fc::variant::visitor</label>
-        <link refid="classfc_1_1variant_1_1visitor"/>
-      </node>
       <node id="1">
         <label>fc::raw::variant_packer&lt; Stream &gt;</label>
         <link refid="classfc_1_1raw_1_1variant__packer"/>
         <childnode refid="2" relation="public-inheritance">
         </childnode>
+      </node>
+      <node id="2">
+        <label>fc::variant::visitor</label>
+        <link refid="classfc_1_1variant_1_1visitor"/>
       </node>
     </inheritancegraph>
     <collaborationgraph>
-      <node id="2">
-        <label>fc::variant::visitor</label>
-        <link refid="classfc_1_1variant_1_1visitor"/>
-      </node>
       <node id="1">
         <label>fc::raw::variant_packer&lt; Stream &gt;</label>
         <link refid="classfc_1_1raw_1_1variant__packer"/>
         <childnode refid="2" relation="public-inheritance">
         </childnode>
       </node>
+      <node id="2">
+        <label>fc::variant::visitor</label>
+        <link refid="classfc_1_1variant_1_1visitor"/>
+      </node>
     </collaborationgraph>
-    <location file="libraries/fc/include/fc/io/raw_variant.hpp" line="12" column="1" bodyfile="libraries/fc/include/fc/io/raw_variant.hpp" bodystart="11" bodyend="51"/>
+    <location file="libraries/fc/include/fc/io/raw_variant.hpp" line="11" column="5" bodyfile="libraries/fc/include/fc/io/raw_variant.hpp" bodystart="12" bodyend="51"/>
     <listofallmembers>
       <member refid="classfc_1_1raw_1_1variant__packer_1a4c9c58d6ba6cbf9b8f4c9465ce3a3342" prot="public" virt="virtual"><scope>fc::raw::variant_packer</scope><name>handle</name></member>
       <member refid="classfc_1_1raw_1_1variant__packer_1a09e285593821d4aa8e70fa901a7e63df" prot="public" virt="virtual"><scope>fc::raw::variant_packer</scope><name>handle</name></member>

@@ -1,13 +1,14 @@
 <?xml version='1.0' encoding='UTF-8' standalone='no'?>
-<doxygen xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="compound.xsd" version="1.8.17">
+<doxygen xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="compound.xsd" version="1.9.8" xml:lang="en-US">
   <compounddef id="structfc_1_1generic__api_1_1api__visitor" kind="struct" language="C++" prot="private">
     <compoundname>fc::generic_api::api_visitor</compoundname>
-      <sectiondef kind="public-attrib">
+    <sectiondef kind="public-attrib">
       <memberdef kind="variable" id="structfc_1_1generic__api_1_1api__visitor_1adab0327f4cd0fd3ee2a3557fa4537a3d" prot="public" static="no" mutable="no">
         <type><ref refid="classfc_1_1generic__api" kindref="compound">generic_api</ref> &amp;</type>
         <definition>generic_api&amp; fc::generic_api::api_visitor::_api</definition>
         <argsstring></argsstring>
         <name>_api</name>
+        <qualifiedname>fc::generic_api::api_visitor::_api</qualifiedname>
         <briefdescription>
         </briefdescription>
         <detaileddescription>
@@ -21,6 +22,7 @@
         <definition>const std::weak_ptr&lt;fc::api_connection&gt;&amp; fc::generic_api::api_visitor::_api_con</definition>
         <argsstring></argsstring>
         <name>_api_con</name>
+        <qualifiedname>fc::generic_api::api_visitor::_api_con</qualifiedname>
         <briefdescription>
         </briefdescription>
         <detaileddescription>
@@ -29,13 +31,14 @@
         </inbodydescription>
         <location file="libraries/fc/include/fc/rpc/api_connection.hpp" line="228" column="33" bodyfile="libraries/fc/include/fc/rpc/api_connection.hpp" bodystart="228" bodyend="-1"/>
       </memberdef>
-      </sectiondef>
-      <sectiondef kind="public-func">
+    </sectiondef>
+    <sectiondef kind="public-func">
       <memberdef kind="function" id="structfc_1_1generic__api_1_1api__visitor_1ab115a30570b620790bc51378e669c939" prot="public" static="no" const="no" explicit="no" inline="yes" virt="non-virtual">
         <type></type>
         <definition>fc::generic_api::api_visitor::api_visitor</definition>
         <argsstring>(generic_api &amp;a, const std::weak_ptr&lt; fc::api_connection &gt; &amp;s)</argsstring>
         <name>api_visitor</name>
+        <qualifiedname>fc::generic_api::api_visitor::api_visitor</qualifiedname>
         <param>
           <type><ref refid="classfc_1_1generic__api" kindref="compound">generic_api</ref> &amp;</type>
           <declname>a</declname>
@@ -70,6 +73,7 @@
         <definition>std::function&lt; variant(const fc::variants &amp;)&gt; fc::generic_api::api_visitor::to_generic</definition>
         <argsstring>(const std::function&lt; api&lt; Interface, Adaptor &gt;(Args...)&gt; &amp;f) const</argsstring>
         <name>to_generic</name>
+        <qualifiedname>fc::generic_api::api_visitor::to_generic</qualifiedname>
         <param>
           <type>const std::function&lt; <ref refid="classfc_1_1api" kindref="compound">api</ref>&lt; Interface, Adaptor &gt;(Args...)&gt; &amp;</type>
           <declname>f</declname>
@@ -82,7 +86,7 @@
         </inbodydescription>
         <location file="libraries/fc/include/fc/rpc/api_connection.hpp" line="207" column="27" bodyfile="libraries/fc/include/fc/rpc/api_connection.hpp" bodystart="422" bodyend="434"/>
       </memberdef>
-      <memberdef kind="function" id="structfc_1_1generic__api_1_1api__visitor_1a1114901cf1b85c9e13c160b8bd516658" prot="public" static="no" const="yes" explicit="no" inline="no" virt="non-virtual">
+      <memberdef kind="function" id="structfc_1_1generic__api_1_1api__visitor_1a70c7e0b3be0b02faa89759c31ee3d3cd" prot="public" static="no" const="yes" explicit="no" inline="no" virt="non-virtual">
         <templateparamlist>
           <param>
             <type>typename Interface</type>
@@ -98,10 +102,11 @@
         </templateparamlist>
         <type>std::function&lt; <ref refid="classfc_1_1variant" kindref="compound">variant</ref>(const <ref refid="namespacefc_1a2e5e6bdb302dfb79e684336f3fbbd8bc" kindref="member">fc::variants</ref> &amp;)&gt;</type>
         <definition>std::function&lt; variant(const fc::variants &amp;)&gt; fc::generic_api::api_visitor::to_generic</definition>
-        <argsstring>(const std::function&lt; fc::optional&lt; api&lt; Interface, Adaptor &gt;&gt;(Args...)&gt; &amp;f) const</argsstring>
+        <argsstring>(const std::function&lt; fc::optional&lt; api&lt; Interface, Adaptor &gt; &gt;(Args...)&gt; &amp;f) const</argsstring>
         <name>to_generic</name>
+        <qualifiedname>fc::generic_api::api_visitor::to_generic</qualifiedname>
         <param>
-          <type>const std::function&lt; <ref refid="classfc_1_1optional" kindref="compound">fc::optional</ref>&lt; <ref refid="classfc_1_1api" kindref="compound">api</ref>&lt; Interface, Adaptor &gt;&gt;(Args...)&gt; &amp;</type>
+          <type>const std::function&lt; <ref refid="classfc_1_1optional" kindref="compound">fc::optional</ref>&lt; <ref refid="classfc_1_1api" kindref="compound">api</ref>&lt; Interface, Adaptor &gt; &gt;(Args...)&gt; &amp;</type>
           <declname>f</declname>
         </param>
         <briefdescription>
@@ -124,6 +129,7 @@
         <definition>std::function&lt; variant(const fc::variants &amp;)&gt; fc::generic_api::api_visitor::to_generic</definition>
         <argsstring>(const std::function&lt; fc::api_ptr(Args...)&gt; &amp;f) const</argsstring>
         <name>to_generic</name>
+        <qualifiedname>fc::generic_api::api_visitor::to_generic</qualifiedname>
         <param>
           <type>const std::function&lt; <ref refid="namespacefc_1abc7fa69d18531d7645307d15b3102886" kindref="member">fc::api_ptr</ref>(Args...)&gt; &amp;</type>
           <declname>f</declname>
@@ -151,6 +157,7 @@
         <definition>std::function&lt; variant(const fc::variants &amp;)&gt; fc::generic_api::api_visitor::to_generic</definition>
         <argsstring>(const std::function&lt; R(Args...)&gt; &amp;f) const</argsstring>
         <name>to_generic</name>
+        <qualifiedname>fc::generic_api::api_visitor::to_generic</qualifiedname>
         <param>
           <type>const std::function&lt; R(Args...)&gt; &amp;</type>
           <declname>f</declname>
@@ -175,6 +182,7 @@
         <definition>std::function&lt; variant(const fc::variants &amp;)&gt; fc::generic_api::api_visitor::to_generic</definition>
         <argsstring>(const std::function&lt; void(Args...)&gt; &amp;f) const</argsstring>
         <name>to_generic</name>
+        <qualifiedname>fc::generic_api::api_visitor::to_generic</qualifiedname>
         <param>
           <type>const std::function&lt; void(Args...)&gt; &amp;</type>
           <declname>f</declname>
@@ -202,6 +210,7 @@
         <definition>void fc::generic_api::api_visitor::operator()</definition>
         <argsstring>(const char *name, std::function&lt; Result(Args...)&gt; &amp;memb) const</argsstring>
         <name>operator()</name>
+        <qualifiedname>fc::generic_api::api_visitor::operator()</qualifiedname>
         <param>
           <type>const char *</type>
           <declname>name</declname>
@@ -218,7 +227,7 @@
         </inbodydescription>
         <location file="libraries/fc/include/fc/rpc/api_connection.hpp" line="222" column="18" bodyfile="libraries/fc/include/fc/rpc/api_connection.hpp" bodystart="222" bodyend="225"/>
       </memberdef>
-      </sectiondef>
+    </sectiondef>
     <briefdescription>
     </briefdescription>
     <detaileddescription>
@@ -235,14 +244,14 @@
         </childnode>
       </node>
     </collaborationgraph>
-    <location file="libraries/fc/include/fc/rpc/api_connection.hpp" line="203" column="1" bodyfile="libraries/fc/include/fc/rpc/api_connection.hpp" bodystart="202" bodyend="229"/>
+    <location file="libraries/fc/include/fc/rpc/api_connection.hpp" line="202" column="10" bodyfile="libraries/fc/include/fc/rpc/api_connection.hpp" bodystart="203" bodyend="229"/>
     <listofallmembers>
       <member refid="structfc_1_1generic__api_1_1api__visitor_1adab0327f4cd0fd3ee2a3557fa4537a3d" prot="public" virt="non-virtual"><scope>fc::generic_api::api_visitor</scope><name>_api</name></member>
       <member refid="structfc_1_1generic__api_1_1api__visitor_1a8d496bc1e8d88b199768ce89967b00cb" prot="public" virt="non-virtual"><scope>fc::generic_api::api_visitor</scope><name>_api_con</name></member>
       <member refid="structfc_1_1generic__api_1_1api__visitor_1ab115a30570b620790bc51378e669c939" prot="public" virt="non-virtual"><scope>fc::generic_api::api_visitor</scope><name>api_visitor</name></member>
       <member refid="structfc_1_1generic__api_1_1api__visitor_1a8ad95bb52d14dcbf0289ec0b615c2ac5" prot="public" virt="non-virtual"><scope>fc::generic_api::api_visitor</scope><name>operator()</name></member>
       <member refid="structfc_1_1generic__api_1_1api__visitor_1a88bb56a6ab80a6cf4695927919404e89" prot="public" virt="non-virtual"><scope>fc::generic_api::api_visitor</scope><name>to_generic</name></member>
-      <member refid="structfc_1_1generic__api_1_1api__visitor_1a1114901cf1b85c9e13c160b8bd516658" prot="public" virt="non-virtual"><scope>fc::generic_api::api_visitor</scope><name>to_generic</name></member>
+      <member refid="structfc_1_1generic__api_1_1api__visitor_1a70c7e0b3be0b02faa89759c31ee3d3cd" prot="public" virt="non-virtual"><scope>fc::generic_api::api_visitor</scope><name>to_generic</name></member>
       <member refid="structfc_1_1generic__api_1_1api__visitor_1a70c6722e5fe51253825212acfb96d6bd" prot="public" virt="non-virtual"><scope>fc::generic_api::api_visitor</scope><name>to_generic</name></member>
       <member refid="structfc_1_1generic__api_1_1api__visitor_1a5d4e19939f11620d5511e98767f676dd" prot="public" virt="non-virtual"><scope>fc::generic_api::api_visitor</scope><name>to_generic</name></member>
       <member refid="structfc_1_1generic__api_1_1api__visitor_1a1af37d90a4e258250b7cc489314b1719" prot="public" virt="non-virtual"><scope>fc::generic_api::api_visitor</scope><name>to_generic</name></member>

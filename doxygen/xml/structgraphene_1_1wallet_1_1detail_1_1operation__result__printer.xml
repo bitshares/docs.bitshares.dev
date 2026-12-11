@@ -1,14 +1,15 @@
 <?xml version='1.0' encoding='UTF-8' standalone='no'?>
-<doxygen xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="compound.xsd" version="1.8.17">
+<doxygen xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="compound.xsd" version="1.9.8" xml:lang="en-US">
   <compounddef id="structgraphene_1_1wallet_1_1detail_1_1operation__result__printer" kind="struct" language="C++" prot="public">
     <compoundname>graphene::wallet::detail::operation_result_printer</compoundname>
     <includes refid="operation__printer_8hpp" local="no">operation_printer.hpp</includes>
-      <sectiondef kind="public-type">
+    <sectiondef kind="public-type">
       <memberdef kind="typedef" id="structgraphene_1_1wallet_1_1detail_1_1operation__result__printer_1a5a2b76c8dadbe4a72a6dce6d709575cd" prot="public" static="no">
         <type>std::string</type>
         <definition>typedef std::string graphene::wallet::detail::operation_result_printer::result_type</definition>
         <argsstring></argsstring>
         <name>result_type</name>
+        <qualifiedname>graphene::wallet::detail::operation_result_printer::result_type</qualifiedname>
         <briefdescription>
         </briefdescription>
         <detaileddescription>
@@ -17,13 +18,14 @@
         </inbodydescription>
         <location file="libraries/wallet/operation_printer.hpp" line="45" column="24" bodyfile="libraries/wallet/operation_printer.hpp" bodystart="45" bodyend="-1"/>
       </memberdef>
-      </sectiondef>
-      <sectiondef kind="public-attrib">
+    </sectiondef>
+    <sectiondef kind="public-attrib">
       <memberdef kind="variable" id="structgraphene_1_1wallet_1_1detail_1_1operation__result__printer_1aceba48c5e4cb1bc2cd46e65acc336489" prot="public" static="no" mutable="no">
         <type>const <ref refid="classgraphene_1_1wallet_1_1detail_1_1wallet__api__impl" kindref="compound">wallet_api_impl</ref> &amp;</type>
         <definition>const wallet_api_impl&amp; graphene::wallet::detail::operation_result_printer::_wallet</definition>
         <argsstring></argsstring>
         <name>_wallet</name>
+        <qualifiedname>graphene::wallet::detail::operation_result_printer::_wallet</qualifiedname>
         <briefdescription>
         </briefdescription>
         <detaileddescription>
@@ -32,13 +34,14 @@
         </inbodydescription>
         <location file="libraries/wallet/operation_printer.hpp" line="44" column="26" bodyfile="libraries/wallet/operation_printer.hpp" bodystart="44" bodyend="-1"/>
       </memberdef>
-      </sectiondef>
-      <sectiondef kind="public-func">
+    </sectiondef>
+    <sectiondef kind="public-func">
       <memberdef kind="function" id="structgraphene_1_1wallet_1_1detail_1_1operation__result__printer_1a53d3940ed3f418d43ab1abde0f2277c1" prot="public" static="no" const="no" explicit="yes" inline="yes" virt="non-virtual">
         <type></type>
         <definition>graphene::wallet::detail::operation_result_printer::operation_result_printer</definition>
         <argsstring>(const wallet_api_impl &amp;w)</argsstring>
         <name>operation_result_printer</name>
+        <qualifiedname>graphene::wallet::detail::operation_result_printer::operation_result_printer</qualifiedname>
         <param>
           <type>const <ref refid="classgraphene_1_1wallet_1_1detail_1_1wallet__api__impl" kindref="compound">wallet_api_impl</ref> &amp;</type>
           <declname>w</declname>
@@ -56,6 +59,7 @@
         <definition>std::string graphene::wallet::detail::operation_result_printer::operator()</definition>
         <argsstring>(const graphene::protocol::void_result &amp;x) const</argsstring>
         <name>operator()</name>
+        <qualifiedname>graphene::wallet::detail::operation_result_printer::operator()</qualifiedname>
         <param>
           <type>const <ref refid="structgraphene_1_1protocol_1_1void__result" kindref="compound">graphene::protocol::void_result</ref> &amp;</type>
           <declname>x</declname>
@@ -66,13 +70,14 @@
         </detaileddescription>
         <inbodydescription>
         </inbodydescription>
-        <location file="libraries/wallet/operation_printer.hpp" line="47" column="16" bodyfile="libraries/wallet/operation_printer.cpp" bodystart="362" bodyend="365"/>
+        <location file="libraries/wallet/operation_printer.hpp" line="47" column="16" bodyfile="libraries/wallet/operation_printer.cpp" bodystart="364" bodyend="367"/>
       </memberdef>
       <memberdef kind="function" id="structgraphene_1_1wallet_1_1detail_1_1operation__result__printer_1ac0c0bfa53dc54d749d233c49417c0371" prot="public" static="no" const="yes" explicit="no" inline="no" virt="non-virtual">
         <type>std::string</type>
         <definition>std::string graphene::wallet::detail::operation_result_printer::operator()</definition>
         <argsstring>(const graphene::protocol::object_id_type &amp;oid) const</argsstring>
         <name>operator()</name>
+        <qualifiedname>graphene::wallet::detail::operation_result_printer::operator()</qualifiedname>
         <param>
           <type>const <ref refid="structgraphene_1_1db_1_1object__id__type" kindref="compound">graphene::protocol::object_id_type</ref> &amp;</type>
           <declname>oid</declname>
@@ -83,13 +88,14 @@
         </detaileddescription>
         <inbodydescription>
         </inbodydescription>
-        <location file="libraries/wallet/operation_printer.hpp" line="48" column="16" bodyfile="libraries/wallet/operation_printer.cpp" bodystart="367" bodyend="370"/>
+        <location file="libraries/wallet/operation_printer.hpp" line="48" column="16" bodyfile="libraries/wallet/operation_printer.cpp" bodystart="369" bodyend="372"/>
       </memberdef>
       <memberdef kind="function" id="structgraphene_1_1wallet_1_1detail_1_1operation__result__printer_1a123be08405184970fc37c2c5843d005a" prot="public" static="no" const="yes" explicit="no" inline="no" virt="non-virtual">
         <type>std::string</type>
         <definition>std::string graphene::wallet::detail::operation_result_printer::operator()</definition>
         <argsstring>(const graphene::protocol::asset &amp;a) const</argsstring>
         <name>operator()</name>
+        <qualifiedname>graphene::wallet::detail::operation_result_printer::operator()</qualifiedname>
         <param>
           <type>const <ref refid="structgraphene_1_1protocol_1_1asset" kindref="compound">graphene::protocol::asset</ref> &amp;</type>
           <declname>a</declname>
@@ -100,13 +106,14 @@
         </detaileddescription>
         <inbodydescription>
         </inbodydescription>
-        <location file="libraries/wallet/operation_printer.hpp" line="49" column="16" bodyfile="libraries/wallet/operation_printer.cpp" bodystart="372" bodyend="375"/>
+        <location file="libraries/wallet/operation_printer.hpp" line="49" column="16" bodyfile="libraries/wallet/operation_printer.cpp" bodystart="374" bodyend="377"/>
       </memberdef>
       <memberdef kind="function" id="structgraphene_1_1wallet_1_1detail_1_1operation__result__printer_1a5c6751e727461ce3b6cf15bc329712eb" prot="public" static="no" const="yes" explicit="no" inline="no" virt="non-virtual">
         <type>std::string</type>
         <definition>std::string graphene::wallet::detail::operation_result_printer::operator()</definition>
         <argsstring>(const graphene::protocol::generic_operation_result &amp;r) const</argsstring>
         <name>operator()</name>
+        <qualifiedname>graphene::wallet::detail::operation_result_printer::operator()</qualifiedname>
         <param>
           <type>const <ref refid="structgraphene_1_1protocol_1_1generic__operation__result" kindref="compound">graphene::protocol::generic_operation_result</ref> &amp;</type>
           <declname>r</declname>
@@ -117,13 +124,14 @@
         </detaileddescription>
         <inbodydescription>
         </inbodydescription>
-        <location file="libraries/wallet/operation_printer.hpp" line="50" column="16" bodyfile="libraries/wallet/operation_printer.cpp" bodystart="377" bodyend="380"/>
+        <location file="libraries/wallet/operation_printer.hpp" line="50" column="16" bodyfile="libraries/wallet/operation_printer.cpp" bodystart="379" bodyend="382"/>
       </memberdef>
       <memberdef kind="function" id="structgraphene_1_1wallet_1_1detail_1_1operation__result__printer_1a5ccea3c12ecc1e6bb83d2653088425f6" prot="public" static="no" const="yes" explicit="no" inline="no" virt="non-virtual">
         <type>std::string</type>
         <definition>std::string graphene::wallet::detail::operation_result_printer::operator()</definition>
         <argsstring>(const graphene::protocol::generic_exchange_operation_result &amp;r) const</argsstring>
         <name>operator()</name>
+        <qualifiedname>graphene::wallet::detail::operation_result_printer::operator()</qualifiedname>
         <param>
           <type>const <ref refid="structgraphene_1_1protocol_1_1generic__exchange__operation__result" kindref="compound">graphene::protocol::generic_exchange_operation_result</ref> &amp;</type>
           <declname>r</declname>
@@ -134,13 +142,14 @@
         </detaileddescription>
         <inbodydescription>
         </inbodydescription>
-        <location file="libraries/wallet/operation_printer.hpp" line="51" column="16" bodyfile="libraries/wallet/operation_printer.cpp" bodystart="382" bodyend="386"/>
+        <location file="libraries/wallet/operation_printer.hpp" line="51" column="16" bodyfile="libraries/wallet/operation_printer.cpp" bodystart="384" bodyend="388"/>
       </memberdef>
       <memberdef kind="function" id="structgraphene_1_1wallet_1_1detail_1_1operation__result__printer_1a3314433cd72b18d042cc382796ee472a" prot="public" static="no" const="yes" explicit="no" inline="no" virt="non-virtual">
         <type>std::string</type>
         <definition>std::string graphene::wallet::detail::operation_result_printer::operator()</definition>
         <argsstring>(const graphene::protocol::extendable_operation_result &amp;r) const</argsstring>
         <name>operator()</name>
+        <qualifiedname>graphene::wallet::detail::operation_result_printer::operator()</qualifiedname>
         <param>
           <type>const <ref refid="group__operations_1ga8d0cc3fd7fdc83761fcf4420cc828631" kindref="member">graphene::protocol::extendable_operation_result</ref> &amp;</type>
           <declname>r</declname>
@@ -151,44 +160,59 @@
         </detaileddescription>
         <inbodydescription>
         </inbodydescription>
-        <location file="libraries/wallet/operation_printer.hpp" line="52" column="16" bodyfile="libraries/wallet/operation_printer.cpp" bodystart="388" bodyend="392"/>
+        <location file="libraries/wallet/operation_printer.hpp" line="52" column="16" bodyfile="libraries/wallet/operation_printer.cpp" bodystart="390" bodyend="394"/>
       </memberdef>
-      </sectiondef>
+    </sectiondef>
     <briefdescription>
     </briefdescription>
     <detaileddescription>
     </detaileddescription>
     <collaborationgraph>
-      <node id="11">
-        <label>fc::api&lt; graphene::app::history_api &gt;</label>
-        <link refid="classfc_1_1api"/>
-      </node>
-      <node id="10">
+      <node id="19">
         <label>fc::api&lt; graphene::app::custom_operations_api &gt;</label>
         <link refid="classfc_1_1api"/>
+        <childnode refid="15" relation="public-inheritance">
+        </childnode>
       </node>
-      <node id="20">
-        <label>vector&lt; string &gt;</label>
+      <node id="16">
+        <label>fc::api&lt; graphene::app::database_api &gt;</label>
+        <link refid="classfc_1_1api"/>
+        <childnode refid="15" relation="public-inheritance">
+        </childnode>
       </node>
-      <node id="6">
-        <label>vector&lt; char &gt;</label>
+      <node id="18">
+        <label>fc::api&lt; graphene::app::history_api &gt;</label>
+        <link refid="classfc_1_1api"/>
+        <childnode refid="15" relation="public-inheritance">
+        </childnode>
       </node>
-      <node id="15">
-        <label>fc::optional&lt; fc::api&lt; graphene::app::network_node_api &gt; &gt;</label>
-        <link refid="classfc_1_1optional"/>
-      </node>
-      <node id="7">
-        <label>string</label>
-      </node>
-      <node id="22">
-        <label>map&lt; graphene::protocol::public_key_type, string &gt;</label>
-      </node>
-      <node id="5">
-        <label>map&lt; account_id_type, set&lt; public_key_type &gt; &gt;</label>
-      </node>
-      <node id="13">
+      <node id="14">
         <label>fc::api&lt; graphene::app::login_api &gt;</label>
         <link refid="classfc_1_1api"/>
+        <childnode refid="15" relation="public-inheritance">
+        </childnode>
+      </node>
+      <node id="17">
+        <label>fc::api&lt; graphene::app::network_broadcast_api &gt;</label>
+        <link refid="classfc_1_1api"/>
+        <childnode refid="15" relation="public-inheritance">
+        </childnode>
+      </node>
+      <node id="15">
+        <label>fc::api_base</label>
+        <link refid="classfc_1_1api__base"/>
+      </node>
+      <node id="7">
+        <label>fc::sha256</label>
+        <link refid="classfc_1_1sha256"/>
+      </node>
+      <node id="13">
+        <label>fc::sha512</label>
+        <link refid="classfc_1_1sha512"/>
+      </node>
+      <node id="3">
+        <label>graphene::wallet::api_documentation</label>
+        <link refid="classgraphene_1_1wallet_1_1api__documentation"/>
       </node>
       <node id="1">
         <label>graphene::wallet::detail::operation_result_printer</label>
@@ -197,119 +221,121 @@
           <edgelabel>_wallet</edgelabel>
         </childnode>
       </node>
-      <node id="21">
-        <label>fc::sha512</label>
-        <link refid="classfc_1_1sha512"/>
-      </node>
-      <node id="4">
-        <label>graphene::wallet::wallet_data</label>
-        <link refid="structgraphene_1_1wallet_1_1wallet__data"/>
-        <childnode refid="5" relation="usage">
-          <edgelabel>extra_keys</edgelabel>
-        </childnode>
-        <childnode refid="6" relation="usage">
-          <edgelabel>cipher_keys</edgelabel>
-        </childnode>
-        <childnode refid="7" relation="usage">
-          <edgelabel>ws_password</edgelabel>
-          <edgelabel>ws_server</edgelabel>
-          <edgelabel>ws_user</edgelabel>
-        </childnode>
-        <childnode refid="8" relation="usage">
-          <edgelabel>pending_witness_registrations</edgelabel>
-        </childnode>
-        <childnode refid="9" relation="usage">
-          <edgelabel>pending_account_registrations</edgelabel>
-        </childnode>
-      </node>
-      <node id="3">
-        <label>fc::api&lt; graphene::app::network_broadcast_api &gt;</label>
-        <link refid="classfc_1_1api"/>
-      </node>
-      <node id="12">
-        <label>fc::optional&lt; fc::api&lt; graphene::debug_witness::debug_api &gt; &gt;</label>
-        <link refid="classfc_1_1optional"/>
-      </node>
-      <node id="17">
-        <label>graphene::wallet::wallet_api</label>
-        <link refid="classgraphene_1_1wallet_1_1wallet__api"/>
-      </node>
-      <node id="18">
-        <label>fc::sha256</label>
-        <link refid="classfc_1_1sha256"/>
-      </node>
       <node id="2">
         <label>graphene::wallet::detail::wallet_api_impl</label>
         <link refid="classgraphene_1_1wallet_1_1detail_1_1wallet__api__impl"/>
         <childnode refid="3" relation="usage">
-          <edgelabel>_remote_net_broadcast</edgelabel>
-        </childnode>
-        <childnode refid="4" relation="usage">
-          <edgelabel>_wallet</edgelabel>
-        </childnode>
-        <childnode refid="10" relation="usage">
-          <edgelabel>_custom_operations</edgelabel>
-        </childnode>
-        <childnode refid="11" relation="usage">
-          <edgelabel>_remote_hist</edgelabel>
-        </childnode>
-        <childnode refid="12" relation="usage">
-          <edgelabel>_remote_debug</edgelabel>
-        </childnode>
-        <childnode refid="13" relation="usage">
-          <edgelabel>_remote_api</edgelabel>
-        </childnode>
-        <childnode refid="14" relation="usage">
           <edgelabel>method_documentation</edgelabel>
         </childnode>
-        <childnode refid="15" relation="usage">
-          <edgelabel>_remote_net_node</edgelabel>
+        <childnode refid="4" relation="usage">
+          <edgelabel>self</edgelabel>
+        </childnode>
+        <childnode refid="5" relation="usage">
+          <edgelabel>_wallet_filename</edgelabel>
+        </childnode>
+        <childnode refid="6" relation="usage">
+          <edgelabel>_wallet</edgelabel>
+        </childnode>
+        <childnode refid="12" relation="usage">
+          <edgelabel>_keys</edgelabel>
+        </childnode>
+        <childnode refid="13" relation="usage">
+          <edgelabel>_checksum</edgelabel>
+        </childnode>
+        <childnode refid="7" relation="usage">
+          <edgelabel>_chain_id</edgelabel>
+        </childnode>
+        <childnode refid="14" relation="usage">
+          <edgelabel>_remote_api</edgelabel>
         </childnode>
         <childnode refid="16" relation="usage">
           <edgelabel>_remote_db</edgelabel>
         </childnode>
         <childnode refid="17" relation="usage">
-          <edgelabel>self</edgelabel>
-        </childnode>
-        <childnode refid="7" relation="usage">
-          <edgelabel>_wallet_filename</edgelabel>
+          <edgelabel>_remote_net_broadcast</edgelabel>
         </childnode>
         <childnode refid="18" relation="usage">
-          <edgelabel>_chain_id</edgelabel>
+          <edgelabel>_remote_hist</edgelabel>
         </childnode>
         <childnode refid="19" relation="usage">
-          <edgelabel>_operation_which_map</edgelabel>
+          <edgelabel>_custom_operations</edgelabel>
+        </childnode>
+        <childnode refid="20" relation="usage">
+          <edgelabel>_remote_net_node</edgelabel>
         </childnode>
         <childnode refid="21" relation="usage">
-          <edgelabel>_checksum</edgelabel>
+          <edgelabel>_remote_debug</edgelabel>
         </childnode>
         <childnode refid="22" relation="usage">
-          <edgelabel>_keys</edgelabel>
+          <edgelabel>_operation_which_map</edgelabel>
         </childnode>
       </node>
-      <node id="16">
-        <label>fc::api&lt; graphene::app::database_api &gt;</label>
-        <link refid="classfc_1_1api"/>
-      </node>
-      <node id="9">
-        <label>map&lt; string, vector&lt; string &gt; &gt;</label>
-      </node>
-      <node id="8">
-        <label>map&lt; string, string &gt;</label>
-      </node>
-      <node id="19">
+      <node id="22">
         <label>graphene::wallet::static_variant_map</label>
         <link refid="structgraphene_1_1wallet_1_1static__variant__map"/>
-        <childnode refid="20" relation="usage">
+        <childnode refid="23" relation="usage">
           <edgelabel>which_to_name</edgelabel>
         </childnode>
       </node>
-      <node id="14">
-        <label>graphene::wallet::api_documentation</label>
-        <link refid="classgraphene_1_1wallet_1_1api__documentation"/>
+      <node id="4">
+        <label>graphene::wallet::wallet_api</label>
+        <link refid="classgraphene_1_1wallet_1_1wallet__api"/>
+      </node>
+      <node id="6">
+        <label>graphene::wallet::wallet_data</label>
+        <link refid="structgraphene_1_1wallet_1_1wallet__data"/>
+        <childnode refid="7" relation="usage">
+          <edgelabel>chain_id</edgelabel>
+        </childnode>
+        <childnode refid="8" relation="usage">
+          <edgelabel>cipher_keys</edgelabel>
+        </childnode>
+        <childnode refid="9" relation="usage">
+          <edgelabel>extra_keys</edgelabel>
+        </childnode>
+        <childnode refid="10" relation="usage">
+          <edgelabel>pending_account_registrations</edgelabel>
+        </childnode>
+        <childnode refid="11" relation="usage">
+          <edgelabel>pending_witness_registrations</edgelabel>
+        </childnode>
+        <childnode refid="5" relation="usage">
+          <edgelabel>ws_password</edgelabel>
+          <edgelabel>ws_server</edgelabel>
+          <edgelabel>ws_user</edgelabel>
+        </childnode>
+      </node>
+      <node id="9">
+        <label>map&lt; account_id_type, set&lt; public_key_type &gt; &gt;</label>
+      </node>
+      <node id="12">
+        <label>map&lt; graphene::protocol::public_key_type, string &gt;</label>
+      </node>
+      <node id="11">
+        <label>map&lt; string, string &gt;</label>
+      </node>
+      <node id="10">
+        <label>map&lt; string, vector&lt; string &gt; &gt;</label>
+      </node>
+      <node id="20">
+        <label>fc::optional&lt; fc::api&lt; graphene::app::network_node_api &gt; &gt;</label>
+        <link refid="classfc_1_1optional"/>
+      </node>
+      <node id="21">
+        <label>fc::optional&lt; fc::api&lt; graphene::debug_witness::debug_api &gt; &gt;</label>
+        <link refid="classfc_1_1optional"/>
+      </node>
+      <node id="5">
+        <label>string</label>
+      </node>
+      <node id="8">
+        <label>vector&lt; char &gt;</label>
+      </node>
+      <node id="23">
+        <label>vector&lt; string &gt;</label>
       </node>
     </collaborationgraph>
-    <location file="libraries/wallet/operation_printer.hpp" line="40" column="1" bodyfile="libraries/wallet/operation_printer.hpp" bodystart="39" bodyend="53"/>
+    <location file="libraries/wallet/operation_printer.hpp" line="39" column="1" bodyfile="libraries/wallet/operation_printer.hpp" bodystart="40" bodyend="53"/>
     <listofallmembers>
       <member refid="structgraphene_1_1wallet_1_1detail_1_1operation__result__printer_1aceba48c5e4cb1bc2cd46e65acc336489" prot="public" virt="non-virtual"><scope>graphene::wallet::detail::operation_result_printer</scope><name>_wallet</name></member>
       <member refid="structgraphene_1_1wallet_1_1detail_1_1operation__result__printer_1a53d3940ed3f418d43ab1abde0f2277c1" prot="public" virt="non-virtual"><scope>graphene::wallet::detail::operation_result_printer</scope><name>operation_result_printer</name></member>

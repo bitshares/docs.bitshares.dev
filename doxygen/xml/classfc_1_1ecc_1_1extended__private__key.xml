@@ -1,15 +1,16 @@
 <?xml version='1.0' encoding='UTF-8' standalone='no'?>
-<doxygen xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="compound.xsd" version="1.8.17">
+<doxygen xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="compound.xsd" version="1.9.8" xml:lang="en-US">
   <compounddef id="classfc_1_1ecc_1_1extended__private__key" kind="class" language="C++" prot="public">
     <compoundname>fc::ecc::extended_private_key</compoundname>
     <basecompoundref refid="classfc_1_1ecc_1_1private__key" prot="public" virt="non-virtual">fc::ecc::private_key</basecompoundref>
     <includes refid="elliptic_8hpp" local="no">elliptic.hpp</includes>
-      <sectiondef kind="private-attrib">
+    <sectiondef kind="private-attrib">
       <memberdef kind="variable" id="classfc_1_1ecc_1_1extended__private__key_1a5a1655c6895b993f3285aa77f15f47c9" prot="private" static="no" mutable="no">
         <type><ref refid="classfc_1_1sha256" kindref="compound">sha256</ref></type>
         <definition>sha256 fc::ecc::extended_private_key::c</definition>
         <argsstring></argsstring>
         <name>c</name>
+        <qualifiedname>fc::ecc::extended_private_key::c</qualifiedname>
         <briefdescription>
         </briefdescription>
         <detaileddescription>
@@ -23,6 +24,7 @@
         <definition>int fc::ecc::extended_private_key::child_num</definition>
         <argsstring></argsstring>
         <name>child_num</name>
+        <qualifiedname>fc::ecc::extended_private_key::child_num</qualifiedname>
         <briefdescription>
         </briefdescription>
         <detaileddescription>
@@ -36,6 +38,7 @@
         <definition>int fc::ecc::extended_private_key::parent_fp</definition>
         <argsstring></argsstring>
         <name>parent_fp</name>
+        <qualifiedname>fc::ecc::extended_private_key::parent_fp</qualifiedname>
         <briefdescription>
         </briefdescription>
         <detaileddescription>
@@ -49,6 +52,7 @@
         <definition>uint8_t fc::ecc::extended_private_key::depth</definition>
         <argsstring></argsstring>
         <name>depth</name>
+        <qualifiedname>fc::ecc::extended_private_key::depth</qualifiedname>
         <briefdescription>
         </briefdescription>
         <detaileddescription>
@@ -57,13 +61,14 @@
         </inbodydescription>
         <location file="libraries/fc/include/fc/crypto/elliptic.hpp" line="193" column="21" bodyfile="libraries/fc/include/fc/crypto/elliptic.hpp" bodystart="193" bodyend="-1"/>
       </memberdef>
-      </sectiondef>
-      <sectiondef kind="public-func">
+    </sectiondef>
+    <sectiondef kind="public-func">
       <memberdef kind="function" id="classfc_1_1ecc_1_1extended__private__key_1a9048cd8113c57a8c396bda9bde34bc53" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
         <type></type>
         <definition>fc::ecc::extended_private_key::extended_private_key</definition>
         <argsstring>(const private_key &amp;k, const sha256 &amp;c, int child=0, int parent_fp=0, uint8_t depth=0)</argsstring>
         <name>extended_private_key</name>
+        <qualifiedname>fc::ecc::extended_private_key::extended_private_key</qualifiedname>
         <param>
           <type>const <ref refid="classfc_1_1ecc_1_1private__key" kindref="compound">private_key</ref> &amp;</type>
           <declname>k</declname>
@@ -93,13 +98,14 @@
         </detaileddescription>
         <inbodydescription>
         </inbodydescription>
-        <location file="libraries/fc/include/fc/crypto/elliptic.hpp" line="171" column="13" bodyfile="libraries/fc/src/crypto/elliptic_secp256k1.cpp" bodystart="193" bodyend="195"/>
+        <location file="libraries/fc/include/fc/crypto/elliptic.hpp" line="171" column="13" bodyfile="libraries/fc/src/crypto/elliptic_secp256k1.cpp" bodystart="210" bodyend="212"/>
       </memberdef>
       <memberdef kind="function" id="classfc_1_1ecc_1_1extended__private__key_1af23d5d3886fa1a2cae0e95d25063cbad" prot="public" static="no" const="yes" explicit="no" inline="no" virt="non-virtual">
         <type><ref refid="classfc_1_1ecc_1_1extended__public__key" kindref="compound">extended_public_key</ref></type>
         <definition>extended_public_key fc::ecc::extended_private_key::get_extended_public_key</definition>
         <argsstring>() const</argsstring>
         <name>get_extended_public_key</name>
+        <qualifiedname>fc::ecc::extended_private_key::get_extended_public_key</qualifiedname>
         <briefdescription>
         </briefdescription>
         <detaileddescription>
@@ -113,6 +119,7 @@
         <definition>extended_private_key fc::ecc::extended_private_key::derive_child</definition>
         <argsstring>(int i) const</argsstring>
         <name>derive_child</name>
+        <qualifiedname>fc::ecc::extended_private_key::derive_child</qualifiedname>
         <param>
           <type>int</type>
           <declname>i</declname>
@@ -130,6 +137,7 @@
         <definition>extended_private_key fc::ecc::extended_private_key::derive_normal_child</definition>
         <argsstring>(int i) const</argsstring>
         <name>derive_normal_child</name>
+        <qualifiedname>fc::ecc::extended_private_key::derive_normal_child</qualifiedname>
         <param>
           <type>int</type>
           <declname>i</declname>
@@ -147,6 +155,7 @@
         <definition>extended_private_key fc::ecc::extended_private_key::derive_hardened_child</definition>
         <argsstring>(int i) const</argsstring>
         <name>derive_hardened_child</name>
+        <qualifiedname>fc::ecc::extended_private_key::derive_hardened_child</qualifiedname>
         <param>
           <type>int</type>
           <declname>i</declname>
@@ -164,6 +173,7 @@
         <definition>extended_key_data fc::ecc::extended_private_key::serialize_extended</definition>
         <argsstring>() const</argsstring>
         <name>serialize_extended</name>
+        <qualifiedname>fc::ecc::extended_private_key::serialize_extended</qualifiedname>
         <briefdescription>
         </briefdescription>
         <detaileddescription>
@@ -177,6 +187,7 @@
         <definition>std::string fc::ecc::extended_private_key::str</definition>
         <argsstring>() const</argsstring>
         <name>str</name>
+        <qualifiedname>fc::ecc::extended_private_key::str</qualifiedname>
         <briefdescription>
         </briefdescription>
         <detaileddescription>
@@ -190,6 +201,7 @@
         <definition>std::string fc::ecc::extended_private_key::to_base58</definition>
         <argsstring>() const</argsstring>
         <name>to_base58</name>
+        <qualifiedname>fc::ecc::extended_private_key::to_base58</qualifiedname>
         <briefdescription>
         </briefdescription>
         <detaileddescription>
@@ -198,13 +210,14 @@
         </inbodydescription>
         <location file="libraries/fc/include/fc/crypto/elliptic.hpp" line="183" column="25" bodyfile="libraries/fc/include/fc/crypto/elliptic.hpp" bodystart="183" bodyend="183"/>
       </memberdef>
-      </sectiondef>
-      <sectiondef kind="public-static-func">
+    </sectiondef>
+    <sectiondef kind="public-static-func">
       <memberdef kind="function" id="classfc_1_1ecc_1_1extended__private__key_1acf58e6c0b65009bfffa45e95cf3ef18e" prot="public" static="yes" const="no" explicit="no" inline="no" virt="non-virtual">
         <type><ref refid="classfc_1_1ecc_1_1extended__private__key" kindref="compound">extended_private_key</ref></type>
         <definition>extended_private_key fc::ecc::extended_private_key::deserialize</definition>
         <argsstring>(const extended_key_data &amp;data)</argsstring>
         <name>deserialize</name>
+        <qualifiedname>fc::ecc::extended_private_key::deserialize</qualifiedname>
         <param>
           <type>const <ref refid="namespacefc_1_1ecc_1a0ade047116801918646abc8a1062a3cd" kindref="member">extended_key_data</ref> &amp;</type>
           <declname>data</declname>
@@ -222,6 +235,7 @@
         <definition>extended_private_key fc::ecc::extended_private_key::from_base58</definition>
         <argsstring>(const std::string &amp;base58)</argsstring>
         <name>from_base58</name>
+        <qualifiedname>fc::ecc::extended_private_key::from_base58</qualifiedname>
         <param>
           <type>const std::string &amp;</type>
           <declname>base58</declname>
@@ -239,6 +253,7 @@
         <definition>extended_private_key fc::ecc::extended_private_key::generate_master</definition>
         <argsstring>(const std::string &amp;seed)</argsstring>
         <name>generate_master</name>
+        <qualifiedname>fc::ecc::extended_private_key::generate_master</qualifiedname>
         <param>
           <type>const std::string &amp;</type>
           <declname>seed</declname>
@@ -256,6 +271,7 @@
         <definition>extended_private_key fc::ecc::extended_private_key::generate_master</definition>
         <argsstring>(const char *seed, uint32_t seed_len)</argsstring>
         <name>generate_master</name>
+        <qualifiedname>fc::ecc::extended_private_key::generate_master</qualifiedname>
         <param>
           <type>const char *</type>
           <declname>seed</declname>
@@ -272,13 +288,14 @@
         </inbodydescription>
         <location file="libraries/fc/include/fc/crypto/elliptic.hpp" line="186" column="41" bodyfile="libraries/fc/src/crypto/elliptic_common.cpp" bodystart="371" bodyend="378"/>
       </memberdef>
-      </sectiondef>
-      <sectiondef kind="private-func">
+    </sectiondef>
+    <sectiondef kind="private-func">
       <memberdef kind="function" id="classfc_1_1ecc_1_1extended__private__key_1a62f1c58fc1a46dd56334a198304cd7b3" prot="private" static="no" const="yes" explicit="no" inline="no" virt="non-virtual">
         <type><ref refid="classfc_1_1ecc_1_1extended__private__key" kindref="compound">extended_private_key</ref></type>
         <definition>extended_private_key fc::ecc::extended_private_key::private_derive_rest</definition>
         <argsstring>(const fc::sha512 &amp;hash, int num) const</argsstring>
         <name>private_derive_rest</name>
+        <qualifiedname>fc::ecc::extended_private_key::private_derive_rest</qualifiedname>
         <param>
           <type>const <ref refid="classfc_1_1sha512" kindref="compound">fc::sha512</ref> &amp;</type>
           <declname>hash</declname>
@@ -293,9 +310,9 @@
         </detaileddescription>
         <inbodydescription>
         </inbodydescription>
-        <location file="libraries/fc/include/fc/crypto/elliptic.hpp" line="189" column="34" bodyfile="libraries/fc/src/crypto/elliptic_secp256k1.cpp" bodystart="197" bodyend="206"/>
+        <location file="libraries/fc/include/fc/crypto/elliptic.hpp" line="189" column="34" bodyfile="libraries/fc/src/crypto/elliptic_secp256k1.cpp" bodystart="214" bodyend="223"/>
       </memberdef>
-      </sectiondef>
+    </sectiondef>
     <briefdescription>
     </briefdescription>
     <detaileddescription>
@@ -324,7 +341,7 @@
         <link refid="classfc_1_1ecc_1_1private__key"/>
       </node>
     </collaborationgraph>
-    <location file="libraries/fc/include/fc/crypto/elliptic.hpp" line="169" column="1" bodyfile="libraries/fc/include/fc/crypto/elliptic.hpp" bodystart="168" bodyend="194"/>
+    <location file="libraries/fc/include/fc/crypto/elliptic.hpp" line="168" column="5" bodyfile="libraries/fc/include/fc/crypto/elliptic.hpp" bodystart="169" bodyend="194"/>
     <listofallmembers>
       <member refid="classfc_1_1ecc_1_1extended__private__key_1a5a1655c6895b993f3285aa77f15f47c9" prot="private" virt="non-virtual"><scope>fc::ecc::extended_private_key</scope><name>c</name></member>
       <member refid="classfc_1_1ecc_1_1private__key_1a40b27d62eab21bdff688d45b4ef2b6a1" prot="public" virt="non-virtual"><scope>fc::ecc::extended_private_key</scope><name>child</name></member>

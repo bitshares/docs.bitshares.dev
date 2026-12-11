@@ -1,8 +1,8 @@
 <?xml version='1.0' encoding='UTF-8' standalone='no'?>
-<doxygen xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="compound.xsd" version="1.8.17">
+<doxygen xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="compound.xsd" version="1.9.8" xml:lang="en-US">
   <compounddef id="structfc_1_1detail_1_1is__optional" kind="struct" language="C++" prot="public">
     <compoundname>fc::detail::is_optional</compoundname>
-    <basecompoundref prot="public" virt="non-virtual">false_type</basecompoundref>
+    <basecompoundref prot="public" virt="non-virtual">std::false_type</basecompoundref>
     <includes refid="fc_2include_2fc_2api_8hpp" local="no">api.hpp</includes>
     <templateparamlist>
       <param>
@@ -15,28 +15,28 @@
     <detaileddescription>
     </detaileddescription>
     <inheritancegraph>
-      <node id="2">
-        <label>false_type</label>
-      </node>
       <node id="1">
         <label>fc::detail::is_optional&lt; T &gt;</label>
         <link refid="structfc_1_1detail_1_1is__optional"/>
         <childnode refid="2" relation="public-inheritance">
         </childnode>
+      </node>
+      <node id="2">
+        <label>std::false_type</label>
       </node>
     </inheritancegraph>
     <collaborationgraph>
-      <node id="2">
-        <label>false_type</label>
-      </node>
       <node id="1">
         <label>fc::detail::is_optional&lt; T &gt;</label>
         <link refid="structfc_1_1detail_1_1is__optional"/>
         <childnode refid="2" relation="public-inheritance">
         </childnode>
       </node>
+      <node id="2">
+        <label>std::false_type</label>
+      </node>
     </collaborationgraph>
-    <location file="libraries/fc/include/fc/api.hpp" line="18" column="56" bodyfile="libraries/fc/include/fc/api.hpp" bodystart="18" bodyend="18"/>
+    <location file="libraries/fc/include/fc/api.hpp" line="18" column="15" bodyfile="libraries/fc/include/fc/api.hpp" bodystart="18" bodyend="18"/>
     <listofallmembers>
     </listofallmembers>
   </compounddef>

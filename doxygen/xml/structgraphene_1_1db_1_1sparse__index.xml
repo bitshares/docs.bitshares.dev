@@ -1,5 +1,5 @@
 <?xml version='1.0' encoding='UTF-8' standalone='no'?>
-<doxygen xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="compound.xsd" version="1.8.17">
+<doxygen xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="compound.xsd" version="1.9.8" xml:lang="en-US">
   <compounddef id="structgraphene_1_1db_1_1sparse__index" kind="struct" language="C++" prot="public">
     <compoundname>graphene::db::sparse_index</compoundname>
     <basecompoundref refid="classgraphene_1_1db_1_1generic__index" prot="public" virt="non-virtual">graphene::db::generic_index&lt; T, boost::multi_index_container&lt; T, indexed_by&lt; ordered_unique&lt; tag&lt; by_id &gt;, member&lt; object, object_id_type, &amp;object::id &gt; &gt; &gt; &gt; &gt;</basecompoundref>
@@ -16,12 +16,6 @@
 <para>This is the preferred index type for objects which need only be referenced by ID, but may be deleted. </para>
     </detaileddescription>
     <inheritancegraph>
-      <node id="1">
-        <label>graphene::db::sparse_index&lt; T &gt;</label>
-        <link refid="structgraphene_1_1db_1_1sparse__index"/>
-        <childnode refid="2" relation="public-inheritance">
-        </childnode>
-      </node>
       <node id="2">
         <label>graphene::db::generic_index&lt; T, boost::multi_index_container&lt; T, indexed_by&lt; ordered_unique&lt; tag&lt; by_id &gt;, member&lt; object, object_id_type, &amp;object::id &gt; &gt; &gt; &gt; &gt;</label>
         <childnode refid="3" relation="public-inheritance">
@@ -30,15 +24,15 @@
       <node id="3">
         <label>graphene::db::index</label>
         <link refid="classgraphene_1_1db_1_1index"/>
+      </node>
+      <node id="1">
+        <label>graphene::db::sparse_index&lt; T &gt;</label>
+        <link refid="structgraphene_1_1db_1_1sparse__index"/>
+        <childnode refid="2" relation="public-inheritance">
+        </childnode>
       </node>
     </inheritancegraph>
     <collaborationgraph>
-      <node id="1">
-        <label>graphene::db::sparse_index&lt; T &gt;</label>
-        <link refid="structgraphene_1_1db_1_1sparse__index"/>
-        <childnode refid="2" relation="public-inheritance">
-        </childnode>
-      </node>
       <node id="2">
         <label>graphene::db::generic_index&lt; T, boost::multi_index_container&lt; T, indexed_by&lt; ordered_unique&lt; tag&lt; by_id &gt;, member&lt; object, object_id_type, &amp;object::id &gt; &gt; &gt; &gt; &gt;</label>
         <childnode refid="3" relation="public-inheritance">
@@ -48,17 +42,23 @@
         <label>graphene::db::index</label>
         <link refid="classgraphene_1_1db_1_1index"/>
       </node>
+      <node id="1">
+        <label>graphene::db::sparse_index&lt; T &gt;</label>
+        <link refid="structgraphene_1_1db_1_1sparse__index"/>
+        <childnode refid="2" relation="public-inheritance">
+        </childnode>
+      </node>
     </collaborationgraph>
-    <location file="libraries/db/include/graphene/db/generic_index.hpp" line="135" column="5" bodyfile="libraries/db/include/graphene/db/generic_index.hpp" bodystart="127" bodyend="135"/>
+    <location file="libraries/db/include/graphene/db/generic_index.hpp" line="127" column="4" bodyfile="libraries/db/include/graphene/db/generic_index.hpp" bodystart="135" bodyend="135"/>
     <listofallmembers>
       <member refid="classgraphene_1_1db_1_1index_1afc4131ce3902af88a5c53cf0ab3d2cab" prot="public" virt="pure-virtual"><scope>graphene::db::sparse_index</scope><name>add_observer</name></member>
-      <member refid="classgraphene_1_1db_1_1index_1a5498269afc8b822043d4d1e0b7b5a75e" prot="public" virt="pure-virtual"><scope>graphene::db::sparse_index</scope><name>create</name></member>
-      <member refid="classgraphene_1_1db_1_1index_1a9649d19814aa188652d6a643bfe134b7" prot="public" virt="pure-virtual"><scope>graphene::db::sparse_index</scope><name>find</name></member>
-      <member refid="classgraphene_1_1db_1_1index_1a8afdd2aacd7a52c3c807be58340625a0" prot="public" virt="non-virtual"><scope>graphene::db::sparse_index</scope><name>get</name></member>
+      <member refid="classgraphene_1_1db_1_1index_1aae6e0e3be6c475220dccdc513fe6518c" prot="public" virt="pure-virtual"><scope>graphene::db::sparse_index</scope><name>create</name></member>
+      <member refid="classgraphene_1_1db_1_1index_1ad8f8ea873b0058d5fbf9c0d609bcd4c4" prot="public" virt="pure-virtual"><scope>graphene::db::sparse_index</scope><name>find</name></member>
+      <member refid="classgraphene_1_1db_1_1index_1aad0516e6be83a2e5af4d29f713802c00" prot="public" virt="non-virtual"><scope>graphene::db::sparse_index</scope><name>get</name></member>
       <member refid="classgraphene_1_1db_1_1index_1ab1bda1803d712322418bce3ca44d97b5" prot="public" virt="pure-virtual"><scope>graphene::db::sparse_index</scope><name>get_next_id</name></member>
-      <member refid="classgraphene_1_1db_1_1index_1a51be62de2c4ca916d3b14c39499e13e4" prot="public" virt="pure-virtual"><scope>graphene::db::sparse_index</scope><name>insert</name></member>
+      <member refid="classgraphene_1_1db_1_1index_1aa4c99ffbf7dcd8d1c447e0756a9dbf6e" prot="public" virt="pure-virtual"><scope>graphene::db::sparse_index</scope><name>insert</name></member>
       <member refid="classgraphene_1_1db_1_1index_1a0d3d4f6b5fbc219f20ba40da9ad1e70c" prot="public" virt="pure-virtual"><scope>graphene::db::sparse_index</scope><name>inspect_all_objects</name></member>
-      <member refid="classgraphene_1_1db_1_1index_1a49bcbb20b44362f169bea6cdc336d319" prot="public" virt="pure-virtual"><scope>graphene::db::sparse_index</scope><name>load</name></member>
+      <member refid="classgraphene_1_1db_1_1index_1a3dd16bf8ae6629c53509b09915a445b9" prot="public" virt="pure-virtual"><scope>graphene::db::sparse_index</scope><name>load</name></member>
       <member refid="classgraphene_1_1db_1_1index_1a0c254d24ade94e0b586ba59c0bb2a764" prot="public" virt="pure-virtual"><scope>graphene::db::sparse_index</scope><name>modify</name></member>
       <member refid="classgraphene_1_1db_1_1index_1a72af3b03d9e5f04f1e5ccfd519071d50" prot="public" virt="non-virtual"><scope>graphene::db::sparse_index</scope><name>modify</name></member>
       <member refid="classgraphene_1_1db_1_1index_1aefb954473263f0736d5ba394f5437ec1" prot="public" virt="pure-virtual"><scope>graphene::db::sparse_index</scope><name>object_default</name></member>

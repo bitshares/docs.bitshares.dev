@@ -1,14 +1,15 @@
 <?xml version='1.0' encoding='UTF-8' standalone='no'?>
-<doxygen xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="compound.xsd" version="1.8.17">
+<doxygen xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="compound.xsd" version="1.9.8" xml:lang="en-US">
   <compounddef id="classfc_1_1http_1_1websocket__client" kind="class" language="C++" prot="public">
     <compoundname>fc::http::websocket_client</compoundname>
     <includes refid="websocket_8hpp" local="no">websocket.hpp</includes>
-      <sectiondef kind="private-attrib">
+    <sectiondef kind="private-attrib">
       <memberdef kind="variable" id="classfc_1_1http_1_1websocket__client_1a92173a64f374897d93c2f7d64d81ac14" prot="private" static="no" mutable="no">
         <type>std::unique_ptr&lt; <ref refid="classfc_1_1http_1_1detail_1_1websocket__client__impl" kindref="compound">detail::websocket_client_impl</ref> &gt;</type>
         <definition>std::unique_ptr&lt;detail::websocket_client_impl&gt; fc::http::websocket_client::my</definition>
         <argsstring></argsstring>
         <name>my</name>
+        <qualifiedname>fc::http::websocket_client::my</qualifiedname>
         <briefdescription>
         </briefdescription>
         <detaileddescription>
@@ -22,6 +23,7 @@
         <definition>std::unique_ptr&lt;detail::websocket_tls_client_impl&gt; fc::http::websocket_client::smy</definition>
         <argsstring></argsstring>
         <name>smy</name>
+        <qualifiedname>fc::http::websocket_client::smy</qualifiedname>
         <briefdescription>
         </briefdescription>
         <detaileddescription>
@@ -35,6 +37,7 @@
         <definition>fc::http::headers fc::http::websocket_client::_headers</definition>
         <argsstring></argsstring>
         <name>_headers</name>
+        <qualifiedname>fc::http::websocket_client::_headers</qualifiedname>
         <briefdescription>
         </briefdescription>
         <detaileddescription>
@@ -43,13 +46,14 @@
         </inbodydescription>
         <location file="libraries/fc/include/fc/network/http/websocket.hpp" line="113" column="28" bodyfile="libraries/fc/include/fc/network/http/websocket.hpp" bodystart="113" bodyend="-1"/>
       </memberdef>
-      </sectiondef>
-      <sectiondef kind="public-func">
+    </sectiondef>
+    <sectiondef kind="public-func">
       <memberdef kind="function" id="classfc_1_1http_1_1websocket__client_1af45c092b88242745c8b6798d20104126" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
         <type></type>
         <definition>fc::http::websocket_client::websocket_client</definition>
         <argsstring>(const std::string &amp;ca_filename=&quot;_default&quot;)</argsstring>
         <name>websocket_client</name>
+        <qualifiedname>fc::http::websocket_client::websocket_client</qualifiedname>
         <param>
           <type>const std::string &amp;</type>
           <declname>ca_filename</declname>
@@ -68,6 +72,7 @@
         <definition>fc::http::websocket_client::~websocket_client</definition>
         <argsstring>()</argsstring>
         <name>~websocket_client</name>
+        <qualifiedname>fc::http::websocket_client::~websocket_client</qualifiedname>
         <briefdescription>
         </briefdescription>
         <detaileddescription>
@@ -81,6 +86,7 @@
         <definition>websocket_connection_ptr fc::http::websocket_client::connect</definition>
         <argsstring>(const std::string &amp;uri)</argsstring>
         <name>connect</name>
+        <qualifiedname>fc::http::websocket_client::connect</qualifiedname>
         <param>
           <type>const std::string &amp;</type>
           <declname>uri</declname>
@@ -98,6 +104,7 @@
         <definition>websocket_connection_ptr fc::http::websocket_client::secure_connect</definition>
         <argsstring>(const std::string &amp;uri)</argsstring>
         <name>secure_connect</name>
+        <qualifiedname>fc::http::websocket_client::secure_connect</qualifiedname>
         <param>
           <type>const std::string &amp;</type>
           <declname>uri</declname>
@@ -115,6 +122,7 @@
         <definition>void fc::http::websocket_client::close</definition>
         <argsstring>()</argsstring>
         <name>close</name>
+        <qualifiedname>fc::http::websocket_client::close</qualifiedname>
         <briefdescription>
         </briefdescription>
         <detaileddescription>
@@ -128,6 +136,7 @@
         <definition>void fc::http::websocket_client::synchronous_close</definition>
         <argsstring>()</argsstring>
         <name>synchronous_close</name>
+        <qualifiedname>fc::http::websocket_client::synchronous_close</qualifiedname>
         <briefdescription>
         </briefdescription>
         <detaileddescription>
@@ -141,6 +150,7 @@
         <definition>void fc::http::websocket_client::append_header</definition>
         <argsstring>(const std::string &amp;key, const std::string &amp;value)</argsstring>
         <name>append_header</name>
+        <qualifiedname>fc::http::websocket_client::append_header</qualifiedname>
         <param>
           <type>const std::string &amp;</type>
           <declname>key</declname>
@@ -157,12 +167,12 @@
         </inbodydescription>
         <location file="libraries/fc/include/fc/network/http/websocket.hpp" line="109" column="15" bodyfile="libraries/fc/src/network/http/websocket.cpp" bodystart="763" bodyend="766"/>
       </memberdef>
-      </sectiondef>
+    </sectiondef>
     <briefdescription>
     </briefdescription>
     <detaileddescription>
     </detaileddescription>
-    <location file="libraries/fc/include/fc/network/http/websocket.hpp" line="99" column="1" bodyfile="libraries/fc/include/fc/network/http/websocket.hpp" bodystart="98" bodyend="114"/>
+    <location file="libraries/fc/include/fc/network/http/websocket.hpp" line="98" column="4" bodyfile="libraries/fc/include/fc/network/http/websocket.hpp" bodystart="99" bodyend="114"/>
     <listofallmembers>
       <member refid="classfc_1_1http_1_1websocket__client_1aa02fa58b9e8d95e348764a6c7ea71210" prot="private" virt="non-virtual"><scope>fc::http::websocket_client</scope><name>_headers</name></member>
       <member refid="classfc_1_1http_1_1websocket__client_1aabb767356fcd55c2e5bebee97b067cbd" prot="public" virt="non-virtual"><scope>fc::http::websocket_client</scope><name>append_header</name></member>

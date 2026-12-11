@@ -1,5 +1,5 @@
 <?xml version='1.0' encoding='UTF-8' standalone='no'?>
-<doxygen xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="compound.xsd" version="1.8.17">
+<doxygen xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="compound.xsd" version="1.9.8" xml:lang="en-US">
   <compounddef id="namespacefc_1_1detail" kind="namespace" language="C++">
     <compoundname>fc::detail</compoundname>
     <innerclass refid="structfc_1_1detail_1_1add" prot="public">fc::detail::add</innerclass>
@@ -22,8 +22,8 @@
     <innerclass refid="classfc_1_1detail_1_1completion__handler__impl" prot="public">fc::detail::completion_handler_impl</innerclass>
     <innerclass refid="classfc_1_1detail_1_1completion__handler__impl_3_01_functor_00_01void_01_4" prot="public">fc::detail::completion_handler_impl&lt; Functor, void &gt;</innerclass>
     <innerclass refid="structfc_1_1detail_1_1extract__op" prot="public">fc::detail::extract_op</innerclass>
-    <innerclass refid="structfc_1_1detail_1_1functor__destructor" prot="public">fc::detail::functor_destructor</innerclass>
-    <innerclass refid="structfc_1_1detail_1_1functor__run" prot="public">fc::detail::functor_run</innerclass>
+    <innerclass refid="structfc_1_1detail_1_1functor__destructor" prot="private">fc::detail::functor_destructor</innerclass>
+    <innerclass refid="structfc_1_1detail_1_1functor__run" prot="private">fc::detail::functor_run</innerclass>
     <innerclass refid="classfc_1_1detail_1_1idle__guard" prot="public">fc::detail::idle_guard</innerclass>
     <innerclass refid="classfc_1_1detail_1_1idle__notifier__impl" prot="public">fc::detail::idle_notifier_impl</innerclass>
     <innerclass refid="structfc_1_1detail_1_1insert__op" prot="public">fc::detail::insert_op</innerclass>
@@ -33,7 +33,7 @@
     <innerclass refid="classfc_1_1detail_1_1log__context__impl" prot="public">fc::detail::log_context_impl</innerclass>
     <innerclass refid="classfc_1_1detail_1_1log__message__impl" prot="public">fc::detail::log_message_impl</innerclass>
     <innerclass refid="structfc_1_1detail_1_1optionals__callable" prot="public">fc::detail::optionals_callable</innerclass>
-    <innerclass refid="classfc_1_1detail_1_1path__wrapper" prot="public">fc::detail::path_wrapper</innerclass>
+    <innerclass refid="classfc_1_1detail_1_1path__wrapper" prot="private">fc::detail::path_wrapper</innerclass>
     <innerclass refid="classfc_1_1detail_1_1pool__impl" prot="public">fc::detail::pool_impl</innerclass>
     <innerclass refid="classfc_1_1detail_1_1rate__limited__operation" prot="public">fc::detail::rate_limited_operation</innerclass>
     <innerclass refid="classfc_1_1detail_1_1rate__limited__tcp__read__operation" prot="public">fc::detail::rate_limited_tcp_read_operation</innerclass>
@@ -43,14 +43,15 @@
     <innerclass refid="structfc_1_1detail_1_1sub" prot="public">fc::detail::sub</innerclass>
     <innerclass refid="structfc_1_1detail_1_1sub__eq" prot="public">fc::detail::sub_eq</innerclass>
     <innerclass refid="classfc_1_1detail_1_1url__impl" prot="public">fc::detail::url_impl</innerclass>
-    <innerclass refid="structfc_1_1detail_1_1void__functor__run" prot="public">fc::detail::void_functor_run</innerclass>
+    <innerclass refid="structfc_1_1detail_1_1void__functor__run" prot="private">fc::detail::void_functor_run</innerclass>
     <innerclass refid="classfc_1_1detail_1_1worker__pool" prot="public">fc::detail::worker_pool</innerclass>
-      <sectiondef kind="var">
+    <sectiondef kind="var">
       <memberdef kind="variable" id="namespacefc_1_1detail_1a44e5cbd2f3286497e3297b41145cd140" prot="public" static="yes" mutable="no">
         <type>const char *</type>
         <definition>const char* fc::detail::pszBase58</definition>
         <argsstring></argsstring>
         <name>pszBase58</name>
+        <qualifiedname>fc::detail::pszBase58</qualifiedname>
         <initializer>= &quot;123456789ABCDEFGHJKLMNPQRSTUVWXYZabcdefghijkmnopqrstuvwxyz&quot;</initializer>
         <briefdescription>
         </briefdescription>
@@ -65,6 +66,7 @@
         <definition>const size_t fc::detail::minimum_read_size</definition>
         <argsstring></argsstring>
         <name>minimum_read_size</name>
+        <qualifiedname>fc::detail::minimum_read_size</qualifiedname>
         <initializer>= 1024</initializer>
         <briefdescription>
         </briefdescription>
@@ -74,25 +76,12 @@
         </inbodydescription>
         <location file="libraries/fc/src/io/buffered_iostream.cpp" line="29" column="28" bodyfile="libraries/fc/src/io/buffered_iostream.cpp" bodystart="29" bodyend="-1"/>
       </memberdef>
-      <memberdef kind="variable" id="namespacefc_1_1detail_1a31e94548ba313b3c37670d1978247b28" prot="public" static="no" mutable="no">
-        <type>bool</type>
-        <definition>bool fc::detail::have_so_reuseport</definition>
-        <argsstring></argsstring>
-        <name>have_so_reuseport</name>
-        <initializer>= true</initializer>
-        <briefdescription>
-        </briefdescription>
-        <detaileddescription>
-        </detaileddescription>
-        <inbodydescription>
-        </inbodydescription>
-        <location file="libraries/fc/src/network/tcp_socket.cpp" line="25" column="10" bodyfile="libraries/fc/src/network/tcp_socket.cpp" bodystart="25" bodyend="-1"/>
-      </memberdef>
       <memberdef kind="variable" id="namespacefc_1_1detail_1afc402b5331c5d04cc9cc5e93a684012a" prot="public" static="no" mutable="no">
         <type>boost::atomic&lt; unsigned &gt;</type>
         <definition>boost::atomic&lt;unsigned&gt; fc::detail::thread_specific_slot_counter</definition>
         <argsstring></argsstring>
         <name>thread_specific_slot_counter</name>
+        <qualifiedname>fc::detail::thread_specific_slot_counter</qualifiedname>
         <briefdescription>
         </briefdescription>
         <detaileddescription>
@@ -101,13 +90,14 @@
         </inbodydescription>
         <location file="libraries/fc/src/thread/thread_specific.cpp" line="10" column="19" bodyfile="libraries/fc/src/thread/thread_specific.cpp" bodystart="10" bodyend="-1"/>
       </memberdef>
-      </sectiondef>
-      <sectiondef kind="func">
+    </sectiondef>
+    <sectiondef kind="func">
       <memberdef kind="function" id="namespacefc_1_1detail_1a9bfc76faf8bba310d9b587ce07f5fb40" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
         <type>void</type>
         <definition>void fc::detail::throw_datastream_range_error</definition>
         <argsstring>(const char *file, size_t len, int64_t over)</argsstring>
         <name>throw_datastream_range_error</name>
+        <qualifiedname>fc::detail::throw_datastream_range_error</qualifiedname>
         <param>
           <type>const char *</type>
           <declname>file</declname>
@@ -128,7 +118,7 @@
         </inbodydescription>
         <location file="libraries/fc/include/fc/io/datastream.hpp" line="9" column="9" bodyfile="libraries/fc/src/io/datastream.cpp" bodystart="4" bodyend="7" declfile="libraries/fc/include/fc/io/datastream.hpp" declline="9" declcolumn="9"/>
       </memberdef>
-      <memberdef kind="function" id="namespacefc_1_1detail_1a37838d46cf09ae8ce633a696490ad524" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+      <memberdef kind="function" id="namespacefc_1_1detail_1a98454bf24c338e40dca5b45c87a2f026" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
         <templateparamlist>
           <param>
             <type>typename R</type>
@@ -143,9 +133,10 @@
           </param>
         </templateparamlist>
         <type>std::function&lt; R(Args...)&gt;</type>
-        <definition>std::function&lt;R(Args...)&gt; fc::detail::bind_first_arg</definition>
+        <definition>std::function&lt; R(Args...)&gt; fc::detail::bind_first_arg</definition>
         <argsstring>(const std::function&lt; R(Arg0, Args...)&gt; &amp;f, Arg0 a0)</argsstring>
         <name>bind_first_arg</name>
+        <qualifiedname>fc::detail::bind_first_arg</qualifiedname>
         <param>
           <type>const std::function&lt; R(Arg0, Args...)&gt; &amp;</type>
           <declname>f</declname>
@@ -172,6 +163,7 @@
         <definition>R fc::detail::call_generic</definition>
         <argsstring>(const std::function&lt; R()&gt; &amp;f, variants::const_iterator a0, variants::const_iterator e, uint32_t max_depth=1)</argsstring>
         <name>call_generic</name>
+        <qualifiedname>fc::detail::call_generic</qualifiedname>
         <param>
           <type>const std::function&lt; R()&gt; &amp;</type>
           <declname>f</declname>
@@ -215,6 +207,7 @@
         <definition>R fc::detail::call_generic</definition>
         <argsstring>(const std::function&lt; R(Arg0, Args...)&gt; &amp;f, variants::const_iterator a0, variants::const_iterator e, uint32_t max_depth)</argsstring>
         <name>call_generic</name>
+        <qualifiedname>fc::detail::call_generic</qualifiedname>
         <param>
           <type>const std::function&lt; R(Arg0, Args...)&gt; &amp;</type>
           <declname>f</declname>
@@ -239,7 +232,7 @@
         </inbodydescription>
         <location file="libraries/fc/include/fc/rpc/api_connection.hpp" line="47" column="9" bodyfile="libraries/fc/include/fc/rpc/api_connection.hpp" bodystart="47" bodyend="59"/>
       </memberdef>
-      <memberdef kind="function" id="namespacefc_1_1detail_1a90751174c3cb257aa7f4d0a201f032d7" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+      <memberdef kind="function" id="namespacefc_1_1detail_1a4de2561c3975c52eb4b0cdebf3f3cd9b" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
         <templateparamlist>
           <param>
             <type>typename R</type>
@@ -251,9 +244,10 @@
           </param>
         </templateparamlist>
         <type>std::function&lt; <ref refid="classfc_1_1variant" kindref="compound">variant</ref>(const <ref refid="namespacefc_1a2e5e6bdb302dfb79e684336f3fbbd8bc" kindref="member">fc::variants</ref> &amp;, uint32_t)&gt;</type>
-        <definition>std::function&lt;variant(const fc::variants&amp;, uint32_t)&gt; fc::detail::to_generic</definition>
+        <definition>std::function&lt; variant(const fc::variants &amp;, uint32_t)&gt; fc::detail::to_generic</definition>
         <argsstring>(const std::function&lt; R(Args...)&gt; &amp;f)</argsstring>
         <name>to_generic</name>
+        <qualifiedname>fc::detail::to_generic</qualifiedname>
         <param>
           <type>const std::function&lt; R(Args...)&gt; &amp;</type>
           <declname>f</declname>
@@ -266,7 +260,7 @@
         </inbodydescription>
         <location file="libraries/fc/include/fc/rpc/api_connection.hpp" line="62" column="21" bodyfile="libraries/fc/include/fc/rpc/api_connection.hpp" bodystart="62" bodyend="68"/>
       </memberdef>
-      <memberdef kind="function" id="namespacefc_1_1detail_1a5416b7bdd1371745bde5ad6cafa03fb5" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+      <memberdef kind="function" id="namespacefc_1_1detail_1a7b1bbc9299d674218500d4eef0b23bd8" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
         <templateparamlist>
           <param>
             <type>typename ...</type>
@@ -275,9 +269,10 @@
           </param>
         </templateparamlist>
         <type>std::function&lt; <ref refid="classfc_1_1variant" kindref="compound">variant</ref>(const <ref refid="namespacefc_1a2e5e6bdb302dfb79e684336f3fbbd8bc" kindref="member">fc::variants</ref> &amp;, uint32_t)&gt;</type>
-        <definition>std::function&lt;variant(const fc::variants&amp;, uint32_t)&gt; fc::detail::to_generic</definition>
+        <definition>std::function&lt; variant(const fc::variants &amp;, uint32_t)&gt; fc::detail::to_generic</definition>
         <argsstring>(const std::function&lt; void(Args...)&gt; &amp;f)</argsstring>
         <name>to_generic</name>
+        <qualifiedname>fc::detail::to_generic</qualifiedname>
         <param>
           <type>const std::function&lt; void(Args...)&gt; &amp;</type>
           <declname>f</declname>
@@ -295,6 +290,7 @@
         <definition>worker_pool &amp; fc::detail::get_worker_pool</definition>
         <argsstring>()</argsstring>
         <name>get_worker_pool</name>
+        <qualifiedname>fc::detail::get_worker_pool</qualifiedname>
         <briefdescription>
         </briefdescription>
         <detaileddescription>
@@ -308,6 +304,7 @@
         <definition>void * fc::detail::get_task_specific_data</definition>
         <argsstring>(unsigned slot)</argsstring>
         <name>get_task_specific_data</name>
+        <qualifiedname>fc::detail::get_task_specific_data</qualifiedname>
         <param>
           <type>unsigned</type>
           <declname>slot</declname>
@@ -325,6 +322,7 @@
         <definition>void fc::detail::set_task_specific_data</definition>
         <argsstring>(unsigned slot, void *new_value, void(*cleanup)(void *))</argsstring>
         <name>set_task_specific_data</name>
+        <qualifiedname>fc::detail::set_task_specific_data</qualifiedname>
         <param>
           <type>unsigned</type>
           <declname>slot</declname>
@@ -350,6 +348,7 @@
         <definition>void * fc::detail::get_thread_specific_data</definition>
         <argsstring>(unsigned slot)</argsstring>
         <name>get_thread_specific_data</name>
+        <qualifiedname>fc::detail::get_thread_specific_data</qualifiedname>
         <param>
           <type>unsigned</type>
           <declname>slot</declname>
@@ -367,6 +366,7 @@
         <definition>void fc::detail::set_thread_specific_data</definition>
         <argsstring>(unsigned slot, void *new_value, void(*cleanup)(void *))</argsstring>
         <name>set_thread_specific_data</name>
+        <qualifiedname>fc::detail::set_thread_specific_data</qualifiedname>
         <param>
           <type>unsigned</type>
           <declname>slot</declname>
@@ -392,6 +392,7 @@
         <definition>unsigned fc::detail::get_next_unused_task_storage_slot</definition>
         <argsstring>()</argsstring>
         <name>get_next_unused_task_storage_slot</name>
+        <qualifiedname>fc::detail::get_next_unused_task_storage_slot</qualifiedname>
         <briefdescription>
         </briefdescription>
         <detaileddescription>
@@ -405,6 +406,7 @@
         <definition>unsigned fc::detail::get_next_unused_thread_storage_slot</definition>
         <argsstring>()</argsstring>
         <name>get_next_unused_thread_storage_slot</name>
+        <qualifiedname>fc::detail::get_next_unused_thread_storage_slot</qualifiedname>
         <briefdescription>
         </briefdescription>
         <detaileddescription>
@@ -418,6 +420,7 @@
         <definition>static void fc::detail::shift_l</definition>
         <argsstring>(const uint8_t *in, uint8_t *out, std::size_t n, unsigned int i)</argsstring>
         <name>shift_l</name>
+        <qualifiedname>fc::detail::shift_l</qualifiedname>
         <param>
           <type>const uint8_t *</type>
           <declname>in</declname>
@@ -447,6 +450,7 @@
         <definition>void fc::detail::shift_l</definition>
         <argsstring>(const char *in, char *out, std::size_t n, unsigned int i)</argsstring>
         <name>shift_l</name>
+        <qualifiedname>fc::detail::shift_l</qualifiedname>
         <param>
           <type>const char *</type>
           <declname>in</declname>
@@ -476,6 +480,7 @@
         <definition>static void fc::detail::shift_r</definition>
         <argsstring>(const uint8_t *in, uint8_t *out, std::size_t n, unsigned int i)</argsstring>
         <name>shift_r</name>
+        <qualifiedname>fc::detail::shift_r</qualifiedname>
         <param>
           <type>const uint8_t *</type>
           <declname>in</declname>
@@ -505,6 +510,7 @@
         <definition>void fc::detail::shift_r</definition>
         <argsstring>(const char *in, char *out, std::size_t n, unsigned int i)</argsstring>
         <name>shift_r</name>
+        <qualifiedname>fc::detail::shift_r</qualifiedname>
         <param>
           <type>const char *</type>
           <declname>in</declname>
@@ -534,6 +540,7 @@
         <definition>const CBigNum fc::detail::operator+</definition>
         <argsstring>(const CBigNum &amp;a, const CBigNum &amp;b)</argsstring>
         <name>operator+</name>
+        <qualifiedname>fc::detail::operator+</qualifiedname>
         <param>
           <type>const <ref refid="classfc_1_1detail_1_1_c_big_num" kindref="compound">CBigNum</ref> &amp;</type>
           <declname>a</declname>
@@ -555,6 +562,7 @@
         <definition>const CBigNum fc::detail::operator-</definition>
         <argsstring>(const CBigNum &amp;a, const CBigNum &amp;b)</argsstring>
         <name>operator-</name>
+        <qualifiedname>fc::detail::operator-</qualifiedname>
         <param>
           <type>const <ref refid="classfc_1_1detail_1_1_c_big_num" kindref="compound">CBigNum</ref> &amp;</type>
           <declname>a</declname>
@@ -576,6 +584,7 @@
         <definition>const CBigNum fc::detail::operator-</definition>
         <argsstring>(const CBigNum &amp;a)</argsstring>
         <name>operator-</name>
+        <qualifiedname>fc::detail::operator-</qualifiedname>
         <param>
           <type>const <ref refid="classfc_1_1detail_1_1_c_big_num" kindref="compound">CBigNum</ref> &amp;</type>
           <declname>a</declname>
@@ -593,6 +602,7 @@
         <definition>const CBigNum fc::detail::operator*</definition>
         <argsstring>(const CBigNum &amp;a, const CBigNum &amp;b)</argsstring>
         <name>operator*</name>
+        <qualifiedname>fc::detail::operator*</qualifiedname>
         <param>
           <type>const <ref refid="classfc_1_1detail_1_1_c_big_num" kindref="compound">CBigNum</ref> &amp;</type>
           <declname>a</declname>
@@ -614,6 +624,7 @@
         <definition>const CBigNum fc::detail::operator/</definition>
         <argsstring>(const CBigNum &amp;a, const CBigNum &amp;b)</argsstring>
         <name>operator/</name>
+        <qualifiedname>fc::detail::operator/</qualifiedname>
         <param>
           <type>const <ref refid="classfc_1_1detail_1_1_c_big_num" kindref="compound">CBigNum</ref> &amp;</type>
           <declname>a</declname>
@@ -635,6 +646,7 @@
         <definition>const CBigNum fc::detail::operator%</definition>
         <argsstring>(const CBigNum &amp;a, const CBigNum &amp;b)</argsstring>
         <name>operator%</name>
+        <qualifiedname>fc::detail::operator%</qualifiedname>
         <param>
           <type>const <ref refid="classfc_1_1detail_1_1_c_big_num" kindref="compound">CBigNum</ref> &amp;</type>
           <declname>a</declname>
@@ -656,6 +668,7 @@
         <definition>const CBigNum fc::detail::operator&lt;&lt;</definition>
         <argsstring>(const CBigNum &amp;a, unsigned int shift)</argsstring>
         <name>operator&lt;&lt;</name>
+        <qualifiedname>fc::detail::operator&lt;&lt;</qualifiedname>
         <param>
           <type>const <ref refid="classfc_1_1detail_1_1_c_big_num" kindref="compound">CBigNum</ref> &amp;</type>
           <declname>a</declname>
@@ -677,6 +690,7 @@
         <definition>const CBigNum fc::detail::operator&gt;&gt;</definition>
         <argsstring>(const CBigNum &amp;a, unsigned int shift)</argsstring>
         <name>operator&gt;&gt;</name>
+        <qualifiedname>fc::detail::operator&gt;&gt;</qualifiedname>
         <param>
           <type>const <ref refid="classfc_1_1detail_1_1_c_big_num" kindref="compound">CBigNum</ref> &amp;</type>
           <declname>a</declname>
@@ -698,6 +712,7 @@
         <definition>bool fc::detail::operator==</definition>
         <argsstring>(const CBigNum &amp;a, const CBigNum &amp;b)</argsstring>
         <name>operator==</name>
+        <qualifiedname>fc::detail::operator==</qualifiedname>
         <param>
           <type>const <ref refid="classfc_1_1detail_1_1_c_big_num" kindref="compound">CBigNum</ref> &amp;</type>
           <declname>a</declname>
@@ -719,6 +734,7 @@
         <definition>bool fc::detail::operator!=</definition>
         <argsstring>(const CBigNum &amp;a, const CBigNum &amp;b)</argsstring>
         <name>operator!=</name>
+        <qualifiedname>fc::detail::operator!=</qualifiedname>
         <param>
           <type>const <ref refid="classfc_1_1detail_1_1_c_big_num" kindref="compound">CBigNum</ref> &amp;</type>
           <declname>a</declname>
@@ -740,6 +756,7 @@
         <definition>bool fc::detail::operator&lt;=</definition>
         <argsstring>(const CBigNum &amp;a, const CBigNum &amp;b)</argsstring>
         <name>operator&lt;=</name>
+        <qualifiedname>fc::detail::operator&lt;=</qualifiedname>
         <param>
           <type>const <ref refid="classfc_1_1detail_1_1_c_big_num" kindref="compound">CBigNum</ref> &amp;</type>
           <declname>a</declname>
@@ -761,6 +778,7 @@
         <definition>bool fc::detail::operator&gt;=</definition>
         <argsstring>(const CBigNum &amp;a, const CBigNum &amp;b)</argsstring>
         <name>operator&gt;=</name>
+        <qualifiedname>fc::detail::operator&gt;=</qualifiedname>
         <param>
           <type>const <ref refid="classfc_1_1detail_1_1_c_big_num" kindref="compound">CBigNum</ref> &amp;</type>
           <declname>a</declname>
@@ -782,6 +800,7 @@
         <definition>bool fc::detail::operator&lt;</definition>
         <argsstring>(const CBigNum &amp;a, const CBigNum &amp;b)</argsstring>
         <name>operator&lt;</name>
+        <qualifiedname>fc::detail::operator&lt;</qualifiedname>
         <param>
           <type>const <ref refid="classfc_1_1detail_1_1_c_big_num" kindref="compound">CBigNum</ref> &amp;</type>
           <declname>a</declname>
@@ -803,6 +822,7 @@
         <definition>bool fc::detail::operator&gt;</definition>
         <argsstring>(const CBigNum &amp;a, const CBigNum &amp;b)</argsstring>
         <name>operator&gt;</name>
+        <qualifiedname>fc::detail::operator&gt;</qualifiedname>
         <param>
           <type>const <ref refid="classfc_1_1detail_1_1_c_big_num" kindref="compound">CBigNum</ref> &amp;</type>
           <declname>a</declname>
@@ -824,6 +844,7 @@
         <definition>std::string fc::detail::EncodeBase58</definition>
         <argsstring>(const unsigned char *pbegin, const unsigned char *pend)</argsstring>
         <name>EncodeBase58</name>
+        <qualifiedname>fc::detail::EncodeBase58</qualifiedname>
         <param>
           <type>const unsigned char *</type>
           <declname>pbegin</declname>
@@ -845,6 +866,7 @@
         <definition>std::string fc::detail::EncodeBase58</definition>
         <argsstring>(const std::vector&lt; unsigned char &gt; &amp;vch)</argsstring>
         <name>EncodeBase58</name>
+        <qualifiedname>fc::detail::EncodeBase58</qualifiedname>
         <param>
           <type>const std::vector&lt; unsigned char &gt; &amp;</type>
           <declname>vch</declname>
@@ -862,6 +884,7 @@
         <definition>bool fc::detail::DecodeBase58</definition>
         <argsstring>(const char *psz, std::vector&lt; unsigned char &gt; &amp;vchRet)</argsstring>
         <name>DecodeBase58</name>
+        <qualifiedname>fc::detail::DecodeBase58</qualifiedname>
         <param>
           <type>const char *</type>
           <declname>psz</declname>
@@ -883,6 +906,7 @@
         <definition>bool fc::detail::DecodeBase58</definition>
         <argsstring>(const std::string &amp;str, std::vector&lt; unsigned char &gt; &amp;vchRet)</argsstring>
         <name>DecodeBase58</name>
+        <qualifiedname>fc::detail::DecodeBase58</qualifiedname>
         <param>
           <type>const std::string &amp;</type>
           <declname>str</declname>
@@ -899,11 +923,12 @@
         </inbodydescription>
         <location file="libraries/fc/src/crypto/base58.cpp" line="605" column="13" bodyfile="libraries/fc/src/crypto/base58.cpp" bodystart="605" bodyend="608"/>
       </memberdef>
-      <memberdef kind="function" id="namespacefc_1_1detail_1a34343f5ea2cf2fe195cf37578f0f5972" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+      <memberdef kind="function" id="namespacefc_1_1detail_1a2466100188546be587a11bc669af4fac" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
         <type>void *</type>
-        <definition>void* fc::detail::get_specific_data</definition>
+        <definition>void * fc::detail::get_specific_data</definition>
         <argsstring>(std::vector&lt; detail::specific_data_info &gt; *specific_data, unsigned slot)</argsstring>
         <name>get_specific_data</name>
+        <qualifiedname>fc::detail::get_specific_data</qualifiedname>
         <param>
           <type>std::vector&lt; <ref refid="structfc_1_1detail_1_1specific__data__info" kindref="compound">detail::specific_data_info</ref> &gt; *</type>
           <declname>specific_data</declname>
@@ -925,6 +950,7 @@
         <definition>void fc::detail::set_specific_data</definition>
         <argsstring>(std::vector&lt; detail::specific_data_info &gt; *specific_data, unsigned slot, void *new_value, void(*cleanup)(void *))</argsstring>
         <name>set_specific_data</name>
+        <qualifiedname>fc::detail::set_specific_data</qualifiedname>
         <param>
           <type>std::vector&lt; <ref refid="structfc_1_1detail_1_1specific__data__info" kindref="compound">detail::specific_data_info</ref> &gt; *</type>
           <declname>specific_data</declname>
@@ -949,11 +975,11 @@
         </inbodydescription>
         <location file="libraries/fc/src/thread/thread_specific.cpp" line="21" column="10" bodyfile="libraries/fc/src/thread/thread_specific.cpp" bodystart="21" bodyend="26"/>
       </memberdef>
-      </sectiondef>
+    </sectiondef>
     <briefdescription>
     </briefdescription>
     <detaileddescription>
     </detaileddescription>
-    <location file="libraries/fc/include/fc/api.hpp" line="16" column="18"/>
+    <location file="libraries/fc/include/fc/api.hpp" line="16" column="3"/>
   </compounddef>
 </doxygen>

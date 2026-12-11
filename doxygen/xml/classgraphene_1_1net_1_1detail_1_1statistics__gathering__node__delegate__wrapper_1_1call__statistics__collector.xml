@@ -1,14 +1,15 @@
 <?xml version='1.0' encoding='UTF-8' standalone='no'?>
-<doxygen xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="compound.xsd" version="1.8.17">
+<doxygen xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="compound.xsd" version="1.9.8" xml:lang="en-US">
   <compounddef id="classgraphene_1_1net_1_1detail_1_1statistics__gathering__node__delegate__wrapper_1_1call__statistics__collector" kind="class" language="C++" prot="private">
     <compoundname>graphene::net::detail::statistics_gathering_node_delegate_wrapper::call_statistics_collector</compoundname>
     <innerclass refid="classgraphene_1_1net_1_1detail_1_1statistics__gathering__node__delegate__wrapper_1_1call__statis6be3796c15242cc84e6fe8a308e74466" prot="public">graphene::net::detail::statistics_gathering_node_delegate_wrapper::call_statistics_collector::actual_execution_measurement_helper</innerclass>
-      <sectiondef kind="private-attrib">
+    <sectiondef kind="private-attrib">
       <memberdef kind="variable" id="classgraphene_1_1net_1_1detail_1_1statistics__gathering__node__delegate__wrapper_1_1call__statistics__collector_1a9f04082ba52ef36f8fc503093a2478cd" prot="private" static="no" mutable="no">
         <type><ref refid="classfc_1_1time__point" kindref="compound">fc::time_point</ref></type>
         <definition>fc::time_point graphene::net::detail::statistics_gathering_node_delegate_wrapper::call_statistics_collector::_call_requested_time</definition>
         <argsstring></argsstring>
         <name>_call_requested_time</name>
+        <qualifiedname>graphene::net::detail::statistics_gathering_node_delegate_wrapper::call_statistics_collector::_call_requested_time</qualifiedname>
         <briefdescription>
         </briefdescription>
         <detaileddescription>
@@ -22,6 +23,7 @@
         <definition>fc::time_point graphene::net::detail::statistics_gathering_node_delegate_wrapper::call_statistics_collector::_begin_execution_time</definition>
         <argsstring></argsstring>
         <name>_begin_execution_time</name>
+        <qualifiedname>graphene::net::detail::statistics_gathering_node_delegate_wrapper::call_statistics_collector::_begin_execution_time</qualifiedname>
         <briefdescription>
         </briefdescription>
         <detaileddescription>
@@ -35,6 +37,7 @@
         <definition>fc::time_point graphene::net::detail::statistics_gathering_node_delegate_wrapper::call_statistics_collector::_execution_completed_time</definition>
         <argsstring></argsstring>
         <name>_execution_completed_time</name>
+        <qualifiedname>graphene::net::detail::statistics_gathering_node_delegate_wrapper::call_statistics_collector::_execution_completed_time</qualifiedname>
         <briefdescription>
         </briefdescription>
         <detaileddescription>
@@ -48,6 +51,7 @@
         <definition>const char* graphene::net::detail::statistics_gathering_node_delegate_wrapper::call_statistics_collector::_method_name</definition>
         <argsstring></argsstring>
         <name>_method_name</name>
+        <qualifiedname>graphene::net::detail::statistics_gathering_node_delegate_wrapper::call_statistics_collector::_method_name</qualifiedname>
         <briefdescription>
         </briefdescription>
         <detaileddescription>
@@ -61,6 +65,7 @@
         <definition>call_stats_accumulator* graphene::net::detail::statistics_gathering_node_delegate_wrapper::call_statistics_collector::_execution_accumulator</definition>
         <argsstring></argsstring>
         <name>_execution_accumulator</name>
+        <qualifiedname>graphene::net::detail::statistics_gathering_node_delegate_wrapper::call_statistics_collector::_execution_accumulator</qualifiedname>
         <briefdescription>
         </briefdescription>
         <detaileddescription>
@@ -74,6 +79,7 @@
         <definition>call_stats_accumulator* graphene::net::detail::statistics_gathering_node_delegate_wrapper::call_statistics_collector::_delay_before_accumulator</definition>
         <argsstring></argsstring>
         <name>_delay_before_accumulator</name>
+        <qualifiedname>graphene::net::detail::statistics_gathering_node_delegate_wrapper::call_statistics_collector::_delay_before_accumulator</qualifiedname>
         <briefdescription>
         </briefdescription>
         <detaileddescription>
@@ -87,6 +93,7 @@
         <definition>call_stats_accumulator* graphene::net::detail::statistics_gathering_node_delegate_wrapper::call_statistics_collector::_delay_after_accumulator</definition>
         <argsstring></argsstring>
         <name>_delay_after_accumulator</name>
+        <qualifiedname>graphene::net::detail::statistics_gathering_node_delegate_wrapper::call_statistics_collector::_delay_after_accumulator</qualifiedname>
         <briefdescription>
         </briefdescription>
         <detaileddescription>
@@ -95,13 +102,14 @@
         </inbodydescription>
         <location file="libraries/net/node_impl.hxx" line="307" column="32" bodyfile="libraries/net/node_impl.hxx" bodystart="307" bodyend="-1"/>
       </memberdef>
-      </sectiondef>
-      <sectiondef kind="public-func">
+    </sectiondef>
+    <sectiondef kind="public-func">
       <memberdef kind="function" id="classgraphene_1_1net_1_1detail_1_1statistics__gathering__node__delegate__wrapper_1_1call__statistics__collector_1ab8a4652151db8337bd22afd02597b41d" prot="public" static="no" const="no" explicit="no" inline="yes" virt="non-virtual">
         <type></type>
         <definition>graphene::net::detail::statistics_gathering_node_delegate_wrapper::call_statistics_collector::call_statistics_collector</definition>
         <argsstring>(const char *method_name, call_stats_accumulator *execution_accumulator, call_stats_accumulator *delay_before_accumulator, call_stats_accumulator *delay_after_accumulator)</argsstring>
         <name>call_statistics_collector</name>
+        <qualifiedname>graphene::net::detail::statistics_gathering_node_delegate_wrapper::call_statistics_collector::call_statistics_collector</qualifiedname>
         <param>
           <type>const char *</type>
           <declname>method_name</declname>
@@ -131,6 +139,7 @@
         <definition>graphene::net::detail::statistics_gathering_node_delegate_wrapper::call_statistics_collector::~call_statistics_collector</definition>
         <argsstring>()</argsstring>
         <name>~call_statistics_collector</name>
+        <qualifiedname>graphene::net::detail::statistics_gathering_node_delegate_wrapper::call_statistics_collector::~call_statistics_collector</qualifiedname>
         <briefdescription>
         </briefdescription>
         <detaileddescription>
@@ -144,6 +153,7 @@
         <definition>void graphene::net::detail::statistics_gathering_node_delegate_wrapper::call_statistics_collector::starting_execution</definition>
         <argsstring>()</argsstring>
         <name>starting_execution</name>
+        <qualifiedname>graphene::net::detail::statistics_gathering_node_delegate_wrapper::call_statistics_collector::starting_execution</qualifiedname>
         <briefdescription>
         </briefdescription>
         <detaileddescription>
@@ -157,6 +167,7 @@
         <definition>void graphene::net::detail::statistics_gathering_node_delegate_wrapper::call_statistics_collector::execution_completed</definition>
         <argsstring>()</argsstring>
         <name>execution_completed</name>
+        <qualifiedname>graphene::net::detail::statistics_gathering_node_delegate_wrapper::call_statistics_collector::execution_completed</qualifiedname>
         <briefdescription>
         </briefdescription>
         <detaileddescription>
@@ -165,12 +176,12 @@
         </inbodydescription>
         <location file="libraries/net/node_impl.hxx" line="359" column="14" bodyfile="libraries/net/node_impl.hxx" bodystart="359" bodyend="362"/>
       </memberdef>
-      </sectiondef>
+    </sectiondef>
     <briefdescription>
     </briefdescription>
     <detaileddescription>
     </detaileddescription>
-    <location file="libraries/net/node_impl.hxx" line="299" column="1" bodyfile="libraries/net/node_impl.hxx" bodystart="298" bodyend="363"/>
+    <location file="libraries/net/node_impl.hxx" line="298" column="7" bodyfile="libraries/net/node_impl.hxx" bodystart="299" bodyend="363"/>
     <listofallmembers>
       <member refid="classgraphene_1_1net_1_1detail_1_1statistics__gathering__node__delegate__wrapper_1_1call__statistics__collector_1ab63236768bc11e1808efb2f235f13b9f" prot="private" virt="non-virtual"><scope>graphene::net::detail::statistics_gathering_node_delegate_wrapper::call_statistics_collector</scope><name>_begin_execution_time</name></member>
       <member refid="classgraphene_1_1net_1_1detail_1_1statistics__gathering__node__delegate__wrapper_1_1call__statistics__collector_1a9f04082ba52ef36f8fc503093a2478cd" prot="private" virt="non-virtual"><scope>graphene::net::detail::statistics_gathering_node_delegate_wrapper::call_statistics_collector</scope><name>_call_requested_time</name></member>

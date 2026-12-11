@@ -1,30 +1,32 @@
 <?xml version='1.0' encoding='UTF-8' standalone='no'?>
-<doxygen xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="compound.xsd" version="1.8.17">
+<doxygen xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="compound.xsd" version="1.9.8" xml:lang="en-US">
   <compounddef id="classgraphene_1_1app_1_1history__api" kind="class" language="C++" prot="public">
     <compoundname>graphene::app::history_api</compoundname>
     <includes refid="app_2include_2graphene_2app_2api_8hpp" local="no">api.hpp</includes>
     <innerclass refid="structgraphene_1_1app_1_1history__api_1_1history__operation__detail" prot="public">graphene::app::history_api::history_operation_detail</innerclass>
-      <sectiondef kind="private-attrib">
+    <sectiondef kind="private-attrib">
       <memberdef kind="variable" id="classgraphene_1_1app_1_1history__api_1a59a2a38b1c81a9e5fed85ea79f25bc38" prot="private" static="no" mutable="no">
         <type><ref refid="classgraphene_1_1app_1_1application" kindref="compound">application</ref> &amp;</type>
         <definition>application&amp; graphene::app::history_api::_app</definition>
         <argsstring></argsstring>
         <name>_app</name>
+        <qualifiedname>graphene::app::history_api::_app</qualifiedname>
         <briefdescription>
         </briefdescription>
         <detaileddescription>
         </detaileddescription>
         <inbodydescription>
         </inbodydescription>
-        <location file="libraries/app/include/graphene/app/api.hpp" line="303" column="24" bodyfile="libraries/app/include/graphene/app/api.hpp" bodystart="303" bodyend="-1"/>
+        <location file="libraries/app/include/graphene/app/api.hpp" line="315" column="24" bodyfile="libraries/app/include/graphene/app/api.hpp" bodystart="315" bodyend="-1"/>
       </memberdef>
-      </sectiondef>
-      <sectiondef kind="public-func">
+    </sectiondef>
+    <sectiondef kind="public-func">
       <memberdef kind="function" id="classgraphene_1_1app_1_1history__api_1ad034d3e3420e431ad72159b9f3bd807a" prot="public" static="no" const="no" explicit="yes" inline="no" virt="non-virtual">
         <type></type>
         <definition>graphene::app::history_api::history_api</definition>
         <argsstring>(application &amp;app)</argsstring>
         <name>history_api</name>
+        <qualifiedname>graphene::app::history_api::history_api</qualifiedname>
         <param>
           <type><ref refid="classgraphene_1_1app_1_1application" kindref="compound">application</ref> &amp;</type>
           <declname>app</declname>
@@ -35,13 +37,14 @@
         </detaileddescription>
         <inbodydescription>
         </inbodydescription>
-        <location file="libraries/app/include/graphene/app/api.hpp" line="72" column="19" bodyfile="libraries/app/api.cpp" bodystart="369" bodyend="372"/>
+        <location file="libraries/app/include/graphene/app/api.hpp" line="84" column="19" bodyfile="libraries/app/api.cpp" bodystart="538" bodyend="541"/>
       </memberdef>
       <memberdef kind="function" id="classgraphene_1_1app_1_1history__api_1a9385b3987c15da48efd61a4824035593" prot="public" static="no" const="yes" explicit="no" inline="no" virt="non-virtual">
         <type>vector&lt; <ref refid="classgraphene_1_1chain_1_1operation__history__object" kindref="compound">operation_history_object</ref> &gt;</type>
         <definition>vector&lt; operation_history_object &gt; graphene::app::history_api::get_account_history</definition>
         <argsstring>(const std::string &amp;account_name_or_id, operation_history_id_type stop=operation_history_id_type(), uint32_t limit=application_options::get_default().api_limit_get_account_history, operation_history_id_type start=operation_history_id_type()) const</argsstring>
         <name>get_account_history</name>
+        <qualifiedname>graphene::app::history_api::get_account_history</qualifiedname>
         <param>
           <type>const std::string &amp;</type>
           <declname>account_name_or_id</declname>
@@ -104,26 +107,27 @@
         </detaileddescription>
         <inbodydescription>
         </inbodydescription>
-        <location file="libraries/app/include/graphene/app/api.hpp" line="89" column="17" bodyfile="libraries/app/api.cpp" bodystart="404" bodyend="460"/>
+        <location file="libraries/app/include/graphene/app/api.hpp" line="101" column="17" bodyfile="libraries/app/api.cpp" bodystart="573" bodyend="629"/>
       </memberdef>
       <memberdef kind="function" id="classgraphene_1_1app_1_1history__api_1a47d87c487f188127186c625db79d0040" prot="public" static="no" const="yes" explicit="no" inline="no" virt="non-virtual">
         <type>vector&lt; <ref refid="classgraphene_1_1chain_1_1operation__history__object" kindref="compound">operation_history_object</ref> &gt;</type>
         <definition>vector&lt; operation_history_object &gt; graphene::app::history_api::get_account_history_by_time</definition>
         <argsstring>(const std::string &amp;account_name_or_id, const optional&lt; uint32_t &gt; &amp;limit=optional&lt; uint32_t &gt;(), const optional&lt; fc::time_point_sec &gt; &amp;start=optional&lt; fc::time_point_sec &gt;()) const</argsstring>
         <name>get_account_history_by_time</name>
+        <qualifiedname>graphene::app::history_api::get_account_history_by_time</qualifiedname>
         <param>
           <type>const std::string &amp;</type>
           <declname>account_name_or_id</declname>
         </param>
         <param>
-          <type>const optional&lt; uint32_t &gt; &amp;</type>
+          <type>const <ref refid="classfc_1_1optional" kindref="compound">optional</ref>&lt; uint32_t &gt; &amp;</type>
           <declname>limit</declname>
-          <defval>optional&lt; uint32_t &gt;()</defval>
+          <defval><ref refid="classfc_1_1optional" kindref="compound">optional</ref>&lt; uint32_t &gt;()</defval>
         </param>
         <param>
-          <type>const optional&lt; <ref refid="classfc_1_1time__point__sec" kindref="compound">fc::time_point_sec</ref> &gt; &amp;</type>
+          <type>const <ref refid="classfc_1_1optional" kindref="compound">optional</ref>&lt; <ref refid="classfc_1_1time__point__sec" kindref="compound">fc::time_point_sec</ref> &gt; &amp;</type>
           <declname>start</declname>
-          <defval>optional&lt; <ref refid="classfc_1_1time__point__sec" kindref="compound">fc::time_point_sec</ref> &gt;()</defval>
+          <defval><ref refid="classfc_1_1optional" kindref="compound">optional</ref>&lt; <ref refid="classfc_1_1time__point__sec" kindref="compound">fc::time_point_sec</ref> &gt;()</defval>
         </param>
         <briefdescription>
 <para>Get the history of operations related to the specified account no later than the specified time. </para>
@@ -168,13 +172,14 @@
         </detaileddescription>
         <inbodydescription>
         </inbodydescription>
-        <location file="libraries/app/include/graphene/app/api.hpp" line="112" column="17" bodyfile="libraries/app/api.cpp" bodystart="462" bodyend="501"/>
+        <location file="libraries/app/include/graphene/app/api.hpp" line="124" column="17" bodyfile="libraries/app/api.cpp" bodystart="631" bodyend="670"/>
       </memberdef>
       <memberdef kind="function" id="classgraphene_1_1app_1_1history__api_1a9c01a9ef22ece76442ee3f88074fcf9a" prot="public" static="no" const="yes" explicit="no" inline="no" virt="non-virtual">
         <type><ref refid="structgraphene_1_1app_1_1history__api_1_1history__operation__detail" kindref="compound">history_operation_detail</ref></type>
         <definition>history_api::history_operation_detail graphene::app::history_api::get_account_history_by_operations</definition>
         <argsstring>(const std::string &amp;account_name_or_id, const flat_set&lt; uint16_t &gt; &amp;operation_types, uint32_t start, uint32_t limit) const</argsstring>
         <name>get_account_history_by_operations</name>
+        <qualifiedname>graphene::app::history_api::get_account_history_by_operations</qualifiedname>
         <param>
           <type>const std::string &amp;</type>
           <declname>account_name_or_id</declname>
@@ -234,13 +239,14 @@
         </detaileddescription>
         <inbodydescription>
         </inbodydescription>
-        <location file="libraries/app/include/graphene/app/api.hpp" line="128" column="35" bodyfile="libraries/app/api.cpp" bodystart="633" bodyend="661"/>
+        <location file="libraries/app/include/graphene/app/api.hpp" line="140" column="35" bodyfile="libraries/app/api.cpp" bodystart="802" bodyend="830"/>
       </memberdef>
       <memberdef kind="function" id="classgraphene_1_1app_1_1history__api_1a88f73c6db6e54b158950a788a3e80ac7" prot="public" static="no" const="yes" explicit="no" inline="no" virt="non-virtual">
         <type>vector&lt; <ref refid="classgraphene_1_1chain_1_1operation__history__object" kindref="compound">operation_history_object</ref> &gt;</type>
         <definition>vector&lt; operation_history_object &gt; graphene::app::history_api::get_account_history_operations</definition>
         <argsstring>(const std::string &amp;account_name_or_id, int64_t operation_type, operation_history_id_type start=operation_history_id_type(), operation_history_id_type stop=operation_history_id_type(), uint32_t limit=application_options::get_default().api_limit_get_account_history_operations) const</argsstring>
         <name>get_account_history_operations</name>
+        <qualifiedname>graphene::app::history_api::get_account_history_operations</qualifiedname>
         <param>
           <type>const std::string &amp;</type>
           <declname>account_name_or_id</declname>
@@ -315,13 +321,14 @@
         </detaileddescription>
         <inbodydescription>
         </inbodydescription>
-        <location file="libraries/app/include/graphene/app/api.hpp" line="146" column="17" bodyfile="libraries/app/api.cpp" bodystart="503" bodyend="547"/>
+        <location file="libraries/app/include/graphene/app/api.hpp" line="158" column="17" bodyfile="libraries/app/api.cpp" bodystart="672" bodyend="716"/>
       </memberdef>
       <memberdef kind="function" id="classgraphene_1_1app_1_1history__api_1aad3ed31e28253766e2e17d3e30474de7" prot="public" static="no" const="yes" explicit="no" inline="no" virt="non-virtual">
         <type>vector&lt; <ref refid="classgraphene_1_1chain_1_1operation__history__object" kindref="compound">operation_history_object</ref> &gt;</type>
         <definition>vector&lt; operation_history_object &gt; graphene::app::history_api::get_relative_account_history</definition>
         <argsstring>(const std::string &amp;account_name_or_id, uint64_t stop=0, uint32_t limit=application_options::get_default().api_limit_get_relative_account_history, uint64_t start=0) const</argsstring>
         <name>get_relative_account_history</name>
+        <qualifiedname>graphene::app::history_api::get_relative_account_history</qualifiedname>
         <param>
           <type>const std::string &amp;</type>
           <declname>account_name_or_id</declname>
@@ -384,19 +391,20 @@
         </detaileddescription>
         <inbodydescription>
         </inbodydescription>
-        <location file="libraries/app/include/graphene/app/api.hpp" line="167" column="17" bodyfile="libraries/app/api.cpp" bodystart="550" bodyend="591"/>
+        <location file="libraries/app/include/graphene/app/api.hpp" line="179" column="17" bodyfile="libraries/app/api.cpp" bodystart="719" bodyend="760"/>
       </memberdef>
       <memberdef kind="function" id="classgraphene_1_1app_1_1history__api_1afe54e04813ddf665c6362711d257d684" prot="public" static="no" const="yes" explicit="no" inline="no" virt="non-virtual">
         <type>vector&lt; <ref refid="classgraphene_1_1chain_1_1operation__history__object" kindref="compound">operation_history_object</ref> &gt;</type>
         <definition>vector&lt; operation_history_object &gt; graphene::app::history_api::get_block_operation_history</definition>
         <argsstring>(uint32_t block_num, const optional&lt; uint16_t &gt; &amp;trx_in_block={}) const</argsstring>
         <name>get_block_operation_history</name>
+        <qualifiedname>graphene::app::history_api::get_block_operation_history</qualifiedname>
         <param>
           <type>uint32_t</type>
           <declname>block_num</declname>
         </param>
         <param>
-          <type>const optional&lt; uint16_t &gt; &amp;</type>
+          <type>const <ref refid="classfc_1_1optional" kindref="compound">optional</ref>&lt; uint16_t &gt; &amp;</type>
           <declname>trx_in_block</declname>
           <defval>{}</defval>
         </param>
@@ -429,17 +437,18 @@
         </detaileddescription>
         <inbodydescription>
         </inbodydescription>
-        <location file="libraries/app/include/graphene/app/api.hpp" line="186" column="17" bodyfile="libraries/app/api.cpp" bodystart="593" bodyend="605"/>
+        <location file="libraries/app/include/graphene/app/api.hpp" line="198" column="17" bodyfile="libraries/app/api.cpp" bodystart="762" bodyend="774"/>
       </memberdef>
       <memberdef kind="function" id="classgraphene_1_1app_1_1history__api_1ac66fc8a1ec9ac114682d9e4aa8430fae" prot="public" static="no" const="yes" explicit="no" inline="no" virt="non-virtual">
         <type>vector&lt; <ref refid="classgraphene_1_1chain_1_1operation__history__object" kindref="compound">operation_history_object</ref> &gt;</type>
         <definition>vector&lt; operation_history_object &gt; graphene::app::history_api::get_block_operations_by_time</definition>
         <argsstring>(const optional&lt; fc::time_point_sec &gt; &amp;start=optional&lt; fc::time_point_sec &gt;()) const</argsstring>
         <name>get_block_operations_by_time</name>
+        <qualifiedname>graphene::app::history_api::get_block_operations_by_time</qualifiedname>
         <param>
-          <type>const optional&lt; <ref refid="classfc_1_1time__point__sec" kindref="compound">fc::time_point_sec</ref> &gt; &amp;</type>
+          <type>const <ref refid="classfc_1_1optional" kindref="compound">optional</ref>&lt; <ref refid="classfc_1_1time__point__sec" kindref="compound">fc::time_point_sec</ref> &gt; &amp;</type>
           <declname>start</declname>
-          <defval>optional&lt; <ref refid="classfc_1_1time__point__sec" kindref="compound">fc::time_point_sec</ref> &gt;()</defval>
+          <defval><ref refid="classfc_1_1optional" kindref="compound">optional</ref>&lt; <ref refid="classfc_1_1time__point__sec" kindref="compound">fc::time_point_sec</ref> &gt;()</defval>
         </param>
         <briefdescription>
 <para>Get all operations, including virtual operations, within the most recent block (no later than the specified time) containing at least one operation. </para>
@@ -462,13 +471,14 @@
         </detaileddescription>
         <inbodydescription>
         </inbodydescription>
-        <location file="libraries/app/include/graphene/app/api.hpp" line="202" column="17" bodyfile="libraries/app/api.cpp" bodystart="607" bodyend="624"/>
+        <location file="libraries/app/include/graphene/app/api.hpp" line="214" column="17" bodyfile="libraries/app/api.cpp" bodystart="776" bodyend="793"/>
       </memberdef>
       <memberdef kind="function" id="classgraphene_1_1app_1_1history__api_1ab241c88ce831f93d4e06396e401b21ff" prot="public" static="no" const="yes" explicit="no" inline="no" virt="non-virtual">
         <type>vector&lt; <ref refid="structgraphene_1_1market__history_1_1order__history__object" kindref="compound">order_history_object</ref> &gt;</type>
         <definition>vector&lt; order_history_object &gt; graphene::app::history_api::get_fill_order_history</definition>
         <argsstring>(const std::string &amp;a, const std::string &amp;b, uint32_t limit) const</argsstring>
         <name>get_fill_order_history</name>
+        <qualifiedname>graphene::app::history_api::get_fill_order_history</qualifiedname>
         <param>
           <type>const std::string &amp;</type>
           <declname>a</declname>
@@ -516,13 +526,14 @@
         </detaileddescription>
         <inbodydescription>
         </inbodydescription>
-        <location file="libraries/app/include/graphene/app/api.hpp" line="212" column="17" bodyfile="libraries/app/api.cpp" bodystart="374" bodyend="402"/>
+        <location file="libraries/app/include/graphene/app/api.hpp" line="224" column="17" bodyfile="libraries/app/api.cpp" bodystart="543" bodyend="571"/>
       </memberdef>
       <memberdef kind="function" id="classgraphene_1_1app_1_1history__api_1acbe8cdadbaef9dfe1e5219ec497f856c" prot="public" static="no" const="yes" explicit="no" inline="no" virt="non-virtual">
         <type>vector&lt; <ref refid="structgraphene_1_1market__history_1_1bucket__object" kindref="compound">bucket_object</ref> &gt;</type>
         <definition>vector&lt; bucket_object &gt; graphene::app::history_api::get_market_history</definition>
         <argsstring>(const std::string &amp;a, const std::string &amp;b, uint32_t bucket_seconds, const fc::time_point_sec &amp;start, const fc::time_point_sec &amp;end) const</argsstring>
         <name>get_market_history</name>
+        <qualifiedname>graphene::app::history_api::get_market_history</qualifiedname>
         <param>
           <type>const std::string &amp;</type>
           <declname>a</declname>
@@ -594,13 +605,14 @@
         </detaileddescription>
         <inbodydescription>
         </inbodydescription>
-        <location file="libraries/app/include/graphene/app/api.hpp" line="229" column="17" bodyfile="libraries/app/api.cpp" bodystart="663" bodyend="697"/>
+        <location file="libraries/app/include/graphene/app/api.hpp" line="241" column="17" bodyfile="libraries/app/api.cpp" bodystart="832" bodyend="866"/>
       </memberdef>
       <memberdef kind="function" id="classgraphene_1_1app_1_1history__api_1a3cb82a7bb879b9f967665d69fd90c67d" prot="public" static="no" const="yes" explicit="no" inline="no" virt="non-virtual">
         <type>flat_set&lt; uint32_t &gt;</type>
         <definition>flat_set&lt; uint32_t &gt; graphene::app::history_api::get_market_history_buckets</definition>
         <argsstring>() const</argsstring>
         <name>get_market_history_buckets</name>
+        <qualifiedname>graphene::app::history_api::get_market_history_buckets</qualifiedname>
         <briefdescription>
 <para>Get OHLCV time bucket lengths supported (configured) by this API server. </para>
         </briefdescription>
@@ -611,36 +623,37 @@
         </detaileddescription>
         <inbodydescription>
         </inbodydescription>
-        <location file="libraries/app/include/graphene/app/api.hpp" line="239" column="19" bodyfile="libraries/app/api.cpp" bodystart="626" bodyend="631"/>
+        <location file="libraries/app/include/graphene/app/api.hpp" line="251" column="19" bodyfile="libraries/app/api.cpp" bodystart="795" bodyend="800"/>
       </memberdef>
       <memberdef kind="function" id="classgraphene_1_1app_1_1history__api_1a46123e816625c3a4fc7bd7d2098d25cc" prot="public" static="no" const="yes" explicit="no" inline="no" virt="non-virtual">
         <type>vector&lt; <ref refid="structgraphene_1_1market__history_1_1liquidity__pool__history__object" kindref="compound">liquidity_pool_history_object</ref> &gt;</type>
         <definition>vector&lt; liquidity_pool_history_object &gt; graphene::app::history_api::get_liquidity_pool_history</definition>
         <argsstring>(liquidity_pool_id_type pool_id, const optional&lt; fc::time_point_sec &gt; &amp;start=optional&lt; fc::time_point_sec &gt;(), const optional&lt; fc::time_point_sec &gt; &amp;stop=optional&lt; fc::time_point_sec &gt;(), const optional&lt; uint32_t &gt; &amp;limit=optional&lt; uint32_t &gt;(), const optional&lt; int64_t &gt; &amp;operation_type=optional&lt; int64_t &gt;()) const</argsstring>
         <name>get_liquidity_pool_history</name>
+        <qualifiedname>graphene::app::history_api::get_liquidity_pool_history</qualifiedname>
         <param>
           <type>liquidity_pool_id_type</type>
           <declname>pool_id</declname>
         </param>
         <param>
-          <type>const optional&lt; <ref refid="classfc_1_1time__point__sec" kindref="compound">fc::time_point_sec</ref> &gt; &amp;</type>
+          <type>const <ref refid="classfc_1_1optional" kindref="compound">optional</ref>&lt; <ref refid="classfc_1_1time__point__sec" kindref="compound">fc::time_point_sec</ref> &gt; &amp;</type>
           <declname>start</declname>
-          <defval>optional&lt; <ref refid="classfc_1_1time__point__sec" kindref="compound">fc::time_point_sec</ref> &gt;()</defval>
+          <defval><ref refid="classfc_1_1optional" kindref="compound">optional</ref>&lt; <ref refid="classfc_1_1time__point__sec" kindref="compound">fc::time_point_sec</ref> &gt;()</defval>
         </param>
         <param>
-          <type>const optional&lt; <ref refid="classfc_1_1time__point__sec" kindref="compound">fc::time_point_sec</ref> &gt; &amp;</type>
+          <type>const <ref refid="classfc_1_1optional" kindref="compound">optional</ref>&lt; <ref refid="classfc_1_1time__point__sec" kindref="compound">fc::time_point_sec</ref> &gt; &amp;</type>
           <declname>stop</declname>
-          <defval>optional&lt; <ref refid="classfc_1_1time__point__sec" kindref="compound">fc::time_point_sec</ref> &gt;()</defval>
+          <defval><ref refid="classfc_1_1optional" kindref="compound">optional</ref>&lt; <ref refid="classfc_1_1time__point__sec" kindref="compound">fc::time_point_sec</ref> &gt;()</defval>
         </param>
         <param>
-          <type>const optional&lt; uint32_t &gt; &amp;</type>
+          <type>const <ref refid="classfc_1_1optional" kindref="compound">optional</ref>&lt; uint32_t &gt; &amp;</type>
           <declname>limit</declname>
-          <defval>optional&lt; uint32_t &gt;()</defval>
+          <defval><ref refid="classfc_1_1optional" kindref="compound">optional</ref>&lt; uint32_t &gt;()</defval>
         </param>
         <param>
-          <type>const optional&lt; int64_t &gt; &amp;</type>
+          <type>const <ref refid="classfc_1_1optional" kindref="compound">optional</ref>&lt; int64_t &gt; &amp;</type>
           <declname>operation_type</declname>
-          <defval>optional&lt; int64_t &gt;()</defval>
+          <defval><ref refid="classfc_1_1optional" kindref="compound">optional</ref>&lt; int64_t &gt;()</defval>
         </param>
         <briefdescription>
 <para>Get history of a liquidity pool. </para>
@@ -701,36 +714,37 @@
         </detaileddescription>
         <inbodydescription>
         </inbodydescription>
-        <location file="libraries/app/include/graphene/app/api.hpp" line="266" column="17" bodyfile="libraries/app/api.cpp" bodystart="714" bodyend="761"/>
+        <location file="libraries/app/include/graphene/app/api.hpp" line="278" column="17" bodyfile="libraries/app/api.cpp" bodystart="883" bodyend="930"/>
       </memberdef>
       <memberdef kind="function" id="classgraphene_1_1app_1_1history__api_1a4d91e648d5c9efe7c62004d1987ccab7" prot="public" static="no" const="yes" explicit="no" inline="no" virt="non-virtual">
         <type>vector&lt; <ref refid="structgraphene_1_1market__history_1_1liquidity__pool__history__object" kindref="compound">liquidity_pool_history_object</ref> &gt;</type>
         <definition>vector&lt; liquidity_pool_history_object &gt; graphene::app::history_api::get_liquidity_pool_history_by_sequence</definition>
         <argsstring>(liquidity_pool_id_type pool_id, const optional&lt; uint64_t &gt; &amp;start=optional&lt; uint64_t &gt;(), const optional&lt; fc::time_point_sec &gt; &amp;stop=optional&lt; fc::time_point_sec &gt;(), const optional&lt; uint32_t &gt; &amp;limit=optional&lt; uint32_t &gt;(), const optional&lt; int64_t &gt; &amp;operation_type=optional&lt; int64_t &gt;()) const</argsstring>
         <name>get_liquidity_pool_history_by_sequence</name>
+        <qualifiedname>graphene::app::history_api::get_liquidity_pool_history_by_sequence</qualifiedname>
         <param>
           <type>liquidity_pool_id_type</type>
           <declname>pool_id</declname>
         </param>
         <param>
-          <type>const optional&lt; uint64_t &gt; &amp;</type>
+          <type>const <ref refid="classfc_1_1optional" kindref="compound">optional</ref>&lt; uint64_t &gt; &amp;</type>
           <declname>start</declname>
-          <defval>optional&lt; uint64_t &gt;()</defval>
+          <defval><ref refid="classfc_1_1optional" kindref="compound">optional</ref>&lt; uint64_t &gt;()</defval>
         </param>
         <param>
-          <type>const optional&lt; <ref refid="classfc_1_1time__point__sec" kindref="compound">fc::time_point_sec</ref> &gt; &amp;</type>
+          <type>const <ref refid="classfc_1_1optional" kindref="compound">optional</ref>&lt; <ref refid="classfc_1_1time__point__sec" kindref="compound">fc::time_point_sec</ref> &gt; &amp;</type>
           <declname>stop</declname>
-          <defval>optional&lt; <ref refid="classfc_1_1time__point__sec" kindref="compound">fc::time_point_sec</ref> &gt;()</defval>
+          <defval><ref refid="classfc_1_1optional" kindref="compound">optional</ref>&lt; <ref refid="classfc_1_1time__point__sec" kindref="compound">fc::time_point_sec</ref> &gt;()</defval>
         </param>
         <param>
-          <type>const optional&lt; uint32_t &gt; &amp;</type>
+          <type>const <ref refid="classfc_1_1optional" kindref="compound">optional</ref>&lt; uint32_t &gt; &amp;</type>
           <declname>limit</declname>
-          <defval>optional&lt; uint32_t &gt;()</defval>
+          <defval><ref refid="classfc_1_1optional" kindref="compound">optional</ref>&lt; uint32_t &gt;()</defval>
         </param>
         <param>
-          <type>const optional&lt; int64_t &gt; &amp;</type>
+          <type>const <ref refid="classfc_1_1optional" kindref="compound">optional</ref>&lt; int64_t &gt; &amp;</type>
           <declname>operation_type</declname>
-          <defval>optional&lt; int64_t &gt;()</defval>
+          <defval><ref refid="classfc_1_1optional" kindref="compound">optional</ref>&lt; int64_t &gt;()</defval>
         </param>
         <briefdescription>
 <para>Get history of a liquidity pool. </para>
@@ -790,16 +804,18 @@
         </detaileddescription>
         <inbodydescription>
         </inbodydescription>
-        <location file="libraries/app/include/graphene/app/api.hpp" line="295" column="17" bodyfile="libraries/app/api.cpp" bodystart="763" bodyend="822"/>
+        <location file="libraries/app/include/graphene/app/api.hpp" line="307" column="17" bodyfile="libraries/app/api.cpp" bodystart="932" bodyend="991"/>
       </memberdef>
-      </sectiondef>
+    </sectiondef>
     <briefdescription>
-<para>The <ref refid="classgraphene_1_1app_1_1history__api" kindref="compound">history_api</ref> class implements the RPC API for account history. </para>
+<para>Failure while waiting on a broadcast that was not included in a block. </para>
     </briefdescription>
     <detaileddescription>
+<para>Thrown by <ref refid="classgraphene_1_1app_1_1network__broadcast__api_1a9a0a971278e597cc9f4f9b1739324285" kindref="member">network_broadcast_api::broadcast_transaction_synchronous</ref> when chain time passes the transaction expiration. Not a consensus error and not part of the success payload.</para>
+<para>The <ref refid="classgraphene_1_1app_1_1history__api" kindref="compound">history_api</ref> class implements the RPC API for account history</para>
 <para>This API contains methods to access account histories </para>
     </detaileddescription>
-    <location file="libraries/app/include/graphene/app/api.hpp" line="70" column="1" bodyfile="libraries/app/include/graphene/app/api.hpp" bodystart="69" bodyend="304"/>
+    <location file="libraries/app/include/graphene/app/api.hpp" line="81" column="4" bodyfile="libraries/app/include/graphene/app/api.hpp" bodystart="82" bodyend="316"/>
     <listofallmembers>
       <member refid="classgraphene_1_1app_1_1history__api_1a59a2a38b1c81a9e5fed85ea79f25bc38" prot="private" virt="non-virtual"><scope>graphene::app::history_api</scope><name>_app</name></member>
       <member refid="classgraphene_1_1app_1_1history__api_1a9385b3987c15da48efd61a4824035593" prot="public" virt="non-virtual"><scope>graphene::app::history_api</scope><name>get_account_history</name></member>

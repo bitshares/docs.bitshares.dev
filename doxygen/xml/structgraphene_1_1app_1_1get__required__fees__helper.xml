@@ -1,13 +1,14 @@
 <?xml version='1.0' encoding='UTF-8' standalone='no'?>
-<doxygen xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="compound.xsd" version="1.8.17">
+<doxygen xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="compound.xsd" version="1.9.8" xml:lang="en-US">
   <compounddef id="structgraphene_1_1app_1_1get__required__fees__helper" kind="struct" language="C++" prot="public">
     <compoundname>graphene::app::get_required_fees_helper</compoundname>
-      <sectiondef kind="public-attrib">
+    <sectiondef kind="public-attrib">
       <memberdef kind="variable" id="structgraphene_1_1app_1_1get__required__fees__helper_1a5bc988de7f812f1e17f07655f9321cb1" prot="public" static="no" mutable="no">
-        <type>const fee_schedule &amp;</type>
+        <type>const <ref refid="structgraphene_1_1protocol_1_1fee__schedule" kindref="compound">fee_schedule</ref> &amp;</type>
         <definition>const fee_schedule&amp; graphene::app::get_required_fees_helper::current_fee_schedule</definition>
         <argsstring></argsstring>
         <name>current_fee_schedule</name>
+        <qualifiedname>graphene::app::get_required_fees_helper::current_fee_schedule</qualifiedname>
         <briefdescription>
         </briefdescription>
         <detaileddescription>
@@ -21,6 +22,7 @@
         <definition>const price&amp; graphene::app::get_required_fees_helper::core_exchange_rate</definition>
         <argsstring></argsstring>
         <name>core_exchange_rate</name>
+        <qualifiedname>graphene::app::get_required_fees_helper::core_exchange_rate</qualifiedname>
         <briefdescription>
         </briefdescription>
         <detaileddescription>
@@ -34,6 +36,7 @@
         <definition>uint32_t graphene::app::get_required_fees_helper::max_recursion</definition>
         <argsstring></argsstring>
         <name>max_recursion</name>
+        <qualifiedname>graphene::app::get_required_fees_helper::max_recursion</qualifiedname>
         <briefdescription>
         </briefdescription>
         <detaileddescription>
@@ -47,6 +50,7 @@
         <definition>uint32_t graphene::app::get_required_fees_helper::current_recursion</definition>
         <argsstring></argsstring>
         <name>current_recursion</name>
+        <qualifiedname>graphene::app::get_required_fees_helper::current_recursion</qualifiedname>
         <initializer>= 0</initializer>
         <briefdescription>
         </briefdescription>
@@ -56,15 +60,16 @@
         </inbodydescription>
         <location file="libraries/app/database_api.cpp" line="2740" column="13" bodyfile="libraries/app/database_api.cpp" bodystart="2740" bodyend="-1"/>
       </memberdef>
-      </sectiondef>
-      <sectiondef kind="public-func">
+    </sectiondef>
+    <sectiondef kind="public-func">
       <memberdef kind="function" id="structgraphene_1_1app_1_1get__required__fees__helper_1a6b39af944be0033c16f390f54531136c" prot="public" static="no" const="no" explicit="no" inline="yes" virt="non-virtual">
         <type></type>
         <definition>graphene::app::get_required_fees_helper::get_required_fees_helper</definition>
         <argsstring>(const fee_schedule &amp;_current_fee_schedule, const price &amp;_core_exchange_rate, uint32_t _max_recursion)</argsstring>
         <name>get_required_fees_helper</name>
+        <qualifiedname>graphene::app::get_required_fees_helper::get_required_fees_helper</qualifiedname>
         <param>
-          <type>const fee_schedule &amp;</type>
+          <type>const <ref refid="structgraphene_1_1protocol_1_1fee__schedule" kindref="compound">fee_schedule</ref> &amp;</type>
           <declname>_current_fee_schedule</declname>
         </param>
         <param>
@@ -88,6 +93,7 @@
         <definition>fc::variant graphene::app::get_required_fees_helper::set_op_fees</definition>
         <argsstring>(operation &amp;op)</argsstring>
         <name>set_op_fees</name>
+        <qualifiedname>graphene::app::get_required_fees_helper::set_op_fees</qualifiedname>
         <param>
           <type><ref refid="group__operations_1gad4674c1a800a9c624a13e1243dcbe967" kindref="member">operation</ref> &amp;</type>
           <declname>op</declname>
@@ -105,6 +111,7 @@
         <definition>fc::variant graphene::app::get_required_fees_helper::set_proposal_create_op_fees</definition>
         <argsstring>(operation &amp;proposal_create_op)</argsstring>
         <name>set_proposal_create_op_fees</name>
+        <qualifiedname>graphene::app::get_required_fees_helper::set_proposal_create_op_fees</qualifiedname>
         <param>
           <type><ref refid="group__operations_1gad4674c1a800a9c624a13e1243dcbe967" kindref="member">operation</ref> &amp;</type>
           <declname>proposal_create_op</declname>
@@ -117,13 +124,54 @@
         </inbodydescription>
         <location file="libraries/app/database_api.cpp" line="2718" column="16" bodyfile="libraries/app/database_api.cpp" bodystart="2718" bodyend="2735"/>
       </memberdef>
-      </sectiondef>
+    </sectiondef>
     <briefdescription>
     </briefdescription>
     <detaileddescription>
 <para>Container method for mutually recursive functions used to implement get_required_fees() with potentially nested proposals. </para>
     </detaileddescription>
-    <location file="libraries/app/database_api.cpp" line="2692" column="1" bodyfile="libraries/app/database_api.cpp" bodystart="2691" bodyend="2741"/>
+    <collaborationgraph>
+      <node id="6">
+        <label>fc::safe_base&lt; T, &gt;</label>
+        <link refid="structfc_1_1safe__base"/>
+      </node>
+      <node id="1">
+        <label>graphene::app::get_required_fees_helper</label>
+        <link refid="structgraphene_1_1app_1_1get__required__fees__helper"/>
+        <childnode refid="2" relation="usage">
+          <edgelabel>current_fee_schedule</edgelabel>
+        </childnode>
+        <childnode refid="3" relation="usage">
+          <edgelabel>core_exchange_rate</edgelabel>
+        </childnode>
+      </node>
+      <node id="4">
+        <label>graphene::protocol::asset</label>
+        <link refid="structgraphene_1_1protocol_1_1asset"/>
+        <childnode refid="5" relation="usage">
+          <edgelabel>amount</edgelabel>
+        </childnode>
+      </node>
+      <node id="2">
+        <label>graphene::protocol::fee_schedule</label>
+        <link refid="structgraphene_1_1protocol_1_1fee__schedule"/>
+      </node>
+      <node id="3">
+        <label>graphene::protocol::price</label>
+        <link refid="structgraphene_1_1protocol_1_1price"/>
+        <childnode refid="4" relation="usage">
+          <edgelabel>base</edgelabel>
+          <edgelabel>quote</edgelabel>
+        </childnode>
+      </node>
+      <node id="5">
+        <label>fc::safe&lt; int64_t &gt;</label>
+        <link refid="structfc_1_1safe"/>
+        <childnode refid="6" relation="public-inheritance">
+        </childnode>
+      </node>
+    </collaborationgraph>
+    <location file="libraries/app/database_api.cpp" line="2691" column="1" bodyfile="libraries/app/database_api.cpp" bodystart="2692" bodyend="2741"/>
     <listofallmembers>
       <member refid="structgraphene_1_1app_1_1get__required__fees__helper_1ac4e834bd0ce40f5f222474d3ee019365" prot="public" virt="non-virtual"><scope>graphene::app::get_required_fees_helper</scope><name>core_exchange_rate</name></member>
       <member refid="structgraphene_1_1app_1_1get__required__fees__helper_1a5bc988de7f812f1e17f07655f9321cb1" prot="public" virt="non-virtual"><scope>graphene::app::get_required_fees_helper</scope><name>current_fee_schedule</name></member>

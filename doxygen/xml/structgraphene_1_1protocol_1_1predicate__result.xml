@@ -1,12 +1,13 @@
 <?xml version='1.0' encoding='UTF-8' standalone='no'?>
-<doxygen xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="compound.xsd" version="1.8.17">
+<doxygen xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="compound.xsd" version="1.9.8" xml:lang="en-US">
   <compounddef id="structgraphene_1_1protocol_1_1predicate__result" kind="struct" language="C++" prot="public">
     <compoundname>graphene::protocol::predicate_result</compoundname>
     <includes refid="restriction__predicate_8hpp" local="no">restriction_predicate.hpp</includes>
-      <sectiondef kind="public-type">
+    <sectiondef kind="public-type">
       <memberdef kind="enum" id="structgraphene_1_1protocol_1_1predicate__result_1a8846e55ae46f35a16a81c0cf0850f19c" prot="public" static="no" strong="no">
         <type></type>
         <name>rejection_reason</name>
+        <qualifiedname>graphene::protocol::predicate_result::rejection_reason</qualifiedname>
         <enumvalue id="structgraphene_1_1protocol_1_1predicate__result_1a8846e55ae46f35a16a81c0cf0850f19ca3a20c230025e3f771aed05d6121ba3e4" prot="public">
           <name>predicate_was_false</name>
           <briefdescription>
@@ -35,13 +36,14 @@
         </detaileddescription>
         <inbodydescription>
         </inbodydescription>
-        <location file="libraries/protocol/include/graphene/protocol/restriction_predicate.hpp" line="39" column="25" bodyfile="libraries/protocol/include/graphene/protocol/restriction_predicate.hpp" bodystart="39" bodyend="43"/>
+        <location file="libraries/protocol/include/graphene/protocol/restriction_predicate.hpp" line="39" column="4" bodyfile="libraries/protocol/include/graphene/protocol/restriction_predicate.hpp" bodystart="39" bodyend="43"/>
       </memberdef>
       <memberdef kind="typedef" id="structgraphene_1_1protocol_1_1predicate__result_1a456e34bcab831eb6193411b36cfcc634" prot="public" static="no">
         <type><ref refid="classfc_1_1static__variant" kindref="compound">static_variant</ref>&lt; size_t, vector&lt; <ref refid="structgraphene_1_1protocol_1_1predicate__result" kindref="compound">predicate_result</ref> &gt;, <ref refid="structgraphene_1_1protocol_1_1predicate__result_1a8846e55ae46f35a16a81c0cf0850f19c" kindref="member">rejection_reason</ref> &gt;</type>
         <definition>using graphene::protocol::predicate_result::rejection_indicator =  static_variant&lt;size_t, vector&lt;predicate_result&gt;, rejection_reason&gt;</definition>
         <argsstring></argsstring>
         <name>rejection_indicator</name>
+        <qualifiedname>graphene::protocol::predicate_result::rejection_indicator</qualifiedname>
         <briefdescription>
         </briefdescription>
         <detaileddescription>
@@ -51,13 +53,14 @@
         </inbodydescription>
         <location file="libraries/protocol/include/graphene/protocol/restriction_predicate.hpp" line="47" column="4" bodyfile="libraries/protocol/include/graphene/protocol/restriction_predicate.hpp" bodystart="47" bodyend="-1"/>
       </memberdef>
-      </sectiondef>
-      <sectiondef kind="public-attrib">
+    </sectiondef>
+    <sectiondef kind="public-attrib">
       <memberdef kind="variable" id="structgraphene_1_1protocol_1_1predicate__result_1a7bdcc51067559d03c3aaf4289b90317a" prot="public" static="no" mutable="no">
         <type>bool</type>
         <definition>bool graphene::protocol::predicate_result::success</definition>
         <argsstring></argsstring>
         <name>success</name>
+        <qualifiedname>graphene::protocol::predicate_result::success</qualifiedname>
         <initializer>= false</initializer>
         <briefdescription>
 <para>Whether or not the operation complied with the restrictions or not. </para>
@@ -73,6 +76,7 @@
         <definition>vector&lt;rejection_indicator&gt; graphene::protocol::predicate_result::rejection_path</definition>
         <argsstring></argsstring>
         <name>rejection_path</name>
+        <qualifiedname>graphene::protocol::predicate_result::rejection_path</qualifiedname>
         <briefdescription>
 <para>Failure indicators, ordered from the outermost restriction to the innermost (the location of the rejection) </para>
         </briefdescription>
@@ -82,13 +86,14 @@
         </inbodydescription>
         <location file="libraries/protocol/include/graphene/protocol/restriction_predicate.hpp" line="49" column="11" bodyfile="libraries/protocol/include/graphene/protocol/restriction_predicate.hpp" bodystart="49" bodyend="-1"/>
       </memberdef>
-      </sectiondef>
-      <sectiondef kind="public-static-func">
+    </sectiondef>
+    <sectiondef kind="public-static-func">
       <memberdef kind="function" id="structgraphene_1_1protocol_1_1predicate__result_1aa90206289d12c7ba73c8d735c59b5859" prot="public" static="yes" const="no" explicit="no" inline="yes" virt="non-virtual">
         <type><ref refid="structgraphene_1_1protocol_1_1predicate__result" kindref="compound">predicate_result</ref></type>
         <definition>static predicate_result graphene::protocol::predicate_result::Rejection</definition>
         <argsstring>(rejection_reason reason)</argsstring>
         <name>Rejection</name>
+        <qualifiedname>graphene::protocol::predicate_result::Rejection</qualifiedname>
         <param>
           <type><ref refid="structgraphene_1_1protocol_1_1predicate__result_1a8846e55ae46f35a16a81c0cf0850f19c" kindref="member">rejection_reason</ref></type>
           <declname>reason</declname>
@@ -106,6 +111,7 @@
         <definition>static predicate_result graphene::protocol::predicate_result::Rejection</definition>
         <argsstring>(vector&lt; predicate_result &gt; branches)</argsstring>
         <name>Rejection</name>
+        <qualifiedname>graphene::protocol::predicate_result::Rejection</qualifiedname>
         <param>
           <type>vector&lt; <ref refid="structgraphene_1_1protocol_1_1predicate__result" kindref="compound">predicate_result</ref> &gt;</type>
           <declname>branches</declname>
@@ -123,6 +129,7 @@
         <definition>static predicate_result graphene::protocol::predicate_result::Success</definition>
         <argsstring>()</argsstring>
         <name>Success</name>
+        <qualifiedname>graphene::protocol::predicate_result::Success</qualifiedname>
         <briefdescription>
         </briefdescription>
         <detaileddescription>
@@ -131,13 +138,14 @@
         </inbodydescription>
         <location file="libraries/protocol/include/graphene/protocol/restriction_predicate.hpp" line="53" column="28" bodyfile="libraries/protocol/include/graphene/protocol/restriction_predicate.hpp" bodystart="53" bodyend="53"/>
       </memberdef>
-      </sectiondef>
-      <sectiondef kind="public-func">
+    </sectiondef>
+    <sectiondef kind="public-func">
       <memberdef kind="function" id="structgraphene_1_1protocol_1_1predicate__result_1a495b804e189164018d4f732be589cf1d" prot="public" static="no" const="yes" explicit="no" inline="yes" virt="non-virtual">
         <type></type>
         <definition>graphene::protocol::predicate_result::operator bool</definition>
         <argsstring>() const</argsstring>
         <name>operator bool</name>
+        <qualifiedname>graphene::protocol::predicate_result::operator bool</qualifiedname>
         <briefdescription>
         </briefdescription>
         <detaileddescription>
@@ -151,6 +159,7 @@
         <definition>predicate_result &amp; graphene::protocol::predicate_result::reverse_path</definition>
         <argsstring>()</argsstring>
         <name>reverse_path</name>
+        <qualifiedname>graphene::protocol::predicate_result::reverse_path</qualifiedname>
         <briefdescription>
 <para>Reverse the order of the rejection path. Returns a reference to this object. </para>
         </briefdescription>
@@ -160,7 +169,7 @@
         </inbodydescription>
         <location file="libraries/protocol/include/graphene/protocol/restriction_predicate.hpp" line="58" column="21" bodyfile="libraries/protocol/custom_authorities/restriction_predicate.cpp" bodystart="72" bodyend="85"/>
       </memberdef>
-      </sectiondef>
+    </sectiondef>
     <briefdescription>
 <para>A type describing the result of a restriction predicate. </para>
     </briefdescription>
@@ -178,7 +187,7 @@
         <label>vector&lt; fc::static_variant &gt;</label>
       </node>
     </collaborationgraph>
-    <location file="libraries/protocol/include/graphene/protocol/restriction_predicate.hpp" line="34" column="23" bodyfile="libraries/protocol/include/graphene/protocol/restriction_predicate.hpp" bodystart="34" bodyend="59"/>
+    <location file="libraries/protocol/include/graphene/protocol/restriction_predicate.hpp" line="34" column="1" bodyfile="libraries/protocol/include/graphene/protocol/restriction_predicate.hpp" bodystart="34" bodyend="59"/>
     <listofallmembers>
       <member refid="structgraphene_1_1protocol_1_1predicate__result_1a8846e55ae46f35a16a81c0cf0850f19ca172e06c80e4760dd89ffea2b690960e0" prot="public" virt="non-virtual"><scope>graphene::protocol::predicate_result</scope><name>incorrect_variant_type</name></member>
       <member refid="structgraphene_1_1protocol_1_1predicate__result_1a8846e55ae46f35a16a81c0cf0850f19ca78cb9d9f026b24a9b11362c8a5d5be20" prot="public" virt="non-virtual"><scope>graphene::protocol::predicate_result</scope><name>null_optional</name></member>

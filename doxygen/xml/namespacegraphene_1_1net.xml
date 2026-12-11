@@ -1,5 +1,5 @@
 <?xml version='1.0' encoding='UTF-8' standalone='no'?>
-<doxygen xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="compound.xsd" version="1.8.17">
+<doxygen xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="compound.xsd" version="1.9.8" xml:lang="en-US">
   <compounddef id="namespacegraphene_1_1net" kind="namespace" language="C++">
     <compoundname>graphene::net</compoundname>
     <innerclass refid="structgraphene_1_1net_1_1address__info" prot="public">graphene::net::address_info</innerclass>
@@ -38,10 +38,11 @@
     <innerclass refid="classgraphene_1_1net_1_1stcp__socket" prot="public">graphene::net::stcp_socket</innerclass>
     <innerclass refid="structgraphene_1_1net_1_1trx__message" prot="public">graphene::net::trx_message</innerclass>
     <innernamespace refid="namespacegraphene_1_1net_1_1detail">graphene::net::detail</innernamespace>
-      <sectiondef kind="enum">
+    <sectiondef kind="enum">
       <memberdef kind="enum" id="namespacegraphene_1_1net_1ae369e2f6008e2c298de0e7542501a754" prot="public" static="no" strong="no">
         <type></type>
         <name>core_message_type_enum</name>
+        <qualifiedname>graphene::net::core_message_type_enum</qualifiedname>
         <enumvalue id="namespacegraphene_1_1net_1ae369e2f6008e2c298de0e7542501a754abfec473fe4b964db3d02eb9d4b9b0dff" prot="public">
           <name>trx_message_type</name>
           <initializer>= 1000</initializer>
@@ -216,11 +217,12 @@
         </detaileddescription>
         <inbodydescription>
         </inbodydescription>
-        <location file="libraries/net/include/graphene/net/core_messages.hpp" line="67" column="1" bodyfile="libraries/net/include/graphene/net/core_messages.hpp" bodystart="66" bodyend="89"/>
+        <location file="libraries/net/include/graphene/net/core_messages.hpp" line="66" column="3" bodyfile="libraries/net/include/graphene/net/core_messages.hpp" bodystart="67" bodyend="89"/>
       </memberdef>
       <memberdef kind="enum" id="namespacegraphene_1_1net_1a8c4d381eac08e1738e41e3c06e0a4d8d" prot="public" static="no" strong="yes">
         <type></type>
         <name>rejection_reason_code</name>
+        <qualifiedname>graphene::net::rejection_reason_code</qualifiedname>
         <enumvalue id="namespacegraphene_1_1net_1a8c4d381eac08e1738e41e3c06e0a4d8dad415f0e30c471dfdd9bc4f827329ef48" prot="public">
           <name>unspecified</name>
           <briefdescription>
@@ -283,11 +285,12 @@
         </detaileddescription>
         <inbodydescription>
         </inbodydescription>
-        <location file="libraries/net/include/graphene/net/core_messages.hpp" line="232" column="35" bodyfile="libraries/net/include/graphene/net/core_messages.hpp" bodystart="232" bodyend="239"/>
+        <location file="libraries/net/include/graphene/net/core_messages.hpp" line="232" column="3" bodyfile="libraries/net/include/graphene/net/core_messages.hpp" bodystart="232" bodyend="239"/>
       </memberdef>
       <memberdef kind="enum" id="namespacegraphene_1_1net_1ad0fa02c07eb80a168befc6c5931d6ccc" prot="public" static="no" strong="yes">
         <type></type>
         <name>peer_connection_direction</name>
+        <qualifiedname>graphene::net::peer_connection_direction</qualifiedname>
         <enumvalue id="namespacegraphene_1_1net_1ad0fa02c07eb80a168befc6c5931d6cccaad921d60486366258809553a3db49a4a" prot="public">
           <name>unknown</name>
           <briefdescription>
@@ -315,11 +318,12 @@
         </detaileddescription>
         <inbodydescription>
         </inbodydescription>
-        <location file="libraries/net/include/graphene/net/core_messages.hpp" line="270" column="39" bodyfile="libraries/net/include/graphene/net/core_messages.hpp" bodystart="270" bodyend="270"/>
+        <location file="libraries/net/include/graphene/net/core_messages.hpp" line="270" column="3" bodyfile="libraries/net/include/graphene/net/core_messages.hpp" bodystart="270" bodyend="270"/>
       </memberdef>
       <memberdef kind="enum" id="namespacegraphene_1_1net_1a9a91847dec341192d7a7ae1104cb4aa2" prot="public" static="no" strong="yes">
         <type></type>
         <name>firewalled_state</name>
+        <qualifiedname>graphene::net::firewalled_state</qualifiedname>
         <enumvalue id="namespacegraphene_1_1net_1a9a91847dec341192d7a7ae1104cb4aa2aad921d60486366258809553a3db49a4a" prot="public">
           <name>unknown</name>
           <briefdescription>
@@ -347,11 +351,12 @@
         </detaileddescription>
         <inbodydescription>
         </inbodydescription>
-        <location file="libraries/net/include/graphene/net/core_messages.hpp" line="271" column="30" bodyfile="libraries/net/include/graphene/net/core_messages.hpp" bodystart="271" bodyend="271"/>
+        <location file="libraries/net/include/graphene/net/core_messages.hpp" line="271" column="3" bodyfile="libraries/net/include/graphene/net/core_messages.hpp" bodystart="271" bodyend="271"/>
       </memberdef>
       <memberdef kind="enum" id="namespacegraphene_1_1net_1a944c5187a3e11e7aee2c5dca7d0c3b4e" prot="public" static="no" strong="yes">
         <type></type>
         <name>firewall_check_result</name>
+        <qualifiedname>graphene::net::firewall_check_result</qualifiedname>
         <enumvalue id="namespacegraphene_1_1net_1a944c5187a3e11e7aee2c5dca7d0c3b4ea5602c59a269f032e5e439af02ed138c5" prot="public">
           <name>unable_to_check</name>
           <briefdescription>
@@ -379,11 +384,12 @@
         </detaileddescription>
         <inbodydescription>
         </inbodydescription>
-        <location file="libraries/net/include/graphene/net/core_messages.hpp" line="359" column="1" bodyfile="libraries/net/include/graphene/net/core_messages.hpp" bodystart="358" bodyend="363"/>
+        <location file="libraries/net/include/graphene/net/core_messages.hpp" line="358" column="3" bodyfile="libraries/net/include/graphene/net/core_messages.hpp" bodystart="359" bodyend="363"/>
       </memberdef>
       <memberdef kind="enum" id="namespacegraphene_1_1net_1a326e5972da827a0702860241baefa8e8" prot="public" static="no" strong="no">
         <type></type>
         <name>potential_peer_last_connection_disposition</name>
+        <qualifiedname>graphene::net::potential_peer_last_connection_disposition</qualifiedname>
         <enumvalue id="namespacegraphene_1_1net_1a326e5972da827a0702860241baefa8e8af960ee466e48c0d32de43d81df3e2798" prot="public">
           <name>never_attempted_to_connect</name>
           <briefdescription>
@@ -425,15 +431,16 @@
         </detaileddescription>
         <inbodydescription>
         </inbodydescription>
-        <location file="libraries/net/include/graphene/net/peer_database.hpp" line="39" column="1" bodyfile="libraries/net/include/graphene/net/peer_database.hpp" bodystart="38" bodyend="45"/>
+        <location file="libraries/net/include/graphene/net/peer_database.hpp" line="38" column="3" bodyfile="libraries/net/include/graphene/net/peer_database.hpp" bodystart="39" bodyend="45"/>
       </memberdef>
-      </sectiondef>
-      <sectiondef kind="typedef">
+    </sectiondef>
+    <sectiondef kind="typedef">
       <memberdef kind="typedef" id="namespacegraphene_1_1net_1a557da170930e273d5a42e3541bd768e0" prot="public" static="no">
         <type><ref refid="namespacefc_1_1ecc_1a050b3233b3000ad6098af37f768aae7a" kindref="member">fc::ecc::public_key_data</ref></type>
         <definition>typedef fc::ecc::public_key_data graphene::net::node_id_t</definition>
         <argsstring></argsstring>
         <name>node_id_t</name>
+        <qualifiedname>graphene::net::node_id_t</qualifiedname>
         <briefdescription>
         </briefdescription>
         <detaileddescription>
@@ -447,6 +454,7 @@
         <definition>typedef fc::ripemd160 graphene::net::item_hash_t</definition>
         <argsstring></argsstring>
         <name>item_hash_t</name>
+        <qualifiedname>graphene::net::item_hash_t</qualifiedname>
         <briefdescription>
         </briefdescription>
         <detaileddescription>
@@ -460,6 +468,7 @@
         <definition>using graphene::net::message_hash_type = typedef fc::ripemd160</definition>
         <argsstring></argsstring>
         <name>message_hash_type</name>
+        <qualifiedname>graphene::net::message_hash_type</qualifiedname>
         <briefdescription>
         </briefdescription>
         <detaileddescription>
@@ -473,6 +482,7 @@
         <definition>typedef std::shared_ptr&lt;message_oriented_connection&gt; graphene::net::message_oriented_connection_ptr</definition>
         <argsstring></argsstring>
         <name>message_oriented_connection_ptr</name>
+        <qualifiedname>graphene::net::message_oriented_connection_ptr</qualifiedname>
         <briefdescription>
         </briefdescription>
         <detaileddescription>
@@ -486,6 +496,7 @@
         <definition>using graphene::net::node_impl_ptr = typedef std::shared_ptr&lt;detail::node_impl&gt;</definition>
         <argsstring></argsstring>
         <name>node_impl_ptr</name>
+        <qualifiedname>graphene::net::node_impl_ptr</qualifiedname>
         <briefdescription>
         </briefdescription>
         <detaileddescription>
@@ -499,6 +510,7 @@
         <definition>using graphene::net::node_ptr = typedef std::shared_ptr&lt;node&gt;</definition>
         <argsstring></argsstring>
         <name>node_ptr</name>
+        <qualifiedname>graphene::net::node_ptr</qualifiedname>
         <briefdescription>
         </briefdescription>
         <detaileddescription>
@@ -512,6 +524,7 @@
         <definition>typedef std::shared_ptr&lt; peer_connection &gt; graphene::net::peer_connection_ptr</definition>
         <argsstring></argsstring>
         <name>peer_connection_ptr</name>
+        <qualifiedname>graphene::net::peer_connection_ptr</qualifiedname>
         <briefdescription>
         </briefdescription>
         <detaileddescription>
@@ -525,6 +538,7 @@
         <definition>typedef std::shared_ptr&lt;stcp_socket&gt; graphene::net::stcp_socket_ptr</definition>
         <argsstring></argsstring>
         <name>stcp_socket_ptr</name>
+        <qualifiedname>graphene::net::stcp_socket_ptr</qualifiedname>
         <briefdescription>
         </briefdescription>
         <detaileddescription>
@@ -533,13 +547,14 @@
         </inbodydescription>
         <location file="libraries/net/include/graphene/net/stcp_socket.hpp" line="75" column="25" bodyfile="libraries/net/include/graphene/net/stcp_socket.hpp" bodystart="75" bodyend="-1"/>
       </memberdef>
-      </sectiondef>
-      <sectiondef kind="var">
+    </sectiondef>
+    <sectiondef kind="var">
       <memberdef kind="variable" id="namespacegraphene_1_1net_1aba1c4ec0315a9f2304fee25a0d23d1f8" prot="public" static="no" mutable="no">
         <type></type>
         <definition>insufficient relay fee block is older than our undo history allows us to process graphene::net::net_exception</definition>
         <argsstring></argsstring>
         <name>net_exception</name>
+        <qualifiedname>graphene::net::net_exception</qualifiedname>
         <briefdescription>
         </briefdescription>
         <detaileddescription>
@@ -553,6 +568,7 @@
         <definition>const uint32_t graphene::net::core_protocol_version</definition>
         <argsstring></argsstring>
         <name>core_protocol_version</name>
+        <qualifiedname>graphene::net::core_protocol_version</qualifiedname>
         <initializer>= <ref refid="net_2include_2graphene_2net_2config_8hpp_1adb8dfa3da2323c531a700fd321eb1125" kindref="member">GRAPHENE_NET_PROTOCOL_VERSION</ref></initializer>
         <briefdescription>
         </briefdescription>
@@ -562,13 +578,14 @@
         </inbodydescription>
         <location file="libraries/net/include/graphene/net/core_messages.hpp" line="91" column="18" bodyfile="libraries/net/include/graphene/net/core_messages.hpp" bodystart="91" bodyend="-1"/>
       </memberdef>
-      </sectiondef>
-      <sectiondef kind="func">
+    </sectiondef>
+    <sectiondef kind="func">
       <memberdef kind="function" id="namespacegraphene_1_1net_1a5962be0847eb1fae4581e5f617971c0b" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
         <type></type>
         <definition>graphene::net::FC_IMPLEMENT_DERIVED_EXCEPTION</definition>
         <argsstring>(send_queue_overflow, net_exception, 90001, &quot;send queue for this peer exceeded maximum size&quot;) FC_IMPLEMENT_DERIVED_EXCEPTION(insufficient_relay_fee</argsstring>
         <name>FC_IMPLEMENT_DERIVED_EXCEPTION</name>
+        <qualifiedname>graphene::net::FC_IMPLEMENT_DERIVED_EXCEPTION</qualifiedname>
         <param>
           <type>send_queue_overflow</type>
         </param>
@@ -594,6 +611,7 @@
         <definition>insufficient relay fee graphene::net::FC_IMPLEMENT_DERIVED_EXCEPTION</definition>
         <argsstring>(already_connected_to_requested_peer, net_exception, 90003, &quot;already connected to requested peer&quot;) FC_IMPLEMENT_DERIVED_EXCEPTION(block_older_than_undo_history</argsstring>
         <name>FC_IMPLEMENT_DERIVED_EXCEPTION</name>
+        <qualifiedname>graphene::net::FC_IMPLEMENT_DERIVED_EXCEPTION</qualifiedname>
         <param>
           <type>already_connected_to_requested_peer</type>
         </param>
@@ -619,6 +637,7 @@
         <definition>insufficient relay fee block is older than our undo history allows us to process graphene::net::FC_IMPLEMENT_DERIVED_EXCEPTION</definition>
         <argsstring>(peer_is_on_an_unreachable_fork, net_exception, 90005, &quot;peer is on another fork&quot;) FC_IMPLEMENT_DERIVED_EXCEPTION(block_timestamp_in_future_exception</argsstring>
         <name>FC_IMPLEMENT_DERIVED_EXCEPTION</name>
+        <qualifiedname>graphene::net::FC_IMPLEMENT_DERIVED_EXCEPTION</qualifiedname>
         <param>
           <type>peer_is_on_an_unreachable_fork</type>
         </param>
@@ -639,11 +658,11 @@
         </inbodydescription>
         <location file="libraries/net/exceptions.cpp" line="37" column="4"/>
       </memberdef>
-      </sectiondef>
+    </sectiondef>
     <briefdescription>
     </briefdescription>
     <detaileddescription>
     </detaileddescription>
-    <location file="libraries/net/core_messages.cpp" line="28" column="30"/>
+    <location file="libraries/net/core_messages.cpp" line="28" column="18"/>
   </compounddef>
 </doxygen>

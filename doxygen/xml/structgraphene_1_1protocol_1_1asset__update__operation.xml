@@ -1,17 +1,18 @@
 <?xml version='1.0' encoding='UTF-8' standalone='no'?>
-<doxygen xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="compound.xsd" version="1.8.17">
+<doxygen xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="compound.xsd" version="1.9.8" xml:lang="en-US">
   <compounddef id="structgraphene_1_1protocol_1_1asset__update__operation" kind="struct" language="C++" prot="public">
     <compoundname>graphene::protocol::asset_update_operation</compoundname>
     <basecompoundref refid="structgraphene_1_1protocol_1_1base__operation" prot="public" virt="non-virtual">graphene::protocol::base_operation</basecompoundref>
     <includes refid="asset__ops_8hpp" local="no">asset_ops.hpp</includes>
     <innerclass refid="structgraphene_1_1protocol_1_1asset__update__operation_1_1ext" prot="public">graphene::protocol::asset_update_operation::ext</innerclass>
     <innerclass refid="structgraphene_1_1protocol_1_1asset__update__operation_1_1fee__params__t" prot="public">graphene::protocol::asset_update_operation::fee_params_t</innerclass>
-      <sectiondef kind="public-attrib">
+    <sectiondef kind="public-attrib">
       <memberdef kind="variable" id="structgraphene_1_1protocol_1_1asset__update__operation_1aae159a3f90c63125500fa2c63588a71e" prot="public" static="no" mutable="no">
         <type><ref refid="structgraphene_1_1protocol_1_1asset" kindref="compound">asset</ref></type>
         <definition>asset graphene::protocol::asset_update_operation::fee</definition>
         <argsstring></argsstring>
         <name>fee</name>
+        <qualifiedname>graphene::protocol::asset_update_operation::fee</qualifiedname>
         <briefdescription>
         </briefdescription>
         <detaileddescription>
@@ -25,6 +26,7 @@
         <definition>account_id_type graphene::protocol::asset_update_operation::issuer</definition>
         <argsstring></argsstring>
         <name>issuer</name>
+        <qualifiedname>graphene::protocol::asset_update_operation::issuer</qualifiedname>
         <briefdescription>
         </briefdescription>
         <detaileddescription>
@@ -38,6 +40,7 @@
         <definition>asset_id_type graphene::protocol::asset_update_operation::asset_to_update</definition>
         <argsstring></argsstring>
         <name>asset_to_update</name>
+        <qualifiedname>graphene::protocol::asset_update_operation::asset_to_update</qualifiedname>
         <briefdescription>
         </briefdescription>
         <detaileddescription>
@@ -51,6 +54,7 @@
         <definition>optional&lt;account_id_type&gt; graphene::protocol::asset_update_operation::new_issuer</definition>
         <argsstring></argsstring>
         <name>new_issuer</name>
+        <qualifiedname>graphene::protocol::asset_update_operation::new_issuer</qualifiedname>
         <briefdescription>
 <para>If the asset is to be given a new issuer, specify his ID here. </para>
         </briefdescription>
@@ -65,6 +69,7 @@
         <definition>asset_options graphene::protocol::asset_update_operation::new_options</definition>
         <argsstring></argsstring>
         <name>new_options</name>
+        <qualifiedname>graphene::protocol::asset_update_operation::new_options</qualifiedname>
         <briefdescription>
         </briefdescription>
         <detaileddescription>
@@ -78,6 +83,7 @@
         <definition>extension&lt;ext&gt; graphene::protocol::asset_update_operation::extensions</definition>
         <argsstring></argsstring>
         <name>extensions</name>
+        <qualifiedname>graphene::protocol::asset_update_operation::extensions</qualifiedname>
         <briefdescription>
         </briefdescription>
         <detaileddescription>
@@ -86,13 +92,14 @@
         </inbodydescription>
         <location file="libraries/protocol/include/graphene/protocol/asset_ops.hpp" line="377" column="30" bodyfile="libraries/protocol/include/graphene/protocol/asset_ops.hpp" bodystart="377" bodyend="-1"/>
       </memberdef>
-      </sectiondef>
-      <sectiondef kind="public-func">
+    </sectiondef>
+    <sectiondef kind="public-func">
       <memberdef kind="function" id="structgraphene_1_1protocol_1_1asset__update__operation_1ae6e6e169f91dce773dd276560a4e7845" prot="public" static="no" const="no" explicit="no" inline="yes" virt="non-virtual">
         <type></type>
         <definition>graphene::protocol::asset_update_operation::asset_update_operation</definition>
         <argsstring>()</argsstring>
         <name>asset_update_operation</name>
+        <qualifiedname>graphene::protocol::asset_update_operation::asset_update_operation</qualifiedname>
         <briefdescription>
         </briefdescription>
         <detaileddescription>
@@ -106,6 +113,7 @@
         <definition>account_id_type graphene::protocol::asset_update_operation::fee_payer</definition>
         <argsstring>() const</argsstring>
         <name>fee_payer</name>
+        <qualifiedname>graphene::protocol::asset_update_operation::fee_payer</qualifiedname>
         <briefdescription>
         </briefdescription>
         <detaileddescription>
@@ -119,6 +127,7 @@
         <definition>void graphene::protocol::asset_update_operation::validate</definition>
         <argsstring>() const</argsstring>
         <name>validate</name>
+        <qualifiedname>graphene::protocol::asset_update_operation::validate</qualifiedname>
         <reimplements refid="structgraphene_1_1protocol_1_1base__operation_1a23d617a6fa0921d3f5b51dd5167e7a29">validate</reimplements>
         <briefdescription>
         </briefdescription>
@@ -133,6 +142,7 @@
         <definition>share_type graphene::protocol::asset_update_operation::calculate_fee</definition>
         <argsstring>(const fee_params_t &amp;k) const</argsstring>
         <name>calculate_fee</name>
+        <qualifiedname>graphene::protocol::asset_update_operation::calculate_fee</qualifiedname>
         <param>
           <type>const <ref refid="structgraphene_1_1protocol_1_1asset__update__operation_1_1fee__params__t" kindref="compound">fee_params_t</ref> &amp;</type>
           <declname>k</declname>
@@ -145,7 +155,7 @@
         </inbodydescription>
         <location file="libraries/protocol/include/graphene/protocol/asset_ops.hpp" line="381" column="23" bodyfile="libraries/protocol/asset_ops.cpp" bodystart="160" bodyend="163"/>
       </memberdef>
-      </sectiondef>
+    </sectiondef>
     <briefdescription>
 <para>Update options common to all assets. </para>
     </briefdescription>
@@ -164,35 +174,24 @@
 </para>
     </detaileddescription>
     <inheritancegraph>
-      <node id="2">
-        <label>graphene::protocol::base_operation</label>
-        <link refid="structgraphene_1_1protocol_1_1base__operation"/>
-      </node>
       <node id="1">
         <label>graphene::protocol::asset_update_operation</label>
         <link refid="structgraphene_1_1protocol_1_1asset__update__operation"/>
         <childnode refid="2" relation="public-inheritance">
         </childnode>
       </node>
+      <node id="2">
+        <label>graphene::protocol::base_operation</label>
+        <link refid="structgraphene_1_1protocol_1_1base__operation"/>
+      </node>
     </inheritancegraph>
     <collaborationgraph>
-      <node id="20">
-        <label>fc::optional&lt; uint8_t &gt;</label>
-        <link refid="classfc_1_1optional"/>
-      </node>
-      <node id="8">
-        <label>flat_set&lt; asset_id_type &gt;</label>
-      </node>
-      <node id="10">
-        <label>fc::safe_base&lt; int64_t &gt;</label>
-        <link refid="structfc_1_1safe__base"/>
-      </node>
-      <node id="11">
-        <label>string</label>
-      </node>
-      <node id="19">
-        <label>fc::optional&lt; bool &gt;</label>
-        <link refid="classfc_1_1optional"/>
+      <node id="13">
+        <label>graphene::protocol::extension&lt; additional_asset_options &gt;</label>
+        <link refid="structgraphene_1_1protocol_1_1extension"/>
+        <childnode refid="14" relation="usage">
+          <edgelabel>value</edgelabel>
+        </childnode>
       </node>
       <node id="17">
         <label>graphene::protocol::extension&lt; graphene::protocol::asset_update_operation::ext &gt;</label>
@@ -201,69 +200,61 @@
           <edgelabel>value</edgelabel>
         </childnode>
       </node>
-      <node id="12">
-        <label>graphene::protocol::price</label>
-        <link refid="structgraphene_1_1protocol_1_1price"/>
-        <childnode refid="13" relation="usage">
-          <edgelabel>base</edgelabel>
-          <edgelabel>quote</edgelabel>
-        </childnode>
-      </node>
       <node id="5">
-        <label>graphene::protocol::additional_asset_options</label>
-        <link refid="structgraphene_1_1protocol_1_1additional__asset__options"/>
-        <childnode refid="6" relation="usage">
-          <edgelabel>taker_fee_percent</edgelabel>
-          <edgelabel>reward_percent</edgelabel>
-        </childnode>
-        <childnode refid="7" relation="usage">
-          <edgelabel>whitelist_market_fee_sharing</edgelabel>
-        </childnode>
+        <label>fc::safe_base&lt; T, &gt;</label>
+        <link refid="structfc_1_1safe__base"/>
       </node>
-      <node id="7">
-        <label>fc::optional&lt; flat_set&lt; account_id_type &gt; &gt;</label>
-        <link refid="classfc_1_1optional"/>
+      <node id="10">
+        <label>flat_set&lt; account_id_type &gt;</label>
       </node>
-      <node id="16">
+      <node id="11">
+        <label>flat_set&lt; asset_id_type &gt;</label>
+      </node>
+      <node id="6">
         <label>account_id_type</label>
       </node>
       <node id="14">
-        <label>flat_set&lt; account_id_type &gt;</label>
-      </node>
-      <node id="9">
-        <label>fc::safe&lt; int64_t &gt;</label>
-        <link refid="structfc_1_1safe"/>
-        <childnode refid="10" relation="public-inheritance">
+        <label>graphene::protocol::additional_asset_options</label>
+        <link refid="structgraphene_1_1protocol_1_1additional__asset__options"/>
+        <childnode refid="15" relation="usage">
+          <edgelabel>reward_percent</edgelabel>
+          <edgelabel>taker_fee_percent</edgelabel>
+        </childnode>
+        <childnode refid="16" relation="usage">
+          <edgelabel>whitelist_market_fee_sharing</edgelabel>
         </childnode>
       </node>
       <node id="3">
+        <label>graphene::protocol::asset</label>
+        <link refid="structgraphene_1_1protocol_1_1asset"/>
+        <childnode refid="4" relation="usage">
+          <edgelabel>amount</edgelabel>
+        </childnode>
+      </node>
+      <node id="8">
         <label>graphene::protocol::asset_options</label>
         <link refid="structgraphene_1_1protocol_1_1asset__options"/>
         <childnode refid="4" relation="usage">
-          <edgelabel>extensions</edgelabel>
-        </childnode>
-        <childnode refid="8" relation="usage">
-          <edgelabel>whitelist_markets</edgelabel>
-          <edgelabel>blacklist_markets</edgelabel>
-        </childnode>
-        <childnode refid="9" relation="usage">
           <edgelabel>max_market_fee</edgelabel>
           <edgelabel>max_supply</edgelabel>
         </childnode>
-        <childnode refid="11" relation="usage">
-          <edgelabel>description</edgelabel>
-        </childnode>
-        <childnode refid="12" relation="usage">
+        <childnode refid="9" relation="usage">
           <edgelabel>core_exchange_rate</edgelabel>
         </childnode>
-        <childnode refid="14" relation="usage">
-          <edgelabel>whitelist_authorities</edgelabel>
+        <childnode refid="10" relation="usage">
           <edgelabel>blacklist_authorities</edgelabel>
+          <edgelabel>whitelist_authorities</edgelabel>
         </childnode>
-      </node>
-      <node id="2">
-        <label>graphene::protocol::base_operation</label>
-        <link refid="structgraphene_1_1protocol_1_1base__operation"/>
+        <childnode refid="11" relation="usage">
+          <edgelabel>blacklist_markets</edgelabel>
+          <edgelabel>whitelist_markets</edgelabel>
+        </childnode>
+        <childnode refid="12" relation="usage">
+          <edgelabel>description</edgelabel>
+        </childnode>
+        <childnode refid="13" relation="usage">
+          <edgelabel>extensions</edgelabel>
+        </childnode>
       </node>
       <node id="1">
         <label>graphene::protocol::asset_update_operation</label>
@@ -271,55 +262,74 @@
         <childnode refid="2" relation="public-inheritance">
         </childnode>
         <childnode refid="3" relation="usage">
-          <edgelabel>new_options</edgelabel>
-        </childnode>
-        <childnode refid="13" relation="usage">
           <edgelabel>fee</edgelabel>
         </childnode>
-        <childnode refid="15" relation="usage">
+        <childnode refid="6" relation="usage">
+          <edgelabel>issuer</edgelabel>
+        </childnode>
+        <childnode refid="7" relation="usage">
           <edgelabel>new_issuer</edgelabel>
         </childnode>
-        <childnode refid="16" relation="usage">
-          <edgelabel>issuer</edgelabel>
+        <childnode refid="8" relation="usage">
+          <edgelabel>new_options</edgelabel>
         </childnode>
         <childnode refid="17" relation="usage">
           <edgelabel>extensions</edgelabel>
-        </childnode>
-      </node>
-      <node id="13">
-        <label>graphene::protocol::asset</label>
-        <link refid="structgraphene_1_1protocol_1_1asset"/>
-        <childnode refid="9" relation="usage">
-          <edgelabel>amount</edgelabel>
         </childnode>
       </node>
       <node id="18">
         <label>graphene::protocol::asset_update_operation::ext</label>
         <link refid="structgraphene_1_1protocol_1_1asset__update__operation_1_1ext"/>
         <childnode refid="19" relation="usage">
-          <edgelabel>skip_core_exchange_rate</edgelabel>
-        </childnode>
-        <childnode refid="20" relation="usage">
           <edgelabel>new_precision</edgelabel>
         </childnode>
-      </node>
-      <node id="4">
-        <label>graphene::protocol::extension&lt; additional_asset_options &gt;</label>
-        <link refid="structgraphene_1_1protocol_1_1extension"/>
-        <childnode refid="5" relation="usage">
-          <edgelabel>value</edgelabel>
+        <childnode refid="20" relation="usage">
+          <edgelabel>skip_core_exchange_rate</edgelabel>
         </childnode>
       </node>
-      <node id="15">
+      <node id="2">
+        <label>graphene::protocol::base_operation</label>
+        <link refid="structgraphene_1_1protocol_1_1base__operation"/>
+      </node>
+      <node id="9">
+        <label>graphene::protocol::price</label>
+        <link refid="structgraphene_1_1protocol_1_1price"/>
+        <childnode refid="3" relation="usage">
+          <edgelabel>base</edgelabel>
+          <edgelabel>quote</edgelabel>
+        </childnode>
+      </node>
+      <node id="7">
         <label>fc::optional&lt; account_id_type &gt;</label>
         <link refid="classfc_1_1optional"/>
       </node>
-      <node id="6">
+      <node id="20">
+        <label>fc::optional&lt; bool &gt;</label>
+        <link refid="classfc_1_1optional"/>
+      </node>
+      <node id="16">
+        <label>fc::optional&lt; flat_set&lt; account_id_type &gt; &gt;</label>
+        <link refid="classfc_1_1optional"/>
+      </node>
+      <node id="15">
         <label>fc::optional&lt; uint16_t &gt;</label>
         <link refid="classfc_1_1optional"/>
       </node>
+      <node id="19">
+        <label>fc::optional&lt; uint8_t &gt;</label>
+        <link refid="classfc_1_1optional"/>
+      </node>
+      <node id="4">
+        <label>fc::safe&lt; int64_t &gt;</label>
+        <link refid="structfc_1_1safe"/>
+        <childnode refid="5" relation="public-inheritance">
+        </childnode>
+      </node>
+      <node id="12">
+        <label>string</label>
+      </node>
     </collaborationgraph>
-    <location file="libraries/protocol/include/graphene/protocol/asset_ops.hpp" line="352" column="1" bodyfile="libraries/protocol/include/graphene/protocol/asset_ops.hpp" bodystart="351" bodyend="382"/>
+    <location file="libraries/protocol/include/graphene/protocol/asset_ops.hpp" line="351" column="4" bodyfile="libraries/protocol/include/graphene/protocol/asset_ops.hpp" bodystart="352" bodyend="382"/>
     <listofallmembers>
       <member refid="structgraphene_1_1protocol_1_1asset__update__operation_1ae8f6726184da89de514756a405427da5" prot="public" virt="non-virtual"><scope>graphene::protocol::asset_update_operation</scope><name>asset_to_update</name></member>
       <member refid="structgraphene_1_1protocol_1_1asset__update__operation_1ae6e6e169f91dce773dd276560a4e7845" prot="public" virt="non-virtual"><scope>graphene::protocol::asset_update_operation</scope><name>asset_update_operation</name></member>

@@ -1,16 +1,17 @@
 <?xml version='1.0' encoding='UTF-8' standalone='no'?>
-<doxygen xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="compound.xsd" version="1.8.17">
+<doxygen xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="compound.xsd" version="1.9.8" xml:lang="en-US">
   <compounddef id="classfc_1_1temp__file__base" kind="class" language="C++" prot="public">
     <compoundname>fc::temp_file_base</compoundname>
     <derivedcompoundref refid="classfc_1_1temp__directory" prot="public" virt="non-virtual">fc::temp_directory</derivedcompoundref>
     <derivedcompoundref refid="classfc_1_1temp__file" prot="public" virt="non-virtual">fc::temp_file</derivedcompoundref>
     <includes refid="filesystem_8hpp" local="no">filesystem.hpp</includes>
-      <sectiondef kind="protected-type">
+    <sectiondef kind="protected-type">
       <memberdef kind="typedef" id="classfc_1_1temp__file__base_1a6c5d734a924b0d93a424ae3d4585abce" prot="protected" static="no">
         <type><ref refid="classfc_1_1optional" kindref="compound">fc::optional</ref>&lt; <ref refid="classfc_1_1path" kindref="compound">fc::path</ref> &gt;</type>
         <definition>typedef fc::optional&lt;fc::path&gt; fc::temp_file_base::path_t</definition>
         <argsstring></argsstring>
         <name>path_t</name>
+        <qualifiedname>fc::temp_file_base::path_t</qualifiedname>
         <briefdescription>
         </briefdescription>
         <detaileddescription>
@@ -19,13 +20,14 @@
         </inbodydescription>
         <location file="libraries/fc/include/fc/filesystem.hpp" line="202" column="27" bodyfile="libraries/fc/include/fc/filesystem.hpp" bodystart="202" bodyend="-1"/>
       </memberdef>
-      </sectiondef>
-      <sectiondef kind="protected-attrib">
+    </sectiondef>
+    <sectiondef kind="protected-attrib">
       <memberdef kind="variable" id="classfc_1_1temp__file__base_1a69e1eb6507b6d0a7fef8280235cbe0bd" prot="protected" static="no" mutable="no">
         <type><ref refid="classfc_1_1temp__file__base_1a6c5d734a924b0d93a424ae3d4585abce" kindref="member">path_t</ref></type>
         <definition>path_t fc::temp_file_base::_path</definition>
         <argsstring></argsstring>
         <name>_path</name>
+        <qualifiedname>fc::temp_file_base::_path</qualifiedname>
         <briefdescription>
         </briefdescription>
         <detaileddescription>
@@ -34,13 +36,14 @@
         </inbodydescription>
         <location file="libraries/fc/include/fc/filesystem.hpp" line="205" column="13" bodyfile="libraries/fc/include/fc/filesystem.hpp" bodystart="205" bodyend="-1"/>
       </memberdef>
-      </sectiondef>
-      <sectiondef kind="public-func">
+    </sectiondef>
+    <sectiondef kind="public-func">
       <memberdef kind="function" id="classfc_1_1temp__file__base_1acf7639227d072df2429583113725db83" prot="public" static="no" const="no" explicit="no" inline="yes" virt="non-virtual">
         <type></type>
         <definition>fc::temp_file_base::~temp_file_base</definition>
         <argsstring>()</argsstring>
         <name>~temp_file_base</name>
+        <qualifiedname>fc::temp_file_base::~temp_file_base</qualifiedname>
         <briefdescription>
         </briefdescription>
         <detaileddescription>
@@ -54,6 +57,7 @@
         <definition>fc::temp_file_base::operator bool</definition>
         <argsstring>() const</argsstring>
         <name>operator bool</name>
+        <qualifiedname>fc::temp_file_base::operator bool</qualifiedname>
         <briefdescription>
         </briefdescription>
         <detaileddescription>
@@ -67,6 +71,7 @@
         <definition>bool fc::temp_file_base::operator!</definition>
         <argsstring>() const</argsstring>
         <name>operator!</name>
+        <qualifiedname>fc::temp_file_base::operator!</qualifiedname>
         <briefdescription>
         </briefdescription>
         <detaileddescription>
@@ -80,6 +85,7 @@
         <definition>const fc::path &amp; fc::temp_file_base::path</definition>
         <argsstring>() const</argsstring>
         <name>path</name>
+        <qualifiedname>fc::temp_file_base::path</qualifiedname>
         <briefdescription>
         </briefdescription>
         <detaileddescription>
@@ -93,6 +99,7 @@
         <definition>void fc::temp_file_base::remove</definition>
         <argsstring>()</argsstring>
         <name>remove</name>
+        <qualifiedname>fc::temp_file_base::remove</qualifiedname>
         <briefdescription>
         </briefdescription>
         <detaileddescription>
@@ -106,6 +113,7 @@
         <definition>void fc::temp_file_base::release</definition>
         <argsstring>()</argsstring>
         <name>release</name>
+        <qualifiedname>fc::temp_file_base::release</qualifiedname>
         <briefdescription>
         </briefdescription>
         <detaileddescription>
@@ -114,13 +122,14 @@
         </inbodydescription>
         <location file="libraries/fc/include/fc/filesystem.hpp" line="200" column="11" bodyfile="libraries/fc/src/filesystem.cpp" bodystart="443" bodyend="446"/>
       </memberdef>
-      </sectiondef>
-      <sectiondef kind="protected-func">
+    </sectiondef>
+    <sectiondef kind="protected-func">
       <memberdef kind="function" id="classfc_1_1temp__file__base_1ac2787d85b196125fe5de7f22cb3a5dd1" prot="protected" static="no" const="no" explicit="no" inline="yes" virt="non-virtual">
         <type></type>
         <definition>fc::temp_file_base::temp_file_base</definition>
         <argsstring>(const path_t &amp;path)</argsstring>
         <name>temp_file_base</name>
+        <qualifiedname>fc::temp_file_base::temp_file_base</qualifiedname>
         <param>
           <type>const <ref refid="classfc_1_1temp__file__base_1a6c5d734a924b0d93a424ae3d4585abce" kindref="member">path_t</ref> &amp;</type>
           <declname>path</declname>
@@ -138,6 +147,7 @@
         <definition>fc::temp_file_base::temp_file_base</definition>
         <argsstring>(path_t &amp;&amp;path)</argsstring>
         <name>temp_file_base</name>
+        <qualifiedname>fc::temp_file_base::temp_file_base</qualifiedname>
         <param>
           <type><ref refid="classfc_1_1temp__file__base_1a6c5d734a924b0d93a424ae3d4585abce" kindref="member">path_t</ref> &amp;&amp;</type>
           <declname>path</declname>
@@ -150,7 +160,7 @@
         </inbodydescription>
         <location file="libraries/fc/include/fc/filesystem.hpp" line="204" column="13" bodyfile="libraries/fc/include/fc/filesystem.hpp" bodystart="204" bodyend="204"/>
       </memberdef>
-      </sectiondef>
+    </sectiondef>
     <briefdescription>
     </briefdescription>
     <detaileddescription>
@@ -163,15 +173,15 @@
         <childnode refid="1" relation="public-inheritance">
         </childnode>
       </node>
-      <node id="1">
-        <label>fc::temp_file_base</label>
-        <link refid="classfc_1_1temp__file__base"/>
-      </node>
       <node id="3">
         <label>fc::temp_file</label>
         <link refid="classfc_1_1temp__file"/>
         <childnode refid="1" relation="public-inheritance">
         </childnode>
+      </node>
+      <node id="1">
+        <label>fc::temp_file_base</label>
+        <link refid="classfc_1_1temp__file__base"/>
       </node>
     </inheritancegraph>
     <collaborationgraph>
@@ -187,7 +197,7 @@
         <link refid="classfc_1_1optional"/>
       </node>
     </collaborationgraph>
-    <location file="libraries/fc/include/fc/filesystem.hpp" line="193" column="1" bodyfile="libraries/fc/include/fc/filesystem.hpp" bodystart="192" bodyend="206"/>
+    <location file="libraries/fc/include/fc/filesystem.hpp" line="192" column="3" bodyfile="libraries/fc/include/fc/filesystem.hpp" bodystart="193" bodyend="206"/>
     <listofallmembers>
       <member refid="classfc_1_1temp__file__base_1a69e1eb6507b6d0a7fef8280235cbe0bd" prot="protected" virt="non-virtual"><scope>fc::temp_file_base</scope><name>_path</name></member>
       <member refid="classfc_1_1temp__file__base_1acaeded53c182bd84c6f76ebbf38f76ce" prot="public" virt="non-virtual"><scope>fc::temp_file_base</scope><name>operator bool</name></member>

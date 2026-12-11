@@ -1,16 +1,17 @@
 <?xml version='1.0' encoding='UTF-8' standalone='no'?>
-<doxygen xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="compound.xsd" version="1.8.17">
+<doxygen xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="compound.xsd" version="1.9.8" xml:lang="en-US">
   <compounddef id="structgraphene_1_1chain_1_1htlc__object_1_1condition__info" kind="struct" language="C++" prot="public">
     <compoundname>graphene::chain::htlc_object::condition_info</compoundname>
     <includes refid="htlc__object_8hpp" local="no">htlc_object.hpp</includes>
     <innerclass refid="structgraphene_1_1chain_1_1htlc__object_1_1condition__info_1_1hash__lock__info" prot="public">graphene::chain::htlc_object::condition_info::hash_lock_info</innerclass>
     <innerclass refid="structgraphene_1_1chain_1_1htlc__object_1_1condition__info_1_1time__lock__info" prot="public">graphene::chain::htlc_object::condition_info::time_lock_info</innerclass>
-      <sectiondef kind="public-attrib">
+    <sectiondef kind="public-attrib">
       <memberdef kind="variable" id="structgraphene_1_1chain_1_1htlc__object_1_1condition__info_1a53bef54b5b12a3905fc5d372047b2a38" prot="public" static="no" mutable="no">
         <type><ref refid="structgraphene_1_1chain_1_1htlc__object_1_1condition__info_1_1hash__lock__info" kindref="compound">hash_lock_info</ref></type>
         <definition>hash_lock_info graphene::chain::htlc_object::condition_info::hash_lock</definition>
         <argsstring></argsstring>
         <name>hash_lock</name>
+        <qualifiedname>graphene::chain::htlc_object::condition_info::hash_lock</qualifiedname>
         <briefdescription>
         </briefdescription>
         <detaileddescription>
@@ -24,6 +25,7 @@
         <definition>time_lock_info graphene::chain::htlc_object::condition_info::time_lock</definition>
         <argsstring></argsstring>
         <name>time_lock</name>
+        <qualifiedname>graphene::chain::htlc_object::condition_info::time_lock</qualifiedname>
         <briefdescription>
         </briefdescription>
         <detaileddescription>
@@ -32,34 +34,17 @@
         </inbodydescription>
         <location file="libraries/chain/include/graphene/chain/htlc_object.hpp" line="62" column="25" bodyfile="libraries/chain/include/graphene/chain/htlc_object.hpp" bodystart="62" bodyend="-1"/>
       </memberdef>
-      </sectiondef>
+    </sectiondef>
     <briefdescription>
     </briefdescription>
     <detaileddescription>
     </detaileddescription>
     <collaborationgraph>
       <node id="4">
-        <label>graphene::chain::htlc_object::condition_info::hash_lock_info</label>
-        <link refid="structgraphene_1_1chain_1_1htlc__object_1_1condition__info_1_1hash__lock__info"/>
-        <childnode refid="5" relation="usage">
-          <edgelabel>preimage_hash</edgelabel>
-        </childnode>
+        <label>fc::impl::dynamic_storage</label>
+        <link refid="classfc_1_1impl_1_1dynamic__storage"/>
       </node>
-      <node id="2">
-        <label>graphene::chain::htlc_object::condition_info::time_lock_info</label>
-        <link refid="structgraphene_1_1chain_1_1htlc__object_1_1condition__info_1_1time__lock__info"/>
-        <childnode refid="3" relation="usage">
-          <edgelabel>expiration</edgelabel>
-        </childnode>
-      </node>
-      <node id="5">
-        <label>fc::static_variant&lt; htlc_algo_ripemd160, htlc_algo_sha1, htlc_algo_sha256, htlc_algo_hash160 &gt;</label>
-        <link refid="classfc_1_1static__variant"/>
-        <childnode refid="6" relation="usage">
-          <edgelabel>storage</edgelabel>
-        </childnode>
-      </node>
-      <node id="3">
+      <node id="6">
         <label>fc::time_point_sec</label>
         <link refid="classfc_1_1time__point__sec"/>
       </node>
@@ -67,18 +52,35 @@
         <label>graphene::chain::htlc_object::condition_info</label>
         <link refid="structgraphene_1_1chain_1_1htlc__object_1_1condition__info"/>
         <childnode refid="2" relation="usage">
-          <edgelabel>time_lock</edgelabel>
-        </childnode>
-        <childnode refid="4" relation="usage">
           <edgelabel>hash_lock</edgelabel>
         </childnode>
+        <childnode refid="5" relation="usage">
+          <edgelabel>time_lock</edgelabel>
+        </childnode>
       </node>
-      <node id="6">
-        <label>fc::impl::dynamic_storage</label>
-        <link refid="classfc_1_1impl_1_1dynamic__storage"/>
+      <node id="2">
+        <label>graphene::chain::htlc_object::condition_info::hash_lock_info</label>
+        <link refid="structgraphene_1_1chain_1_1htlc__object_1_1condition__info_1_1hash__lock__info"/>
+        <childnode refid="3" relation="usage">
+          <edgelabel>preimage_hash</edgelabel>
+        </childnode>
+      </node>
+      <node id="5">
+        <label>graphene::chain::htlc_object::condition_info::time_lock_info</label>
+        <link refid="structgraphene_1_1chain_1_1htlc__object_1_1condition__info_1_1time__lock__info"/>
+        <childnode refid="6" relation="usage">
+          <edgelabel>expiration</edgelabel>
+        </childnode>
+      </node>
+      <node id="3">
+        <label>fc::static_variant&lt; htlc_algo_ripemd160, htlc_algo_sha1, htlc_algo_sha256, htlc_algo_hash160 &gt;</label>
+        <link refid="classfc_1_1static__variant"/>
+        <childnode refid="4" relation="usage">
+          <edgelabel>storage</edgelabel>
+        </childnode>
       </node>
     </collaborationgraph>
-    <location file="libraries/chain/include/graphene/chain/htlc_object.hpp" line="51" column="1" bodyfile="libraries/chain/include/graphene/chain/htlc_object.hpp" bodystart="50" bodyend="63"/>
+    <location file="libraries/chain/include/graphene/chain/htlc_object.hpp" line="50" column="7" bodyfile="libraries/chain/include/graphene/chain/htlc_object.hpp" bodystart="51" bodyend="63"/>
     <listofallmembers>
       <member refid="structgraphene_1_1chain_1_1htlc__object_1_1condition__info_1a53bef54b5b12a3905fc5d372047b2a38" prot="public" virt="non-virtual"><scope>graphene::chain::htlc_object::condition_info</scope><name>hash_lock</name></member>
       <member refid="structgraphene_1_1chain_1_1htlc__object_1_1condition__info_1a6689de3a365e2382ff449ff10ac8a7a3" prot="public" virt="non-virtual"><scope>graphene::chain::htlc_object::condition_info</scope><name>time_lock</name></member>

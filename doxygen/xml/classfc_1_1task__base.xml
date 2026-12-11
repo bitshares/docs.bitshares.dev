@@ -1,17 +1,18 @@
 <?xml version='1.0' encoding='UTF-8' standalone='no'?>
-<doxygen xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="compound.xsd" version="1.8.17">
+<doxygen xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="compound.xsd" version="1.9.8" xml:lang="en-US">
   <compounddef id="classfc_1_1task__base" kind="class" language="C++" prot="public">
     <compoundname>fc::task_base</compoundname>
     <basecompoundref refid="classfc_1_1promise__base" prot="public" virt="virtual">fc::promise_base</basecompoundref>
     <derivedcompoundref refid="classfc_1_1task" prot="public" virt="virtual">fc::task&lt; R, FunctorSize &gt;</derivedcompoundref>
     <derivedcompoundref refid="classfc_1_1task_3_01void_00_01_functor_size_01_4" prot="public" virt="non-virtual">fc::task&lt; void, FunctorSize &gt;</derivedcompoundref>
     <includes refid="task_8hpp" local="no">task.hpp</includes>
-      <sectiondef kind="protected-attrib">
+    <sectiondef kind="protected-attrib">
       <memberdef kind="variable" id="classfc_1_1task__base_1a1ce52945a93866495b8221182b339676" prot="protected" static="no" mutable="no">
         <type>uint64_t</type>
         <definition>uint64_t fc::task_base::_posted_num</definition>
         <argsstring></argsstring>
         <name>_posted_num</name>
+        <qualifiedname>fc::task_base::_posted_num</qualifiedname>
         <briefdescription>
 <para>Task priority looks like unsupported feature. </para>
         </briefdescription>
@@ -26,6 +27,7 @@
         <definition>priority fc::task_base::_prio</definition>
         <argsstring></argsstring>
         <name>_prio</name>
+        <qualifiedname>fc::task_base::_prio</qualifiedname>
         <briefdescription>
         </briefdescription>
         <detaileddescription>
@@ -39,6 +41,7 @@
         <definition>time_point fc::task_base::_when</definition>
         <argsstring></argsstring>
         <name>_when</name>
+        <qualifiedname>fc::task_base::_when</qualifiedname>
         <briefdescription>
         </briefdescription>
         <detaileddescription>
@@ -52,6 +55,7 @@
         <definition>context* fc::task_base::_active_context</definition>
         <argsstring></argsstring>
         <name>_active_context</name>
+        <qualifiedname>fc::task_base::_active_context</qualifiedname>
         <briefdescription>
         </briefdescription>
         <detaileddescription>
@@ -65,6 +69,7 @@
         <definition>task_base* fc::task_base::_next</definition>
         <argsstring></argsstring>
         <name>_next</name>
+        <qualifiedname>fc::task_base::_next</qualifiedname>
         <briefdescription>
         </briefdescription>
         <detaileddescription>
@@ -78,6 +83,7 @@
         <definition>std::vector&lt;detail::specific_data_info&gt;* fc::task_base::_task_specific_data</definition>
         <argsstring></argsstring>
         <name>_task_specific_data</name>
+        <qualifiedname>fc::task_base::_task_specific_data</qualifiedname>
         <briefdescription>
         </briefdescription>
         <detaileddescription>
@@ -91,6 +97,7 @@
         <definition>fwd&lt;spin_lock,8&gt; fc::task_base::_spinlock</definition>
         <argsstring></argsstring>
         <name>_spinlock</name>
+        <qualifiedname>fc::task_base::_spinlock</qualifiedname>
         <briefdescription>
         </briefdescription>
         <detaileddescription>
@@ -104,6 +111,7 @@
         <definition>void* fc::task_base::_promise_impl</definition>
         <argsstring></argsstring>
         <name>_promise_impl</name>
+        <qualifiedname>fc::task_base::_promise_impl</qualifiedname>
         <briefdescription>
         </briefdescription>
         <detaileddescription>
@@ -117,6 +125,7 @@
         <definition>void* fc::task_base::_functor</definition>
         <argsstring></argsstring>
         <name>_functor</name>
+        <qualifiedname>fc::task_base::_functor</qualifiedname>
         <briefdescription>
         </briefdescription>
         <detaileddescription>
@@ -130,6 +139,7 @@
         <definition>void(* fc::task_base::_destroy_functor) (void *)</definition>
         <argsstring>)(void *)</argsstring>
         <name>_destroy_functor</name>
+        <qualifiedname>fc::task_base::_destroy_functor</qualifiedname>
         <briefdescription>
         </briefdescription>
         <detaileddescription>
@@ -143,6 +153,7 @@
         <definition>void(* fc::task_base::_run_functor) (void *, void *)</definition>
         <argsstring>)(void *, void *)</argsstring>
         <name>_run_functor</name>
+        <qualifiedname>fc::task_base::_run_functor</qualifiedname>
         <briefdescription>
         </briefdescription>
         <detaileddescription>
@@ -151,52 +162,65 @@
         </inbodydescription>
         <location file="libraries/fc/include/fc/thread/task.hpp" line="85" column="7" bodyfile="libraries/fc/include/fc/thread/task.hpp" bodystart="85" bodyend="-1"/>
       </memberdef>
-      </sectiondef>
-      <sectiondef kind="friend">
+    </sectiondef>
+    <sectiondef kind="friend">
       <memberdef kind="friend" id="classfc_1_1task__base_1adb314a48b19f4325e5e69e8a60091fce" prot="protected" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
-        <type>friend class</type>
+        <type>class</type>
         <definition>friend class thread</definition>
         <argsstring></argsstring>
         <name>thread</name>
+        <qualifiedname>fc::task_base::thread</qualifiedname>
+        <param>
+          <type><ref refid="classfc_1_1thread" kindref="compound">thread</ref></type>
+        </param>
         <briefdescription>
         </briefdescription>
         <detaileddescription>
         </detaileddescription>
         <inbodydescription>
         </inbodydescription>
-        <location file="libraries/fc/include/fc/thread/task.hpp" line="76" column="7" bodyfile="libraries/fc/include/fc/thread/task.hpp" bodystart="76" bodyend="-1"/>
+        <location file="libraries/fc/include/fc/thread/task.hpp" line="76" column="20" bodyfile="libraries/fc/include/fc/thread/task.hpp" bodystart="76" bodyend="-1"/>
       </memberdef>
       <memberdef kind="friend" id="classfc_1_1task__base_1adf6b3bf455e0a61e7d995a5fdd4b70fb" prot="protected" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
-        <type>friend class</type>
+        <type>class</type>
         <definition>friend class thread_d</definition>
         <argsstring></argsstring>
         <name>thread_d</name>
+        <qualifiedname>fc::task_base::thread_d</qualifiedname>
+        <param>
+          <type><ref refid="classfc_1_1thread__d" kindref="compound">thread_d</ref></type>
+        </param>
         <briefdescription>
         </briefdescription>
         <detaileddescription>
         </detaileddescription>
         <inbodydescription>
         </inbodydescription>
-        <location file="libraries/fc/include/fc/thread/task.hpp" line="77" column="7" bodyfile="libraries/fc/include/fc/thread/task.hpp" bodystart="77" bodyend="-1"/>
+        <location file="libraries/fc/include/fc/thread/task.hpp" line="77" column="20" bodyfile="libraries/fc/include/fc/thread/task.hpp" bodystart="77" bodyend="-1"/>
       </memberdef>
       <memberdef kind="friend" id="classfc_1_1task__base_1ac25b7472f9cc238f32fe45cf5c83cd98" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
-        <type>friend class</type>
+        <type>class</type>
         <definition>friend class detail::idle_guard</definition>
         <argsstring></argsstring>
         <name>detail::idle_guard</name>
+        <qualifiedname>fc::task_base::idle_guard</qualifiedname>
+        <param>
+          <type><ref refid="classfc_1_1detail_1_1idle__guard" kindref="compound">detail::idle_guard</ref></type>
+        </param>
         <briefdescription>
         </briefdescription>
         <detaileddescription>
         </detaileddescription>
         <inbodydescription>
         </inbodydescription>
-        <location file="libraries/fc/include/fc/thread/task.hpp" line="78" column="7" bodyfile="libraries/fc/include/fc/thread/task.hpp" bodystart="78" bodyend="-1"/>
+        <location file="libraries/fc/include/fc/thread/task.hpp" line="78" column="20" bodyfile="libraries/fc/include/fc/thread/task.hpp" bodystart="78" bodyend="-1"/>
       </memberdef>
-      <memberdef kind="friend" id="classfc_1_1task__base_1a0af797fb528d666a56eff3dc50950e14" prot="protected" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
-        <type>friend void *</type>
-        <definition>void* detail::get_task_specific_data</definition>
+      <memberdef kind="friend" id="classfc_1_1task__base_1ac48fdc3394ecf56a9cd129ba29e074a6" prot="protected" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+        <type>void *</type>
+        <definition>void * detail::get_task_specific_data</definition>
         <argsstring>(unsigned slot)</argsstring>
         <name>detail::get_task_specific_data</name>
+        <qualifiedname>fc::task_base::get_task_specific_data</qualifiedname>
         <param>
           <type>unsigned</type>
           <declname>slot</declname>
@@ -210,10 +234,11 @@
         <location file="libraries/fc/include/fc/thread/task.hpp" line="70" column="19"/>
       </memberdef>
       <memberdef kind="friend" id="classfc_1_1task__base_1a3e7af3eff286dea559576b55f54e48cf" prot="protected" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
-        <type>friend void</type>
+        <type>void</type>
         <definition>void detail::set_task_specific_data</definition>
         <argsstring>(unsigned slot, void *new_value, void(*cleanup)(void *))</argsstring>
         <name>detail::set_task_specific_data</name>
+        <qualifiedname>fc::task_base::set_task_specific_data</qualifiedname>
         <param>
           <type>unsigned</type>
           <declname>slot</declname>
@@ -234,13 +259,14 @@
         </inbodydescription>
         <location file="libraries/fc/include/fc/thread/task.hpp" line="71" column="19"/>
       </memberdef>
-      </sectiondef>
-      <sectiondef kind="private-attrib">
+    </sectiondef>
+    <sectiondef kind="private-attrib">
       <memberdef kind="variable" id="classfc_1_1task__base_1a2baef17ecd71e317c409447ccaab47c4" prot="private" static="no" mutable="no">
         <type>std::shared_ptr&lt; <ref refid="classfc_1_1promise__base" kindref="compound">promise_base</ref> &gt;</type>
         <definition>std::shared_ptr&lt;promise_base&gt; fc::task_base::_self</definition>
         <argsstring></argsstring>
         <name>_self</name>
+        <qualifiedname>fc::task_base::_self</qualifiedname>
         <briefdescription>
         </briefdescription>
         <detaileddescription>
@@ -254,6 +280,7 @@
         <definition>boost::atomic&lt;int32_t&gt; fc::task_base::_retain_count</definition>
         <argsstring></argsstring>
         <name>_retain_count</name>
+        <qualifiedname>fc::task_base::_retain_count</qualifiedname>
         <briefdescription>
         </briefdescription>
         <detaileddescription>
@@ -262,13 +289,14 @@
         </inbodydescription>
         <location file="libraries/fc/include/fc/thread/task.hpp" line="92" column="28" bodyfile="libraries/fc/include/fc/thread/task.hpp" bodystart="92" bodyend="-1"/>
       </memberdef>
-      </sectiondef>
-      <sectiondef kind="public-func">
+    </sectiondef>
+    <sectiondef kind="public-func">
       <memberdef kind="function" id="classfc_1_1task__base_1a139cba0f6e55189152a327559589ac35" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
         <type>void</type>
         <definition>void fc::task_base::run</definition>
         <argsstring>()</argsstring>
         <name>run</name>
+        <qualifiedname>fc::task_base::run</qualifiedname>
         <briefdescription>
         </briefdescription>
         <detaileddescription>
@@ -282,6 +310,7 @@
         <definition>void fc::task_base::cancel</definition>
         <argsstring>(const char *reason FC_CANCELATION_REASON_DEFAULT_ARG) override</argsstring>
         <name>cancel</name>
+        <qualifiedname>fc::task_base::cancel</qualifiedname>
         <reimplements refid="classfc_1_1promise__base_1a5d2719d4d2948d8e1e600ec88af91e91">cancel</reimplements>
         <reimplementedby refid="classfc_1_1task_1a82653ae65a8fd1d6640fbac24ad4358e">cancel</reimplementedby>
         <reimplementedby refid="classfc_1_1task_3_01void_00_01_functor_size_01_4_1a66f66417f10b7ea512978dfce3ceb510">cancel</reimplementedby>
@@ -302,6 +331,7 @@
         <definition>fc::task_base::~task_base</definition>
         <argsstring>()</argsstring>
         <name>~task_base</name>
+        <qualifiedname>fc::task_base::~task_base</qualifiedname>
         <briefdescription>
         </briefdescription>
         <detaileddescription>
@@ -315,6 +345,7 @@
         <definition>void fc::task_base::retain</definition>
         <argsstring>()</argsstring>
         <name>retain</name>
+        <qualifiedname>fc::task_base::retain</qualifiedname>
         <briefdescription>
         </briefdescription>
         <detaileddescription>
@@ -328,6 +359,7 @@
         <definition>void fc::task_base::release</definition>
         <argsstring>()</argsstring>
         <name>release</name>
+        <qualifiedname>fc::task_base::release</qualifiedname>
         <briefdescription>
         </briefdescription>
         <detaileddescription>
@@ -336,13 +368,14 @@
         </inbodydescription>
         <location file="libraries/fc/include/fc/thread/task.hpp" line="56" column="12" bodyfile="libraries/fc/src/thread/task.cpp" bodystart="109" bodyend="112"/>
       </memberdef>
-      </sectiondef>
-      <sectiondef kind="protected-func">
+    </sectiondef>
+    <sectiondef kind="protected-func">
       <memberdef kind="function" id="classfc_1_1task__base_1afc3600277fb6f0487d8570e866bf12b2" prot="protected" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
         <type>void</type>
         <definition>void fc::task_base::_set_active_context</definition>
         <argsstring>(context *)</argsstring>
         <name>_set_active_context</name>
+        <qualifiedname>fc::task_base::_set_active_context</qualifiedname>
         <param>
           <type><ref refid="structfc_1_1context" kindref="compound">context</ref> *</type>
           <defname>c</defname>
@@ -360,6 +393,7 @@
         <definition>fc::task_base::task_base</definition>
         <argsstring>(void *func)</argsstring>
         <name>task_base</name>
+        <qualifiedname>fc::task_base::task_base</qualifiedname>
         <param>
           <type>void *</type>
           <declname>func</declname>
@@ -377,6 +411,7 @@
         <definition>void fc::task_base::run_impl</definition>
         <argsstring>()</argsstring>
         <name>run_impl</name>
+        <qualifiedname>fc::task_base::run_impl</qualifiedname>
         <briefdescription>
         </briefdescription>
         <detaileddescription>
@@ -390,6 +425,7 @@
         <definition>void fc::task_base::cleanup_task_specific_data</definition>
         <argsstring>()</argsstring>
         <name>cleanup_task_specific_data</name>
+        <qualifiedname>fc::task_base::cleanup_task_specific_data</qualifiedname>
         <briefdescription>
         </briefdescription>
         <detaileddescription>
@@ -398,12 +434,24 @@
         </inbodydescription>
         <location file="libraries/fc/include/fc/thread/task.hpp" line="89" column="12" bodyfile="libraries/fc/src/thread/task.cpp" bodystart="93" bodyend="103"/>
       </memberdef>
-      </sectiondef>
+    </sectiondef>
     <briefdescription>
     </briefdescription>
     <detaileddescription>
     </detaileddescription>
     <inheritancegraph>
+      <node id="2">
+        <label>fc::promise_base</label>
+        <link refid="classfc_1_1promise__base"/>
+        <childnode refid="3" relation="public-inheritance">
+        </childnode>
+      </node>
+      <node id="4">
+        <label>fc::task&lt; R, FunctorSize &gt;</label>
+        <link refid="classfc_1_1task"/>
+        <childnode refid="1" relation="public-inheritance">
+        </childnode>
+      </node>
       <node id="5">
         <label>fc::task&lt; void, FunctorSize &gt;</label>
         <link refid="classfc_1_1task_3_01void_00_01_functor_size_01_4"/>
@@ -416,93 +464,81 @@
         <childnode refid="2" relation="public-inheritance">
         </childnode>
       </node>
-      <node id="4">
-        <label>fc::task&lt; R, FunctorSize &gt;</label>
-        <link refid="classfc_1_1task"/>
-        <childnode refid="1" relation="public-inheritance">
-        </childnode>
-      </node>
       <node id="3">
         <label>std::enable_shared_from_this&lt; promise_base &gt;</label>
       </node>
-      <node id="2">
-        <label>fc::promise_base</label>
-        <link refid="classfc_1_1promise__base"/>
-        <childnode refid="3" relation="public-inheritance">
-        </childnode>
-      </node>
     </inheritancegraph>
     <collaborationgraph>
-      <node id="7">
-        <label>fc::thread</label>
-        <link refid="classfc_1_1thread"/>
-      </node>
-      <node id="8">
-        <label>fc::time_point</label>
-        <link refid="classfc_1_1time__point"/>
-      </node>
-      <node id="5">
-        <label>fc::fwd&lt; fc::spin_lock, 8 &gt;</label>
-        <link refid="classfc_1_1fwd"/>
-      </node>
-      <node id="1">
-        <label>fc::task_base</label>
-        <link refid="classfc_1_1task__base"/>
-        <childnode refid="2" relation="public-inheritance">
-        </childnode>
-        <childnode refid="1" relation="usage">
-          <edgelabel>_next</edgelabel>
-        </childnode>
-        <childnode refid="4" relation="usage">
-          <edgelabel>_prio</edgelabel>
-        </childnode>
-        <childnode refid="5" relation="usage">
-          <edgelabel>_spinlock</edgelabel>
-        </childnode>
-        <childnode refid="6" relation="usage">
-          <edgelabel>_active_context</edgelabel>
-        </childnode>
-        <childnode refid="8" relation="usage">
-          <edgelabel>_when</edgelabel>
-        </childnode>
-      </node>
       <node id="6">
         <label>fc::context</label>
         <link refid="structfc_1_1context"/>
-        <childnode refid="1" relation="usage">
-          <edgelabel>cur_task</edgelabel>
+        <childnode refid="6" relation="usage">
+          <edgelabel>caller_context</edgelabel>
+          <edgelabel>next</edgelabel>
+          <edgelabel>next_blocked</edgelabel>
+          <edgelabel>next_blocked_mutex</edgelabel>
         </childnode>
         <childnode refid="4" relation="usage">
           <edgelabel>prio</edgelabel>
         </childnode>
+        <childnode refid="5" relation="usage">
+          <edgelabel>resume_time</edgelabel>
+        </childnode>
         <childnode refid="7" relation="usage">
           <edgelabel>ctx_thread</edgelabel>
         </childnode>
-        <childnode refid="6" relation="usage">
-          <edgelabel>next_blocked_mutex</edgelabel>
-          <edgelabel>next</edgelabel>
-          <edgelabel>caller_context</edgelabel>
-          <edgelabel>next_blocked</edgelabel>
-        </childnode>
-        <childnode refid="8" relation="usage">
-          <edgelabel>resume_time</edgelabel>
+        <childnode refid="1" relation="usage">
+          <edgelabel>cur_task</edgelabel>
         </childnode>
       </node>
       <node id="4">
         <label>fc::priority</label>
         <link refid="classfc_1_1priority"/>
       </node>
-      <node id="3">
-        <label>std::enable_shared_from_this&lt; promise_base &gt;</label>
-      </node>
       <node id="2">
         <label>fc::promise_base</label>
         <link refid="classfc_1_1promise__base"/>
         <childnode refid="3" relation="public-inheritance">
         </childnode>
       </node>
+      <node id="1">
+        <label>fc::task_base</label>
+        <link refid="classfc_1_1task__base"/>
+        <childnode refid="2" relation="public-inheritance">
+        </childnode>
+        <childnode refid="4" relation="usage">
+          <edgelabel>_prio</edgelabel>
+        </childnode>
+        <childnode refid="5" relation="usage">
+          <edgelabel>_when</edgelabel>
+        </childnode>
+        <childnode refid="6" relation="usage">
+          <edgelabel>_active_context</edgelabel>
+        </childnode>
+        <childnode refid="1" relation="usage">
+          <edgelabel>_next</edgelabel>
+        </childnode>
+        <childnode refid="8" relation="usage">
+          <edgelabel>_spinlock</edgelabel>
+        </childnode>
+      </node>
+      <node id="7">
+        <label>fc::thread</label>
+        <link refid="classfc_1_1thread"/>
+      </node>
+      <node id="5">
+        <label>fc::time_point</label>
+        <link refid="classfc_1_1time__point"/>
+      </node>
+      <node id="8">
+        <label>fc::fwd&lt; fc::spin_lock, 8 &gt;</label>
+        <link refid="classfc_1_1fwd"/>
+      </node>
+      <node id="3">
+        <label>std::enable_shared_from_this&lt; promise_base &gt;</label>
+      </node>
     </collaborationgraph>
-    <location file="libraries/fc/include/fc/thread/task.hpp" line="33" column="46" bodyfile="libraries/fc/include/fc/thread/task.hpp" bodystart="33" bodyend="93"/>
+    <location file="libraries/fc/include/fc/thread/task.hpp" line="33" column="3" bodyfile="libraries/fc/include/fc/thread/task.hpp" bodystart="33" bodyend="93"/>
     <listofallmembers>
       <member refid="classfc_1_1task__base_1aefaec2571643ac1efd3c3d49bdc845cb" prot="protected" virt="non-virtual"><scope>fc::task_base</scope><name>_active_context</name></member>
       <member refid="classfc_1_1promise__base_1a11f63028c05408c07cd9281171af6001" prot="protected" virt="non-virtual"><scope>fc::task_base</scope><name>_cancellation_reason</name></member>
@@ -527,7 +563,7 @@
       <member refid="classfc_1_1task__base_1a64b4d2fd1ad11728a8bc2438095a52e0" prot="public" virt="virtual"><scope>fc::task_base</scope><name>cancel</name></member>
       <member refid="classfc_1_1promise__base_1aa2defa3c6bb9cf9a6f0a1e38b1b8a475" prot="public" virt="non-virtual"><scope>fc::task_base</scope><name>canceled</name></member>
       <member refid="classfc_1_1task__base_1a83c6b88bc9a517544959885f8c47cd0b" prot="protected" virt="non-virtual"><scope>fc::task_base</scope><name>cleanup_task_specific_data</name></member>
-      <member refid="classfc_1_1task__base_1a0af797fb528d666a56eff3dc50950e14" prot="protected" virt="non-virtual"><scope>fc::task_base</scope><name>detail::get_task_specific_data</name></member>
+      <member refid="classfc_1_1task__base_1ac48fdc3394ecf56a9cd129ba29e074a6" prot="protected" virt="non-virtual"><scope>fc::task_base</scope><name>detail::get_task_specific_data</name></member>
       <member refid="classfc_1_1task__base_1ac25b7472f9cc238f32fe45cf5c83cd98" prot="public" virt="non-virtual"><scope>fc::task_base</scope><name>detail::idle_guard</name></member>
       <member refid="classfc_1_1task__base_1a3e7af3eff286dea559576b55f54e48cf" prot="protected" virt="non-virtual"><scope>fc::task_base</scope><name>detail::set_task_specific_data</name></member>
       <member refid="classfc_1_1promise__base_1a169688ce87883c5483c5d6e0d7ae84d0" prot="public" virt="non-virtual"><scope>fc::task_base</scope><name>error</name></member>

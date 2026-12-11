@@ -1,15 +1,16 @@
 <?xml version='1.0' encoding='UTF-8' standalone='no'?>
-<doxygen xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="compound.xsd" version="1.8.17">
+<doxygen xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="compound.xsd" version="1.9.8" xml:lang="en-US">
   <compounddef id="classgraphene_1_1chain_1_1balances__by__account__index" kind="class" language="C++" prot="public">
     <compoundname>graphene::chain::balances_by_account_index</compoundname>
     <basecompoundref refid="classgraphene_1_1db_1_1secondary__index" prot="public" virt="non-virtual">graphene::db::secondary_index</basecompoundref>
     <includes refid="account__object_8hpp" local="no">account_object.hpp</includes>
-      <sectiondef kind="private-static-attrib">
+    <sectiondef kind="private-static-attrib">
       <memberdef kind="variable" id="classgraphene_1_1chain_1_1balances__by__account__index_1a56a1fec9105bbbd9ea8a2d1ab32b8227" prot="private" static="yes" mutable="no">
         <type>const uint8_t</type>
         <definition>const uint8_t graphene::chain::balances_by_account_index::bits</definition>
         <argsstring></argsstring>
         <name>bits</name>
+        <qualifiedname>graphene::chain::balances_by_account_index::bits</qualifiedname>
         <initializer>= 20</initializer>
         <briefdescription>
         </briefdescription>
@@ -24,6 +25,7 @@
         <definition>const uint64_t graphene::chain::balances_by_account_index::mask</definition>
         <argsstring></argsstring>
         <name>mask</name>
+        <qualifiedname>graphene::chain::balances_by_account_index::mask</qualifiedname>
         <initializer>= (1ULL &lt;&lt; balances_by_account_index::bits) - 1</initializer>
         <briefdescription>
         </briefdescription>
@@ -33,13 +35,14 @@
         </inbodydescription>
         <location file="libraries/chain/include/graphene/chain/account_object.hpp" line="376" column="32" bodyfile="libraries/chain/include/graphene/chain/account_object.hpp" bodystart="376" bodyend="-1"/>
       </memberdef>
-      </sectiondef>
-      <sectiondef kind="private-attrib">
+    </sectiondef>
+    <sectiondef kind="private-attrib">
       <memberdef kind="variable" id="classgraphene_1_1chain_1_1balances__by__account__index_1a02eb8d7d258cb6718c2e97807f32946b" prot="private" static="no" mutable="no">
         <type>vector&lt; vector&lt; map&lt; asset_id_type, const <ref refid="classgraphene_1_1chain_1_1account__balance__object" kindref="compound">account_balance_object</ref> * &gt; &gt; &gt;</type>
         <definition>vector&lt; vector&lt; map&lt; asset_id_type, const account_balance_object* &gt; &gt; &gt; graphene::chain::balances_by_account_index::balances</definition>
         <argsstring></argsstring>
         <name>balances</name>
+        <qualifiedname>graphene::chain::balances_by_account_index::balances</qualifiedname>
         <briefdescription>
         </briefdescription>
         <detaileddescription>
@@ -54,6 +57,7 @@
         <definition>std::stack&lt; object_id_type &gt; graphene::chain::balances_by_account_index::ids_being_modified</definition>
         <argsstring></argsstring>
         <name>ids_being_modified</name>
+        <qualifiedname>graphene::chain::balances_by_account_index::ids_being_modified</qualifiedname>
         <briefdescription>
         </briefdescription>
         <detaileddescription>
@@ -62,13 +66,14 @@
         </inbodydescription>
         <location file="libraries/chain/include/graphene/chain/account_object.hpp" line="380" column="21" bodyfile="libraries/chain/include/graphene/chain/account_object.hpp" bodystart="380" bodyend="-1"/>
       </memberdef>
-      </sectiondef>
-      <sectiondef kind="public-func">
+    </sectiondef>
+    <sectiondef kind="public-func">
       <memberdef kind="function" id="classgraphene_1_1chain_1_1balances__by__account__index_1aa08b58598300b14cd728fbfd0288a5f1" prot="public" static="no" const="no" explicit="no" inline="no" virt="virtual">
         <type>void</type>
         <definition>void graphene::chain::balances_by_account_index::object_inserted</definition>
         <argsstring>(const object &amp;obj) override</argsstring>
         <name>object_inserted</name>
+        <qualifiedname>graphene::chain::balances_by_account_index::object_inserted</qualifiedname>
         <reimplements refid="classgraphene_1_1db_1_1secondary__index_1a1547c2ff1f51b54cc58fa35c458f0b88">object_inserted</reimplements>
         <param>
           <type>const <ref refid="classgraphene_1_1db_1_1object" kindref="compound">object</ref> &amp;</type>
@@ -87,6 +92,7 @@
         <definition>void graphene::chain::balances_by_account_index::object_removed</definition>
         <argsstring>(const object &amp;obj) override</argsstring>
         <name>object_removed</name>
+        <qualifiedname>graphene::chain::balances_by_account_index::object_removed</qualifiedname>
         <reimplements refid="classgraphene_1_1db_1_1secondary__index_1ab0fb2b00a61cf3c56525bc4c11307493">object_removed</reimplements>
         <param>
           <type>const <ref refid="classgraphene_1_1db_1_1object" kindref="compound">object</ref> &amp;</type>
@@ -105,6 +111,7 @@
         <definition>void graphene::chain::balances_by_account_index::about_to_modify</definition>
         <argsstring>(const object &amp;before) override</argsstring>
         <name>about_to_modify</name>
+        <qualifiedname>graphene::chain::balances_by_account_index::about_to_modify</qualifiedname>
         <reimplements refid="classgraphene_1_1db_1_1secondary__index_1a7818dbe861f44645884766c3b125856d">about_to_modify</reimplements>
         <param>
           <type>const <ref refid="classgraphene_1_1db_1_1object" kindref="compound">object</ref> &amp;</type>
@@ -123,6 +130,7 @@
         <definition>void graphene::chain::balances_by_account_index::object_modified</definition>
         <argsstring>(const object &amp;after) override</argsstring>
         <name>object_modified</name>
+        <qualifiedname>graphene::chain::balances_by_account_index::object_modified</qualifiedname>
         <reimplements refid="classgraphene_1_1db_1_1secondary__index_1a3e21e2a429a0993b9c14052451c6d549">object_modified</reimplements>
         <param>
           <type>const <ref refid="classgraphene_1_1db_1_1object" kindref="compound">object</ref> &amp;</type>
@@ -141,6 +149,7 @@
         <definition>const map&lt; asset_id_type, const account_balance_object * &gt; &amp; graphene::chain::balances_by_account_index::get_account_balances</definition>
         <argsstring>(const account_id_type &amp;acct) const</argsstring>
         <name>get_account_balances</name>
+        <qualifiedname>graphene::chain::balances_by_account_index::get_account_balances</qualifiedname>
         <param>
           <type>const account_id_type &amp;</type>
           <declname>acct</declname>
@@ -158,6 +167,7 @@
         <definition>const account_balance_object * graphene::chain::balances_by_account_index::get_account_balance</definition>
         <argsstring>(const account_id_type &amp;acct, const asset_id_type &amp;asset) const</argsstring>
         <name>get_account_balance</name>
+        <qualifiedname>graphene::chain::balances_by_account_index::get_account_balance</qualifiedname>
         <param>
           <type>const account_id_type &amp;</type>
           <declname>acct</declname>
@@ -174,37 +184,37 @@
         </inbodydescription>
         <location file="libraries/chain/include/graphene/chain/account_object.hpp" line="371" column="39" bodyfile="libraries/chain/account_object.cpp" bodystart="301" bodyend="308"/>
       </memberdef>
-      </sectiondef>
+    </sectiondef>
     <briefdescription>
 <para>This secondary index will allow fast access to the balance objects that belonging to an account. </para>
     </briefdescription>
     <detaileddescription>
     </detaileddescription>
     <inheritancegraph>
-      <node id="2">
-        <label>graphene::db::secondary_index</label>
-        <link refid="classgraphene_1_1db_1_1secondary__index"/>
-      </node>
       <node id="1">
         <label>graphene::chain::balances_by_account_index</label>
         <link refid="classgraphene_1_1chain_1_1balances__by__account__index"/>
         <childnode refid="2" relation="public-inheritance">
         </childnode>
+      </node>
+      <node id="2">
+        <label>graphene::db::secondary_index</label>
+        <link refid="classgraphene_1_1db_1_1secondary__index"/>
       </node>
     </inheritancegraph>
     <collaborationgraph>
-      <node id="2">
-        <label>graphene::db::secondary_index</label>
-        <link refid="classgraphene_1_1db_1_1secondary__index"/>
-      </node>
       <node id="1">
         <label>graphene::chain::balances_by_account_index</label>
         <link refid="classgraphene_1_1chain_1_1balances__by__account__index"/>
         <childnode refid="2" relation="public-inheritance">
         </childnode>
       </node>
+      <node id="2">
+        <label>graphene::db::secondary_index</label>
+        <link refid="classgraphene_1_1db_1_1secondary__index"/>
+      </node>
     </collaborationgraph>
-    <location file="libraries/chain/include/graphene/chain/account_object.hpp" line="362" column="1" bodyfile="libraries/chain/include/graphene/chain/account_object.hpp" bodystart="361" bodyend="381"/>
+    <location file="libraries/chain/include/graphene/chain/account_object.hpp" line="361" column="4" bodyfile="libraries/chain/include/graphene/chain/account_object.hpp" bodystart="362" bodyend="381"/>
     <listofallmembers>
       <member refid="classgraphene_1_1chain_1_1balances__by__account__index_1ae8d313e9878995bd04ae05fc89e5297a" prot="public" virt="virtual"><scope>graphene::chain::balances_by_account_index</scope><name>about_to_modify</name></member>
       <member refid="classgraphene_1_1chain_1_1balances__by__account__index_1a02eb8d7d258cb6718c2e97807f32946b" prot="private" virt="non-virtual"><scope>graphene::chain::balances_by_account_index</scope><name>balances</name></member>

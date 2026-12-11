@@ -1,14 +1,15 @@
 <?xml version='1.0' encoding='UTF-8' standalone='no'?>
-<doxygen xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="compound.xsd" version="1.8.17">
+<doxygen xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="compound.xsd" version="1.9.8" xml:lang="en-US">
   <compounddef id="classfc_1_1mapped__region" kind="class" language="C++" prot="public">
     <compoundname>fc::mapped_region</compoundname>
     <includes refid="file__mapping_8hpp" local="no">file_mapping.hpp</includes>
-      <sectiondef kind="private-attrib">
+    <sectiondef kind="private-attrib">
       <memberdef kind="variable" id="classfc_1_1mapped__region_1af9a03469d86b47e253f49c2951c05089" prot="private" static="no" mutable="no">
         <type><ref refid="classfc_1_1fwd" kindref="compound">fc::fwd</ref>&lt; boost::interprocess::mapped_region, 40 &gt;</type>
         <definition>fc::fwd&lt;boost::interprocess::mapped_region,40&gt; fc::mapped_region::my</definition>
         <argsstring></argsstring>
         <name>my</name>
+        <qualifiedname>fc::mapped_region::my</qualifiedname>
         <briefdescription>
         </briefdescription>
         <detaileddescription>
@@ -17,13 +18,14 @@
         </inbodydescription>
         <location file="libraries/fc/include/fc/interprocess/file_mapping.hpp" line="41" column="15" bodyfile="libraries/fc/include/fc/interprocess/file_mapping.hpp" bodystart="41" bodyend="-1"/>
       </memberdef>
-      </sectiondef>
-      <sectiondef kind="public-func">
+    </sectiondef>
+    <sectiondef kind="public-func">
       <memberdef kind="function" id="classfc_1_1mapped__region_1a8f87bf8cb960123feef9b013a623715a" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
         <type></type>
         <definition>fc::mapped_region::mapped_region</definition>
         <argsstring>(const file_mapping &amp;fm, mode_t m, uint64_t start, size_t size)</argsstring>
         <name>mapped_region</name>
+        <qualifiedname>fc::mapped_region::mapped_region</qualifiedname>
         <param>
           <type>const <ref refid="classfc_1_1file__mapping" kindref="compound">file_mapping</ref> &amp;</type>
           <declname>fm</declname>
@@ -53,6 +55,7 @@
         <definition>fc::mapped_region::mapped_region</definition>
         <argsstring>(const file_mapping &amp;fm, mode_t m)</argsstring>
         <name>mapped_region</name>
+        <qualifiedname>fc::mapped_region::mapped_region</qualifiedname>
         <param>
           <type>const <ref refid="classfc_1_1file__mapping" kindref="compound">file_mapping</ref> &amp;</type>
           <declname>fm</declname>
@@ -74,6 +77,7 @@
         <definition>fc::mapped_region::~mapped_region</definition>
         <argsstring>()</argsstring>
         <name>~mapped_region</name>
+        <qualifiedname>fc::mapped_region::~mapped_region</qualifiedname>
         <briefdescription>
         </briefdescription>
         <detaileddescription>
@@ -87,6 +91,7 @@
         <definition>void fc::mapped_region::flush</definition>
         <argsstring>()</argsstring>
         <name>flush</name>
+        <qualifiedname>fc::mapped_region::flush</qualifiedname>
         <briefdescription>
         </briefdescription>
         <detaileddescription>
@@ -100,6 +105,7 @@
         <definition>void * fc::mapped_region::get_address</definition>
         <argsstring>() const</argsstring>
         <name>get_address</name>
+        <qualifiedname>fc::mapped_region::get_address</qualifiedname>
         <briefdescription>
         </briefdescription>
         <detaileddescription>
@@ -113,6 +119,7 @@
         <definition>size_t fc::mapped_region::get_size</definition>
         <argsstring>() const</argsstring>
         <name>get_size</name>
+        <qualifiedname>fc::mapped_region::get_size</qualifiedname>
         <briefdescription>
         </briefdescription>
         <detaileddescription>
@@ -121,12 +128,12 @@
         </inbodydescription>
         <location file="libraries/fc/include/fc/interprocess/file_mapping.hpp" line="39" column="14" bodyfile="libraries/fc/src/interprocess/file_mapping.cpp" bodystart="37" bodyend="40"/>
       </memberdef>
-      </sectiondef>
+    </sectiondef>
     <briefdescription>
     </briefdescription>
     <detaileddescription>
     </detaileddescription>
-    <location file="libraries/fc/include/fc/interprocess/file_mapping.hpp" line="32" column="22" bodyfile="libraries/fc/include/fc/interprocess/file_mapping.hpp" bodystart="32" bodyend="42"/>
+    <location file="libraries/fc/include/fc/interprocess/file_mapping.hpp" line="32" column="3" bodyfile="libraries/fc/include/fc/interprocess/file_mapping.hpp" bodystart="32" bodyend="42"/>
     <listofallmembers>
       <member refid="classfc_1_1mapped__region_1a12ba94b8e57ff75abbf7cfd1ade01a84" prot="public" virt="non-virtual"><scope>fc::mapped_region</scope><name>flush</name></member>
       <member refid="classfc_1_1mapped__region_1ae4c454063de929a27170d91e8c332ac6" prot="public" virt="non-virtual"><scope>fc::mapped_region</scope><name>get_address</name></member>

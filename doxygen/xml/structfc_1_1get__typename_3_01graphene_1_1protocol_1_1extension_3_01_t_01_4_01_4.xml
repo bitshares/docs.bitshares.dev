@@ -1,5 +1,5 @@
 <?xml version='1.0' encoding='UTF-8' standalone='no'?>
-<doxygen xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="compound.xsd" version="1.8.17">
+<doxygen xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="compound.xsd" version="1.9.8" xml:lang="en-US">
   <compounddef id="structfc_1_1get__typename_3_01graphene_1_1protocol_1_1extension_3_01_t_01_4_01_4" kind="struct" language="C++" prot="public">
     <compoundname>fc::get_typename&lt; graphene::protocol::extension&lt; T &gt; &gt;</compoundname>
     <includes refid="ext_8hpp" local="no">ext.hpp</includes>
@@ -8,12 +8,13 @@
         <type>typename T</type>
       </param>
     </templateparamlist>
-      <sectiondef kind="public-static-func">
-      <memberdef kind="function" id="structfc_1_1get__typename_3_01graphene_1_1protocol_1_1extension_3_01_t_01_4_01_4_1a1cddc39fc66cc84e40fb87c95d42af82" prot="public" static="yes" const="no" explicit="no" inline="yes" virt="non-virtual">
+    <sectiondef kind="public-static-func">
+      <memberdef kind="function" id="structfc_1_1get__typename_3_01graphene_1_1protocol_1_1extension_3_01_t_01_4_01_4_1ab5f7d407e466f7feef62b16513081396" prot="public" static="yes" const="no" explicit="no" inline="yes" virt="non-virtual">
         <type>const char *</type>
-        <definition>static const char* fc::get_typename&lt; graphene::protocol::extension&lt; T &gt; &gt;::name</definition>
+        <definition>static const char * fc::get_typename&lt; graphene::protocol::extension&lt; T &gt; &gt;::name</definition>
         <argsstring>()</argsstring>
         <name>name</name>
+        <qualifiedname>fc::get_typename&lt; graphene::protocol::extension&lt; T &gt; &gt;::name</qualifiedname>
         <briefdescription>
         </briefdescription>
         <detaileddescription>
@@ -22,14 +23,14 @@
         </inbodydescription>
         <location file="libraries/protocol/include/graphene/protocol/ext.hpp" line="236" column="22" bodyfile="libraries/protocol/include/graphene/protocol/ext.hpp" bodystart="236" bodyend="241"/>
       </memberdef>
-      </sectiondef>
+    </sectiondef>
     <briefdescription>
     </briefdescription>
     <detaileddescription>
     </detaileddescription>
-    <location file="libraries/protocol/include/graphene/protocol/ext.hpp" line="235" column="1" bodyfile="libraries/protocol/include/graphene/protocol/ext.hpp" bodystart="234" bodyend="242"/>
+    <location file="libraries/protocol/include/graphene/protocol/ext.hpp" line="234" column="11" bodyfile="libraries/protocol/include/graphene/protocol/ext.hpp" bodystart="235" bodyend="242"/>
     <listofallmembers>
-      <member refid="structfc_1_1get__typename_3_01graphene_1_1protocol_1_1extension_3_01_t_01_4_01_4_1a1cddc39fc66cc84e40fb87c95d42af82" prot="public" virt="non-virtual"><scope>fc::get_typename&lt; graphene::protocol::extension&lt; T &gt; &gt;</scope><name>name</name></member>
+      <member refid="structfc_1_1get__typename_3_01graphene_1_1protocol_1_1extension_3_01_t_01_4_01_4_1ab5f7d407e466f7feef62b16513081396" prot="public" virt="non-virtual"><scope>fc::get_typename&lt; graphene::protocol::extension&lt; T &gt; &gt;</scope><name>name</name></member>
     </listofallmembers>
   </compounddef>
 </doxygen>

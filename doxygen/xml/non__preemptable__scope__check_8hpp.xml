@@ -1,5 +1,5 @@
 <?xml version='1.0' encoding='UTF-8' standalone='no'?>
-<doxygen xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="compound.xsd" version="1.8.17">
+<doxygen xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="compound.xsd" version="1.9.8" xml:lang="en-US">
   <compounddef id="non__preemptable__scope__check_8hpp" kind="file" language="C++">
     <compoundname>non_preemptable_scope_check.hpp</compoundname>
     <includes refid="time_8hpp" local="no">fc/time.hpp</includes>
@@ -7,120 +7,38 @@
     <includedby refid="non__preemptable__scope__check_8cpp" local="no">libraries/fc/src/thread/non_preemptable_scope_check.cpp</includedby>
     <includedby refid="node_8cpp" local="no">libraries/net/node.cpp</includedby>
     <incdepgraph>
-      <node id="1">
-        <label>libraries/fc/include/fc/thread/non_preemptable_scope_check.hpp</label>
-        <link refid="non__preemptable__scope__check_8hpp"/>
-        <childnode refid="2" relation="include">
-        </childnode>
-        <childnode refid="32" relation="include">
-        </childnode>
-      </node>
-      <node id="31">
-        <label>functional</label>
-      </node>
-      <node id="15">
-        <label>boost/preprocessor/seq/seq.hpp</label>
-      </node>
-      <node id="29">
+      <node id="30">
         <label>fc/config.hpp</label>
         <link refid="fc_2include_2fc_2config_8hpp"/>
       </node>
-      <node id="6">
-        <label>assert.h</label>
-      </node>
-      <node id="11">
-        <label>boost/lexical_cast.hpp</label>
-      </node>
-      <node id="9">
-        <label>fc/string.hpp</label>
-        <link refid="string_8hpp"/>
-        <childnode refid="10" relation="include">
-        </childnode>
-        <childnode refid="5" relation="include">
-        </childnode>
-        <childnode refid="4" relation="include">
-        </childnode>
-      </node>
-      <node id="3">
-        <label>stdint.h</label>
-      </node>
-      <node id="10">
-        <label>fc/fwd.hpp</label>
-        <link refid="fwd_8hpp"/>
-      </node>
-      <node id="32">
-        <label>fc/thread/spin_yield_lock.hpp</label>
-        <link refid="spin__yield__lock_8hpp"/>
-      </node>
-      <node id="4">
-        <label>string</label>
-      </node>
-      <node id="22">
-        <label>map</label>
-      </node>
-      <node id="30">
-        <label>fc/reflect/typelist.hpp</label>
-        <link refid="typelist_8hpp"/>
-        <childnode refid="18" relation="include">
-        </childnode>
-        <childnode refid="31" relation="include">
-        </childnode>
-      </node>
-      <node id="16">
-        <label>boost/preprocessor/stringize.hpp</label>
-      </node>
-      <node id="14">
-        <label>boost/preprocessor/seq/size.hpp</label>
-      </node>
-      <node id="28">
-        <label>boost/interprocess/containers/vector.hpp</label>
-      </node>
-      <node id="25">
+      <node id="26">
         <label>fc/container/flat_fwd.hpp</label>
         <link refid="flat__fwd_8hpp"/>
-        <childnode refid="26" relation="include">
-        </childnode>
         <childnode refid="27" relation="include">
         </childnode>
         <childnode refid="28" relation="include">
         </childnode>
         <childnode refid="29" relation="include">
         </childnode>
-      </node>
-      <node id="19">
-        <label>fc/reflect/typename.hpp</label>
-        <link refid="typename_8hpp"/>
-        <childnode refid="20" relation="include">
-        </childnode>
-        <childnode refid="21" relation="include">
-        </childnode>
-        <childnode refid="22" relation="include">
-        </childnode>
-        <childnode refid="23" relation="include">
-        </childnode>
-        <childnode refid="4" relation="include">
-        </childnode>
-        <childnode refid="24" relation="include">
-        </childnode>
-        <childnode refid="5" relation="include">
-        </childnode>
-        <childnode refid="9" relation="include">
-        </childnode>
-        <childnode refid="25" relation="include">
+        <childnode refid="30" relation="include">
         </childnode>
       </node>
-      <node id="17">
-        <label>string.h</label>
+      <node id="10">
+        <label>fc/fwd.hpp</label>
+        <link refid="fwd_8hpp"/>
       </node>
-      <node id="27">
-        <label>boost/container/flat_set.hpp</label>
+      <node id="5">
+        <label>fc/optional.hpp</label>
+        <link refid="optional_8hpp"/>
+        <childnode refid="6" relation="include">
+        </childnode>
+        <childnode refid="7" relation="include">
+        </childnode>
       </node>
       <node id="8">
         <label>fc/reflect/reflect.hpp</label>
         <link refid="reflect_8hpp"/>
         <childnode refid="9" relation="include">
-        </childnode>
-        <childnode refid="11" relation="include">
         </childnode>
         <childnode refid="12" relation="include">
         </childnode>
@@ -132,48 +50,72 @@
         </childnode>
         <childnode refid="16" relation="include">
         </childnode>
-        <childnode refid="3" relation="include">
-        </childnode>
         <childnode refid="17" relation="include">
+        </childnode>
+        <childnode refid="3" relation="include">
         </childnode>
         <childnode refid="18" relation="include">
         </childnode>
         <childnode refid="19" relation="include">
         </childnode>
-        <childnode refid="30" relation="include">
+        <childnode refid="20" relation="include">
+        </childnode>
+        <childnode refid="31" relation="include">
         </childnode>
       </node>
-      <node id="24">
-        <label>vector</label>
-      </node>
-      <node id="7">
-        <label>utility</label>
+      <node id="31">
+        <label>fc/reflect/typelist.hpp</label>
+        <link refid="typelist_8hpp"/>
+        <childnode refid="19" relation="include">
+        </childnode>
+        <childnode refid="32" relation="include">
+        </childnode>
       </node>
       <node id="20">
-        <label>array</label>
-      </node>
-      <node id="21">
-        <label>deque</label>
-      </node>
-      <node id="5">
-        <label>fc/optional.hpp</label>
-        <link refid="optional_8hpp"/>
-        <childnode refid="6" relation="include">
+        <label>fc/reflect/typename.hpp</label>
+        <link refid="typename_8hpp"/>
+        <childnode refid="21" relation="include">
         </childnode>
-        <childnode refid="7" relation="include">
+        <childnode refid="22" relation="include">
+        </childnode>
+        <childnode refid="23" relation="include">
+        </childnode>
+        <childnode refid="24" relation="include">
+        </childnode>
+        <childnode refid="4" relation="include">
+        </childnode>
+        <childnode refid="25" relation="include">
+        </childnode>
+        <childnode refid="5" relation="include">
+        </childnode>
+        <childnode refid="9" relation="include">
+        </childnode>
+        <childnode refid="26" relation="include">
         </childnode>
       </node>
-      <node id="13">
-        <label>boost/preprocessor/seq/enum.hpp</label>
+      <node id="9">
+        <label>fc/string.hpp</label>
+        <link refid="string_8hpp"/>
+        <childnode refid="10" relation="include">
+        </childnode>
+        <childnode refid="5" relation="include">
+        </childnode>
+        <childnode refid="4" relation="include">
+        </childnode>
+        <childnode refid="11" relation="include">
+        </childnode>
       </node>
-      <node id="26">
-        <label>boost/container/flat_map.hpp</label>
+      <node id="1">
+        <label>libraries/fc/include/fc/thread/non_preemptable_scope_check.hpp</label>
+        <link refid="non__preemptable__scope__check_8hpp"/>
+        <childnode refid="2" relation="include">
+        </childnode>
+        <childnode refid="33" relation="include">
+        </childnode>
       </node>
-      <node id="18">
-        <label>type_traits</label>
-      </node>
-      <node id="23">
-        <label>set</label>
+      <node id="33">
+        <label>fc/thread/spin_yield_lock.hpp</label>
+        <link refid="spin__yield__lock_8hpp"/>
       </node>
       <node id="2">
         <label>fc/time.hpp</label>
@@ -187,8 +129,71 @@
         <childnode refid="8" relation="include">
         </childnode>
       </node>
+      <node id="21">
+        <label>array</label>
+      </node>
+      <node id="6">
+        <label>assert.h</label>
+      </node>
+      <node id="27">
+        <label>boost/container/flat_map.hpp</label>
+      </node>
+      <node id="28">
+        <label>boost/container/flat_set.hpp</label>
+      </node>
+      <node id="29">
+        <label>boost/interprocess/containers/vector.hpp</label>
+      </node>
       <node id="12">
+        <label>boost/lexical_cast.hpp</label>
+      </node>
+      <node id="14">
+        <label>boost/preprocessor/seq/enum.hpp</label>
+      </node>
+      <node id="13">
         <label>boost/preprocessor/seq/for_each.hpp</label>
+      </node>
+      <node id="16">
+        <label>boost/preprocessor/seq/seq.hpp</label>
+      </node>
+      <node id="15">
+        <label>boost/preprocessor/seq/size.hpp</label>
+      </node>
+      <node id="17">
+        <label>boost/preprocessor/stringize.hpp</label>
+      </node>
+      <node id="11">
+        <label>cstdint</label>
+      </node>
+      <node id="22">
+        <label>deque</label>
+      </node>
+      <node id="32">
+        <label>functional</label>
+      </node>
+      <node id="23">
+        <label>map</label>
+      </node>
+      <node id="24">
+        <label>set</label>
+      </node>
+      <node id="3">
+        <label>stdint.h</label>
+      </node>
+      <node id="4">
+        <label>string</label>
+      </node>
+      <node id="18">
+        <label>string.h</label>
+      </node>
+      <node id="19">
+        <label>type_traits</label>
+      </node>
+      <node id="7">
+        <label>utility</label>
+      </node>
+      <node id="25">
+        <label>vector</label>
       </node>
     </incdepgraph>
     <invincdepgraph>
@@ -211,7 +216,7 @@
     </invincdepgraph>
     <innerclass refid="classfc_1_1non__preemptable__scope__check" prot="public">fc::non_preemptable_scope_check</innerclass>
     <innernamespace refid="namespacefc">fc</innernamespace>
-      <sectiondef kind="define">
+    <sectiondef kind="define">
       <memberdef kind="define" id="non__preemptable__scope__check_8hpp_1a46397a84d4848e076623297f0731b56e" prot="public" static="no">
         <name>FC_NON_PREEMPTABLE_SCOPE_COMBINE_HELPER</name>
         <param><defname>x</defname></param>
@@ -250,7 +255,7 @@
         </inbodydescription>
         <location file="libraries/fc/include/fc/thread/non_preemptable_scope_check.hpp" line="23" column="11" bodyfile="libraries/fc/include/fc/thread/non_preemptable_scope_check.hpp" bodystart="23" bodyend="-1"/>
       </memberdef>
-      </sectiondef>
+    </sectiondef>
     <briefdescription>
     </briefdescription>
     <detaileddescription>

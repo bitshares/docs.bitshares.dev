@@ -1,5 +1,5 @@
 <?xml version='1.0' encoding='UTF-8' standalone='no'?>
-<doxygen xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="compound.xsd" version="1.8.17">
+<doxygen xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="compound.xsd" version="1.9.8" xml:lang="en-US">
   <compounddef id="namespacegraphene_1_1chain_1_1detail" kind="namespace" language="C++">
     <compoundname>graphene::chain::detail</compoundname>
     <innerclass refid="structgraphene_1_1chain_1_1detail_1_1get__impacted__account__visitor" prot="public">graphene::chain::detail::get_impacted_account_visitor</innerclass>
@@ -10,12 +10,13 @@
     <innerclass refid="structgraphene_1_1chain_1_1detail_1_1vesting__balance__object__hash" prot="public">graphene::chain::detail::vesting_balance_object_hash</innerclass>
     <innerclass refid="structgraphene_1_1chain_1_1detail_1_1vote__recalc__options" prot="public">graphene::chain::detail::vote_recalc_options</innerclass>
     <innerclass refid="structgraphene_1_1chain_1_1detail_1_1vote__recalc__times" prot="public">graphene::chain::detail::vote_recalc_times</innerclass>
-      <sectiondef kind="func">
+    <sectiondef kind="func">
       <memberdef kind="function" id="namespacegraphene_1_1chain_1_1detail_1a5a92e5ab7f01d91df215f1f915b0cf46" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
         <type>void</type>
         <definition>void graphene::chain::detail::check_asset_options_hf_1774</definition>
         <argsstring>(const fc::time_point_sec &amp;block_time, const asset_options &amp;options)</argsstring>
         <name>check_asset_options_hf_1774</name>
+        <qualifiedname>graphene::chain::detail::check_asset_options_hf_1774</qualifiedname>
         <param>
           <type>const <ref refid="classfc_1_1time__point__sec" kindref="compound">fc::time_point_sec</ref> &amp;</type>
           <declname>block_time</declname>
@@ -37,6 +38,7 @@
         <definition>void graphene::chain::detail::check_bitasset_options_hf_bsip74</definition>
         <argsstring>(const fc::time_point_sec &amp;block_time, const bitasset_options &amp;options)</argsstring>
         <name>check_bitasset_options_hf_bsip74</name>
+        <qualifiedname>graphene::chain::detail::check_bitasset_options_hf_bsip74</qualifiedname>
         <param>
           <type>const <ref refid="classfc_1_1time__point__sec" kindref="compound">fc::time_point_sec</ref> &amp;</type>
           <declname>block_time</declname>
@@ -58,6 +60,7 @@
         <definition>void graphene::chain::detail::check_asset_options_hf_bsip81</definition>
         <argsstring>(const fc::time_point_sec &amp;block_time, const asset_options &amp;options)</argsstring>
         <name>check_asset_options_hf_bsip81</name>
+        <qualifiedname>graphene::chain::detail::check_asset_options_hf_bsip81</qualifiedname>
         <param>
           <type>const <ref refid="classfc_1_1time__point__sec" kindref="compound">fc::time_point_sec</ref> &amp;</type>
           <declname>block_time</declname>
@@ -79,6 +82,7 @@
         <definition>void graphene::chain::detail::check_asset_options_hf_bsip_48_75</definition>
         <argsstring>(const fc::time_point_sec &amp;block_time, const asset_options &amp;options)</argsstring>
         <name>check_asset_options_hf_bsip_48_75</name>
+        <qualifiedname>graphene::chain::detail::check_asset_options_hf_bsip_48_75</qualifiedname>
         <param>
           <type>const <ref refid="classfc_1_1time__point__sec" kindref="compound">fc::time_point_sec</ref> &amp;</type>
           <declname>block_time</declname>
@@ -100,6 +104,7 @@
         <definition>void graphene::chain::detail::check_bitasset_options_hf_bsip_48_75</definition>
         <argsstring>(const fc::time_point_sec &amp;block_time, const bitasset_options &amp;options)</argsstring>
         <name>check_bitasset_options_hf_bsip_48_75</name>
+        <qualifiedname>graphene::chain::detail::check_bitasset_options_hf_bsip_48_75</qualifiedname>
         <param>
           <type>const <ref refid="classfc_1_1time__point__sec" kindref="compound">fc::time_point_sec</ref> &amp;</type>
           <declname>block_time</declname>
@@ -121,6 +126,7 @@
         <definition>void graphene::chain::detail::check_asset_update_extensions_hf_bsip_48_75</definition>
         <argsstring>(const fc::time_point_sec &amp;block_time, const asset_update_operation::ext &amp;extensions)</argsstring>
         <name>check_asset_update_extensions_hf_bsip_48_75</name>
+        <qualifiedname>graphene::chain::detail::check_asset_update_extensions_hf_bsip_48_75</qualifiedname>
         <param>
           <type>const <ref refid="classfc_1_1time__point__sec" kindref="compound">fc::time_point_sec</ref> &amp;</type>
           <declname>block_time</declname>
@@ -142,6 +148,7 @@
         <definition>void graphene::chain::detail::check_asset_publish_feed_extensions_hf_bsip77</definition>
         <argsstring>(const fc::time_point_sec &amp;block_time, const asset_publish_feed_operation::ext &amp;extensions)</argsstring>
         <name>check_asset_publish_feed_extensions_hf_bsip77</name>
+        <qualifiedname>graphene::chain::detail::check_asset_publish_feed_extensions_hf_bsip77</qualifiedname>
         <param>
           <type>const <ref refid="classfc_1_1time__point__sec" kindref="compound">fc::time_point_sec</ref> &amp;</type>
           <declname>block_time</declname>
@@ -163,6 +170,7 @@
         <definition>void graphene::chain::detail::check_bitasset_options_hf_bsip77</definition>
         <argsstring>(const fc::time_point_sec &amp;block_time, const bitasset_options &amp;options)</argsstring>
         <name>check_bitasset_options_hf_bsip77</name>
+        <qualifiedname>graphene::chain::detail::check_bitasset_options_hf_bsip77</qualifiedname>
         <param>
           <type>const <ref refid="classfc_1_1time__point__sec" kindref="compound">fc::time_point_sec</ref> &amp;</type>
           <declname>block_time</declname>
@@ -184,6 +192,7 @@
         <definition>void graphene::chain::detail::check_bitasset_options_hf_bsip87</definition>
         <argsstring>(const fc::time_point_sec &amp;block_time, const bitasset_options &amp;options)</argsstring>
         <name>check_bitasset_options_hf_bsip87</name>
+        <qualifiedname>graphene::chain::detail::check_bitasset_options_hf_bsip87</qualifiedname>
         <param>
           <type>const <ref refid="classfc_1_1time__point__sec" kindref="compound">fc::time_point_sec</ref> &amp;</type>
           <declname>block_time</declname>
@@ -205,6 +214,7 @@
         <definition>void graphene::chain::detail::check_asset_claim_fees_hardfork_87_74_collatfee</definition>
         <argsstring>(const fc::time_point_sec &amp;block_time, const asset_claim_fees_operation &amp;op)</argsstring>
         <name>check_asset_claim_fees_hardfork_87_74_collatfee</name>
+        <qualifiedname>graphene::chain::detail::check_asset_claim_fees_hardfork_87_74_collatfee</qualifiedname>
         <param>
           <type>const <ref refid="classfc_1_1time__point__sec" kindref="compound">fc::time_point_sec</ref> &amp;</type>
           <declname>block_time</declname>
@@ -226,6 +236,7 @@
         <definition>void graphene::chain::detail::check_asset_options_hf_core2281</definition>
         <argsstring>(const fc::time_point_sec &amp;next_maint_time, const asset_options &amp;options)</argsstring>
         <name>check_asset_options_hf_core2281</name>
+        <qualifiedname>graphene::chain::detail::check_asset_options_hf_core2281</qualifiedname>
         <param>
           <type>const <ref refid="classfc_1_1time__point__sec" kindref="compound">fc::time_point_sec</ref> &amp;</type>
           <declname>next_maint_time</declname>
@@ -247,6 +258,7 @@
         <definition>void graphene::chain::detail::check_asset_options_hf_core2467</definition>
         <argsstring>(const fc::time_point_sec &amp;next_maint_time, const asset_options &amp;options)</argsstring>
         <name>check_asset_options_hf_core2467</name>
+        <qualifiedname>graphene::chain::detail::check_asset_options_hf_core2467</qualifiedname>
         <param>
           <type>const <ref refid="classfc_1_1time__point__sec" kindref="compound">fc::time_point_sec</ref> &amp;</type>
           <declname>next_maint_time</declname>
@@ -268,6 +280,7 @@
         <definition>void graphene::chain::detail::check_bitasset_opts_hf_core2467</definition>
         <argsstring>(const fc::time_point_sec &amp;next_maint_time, const bitasset_options &amp;options)</argsstring>
         <name>check_bitasset_opts_hf_core2467</name>
+        <qualifiedname>graphene::chain::detail::check_bitasset_opts_hf_core2467</qualifiedname>
         <param>
           <type>const <ref refid="classfc_1_1time__point__sec" kindref="compound">fc::time_point_sec</ref> &amp;</type>
           <declname>next_maint_time</declname>
@@ -289,6 +302,7 @@
         <definition>share_type graphene::chain::detail::calculate_percent</definition>
         <argsstring>(const share_type &amp;value, uint16_t percent)</argsstring>
         <name>calculate_percent</name>
+        <qualifiedname>graphene::chain::detail::calculate_percent</qualifiedname>
         <param>
           <type>const <ref refid="namespacegraphene_1_1protocol_1a69b2104c1c11eed2d17bd29b86713347" kindref="member">share_type</ref> &amp;</type>
           <declname>value</declname>
@@ -310,6 +324,7 @@
         <definition>void graphene::chain::detail::check_htlc_create_hf_bsip64</definition>
         <argsstring>(const fc::time_point_sec &amp;block_time, const htlc_create_operation &amp;op, const asset_object &amp;asset_to_transfer)</argsstring>
         <name>check_htlc_create_hf_bsip64</name>
+        <qualifiedname>graphene::chain::detail::check_htlc_create_hf_bsip64</qualifiedname>
         <param>
           <type>const <ref refid="classfc_1_1time__point__sec" kindref="compound">fc::time_point_sec</ref> &amp;</type>
           <declname>block_time</declname>
@@ -335,6 +350,7 @@
         <definition>void graphene::chain::detail::check_htlc_redeem_hf_bsip64</definition>
         <argsstring>(const fc::time_point_sec &amp;block_time, const htlc_redeem_operation &amp;op, const htlc_object *htlc_obj)</argsstring>
         <name>check_htlc_redeem_hf_bsip64</name>
+        <qualifiedname>graphene::chain::detail::check_htlc_redeem_hf_bsip64</qualifiedname>
         <param>
           <type>const <ref refid="classfc_1_1time__point__sec" kindref="compound">fc::time_point_sec</ref> &amp;</type>
           <declname>block_time</declname>
@@ -365,6 +381,7 @@
         <definition>void graphene::chain::detail::with_skip_flags</definition>
         <argsstring>(database &amp;db, uint32_t skip_flags, Lambda callback)</argsstring>
         <name>with_skip_flags</name>
+        <qualifiedname>graphene::chain::detail::with_skip_flags</qualifiedname>
         <param>
           <type><ref refid="classgraphene_1_1chain_1_1database" kindref="compound">database</ref> &amp;</type>
           <declname>db</declname>
@@ -396,6 +413,7 @@
         <definition>void graphene::chain::detail::without_pending_transactions</definition>
         <argsstring>(database &amp;db, std::vector&lt; processed_transaction &gt; &amp;&amp;pending_transactions, Lambda callback)</argsstring>
         <name>without_pending_transactions</name>
+        <qualifiedname>graphene::chain::detail::without_pending_transactions</qualifiedname>
         <param>
           <type><ref refid="classgraphene_1_1chain_1_1database" kindref="compound">database</ref> &amp;</type>
           <declname>db</declname>
@@ -423,6 +441,7 @@
         <definition>bool graphene::chain::detail::_is_authorized_asset</definition>
         <argsstring>(const database &amp;d, const account_object &amp;acct, const asset_object &amp;asset_obj)</argsstring>
         <name>_is_authorized_asset</name>
+        <qualifiedname>graphene::chain::detail::_is_authorized_asset</qualifiedname>
         <param>
           <type>const <ref refid="classgraphene_1_1chain_1_1database" kindref="compound">database</ref> &amp;</type>
           <declname>d</declname>
@@ -448,6 +467,7 @@
         <definition>uint64_t graphene::chain::detail::vbo_mfs_hash</definition>
         <argsstring>(const account_id_type &amp;account_id, const asset_id_type &amp;asset_id)</argsstring>
         <name>vbo_mfs_hash</name>
+        <qualifiedname>graphene::chain::detail::vbo_mfs_hash</qualifiedname>
         <param>
           <type>const account_id_type &amp;</type>
           <declname>account_id</declname>
@@ -465,11 +485,11 @@
         </inbodydescription>
         <location file="libraries/chain/include/graphene/chain/vesting_balance_object.hpp" line="204" column="20" bodyfile="libraries/chain/include/graphene/chain/vesting_balance_object.hpp" bodystart="204" bodyend="207"/>
       </memberdef>
-      </sectiondef>
+    </sectiondef>
     <briefdescription>
     </briefdescription>
     <detaileddescription>
     </detaileddescription>
-    <location file="libraries/chain/asset_evaluator.cpp" line="36" column="16"/>
+    <location file="libraries/chain/asset_evaluator.cpp" line="36" column="1"/>
   </compounddef>
 </doxygen>

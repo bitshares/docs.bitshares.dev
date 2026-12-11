@@ -1,5 +1,5 @@
 <?xml version='1.0' encoding='UTF-8' standalone='no'?>
-<doxygen xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="compound.xsd" version="1.8.17">
+<doxygen xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="compound.xsd" version="1.9.8" xml:lang="en-US">
   <compounddef id="classfc_1_1enum__type" kind="class" language="C++" prot="public">
     <compoundname>fc::enum_type</compoundname>
     <includes refid="enum__type_8hpp" local="no">enum_type.hpp</includes>
@@ -11,12 +11,13 @@
         <type>typename EnumType</type>
       </param>
     </templateparamlist>
-      <sectiondef kind="public-attrib">
+    <sectiondef kind="public-attrib">
       <memberdef kind="variable" id="classfc_1_1enum__type_1a8b0e6540d17ce2ef92a0255af066f78f" prot="public" static="no" mutable="no">
         <type>EnumType</type>
         <definition>EnumType fc::enum_type&lt; IntType, EnumType &gt;::value</definition>
         <argsstring></argsstring>
         <name>value</name>
+        <qualifiedname>fc::enum_type::value</qualifiedname>
         <briefdescription>
         </briefdescription>
         <detaileddescription>
@@ -25,13 +26,14 @@
         </inbodydescription>
         <location file="libraries/fc/include/fc/io/enum_type.hpp" line="46" column="16" bodyfile="libraries/fc/include/fc/io/enum_type.hpp" bodystart="46" bodyend="-1"/>
       </memberdef>
-      </sectiondef>
-      <sectiondef kind="public-func">
+    </sectiondef>
+    <sectiondef kind="public-func">
       <memberdef kind="function" id="classfc_1_1enum__type_1a3078b4135df95e31bfc2ae29c1ee5faf" prot="public" static="no" const="no" explicit="no" inline="yes" virt="non-virtual">
         <type></type>
         <definition>fc::enum_type&lt; IntType, EnumType &gt;::enum_type</definition>
         <argsstring>(EnumType t)</argsstring>
         <name>enum_type</name>
+        <qualifiedname>fc::enum_type::enum_type</qualifiedname>
         <param>
           <type>EnumType</type>
           <declname>t</declname>
@@ -49,6 +51,7 @@
         <definition>fc::enum_type&lt; IntType, EnumType &gt;::enum_type</definition>
         <argsstring>(IntType t)</argsstring>
         <name>enum_type</name>
+        <qualifiedname>fc::enum_type::enum_type</qualifiedname>
         <param>
           <type>IntType</type>
           <declname>t</declname>
@@ -66,6 +69,7 @@
         <definition>fc::enum_type&lt; IntType, EnumType &gt;::enum_type</definition>
         <argsstring>()</argsstring>
         <name>enum_type</name>
+        <qualifiedname>fc::enum_type::enum_type</qualifiedname>
         <briefdescription>
         </briefdescription>
         <detaileddescription>
@@ -79,6 +83,7 @@
         <definition>fc::enum_type&lt; IntType, EnumType &gt;::operator IntType</definition>
         <argsstring>() const</argsstring>
         <name>operator IntType</name>
+        <qualifiedname>fc::enum_type::operator IntType</qualifiedname>
         <briefdescription>
         </briefdescription>
         <detaileddescription>
@@ -92,6 +97,7 @@
         <definition>fc::enum_type&lt; IntType, EnumType &gt;::operator EnumType</definition>
         <argsstring>() const</argsstring>
         <name>operator EnumType</name>
+        <qualifiedname>fc::enum_type::operator EnumType</qualifiedname>
         <briefdescription>
         </briefdescription>
         <detaileddescription>
@@ -105,6 +111,7 @@
         <definition>fc::enum_type&lt; IntType, EnumType &gt;::operator std::string</definition>
         <argsstring>() const</argsstring>
         <name>operator std::string</name>
+        <qualifiedname>fc::enum_type::string</qualifiedname>
         <briefdescription>
         </briefdescription>
         <detaileddescription>
@@ -113,11 +120,12 @@
         </inbodydescription>
         <location file="libraries/fc/include/fc/io/enum_type.hpp" line="22" column="7" bodyfile="libraries/fc/include/fc/io/enum_type.hpp" bodystart="22" bodyend="22"/>
       </memberdef>
-      <memberdef kind="function" id="classfc_1_1enum__type_1ae9f685bb1a3400f4ba16cec4ad1f0b89" prot="public" static="no" const="no" explicit="no" inline="yes" virt="non-virtual">
+      <memberdef kind="function" id="classfc_1_1enum__type_1a3d0b952618fbafbeba55ba80ec5d8bd6" prot="public" static="no" const="no" explicit="no" inline="yes" virt="non-virtual">
         <type><ref refid="classfc_1_1enum__type" kindref="compound">enum_type</ref> &amp;</type>
-        <definition>enum_type&amp; fc::enum_type&lt; IntType, EnumType &gt;::operator=</definition>
+        <definition>enum_type &amp; fc::enum_type&lt; IntType, EnumType &gt;::operator=</definition>
         <argsstring>(IntType i)</argsstring>
         <name>operator=</name>
+        <qualifiedname>fc::enum_type::operator=</qualifiedname>
         <param>
           <type>IntType</type>
           <declname>i</declname>
@@ -130,11 +138,12 @@
         </inbodydescription>
         <location file="libraries/fc/include/fc/io/enum_type.hpp" line="24" column="17" bodyfile="libraries/fc/include/fc/io/enum_type.hpp" bodystart="24" bodyend="24"/>
       </memberdef>
-      <memberdef kind="function" id="classfc_1_1enum__type_1a10fec0ad3f736434b38d15cfd37ad10b" prot="public" static="no" const="no" explicit="no" inline="yes" virt="non-virtual">
+      <memberdef kind="function" id="classfc_1_1enum__type_1ae57edbc7caec6ff7a2d31dce1474b9bc" prot="public" static="no" const="no" explicit="no" inline="yes" virt="non-virtual">
         <type><ref refid="classfc_1_1enum__type" kindref="compound">enum_type</ref> &amp;</type>
-        <definition>enum_type&amp; fc::enum_type&lt; IntType, EnumType &gt;::operator=</definition>
+        <definition>enum_type &amp; fc::enum_type&lt; IntType, EnumType &gt;::operator=</definition>
         <argsstring>(EnumType i)</argsstring>
         <name>operator=</name>
+        <qualifiedname>fc::enum_type::operator=</qualifiedname>
         <param>
           <type>EnumType</type>
           <declname>i</declname>
@@ -152,6 +161,7 @@
         <definition>bool fc::enum_type&lt; IntType, EnumType &gt;::operator&lt;</definition>
         <argsstring>(EnumType i) const</argsstring>
         <name>operator&lt;</name>
+        <qualifiedname>fc::enum_type::operator&lt;</qualifiedname>
         <param>
           <type>EnumType</type>
           <declname>i</declname>
@@ -169,6 +179,7 @@
         <definition>bool fc::enum_type&lt; IntType, EnumType &gt;::operator&gt;</definition>
         <argsstring>(EnumType i) const</argsstring>
         <name>operator&gt;</name>
+        <qualifiedname>fc::enum_type::operator&gt;</qualifiedname>
         <param>
           <type>EnumType</type>
           <declname>i</declname>
@@ -186,6 +197,7 @@
         <definition>bool fc::enum_type&lt; IntType, EnumType &gt;::operator&lt;</definition>
         <argsstring>(const enum_type &amp;e) const</argsstring>
         <name>operator&lt;</name>
+        <qualifiedname>fc::enum_type::operator&lt;</qualifiedname>
         <param>
           <type>const <ref refid="classfc_1_1enum__type" kindref="compound">enum_type</ref> &amp;</type>
           <declname>e</declname>
@@ -203,6 +215,7 @@
         <definition>bool fc::enum_type&lt; IntType, EnumType &gt;::operator&gt;</definition>
         <argsstring>(const enum_type &amp;e) const</argsstring>
         <name>operator&gt;</name>
+        <qualifiedname>fc::enum_type::operator&gt;</qualifiedname>
         <param>
           <type>const <ref refid="classfc_1_1enum__type" kindref="compound">enum_type</ref> &amp;</type>
           <declname>e</declname>
@@ -220,6 +233,7 @@
         <definition>bool fc::enum_type&lt; IntType, EnumType &gt;::operator&lt;=</definition>
         <argsstring>(const enum_type &amp;e) const</argsstring>
         <name>operator&lt;=</name>
+        <qualifiedname>fc::enum_type::operator&lt;=</qualifiedname>
         <param>
           <type>const <ref refid="classfc_1_1enum__type" kindref="compound">enum_type</ref> &amp;</type>
           <declname>e</declname>
@@ -237,6 +251,7 @@
         <definition>bool fc::enum_type&lt; IntType, EnumType &gt;::operator&gt;=</definition>
         <argsstring>(const enum_type &amp;e) const</argsstring>
         <name>operator&gt;=</name>
+        <qualifiedname>fc::enum_type::operator&gt;=</qualifiedname>
         <param>
           <type>const <ref refid="classfc_1_1enum__type" kindref="compound">enum_type</ref> &amp;</type>
           <declname>e</declname>
@@ -249,13 +264,14 @@
         </inbodydescription>
         <location file="libraries/fc/include/fc/io/enum_type.hpp" line="33" column="12" bodyfile="libraries/fc/include/fc/io/enum_type.hpp" bodystart="33" bodyend="33"/>
       </memberdef>
-      </sectiondef>
-      <sectiondef kind="friend">
+    </sectiondef>
+    <sectiondef kind="friend">
       <memberdef kind="friend" id="classfc_1_1enum__type_1af1bbc088779a537daf544ab3633eeba2" prot="public" static="no" const="no" explicit="no" inline="yes" virt="non-virtual">
-        <type>friend bool</type>
+        <type>bool</type>
         <definition>bool operator==</definition>
         <argsstring>(const enum_type &amp;e, IntType i)</argsstring>
         <name>operator==</name>
+        <qualifiedname>fc::enum_type::operator==</qualifiedname>
         <param>
           <type>const <ref refid="classfc_1_1enum__type" kindref="compound">enum_type</ref> &amp;</type>
           <declname>e</declname>
@@ -273,10 +289,11 @@
         <location file="libraries/fc/include/fc/io/enum_type.hpp" line="35" column="19" bodyfile="libraries/fc/include/fc/io/enum_type.hpp" bodystart="35" bodyend="35"/>
       </memberdef>
       <memberdef kind="friend" id="classfc_1_1enum__type_1a1ffc7cb32cd9a60afb25a6e2f7d1034e" prot="public" static="no" const="no" explicit="no" inline="yes" virt="non-virtual">
-        <type>friend bool</type>
+        <type>bool</type>
         <definition>bool operator==</definition>
         <argsstring>(const enum_type &amp;e, EnumType i)</argsstring>
         <name>operator==</name>
+        <qualifiedname>fc::enum_type::operator==</qualifiedname>
         <param>
           <type>const <ref refid="classfc_1_1enum__type" kindref="compound">enum_type</ref> &amp;</type>
           <declname>e</declname>
@@ -294,10 +311,11 @@
         <location file="libraries/fc/include/fc/io/enum_type.hpp" line="36" column="19" bodyfile="libraries/fc/include/fc/io/enum_type.hpp" bodystart="36" bodyend="36"/>
       </memberdef>
       <memberdef kind="friend" id="classfc_1_1enum__type_1a091a7d971ad168253c3ef16098064da1" prot="public" static="no" const="no" explicit="no" inline="yes" virt="non-virtual">
-        <type>friend bool</type>
+        <type>bool</type>
         <definition>bool operator==</definition>
         <argsstring>(const enum_type &amp;e, const enum_type &amp;i)</argsstring>
         <name>operator==</name>
+        <qualifiedname>fc::enum_type::operator==</qualifiedname>
         <param>
           <type>const <ref refid="classfc_1_1enum__type" kindref="compound">enum_type</ref> &amp;</type>
           <declname>e</declname>
@@ -315,10 +333,11 @@
         <location file="libraries/fc/include/fc/io/enum_type.hpp" line="38" column="19" bodyfile="libraries/fc/include/fc/io/enum_type.hpp" bodystart="38" bodyend="38"/>
       </memberdef>
       <memberdef kind="friend" id="classfc_1_1enum__type_1a2a5c6a3beea82066bc45bbc444258875" prot="public" static="no" const="no" explicit="no" inline="yes" virt="non-virtual">
-        <type>friend bool</type>
+        <type>bool</type>
         <definition>bool operator==</definition>
         <argsstring>(IntType i, const enum_type &amp;e)</argsstring>
         <name>operator==</name>
+        <qualifiedname>fc::enum_type::operator==</qualifiedname>
         <param>
           <type>IntType</type>
           <declname>i</declname>
@@ -336,10 +355,11 @@
         <location file="libraries/fc/include/fc/io/enum_type.hpp" line="39" column="19" bodyfile="libraries/fc/include/fc/io/enum_type.hpp" bodystart="39" bodyend="39"/>
       </memberdef>
       <memberdef kind="friend" id="classfc_1_1enum__type_1a0dd0e3d86ccff831757ff6a3cc8f1065" prot="public" static="no" const="no" explicit="no" inline="yes" virt="non-virtual">
-        <type>friend bool</type>
+        <type>bool</type>
         <definition>bool operator==</definition>
         <argsstring>(EnumType i, const enum_type &amp;e)</argsstring>
         <name>operator==</name>
+        <qualifiedname>fc::enum_type::operator==</qualifiedname>
         <param>
           <type>EnumType</type>
           <declname>i</declname>
@@ -357,10 +377,11 @@
         <location file="libraries/fc/include/fc/io/enum_type.hpp" line="40" column="19" bodyfile="libraries/fc/include/fc/io/enum_type.hpp" bodystart="40" bodyend="40"/>
       </memberdef>
       <memberdef kind="friend" id="classfc_1_1enum__type_1aadc1d927dadd114ca02a7193d626e2e8" prot="public" static="no" const="no" explicit="no" inline="yes" virt="non-virtual">
-        <type>friend bool</type>
+        <type>bool</type>
         <definition>bool operator!=</definition>
         <argsstring>(const enum_type &amp;e, IntType i)</argsstring>
         <name>operator!=</name>
+        <qualifiedname>fc::enum_type::operator!=</qualifiedname>
         <param>
           <type>const <ref refid="classfc_1_1enum__type" kindref="compound">enum_type</ref> &amp;</type>
           <declname>e</declname>
@@ -378,10 +399,11 @@
         <location file="libraries/fc/include/fc/io/enum_type.hpp" line="42" column="19" bodyfile="libraries/fc/include/fc/io/enum_type.hpp" bodystart="42" bodyend="42"/>
       </memberdef>
       <memberdef kind="friend" id="classfc_1_1enum__type_1a30df5bfcf9438a7970e0a839ee9ae896" prot="public" static="no" const="no" explicit="no" inline="yes" virt="non-virtual">
-        <type>friend bool</type>
+        <type>bool</type>
         <definition>bool operator!=</definition>
         <argsstring>(const enum_type &amp;e, EnumType i)</argsstring>
         <name>operator!=</name>
+        <qualifiedname>fc::enum_type::operator!=</qualifiedname>
         <param>
           <type>const <ref refid="classfc_1_1enum__type" kindref="compound">enum_type</ref> &amp;</type>
           <declname>e</declname>
@@ -399,10 +421,11 @@
         <location file="libraries/fc/include/fc/io/enum_type.hpp" line="43" column="19" bodyfile="libraries/fc/include/fc/io/enum_type.hpp" bodystart="43" bodyend="43"/>
       </memberdef>
       <memberdef kind="friend" id="classfc_1_1enum__type_1aa80e65e65577bc8d4f01cd633218cd8e" prot="public" static="no" const="no" explicit="no" inline="yes" virt="non-virtual">
-        <type>friend bool</type>
+        <type>bool</type>
         <definition>bool operator!=</definition>
         <argsstring>(const enum_type &amp;e, const enum_type &amp;i)</argsstring>
         <name>operator!=</name>
+        <qualifiedname>fc::enum_type::operator!=</qualifiedname>
         <param>
           <type>const <ref refid="classfc_1_1enum__type" kindref="compound">enum_type</ref> &amp;</type>
           <declname>e</declname>
@@ -419,12 +442,12 @@
         </inbodydescription>
         <location file="libraries/fc/include/fc/io/enum_type.hpp" line="44" column="19" bodyfile="libraries/fc/include/fc/io/enum_type.hpp" bodystart="44" bodyend="44"/>
       </memberdef>
-      </sectiondef>
+    </sectiondef>
     <briefdescription>
     </briefdescription>
     <detaileddescription>
     </detaileddescription>
-    <location file="libraries/fc/include/fc/io/enum_type.hpp" line="10" column="1" bodyfile="libraries/fc/include/fc/io/enum_type.hpp" bodystart="9" bodyend="47"/>
+    <location file="libraries/fc/include/fc/io/enum_type.hpp" line="9" column="3" bodyfile="libraries/fc/include/fc/io/enum_type.hpp" bodystart="10" bodyend="47"/>
     <listofallmembers>
       <member refid="classfc_1_1enum__type_1a3078b4135df95e31bfc2ae29c1ee5faf" prot="public" virt="non-virtual"><scope>fc::enum_type</scope><name>enum_type</name></member>
       <member refid="classfc_1_1enum__type_1ad8d102851f090f6ff22523a56b187262" prot="public" virt="non-virtual"><scope>fc::enum_type</scope><name>enum_type</name></member>
@@ -438,8 +461,8 @@
       <member refid="classfc_1_1enum__type_1a948ee1bc590e651c2d42dda538bb4522" prot="public" virt="non-virtual"><scope>fc::enum_type</scope><name>operator&lt;</name></member>
       <member refid="classfc_1_1enum__type_1a7c681516050d6eceac8a0c571f72500e" prot="public" virt="non-virtual"><scope>fc::enum_type</scope><name>operator&lt;</name></member>
       <member refid="classfc_1_1enum__type_1a53f9929b8853c133181f296c8a6c6d58" prot="public" virt="non-virtual"><scope>fc::enum_type</scope><name>operator&lt;=</name></member>
-      <member refid="classfc_1_1enum__type_1ae9f685bb1a3400f4ba16cec4ad1f0b89" prot="public" virt="non-virtual"><scope>fc::enum_type</scope><name>operator=</name></member>
-      <member refid="classfc_1_1enum__type_1a10fec0ad3f736434b38d15cfd37ad10b" prot="public" virt="non-virtual"><scope>fc::enum_type</scope><name>operator=</name></member>
+      <member refid="classfc_1_1enum__type_1a3d0b952618fbafbeba55ba80ec5d8bd6" prot="public" virt="non-virtual"><scope>fc::enum_type</scope><name>operator=</name></member>
+      <member refid="classfc_1_1enum__type_1ae57edbc7caec6ff7a2d31dce1474b9bc" prot="public" virt="non-virtual"><scope>fc::enum_type</scope><name>operator=</name></member>
       <member refid="classfc_1_1enum__type_1af1bbc088779a537daf544ab3633eeba2" prot="public" virt="non-virtual"><scope>fc::enum_type</scope><name>operator==</name></member>
       <member refid="classfc_1_1enum__type_1a1ffc7cb32cd9a60afb25a6e2f7d1034e" prot="public" virt="non-virtual"><scope>fc::enum_type</scope><name>operator==</name></member>
       <member refid="classfc_1_1enum__type_1a091a7d971ad168253c3ef16098064da1" prot="public" virt="non-virtual"><scope>fc::enum_type</scope><name>operator==</name></member>

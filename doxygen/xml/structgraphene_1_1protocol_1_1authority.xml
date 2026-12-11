@@ -1,12 +1,13 @@
 <?xml version='1.0' encoding='UTF-8' standalone='no'?>
-<doxygen xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="compound.xsd" version="1.8.17">
+<doxygen xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="compound.xsd" version="1.9.8" xml:lang="en-US">
   <compounddef id="structgraphene_1_1protocol_1_1authority" kind="class" language="C++" prot="public">
     <compoundname>graphene::protocol::authority</compoundname>
     <includes refid="authority_8hpp" local="no">authority.hpp</includes>
-      <sectiondef kind="public-type">
+    <sectiondef kind="public-type">
       <memberdef kind="enum" id="structgraphene_1_1protocol_1_1authority_1abec2499d61c1985d82dc5f813d215afe" prot="public" static="no" strong="no">
         <type></type>
         <name>classification</name>
+        <qualifiedname>graphene::protocol::authority::classification</qualifiedname>
         <enumvalue id="structgraphene_1_1protocol_1_1authority_1abec2499d61c1985d82dc5f813d215afeaccf81a6be02015f8eac5075e8cb6f964" prot="public">
           <name>owner</name>
           <initializer>= 0</initializer>
@@ -39,15 +40,16 @@
         </detaileddescription>
         <inbodydescription>
         </inbodydescription>
-        <location file="libraries/protocol/include/graphene/protocol/authority.hpp" line="45" column="1" bodyfile="libraries/protocol/include/graphene/protocol/authority.hpp" bodystart="44" bodyend="51"/>
+        <location file="libraries/protocol/include/graphene/protocol/authority.hpp" line="44" column="7" bodyfile="libraries/protocol/include/graphene/protocol/authority.hpp" bodystart="45" bodyend="51"/>
       </memberdef>
-      </sectiondef>
-      <sectiondef kind="public-attrib">
+    </sectiondef>
+    <sectiondef kind="public-attrib">
       <memberdef kind="variable" id="structgraphene_1_1protocol_1_1authority_1ab504013ac93031171d91165ca420c1f1" prot="public" static="no" mutable="no">
         <type>uint32_t</type>
         <definition>uint32_t graphene::protocol::authority::weight_threshold</definition>
         <argsstring></argsstring>
         <name>weight_threshold</name>
+        <qualifiedname>graphene::protocol::authority::weight_threshold</qualifiedname>
         <initializer>= 0</initializer>
         <briefdescription>
         </briefdescription>
@@ -62,6 +64,7 @@
         <definition>flat_map&lt;account_id_type,weight_type&gt; graphene::protocol::authority::account_auths</definition>
         <argsstring></argsstring>
         <name>account_auths</name>
+        <qualifiedname>graphene::protocol::authority::account_auths</qualifiedname>
         <briefdescription>
         </briefdescription>
         <detaileddescription>
@@ -75,6 +78,7 @@
         <definition>flat_map&lt;public_key_type,weight_type&gt; graphene::protocol::authority::key_auths</definition>
         <argsstring></argsstring>
         <name>key_auths</name>
+        <qualifiedname>graphene::protocol::authority::key_auths</qualifiedname>
         <briefdescription>
         </briefdescription>
         <detaileddescription>
@@ -88,6 +92,7 @@
         <definition>flat_map&lt;address,weight_type&gt; graphene::protocol::authority::address_auths</definition>
         <argsstring></argsstring>
         <name>address_auths</name>
+        <qualifiedname>graphene::protocol::authority::address_auths</qualifiedname>
         <briefdescription>
         </briefdescription>
         <detaileddescription>
@@ -97,13 +102,14 @@
         </inbodydescription>
         <location file="libraries/protocol/include/graphene/protocol/authority.hpp" line="123" column="24" bodyfile="libraries/protocol/include/graphene/protocol/authority.hpp" bodystart="123" bodyend="-1"/>
       </memberdef>
-      </sectiondef>
-      <sectiondef kind="public-func">
+    </sectiondef>
+    <sectiondef kind="public-func">
       <memberdef kind="function" id="structgraphene_1_1protocol_1_1authority_1ab0a44cdb0a87c7762cb9e2652d30730a" prot="public" static="no" const="no" explicit="no" inline="yes" virt="non-virtual">
         <type></type>
         <definition>graphene::protocol::authority::authority</definition>
         <argsstring>()</argsstring>
         <name>authority</name>
+        <qualifiedname>graphene::protocol::authority::authority</qualifiedname>
         <briefdescription>
         </briefdescription>
         <detaileddescription>
@@ -124,6 +130,7 @@
         <definition>graphene::protocol::authority::authority</definition>
         <argsstring>(uint32_t threshhold, Args... auths)</argsstring>
         <name>authority</name>
+        <qualifiedname>graphene::protocol::authority::authority</qualifiedname>
         <param>
           <type>uint32_t</type>
           <declname>threshhold</declname>
@@ -145,6 +152,7 @@
         <definition>void graphene::protocol::authority::add_authority</definition>
         <argsstring>(const public_key_type &amp;k, weight_type w)</argsstring>
         <name>add_authority</name>
+        <qualifiedname>graphene::protocol::authority::add_authority</qualifiedname>
         <param>
           <type>const <ref refid="structgraphene_1_1protocol_1_1public__key__type" kindref="compound">public_key_type</ref> &amp;</type>
           <declname>k</declname>
@@ -166,6 +174,7 @@
         <definition>void graphene::protocol::authority::add_authority</definition>
         <argsstring>(const address &amp;k, weight_type w)</argsstring>
         <name>add_authority</name>
+        <qualifiedname>graphene::protocol::authority::add_authority</qualifiedname>
         <param>
           <type>const <ref refid="classgraphene_1_1protocol_1_1address" kindref="compound">address</ref> &amp;</type>
           <declname>k</declname>
@@ -187,6 +196,7 @@
         <definition>void graphene::protocol::authority::add_authority</definition>
         <argsstring>(account_id_type k, weight_type w)</argsstring>
         <name>add_authority</name>
+        <qualifiedname>graphene::protocol::authority::add_authority</qualifiedname>
         <param>
           <type>account_id_type</type>
           <declname>k</declname>
@@ -208,6 +218,7 @@
         <definition>bool graphene::protocol::authority::is_impossible</definition>
         <argsstring>() const</argsstring>
         <name>is_impossible</name>
+        <qualifiedname>graphene::protocol::authority::is_impossible</qualifiedname>
         <briefdescription>
         </briefdescription>
         <detaileddescription>
@@ -226,6 +237,7 @@
         <definition>void graphene::protocol::authority::add_authorities</definition>
         <argsstring>(AuthType k, weight_type w)</argsstring>
         <name>add_authorities</name>
+        <qualifiedname>graphene::protocol::authority::add_authorities</qualifiedname>
         <param>
           <type>AuthType</type>
           <declname>k</declname>
@@ -257,6 +269,7 @@
         <definition>void graphene::protocol::authority::add_authorities</definition>
         <argsstring>(AuthType k, weight_type w, Args... auths)</argsstring>
         <name>add_authorities</name>
+        <qualifiedname>graphene::protocol::authority::add_authorities</qualifiedname>
         <param>
           <type>AuthType</type>
           <declname>k</declname>
@@ -277,11 +290,12 @@
         </inbodydescription>
         <location file="libraries/protocol/include/graphene/protocol/authority.hpp" line="79" column="12" bodyfile="libraries/protocol/include/graphene/protocol/authority.hpp" bodystart="79" bodyend="83"/>
       </memberdef>
-      <memberdef kind="function" id="structgraphene_1_1protocol_1_1authority_1a135c7a034efeaddf387067e4bae61556" prot="public" static="no" const="yes" explicit="no" inline="yes" virt="non-virtual">
+      <memberdef kind="function" id="structgraphene_1_1protocol_1_1authority_1ab8892d87e0f81dff7d56bf8d788e8d0e" prot="public" static="no" const="yes" explicit="no" inline="yes" virt="non-virtual">
         <type>vector&lt; <ref refid="structgraphene_1_1protocol_1_1public__key__type" kindref="compound">public_key_type</ref> &gt;</type>
-        <definition>vector&lt;public_key_type&gt; graphene::protocol::authority::get_keys</definition>
+        <definition>vector&lt; public_key_type &gt; graphene::protocol::authority::get_keys</definition>
         <argsstring>() const</argsstring>
         <name>get_keys</name>
+        <qualifiedname>graphene::protocol::authority::get_keys</qualifiedname>
         <briefdescription>
         </briefdescription>
         <detaileddescription>
@@ -290,11 +304,12 @@
         </inbodydescription>
         <location file="libraries/protocol/include/graphene/protocol/authority.hpp" line="85" column="14" bodyfile="libraries/protocol/include/graphene/protocol/authority.hpp" bodystart="85" bodyend="92"/>
       </memberdef>
-      <memberdef kind="function" id="structgraphene_1_1protocol_1_1authority_1af3f2d121675377cb6297a13f0bf8f840" prot="public" static="no" const="yes" explicit="no" inline="yes" virt="non-virtual">
+      <memberdef kind="function" id="structgraphene_1_1protocol_1_1authority_1a4b1723fd81cc51ca10c673d1eb1ddc42" prot="public" static="no" const="yes" explicit="no" inline="yes" virt="non-virtual">
         <type>vector&lt; <ref refid="classgraphene_1_1protocol_1_1address" kindref="compound">address</ref> &gt;</type>
-        <definition>vector&lt;address&gt; graphene::protocol::authority::get_addresses</definition>
+        <definition>vector&lt; address &gt; graphene::protocol::authority::get_addresses</definition>
         <argsstring>() const</argsstring>
         <name>get_addresses</name>
+        <qualifiedname>graphene::protocol::authority::get_addresses</qualifiedname>
         <briefdescription>
         </briefdescription>
         <detaileddescription>
@@ -308,6 +323,7 @@
         <definition>uint32_t graphene::protocol::authority::num_auths</definition>
         <argsstring>() const</argsstring>
         <name>num_auths</name>
+        <qualifiedname>graphene::protocol::authority::num_auths</qualifiedname>
         <briefdescription>
         </briefdescription>
         <detaileddescription>
@@ -321,6 +337,7 @@
         <definition>void graphene::protocol::authority::clear</definition>
         <argsstring>()</argsstring>
         <name>clear</name>
+        <qualifiedname>graphene::protocol::authority::clear</qualifiedname>
         <briefdescription>
         </briefdescription>
         <detaileddescription>
@@ -329,13 +346,14 @@
         </inbodydescription>
         <location file="libraries/protocol/include/graphene/protocol/authority.hpp" line="112" column="16" bodyfile="libraries/protocol/include/graphene/protocol/authority.hpp" bodystart="112" bodyend="112"/>
       </memberdef>
-      </sectiondef>
-      <sectiondef kind="friend">
+    </sectiondef>
+    <sectiondef kind="friend">
       <memberdef kind="friend" id="structgraphene_1_1protocol_1_1authority_1aafe64f981f46eedbd895177a6ab55d1a" prot="public" static="no" const="no" explicit="no" inline="yes" virt="non-virtual">
-        <type>friend bool</type>
+        <type>bool</type>
         <definition>bool operator==</definition>
         <argsstring>(const authority &amp;a, const authority &amp;b)</argsstring>
         <name>operator==</name>
+        <qualifiedname>graphene::protocol::authority::operator==</qualifiedname>
         <param>
           <type>const <ref refid="structgraphene_1_1protocol_1_1authority" kindref="compound">authority</ref> &amp;</type>
           <declname>a</declname>
@@ -353,10 +371,11 @@
         <location file="libraries/protocol/include/graphene/protocol/authority.hpp" line="103" column="19" bodyfile="libraries/protocol/include/graphene/protocol/authority.hpp" bodystart="103" bodyend="109"/>
       </memberdef>
       <memberdef kind="friend" id="structgraphene_1_1protocol_1_1authority_1abfd99394a29d339d5993bad9e46ac755" prot="public" static="no" const="no" explicit="no" inline="yes" virt="non-virtual">
-        <type>friend bool</type>
+        <type>bool</type>
         <definition>bool operator!=</definition>
         <argsstring>(const authority &amp;a, const authority &amp;b)</argsstring>
         <name>operator!=</name>
+        <qualifiedname>graphene::protocol::authority::operator!=</qualifiedname>
         <param>
           <type>const <ref refid="structgraphene_1_1protocol_1_1authority" kindref="compound">authority</ref> &amp;</type>
           <declname>a</declname>
@@ -373,13 +392,14 @@
         </inbodydescription>
         <location file="libraries/protocol/include/graphene/protocol/authority.hpp" line="110" column="19" bodyfile="libraries/protocol/include/graphene/protocol/authority.hpp" bodystart="110" bodyend="110"/>
       </memberdef>
-      </sectiondef>
-      <sectiondef kind="public-static-func">
+    </sectiondef>
+    <sectiondef kind="public-static-func">
       <memberdef kind="function" id="structgraphene_1_1protocol_1_1authority_1aff31e881be6ffad2c863fdb0d51b3cdb" prot="public" static="yes" const="no" explicit="no" inline="yes" virt="non-virtual">
         <type><ref refid="structgraphene_1_1protocol_1_1authority" kindref="compound">authority</ref></type>
         <definition>static authority graphene::protocol::authority::null_authority</definition>
         <argsstring>()</argsstring>
         <name>null_authority</name>
+        <qualifiedname>graphene::protocol::authority::null_authority</qualifiedname>
         <briefdescription>
         </briefdescription>
         <detaileddescription>
@@ -388,37 +408,37 @@
         </inbodydescription>
         <location file="libraries/protocol/include/graphene/protocol/authority.hpp" line="114" column="24" bodyfile="libraries/protocol/include/graphene/protocol/authority.hpp" bodystart="114" bodyend="117"/>
       </memberdef>
-      </sectiondef>
+    </sectiondef>
     <briefdescription>
 <para>Identifies a weighted set of keys and accounts that must approve operations. </para>
     </briefdescription>
     <detaileddescription>
     </detaileddescription>
     <collaborationgraph>
+      <node id="2">
+        <label>flat_map&lt; account_id_type, weight_type &gt;</label>
+      </node>
       <node id="4">
         <label>flat_map&lt; graphene::protocol::address, weight_type &gt;</label>
       </node>
-      <node id="2">
+      <node id="3">
         <label>flat_map&lt; graphene::protocol::public_key_type, weight_type &gt;</label>
       </node>
       <node id="1">
         <label>graphene::protocol::authority</label>
         <link refid="structgraphene_1_1protocol_1_1authority"/>
         <childnode refid="2" relation="usage">
-          <edgelabel>key_auths</edgelabel>
+          <edgelabel>account_auths</edgelabel>
         </childnode>
         <childnode refid="3" relation="usage">
-          <edgelabel>account_auths</edgelabel>
+          <edgelabel>key_auths</edgelabel>
         </childnode>
         <childnode refid="4" relation="usage">
           <edgelabel>address_auths</edgelabel>
         </childnode>
       </node>
-      <node id="3">
-        <label>flat_map&lt; account_id_type, weight_type &gt;</label>
-      </node>
     </collaborationgraph>
-    <location file="libraries/protocol/include/graphene/protocol/authority.hpp" line="35" column="1" bodyfile="libraries/protocol/include/graphene/protocol/authority.hpp" bodystart="34" bodyend="124"/>
+    <location file="libraries/protocol/include/graphene/protocol/authority.hpp" line="34" column="4" bodyfile="libraries/protocol/include/graphene/protocol/authority.hpp" bodystart="35" bodyend="124"/>
     <listofallmembers>
       <member refid="structgraphene_1_1protocol_1_1authority_1ada649699d59f2a424a140eff8da5e103" prot="public" virt="non-virtual"><scope>graphene::protocol::authority</scope><name>account_auths</name></member>
       <member refid="structgraphene_1_1protocol_1_1authority_1abec2499d61c1985d82dc5f813d215afea58ca5ea57ed99eab9665bf4589273c99" prot="public" virt="non-virtual"><scope>graphene::protocol::authority</scope><name>active</name></member>
@@ -432,8 +452,8 @@
       <member refid="structgraphene_1_1protocol_1_1authority_1a60c9b298de5688ade655d232314bac13" prot="public" virt="non-virtual"><scope>graphene::protocol::authority</scope><name>authority</name></member>
       <member refid="structgraphene_1_1protocol_1_1authority_1abec2499d61c1985d82dc5f813d215afe" prot="public" virt="non-virtual"><scope>graphene::protocol::authority</scope><name>classification</name></member>
       <member refid="structgraphene_1_1protocol_1_1authority_1aa90e4efc8f6d9e89c03d8b57cefa7c39" prot="public" virt="non-virtual"><scope>graphene::protocol::authority</scope><name>clear</name></member>
-      <member refid="structgraphene_1_1protocol_1_1authority_1af3f2d121675377cb6297a13f0bf8f840" prot="public" virt="non-virtual"><scope>graphene::protocol::authority</scope><name>get_addresses</name></member>
-      <member refid="structgraphene_1_1protocol_1_1authority_1a135c7a034efeaddf387067e4bae61556" prot="public" virt="non-virtual"><scope>graphene::protocol::authority</scope><name>get_keys</name></member>
+      <member refid="structgraphene_1_1protocol_1_1authority_1a4b1723fd81cc51ca10c673d1eb1ddc42" prot="public" virt="non-virtual"><scope>graphene::protocol::authority</scope><name>get_addresses</name></member>
+      <member refid="structgraphene_1_1protocol_1_1authority_1ab8892d87e0f81dff7d56bf8d788e8d0e" prot="public" virt="non-virtual"><scope>graphene::protocol::authority</scope><name>get_keys</name></member>
       <member refid="structgraphene_1_1protocol_1_1authority_1afc6c0a7b51208dc62c6a034bec523ae7" prot="public" virt="non-virtual"><scope>graphene::protocol::authority</scope><name>is_impossible</name></member>
       <member refid="structgraphene_1_1protocol_1_1authority_1abec2499d61c1985d82dc5f813d215afea0854439d661dc1988097237c99942da4" prot="public" virt="non-virtual"><scope>graphene::protocol::authority</scope><name>key</name></member>
       <member refid="structgraphene_1_1protocol_1_1authority_1ac9f99785f7790c9b8c05039b9bbb8d82" prot="public" virt="non-virtual"><scope>graphene::protocol::authority</scope><name>key_auths</name></member>

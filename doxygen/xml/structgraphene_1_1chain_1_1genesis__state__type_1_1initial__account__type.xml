@@ -1,14 +1,15 @@
 <?xml version='1.0' encoding='UTF-8' standalone='no'?>
-<doxygen xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="compound.xsd" version="1.8.17">
+<doxygen xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="compound.xsd" version="1.9.8" xml:lang="en-US">
   <compounddef id="structgraphene_1_1chain_1_1genesis__state__type_1_1initial__account__type" kind="struct" language="C++" prot="public">
     <compoundname>graphene::chain::genesis_state_type::initial_account_type</compoundname>
     <includes refid="genesis__state_8hpp" local="no">genesis_state.hpp</includes>
-      <sectiondef kind="public-attrib">
+    <sectiondef kind="public-attrib">
       <memberdef kind="variable" id="structgraphene_1_1chain_1_1genesis__state__type_1_1initial__account__type_1a26fec8f6f577cf2e9abce188155df25c" prot="public" static="no" mutable="no">
         <type>string</type>
         <definition>string graphene::chain::genesis_state_type::initial_account_type::name</definition>
         <argsstring></argsstring>
         <name>name</name>
+        <qualifiedname>graphene::chain::genesis_state_type::initial_account_type::name</qualifiedname>
         <briefdescription>
         </briefdescription>
         <detaileddescription>
@@ -22,6 +23,7 @@
         <definition>public_key_type graphene::chain::genesis_state_type::initial_account_type::owner_key</definition>
         <argsstring></argsstring>
         <name>owner_key</name>
+        <qualifiedname>graphene::chain::genesis_state_type::initial_account_type::owner_key</qualifiedname>
         <briefdescription>
         </briefdescription>
         <detaileddescription>
@@ -35,6 +37,7 @@
         <definition>public_key_type graphene::chain::genesis_state_type::initial_account_type::active_key</definition>
         <argsstring></argsstring>
         <name>active_key</name>
+        <qualifiedname>graphene::chain::genesis_state_type::initial_account_type::active_key</qualifiedname>
         <briefdescription>
         </briefdescription>
         <detaileddescription>
@@ -48,6 +51,7 @@
         <definition>bool graphene::chain::genesis_state_type::initial_account_type::is_lifetime_member</definition>
         <argsstring></argsstring>
         <name>is_lifetime_member</name>
+        <qualifiedname>graphene::chain::genesis_state_type::initial_account_type::is_lifetime_member</qualifiedname>
         <initializer>= false</initializer>
         <briefdescription>
         </briefdescription>
@@ -57,13 +61,14 @@
         </inbodydescription>
         <location file="libraries/chain/include/graphene/chain/genesis_state.hpp" line="54" column="12" bodyfile="libraries/chain/include/graphene/chain/genesis_state.hpp" bodystart="54" bodyend="-1"/>
       </memberdef>
-      </sectiondef>
-      <sectiondef kind="public-func">
+    </sectiondef>
+    <sectiondef kind="public-func">
       <memberdef kind="function" id="structgraphene_1_1chain_1_1genesis__state__type_1_1initial__account__type_1a32f63a3328e3c6ce069cb88ee84095df" prot="public" static="no" const="no" explicit="no" inline="yes" virt="non-virtual">
         <type></type>
         <definition>graphene::chain::genesis_state_type::initial_account_type::initial_account_type</definition>
         <argsstring>(const string &amp;name=string(), const public_key_type &amp;owner_key=public_key_type(), const public_key_type &amp;active_key=public_key_type(), bool is_lifetime_member=false)</argsstring>
         <name>initial_account_type</name>
+        <qualifiedname>graphene::chain::genesis_state_type::initial_account_type::initial_account_type</qualifiedname>
         <param>
           <type>const string &amp;</type>
           <declname>name</declname>
@@ -92,39 +97,39 @@
         </inbodydescription>
         <location file="libraries/chain/include/graphene/chain/genesis_state.hpp" line="42" column="7" bodyfile="libraries/chain/include/graphene/chain/genesis_state.hpp" bodystart="42" bodyend="50"/>
       </memberdef>
-      </sectiondef>
+    </sectiondef>
     <briefdescription>
     </briefdescription>
     <detaileddescription>
     </detaileddescription>
     <collaborationgraph>
-      <node id="4">
-        <label>string</label>
-      </node>
       <node id="1">
         <label>graphene::chain::genesis_state_type::initial_account_type</label>
         <link refid="structgraphene_1_1chain_1_1genesis__state__type_1_1initial__account__type"/>
         <childnode refid="2" relation="usage">
+          <edgelabel>name</edgelabel>
+        </childnode>
+        <childnode refid="3" relation="usage">
           <edgelabel>active_key</edgelabel>
           <edgelabel>owner_key</edgelabel>
         </childnode>
-        <childnode refid="4" relation="usage">
-          <edgelabel>name</edgelabel>
-        </childnode>
       </node>
       <node id="3">
-        <label>fc::zero_initialized_array&lt; unsigned char, 33 &gt;</label>
-        <link refid="classfc_1_1zero__initialized__array"/>
-      </node>
-      <node id="2">
         <label>graphene::protocol::public_key_type</label>
         <link refid="structgraphene_1_1protocol_1_1public__key__type"/>
-        <childnode refid="3" relation="usage">
+        <childnode refid="4" relation="usage">
           <edgelabel>key_data</edgelabel>
         </childnode>
       </node>
+      <node id="2">
+        <label>string</label>
+      </node>
+      <node id="4">
+        <label>fc::zero_initialized_array&lt; unsigned char, 33 &gt;</label>
+        <link refid="classfc_1_1zero__initialized__array"/>
+      </node>
     </collaborationgraph>
-    <location file="libraries/chain/include/graphene/chain/genesis_state.hpp" line="41" column="30" bodyfile="libraries/chain/include/graphene/chain/genesis_state.hpp" bodystart="41" bodyend="55"/>
+    <location file="libraries/chain/include/graphene/chain/genesis_state.hpp" line="41" column="4" bodyfile="libraries/chain/include/graphene/chain/genesis_state.hpp" bodystart="41" bodyend="55"/>
     <listofallmembers>
       <member refid="structgraphene_1_1chain_1_1genesis__state__type_1_1initial__account__type_1a3993d762b5c9027f52b1ad50c6fa4f63" prot="public" virt="non-virtual"><scope>graphene::chain::genesis_state_type::initial_account_type</scope><name>active_key</name></member>
       <member refid="structgraphene_1_1chain_1_1genesis__state__type_1_1initial__account__type_1a32f63a3328e3c6ce069cb88ee84095df" prot="public" virt="non-virtual"><scope>graphene::chain::genesis_state_type::initial_account_type</scope><name>initial_account_type</name></member>

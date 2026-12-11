@@ -1,13 +1,14 @@
 <?xml version='1.0' encoding='UTF-8' standalone='no'?>
-<doxygen xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="compound.xsd" version="1.8.17">
+<doxygen xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="compound.xsd" version="1.9.8" xml:lang="en-US">
   <compounddef id="structfc_1_1openssl__thread__config" kind="struct" language="C++" prot="public">
     <compoundname>fc::openssl_thread_config</compoundname>
-      <sectiondef kind="public-static-attrib">
+    <sectiondef kind="public-static-attrib">
       <memberdef kind="variable" id="structfc_1_1openssl__thread__config_1a6c38e892cd30cbedf987cb42d4b04715" prot="public" static="yes" mutable="no">
         <type>boost::mutex *</type>
         <definition>boost::mutex * fc::openssl_thread_config::openssl_mutexes</definition>
         <argsstring></argsstring>
         <name>openssl_mutexes</name>
+        <qualifiedname>fc::openssl_thread_config::openssl_mutexes</qualifiedname>
         <initializer>= nullptr</initializer>
         <briefdescription>
         </briefdescription>
@@ -17,13 +18,14 @@
         </inbodydescription>
         <location file="libraries/fc/src/crypto/aes.cpp" line="396" column="23" bodyfile="libraries/fc/src/crypto/aes.cpp" bodystart="396" bodyend="-1"/>
       </memberdef>
-      </sectiondef>
-      <sectiondef kind="public-static-func">
+    </sectiondef>
+    <sectiondef kind="public-static-func">
       <memberdef kind="function" id="structfc_1_1openssl__thread__config_1a3eb21f1b5b89756f25f7fca5954ecd1c" prot="public" static="yes" const="no" explicit="no" inline="no" virt="non-virtual">
         <type>unsigned long</type>
         <definition>unsigned long fc::openssl_thread_config::get_thread_id</definition>
         <argsstring>()</argsstring>
         <name>get_thread_id</name>
+        <qualifiedname>fc::openssl_thread_config::get_thread_id</qualifiedname>
         <briefdescription>
         </briefdescription>
         <detaileddescription>
@@ -37,6 +39,7 @@
         <definition>void fc::openssl_thread_config::locking_callback</definition>
         <argsstring>(int mode, int type, const char *file, int line)</argsstring>
         <name>locking_callback</name>
+        <qualifiedname>fc::openssl_thread_config::locking_callback</qualifiedname>
         <param>
           <type>int</type>
           <declname>mode</declname>
@@ -61,13 +64,14 @@
         </inbodydescription>
         <location file="libraries/fc/src/crypto/aes.cpp" line="398" column="15" bodyfile="libraries/fc/src/crypto/aes.cpp" bodystart="415" bodyend="421"/>
       </memberdef>
-      </sectiondef>
-      <sectiondef kind="public-func">
+    </sectiondef>
+    <sectiondef kind="public-func">
       <memberdef kind="function" id="structfc_1_1openssl__thread__config_1a50994941fdfbf77424fe4a244f3a2497" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
         <type></type>
         <definition>fc::openssl_thread_config::openssl_thread_config</definition>
         <argsstring>()</argsstring>
         <name>openssl_thread_config</name>
+        <qualifiedname>fc::openssl_thread_config::openssl_thread_config</qualifiedname>
         <briefdescription>
         </briefdescription>
         <detaileddescription>
@@ -81,6 +85,7 @@
         <definition>fc::openssl_thread_config::~openssl_thread_config</definition>
         <argsstring>()</argsstring>
         <name>~openssl_thread_config</name>
+        <qualifiedname>fc::openssl_thread_config::~openssl_thread_config</qualifiedname>
         <briefdescription>
         </briefdescription>
         <detaileddescription>
@@ -89,12 +94,12 @@
         </inbodydescription>
         <location file="libraries/fc/src/crypto/aes.cpp" line="400" column="3" bodyfile="libraries/fc/src/crypto/aes.cpp" bodystart="437" bodyend="446"/>
       </memberdef>
-      </sectiondef>
+    </sectiondef>
     <briefdescription>
     </briefdescription>
     <detaileddescription>
     </detaileddescription>
-    <location file="libraries/fc/src/crypto/aes.cpp" line="395" column="1" bodyfile="libraries/fc/src/crypto/aes.cpp" bodystart="394" bodyend="401"/>
+    <location file="libraries/fc/src/crypto/aes.cpp" line="394" column="1" bodyfile="libraries/fc/src/crypto/aes.cpp" bodystart="395" bodyend="401"/>
     <listofallmembers>
       <member refid="structfc_1_1openssl__thread__config_1a3eb21f1b5b89756f25f7fca5954ecd1c" prot="public" virt="non-virtual"><scope>fc::openssl_thread_config</scope><name>get_thread_id</name></member>
       <member refid="structfc_1_1openssl__thread__config_1adb225520f8f74a6e33321432cb4b938b" prot="public" virt="non-virtual"><scope>fc::openssl_thread_config</scope><name>locking_callback</name></member>

@@ -1,16 +1,17 @@
 <?xml version='1.0' encoding='UTF-8' standalone='no'?>
-<doxygen xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="compound.xsd" version="1.8.17">
+<doxygen xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="compound.xsd" version="1.9.8" xml:lang="en-US">
   <compounddef id="structgraphene_1_1protocol_1_1withdraw__permission__claim__operation" kind="struct" language="C++" prot="public">
     <compoundname>graphene::protocol::withdraw_permission_claim_operation</compoundname>
     <basecompoundref refid="structgraphene_1_1protocol_1_1base__operation" prot="public" virt="non-virtual">graphene::protocol::base_operation</basecompoundref>
     <includes refid="withdraw__permission_8hpp" local="no">withdraw_permission.hpp</includes>
     <innerclass refid="structgraphene_1_1protocol_1_1withdraw__permission__claim__operation_1_1fee__params__t" prot="public">graphene::protocol::withdraw_permission_claim_operation::fee_params_t</innerclass>
-      <sectiondef kind="public-attrib">
+    <sectiondef kind="public-attrib">
       <memberdef kind="variable" id="structgraphene_1_1protocol_1_1withdraw__permission__claim__operation_1a4782d6b3e6f4151c4dc0d1903d972abd" prot="public" static="no" mutable="no">
         <type><ref refid="structgraphene_1_1protocol_1_1asset" kindref="compound">asset</ref></type>
         <definition>asset graphene::protocol::withdraw_permission_claim_operation::fee</definition>
         <argsstring></argsstring>
         <name>fee</name>
+        <qualifiedname>graphene::protocol::withdraw_permission_claim_operation::fee</qualifiedname>
         <briefdescription>
 <para>Paid by withdraw_to_account. </para>
         </briefdescription>
@@ -25,6 +26,7 @@
         <definition>withdraw_permission_id_type graphene::protocol::withdraw_permission_claim_operation::withdraw_permission</definition>
         <argsstring></argsstring>
         <name>withdraw_permission</name>
+        <qualifiedname>graphene::protocol::withdraw_permission_claim_operation::withdraw_permission</qualifiedname>
         <briefdescription>
 <para>ID of the permission authorizing this withdrawal. </para>
         </briefdescription>
@@ -39,6 +41,7 @@
         <definition>account_id_type graphene::protocol::withdraw_permission_claim_operation::withdraw_from_account</definition>
         <argsstring></argsstring>
         <name>withdraw_from_account</name>
+        <qualifiedname>graphene::protocol::withdraw_permission_claim_operation::withdraw_from_account</qualifiedname>
         <briefdescription>
 <para>Must match withdraw_permission-&gt;withdraw_from_account. </para>
         </briefdescription>
@@ -53,6 +56,7 @@
         <definition>account_id_type graphene::protocol::withdraw_permission_claim_operation::withdraw_to_account</definition>
         <argsstring></argsstring>
         <name>withdraw_to_account</name>
+        <qualifiedname>graphene::protocol::withdraw_permission_claim_operation::withdraw_to_account</qualifiedname>
         <briefdescription>
 <para>Must match withdraw_permision-&gt;authorized_account. </para>
         </briefdescription>
@@ -67,6 +71,7 @@
         <definition>asset graphene::protocol::withdraw_permission_claim_operation::amount_to_withdraw</definition>
         <argsstring></argsstring>
         <name>amount_to_withdraw</name>
+        <qualifiedname>graphene::protocol::withdraw_permission_claim_operation::amount_to_withdraw</qualifiedname>
         <briefdescription>
 <para>Amount to withdraw. Must not exceed withdraw_permission-&gt;withdrawal_limit. </para>
         </briefdescription>
@@ -81,6 +86,7 @@
         <definition>optional&lt;memo_data&gt; graphene::protocol::withdraw_permission_claim_operation::memo</definition>
         <argsstring></argsstring>
         <name>memo</name>
+        <qualifiedname>graphene::protocol::withdraw_permission_claim_operation::memo</qualifiedname>
         <briefdescription>
 <para>Memo for withdraw_from_account. Should generally be encrypted with withdraw_from_account-&gt;memo_key. </para>
         </briefdescription>
@@ -90,13 +96,14 @@
         </inbodydescription>
         <location file="libraries/protocol/include/graphene/protocol/withdraw_permission.hpp" line="138" column="24" bodyfile="libraries/protocol/include/graphene/protocol/withdraw_permission.hpp" bodystart="138" bodyend="-1"/>
       </memberdef>
-      </sectiondef>
-      <sectiondef kind="public-func">
+    </sectiondef>
+    <sectiondef kind="public-func">
       <memberdef kind="function" id="structgraphene_1_1protocol_1_1withdraw__permission__claim__operation_1aa41e76a8aef918ad70b8aebaf368ab9f" prot="public" static="no" const="yes" explicit="no" inline="yes" virt="non-virtual">
         <type>account_id_type</type>
         <definition>account_id_type graphene::protocol::withdraw_permission_claim_operation::fee_payer</definition>
         <argsstring>() const</argsstring>
         <name>fee_payer</name>
+        <qualifiedname>graphene::protocol::withdraw_permission_claim_operation::fee_payer</qualifiedname>
         <briefdescription>
         </briefdescription>
         <detaileddescription>
@@ -110,6 +117,7 @@
         <definition>void graphene::protocol::withdraw_permission_claim_operation::validate</definition>
         <argsstring>() const</argsstring>
         <name>validate</name>
+        <qualifiedname>graphene::protocol::withdraw_permission_claim_operation::validate</qualifiedname>
         <reimplements refid="structgraphene_1_1protocol_1_1base__operation_1a23d617a6fa0921d3f5b51dd5167e7a29">validate</reimplements>
         <briefdescription>
         </briefdescription>
@@ -124,6 +132,7 @@
         <definition>share_type graphene::protocol::withdraw_permission_claim_operation::calculate_fee</definition>
         <argsstring>(const fee_params_t &amp;k) const</argsstring>
         <name>calculate_fee</name>
+        <qualifiedname>graphene::protocol::withdraw_permission_claim_operation::calculate_fee</qualifiedname>
         <param>
           <type>const <ref refid="structgraphene_1_1protocol_1_1withdraw__permission__claim__operation_1_1fee__params__t" kindref="compound">fee_params_t</ref> &amp;</type>
           <declname>k</declname>
@@ -136,7 +145,7 @@
         </inbodydescription>
         <location file="libraries/protocol/include/graphene/protocol/withdraw_permission.hpp" line="142" column="23" bodyfile="libraries/protocol/withdraw_permission.cpp" bodystart="46" bodyend="52"/>
       </memberdef>
-      </sectiondef>
+    </sectiondef>
     <briefdescription>
 <para>Withdraw from an account which has published a withdrawal permission. </para>
     </briefdescription>
@@ -158,11 +167,39 @@
     </inheritancegraph>
     <collaborationgraph>
       <node id="5">
-        <label>fc::safe_base&lt; int64_t &gt;</label>
+        <label>fc::safe_base&lt; T, &gt;</label>
         <link refid="structfc_1_1safe__base"/>
       </node>
       <node id="6">
         <label>account_id_type</label>
+      </node>
+      <node id="3">
+        <label>graphene::protocol::asset</label>
+        <link refid="structgraphene_1_1protocol_1_1asset"/>
+        <childnode refid="4" relation="usage">
+          <edgelabel>amount</edgelabel>
+        </childnode>
+      </node>
+      <node id="2">
+        <label>graphene::protocol::base_operation</label>
+        <link refid="structgraphene_1_1protocol_1_1base__operation"/>
+      </node>
+      <node id="1">
+        <label>graphene::protocol::withdraw_permission_claim_operation</label>
+        <link refid="structgraphene_1_1protocol_1_1withdraw__permission__claim__operation"/>
+        <childnode refid="2" relation="public-inheritance">
+        </childnode>
+        <childnode refid="3" relation="usage">
+          <edgelabel>amount_to_withdraw</edgelabel>
+          <edgelabel>fee</edgelabel>
+        </childnode>
+        <childnode refid="6" relation="usage">
+          <edgelabel>withdraw_from_account</edgelabel>
+          <edgelabel>withdraw_to_account</edgelabel>
+        </childnode>
+        <childnode refid="7" relation="usage">
+          <edgelabel>memo</edgelabel>
+        </childnode>
       </node>
       <node id="7">
         <label>fc::optional&lt; graphene::protocol::memo_data &gt;</label>
@@ -174,36 +211,8 @@
         <childnode refid="5" relation="public-inheritance">
         </childnode>
       </node>
-      <node id="2">
-        <label>graphene::protocol::base_operation</label>
-        <link refid="structgraphene_1_1protocol_1_1base__operation"/>
-      </node>
-      <node id="3">
-        <label>graphene::protocol::asset</label>
-        <link refid="structgraphene_1_1protocol_1_1asset"/>
-        <childnode refid="4" relation="usage">
-          <edgelabel>amount</edgelabel>
-        </childnode>
-      </node>
-      <node id="1">
-        <label>graphene::protocol::withdraw_permission_claim_operation</label>
-        <link refid="structgraphene_1_1protocol_1_1withdraw__permission__claim__operation"/>
-        <childnode refid="2" relation="public-inheritance">
-        </childnode>
-        <childnode refid="3" relation="usage">
-          <edgelabel>fee</edgelabel>
-          <edgelabel>amount_to_withdraw</edgelabel>
-        </childnode>
-        <childnode refid="6" relation="usage">
-          <edgelabel>withdraw_to_account</edgelabel>
-          <edgelabel>withdraw_from_account</edgelabel>
-        </childnode>
-        <childnode refid="7" relation="usage">
-          <edgelabel>memo</edgelabel>
-        </childnode>
-      </node>
     </collaborationgraph>
-    <location file="libraries/protocol/include/graphene/protocol/withdraw_permission.hpp" line="121" column="1" bodyfile="libraries/protocol/include/graphene/protocol/withdraw_permission.hpp" bodystart="120" bodyend="143"/>
+    <location file="libraries/protocol/include/graphene/protocol/withdraw_permission.hpp" line="120" column="4" bodyfile="libraries/protocol/include/graphene/protocol/withdraw_permission.hpp" bodystart="121" bodyend="143"/>
     <listofallmembers>
       <member refid="structgraphene_1_1protocol_1_1withdraw__permission__claim__operation_1a4adf30fb0cc003e1bf88ef788f3dfa9f" prot="public" virt="non-virtual"><scope>graphene::protocol::withdraw_permission_claim_operation</scope><name>amount_to_withdraw</name></member>
       <member refid="structgraphene_1_1protocol_1_1base__operation_1aaccb0fa71ee529cf62324baaa99988fe" prot="public" virt="non-virtual"><scope>graphene::protocol::withdraw_permission_claim_operation</scope><name>calculate_data_fee</name></member>

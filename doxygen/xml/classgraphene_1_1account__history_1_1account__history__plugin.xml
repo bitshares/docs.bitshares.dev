@@ -1,15 +1,16 @@
 <?xml version='1.0' encoding='UTF-8' standalone='no'?>
-<doxygen xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="compound.xsd" version="1.8.17">
+<doxygen xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="compound.xsd" version="1.9.8" xml:lang="en-US">
   <compounddef id="classgraphene_1_1account__history_1_1account__history__plugin" kind="class" language="C++" prot="public">
     <compoundname>graphene::account_history::account_history_plugin</compoundname>
     <basecompoundref refid="classgraphene_1_1app_1_1plugin" prot="public" virt="non-virtual">graphene::app::plugin</basecompoundref>
     <includes refid="account__history__plugin_8hpp" local="no">account_history_plugin.hpp</includes>
-      <sectiondef kind="private-attrib">
+    <sectiondef kind="private-attrib">
       <memberdef kind="variable" id="classgraphene_1_1account__history_1_1account__history__plugin_1a4a42c7b81780cd3e2060a68c42590ac4" prot="private" static="no" mutable="no">
         <type>std::unique_ptr&lt; <ref refid="classgraphene_1_1account__history_1_1detail_1_1account__history__plugin__impl" kindref="compound">detail::account_history_plugin_impl</ref> &gt;</type>
         <definition>std::unique_ptr&lt;detail::account_history_plugin_impl&gt; graphene::account_history::account_history_plugin::my</definition>
         <argsstring></argsstring>
         <name>my</name>
+        <qualifiedname>graphene::account_history::account_history_plugin::my</qualifiedname>
         <briefdescription>
         </briefdescription>
         <detaileddescription>
@@ -18,13 +19,14 @@
         </inbodydescription>
         <location file="libraries/plugins/account_history/include/graphene/account_history/account_history_plugin.hpp" line="103" column="23" bodyfile="libraries/plugins/account_history/include/graphene/account_history/account_history_plugin.hpp" bodystart="103" bodyend="-1"/>
       </memberdef>
-      </sectiondef>
-      <sectiondef kind="public-func">
+    </sectiondef>
+    <sectiondef kind="public-func">
       <memberdef kind="function" id="classgraphene_1_1account__history_1_1account__history__plugin_1ac0cef40476a3e03d07c91ee93d98f815" prot="public" static="no" const="no" explicit="yes" inline="no" virt="non-virtual">
         <type></type>
         <definition>graphene::account_history::account_history_plugin::account_history_plugin</definition>
         <argsstring>(graphene::app::application &amp;app)</argsstring>
         <name>account_history_plugin</name>
+        <qualifiedname>graphene::account_history::account_history_plugin::account_history_plugin</qualifiedname>
         <param>
           <type><ref refid="classgraphene_1_1app_1_1application" kindref="compound">graphene::app::application</ref> &amp;</type>
           <declname>app</declname>
@@ -42,6 +44,7 @@
         <definition>graphene::account_history::account_history_plugin::~account_history_plugin</definition>
         <argsstring>() override</argsstring>
         <name>~account_history_plugin</name>
+        <qualifiedname>graphene::account_history::account_history_plugin::~account_history_plugin</qualifiedname>
         <briefdescription>
         </briefdescription>
         <detaileddescription>
@@ -55,7 +58,8 @@
         <definition>std::string graphene::account_history::account_history_plugin::plugin_name</definition>
         <argsstring>() const override</argsstring>
         <name>plugin_name</name>
-        <reimplements refid="classgraphene_1_1app_1_1plugin_1a5712513a3211adf382a161f49e4a7327">plugin_name</reimplements>
+        <qualifiedname>graphene::account_history::account_history_plugin::plugin_name</qualifiedname>
+        <reimplements refid="classgraphene_1_1app_1_1abstract__plugin_1a9222d3cfd86bdd93cf2fb85cbe9b4801">plugin_name</reimplements>
         <briefdescription>
 <para>Get the name of the plugin. </para>
         </briefdescription>
@@ -70,7 +74,8 @@
         <definition>void graphene::account_history::account_history_plugin::plugin_set_program_options</definition>
         <argsstring>(boost::program_options::options_description &amp;cli, boost::program_options::options_description &amp;cfg) override</argsstring>
         <name>plugin_set_program_options</name>
-        <reimplements refid="classgraphene_1_1app_1_1plugin_1a99ffee727e0f7bd6e88e8201fc84f93f">plugin_set_program_options</reimplements>
+        <qualifiedname>graphene::account_history::account_history_plugin::plugin_set_program_options</qualifiedname>
+        <reimplements refid="classgraphene_1_1app_1_1abstract__plugin_1a0eb927bd566fb09db77ebd838f99bba3">plugin_set_program_options</reimplements>
         <param>
           <type>boost::program_options::options_description &amp;</type>
           <declname>command_line_options</declname>
@@ -111,7 +116,8 @@ This method populates its arguments with any command-line and configuration file
         <definition>void graphene::account_history::account_history_plugin::plugin_initialize</definition>
         <argsstring>(const boost::program_options::variables_map &amp;options) override</argsstring>
         <name>plugin_initialize</name>
-        <reimplements refid="classgraphene_1_1app_1_1plugin_1a55f3edacaa70b31121533c946c80f756">plugin_initialize</reimplements>
+        <qualifiedname>graphene::account_history::account_history_plugin::plugin_initialize</qualifiedname>
+        <reimplements refid="classgraphene_1_1app_1_1abstract__plugin_1acc1afc4292fef565ed8e50fe4cc012fc">plugin_initialize</reimplements>
         <param>
           <type>const boost::program_options::variables_map &amp;</type>
           <declname>options</declname>
@@ -142,7 +148,8 @@ This method populates its arguments with any command-line and configuration file
         <definition>void graphene::account_history::account_history_plugin::plugin_startup</definition>
         <argsstring>() override</argsstring>
         <name>plugin_startup</name>
-        <reimplements refid="classgraphene_1_1app_1_1plugin_1a6dc55708298e55234f7e2e8e5781854f">plugin_startup</reimplements>
+        <qualifiedname>graphene::account_history::account_history_plugin::plugin_startup</qualifiedname>
+        <reimplements refid="classgraphene_1_1app_1_1abstract__plugin_1ac60b3c2089daaf45a062ae34eb409b7e">plugin_startup</reimplements>
         <briefdescription>
 <para>Begin normal runtime operations. </para>
         </briefdescription>
@@ -158,6 +165,7 @@ This method populates its arguments with any command-line and configuration file
         <definition>flat_set&lt; account_id_type &gt; graphene::account_history::account_history_plugin::tracked_accounts</definition>
         <argsstring>() const</argsstring>
         <name>tracked_accounts</name>
+        <qualifiedname>graphene::account_history::account_history_plugin::tracked_accounts</qualifiedname>
         <briefdescription>
         </briefdescription>
         <detaileddescription>
@@ -166,18 +174,12 @@ This method populates its arguments with any command-line and configuration file
         </inbodydescription>
         <location file="libraries/plugins/account_history/include/graphene/account_history/account_history_plugin.hpp" line="100" column="16" bodyfile="libraries/plugins/account_history/account_history_plugin.cpp" bodystart="493" bodyend="496"/>
       </memberdef>
-      </sectiondef>
+    </sectiondef>
     <briefdescription>
     </briefdescription>
     <detaileddescription>
     </detaileddescription>
     <inheritancegraph>
-      <node id="2">
-        <label>graphene::app::plugin</label>
-        <link refid="classgraphene_1_1app_1_1plugin"/>
-        <childnode refid="3" relation="public-inheritance">
-        </childnode>
-      </node>
       <node id="1">
         <label>graphene::account_history::account_history_plugin</label>
         <link refid="classgraphene_1_1account__history_1_1account__history__plugin"/>
@@ -188,18 +190,14 @@ This method populates its arguments with any command-line and configuration file
         <label>graphene::app::abstract_plugin</label>
         <link refid="classgraphene_1_1app_1_1abstract__plugin"/>
       </node>
-    </inheritancegraph>
-    <collaborationgraph>
       <node id="2">
         <label>graphene::app::plugin</label>
         <link refid="classgraphene_1_1app_1_1plugin"/>
         <childnode refid="3" relation="public-inheritance">
         </childnode>
       </node>
-      <node id="4">
-        <label>graphene::app::application</label>
-        <link refid="classgraphene_1_1app_1_1application"/>
-      </node>
+    </inheritancegraph>
+    <collaborationgraph>
       <node id="1">
         <label>graphene::account_history::account_history_plugin</label>
         <link refid="classgraphene_1_1account__history_1_1account__history__plugin"/>
@@ -213,15 +211,24 @@ This method populates its arguments with any command-line and configuration file
           <edgelabel>_app</edgelabel>
         </childnode>
       </node>
+      <node id="4">
+        <label>graphene::app::application</label>
+        <link refid="classgraphene_1_1app_1_1application"/>
+      </node>
+      <node id="2">
+        <label>graphene::app::plugin</label>
+        <link refid="classgraphene_1_1app_1_1plugin"/>
+        <childnode refid="3" relation="public-inheritance">
+        </childnode>
+      </node>
     </collaborationgraph>
-    <location file="libraries/plugins/account_history/include/graphene/account_history/account_history_plugin.hpp" line="88" column="1" bodyfile="libraries/plugins/account_history/include/graphene/account_history/account_history_plugin.hpp" bodystart="87" bodyend="104"/>
+    <location file="libraries/plugins/account_history/include/graphene/account_history/account_history_plugin.hpp" line="87" column="1" bodyfile="libraries/plugins/account_history/include/graphene/account_history/account_history_plugin.hpp" bodystart="88" bodyend="104"/>
     <listofallmembers>
       <member refid="classgraphene_1_1app_1_1abstract__plugin_1aa9ab00af2288ed8d6f2e5a4b5b0cedf5" prot="protected" virt="non-virtual"><scope>graphene::account_history::account_history_plugin</scope><name>_app</name></member>
       <member refid="classgraphene_1_1app_1_1plugin_1aaf2afbb94cb0b6aa35ec487280386a3f" prot="public" virt="non-virtual"><scope>graphene::account_history::account_history_plugin</scope><name>abstract_plugin</name></member>
-      <member refid="classgraphene_1_1app_1_1abstract__plugin_1aaf2afbb94cb0b6aa35ec487280386a3f" prot="public" virt="non-virtual" ambiguityscope="graphene::app::abstract_plugin::"><scope>graphene::account_history::account_history_plugin</scope><name>abstract_plugin</name></member>
       <member refid="classgraphene_1_1account__history_1_1account__history__plugin_1ac0cef40476a3e03d07c91ee93d98f815" prot="public" virt="non-virtual"><scope>graphene::account_history::account_history_plugin</scope><name>account_history_plugin</name></member>
-      <member refid="classgraphene_1_1app_1_1abstract__plugin_1af51087b05377f24da7be8379f426589f" prot="public" virt="non-virtual"><scope>graphene::account_history::account_history_plugin</scope><name>app</name></member>
-      <member refid="classgraphene_1_1app_1_1plugin_1a4e387fd1543b949aba7f64d68a14b9e1" prot="public" virt="non-virtual"><scope>graphene::account_history::account_history_plugin</scope><name>database</name></member>
+      <member refid="classgraphene_1_1app_1_1abstract__plugin_1a49443ba705500950a69a1a77066af953" prot="public" virt="non-virtual"><scope>graphene::account_history::account_history_plugin</scope><name>app</name></member>
+      <member refid="classgraphene_1_1app_1_1plugin_1a97d5a4507dabd6e077fd8af91ede09be" prot="public" virt="non-virtual"><scope>graphene::account_history::account_history_plugin</scope><name>database</name></member>
       <member refid="classgraphene_1_1account__history_1_1account__history__plugin_1a4a42c7b81780cd3e2060a68c42590ac4" prot="private" virt="non-virtual"><scope>graphene::account_history::account_history_plugin</scope><name>my</name></member>
       <member refid="classgraphene_1_1app_1_1plugin_1ab47c3981acab8ee256889d9347e72cd3" prot="protected" virt="non-virtual"><scope>graphene::account_history::account_history_plugin</scope><name>p2p_node</name></member>
       <member refid="classgraphene_1_1app_1_1plugin_1acab8aae448b09ec9b904a4e2c6fcfc12" prot="public" virt="virtual"><scope>graphene::account_history::account_history_plugin</scope><name>plugin_description</name></member>

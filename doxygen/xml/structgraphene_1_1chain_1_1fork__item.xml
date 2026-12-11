@@ -1,14 +1,15 @@
 <?xml version='1.0' encoding='UTF-8' standalone='no'?>
-<doxygen xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="compound.xsd" version="1.8.17">
+<doxygen xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="compound.xsd" version="1.9.8" xml:lang="en-US">
   <compounddef id="structgraphene_1_1chain_1_1fork__item" kind="struct" language="C++" prot="public">
     <compoundname>graphene::chain::fork_item</compoundname>
     <includes refid="fork__database_8hpp" local="no">fork_database.hpp</includes>
-      <sectiondef kind="public-attrib">
+    <sectiondef kind="public-attrib">
       <memberdef kind="variable" id="structgraphene_1_1chain_1_1fork__item_1afdf2291c60a93b770c24c64de5e22e53" prot="public" static="no" mutable="no">
         <type>weak_ptr&lt; <ref refid="structgraphene_1_1chain_1_1fork__item" kindref="compound">fork_item</ref> &gt;</type>
         <definition>weak_ptr&lt; fork_item &gt; graphene::chain::fork_item::prev</definition>
         <argsstring></argsstring>
         <name>prev</name>
+        <qualifiedname>graphene::chain::fork_item::prev</qualifiedname>
         <briefdescription>
         </briefdescription>
         <detaileddescription>
@@ -22,6 +23,7 @@
         <definition>uint32_t graphene::chain::fork_item::num</definition>
         <argsstring></argsstring>
         <name>num</name>
+        <qualifiedname>graphene::chain::fork_item::num</qualifiedname>
         <briefdescription>
         </briefdescription>
         <detaileddescription>
@@ -35,6 +37,7 @@
         <definition>block_id_type graphene::chain::fork_item::id</definition>
         <argsstring></argsstring>
         <name>id</name>
+        <qualifiedname>graphene::chain::fork_item::id</qualifiedname>
         <briefdescription>
         </briefdescription>
         <detaileddescription>
@@ -48,6 +51,7 @@
         <definition>signed_block graphene::chain::fork_item::data</definition>
         <argsstring></argsstring>
         <name>data</name>
+        <qualifiedname>graphene::chain::fork_item::data</qualifiedname>
         <briefdescription>
         </briefdescription>
         <detaileddescription>
@@ -61,6 +65,7 @@
         <definition>shared_ptr&lt; vector&lt; pair&lt; witness_id_type, public_key_type &gt; &gt; &gt; graphene::chain::fork_item::scheduled_witnesses</definition>
         <argsstring></argsstring>
         <name>scheduled_witnesses</name>
+        <qualifiedname>graphene::chain::fork_item::scheduled_witnesses</qualifiedname>
         <briefdescription>
         </briefdescription>
         <detaileddescription>
@@ -74,6 +79,7 @@
         <definition>uint64_t graphene::chain::fork_item::next_block_aslot</definition>
         <argsstring></argsstring>
         <name>next_block_aslot</name>
+        <qualifiedname>graphene::chain::fork_item::next_block_aslot</qualifiedname>
         <initializer>= 0</initializer>
         <briefdescription>
         </briefdescription>
@@ -88,6 +94,7 @@
         <definition>fc::time_point_sec graphene::chain::fork_item::next_block_time</definition>
         <argsstring></argsstring>
         <name>next_block_time</name>
+        <qualifiedname>graphene::chain::fork_item::next_block_time</qualifiedname>
         <briefdescription>
         </briefdescription>
         <detaileddescription>
@@ -96,13 +103,14 @@
         </inbodydescription>
         <location file="libraries/chain/include/graphene/chain/fork_database.hpp" line="55" column="72" bodyfile="libraries/chain/include/graphene/chain/fork_database.hpp" bodystart="55" bodyend="-1"/>
       </memberdef>
-      </sectiondef>
-      <sectiondef kind="public-func">
+    </sectiondef>
+    <sectiondef kind="public-func">
       <memberdef kind="function" id="structgraphene_1_1chain_1_1fork__item_1ad46564ed602beb70d66060d91bc9c490" prot="public" static="no" const="no" explicit="no" inline="yes" virt="non-virtual">
         <type></type>
         <definition>graphene::chain::fork_item::fork_item</definition>
         <argsstring>(signed_block d)</argsstring>
         <name>fork_item</name>
+        <qualifiedname>graphene::chain::fork_item::fork_item</qualifiedname>
         <param>
           <type><ref refid="classgraphene_1_1protocol_1_1signed__block" kindref="compound">signed_block</ref></type>
           <declname>d</declname>
@@ -120,6 +128,7 @@
         <definition>block_id_type graphene::chain::fork_item::previous_id</definition>
         <argsstring>() const</argsstring>
         <name>previous_id</name>
+        <qualifiedname>graphene::chain::fork_item::previous_id</qualifiedname>
         <briefdescription>
         </briefdescription>
         <detaileddescription>
@@ -128,66 +137,25 @@
         </inbodydescription>
         <location file="libraries/chain/include/graphene/chain/fork_database.hpp" line="45" column="21" bodyfile="libraries/chain/include/graphene/chain/fork_database.hpp" bodystart="45" bodyend="45"/>
       </memberdef>
-      </sectiondef>
+    </sectiondef>
     <briefdescription>
     </briefdescription>
     <detaileddescription>
     </detaileddescription>
     <collaborationgraph>
-      <node id="5">
-        <label>fc::ripemd160</label>
-        <link refid="classfc_1_1ripemd160"/>
-      </node>
-      <node id="4">
-        <label>graphene::protocol::block_header</label>
-        <link refid="classgraphene_1_1protocol_1_1block__header"/>
-        <childnode refid="5" relation="usage">
-          <edgelabel>previous</edgelabel>
-          <edgelabel>transaction_merkle_root</edgelabel>
-        </childnode>
-        <childnode refid="6" relation="usage">
-          <edgelabel>timestamp</edgelabel>
-        </childnode>
-      </node>
-      <node id="8">
+      <node id="9">
         <label>fc::ecc::public_key</label>
         <link refid="classfc_1_1ecc_1_1public__key"/>
       </node>
-      <node id="9">
-        <label>vector&lt; graphene::protocol::processed_transaction &gt;</label>
-      </node>
       <node id="3">
-        <label>graphene::protocol::signed_block_header</label>
-        <link refid="classgraphene_1_1protocol_1_1signed__block__header"/>
-        <childnode refid="4" relation="public-inheritance">
-        </childnode>
-        <childnode refid="5" relation="usage">
-          <edgelabel>_block_id</edgelabel>
-        </childnode>
-        <childnode refid="7" relation="usage">
-          <edgelabel>witness_signature</edgelabel>
-        </childnode>
-        <childnode refid="8" relation="usage">
-          <edgelabel>_signee</edgelabel>
-        </childnode>
+        <label>fc::ripemd160</label>
+        <link refid="classfc_1_1ripemd160"/>
       </node>
-      <node id="2">
-        <label>graphene::protocol::signed_block</label>
-        <link refid="classgraphene_1_1protocol_1_1signed__block"/>
-        <childnode refid="3" relation="public-inheritance">
-        </childnode>
-        <childnode refid="5" relation="usage">
-          <edgelabel>_calculated_merkle_root</edgelabel>
-        </childnode>
-        <childnode refid="9" relation="usage">
-          <edgelabel>transactions</edgelabel>
-        </childnode>
-      </node>
-      <node id="6">
+      <node id="7">
         <label>fc::time_point_sec</label>
         <link refid="classfc_1_1time__point__sec"/>
       </node>
-      <node id="7">
+      <node id="8">
         <label>fc::zero_initialized_array&lt; T, N &gt;</label>
         <link refid="classfc_1_1zero__initialized__array"/>
       </node>
@@ -195,29 +163,70 @@
         <label>graphene::chain::fork_item</label>
         <link refid="structgraphene_1_1chain_1_1fork__item"/>
         <childnode refid="2" relation="usage">
-          <edgelabel>data</edgelabel>
+          <edgelabel>prev</edgelabel>
         </childnode>
-        <childnode refid="5" relation="usage">
+        <childnode refid="3" relation="usage">
           <edgelabel>id</edgelabel>
         </childnode>
-        <childnode refid="6" relation="usage">
-          <edgelabel>next_block_time</edgelabel>
-        </childnode>
-        <childnode refid="10" relation="usage">
-          <edgelabel>scheduled_witnesses</edgelabel>
+        <childnode refid="4" relation="usage">
+          <edgelabel>data</edgelabel>
         </childnode>
         <childnode refid="11" relation="usage">
-          <edgelabel>prev</edgelabel>
+          <edgelabel>scheduled_witnesses</edgelabel>
+        </childnode>
+        <childnode refid="7" relation="usage">
+          <edgelabel>next_block_time</edgelabel>
+        </childnode>
+      </node>
+      <node id="6">
+        <label>graphene::protocol::block_header</label>
+        <link refid="classgraphene_1_1protocol_1_1block__header"/>
+        <childnode refid="3" relation="usage">
+          <edgelabel>previous</edgelabel>
+          <edgelabel>transaction_merkle_root</edgelabel>
+        </childnode>
+        <childnode refid="7" relation="usage">
+          <edgelabel>timestamp</edgelabel>
+        </childnode>
+      </node>
+      <node id="4">
+        <label>graphene::protocol::signed_block</label>
+        <link refid="classgraphene_1_1protocol_1_1signed__block"/>
+        <childnode refid="5" relation="public-inheritance">
+        </childnode>
+        <childnode refid="10" relation="usage">
+          <edgelabel>transactions</edgelabel>
+        </childnode>
+        <childnode refid="3" relation="usage">
+          <edgelabel>_calculated_merkle_root</edgelabel>
+        </childnode>
+      </node>
+      <node id="5">
+        <label>graphene::protocol::signed_block_header</label>
+        <link refid="classgraphene_1_1protocol_1_1signed__block__header"/>
+        <childnode refid="6" relation="public-inheritance">
+        </childnode>
+        <childnode refid="8" relation="usage">
+          <edgelabel>witness_signature</edgelabel>
+        </childnode>
+        <childnode refid="9" relation="usage">
+          <edgelabel>_signee</edgelabel>
+        </childnode>
+        <childnode refid="3" relation="usage">
+          <edgelabel>_block_id</edgelabel>
         </childnode>
       </node>
       <node id="11">
-        <label>weak_ptr&lt; graphene::chain::fork_item &gt;</label>
-      </node>
-      <node id="10">
         <label>shared_ptr&lt; vector&lt; pair&lt; witness_id_type, graphene::protocol::public_key_type &gt; &gt; &gt;</label>
       </node>
+      <node id="10">
+        <label>vector&lt; graphene::protocol::processed_transaction &gt;</label>
+      </node>
+      <node id="2">
+        <label>weak_ptr&lt; graphene::chain::fork_item &gt;</label>
+      </node>
     </collaborationgraph>
-    <location file="libraries/chain/include/graphene/chain/fork_database.hpp" line="41" column="1" bodyfile="libraries/chain/include/graphene/chain/fork_database.hpp" bodystart="40" bodyend="56"/>
+    <location file="libraries/chain/include/graphene/chain/fork_database.hpp" line="40" column="4" bodyfile="libraries/chain/include/graphene/chain/fork_database.hpp" bodystart="41" bodyend="56"/>
     <listofallmembers>
       <member refid="structgraphene_1_1chain_1_1fork__item_1ad5d0177e3674b581a81892c9284e87a7" prot="public" virt="non-virtual"><scope>graphene::chain::fork_item</scope><name>data</name></member>
       <member refid="structgraphene_1_1chain_1_1fork__item_1ad46564ed602beb70d66060d91bc9c490" prot="public" virt="non-virtual"><scope>graphene::chain::fork_item</scope><name>fork_item</name></member>

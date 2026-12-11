@@ -1,14 +1,15 @@
 <?xml version='1.0' encoding='UTF-8' standalone='no'?>
-<doxygen xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="compound.xsd" version="1.8.17">
+<doxygen xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="compound.xsd" version="1.9.8" xml:lang="en-US">
   <compounddef id="classfc_1_1detail_1_1idle__notifier__impl" kind="class" language="C++" prot="public">
     <compoundname>fc::detail::idle_notifier_impl</compoundname>
     <basecompoundref refid="classfc_1_1thread__idle__notifier" prot="public" virt="non-virtual">fc::thread_idle_notifier</basecompoundref>
-      <sectiondef kind="public-attrib">
+    <sectiondef kind="public-attrib">
       <memberdef kind="variable" id="classfc_1_1detail_1_1idle__notifier__impl_1aa87666e2009609a8c20418eea2db3ce9" prot="public" static="no" mutable="no">
         <type>uint32_t</type>
         <definition>uint32_t fc::detail::idle_notifier_impl::id</definition>
         <argsstring></argsstring>
         <name>id</name>
+        <qualifiedname>fc::detail::idle_notifier_impl::id</qualifiedname>
         <briefdescription>
         </briefdescription>
         <detaileddescription>
@@ -22,6 +23,7 @@
         <definition>pool_impl* fc::detail::idle_notifier_impl::my_pool</definition>
         <argsstring></argsstring>
         <name>my_pool</name>
+        <qualifiedname>fc::detail::idle_notifier_impl::my_pool</qualifiedname>
         <briefdescription>
         </briefdescription>
         <detaileddescription>
@@ -35,6 +37,7 @@
         <definition>boost::atomic&lt;bool&gt; fc::detail::idle_notifier_impl::is_idle</definition>
         <argsstring></argsstring>
         <name>is_idle</name>
+        <qualifiedname>fc::detail::idle_notifier_impl::is_idle</qualifiedname>
         <briefdescription>
         </briefdescription>
         <detaileddescription>
@@ -43,13 +46,14 @@
         </inbodydescription>
         <location file="libraries/fc/src/thread/parallel.cpp" line="60" column="24" bodyfile="libraries/fc/src/thread/parallel.cpp" bodystart="60" bodyend="-1"/>
       </memberdef>
-      </sectiondef>
-      <sectiondef kind="public-func">
+    </sectiondef>
+    <sectiondef kind="public-func">
       <memberdef kind="function" id="classfc_1_1detail_1_1idle__notifier__impl_1a4adc53e9b350b82072d113d54d5eac41" prot="public" static="no" const="no" explicit="no" inline="yes" virt="non-virtual">
         <type></type>
         <definition>fc::detail::idle_notifier_impl::idle_notifier_impl</definition>
         <argsstring>()</argsstring>
         <name>idle_notifier_impl</name>
+        <qualifiedname>fc::detail::idle_notifier_impl::idle_notifier_impl</qualifiedname>
         <briefdescription>
         </briefdescription>
         <detaileddescription>
@@ -63,6 +67,7 @@
         <definition>fc::detail::idle_notifier_impl::idle_notifier_impl</definition>
         <argsstring>(const idle_notifier_impl &amp;copy)</argsstring>
         <name>idle_notifier_impl</name>
+        <qualifiedname>fc::detail::idle_notifier_impl::idle_notifier_impl</qualifiedname>
         <param>
           <type>const <ref refid="classfc_1_1detail_1_1idle__notifier__impl" kindref="compound">idle_notifier_impl</ref> &amp;</type>
           <declname>copy</declname>
@@ -80,6 +85,7 @@
         <definition>virtual fc::detail::idle_notifier_impl::~idle_notifier_impl</definition>
         <argsstring>()</argsstring>
         <name>~idle_notifier_impl</name>
+        <qualifiedname>fc::detail::idle_notifier_impl::~idle_notifier_impl</qualifiedname>
         <briefdescription>
         </briefdescription>
         <detaileddescription>
@@ -93,7 +99,8 @@
         <definition>task_base * fc::detail::idle_notifier_impl::idle</definition>
         <argsstring>()</argsstring>
         <name>idle</name>
-        <reimplements refid="classfc_1_1thread__idle__notifier_1aad95de1538a16983b455f23a7ddb73dd">idle</reimplements>
+        <qualifiedname>fc::detail::idle_notifier_impl::idle</qualifiedname>
+        <reimplements refid="classfc_1_1thread__idle__notifier_1ac004b7427e4401a085a8b35f629dca80">idle</reimplements>
         <briefdescription>
         </briefdescription>
         <detaileddescription>
@@ -110,6 +117,7 @@
         <definition>virtual void fc::detail::idle_notifier_impl::busy</definition>
         <argsstring>()</argsstring>
         <name>busy</name>
+        <qualifiedname>fc::detail::idle_notifier_impl::busy</qualifiedname>
         <reimplements refid="classfc_1_1thread__idle__notifier_1aac3dc857608ab4c80b3d0675bfc52d52">busy</reimplements>
         <briefdescription>
         </briefdescription>
@@ -120,32 +128,24 @@
         </inbodydescription>
         <location file="libraries/fc/src/thread/parallel.cpp" line="53" column="29" bodyfile="libraries/fc/src/thread/parallel.cpp" bodystart="53" bodyend="56"/>
       </memberdef>
-      </sectiondef>
+    </sectiondef>
     <briefdescription>
     </briefdescription>
     <detaileddescription>
     </detaileddescription>
     <inheritancegraph>
-      <node id="2">
-        <label>fc::thread_idle_notifier</label>
-        <link refid="classfc_1_1thread__idle__notifier"/>
-      </node>
       <node id="1">
         <label>fc::detail::idle_notifier_impl</label>
         <link refid="classfc_1_1detail_1_1idle__notifier__impl"/>
         <childnode refid="2" relation="public-inheritance">
         </childnode>
       </node>
-    </inheritancegraph>
-    <collaborationgraph>
       <node id="2">
         <label>fc::thread_idle_notifier</label>
         <link refid="classfc_1_1thread__idle__notifier"/>
       </node>
-      <node id="3">
-        <label>fc::detail::pool_impl</label>
-        <link refid="classfc_1_1detail_1_1pool__impl"/>
-      </node>
+    </inheritancegraph>
+    <collaborationgraph>
       <node id="1">
         <label>fc::detail::idle_notifier_impl</label>
         <link refid="classfc_1_1detail_1_1idle__notifier__impl"/>
@@ -155,8 +155,16 @@
           <edgelabel>my_pool</edgelabel>
         </childnode>
       </node>
+      <node id="3">
+        <label>fc::detail::pool_impl</label>
+        <link refid="classfc_1_1detail_1_1pool__impl"/>
+      </node>
+      <node id="2">
+        <label>fc::thread_idle_notifier</label>
+        <link refid="classfc_1_1thread__idle__notifier"/>
+      </node>
     </collaborationgraph>
-    <location file="libraries/fc/src/thread/parallel.cpp" line="36" column="1" bodyfile="libraries/fc/src/thread/parallel.cpp" bodystart="35" bodyend="61"/>
+    <location file="libraries/fc/src/thread/parallel.cpp" line="35" column="7" bodyfile="libraries/fc/src/thread/parallel.cpp" bodystart="36" bodyend="61"/>
     <listofallmembers>
       <member refid="classfc_1_1detail_1_1idle__notifier__impl_1aeca6fcd636ae130816b4e8f637a0dfb4" prot="public" virt="virtual"><scope>fc::detail::idle_notifier_impl</scope><name>busy</name></member>
       <member refid="classfc_1_1detail_1_1idle__notifier__impl_1aa87666e2009609a8c20418eea2db3ce9" prot="public" virt="non-virtual"><scope>fc::detail::idle_notifier_impl</scope><name>id</name></member>

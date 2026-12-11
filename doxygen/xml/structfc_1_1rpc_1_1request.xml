@@ -1,14 +1,15 @@
 <?xml version='1.0' encoding='UTF-8' standalone='no'?>
-<doxygen xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="compound.xsd" version="1.8.17">
+<doxygen xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="compound.xsd" version="1.9.8" xml:lang="en-US">
   <compounddef id="structfc_1_1rpc_1_1request" kind="struct" language="C++" prot="public">
     <compoundname>fc::rpc::request</compoundname>
     <includes refid="state_8hpp" local="no">state.hpp</includes>
-      <sectiondef kind="public-attrib">
+    <sectiondef kind="public-attrib">
       <memberdef kind="variable" id="structfc_1_1rpc_1_1request_1a5fe4949323e5b961b6d45a8411ee6cac" prot="public" static="no" mutable="no">
         <type><ref refid="classfc_1_1optional" kindref="compound">optional</ref>&lt; <ref refid="classfc_1_1variant" kindref="compound">variant</ref> &gt;</type>
         <definition>optional&lt;variant&gt; fc::rpc::request::id</definition>
         <argsstring></argsstring>
         <name>id</name>
+        <qualifiedname>fc::rpc::request::id</qualifiedname>
         <briefdescription>
         </briefdescription>
         <detaileddescription>
@@ -22,6 +23,7 @@
         <definition>std::string fc::rpc::request::method</definition>
         <argsstring></argsstring>
         <name>method</name>
+        <qualifiedname>fc::rpc::request::method</qualifiedname>
         <briefdescription>
         </briefdescription>
         <detaileddescription>
@@ -35,6 +37,7 @@
         <definition>variants fc::rpc::request::params</definition>
         <argsstring></argsstring>
         <name>params</name>
+        <qualifiedname>fc::rpc::request::params</qualifiedname>
         <briefdescription>
         </briefdescription>
         <detaileddescription>
@@ -48,6 +51,7 @@
         <definition>optional&lt;std::string&gt; fc::rpc::request::jsonrpc</definition>
         <argsstring></argsstring>
         <name>jsonrpc</name>
+        <qualifiedname>fc::rpc::request::jsonrpc</qualifiedname>
         <briefdescription>
         </briefdescription>
         <detaileddescription>
@@ -56,23 +60,12 @@
         </inbodydescription>
         <location file="libraries/fc/include/fc/rpc/state.hpp" line="12" column="16" bodyfile="libraries/fc/include/fc/rpc/state.hpp" bodystart="12" bodyend="-1"/>
       </memberdef>
-      </sectiondef>
+    </sectiondef>
     <briefdescription>
     </briefdescription>
     <detaileddescription>
     </detaileddescription>
     <collaborationgraph>
-      <node id="4">
-        <label>string</label>
-      </node>
-      <node id="3">
-        <label>fc::optional&lt; std::string &gt;</label>
-        <link refid="classfc_1_1optional"/>
-      </node>
-      <node id="2">
-        <label>fc::optional&lt; fc::variant &gt;</label>
-        <link refid="classfc_1_1optional"/>
-      </node>
       <node id="1">
         <label>fc::rpc::request</label>
         <link refid="structfc_1_1rpc_1_1request"/>
@@ -80,14 +73,25 @@
           <edgelabel>id</edgelabel>
         </childnode>
         <childnode refid="3" relation="usage">
-          <edgelabel>jsonrpc</edgelabel>
-        </childnode>
-        <childnode refid="4" relation="usage">
           <edgelabel>method</edgelabel>
         </childnode>
+        <childnode refid="4" relation="usage">
+          <edgelabel>jsonrpc</edgelabel>
+        </childnode>
+      </node>
+      <node id="2">
+        <label>fc::optional&lt; fc::variant &gt;</label>
+        <link refid="classfc_1_1optional"/>
+      </node>
+      <node id="4">
+        <label>fc::optional&lt; std::string &gt;</label>
+        <link refid="classfc_1_1optional"/>
+      </node>
+      <node id="3">
+        <label>string</label>
       </node>
     </collaborationgraph>
-    <location file="libraries/fc/include/fc/rpc/state.hpp" line="8" column="1" bodyfile="libraries/fc/include/fc/rpc/state.hpp" bodystart="7" bodyend="13"/>
+    <location file="libraries/fc/include/fc/rpc/state.hpp" line="7" column="4" bodyfile="libraries/fc/include/fc/rpc/state.hpp" bodystart="8" bodyend="13"/>
     <listofallmembers>
       <member refid="structfc_1_1rpc_1_1request_1a5fe4949323e5b961b6d45a8411ee6cac" prot="public" virt="non-virtual"><scope>fc::rpc::request</scope><name>id</name></member>
       <member refid="structfc_1_1rpc_1_1request_1a0f4d9452ffe7ed8128fafba753bfaf53" prot="public" virt="non-virtual"><scope>fc::rpc::request</scope><name>jsonrpc</name></member>

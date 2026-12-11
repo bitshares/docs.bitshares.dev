@@ -1,15 +1,16 @@
 <?xml version='1.0' encoding='UTF-8' standalone='no'?>
-<doxygen xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="compound.xsd" version="1.8.17">
+<doxygen xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="compound.xsd" version="1.9.8" xml:lang="en-US">
   <compounddef id="structgraphene_1_1chain_1_1price__feed__with__icr" kind="struct" language="C++" prot="public">
     <compoundname>graphene::chain::price_feed_with_icr</compoundname>
     <basecompoundref refid="structgraphene_1_1protocol_1_1price__feed" prot="public" virt="non-virtual">graphene::protocol::price_feed</basecompoundref>
     <includes refid="asset__object_8hpp" local="no">asset_object.hpp</includes>
-      <sectiondef kind="public-attrib">
+    <sectiondef kind="public-attrib">
       <memberdef kind="variable" id="structgraphene_1_1chain_1_1price__feed__with__icr_1af99bb9515168ac49ba66b5a9b222c1fc" prot="public" static="no" mutable="no">
         <type>uint16_t</type>
         <definition>uint16_t graphene::chain::price_feed_with_icr::initial_collateral_ratio</definition>
         <argsstring></argsstring>
         <name>initial_collateral_ratio</name>
+        <qualifiedname>graphene::chain::price_feed_with_icr::initial_collateral_ratio</qualifiedname>
         <initializer>= <ref refid="protocol_2include_2graphene_2protocol_2config_8hpp_1a088a6500f643fafb7334b33bbea0231a" kindref="member">GRAPHENE_DEFAULT_MAINTENANCE_COLLATERAL_RATIO</ref></initializer>
         <briefdescription>
         </briefdescription>
@@ -20,13 +21,14 @@
         </inbodydescription>
         <location file="libraries/chain/include/graphene/chain/asset_object.hpp" line="234" column="16" bodyfile="libraries/chain/include/graphene/chain/asset_object.hpp" bodystart="234" bodyend="-1"/>
       </memberdef>
-      </sectiondef>
-      <sectiondef kind="public-func">
+    </sectiondef>
+    <sectiondef kind="public-func">
       <memberdef kind="function" id="structgraphene_1_1chain_1_1price__feed__with__icr_1a9856148571a8321a27b732902c136b73" prot="public" static="no" const="no" explicit="no" inline="yes" virt="non-virtual">
         <type></type>
         <definition>graphene::chain::price_feed_with_icr::price_feed_with_icr</definition>
         <argsstring>()</argsstring>
         <name>price_feed_with_icr</name>
+        <qualifiedname>graphene::chain::price_feed_with_icr::price_feed_with_icr</qualifiedname>
         <briefdescription>
         </briefdescription>
         <detaileddescription>
@@ -40,6 +42,7 @@
         <definition>graphene::chain::price_feed_with_icr::price_feed_with_icr</definition>
         <argsstring>(const price_feed &amp;pf, const optional&lt; uint16_t &gt; &amp;icr={})</argsstring>
         <name>price_feed_with_icr</name>
+        <qualifiedname>graphene::chain::price_feed_with_icr::price_feed_with_icr</qualifiedname>
         <param>
           <type>const <ref refid="structgraphene_1_1protocol_1_1price__feed" kindref="compound">price_feed</ref> &amp;</type>
           <declname>pf</declname>
@@ -62,6 +65,7 @@
         <definition>price graphene::chain::price_feed_with_icr::get_initial_collateralization</definition>
         <argsstring>() const</argsstring>
         <name>get_initial_collateralization</name>
+        <qualifiedname>graphene::chain::price_feed_with_icr::get_initial_collateralization</qualifiedname>
         <briefdescription>
         </briefdescription>
         <detaileddescription>
@@ -71,16 +75,28 @@
         </inbodydescription>
         <location file="libraries/chain/include/graphene/chain/asset_object.hpp" line="246" column="13" bodyfile="libraries/chain/asset_object.cpp" bodystart="145" bodyend="150"/>
       </memberdef>
-      </sectiondef>
+    </sectiondef>
     <briefdescription>
 <para>defines market parameters for margin positions, extended with an initial_collateral_ratio field </para>
     </briefdescription>
     <detaileddescription>
     </detaileddescription>
     <inheritancegraph>
+      <node id="1">
+        <label>graphene::chain::price_feed_with_icr</label>
+        <link refid="structgraphene_1_1chain_1_1price__feed__with__icr"/>
+        <childnode refid="2" relation="public-inheritance">
+        </childnode>
+      </node>
       <node id="2">
         <label>graphene::protocol::price_feed</label>
         <link refid="structgraphene_1_1protocol_1_1price__feed"/>
+      </node>
+    </inheritancegraph>
+    <collaborationgraph>
+      <node id="6">
+        <label>fc::safe_base&lt; T, &gt;</label>
+        <link refid="structfc_1_1safe__base"/>
       </node>
       <node id="1">
         <label>graphene::chain::price_feed_with_icr</label>
@@ -88,11 +104,12 @@
         <childnode refid="2" relation="public-inheritance">
         </childnode>
       </node>
-    </inheritancegraph>
-    <collaborationgraph>
-      <node id="6">
-        <label>fc::safe_base&lt; int64_t &gt;</label>
-        <link refid="structfc_1_1safe__base"/>
+      <node id="4">
+        <label>graphene::protocol::asset</label>
+        <link refid="structgraphene_1_1protocol_1_1asset"/>
+        <childnode refid="5" relation="usage">
+          <edgelabel>amount</edgelabel>
+        </childnode>
       </node>
       <node id="3">
         <label>graphene::protocol::price</label>
@@ -100,12 +117,6 @@
         <childnode refid="4" relation="usage">
           <edgelabel>base</edgelabel>
           <edgelabel>quote</edgelabel>
-        </childnode>
-      </node>
-      <node id="5">
-        <label>fc::safe&lt; int64_t &gt;</label>
-        <link refid="structfc_1_1safe"/>
-        <childnode refid="6" relation="public-inheritance">
         </childnode>
       </node>
       <node id="2">
@@ -116,21 +127,14 @@
           <edgelabel>settlement_price</edgelabel>
         </childnode>
       </node>
-      <node id="4">
-        <label>graphene::protocol::asset</label>
-        <link refid="structgraphene_1_1protocol_1_1asset"/>
-        <childnode refid="5" relation="usage">
-          <edgelabel>amount</edgelabel>
-        </childnode>
-      </node>
-      <node id="1">
-        <label>graphene::chain::price_feed_with_icr</label>
-        <link refid="structgraphene_1_1chain_1_1price__feed__with__icr"/>
-        <childnode refid="2" relation="public-inheritance">
+      <node id="5">
+        <label>fc::safe&lt; int64_t &gt;</label>
+        <link refid="structfc_1_1safe"/>
+        <childnode refid="6" relation="public-inheritance">
         </childnode>
       </node>
     </collaborationgraph>
-    <location file="libraries/chain/include/graphene/chain/asset_object.hpp" line="230" column="1" bodyfile="libraries/chain/include/graphene/chain/asset_object.hpp" bodystart="229" bodyend="247"/>
+    <location file="libraries/chain/include/graphene/chain/asset_object.hpp" line="229" column="4" bodyfile="libraries/chain/include/graphene/chain/asset_object.hpp" bodystart="230" bodyend="247"/>
     <listofallmembers>
       <member refid="structgraphene_1_1protocol_1_1price__feed_1ae6bf318a90269e2e638df9b3cb89504e" prot="public" virt="non-virtual"><scope>graphene::chain::price_feed_with_icr</scope><name>core_exchange_rate</name></member>
       <member refid="structgraphene_1_1chain_1_1price__feed__with__icr_1ad479a7da0c7305515d50fef021d265da" prot="public" virt="non-virtual"><scope>graphene::chain::price_feed_with_icr</scope><name>get_initial_collateralization</name></member>

@@ -1,13 +1,14 @@
 <?xml version='1.0' encoding='UTF-8' standalone='no'?>
-<doxygen xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="compound.xsd" version="1.8.17">
+<doxygen xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="compound.xsd" version="1.9.8" xml:lang="en-US">
   <compounddef id="classgraphene_1_1chain_1_1htlc__redeem__visitor" kind="class" language="C++" prot="public">
     <compoundname>graphene::chain::htlc_redeem_visitor</compoundname>
-      <sectiondef kind="public-type">
+    <sectiondef kind="public-type">
       <memberdef kind="typedef" id="classgraphene_1_1chain_1_1htlc__redeem__visitor_1ae3af049290ec40a50161c5a171059350" prot="public" static="no">
         <type>bool</type>
         <definition>typedef bool graphene::chain::htlc_redeem_visitor::result_type</definition>
         <argsstring></argsstring>
         <name>result_type</name>
+        <qualifiedname>graphene::chain::htlc_redeem_visitor::result_type</qualifiedname>
         <briefdescription>
         </briefdescription>
         <detaileddescription>
@@ -16,13 +17,14 @@
         </inbodydescription>
         <location file="libraries/chain/htlc_evaluator.cpp" line="129" column="23" bodyfile="libraries/chain/htlc_evaluator.cpp" bodystart="129" bodyend="-1"/>
       </memberdef>
-      </sectiondef>
-      <sectiondef kind="private-attrib">
+    </sectiondef>
+    <sectiondef kind="private-attrib">
       <memberdef kind="variable" id="classgraphene_1_1chain_1_1htlc__redeem__visitor_1aa3caece6534c743188673601760f538f" prot="private" static="no" mutable="no">
         <type>const std::vector&lt; char &gt; &amp;</type>
         <definition>const std::vector&lt;char&gt;&amp; graphene::chain::htlc_redeem_visitor::data</definition>
         <argsstring></argsstring>
         <name>data</name>
+        <qualifiedname>graphene::chain::htlc_redeem_visitor::data</qualifiedname>
         <briefdescription>
         </briefdescription>
         <detaileddescription>
@@ -31,13 +33,14 @@
         </inbodydescription>
         <location file="libraries/chain/htlc_evaluator.cpp" line="127" column="28" bodyfile="libraries/chain/htlc_evaluator.cpp" bodystart="127" bodyend="-1"/>
       </memberdef>
-      </sectiondef>
-      <sectiondef kind="public-func">
+    </sectiondef>
+    <sectiondef kind="public-func">
       <memberdef kind="function" id="classgraphene_1_1chain_1_1htlc__redeem__visitor_1a7aa6582f24b396b6b3f6d138369523ce" prot="public" static="no" const="no" explicit="no" inline="yes" virt="non-virtual">
         <type></type>
         <definition>graphene::chain::htlc_redeem_visitor::htlc_redeem_visitor</definition>
         <argsstring>(const std::vector&lt; char &gt; &amp;preimage)</argsstring>
         <name>htlc_redeem_visitor</name>
+        <qualifiedname>graphene::chain::htlc_redeem_visitor::htlc_redeem_visitor</qualifiedname>
         <param>
           <type>const std::vector&lt; char &gt; &amp;</type>
           <declname>preimage</declname>
@@ -60,6 +63,7 @@
         <definition>bool graphene::chain::htlc_redeem_visitor::operator()</definition>
         <argsstring>(const T &amp;preimage_hash) const</argsstring>
         <name>operator()</name>
+        <qualifiedname>graphene::chain::htlc_redeem_visitor::operator()</qualifiedname>
         <param>
           <type>const T &amp;</type>
           <declname>preimage_hash</declname>
@@ -72,12 +76,12 @@
         </inbodydescription>
         <location file="libraries/chain/htlc_evaluator.cpp" line="135" column="15" bodyfile="libraries/chain/htlc_evaluator.cpp" bodystart="135" bodyend="138"/>
       </memberdef>
-      </sectiondef>
+    </sectiondef>
     <briefdescription>
     </briefdescription>
     <detaileddescription>
     </detaileddescription>
-    <location file="libraries/chain/htlc_evaluator.cpp" line="125" column="1" bodyfile="libraries/chain/htlc_evaluator.cpp" bodystart="124" bodyend="139"/>
+    <location file="libraries/chain/htlc_evaluator.cpp" line="124" column="7" bodyfile="libraries/chain/htlc_evaluator.cpp" bodystart="125" bodyend="139"/>
     <listofallmembers>
       <member refid="classgraphene_1_1chain_1_1htlc__redeem__visitor_1aa3caece6534c743188673601760f538f" prot="private" virt="non-virtual"><scope>graphene::chain::htlc_redeem_visitor</scope><name>data</name></member>
       <member refid="classgraphene_1_1chain_1_1htlc__redeem__visitor_1a7aa6582f24b396b6b3f6d138369523ce" prot="public" virt="non-virtual"><scope>graphene::chain::htlc_redeem_visitor</scope><name>htlc_redeem_visitor</name></member>

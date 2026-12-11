@@ -1,5 +1,5 @@
 <?xml version='1.0' encoding='UTF-8' standalone='no'?>
-<doxygen xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="compound.xsd" version="1.8.17">
+<doxygen xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="compound.xsd" version="1.9.8" xml:lang="en-US">
   <compounddef id="namespacegraphene_1_1net_1_1detail" kind="namespace" language="C++">
     <compoundname>graphene::net::detail</compoundname>
     <innerclass refid="classgraphene_1_1net_1_1detail_1_1all__address__builder" prot="public">graphene::net::detail::all_address_builder</innerclass>
@@ -18,12 +18,13 @@
     <innerclass refid="classgraphene_1_1net_1_1detail_1_1peer__database__iterator__impl" prot="public">graphene::net::detail::peer_database_iterator_impl</innerclass>
     <innerclass refid="structgraphene_1_1net_1_1detail_1_1prioritized__item__id" prot="public">graphene::net::detail::prioritized_item_id</innerclass>
     <innerclass refid="classgraphene_1_1net_1_1detail_1_1statistics__gathering__node__delegate__wrapper" prot="public">graphene::net::detail::statistics_gathering_node_delegate_wrapper</innerclass>
-      <sectiondef kind="func">
+    <sectiondef kind="func">
       <memberdef kind="function" id="namespacegraphene_1_1net_1_1detail_1a3e09d784677e3805676faa2de8833e79" prot="public" static="yes" const="no" explicit="no" inline="no" virt="non-virtual">
         <type>void</type>
         <definition>static void graphene::net::detail::greatly_delay_next_conn_to</definition>
         <argsstring>(node_impl *impl, const fc::ip::endpoint &amp;ep)</argsstring>
         <name>greatly_delay_next_conn_to</name>
+        <qualifiedname>graphene::net::detail::greatly_delay_next_conn_to</qualifiedname>
         <param>
           <type><ref refid="classgraphene_1_1net_1_1detail_1_1node__impl" kindref="compound">node_impl</ref> *</type>
           <declname>impl</declname>
@@ -46,6 +47,7 @@
         <definition>static void graphene::net::detail::save_successful_address</definition>
         <argsstring>(node_impl *impl, const fc::ip::endpoint &amp;ep)</argsstring>
         <name>save_successful_address</name>
+        <qualifiedname>graphene::net::detail::save_successful_address</qualifiedname>
         <param>
           <type><ref refid="classgraphene_1_1net_1_1detail_1_1node__impl" kindref="compound">node_impl</ref> *</type>
           <declname>impl</declname>
@@ -68,6 +70,7 @@
         <definition>static void graphene::net::detail::update_address_seen_time</definition>
         <argsstring>(node_impl *impl, const peer_connection *active_peer)</argsstring>
         <name>update_address_seen_time</name>
+        <qualifiedname>graphene::net::detail::update_address_seen_time</qualifiedname>
         <param>
           <type><ref refid="classgraphene_1_1net_1_1detail_1_1node__impl" kindref="compound">node_impl</ref> *</type>
           <declname>impl</declname>
@@ -89,6 +92,7 @@
         <definition>static void graphene::net::detail::update_address_seen_time</definition>
         <argsstring>(node_impl *impl, const peer_connection_ptr &amp;active_peer)</argsstring>
         <name>update_address_seen_time</name>
+        <qualifiedname>graphene::net::detail::update_address_seen_time</qualifiedname>
         <param>
           <type><ref refid="classgraphene_1_1net_1_1detail_1_1node__impl" kindref="compound">node_impl</ref> *</type>
           <declname>impl</declname>
@@ -105,11 +109,12 @@
         </inbodydescription>
         <location file="libraries/net/node.cpp" line="197" column="16" bodyfile="libraries/net/node.cpp" bodystart="197" bodyend="200"/>
       </memberdef>
-      <memberdef kind="function" id="namespacegraphene_1_1net_1_1detail_1a8b4e4c373967192a2539fb76daf6aae6" prot="public" static="yes" const="no" explicit="no" inline="no" virt="non-virtual">
+      <memberdef kind="function" id="namespacegraphene_1_1net_1_1detail_1a23a11804fd0933a5fb57d3e0e1fc7251" prot="public" static="yes" const="no" explicit="no" inline="no" virt="non-virtual">
         <type>std::vector&lt; <ref refid="classfc_1_1ip_1_1endpoint" kindref="compound">fc::ip::endpoint</ref> &gt;</type>
-        <definition>static std::vector&lt;fc::ip::endpoint&gt; graphene::net::detail::resolve_string_to_ip_endpoints</definition>
+        <definition>static std::vector&lt; fc::ip::endpoint &gt; graphene::net::detail::resolve_string_to_ip_endpoints</definition>
         <argsstring>(const std::string &amp;in)</argsstring>
         <name>resolve_string_to_ip_endpoints</name>
+        <qualifiedname>graphene::net::detail::resolve_string_to_ip_endpoints</qualifiedname>
         <param>
           <type>const std::string &amp;</type>
           <declname>in</declname>
@@ -134,13 +139,13 @@
         </detaileddescription>
         <inbodydescription>
         </inbodydescription>
-        <location file="libraries/net/node.cpp" line="4453" column="23" bodyfile="libraries/net/node.cpp" bodystart="4453" bodyend="4480"/>
+        <location file="libraries/net/node.cpp" line="4458" column="23" bodyfile="libraries/net/node.cpp" bodystart="4458" bodyend="4485"/>
       </memberdef>
-      </sectiondef>
+    </sectiondef>
     <briefdescription>
     </briefdescription>
     <detaileddescription>
     </detaileddescription>
-    <location file="libraries/net/include/graphene/net/message_oriented_connection.hpp" line="30" column="18"/>
+    <location file="libraries/net/include/graphene/net/message_oriented_connection.hpp" line="30" column="3"/>
   </compounddef>
 </doxygen>

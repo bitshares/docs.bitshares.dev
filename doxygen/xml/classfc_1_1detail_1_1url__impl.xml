@@ -1,13 +1,14 @@
 <?xml version='1.0' encoding='UTF-8' standalone='no'?>
-<doxygen xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="compound.xsd" version="1.8.17">
+<doxygen xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="compound.xsd" version="1.9.8" xml:lang="en-US">
   <compounddef id="classfc_1_1detail_1_1url__impl" kind="class" language="C++" prot="public">
     <compoundname>fc::detail::url_impl</compoundname>
-      <sectiondef kind="public-attrib">
+    <sectiondef kind="public-attrib">
       <memberdef kind="variable" id="classfc_1_1detail_1_1url__impl_1a2a9017b7b0ff4e16ce586d66bf0da10f" prot="public" static="no" mutable="no">
         <type>string</type>
         <definition>string fc::detail::url_impl::_proto</definition>
         <argsstring></argsstring>
         <name>_proto</name>
+        <qualifiedname>fc::detail::url_impl::_proto</qualifiedname>
         <briefdescription>
         </briefdescription>
         <detaileddescription>
@@ -21,6 +22,7 @@
         <definition>ostring fc::detail::url_impl::_host</definition>
         <argsstring></argsstring>
         <name>_host</name>
+        <qualifiedname>fc::detail::url_impl::_host</qualifiedname>
         <briefdescription>
         </briefdescription>
         <detaileddescription>
@@ -34,6 +36,7 @@
         <definition>ostring fc::detail::url_impl::_user</definition>
         <argsstring></argsstring>
         <name>_user</name>
+        <qualifiedname>fc::detail::url_impl::_user</qualifiedname>
         <briefdescription>
         </briefdescription>
         <detaileddescription>
@@ -47,6 +50,7 @@
         <definition>ostring fc::detail::url_impl::_pass</definition>
         <argsstring></argsstring>
         <name>_pass</name>
+        <qualifiedname>fc::detail::url_impl::_pass</qualifiedname>
         <briefdescription>
         </briefdescription>
         <detaileddescription>
@@ -60,6 +64,7 @@
         <definition>opath fc::detail::url_impl::_path</definition>
         <argsstring></argsstring>
         <name>_path</name>
+        <qualifiedname>fc::detail::url_impl::_path</qualifiedname>
         <briefdescription>
         </briefdescription>
         <detaileddescription>
@@ -73,6 +78,7 @@
         <definition>ovariant_object fc::detail::url_impl::_args</definition>
         <argsstring></argsstring>
         <name>_args</name>
+        <qualifiedname>fc::detail::url_impl::_args</qualifiedname>
         <briefdescription>
         </briefdescription>
         <detaileddescription>
@@ -86,6 +92,7 @@
         <definition>fc::optional&lt;uint16_t&gt; fc::detail::url_impl::_port</definition>
         <argsstring></argsstring>
         <name>_port</name>
+        <qualifiedname>fc::detail::url_impl::_port</qualifiedname>
         <briefdescription>
         </briefdescription>
         <detaileddescription>
@@ -94,13 +101,14 @@
         </inbodydescription>
         <location file="libraries/fc/src/network/url.cpp" line="74" column="26" bodyfile="libraries/fc/src/network/url.cpp" bodystart="74" bodyend="-1"/>
       </memberdef>
-      </sectiondef>
-      <sectiondef kind="public-func">
+    </sectiondef>
+    <sectiondef kind="public-func">
       <memberdef kind="function" id="classfc_1_1detail_1_1url__impl_1a162bb0cb198ff12a54f85cdf34498f86" prot="public" static="no" const="no" explicit="no" inline="yes" virt="non-virtual">
         <type>void</type>
         <definition>void fc::detail::url_impl::parse</definition>
         <argsstring>(const std::string &amp;s)</argsstring>
         <name>parse</name>
+        <qualifiedname>fc::detail::url_impl::parse</qualifiedname>
         <param>
           <type>const std::string &amp;</type>
           <declname>s</declname>
@@ -113,54 +121,54 @@
         </inbodydescription>
         <location file="libraries/fc/src/network/url.cpp" line="14" column="15" bodyfile="libraries/fc/src/network/url.cpp" bodystart="14" bodyend="66"/>
       </memberdef>
-      </sectiondef>
+    </sectiondef>
     <briefdescription>
     </briefdescription>
     <detaileddescription>
     </detaileddescription>
     <collaborationgraph>
-      <node id="6">
-        <label>string</label>
-      </node>
-      <node id="5">
-        <label>fc::optional&lt; std::string &gt;</label>
-        <link refid="classfc_1_1optional"/>
-      </node>
-      <node id="3">
-        <label>fc::optional&lt; fc::path &gt;</label>
-        <link refid="classfc_1_1optional"/>
-      </node>
-      <node id="4">
-        <label>fc::optional&lt; fc::variant_object &gt;</label>
-        <link refid="classfc_1_1optional"/>
-      </node>
       <node id="1">
         <label>fc::detail::url_impl</label>
         <link refid="classfc_1_1detail_1_1url__impl"/>
         <childnode refid="2" relation="usage">
-          <edgelabel>_port</edgelabel>
-        </childnode>
-        <childnode refid="3" relation="usage">
-          <edgelabel>_path</edgelabel>
-        </childnode>
-        <childnode refid="4" relation="usage">
-          <edgelabel>_args</edgelabel>
-        </childnode>
-        <childnode refid="5" relation="usage">
-          <edgelabel>_host</edgelabel>
-          <edgelabel>_user</edgelabel>
-          <edgelabel>_pass</edgelabel>
-        </childnode>
-        <childnode refid="6" relation="usage">
           <edgelabel>_proto</edgelabel>
         </childnode>
+        <childnode refid="3" relation="usage">
+          <edgelabel>_host</edgelabel>
+          <edgelabel>_pass</edgelabel>
+          <edgelabel>_user</edgelabel>
+        </childnode>
+        <childnode refid="4" relation="usage">
+          <edgelabel>_path</edgelabel>
+        </childnode>
+        <childnode refid="5" relation="usage">
+          <edgelabel>_args</edgelabel>
+        </childnode>
+        <childnode refid="6" relation="usage">
+          <edgelabel>_port</edgelabel>
+        </childnode>
       </node>
-      <node id="2">
+      <node id="4">
+        <label>fc::optional&lt; fc::path &gt;</label>
+        <link refid="classfc_1_1optional"/>
+      </node>
+      <node id="5">
+        <label>fc::optional&lt; fc::variant_object &gt;</label>
+        <link refid="classfc_1_1optional"/>
+      </node>
+      <node id="3">
+        <label>fc::optional&lt; std::string &gt;</label>
+        <link refid="classfc_1_1optional"/>
+      </node>
+      <node id="6">
         <label>fc::optional&lt; uint16_t &gt;</label>
         <link refid="classfc_1_1optional"/>
       </node>
+      <node id="2">
+        <label>string</label>
+      </node>
     </collaborationgraph>
-    <location file="libraries/fc/src/network/url.cpp" line="12" column="1" bodyfile="libraries/fc/src/network/url.cpp" bodystart="11" bodyend="75"/>
+    <location file="libraries/fc/src/network/url.cpp" line="11" column="5" bodyfile="libraries/fc/src/network/url.cpp" bodystart="12" bodyend="75"/>
     <listofallmembers>
       <member refid="classfc_1_1detail_1_1url__impl_1a9f89420dc16583539217535fb9ac2fc8" prot="public" virt="non-virtual"><scope>fc::detail::url_impl</scope><name>_args</name></member>
       <member refid="classfc_1_1detail_1_1url__impl_1a7bb9afe8a57aee7f05bc4c99bf92df6d" prot="public" virt="non-virtual"><scope>fc::detail::url_impl</scope><name>_host</name></member>

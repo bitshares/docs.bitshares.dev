@@ -1,14 +1,15 @@
 <?xml version='1.0' encoding='UTF-8' standalone='no'?>
-<doxygen xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="compound.xsd" version="1.8.17">
+<doxygen xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="compound.xsd" version="1.9.8" xml:lang="en-US">
   <compounddef id="classfc_1_1mutex" kind="class" language="C++" prot="public">
     <compoundname>fc::mutex</compoundname>
     <includes refid="mutex_8hpp" local="no">mutex.hpp</includes>
-      <sectiondef kind="private-attrib">
+    <sectiondef kind="private-attrib">
       <memberdef kind="variable" id="classfc_1_1mutex_1a97a38fb4fbf7e8a915e878ad151b3afe" prot="private" static="no" mutable="no">
         <type><ref refid="classfc_1_1spin__yield__lock" kindref="compound">fc::spin_yield_lock</ref></type>
         <definition>fc::spin_yield_lock fc::mutex::m_blist_lock</definition>
         <argsstring></argsstring>
         <name>m_blist_lock</name>
+        <qualifiedname>fc::mutex::m_blist_lock</qualifiedname>
         <briefdescription>
         </briefdescription>
         <detaileddescription>
@@ -22,6 +23,7 @@
         <definition>fc::context* fc::mutex::m_blist</definition>
         <argsstring></argsstring>
         <name>m_blist</name>
+        <qualifiedname>fc::mutex::m_blist</qualifiedname>
         <briefdescription>
         </briefdescription>
         <detaileddescription>
@@ -35,6 +37,7 @@
         <definition>unsigned fc::mutex::recursive_lock_count</definition>
         <argsstring></argsstring>
         <name>recursive_lock_count</name>
+        <qualifiedname>fc::mutex::recursive_lock_count</qualifiedname>
         <briefdescription>
         </briefdescription>
         <detaileddescription>
@@ -43,13 +46,14 @@
         </inbodydescription>
         <location file="libraries/fc/include/fc/thread/mutex.hpp" line="105" column="29" bodyfile="libraries/fc/include/fc/thread/mutex.hpp" bodystart="105" bodyend="-1"/>
       </memberdef>
-      </sectiondef>
-      <sectiondef kind="public-func">
+    </sectiondef>
+    <sectiondef kind="public-func">
       <memberdef kind="function" id="classfc_1_1mutex_1ac22379059fe8687ec5beb098ca606060" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
         <type></type>
         <definition>fc::mutex::mutex</definition>
         <argsstring>()</argsstring>
         <name>mutex</name>
+        <qualifiedname>fc::mutex::mutex</qualifiedname>
         <briefdescription>
         </briefdescription>
         <detaileddescription>
@@ -63,6 +67,7 @@
         <definition>fc::mutex::~mutex</definition>
         <argsstring>()</argsstring>
         <name>~mutex</name>
+        <qualifiedname>fc::mutex::~mutex</qualifiedname>
         <briefdescription>
         </briefdescription>
         <detaileddescription>
@@ -76,6 +81,7 @@
         <definition>bool fc::mutex::try_lock</definition>
         <argsstring>()</argsstring>
         <name>try_lock</name>
+        <qualifiedname>fc::mutex::try_lock</qualifiedname>
         <briefdescription>
         </briefdescription>
         <detaileddescription>
@@ -90,6 +96,7 @@
         <definition>bool fc::mutex::try_lock_for</definition>
         <argsstring>(const microseconds &amp;rel_time)</argsstring>
         <name>try_lock_for</name>
+        <qualifiedname>fc::mutex::try_lock_for</qualifiedname>
         <param>
           <type>const <ref refid="classfc_1_1microseconds" kindref="compound">microseconds</ref> &amp;</type>
           <declname>rel_time</declname>
@@ -107,6 +114,7 @@
         <definition>bool fc::mutex::try_lock_until</definition>
         <argsstring>(const time_point &amp;abs_time)</argsstring>
         <name>try_lock_until</name>
+        <qualifiedname>fc::mutex::try_lock_until</qualifiedname>
         <param>
           <type>const <ref refid="classfc_1_1time__point" kindref="compound">time_point</ref> &amp;</type>
           <declname>abs_time</declname>
@@ -124,6 +132,7 @@
         <definition>void fc::mutex::lock</definition>
         <argsstring>()</argsstring>
         <name>lock</name>
+        <qualifiedname>fc::mutex::lock</qualifiedname>
         <briefdescription>
         </briefdescription>
         <detaileddescription>
@@ -137,6 +146,7 @@
         <definition>void fc::mutex::unlock</definition>
         <argsstring>()</argsstring>
         <name>unlock</name>
+        <qualifiedname>fc::mutex::unlock</qualifiedname>
         <briefdescription>
         </briefdescription>
         <detaileddescription>
@@ -145,7 +155,7 @@
         </inbodydescription>
         <location file="libraries/fc/include/fc/thread/mutex.hpp" line="100" column="12" bodyfile="libraries/fc/src/thread/mutex.cpp" bodystart="194" bodyend="212"/>
       </memberdef>
-      </sectiondef>
+    </sectiondef>
     <briefdescription>
 <para>mutex </para>
     </briefdescription>
@@ -157,12 +167,12 @@
 <para>Contested access by different threads requires a spin lock while the task is enqueued. Because the enqueue action is well-defined and &apos;short-lived&apos; time spent &apos;spinning&apos; should be minimal.</para>
 <para>Cooperatively multi-tasked code must still worry about reentrancy. Suppose you have a thread sending a message across a socket, the socket members are thread safe, but the <computeroutput>write_message()</computeroutput> operation is not rentrant because the context could yield while waiting for a partial write to complete.</para>
 <para>If while it has yielded another task in the same thread attempts to write a second message then you will get garbage out as both fibers take turns writing parts of their messages out of the socket.</para>
-<para>Example problem: <programlisting><codeline><highlight class="normal">async(write_message);</highlight></codeline>
-<codeline><highlight class="normal">async(write_message);</highlight></codeline>
-<codeline><highlight class="normal">void<sp/>write_message()<sp/>{</highlight></codeline>
-<codeline><highlight class="normal"><sp/><sp/>sock-&gt;write(part1);<sp/>//<sp/>may<sp/>yield</highlight></codeline>
-<codeline><highlight class="normal"><sp/><sp/>sock-&gt;write(part2);<sp/>//<sp/>may<sp/>yield</highlight></codeline>
-<codeline><highlight class="normal"><sp/><sp/>sock-&gt;write(part3);<sp/>//<sp/>may<sp/>yield</highlight></codeline>
+<para>Example problem: <programlisting><codeline><highlight class="normal"><ref refid="namespacefc_1a009206175c2cd7ef2c0fde6c4ae061b5" kindref="member">async</ref>(write_message);</highlight></codeline>
+<codeline><highlight class="normal"><ref refid="namespacefc_1a009206175c2cd7ef2c0fde6c4ae061b5" kindref="member">async</ref>(write_message);</highlight></codeline>
+<codeline><highlight class="normal"></highlight><highlight class="keywordtype">void</highlight><highlight class="normal"><sp/>write_message()<sp/>{</highlight></codeline>
+<codeline><highlight class="normal"><sp/><sp/>sock-&gt;write(part1);<sp/></highlight><highlight class="comment">//<sp/>may<sp/>yield</highlight><highlight class="normal"></highlight></codeline>
+<codeline><highlight class="normal"><sp/><sp/>sock-&gt;write(part2);<sp/></highlight><highlight class="comment">//<sp/>may<sp/>yield</highlight><highlight class="normal"></highlight></codeline>
+<codeline><highlight class="normal"><sp/><sp/>sock-&gt;write(part3);<sp/></highlight><highlight class="comment">//<sp/>may<sp/>yield</highlight><highlight class="normal"></highlight></codeline>
 <codeline><highlight class="normal">}</highlight></codeline>
 </programlisting></para>
 <para>The output could look something like:</para>
@@ -174,11 +184,11 @@
 <codeline><highlight class="normal">part3</highlight></codeline>
 </programlisting></para>
 <para>What you want to happen is this:</para>
-<para><programlisting><codeline><highlight class="normal">void<sp/>write_message()<sp/>{</highlight></codeline>
-<codeline><highlight class="normal"><sp/><sp/>boost::unique_lock&lt;fc::mutex&gt;<sp/>lock(sock-&gt;write_lock);</highlight></codeline>
-<codeline><highlight class="normal"><sp/><sp/>sock-&gt;write(part1);<sp/>//<sp/>may<sp/>yield</highlight></codeline>
-<codeline><highlight class="normal"><sp/><sp/>sock-&gt;write(part2);<sp/>//<sp/>may<sp/>yield</highlight></codeline>
-<codeline><highlight class="normal"><sp/><sp/>sock-&gt;write(part3);<sp/>//<sp/>may<sp/>yield</highlight></codeline>
+<para><programlisting><codeline><highlight class="keywordtype">void</highlight><highlight class="normal"><sp/>write_message()<sp/>{</highlight></codeline>
+<codeline><highlight class="normal"><sp/><sp/>boost::unique_lock&lt;fc::mutex&gt;<sp/><ref refid="classfc_1_1mutex_1ad27acb6182f2c9999c2ac2d2463077c7" kindref="member">lock</ref>(sock-&gt;write_lock);</highlight></codeline>
+<codeline><highlight class="normal"><sp/><sp/>sock-&gt;write(part1);<sp/></highlight><highlight class="comment">//<sp/>may<sp/>yield</highlight><highlight class="normal"></highlight></codeline>
+<codeline><highlight class="normal"><sp/><sp/>sock-&gt;write(part2);<sp/></highlight><highlight class="comment">//<sp/>may<sp/>yield</highlight><highlight class="normal"></highlight></codeline>
+<codeline><highlight class="normal"><sp/><sp/>sock-&gt;write(part3);<sp/></highlight><highlight class="comment">//<sp/>may<sp/>yield</highlight><highlight class="normal"></highlight></codeline>
 <codeline><highlight class="normal">}</highlight></codeline>
 </programlisting></para>
 <para>Now if while writing the first message, someone attempts to write a second message second write will &apos;queue&apos; behind the first by &apos;blocking&apos; on the mutex. <linebreak/>
@@ -194,7 +204,7 @@
 <para>To be preempt-thread-safe any operations must be atomic or protected by a lock because the OS could switch you out between any two instructions.</para>
 <para>To be coop-thread-safe all operations are &apos;atomic&apos; unless they span a &apos;yield&apos;. If they span a yield (such as writing parts of a message), then a mutex is required. </para>
     </detaileddescription>
-    <location file="libraries/fc/include/fc/thread/mutex.hpp" line="91" column="14" bodyfile="libraries/fc/include/fc/thread/mutex.hpp" bodystart="91" bodyend="106"/>
+    <location file="libraries/fc/include/fc/thread/mutex.hpp" line="91" column="3" bodyfile="libraries/fc/include/fc/thread/mutex.hpp" bodystart="91" bodyend="106"/>
     <listofallmembers>
       <member refid="classfc_1_1mutex_1ad27acb6182f2c9999c2ac2d2463077c7" prot="public" virt="non-virtual"><scope>fc::mutex</scope><name>lock</name></member>
       <member refid="classfc_1_1mutex_1a2f3f576709916c149834708b56c0c4fa" prot="private" virt="non-virtual"><scope>fc::mutex</scope><name>m_blist</name></member>

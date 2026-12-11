@@ -1,15 +1,16 @@
 <?xml version='1.0' encoding='UTF-8' standalone='no'?>
-<doxygen xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="compound.xsd" version="1.8.17">
+<doxygen xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="compound.xsd" version="1.9.8" xml:lang="en-US">
   <compounddef id="classgraphene_1_1chain_1_1account__member__index" kind="class" language="C++" prot="public">
     <compoundname>graphene::chain::account_member_index</compoundname>
     <basecompoundref refid="classgraphene_1_1db_1_1secondary__index" prot="public" virt="non-virtual">graphene::db::secondary_index</basecompoundref>
     <includes refid="account__object_8hpp" local="no">account_object.hpp</includes>
-      <sectiondef kind="public-attrib">
+    <sectiondef kind="public-attrib">
       <memberdef kind="variable" id="classgraphene_1_1chain_1_1account__member__index_1aee3307356f441d6b5aefc0a23b0da04e" prot="public" static="no" mutable="no">
         <type>map&lt; account_id_type, set&lt; account_id_type &gt; &gt;</type>
         <definition>map&lt; account_id_type, set&lt;account_id_type&gt; &gt; graphene::chain::account_member_index::account_to_account_memberships</definition>
         <argsstring></argsstring>
         <name>account_to_account_memberships</name>
+        <qualifiedname>graphene::chain::account_member_index::account_to_account_memberships</qualifiedname>
         <briefdescription>
         </briefdescription>
         <detaileddescription>
@@ -24,6 +25,7 @@
         <definition>map&lt; public_key_type, set&lt;account_id_type&gt;, pubkey_comparator &gt; graphene::chain::account_member_index::account_to_key_memberships</definition>
         <argsstring></argsstring>
         <name>account_to_key_memberships</name>
+        <qualifiedname>graphene::chain::account_member_index::account_to_key_memberships</qualifiedname>
         <briefdescription>
         </briefdescription>
         <detaileddescription>
@@ -37,6 +39,7 @@
         <definition>map&lt; address, set&lt;account_id_type&gt; &gt; graphene::chain::account_member_index::account_to_address_memberships</definition>
         <argsstring></argsstring>
         <name>account_to_address_memberships</name>
+        <qualifiedname>graphene::chain::account_member_index::account_to_address_memberships</qualifiedname>
         <briefdescription>
         </briefdescription>
         <detaileddescription>
@@ -46,13 +49,14 @@
         </inbodydescription>
         <location file="libraries/chain/include/graphene/chain/account_object.hpp" line="343" column="41" bodyfile="libraries/chain/include/graphene/chain/account_object.hpp" bodystart="343" bodyend="-1"/>
       </memberdef>
-      </sectiondef>
-      <sectiondef kind="protected-attrib">
+    </sectiondef>
+    <sectiondef kind="protected-attrib">
       <memberdef kind="variable" id="classgraphene_1_1chain_1_1account__member__index_1a53aabc360ce2ade9e460424aeaddf367" prot="protected" static="no" mutable="no">
         <type>set&lt; account_id_type &gt;</type>
         <definition>set&lt;account_id_type&gt; graphene::chain::account_member_index::before_account_members</definition>
         <argsstring></argsstring>
         <name>before_account_members</name>
+        <qualifiedname>graphene::chain::account_member_index::before_account_members</qualifiedname>
         <briefdescription>
         </briefdescription>
         <detaileddescription>
@@ -66,6 +70,7 @@
         <definition>set&lt;public_key_type, pubkey_comparator&gt; graphene::chain::account_member_index::before_key_members</definition>
         <argsstring></argsstring>
         <name>before_key_members</name>
+        <qualifiedname>graphene::chain::account_member_index::before_key_members</qualifiedname>
         <briefdescription>
         </briefdescription>
         <detaileddescription>
@@ -79,6 +84,7 @@
         <definition>set&lt;address&gt; graphene::chain::account_member_index::before_address_members</definition>
         <argsstring></argsstring>
         <name>before_address_members</name>
+        <qualifiedname>graphene::chain::account_member_index::before_address_members</qualifiedname>
         <briefdescription>
         </briefdescription>
         <detaileddescription>
@@ -87,13 +93,14 @@
         </inbodydescription>
         <location file="libraries/chain/include/graphene/chain/account_object.hpp" line="353" column="41" bodyfile="libraries/chain/include/graphene/chain/account_object.hpp" bodystart="353" bodyend="-1"/>
       </memberdef>
-      </sectiondef>
-      <sectiondef kind="public-func">
+    </sectiondef>
+    <sectiondef kind="public-func">
       <memberdef kind="function" id="classgraphene_1_1chain_1_1account__member__index_1a1fc6394bcaee29e672305a4b9cdcee57" prot="public" static="no" const="no" explicit="no" inline="no" virt="virtual">
         <type>void</type>
         <definition>void graphene::chain::account_member_index::object_inserted</definition>
         <argsstring>(const object &amp;obj) override</argsstring>
         <name>object_inserted</name>
+        <qualifiedname>graphene::chain::account_member_index::object_inserted</qualifiedname>
         <reimplements refid="classgraphene_1_1db_1_1secondary__index_1a1547c2ff1f51b54cc58fa35c458f0b88">object_inserted</reimplements>
         <param>
           <type>const <ref refid="classgraphene_1_1db_1_1object" kindref="compound">object</ref> &amp;</type>
@@ -112,6 +119,7 @@
         <definition>void graphene::chain::account_member_index::object_removed</definition>
         <argsstring>(const object &amp;obj) override</argsstring>
         <name>object_removed</name>
+        <qualifiedname>graphene::chain::account_member_index::object_removed</qualifiedname>
         <reimplements refid="classgraphene_1_1db_1_1secondary__index_1ab0fb2b00a61cf3c56525bc4c11307493">object_removed</reimplements>
         <param>
           <type>const <ref refid="classgraphene_1_1db_1_1object" kindref="compound">object</ref> &amp;</type>
@@ -130,6 +138,7 @@
         <definition>void graphene::chain::account_member_index::about_to_modify</definition>
         <argsstring>(const object &amp;before) override</argsstring>
         <name>about_to_modify</name>
+        <qualifiedname>graphene::chain::account_member_index::about_to_modify</qualifiedname>
         <reimplements refid="classgraphene_1_1db_1_1secondary__index_1a7818dbe861f44645884766c3b125856d">about_to_modify</reimplements>
         <param>
           <type>const <ref refid="classgraphene_1_1db_1_1object" kindref="compound">object</ref> &amp;</type>
@@ -148,6 +157,7 @@
         <definition>void graphene::chain::account_member_index::object_modified</definition>
         <argsstring>(const object &amp;after) override</argsstring>
         <name>object_modified</name>
+        <qualifiedname>graphene::chain::account_member_index::object_modified</qualifiedname>
         <reimplements refid="classgraphene_1_1db_1_1secondary__index_1a3e21e2a429a0993b9c14052451c6d549">object_modified</reimplements>
         <param>
           <type>const <ref refid="classgraphene_1_1db_1_1object" kindref="compound">object</ref> &amp;</type>
@@ -161,13 +171,14 @@
         </inbodydescription>
         <location file="libraries/chain/include/graphene/chain/account_object.hpp" line="336" column="23" bodyfile="libraries/chain/account_object.cpp" bodystart="186" bodyend="258"/>
       </memberdef>
-      </sectiondef>
-      <sectiondef kind="protected-func">
+    </sectiondef>
+    <sectiondef kind="protected-func">
       <memberdef kind="function" id="classgraphene_1_1chain_1_1account__member__index_1a18d0c45bca5553a5ac83143d1abdaa1e" prot="protected" static="no" const="yes" explicit="no" inline="no" virt="non-virtual">
         <type>set&lt; account_id_type &gt;</type>
         <definition>set&lt; account_id_type &gt; graphene::chain::account_member_index::get_account_members</definition>
         <argsstring>(const account_object &amp;a) const</argsstring>
         <name>get_account_members</name>
+        <qualifiedname>graphene::chain::account_member_index::get_account_members</qualifiedname>
         <param>
           <type>const <ref refid="classgraphene_1_1chain_1_1account__object" kindref="compound">account_object</ref> &amp;</type>
           <declname>a</declname>
@@ -185,6 +196,7 @@
         <definition>set&lt; public_key_type, pubkey_comparator &gt; graphene::chain::account_member_index::get_key_members</definition>
         <argsstring>(const account_object &amp;a) const</argsstring>
         <name>get_key_members</name>
+        <qualifiedname>graphene::chain::account_member_index::get_key_members</qualifiedname>
         <param>
           <type>const <ref refid="classgraphene_1_1chain_1_1account__object" kindref="compound">account_object</ref> &amp;</type>
           <declname>a</declname>
@@ -202,6 +214,7 @@
         <definition>set&lt; address &gt; graphene::chain::account_member_index::get_address_members</definition>
         <argsstring>(const account_object &amp;a) const</argsstring>
         <name>get_address_members</name>
+        <qualifiedname>graphene::chain::account_member_index::get_address_members</qualifiedname>
         <param>
           <type>const <ref refid="classgraphene_1_1chain_1_1account__object" kindref="compound">account_object</ref> &amp;</type>
           <declname>a</declname>
@@ -214,7 +227,7 @@
         </inbodydescription>
         <location file="libraries/chain/include/graphene/chain/account_object.hpp" line="349" column="41" bodyfile="libraries/chain/account_object.cpp" bodystart="127" bodyend="135"/>
       </memberdef>
-      </sectiondef>
+    </sectiondef>
     <briefdescription>
 <para>This secondary index will allow a reverse lookup of all accounts that a particular key or account is an potential signing authority. </para>
     </briefdescription>
@@ -233,54 +246,54 @@
       </node>
     </inheritancegraph>
     <collaborationgraph>
-      <node id="6">
-        <label>map&lt; account_id_type, set&lt; account_id_type &gt; &gt;</label>
-      </node>
-      <node id="4">
-        <label>set&lt; graphene::protocol::public_key_type, graphene::protocol::pubkey_comparator &gt;</label>
-      </node>
-      <node id="3">
-        <label>map&lt; graphene::protocol::address, set&lt; account_id_type &gt; &gt;</label>
-      </node>
       <node id="1">
         <label>graphene::chain::account_member_index</label>
         <link refid="classgraphene_1_1chain_1_1account__member__index"/>
         <childnode refid="2" relation="public-inheritance">
         </childnode>
         <childnode refid="3" relation="usage">
-          <edgelabel>account_to_address_memberships</edgelabel>
-        </childnode>
-        <childnode refid="4" relation="usage">
-          <edgelabel>before_key_members</edgelabel>
-        </childnode>
-        <childnode refid="5" relation="usage">
-          <edgelabel>account_to_key_memberships</edgelabel>
-        </childnode>
-        <childnode refid="6" relation="usage">
           <edgelabel>account_to_account_memberships</edgelabel>
         </childnode>
-        <childnode refid="7" relation="usage">
-          <edgelabel>before_address_members</edgelabel>
+        <childnode refid="4" relation="usage">
+          <edgelabel>account_to_key_memberships</edgelabel>
         </childnode>
-        <childnode refid="8" relation="usage">
+        <childnode refid="5" relation="usage">
+          <edgelabel>account_to_address_memberships</edgelabel>
+        </childnode>
+        <childnode refid="6" relation="usage">
           <edgelabel>before_account_members</edgelabel>
         </childnode>
-      </node>
-      <node id="8">
-        <label>set&lt; account_id_type &gt;</label>
-      </node>
-      <node id="5">
-        <label>map&lt; graphene::protocol::public_key_type, set&lt; account_id_type &gt;, graphene::protocol::pubkey_comparator &gt;</label>
-      </node>
-      <node id="7">
-        <label>set&lt; graphene::protocol::address &gt;</label>
+        <childnode refid="7" relation="usage">
+          <edgelabel>before_key_members</edgelabel>
+        </childnode>
+        <childnode refid="8" relation="usage">
+          <edgelabel>before_address_members</edgelabel>
+        </childnode>
       </node>
       <node id="2">
         <label>graphene::db::secondary_index</label>
         <link refid="classgraphene_1_1db_1_1secondary__index"/>
       </node>
+      <node id="3">
+        <label>map&lt; account_id_type, set&lt; account_id_type &gt; &gt;</label>
+      </node>
+      <node id="5">
+        <label>map&lt; graphene::protocol::address, set&lt; account_id_type &gt; &gt;</label>
+      </node>
+      <node id="4">
+        <label>map&lt; graphene::protocol::public_key_type, set&lt; account_id_type &gt;, graphene::protocol::pubkey_comparator &gt;</label>
+      </node>
+      <node id="6">
+        <label>set&lt; account_id_type &gt;</label>
+      </node>
+      <node id="8">
+        <label>set&lt; graphene::protocol::address &gt;</label>
+      </node>
+      <node id="7">
+        <label>set&lt; graphene::protocol::public_key_type, graphene::protocol::pubkey_comparator &gt;</label>
+      </node>
     </collaborationgraph>
-    <location file="libraries/chain/include/graphene/chain/account_object.hpp" line="331" column="1" bodyfile="libraries/chain/include/graphene/chain/account_object.hpp" bodystart="330" bodyend="354"/>
+    <location file="libraries/chain/include/graphene/chain/account_object.hpp" line="330" column="4" bodyfile="libraries/chain/include/graphene/chain/account_object.hpp" bodystart="331" bodyend="354"/>
     <listofallmembers>
       <member refid="classgraphene_1_1chain_1_1account__member__index_1ace7d6747f95ae350e5a07fb1324ddfa3" prot="public" virt="virtual"><scope>graphene::chain::account_member_index</scope><name>about_to_modify</name></member>
       <member refid="classgraphene_1_1chain_1_1account__member__index_1aee3307356f441d6b5aefc0a23b0da04e" prot="public" virt="non-virtual"><scope>graphene::chain::account_member_index</scope><name>account_to_account_memberships</name></member>

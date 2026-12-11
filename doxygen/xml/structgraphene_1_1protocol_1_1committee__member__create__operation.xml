@@ -1,16 +1,17 @@
 <?xml version='1.0' encoding='UTF-8' standalone='no'?>
-<doxygen xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="compound.xsd" version="1.8.17">
+<doxygen xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="compound.xsd" version="1.9.8" xml:lang="en-US">
   <compounddef id="structgraphene_1_1protocol_1_1committee__member__create__operation" kind="struct" language="C++" prot="public">
     <compoundname>graphene::protocol::committee_member_create_operation</compoundname>
     <basecompoundref refid="structgraphene_1_1protocol_1_1base__operation" prot="public" virt="non-virtual">graphene::protocol::base_operation</basecompoundref>
     <includes refid="committee__member_8hpp" local="no">committee_member.hpp</includes>
     <innerclass refid="structgraphene_1_1protocol_1_1committee__member__create__operation_1_1fee__params__t" prot="public">graphene::protocol::committee_member_create_operation::fee_params_t</innerclass>
-      <sectiondef kind="public-attrib">
+    <sectiondef kind="public-attrib">
       <memberdef kind="variable" id="structgraphene_1_1protocol_1_1committee__member__create__operation_1aa3855f84b65f082c7328dd305ba4fa89" prot="public" static="no" mutable="no">
         <type><ref refid="structgraphene_1_1protocol_1_1asset" kindref="compound">asset</ref></type>
         <definition>asset graphene::protocol::committee_member_create_operation::fee</definition>
         <argsstring></argsstring>
         <name>fee</name>
+        <qualifiedname>graphene::protocol::committee_member_create_operation::fee</qualifiedname>
         <briefdescription>
         </briefdescription>
         <detaileddescription>
@@ -24,6 +25,7 @@
         <definition>account_id_type graphene::protocol::committee_member_create_operation::committee_member_account</definition>
         <argsstring></argsstring>
         <name>committee_member_account</name>
+        <qualifiedname>graphene::protocol::committee_member_create_operation::committee_member_account</qualifiedname>
         <briefdescription>
 <para>The account which owns the committee_member. This account pays the fee for this operation. </para>
         </briefdescription>
@@ -38,6 +40,7 @@
         <definition>string graphene::protocol::committee_member_create_operation::url</definition>
         <argsstring></argsstring>
         <name>url</name>
+        <qualifiedname>graphene::protocol::committee_member_create_operation::url</qualifiedname>
         <briefdescription>
         </briefdescription>
         <detaileddescription>
@@ -46,13 +49,14 @@
         </inbodydescription>
         <location file="libraries/protocol/include/graphene/protocol/committee_member.hpp" line="45" column="45" bodyfile="libraries/protocol/include/graphene/protocol/committee_member.hpp" bodystart="45" bodyend="-1"/>
       </memberdef>
-      </sectiondef>
-      <sectiondef kind="public-func">
+    </sectiondef>
+    <sectiondef kind="public-func">
       <memberdef kind="function" id="structgraphene_1_1protocol_1_1committee__member__create__operation_1a6bdd80f7c5818fca801e86b6d16c0091" prot="public" static="no" const="yes" explicit="no" inline="yes" virt="non-virtual">
         <type>account_id_type</type>
         <definition>account_id_type graphene::protocol::committee_member_create_operation::fee_payer</definition>
         <argsstring>() const</argsstring>
         <name>fee_payer</name>
+        <qualifiedname>graphene::protocol::committee_member_create_operation::fee_payer</qualifiedname>
         <briefdescription>
         </briefdescription>
         <detaileddescription>
@@ -66,6 +70,7 @@
         <definition>void graphene::protocol::committee_member_create_operation::validate</definition>
         <argsstring>() const</argsstring>
         <name>validate</name>
+        <qualifiedname>graphene::protocol::committee_member_create_operation::validate</qualifiedname>
         <reimplements refid="structgraphene_1_1protocol_1_1base__operation_1a23d617a6fa0921d3f5b51dd5167e7a29">validate</reimplements>
         <briefdescription>
         </briefdescription>
@@ -75,7 +80,7 @@
         </inbodydescription>
         <location file="libraries/protocol/include/graphene/protocol/committee_member.hpp" line="48" column="23" bodyfile="libraries/protocol/committee_member.cpp" bodystart="31" bodyend="35"/>
       </memberdef>
-      </sectiondef>
+    </sectiondef>
     <briefdescription>
 <para>Create a committee_member object, as a bid to hold a committee_member seat on the network. </para>
     </briefdescription>
@@ -83,18 +88,36 @@
 <para>Accounts which wish to become committee_members may use this operation to create a committee_member object which stakeholders may vote on to approve its position as a committee_member. </para>
     </detaileddescription>
     <inheritancegraph>
+      <node id="2">
+        <label>graphene::protocol::base_operation</label>
+        <link refid="structgraphene_1_1protocol_1_1base__operation"/>
+      </node>
       <node id="1">
         <label>graphene::protocol::committee_member_create_operation</label>
         <link refid="structgraphene_1_1protocol_1_1committee__member__create__operation"/>
         <childnode refid="2" relation="public-inheritance">
         </childnode>
       </node>
+    </inheritancegraph>
+    <collaborationgraph>
+      <node id="5">
+        <label>fc::safe_base&lt; T, &gt;</label>
+        <link refid="structfc_1_1safe__base"/>
+      </node>
+      <node id="6">
+        <label>account_id_type</label>
+      </node>
+      <node id="3">
+        <label>graphene::protocol::asset</label>
+        <link refid="structgraphene_1_1protocol_1_1asset"/>
+        <childnode refid="4" relation="usage">
+          <edgelabel>amount</edgelabel>
+        </childnode>
+      </node>
       <node id="2">
         <label>graphene::protocol::base_operation</label>
         <link refid="structgraphene_1_1protocol_1_1base__operation"/>
       </node>
-    </inheritancegraph>
-    <collaborationgraph>
       <node id="1">
         <label>graphene::protocol::committee_member_create_operation</label>
         <link refid="structgraphene_1_1protocol_1_1committee__member__create__operation"/>
@@ -110,35 +133,17 @@
           <edgelabel>url</edgelabel>
         </childnode>
       </node>
-      <node id="5">
-        <label>fc::safe_base&lt; int64_t &gt;</label>
-        <link refid="structfc_1_1safe__base"/>
-      </node>
-      <node id="7">
-        <label>string</label>
-      </node>
-      <node id="6">
-        <label>account_id_type</label>
-      </node>
       <node id="4">
         <label>fc::safe&lt; int64_t &gt;</label>
         <link refid="structfc_1_1safe"/>
         <childnode refid="5" relation="public-inheritance">
         </childnode>
       </node>
-      <node id="2">
-        <label>graphene::protocol::base_operation</label>
-        <link refid="structgraphene_1_1protocol_1_1base__operation"/>
-      </node>
-      <node id="3">
-        <label>graphene::protocol::asset</label>
-        <link refid="structgraphene_1_1protocol_1_1asset"/>
-        <childnode refid="4" relation="usage">
-          <edgelabel>amount</edgelabel>
-        </childnode>
+      <node id="7">
+        <label>string</label>
       </node>
     </collaborationgraph>
-    <location file="libraries/protocol/include/graphene/protocol/committee_member.hpp" line="39" column="1" bodyfile="libraries/protocol/include/graphene/protocol/committee_member.hpp" bodystart="38" bodyend="49"/>
+    <location file="libraries/protocol/include/graphene/protocol/committee_member.hpp" line="38" column="4" bodyfile="libraries/protocol/include/graphene/protocol/committee_member.hpp" bodystart="39" bodyend="49"/>
     <listofallmembers>
       <member refid="structgraphene_1_1protocol_1_1base__operation_1aaccb0fa71ee529cf62324baaa99988fe" prot="public" virt="non-virtual"><scope>graphene::protocol::committee_member_create_operation</scope><name>calculate_data_fee</name></member>
       <member refid="structgraphene_1_1protocol_1_1base__operation_1a0be44badcee9a648413eb906dac1d3b3" prot="public" virt="non-virtual"><scope>graphene::protocol::committee_member_create_operation</scope><name>calculate_fee</name></member>

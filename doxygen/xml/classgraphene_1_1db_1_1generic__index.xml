@@ -1,5 +1,5 @@
 <?xml version='1.0' encoding='UTF-8' standalone='no'?>
-<doxygen xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="compound.xsd" version="1.8.17">
+<doxygen xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="compound.xsd" version="1.9.8" xml:lang="en-US">
   <compounddef id="classgraphene_1_1db_1_1generic__index" kind="class" language="C++" prot="public">
     <compoundname>graphene::db::generic_index</compoundname>
     <basecompoundref refid="classgraphene_1_1db_1_1index" prot="public" virt="non-virtual">graphene::db::index</basecompoundref>
@@ -13,12 +13,13 @@
         <type>typename MultiIndexType</type>
       </param>
     </templateparamlist>
-      <sectiondef kind="public-type">
+    <sectiondef kind="public-type">
       <memberdef kind="typedef" id="classgraphene_1_1db_1_1generic__index_1a3163c3494402ee91dba2f1ee3552cf9a" prot="public" static="no">
         <type>MultiIndexType</type>
         <definition>using graphene::db::generic_index&lt; ObjectType, MultiIndexType &gt;::index_type =  MultiIndexType</definition>
         <argsstring></argsstring>
         <name>index_type</name>
+        <qualifiedname>graphene::db::generic_index::index_type</qualifiedname>
         <briefdescription>
         </briefdescription>
         <detaileddescription>
@@ -32,6 +33,7 @@
         <definition>using graphene::db::generic_index&lt; ObjectType, MultiIndexType &gt;::object_type =  ObjectType</definition>
         <argsstring></argsstring>
         <name>object_type</name>
+        <qualifiedname>graphene::db::generic_index::object_type</qualifiedname>
         <briefdescription>
         </briefdescription>
         <detaileddescription>
@@ -40,13 +42,14 @@
         </inbodydescription>
         <location file="libraries/db/include/graphene/db/generic_index.hpp" line="47" column="10" bodyfile="libraries/db/include/graphene/db/generic_index.hpp" bodystart="47" bodyend="-1"/>
       </memberdef>
-      </sectiondef>
-      <sectiondef kind="private-attrib">
+    </sectiondef>
+    <sectiondef kind="private-attrib">
       <memberdef kind="variable" id="classgraphene_1_1db_1_1generic__index_1a7957ce8a2301887c4f4c5a4f664e1cd2" prot="private" static="no" mutable="no">
         <type><ref refid="classgraphene_1_1db_1_1generic__index_1a3163c3494402ee91dba2f1ee3552cf9a" kindref="member">index_type</ref></type>
         <definition>index_type graphene::db::generic_index&lt; ObjectType, MultiIndexType &gt;::_indices</definition>
         <argsstring></argsstring>
         <name>_indices</name>
+        <qualifiedname>graphene::db::generic_index::_indices</qualifiedname>
         <briefdescription>
         </briefdescription>
         <detaileddescription>
@@ -55,15 +58,16 @@
         </inbodydescription>
         <location file="libraries/db/include/graphene/db/generic_index.hpp" line="118" column="22" bodyfile="libraries/db/include/graphene/db/generic_index.hpp" bodystart="118" bodyend="-1"/>
       </memberdef>
-      </sectiondef>
-      <sectiondef kind="public-func">
-      <memberdef kind="function" id="classgraphene_1_1db_1_1generic__index_1ac0f4c4e40066b8775d82aa57fbf92b7f" prot="public" static="no" const="no" explicit="no" inline="yes" virt="virtual">
+    </sectiondef>
+    <sectiondef kind="public-func">
+      <memberdef kind="function" id="classgraphene_1_1db_1_1generic__index_1aa02adc493a68ba48834d4494bd676886" prot="public" static="no" const="no" explicit="no" inline="yes" virt="virtual">
         <type>const <ref refid="classgraphene_1_1db_1_1object" kindref="compound">object</ref> &amp;</type>
-        <definition>const object&amp; graphene::db::generic_index&lt; ObjectType, MultiIndexType &gt;::insert</definition>
+        <definition>const object &amp; graphene::db::generic_index&lt; ObjectType, MultiIndexType &gt;::insert</definition>
         <argsstring>(object &amp;&amp;obj) override</argsstring>
         <name>insert</name>
-        <reimplements refid="classgraphene_1_1db_1_1index_1a51be62de2c4ca916d3b14c39499e13e4">insert</reimplements>
-        <reimplementedby refid="classgraphene_1_1db_1_1primary__index_1af935f5d79721abc5886441caac1620d5">insert</reimplementedby>
+        <qualifiedname>graphene::db::generic_index::insert</qualifiedname>
+        <reimplements refid="classgraphene_1_1db_1_1index_1aa4c99ffbf7dcd8d1c447e0756a9dbf6e">insert</reimplements>
+        <reimplementedby refid="classgraphene_1_1db_1_1primary__index_1a2774b3e91550f2929afd0b6e000869ef">insert</reimplementedby>
         <param>
           <type><ref refid="classgraphene_1_1db_1_1object" kindref="compound">object</ref> &amp;&amp;</type>
           <declname>obj</declname>
@@ -77,13 +81,14 @@
         </inbodydescription>
         <location file="libraries/db/include/graphene/db/generic_index.hpp" line="49" column="23" bodyfile="libraries/db/include/graphene/db/generic_index.hpp" bodystart="49" bodyend="56"/>
       </memberdef>
-      <memberdef kind="function" id="classgraphene_1_1db_1_1generic__index_1ac98e457427a6cdf8f0451cb70efbb092" prot="public" static="no" const="no" explicit="no" inline="yes" virt="virtual">
+      <memberdef kind="function" id="classgraphene_1_1db_1_1generic__index_1a79e05497de5ba9f1db0289b152ce3132" prot="public" static="no" const="no" explicit="no" inline="yes" virt="virtual">
         <type>const <ref refid="classgraphene_1_1db_1_1object" kindref="compound">object</ref> &amp;</type>
-        <definition>const object&amp; graphene::db::generic_index&lt; ObjectType, MultiIndexType &gt;::create</definition>
+        <definition>const object &amp; graphene::db::generic_index&lt; ObjectType, MultiIndexType &gt;::create</definition>
         <argsstring>(const std::function&lt; void(object &amp;)&gt; &amp;constructor) override</argsstring>
         <name>create</name>
-        <reimplements refid="classgraphene_1_1db_1_1index_1a5498269afc8b822043d4d1e0b7b5a75e">create</reimplements>
-        <reimplementedby refid="classgraphene_1_1db_1_1primary__index_1a79d8e7f65089a24bdd7cf0cbd364dd45">create</reimplementedby>
+        <qualifiedname>graphene::db::generic_index::create</qualifiedname>
+        <reimplements refid="classgraphene_1_1db_1_1index_1aae6e0e3be6c475220dccdc513fe6518c">create</reimplements>
+        <reimplementedby refid="classgraphene_1_1db_1_1primary__index_1ac804a93c49d9d28e495378f14061ee64">create</reimplementedby>
         <param>
           <type>const std::function&lt; void(<ref refid="classgraphene_1_1db_1_1object" kindref="compound">object</ref> &amp;)&gt; &amp;</type>
           <declname>constructor</declname>
@@ -102,6 +107,7 @@
         <definition>void graphene::db::generic_index&lt; ObjectType, MultiIndexType &gt;::modify</definition>
         <argsstring>(const object &amp;obj, const std::function&lt; void(object &amp;)&gt; &amp;m) override</argsstring>
         <name>modify</name>
+        <qualifiedname>graphene::db::generic_index::modify</qualifiedname>
         <reimplements refid="classgraphene_1_1db_1_1index_1a0c254d24ade94e0b586ba59c0bb2a764">modify</reimplements>
         <reimplementedby refid="classgraphene_1_1db_1_1primary__index_1a4ad117c48ee64123d103d5c2d88a4ccd">modify</reimplementedby>
         <param>
@@ -125,6 +131,7 @@
         <definition>void graphene::db::generic_index&lt; ObjectType, MultiIndexType &gt;::remove</definition>
         <argsstring>(const object &amp;obj) override</argsstring>
         <name>remove</name>
+        <qualifiedname>graphene::db::generic_index::remove</qualifiedname>
         <reimplements refid="classgraphene_1_1db_1_1index_1a2c7bf27727205871ac7bdc9ff4598b1a">remove</reimplements>
         <reimplementedby refid="classgraphene_1_1db_1_1primary__index_1aec897aa9453788a7dfd2590a9a105dd9">remove</reimplementedby>
         <param>
@@ -139,13 +146,14 @@
         </inbodydescription>
         <location file="libraries/db/include/graphene/db/generic_index.hpp" line="93" column="15" bodyfile="libraries/db/include/graphene/db/generic_index.hpp" bodystart="93" bodyend="96"/>
       </memberdef>
-      <memberdef kind="function" id="classgraphene_1_1db_1_1generic__index_1aa6dcbfd6bdc30012c7da0b04a75ebfb1" prot="public" static="no" const="yes" explicit="no" inline="yes" virt="virtual">
+      <memberdef kind="function" id="classgraphene_1_1db_1_1generic__index_1a6aa3ffcdb37febb5e991b775b92a16c3" prot="public" static="no" const="yes" explicit="no" inline="yes" virt="virtual">
         <type>const <ref refid="classgraphene_1_1db_1_1object" kindref="compound">object</ref> *</type>
-        <definition>const object* graphene::db::generic_index&lt; ObjectType, MultiIndexType &gt;::find</definition>
+        <definition>const object * graphene::db::generic_index&lt; ObjectType, MultiIndexType &gt;::find</definition>
         <argsstring>(object_id_type id) const override</argsstring>
         <name>find</name>
-        <reimplements refid="classgraphene_1_1db_1_1index_1a9649d19814aa188652d6a643bfe134b7">find</reimplements>
-        <reimplementedby refid="classgraphene_1_1db_1_1primary__index_1a2bf0dc211d6f130bd6a6c1232a0e5c33">find</reimplementedby>
+        <qualifiedname>graphene::db::generic_index::find</qualifiedname>
+        <reimplements refid="classgraphene_1_1db_1_1index_1ad8f8ea873b0058d5fbf9c0d609bcd4c4">find</reimplements>
+        <reimplementedby refid="classgraphene_1_1db_1_1primary__index_1aa4df665b6bd073ef7549b987fa51fcd6">find</reimplementedby>
         <param>
           <type><ref refid="structgraphene_1_1db_1_1object__id__type" kindref="compound">object_id_type</ref></type>
           <declname>id</declname>
@@ -166,6 +174,7 @@
         <definition>void graphene::db::generic_index&lt; ObjectType, MultiIndexType &gt;::inspect_all_objects</definition>
         <argsstring>(std::function&lt; void(const object &amp;)&gt; inspector) const override</argsstring>
         <name>inspect_all_objects</name>
+        <qualifiedname>graphene::db::generic_index::inspect_all_objects</qualifiedname>
         <reimplements refid="classgraphene_1_1db_1_1index_1a0d3d4f6b5fbc219f20ba40da9ad1e70c">inspect_all_objects</reimplements>
         <param>
           <type>std::function&lt; void(const <ref refid="classgraphene_1_1db_1_1object" kindref="compound">object</ref> &amp;)&gt;</type>
@@ -179,11 +188,12 @@
         </inbodydescription>
         <location file="libraries/db/include/graphene/db/generic_index.hpp" line="107" column="15" bodyfile="libraries/db/include/graphene/db/generic_index.hpp" bodystart="107" bodyend="113"/>
       </memberdef>
-      <memberdef kind="function" id="classgraphene_1_1db_1_1generic__index_1a36ee7d4655b063deb23d4268b27e9028" prot="public" static="no" const="yes" explicit="no" inline="yes" virt="non-virtual">
+      <memberdef kind="function" id="classgraphene_1_1db_1_1generic__index_1ad8aded1d833b7bc2ac2429133840c568" prot="public" static="no" const="yes" explicit="no" inline="yes" virt="non-virtual">
         <type>const <ref refid="classgraphene_1_1db_1_1generic__index_1a3163c3494402ee91dba2f1ee3552cf9a" kindref="member">index_type</ref> &amp;</type>
-        <definition>const index_type&amp; graphene::db::generic_index&lt; ObjectType, MultiIndexType &gt;::indices</definition>
+        <definition>const index_type &amp; graphene::db::generic_index&lt; ObjectType, MultiIndexType &gt;::indices</definition>
         <argsstring>() const</argsstring>
         <name>indices</name>
+        <qualifiedname>graphene::db::generic_index::indices</qualifiedname>
         <briefdescription>
         </briefdescription>
         <detaileddescription>
@@ -192,19 +202,13 @@
         </inbodydescription>
         <location file="libraries/db/include/graphene/db/generic_index.hpp" line="115" column="27" bodyfile="libraries/db/include/graphene/db/generic_index.hpp" bodystart="115" bodyend="115"/>
       </memberdef>
-      </sectiondef>
+    </sectiondef>
     <briefdescription>
     </briefdescription>
     <detaileddescription>
 <para>Almost all objects can be tracked and managed via a boost::multi_index container that uses an unordered_unique key on the object ID. This template class adapts the generic index interface to work with arbitrary boost multi_index containers on the same type. </para>
     </detaileddescription>
     <inheritancegraph>
-      <node id="3">
-        <label>graphene::db::primary_index&lt; graphene::db::generic_index &gt;</label>
-        <link refid="classgraphene_1_1db_1_1primary__index"/>
-        <childnode refid="1" relation="public-inheritance">
-        </childnode>
-      </node>
       <node id="1">
         <label>graphene::db::generic_index&lt; ObjectType, MultiIndexType &gt;</label>
         <link refid="classgraphene_1_1db_1_1generic__index"/>
@@ -214,6 +218,12 @@
       <node id="2">
         <label>graphene::db::index</label>
         <link refid="classgraphene_1_1db_1_1index"/>
+      </node>
+      <node id="3">
+        <label>graphene::db::primary_index&lt; graphene::db::generic_index &gt;</label>
+        <link refid="classgraphene_1_1db_1_1primary__index"/>
+        <childnode refid="1" relation="public-inheritance">
+        </childnode>
       </node>
     </inheritancegraph>
     <collaborationgraph>
@@ -228,19 +238,19 @@
         <link refid="classgraphene_1_1db_1_1index"/>
       </node>
     </collaborationgraph>
-    <location file="libraries/db/include/graphene/db/generic_index.hpp" line="44" column="1" bodyfile="libraries/db/include/graphene/db/generic_index.hpp" bodystart="43" bodyend="119"/>
+    <location file="libraries/db/include/graphene/db/generic_index.hpp" line="43" column="4" bodyfile="libraries/db/include/graphene/db/generic_index.hpp" bodystart="44" bodyend="119"/>
     <listofallmembers>
       <member refid="classgraphene_1_1db_1_1generic__index_1a7957ce8a2301887c4f4c5a4f664e1cd2" prot="private" virt="non-virtual"><scope>graphene::db::generic_index</scope><name>_indices</name></member>
       <member refid="classgraphene_1_1db_1_1index_1afc4131ce3902af88a5c53cf0ab3d2cab" prot="public" virt="pure-virtual"><scope>graphene::db::generic_index</scope><name>add_observer</name></member>
-      <member refid="classgraphene_1_1db_1_1generic__index_1ac98e457427a6cdf8f0451cb70efbb092" prot="public" virt="virtual"><scope>graphene::db::generic_index</scope><name>create</name></member>
-      <member refid="classgraphene_1_1db_1_1generic__index_1aa6dcbfd6bdc30012c7da0b04a75ebfb1" prot="public" virt="virtual"><scope>graphene::db::generic_index</scope><name>find</name></member>
-      <member refid="classgraphene_1_1db_1_1index_1a8afdd2aacd7a52c3c807be58340625a0" prot="public" virt="non-virtual"><scope>graphene::db::generic_index</scope><name>get</name></member>
+      <member refid="classgraphene_1_1db_1_1generic__index_1a79e05497de5ba9f1db0289b152ce3132" prot="public" virt="virtual"><scope>graphene::db::generic_index</scope><name>create</name></member>
+      <member refid="classgraphene_1_1db_1_1generic__index_1a6aa3ffcdb37febb5e991b775b92a16c3" prot="public" virt="virtual"><scope>graphene::db::generic_index</scope><name>find</name></member>
+      <member refid="classgraphene_1_1db_1_1index_1aad0516e6be83a2e5af4d29f713802c00" prot="public" virt="non-virtual"><scope>graphene::db::generic_index</scope><name>get</name></member>
       <member refid="classgraphene_1_1db_1_1index_1ab1bda1803d712322418bce3ca44d97b5" prot="public" virt="pure-virtual"><scope>graphene::db::generic_index</scope><name>get_next_id</name></member>
       <member refid="classgraphene_1_1db_1_1generic__index_1a3163c3494402ee91dba2f1ee3552cf9a" prot="public" virt="non-virtual"><scope>graphene::db::generic_index</scope><name>index_type</name></member>
-      <member refid="classgraphene_1_1db_1_1generic__index_1a36ee7d4655b063deb23d4268b27e9028" prot="public" virt="non-virtual"><scope>graphene::db::generic_index</scope><name>indices</name></member>
-      <member refid="classgraphene_1_1db_1_1generic__index_1ac0f4c4e40066b8775d82aa57fbf92b7f" prot="public" virt="virtual"><scope>graphene::db::generic_index</scope><name>insert</name></member>
+      <member refid="classgraphene_1_1db_1_1generic__index_1ad8aded1d833b7bc2ac2429133840c568" prot="public" virt="non-virtual"><scope>graphene::db::generic_index</scope><name>indices</name></member>
+      <member refid="classgraphene_1_1db_1_1generic__index_1aa02adc493a68ba48834d4494bd676886" prot="public" virt="virtual"><scope>graphene::db::generic_index</scope><name>insert</name></member>
       <member refid="classgraphene_1_1db_1_1generic__index_1a09aa775528de7f866cea8bfe90f1adaa" prot="public" virt="virtual"><scope>graphene::db::generic_index</scope><name>inspect_all_objects</name></member>
-      <member refid="classgraphene_1_1db_1_1index_1a49bcbb20b44362f169bea6cdc336d319" prot="public" virt="pure-virtual"><scope>graphene::db::generic_index</scope><name>load</name></member>
+      <member refid="classgraphene_1_1db_1_1index_1a3dd16bf8ae6629c53509b09915a445b9" prot="public" virt="pure-virtual"><scope>graphene::db::generic_index</scope><name>load</name></member>
       <member refid="classgraphene_1_1db_1_1generic__index_1aa388bede6e7ae0e58df5bed7fdb3abaa" prot="public" virt="virtual"><scope>graphene::db::generic_index</scope><name>modify</name></member>
       <member refid="classgraphene_1_1db_1_1index_1a72af3b03d9e5f04f1e5ccfd519071d50" prot="public" virt="non-virtual" ambiguityscope="graphene::db::index::"><scope>graphene::db::generic_index</scope><name>modify</name></member>
       <member refid="classgraphene_1_1db_1_1index_1aefb954473263f0736d5ba394f5437ec1" prot="public" virt="pure-virtual"><scope>graphene::db::generic_index</scope><name>object_default</name></member>

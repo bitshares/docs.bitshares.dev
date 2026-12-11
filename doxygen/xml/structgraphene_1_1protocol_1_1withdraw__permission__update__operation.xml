@@ -1,16 +1,17 @@
 <?xml version='1.0' encoding='UTF-8' standalone='no'?>
-<doxygen xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="compound.xsd" version="1.8.17">
+<doxygen xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="compound.xsd" version="1.9.8" xml:lang="en-US">
   <compounddef id="structgraphene_1_1protocol_1_1withdraw__permission__update__operation" kind="struct" language="C++" prot="public">
     <compoundname>graphene::protocol::withdraw_permission_update_operation</compoundname>
     <basecompoundref refid="structgraphene_1_1protocol_1_1base__operation" prot="public" virt="non-virtual">graphene::protocol::base_operation</basecompoundref>
     <includes refid="withdraw__permission_8hpp" local="no">withdraw_permission.hpp</includes>
     <innerclass refid="structgraphene_1_1protocol_1_1withdraw__permission__update__operation_1_1fee__params__t" prot="public">graphene::protocol::withdraw_permission_update_operation::fee_params_t</innerclass>
-      <sectiondef kind="public-attrib">
+    <sectiondef kind="public-attrib">
       <memberdef kind="variable" id="structgraphene_1_1protocol_1_1withdraw__permission__update__operation_1a0033c3c02bd9a0dd5ca01f57f713f68c" prot="public" static="no" mutable="no">
         <type><ref refid="structgraphene_1_1protocol_1_1asset" kindref="compound">asset</ref></type>
         <definition>asset graphene::protocol::withdraw_permission_update_operation::fee</definition>
         <argsstring></argsstring>
         <name>fee</name>
+        <qualifiedname>graphene::protocol::withdraw_permission_update_operation::fee</qualifiedname>
         <briefdescription>
         </briefdescription>
         <detaileddescription>
@@ -24,6 +25,7 @@
         <definition>account_id_type graphene::protocol::withdraw_permission_update_operation::withdraw_from_account</definition>
         <argsstring></argsstring>
         <name>withdraw_from_account</name>
+        <qualifiedname>graphene::protocol::withdraw_permission_update_operation::withdraw_from_account</qualifiedname>
         <briefdescription>
 <para>This account pays the fee. Must match permission_to_update-&gt;withdraw_from_account. </para>
         </briefdescription>
@@ -38,6 +40,7 @@
         <definition>account_id_type graphene::protocol::withdraw_permission_update_operation::authorized_account</definition>
         <argsstring></argsstring>
         <name>authorized_account</name>
+        <qualifiedname>graphene::protocol::withdraw_permission_update_operation::authorized_account</qualifiedname>
         <briefdescription>
 <para>The account authorized to make withdrawals. Must match permission_to_update-&gt;authorized_account. </para>
         </briefdescription>
@@ -52,6 +55,7 @@
         <definition>withdraw_permission_id_type graphene::protocol::withdraw_permission_update_operation::permission_to_update</definition>
         <argsstring></argsstring>
         <name>permission_to_update</name>
+        <qualifiedname>graphene::protocol::withdraw_permission_update_operation::permission_to_update</qualifiedname>
         <briefdescription>
 <para>ID of the permission which is being updated. </para>
         </briefdescription>
@@ -66,6 +70,7 @@
         <definition>asset graphene::protocol::withdraw_permission_update_operation::withdrawal_limit</definition>
         <argsstring></argsstring>
         <name>withdrawal_limit</name>
+        <qualifiedname>graphene::protocol::withdraw_permission_update_operation::withdrawal_limit</qualifiedname>
         <briefdescription>
 <para>New maximum amount the withdrawer is allowed to charge per withdrawal period. </para>
         </briefdescription>
@@ -80,6 +85,7 @@
         <definition>uint32_t graphene::protocol::withdraw_permission_update_operation::withdrawal_period_sec</definition>
         <argsstring></argsstring>
         <name>withdrawal_period_sec</name>
+        <qualifiedname>graphene::protocol::withdraw_permission_update_operation::withdrawal_period_sec</qualifiedname>
         <initializer>= 0</initializer>
         <briefdescription>
 <para>New length of the period between withdrawals. </para>
@@ -95,6 +101,7 @@
         <definition>time_point_sec graphene::protocol::withdraw_permission_update_operation::period_start_time</definition>
         <argsstring></argsstring>
         <name>period_start_time</name>
+        <qualifiedname>graphene::protocol::withdraw_permission_update_operation::period_start_time</qualifiedname>
         <briefdescription>
 <para>New beginning of the next withdrawal period; must be in the future. </para>
         </briefdescription>
@@ -109,6 +116,7 @@
         <definition>uint32_t graphene::protocol::withdraw_permission_update_operation::periods_until_expiration</definition>
         <argsstring></argsstring>
         <name>periods_until_expiration</name>
+        <qualifiedname>graphene::protocol::withdraw_permission_update_operation::periods_until_expiration</qualifiedname>
         <initializer>= 0</initializer>
         <briefdescription>
 <para>The new number of withdrawal periods for which this permission will be valid. </para>
@@ -119,13 +127,14 @@
         </inbodydescription>
         <location file="libraries/protocol/include/graphene/protocol/withdraw_permission.hpp" line="101" column="37" bodyfile="libraries/protocol/include/graphene/protocol/withdraw_permission.hpp" bodystart="101" bodyend="-1"/>
       </memberdef>
-      </sectiondef>
-      <sectiondef kind="public-func">
+    </sectiondef>
+    <sectiondef kind="public-func">
       <memberdef kind="function" id="structgraphene_1_1protocol_1_1withdraw__permission__update__operation_1aea45e8880db7e35bc48dbf88c55431b6" prot="public" static="no" const="yes" explicit="no" inline="yes" virt="non-virtual">
         <type>account_id_type</type>
         <definition>account_id_type graphene::protocol::withdraw_permission_update_operation::fee_payer</definition>
         <argsstring>() const</argsstring>
         <name>fee_payer</name>
+        <qualifiedname>graphene::protocol::withdraw_permission_update_operation::fee_payer</qualifiedname>
         <briefdescription>
         </briefdescription>
         <detaileddescription>
@@ -139,6 +148,7 @@
         <definition>void graphene::protocol::withdraw_permission_update_operation::validate</definition>
         <argsstring>() const</argsstring>
         <name>validate</name>
+        <qualifiedname>graphene::protocol::withdraw_permission_update_operation::validate</qualifiedname>
         <reimplements refid="structgraphene_1_1protocol_1_1base__operation_1a23d617a6fa0921d3f5b51dd5167e7a29">validate</reimplements>
         <briefdescription>
         </briefdescription>
@@ -148,7 +158,7 @@
         </inbodydescription>
         <location file="libraries/protocol/include/graphene/protocol/withdraw_permission.hpp" line="104" column="23" bodyfile="libraries/protocol/withdraw_permission.cpp" bodystart="30" bodyend="37"/>
       </memberdef>
-      </sectiondef>
+    </sectiondef>
     <briefdescription>
 <para>Update an existing withdraw permission. </para>
     </briefdescription>
@@ -170,25 +180,15 @@
     </inheritancegraph>
     <collaborationgraph>
       <node id="5">
-        <label>fc::safe_base&lt; int64_t &gt;</label>
+        <label>fc::safe_base&lt; T, &gt;</label>
         <link refid="structfc_1_1safe__base"/>
       </node>
       <node id="7">
-        <label>account_id_type</label>
-      </node>
-      <node id="4">
-        <label>fc::safe&lt; int64_t &gt;</label>
-        <link refid="structfc_1_1safe"/>
-        <childnode refid="5" relation="public-inheritance">
-        </childnode>
-      </node>
-      <node id="6">
         <label>fc::time_point_sec</label>
         <link refid="classfc_1_1time__point__sec"/>
       </node>
-      <node id="2">
-        <label>graphene::protocol::base_operation</label>
-        <link refid="structgraphene_1_1protocol_1_1base__operation"/>
+      <node id="6">
+        <label>account_id_type</label>
       </node>
       <node id="3">
         <label>graphene::protocol::asset</label>
@@ -196,6 +196,10 @@
         <childnode refid="4" relation="usage">
           <edgelabel>amount</edgelabel>
         </childnode>
+      </node>
+      <node id="2">
+        <label>graphene::protocol::base_operation</label>
+        <link refid="structgraphene_1_1protocol_1_1base__operation"/>
       </node>
       <node id="1">
         <label>graphene::protocol::withdraw_permission_update_operation</label>
@@ -207,15 +211,21 @@
           <edgelabel>withdrawal_limit</edgelabel>
         </childnode>
         <childnode refid="6" relation="usage">
-          <edgelabel>period_start_time</edgelabel>
-        </childnode>
-        <childnode refid="7" relation="usage">
           <edgelabel>authorized_account</edgelabel>
           <edgelabel>withdraw_from_account</edgelabel>
         </childnode>
+        <childnode refid="7" relation="usage">
+          <edgelabel>period_start_time</edgelabel>
+        </childnode>
+      </node>
+      <node id="4">
+        <label>fc::safe&lt; int64_t &gt;</label>
+        <link refid="structfc_1_1safe"/>
+        <childnode refid="5" relation="public-inheritance">
+        </childnode>
       </node>
     </collaborationgraph>
-    <location file="libraries/protocol/include/graphene/protocol/withdraw_permission.hpp" line="84" column="1" bodyfile="libraries/protocol/include/graphene/protocol/withdraw_permission.hpp" bodystart="83" bodyend="105"/>
+    <location file="libraries/protocol/include/graphene/protocol/withdraw_permission.hpp" line="83" column="4" bodyfile="libraries/protocol/include/graphene/protocol/withdraw_permission.hpp" bodystart="84" bodyend="105"/>
     <listofallmembers>
       <member refid="structgraphene_1_1protocol_1_1withdraw__permission__update__operation_1ad3c3b445661a58b82376eba444d520a1" prot="public" virt="non-virtual"><scope>graphene::protocol::withdraw_permission_update_operation</scope><name>authorized_account</name></member>
       <member refid="structgraphene_1_1protocol_1_1base__operation_1aaccb0fa71ee529cf62324baaa99988fe" prot="public" virt="non-virtual"><scope>graphene::protocol::withdraw_permission_update_operation</scope><name>calculate_data_fee</name></member>

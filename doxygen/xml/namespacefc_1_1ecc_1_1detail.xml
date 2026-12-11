@@ -1,15 +1,16 @@
 <?xml version='1.0' encoding='UTF-8' standalone='no'?>
-<doxygen xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="compound.xsd" version="1.8.17">
+<doxygen xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="compound.xsd" version="1.9.8" xml:lang="en-US">
   <compounddef id="namespacefc_1_1ecc_1_1detail" kind="namespace" language="C++">
     <compoundname>fc::ecc::detail</compoundname>
     <innerclass refid="classfc_1_1ecc_1_1detail_1_1private__key__impl" prot="public">fc::ecc::detail::private_key_impl</innerclass>
     <innerclass refid="classfc_1_1ecc_1_1detail_1_1public__key__impl" prot="public">fc::ecc::detail::public_key_impl</innerclass>
-      <sectiondef kind="typedef">
+    <sectiondef kind="typedef">
       <memberdef kind="typedef" id="namespacefc_1_1ecc_1_1detail_1a101958b91172e99a0c41884268a47d54" prot="public" static="no">
         <type><ref refid="classfc_1_1zero__initialized__array" kindref="compound">zero_initialized_array</ref>&lt; unsigned char, 37 &gt;</type>
         <definition>typedef zero_initialized_array&lt; unsigned char, 37 &gt; fc::ecc::detail::chr37</definition>
         <argsstring></argsstring>
         <name>chr37</name>
+        <qualifiedname>fc::ecc::detail::chr37</qualifiedname>
         <briefdescription>
         </briefdescription>
         <detaileddescription>
@@ -18,39 +19,42 @@
         </inbodydescription>
         <location file="libraries/fc/src/crypto/elliptic_common.cpp" line="20" column="40" bodyfile="libraries/fc/src/crypto/elliptic_common.cpp" bodystart="20" bodyend="-1"/>
       </memberdef>
-      </sectiondef>
-      <sectiondef kind="func">
+    </sectiondef>
+    <sectiondef kind="func">
       <memberdef kind="function" id="namespacefc_1_1ecc_1_1detail_1a4138faaa4bbcbe043c94ee637c694c94" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
         <type>const secp256k1_context_t *</type>
         <definition>const secp256k1_context_t * fc::ecc::detail::_get_context</definition>
         <argsstring>()</argsstring>
         <name>_get_context</name>
+        <qualifiedname>fc::ecc::detail::_get_context</qualifiedname>
         <briefdescription>
         </briefdescription>
         <detaileddescription>
         </detaileddescription>
         <inbodydescription>
         </inbodydescription>
-        <location file="libraries/fc/src/crypto/elliptic_secp256k1.cpp" line="24" column="35" bodyfile="libraries/fc/src/crypto/elliptic_secp256k1.cpp" bodystart="24" bodyend="27" declfile="libraries/fc/src/crypto/_elliptic_impl_priv.hpp" declline="11" declcolumn="27"/>
+        <location file="libraries/fc/src/crypto/elliptic_secp256k1.cpp" line="25" column="35" bodyfile="libraries/fc/src/crypto/elliptic_secp256k1.cpp" bodystart="25" bodyend="28" declfile="libraries/fc/src/crypto/_elliptic_impl_priv.hpp" declline="11" declcolumn="27"/>
       </memberdef>
       <memberdef kind="function" id="namespacefc_1_1ecc_1_1detail_1a71a18cd0920a238991d70c5dd2868570" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
         <type>void</type>
         <definition>void fc::ecc::detail::_init_lib</definition>
         <argsstring>()</argsstring>
         <name>_init_lib</name>
+        <qualifiedname>fc::ecc::detail::_init_lib</qualifiedname>
         <briefdescription>
         </briefdescription>
         <detaileddescription>
         </detaileddescription>
         <inbodydescription>
         </inbodydescription>
-        <location file="libraries/fc/src/crypto/elliptic_secp256k1.cpp" line="29" column="14" bodyfile="libraries/fc/src/crypto/elliptic_secp256k1.cpp" bodystart="29" bodyend="34" declfile="libraries/fc/src/crypto/_elliptic_impl_priv.hpp" declline="12" declcolumn="6"/>
+        <location file="libraries/fc/src/crypto/elliptic_secp256k1.cpp" line="30" column="14" bodyfile="libraries/fc/src/crypto/elliptic_secp256k1.cpp" bodystart="30" bodyend="35" declfile="libraries/fc/src/crypto/_elliptic_impl_priv.hpp" declline="12" declcolumn="6"/>
       </memberdef>
       <memberdef kind="function" id="namespacefc_1_1ecc_1_1detail_1ab7363d849635fb8ae78b79d30da3f81f" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
         <type><ref refid="classfc_1_1sha256" kindref="compound">fc::sha256</ref></type>
         <definition>fc::sha256 fc::ecc::detail::_left</definition>
         <argsstring>(const fc::sha512 &amp;v)</argsstring>
         <name>_left</name>
+        <qualifiedname>fc::ecc::detail::_left</qualifiedname>
         <param>
           <type>const <ref refid="classfc_1_1sha512" kindref="compound">fc::sha512</ref> &amp;</type>
           <declname>v</declname>
@@ -61,13 +65,14 @@
         </detaileddescription>
         <inbodydescription>
         </inbodydescription>
-        <location file="libraries/fc/src/crypto/elliptic_common.cpp" line="22" column="20" bodyfile="libraries/fc/src/crypto/elliptic_common.cpp" bodystart="22" bodyend="27" declfile="libraries/fc/src/crypto/elliptic_secp256k1.cpp" declline="56" declcolumn="20"/>
+        <location file="libraries/fc/src/crypto/elliptic_common.cpp" line="22" column="20" bodyfile="libraries/fc/src/crypto/elliptic_common.cpp" bodystart="22" bodyend="27" declfile="libraries/fc/src/crypto/elliptic_secp256k1.cpp" declline="73" declcolumn="20"/>
       </memberdef>
       <memberdef kind="function" id="namespacefc_1_1ecc_1_1detail_1a87091140a69385a95d2c4adf833cc0c3" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
         <type><ref refid="classfc_1_1sha256" kindref="compound">fc::sha256</ref></type>
         <definition>fc::sha256 fc::ecc::detail::_right</definition>
         <argsstring>(const fc::sha512 &amp;v)</argsstring>
         <name>_right</name>
+        <qualifiedname>fc::ecc::detail::_right</qualifiedname>
         <param>
           <type>const <ref refid="classfc_1_1sha512" kindref="compound">fc::sha512</ref> &amp;</type>
           <declname>v</declname>
@@ -78,13 +83,14 @@
         </detaileddescription>
         <inbodydescription>
         </inbodydescription>
-        <location file="libraries/fc/src/crypto/elliptic_common.cpp" line="29" column="20" bodyfile="libraries/fc/src/crypto/elliptic_common.cpp" bodystart="29" bodyend="34" declfile="libraries/fc/src/crypto/elliptic_secp256k1.cpp" declline="57" declcolumn="20"/>
+        <location file="libraries/fc/src/crypto/elliptic_common.cpp" line="29" column="20" bodyfile="libraries/fc/src/crypto/elliptic_common.cpp" bodystart="29" bodyend="34" declfile="libraries/fc/src/crypto/elliptic_secp256k1.cpp" declline="74" declcolumn="20"/>
       </memberdef>
       <memberdef kind="function" id="namespacefc_1_1ecc_1_1detail_1aeaf2ae6328c09a5d0743525f3b9deaf7" prot="public" static="yes" const="no" explicit="no" inline="no" virt="non-virtual">
         <type>void</type>
         <definition>static void fc::ecc::detail::_put</definition>
         <argsstring>(unsigned char **dest, unsigned int i)</argsstring>
         <name>_put</name>
+        <qualifiedname>fc::ecc::detail::_put</qualifiedname>
         <param>
           <type>unsigned char **</type>
           <declname>dest</declname>
@@ -106,6 +112,7 @@
         <definition>static unsigned int fc::ecc::detail::_get</definition>
         <argsstring>(unsigned char **src)</argsstring>
         <name>_get</name>
+        <qualifiedname>fc::ecc::detail::_get</qualifiedname>
         <param>
           <type>unsigned char **</type>
           <declname>src</declname>
@@ -123,6 +130,7 @@
         <definition>static chr37 fc::ecc::detail::_derive_message</definition>
         <argsstring>(unsigned char first, const unsigned char *key32, int i)</argsstring>
         <name>_derive_message</name>
+        <qualifiedname>fc::ecc::detail::_derive_message</qualifiedname>
         <param>
           <type>unsigned char</type>
           <declname>first</declname>
@@ -148,6 +156,7 @@
         <definition>chr37 fc::ecc::detail::_derive_message</definition>
         <argsstring>(const public_key_data &amp;key, int i)</argsstring>
         <name>_derive_message</name>
+        <qualifiedname>fc::ecc::detail::_derive_message</qualifiedname>
         <param>
           <type>const <ref refid="namespacefc_1_1ecc_1a050b3233b3000ad6098af37f768aae7a" kindref="member">public_key_data</ref> &amp;</type>
           <declname>key</declname>
@@ -162,13 +171,14 @@
         </detaileddescription>
         <inbodydescription>
         </inbodydescription>
-        <location file="libraries/fc/src/crypto/elliptic_common.cpp" line="63" column="15" bodyfile="libraries/fc/src/crypto/elliptic_common.cpp" bodystart="63" bodyend="66" declfile="libraries/fc/src/crypto/elliptic_secp256k1.cpp" declline="55" declcolumn="15"/>
+        <location file="libraries/fc/src/crypto/elliptic_common.cpp" line="63" column="15" bodyfile="libraries/fc/src/crypto/elliptic_common.cpp" bodystart="63" bodyend="66" declfile="libraries/fc/src/crypto/elliptic_secp256k1.cpp" declline="72" declcolumn="15"/>
       </memberdef>
       <memberdef kind="function" id="namespacefc_1_1ecc_1_1detail_1a348335640d80cddc4bde7b772861da6f" prot="public" static="yes" const="no" explicit="no" inline="no" virt="non-virtual">
         <type><ref refid="namespacefc_1_1ecc_1_1detail_1a101958b91172e99a0c41884268a47d54" kindref="member">chr37</ref></type>
         <definition>static chr37 fc::ecc::detail::_derive_message</definition>
         <argsstring>(const private_key_secret &amp;key, int i)</argsstring>
         <name>_derive_message</name>
+        <qualifiedname>fc::ecc::detail::_derive_message</qualifiedname>
         <param>
           <type>const <ref refid="namespacefc_1_1ecc_1aac05b92a409a08d0d6b06ce2d07eb54b" kindref="member">private_key_secret</ref> &amp;</type>
           <declname>key</declname>
@@ -190,19 +200,21 @@
         <definition>const ec_group &amp; fc::ecc::detail::get_curve</definition>
         <argsstring>()</argsstring>
         <name>get_curve</name>
+        <qualifiedname>fc::ecc::detail::get_curve</qualifiedname>
         <briefdescription>
         </briefdescription>
         <detaileddescription>
         </detaileddescription>
         <inbodydescription>
         </inbodydescription>
-        <location file="libraries/fc/src/crypto/elliptic_common.cpp" line="73" column="24" bodyfile="libraries/fc/src/crypto/elliptic_common.cpp" bodystart="73" bodyend="77" declfile="libraries/fc/src/crypto/elliptic_secp256k1.cpp" declline="58" declcolumn="24"/>
+        <location file="libraries/fc/src/crypto/elliptic_common.cpp" line="73" column="24" bodyfile="libraries/fc/src/crypto/elliptic_common.cpp" bodystart="73" bodyend="77" declfile="libraries/fc/src/crypto/elliptic_secp256k1.cpp" declline="75" declcolumn="24"/>
       </memberdef>
       <memberdef kind="function" id="namespacefc_1_1ecc_1_1detail_1ad8b79daa804fea1c8a0ee277e5322f27" prot="public" static="yes" const="no" explicit="no" inline="no" virt="non-virtual">
         <type><ref refid="namespacefc_1_1ecc_1aac05b92a409a08d0d6b06ce2d07eb54b" kindref="member">private_key_secret</ref></type>
         <definition>static private_key_secret fc::ecc::detail::_get_curve_order</definition>
         <argsstring>()</argsstring>
         <name>_get_curve_order</name>
+        <qualifiedname>fc::ecc::detail::_get_curve_order</qualifiedname>
         <briefdescription>
         </briefdescription>
         <detaileddescription>
@@ -216,19 +228,21 @@
         <definition>const private_key_secret &amp; fc::ecc::detail::get_curve_order</definition>
         <argsstring>()</argsstring>
         <name>get_curve_order</name>
+        <qualifiedname>fc::ecc::detail::get_curve_order</qualifiedname>
         <briefdescription>
         </briefdescription>
         <detaileddescription>
         </detaileddescription>
         <inbodydescription>
         </inbodydescription>
-        <location file="libraries/fc/src/crypto/elliptic_common.cpp" line="91" column="34" bodyfile="libraries/fc/src/crypto/elliptic_common.cpp" bodystart="91" bodyend="95" declfile="libraries/fc/src/crypto/elliptic_secp256k1.cpp" declline="59" declcolumn="34"/>
+        <location file="libraries/fc/src/crypto/elliptic_common.cpp" line="91" column="34" bodyfile="libraries/fc/src/crypto/elliptic_common.cpp" bodystart="91" bodyend="95" declfile="libraries/fc/src/crypto/elliptic_secp256k1.cpp" declline="76" declcolumn="34"/>
       </memberdef>
       <memberdef kind="function" id="namespacefc_1_1ecc_1_1detail_1afbda2d0d8f85c31921809b69d5b66cab" prot="public" static="yes" const="no" explicit="no" inline="no" virt="non-virtual">
         <type><ref refid="namespacefc_1_1ecc_1aac05b92a409a08d0d6b06ce2d07eb54b" kindref="member">private_key_secret</ref></type>
         <definition>static private_key_secret fc::ecc::detail::_get_half_curve_order</definition>
         <argsstring>()</argsstring>
         <name>_get_half_curve_order</name>
+        <qualifiedname>fc::ecc::detail::_get_half_curve_order</qualifiedname>
         <briefdescription>
         </briefdescription>
         <detaileddescription>
@@ -242,19 +256,56 @@
         <definition>const private_key_secret &amp; fc::ecc::detail::get_half_curve_order</definition>
         <argsstring>()</argsstring>
         <name>get_half_curve_order</name>
+        <qualifiedname>fc::ecc::detail::get_half_curve_order</qualifiedname>
         <briefdescription>
         </briefdescription>
         <detaileddescription>
         </detaileddescription>
         <inbodydescription>
         </inbodydescription>
-        <location file="libraries/fc/src/crypto/elliptic_common.cpp" line="110" column="34" bodyfile="libraries/fc/src/crypto/elliptic_common.cpp" bodystart="110" bodyend="114" declfile="libraries/fc/src/crypto/elliptic_secp256k1.cpp" declline="60" declcolumn="34"/>
+        <location file="libraries/fc/src/crypto/elliptic_common.cpp" line="110" column="34" bodyfile="libraries/fc/src/crypto/elliptic_common.cpp" bodystart="110" bodyend="114" declfile="libraries/fc/src/crypto/elliptic_secp256k1.cpp" declline="77" declcolumn="34"/>
       </memberdef>
-      </sectiondef>
+      <memberdef kind="function" id="namespacefc_1_1ecc_1_1detail_1a99b9428d87ad2509c70db9c7b0de6482" prot="public" static="no" const="no" explicit="no" inline="yes" virt="non-virtual">
+        <type>const unsigned char *const *</type>
+        <definition>const unsigned char *const  * fc::ecc::detail::nonnull_ptrs</definition>
+        <argsstring>(const std::vector&lt; const unsigned char * &gt; &amp;v)</argsstring>
+        <name>nonnull_ptrs</name>
+        <qualifiedname>fc::ecc::detail::nonnull_ptrs</qualifiedname>
+        <param>
+          <type>const std::vector&lt; const unsigned char * &gt; &amp;</type>
+          <declname>v</declname>
+        </param>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="libraries/fc/src/crypto/elliptic_secp256k1.cpp" line="40" column="42" bodyfile="libraries/fc/src/crypto/elliptic_secp256k1.cpp" bodystart="40" bodyend="45"/>
+      </memberdef>
+      <memberdef kind="function" id="namespacefc_1_1ecc_1_1detail_1ae652592d5a4584ec9979a9d3060d851b" prot="public" static="no" const="no" explicit="no" inline="yes" virt="non-virtual">
+        <type>const unsigned char *</type>
+        <definition>const unsigned char * fc::ecc::detail::nonnull_bytes</definition>
+        <argsstring>(const std::vector&lt; char &gt; &amp;v)</argsstring>
+        <name>nonnull_bytes</name>
+        <qualifiedname>fc::ecc::detail::nonnull_bytes</qualifiedname>
+        <param>
+          <type>const std::vector&lt; char &gt; &amp;</type>
+          <declname>v</declname>
+        </param>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="libraries/fc/src/crypto/elliptic_secp256k1.cpp" line="47" column="36" bodyfile="libraries/fc/src/crypto/elliptic_secp256k1.cpp" bodystart="47" bodyend="51"/>
+      </memberdef>
+    </sectiondef>
     <briefdescription>
     </briefdescription>
     <detaileddescription>
     </detaileddescription>
-    <location file="libraries/fc/include/fc/crypto/elliptic.hpp" line="16" column="1"/>
+    <location file="libraries/fc/include/fc/crypto/elliptic.hpp" line="15" column="5"/>
   </compounddef>
 </doxygen>

@@ -1,16 +1,17 @@
 <?xml version='1.0' encoding='UTF-8' standalone='no'?>
-<doxygen xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="compound.xsd" version="1.8.17">
+<doxygen xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="compound.xsd" version="1.9.8" xml:lang="en-US">
   <compounddef id="structgraphene_1_1protocol_1_1override__transfer__operation" kind="class" language="C++" prot="public">
     <compoundname>graphene::protocol::override_transfer_operation</compoundname>
     <basecompoundref refid="structgraphene_1_1protocol_1_1base__operation" prot="public" virt="non-virtual">graphene::protocol::base_operation</basecompoundref>
     <includes refid="transfer_8hpp" local="no">transfer.hpp</includes>
     <innerclass refid="structgraphene_1_1protocol_1_1override__transfer__operation_1_1fee__params__t" prot="public">graphene::protocol::override_transfer_operation::fee_params_t</innerclass>
-      <sectiondef kind="public-attrib">
+    <sectiondef kind="public-attrib">
       <memberdef kind="variable" id="structgraphene_1_1protocol_1_1override__transfer__operation_1a3424a0baee11f7c22ae94d7b7caf21e7" prot="public" static="no" mutable="no">
         <type><ref refid="structgraphene_1_1protocol_1_1asset" kindref="compound">asset</ref></type>
         <definition>asset graphene::protocol::override_transfer_operation::fee</definition>
         <argsstring></argsstring>
         <name>fee</name>
+        <qualifiedname>graphene::protocol::override_transfer_operation::fee</qualifiedname>
         <briefdescription>
         </briefdescription>
         <detaileddescription>
@@ -24,6 +25,7 @@
         <definition>account_id_type graphene::protocol::override_transfer_operation::issuer</definition>
         <argsstring></argsstring>
         <name>issuer</name>
+        <qualifiedname>graphene::protocol::override_transfer_operation::issuer</qualifiedname>
         <briefdescription>
         </briefdescription>
         <detaileddescription>
@@ -37,6 +39,7 @@
         <definition>account_id_type graphene::protocol::override_transfer_operation::from</definition>
         <argsstring></argsstring>
         <name>from</name>
+        <qualifiedname>graphene::protocol::override_transfer_operation::from</qualifiedname>
         <briefdescription>
 <para>Account to transfer asset from. </para>
         </briefdescription>
@@ -51,6 +54,7 @@
         <definition>account_id_type graphene::protocol::override_transfer_operation::to</definition>
         <argsstring></argsstring>
         <name>to</name>
+        <qualifiedname>graphene::protocol::override_transfer_operation::to</qualifiedname>
         <briefdescription>
 <para>Account to transfer asset to. </para>
         </briefdescription>
@@ -65,6 +69,7 @@
         <definition>asset graphene::protocol::override_transfer_operation::amount</definition>
         <argsstring></argsstring>
         <name>amount</name>
+        <qualifiedname>graphene::protocol::override_transfer_operation::amount</qualifiedname>
         <briefdescription>
 <para>The amount of asset to transfer from <ref refid="structgraphene_1_1protocol_1_1override__transfer__operation_1a5cc0b7f5391a2f68da48c3135a36ff04" kindref="member">from</ref> to <ref refid="structgraphene_1_1protocol_1_1override__transfer__operation_1aedbcdc8ae4e1bf1a86fe5a2d9e90e5c0" kindref="member">to</ref>. </para>
         </briefdescription>
@@ -79,6 +84,7 @@
         <definition>optional&lt;memo_data&gt; graphene::protocol::override_transfer_operation::memo</definition>
         <argsstring></argsstring>
         <name>memo</name>
+        <qualifiedname>graphene::protocol::override_transfer_operation::memo</qualifiedname>
         <briefdescription>
 <para>User provided data encrypted to the memo key of the &quot;to&quot; account. </para>
         </briefdescription>
@@ -93,6 +99,7 @@
         <definition>extensions_type graphene::protocol::override_transfer_operation::extensions</definition>
         <argsstring></argsstring>
         <name>extensions</name>
+        <qualifiedname>graphene::protocol::override_transfer_operation::extensions</qualifiedname>
         <briefdescription>
         </briefdescription>
         <detaileddescription>
@@ -101,13 +108,14 @@
         </inbodydescription>
         <location file="libraries/protocol/include/graphene/protocol/transfer.hpp" line="95" column="25" bodyfile="libraries/protocol/include/graphene/protocol/transfer.hpp" bodystart="95" bodyend="-1"/>
       </memberdef>
-      </sectiondef>
-      <sectiondef kind="public-func">
+    </sectiondef>
+    <sectiondef kind="public-func">
       <memberdef kind="function" id="structgraphene_1_1protocol_1_1override__transfer__operation_1af5b7f3f9ec083c5e770a19f20955ab6c" prot="public" static="no" const="yes" explicit="no" inline="yes" virt="non-virtual">
         <type>account_id_type</type>
         <definition>account_id_type graphene::protocol::override_transfer_operation::fee_payer</definition>
         <argsstring>() const</argsstring>
         <name>fee_payer</name>
+        <qualifiedname>graphene::protocol::override_transfer_operation::fee_payer</qualifiedname>
         <briefdescription>
         </briefdescription>
         <detaileddescription>
@@ -121,6 +129,7 @@
         <definition>void graphene::protocol::override_transfer_operation::validate</definition>
         <argsstring>() const</argsstring>
         <name>validate</name>
+        <qualifiedname>graphene::protocol::override_transfer_operation::validate</qualifiedname>
         <reimplements refid="structgraphene_1_1protocol_1_1base__operation_1a23d617a6fa0921d3f5b51dd5167e7a29">validate</reimplements>
         <briefdescription>
         </briefdescription>
@@ -135,6 +144,7 @@
         <definition>share_type graphene::protocol::override_transfer_operation::calculate_fee</definition>
         <argsstring>(const fee_params_t &amp;k) const</argsstring>
         <name>calculate_fee</name>
+        <qualifiedname>graphene::protocol::override_transfer_operation::calculate_fee</qualifiedname>
         <param>
           <type>const <ref refid="structgraphene_1_1protocol_1_1override__transfer__operation_1_1fee__params__t" kindref="compound">fee_params_t</ref> &amp;</type>
           <declname>k</declname>
@@ -147,7 +157,7 @@
         </inbodydescription>
         <location file="libraries/protocol/include/graphene/protocol/transfer.hpp" line="99" column="23" bodyfile="libraries/protocol/transfer.cpp" bodystart="48" bodyend="54"/>
       </memberdef>
-      </sectiondef>
+    </sectiondef>
     <briefdescription>
 <para>Allows the issuer of an asset to transfer an asset from any account to any account if they have override_authority. </para>
     </briefdescription>
@@ -159,24 +169,53 @@
 </para>
     </detaileddescription>
     <inheritancegraph>
+      <node id="2">
+        <label>graphene::protocol::base_operation</label>
+        <link refid="structgraphene_1_1protocol_1_1base__operation"/>
+      </node>
       <node id="1">
         <label>graphene::protocol::override_transfer_operation</label>
         <link refid="structgraphene_1_1protocol_1_1override__transfer__operation"/>
         <childnode refid="2" relation="public-inheritance">
         </childnode>
       </node>
-      <node id="2">
-        <label>graphene::protocol::base_operation</label>
-        <link refid="structgraphene_1_1protocol_1_1base__operation"/>
-      </node>
     </inheritancegraph>
     <collaborationgraph>
       <node id="5">
-        <label>fc::safe_base&lt; int64_t &gt;</label>
+        <label>fc::safe_base&lt; T, &gt;</label>
         <link refid="structfc_1_1safe__base"/>
       </node>
       <node id="6">
         <label>account_id_type</label>
+      </node>
+      <node id="3">
+        <label>graphene::protocol::asset</label>
+        <link refid="structgraphene_1_1protocol_1_1asset"/>
+        <childnode refid="4" relation="usage">
+          <edgelabel>amount</edgelabel>
+        </childnode>
+      </node>
+      <node id="2">
+        <label>graphene::protocol::base_operation</label>
+        <link refid="structgraphene_1_1protocol_1_1base__operation"/>
+      </node>
+      <node id="1">
+        <label>graphene::protocol::override_transfer_operation</label>
+        <link refid="structgraphene_1_1protocol_1_1override__transfer__operation"/>
+        <childnode refid="2" relation="public-inheritance">
+        </childnode>
+        <childnode refid="3" relation="usage">
+          <edgelabel>amount</edgelabel>
+          <edgelabel>fee</edgelabel>
+        </childnode>
+        <childnode refid="6" relation="usage">
+          <edgelabel>from</edgelabel>
+          <edgelabel>issuer</edgelabel>
+          <edgelabel>to</edgelabel>
+        </childnode>
+        <childnode refid="7" relation="usage">
+          <edgelabel>memo</edgelabel>
+        </childnode>
       </node>
       <node id="7">
         <label>fc::optional&lt; graphene::protocol::memo_data &gt;</label>
@@ -188,37 +227,8 @@
         <childnode refid="5" relation="public-inheritance">
         </childnode>
       </node>
-      <node id="1">
-        <label>graphene::protocol::override_transfer_operation</label>
-        <link refid="structgraphene_1_1protocol_1_1override__transfer__operation"/>
-        <childnode refid="2" relation="public-inheritance">
-        </childnode>
-        <childnode refid="3" relation="usage">
-          <edgelabel>fee</edgelabel>
-          <edgelabel>amount</edgelabel>
-        </childnode>
-        <childnode refid="6" relation="usage">
-          <edgelabel>issuer</edgelabel>
-          <edgelabel>from</edgelabel>
-          <edgelabel>to</edgelabel>
-        </childnode>
-        <childnode refid="7" relation="usage">
-          <edgelabel>memo</edgelabel>
-        </childnode>
-      </node>
-      <node id="2">
-        <label>graphene::protocol::base_operation</label>
-        <link refid="structgraphene_1_1protocol_1_1base__operation"/>
-      </node>
-      <node id="3">
-        <label>graphene::protocol::asset</label>
-        <link refid="structgraphene_1_1protocol_1_1asset"/>
-        <childnode refid="4" relation="usage">
-          <edgelabel>amount</edgelabel>
-        </childnode>
-      </node>
     </collaborationgraph>
-    <location file="libraries/protocol/include/graphene/protocol/transfer.hpp" line="78" column="1" bodyfile="libraries/protocol/include/graphene/protocol/transfer.hpp" bodystart="77" bodyend="100"/>
+    <location file="libraries/protocol/include/graphene/protocol/transfer.hpp" line="77" column="4" bodyfile="libraries/protocol/include/graphene/protocol/transfer.hpp" bodystart="78" bodyend="100"/>
     <listofallmembers>
       <member refid="structgraphene_1_1protocol_1_1override__transfer__operation_1aaef0d7ee65035bf31c1442ad33249fb7" prot="public" virt="non-virtual"><scope>graphene::protocol::override_transfer_operation</scope><name>amount</name></member>
       <member refid="structgraphene_1_1protocol_1_1base__operation_1aaccb0fa71ee529cf62324baaa99988fe" prot="public" virt="non-virtual"><scope>graphene::protocol::override_transfer_operation</scope><name>calculate_data_fee</name></member>

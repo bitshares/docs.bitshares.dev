@@ -1,16 +1,17 @@
 <?xml version='1.0' encoding='UTF-8' standalone='no'?>
-<doxygen xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="compound.xsd" version="1.8.17">
+<doxygen xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="compound.xsd" version="1.9.8" xml:lang="en-US">
   <compounddef id="structgraphene_1_1protocol_1_1bid__collateral__operation" kind="struct" language="C++" prot="public">
     <compoundname>graphene::protocol::bid_collateral_operation</compoundname>
     <basecompoundref refid="structgraphene_1_1protocol_1_1base__operation" prot="public" virt="non-virtual">graphene::protocol::base_operation</basecompoundref>
     <includes refid="market_8hpp" local="no">market.hpp</includes>
     <innerclass refid="structgraphene_1_1protocol_1_1bid__collateral__operation_1_1fee__params__t" prot="public">graphene::protocol::bid_collateral_operation::fee_params_t</innerclass>
-      <sectiondef kind="public-attrib">
+    <sectiondef kind="public-attrib">
       <memberdef kind="variable" id="structgraphene_1_1protocol_1_1bid__collateral__operation_1a833679320977540f036c9b1b4a4b41ba" prot="public" static="no" mutable="no">
         <type><ref refid="structgraphene_1_1protocol_1_1asset" kindref="compound">asset</ref></type>
         <definition>asset graphene::protocol::bid_collateral_operation::fee</definition>
         <argsstring></argsstring>
         <name>fee</name>
+        <qualifiedname>graphene::protocol::bid_collateral_operation::fee</qualifiedname>
         <briefdescription>
         </briefdescription>
         <detaileddescription>
@@ -24,6 +25,7 @@
         <definition>account_id_type graphene::protocol::bid_collateral_operation::bidder</definition>
         <argsstring></argsstring>
         <name>bidder</name>
+        <qualifiedname>graphene::protocol::bid_collateral_operation::bidder</qualifiedname>
         <briefdescription>
 <para>pays fee and additional collateral </para>
         </briefdescription>
@@ -38,6 +40,7 @@
         <definition>asset graphene::protocol::bid_collateral_operation::additional_collateral</definition>
         <argsstring></argsstring>
         <name>additional_collateral</name>
+        <qualifiedname>graphene::protocol::bid_collateral_operation::additional_collateral</qualifiedname>
         <briefdescription>
 <para>the amount of collateral to bid for the debt </para>
         </briefdescription>
@@ -52,6 +55,7 @@
         <definition>asset graphene::protocol::bid_collateral_operation::debt_covered</definition>
         <argsstring></argsstring>
         <name>debt_covered</name>
+        <qualifiedname>graphene::protocol::bid_collateral_operation::debt_covered</qualifiedname>
         <briefdescription>
 <para>the amount of debt to take over </para>
         </briefdescription>
@@ -66,6 +70,7 @@
         <definition>extensions_type graphene::protocol::bid_collateral_operation::extensions</definition>
         <argsstring></argsstring>
         <name>extensions</name>
+        <qualifiedname>graphene::protocol::bid_collateral_operation::extensions</qualifiedname>
         <briefdescription>
         </briefdescription>
         <detaileddescription>
@@ -74,13 +79,14 @@
         </inbodydescription>
         <location file="libraries/protocol/include/graphene/protocol/market.hpp" line="250" column="27" bodyfile="libraries/protocol/include/graphene/protocol/market.hpp" bodystart="250" bodyend="-1"/>
       </memberdef>
-      </sectiondef>
-      <sectiondef kind="public-func">
+    </sectiondef>
+    <sectiondef kind="public-func">
       <memberdef kind="function" id="structgraphene_1_1protocol_1_1bid__collateral__operation_1a85e435ee202c425cc14a33d94799401e" prot="public" static="no" const="yes" explicit="no" inline="yes" virt="non-virtual">
         <type>account_id_type</type>
         <definition>account_id_type graphene::protocol::bid_collateral_operation::fee_payer</definition>
         <argsstring>() const</argsstring>
         <name>fee_payer</name>
+        <qualifiedname>graphene::protocol::bid_collateral_operation::fee_payer</qualifiedname>
         <briefdescription>
         </briefdescription>
         <detaileddescription>
@@ -94,6 +100,7 @@
         <definition>void graphene::protocol::bid_collateral_operation::validate</definition>
         <argsstring>() const</argsstring>
         <name>validate</name>
+        <qualifiedname>graphene::protocol::bid_collateral_operation::validate</qualifiedname>
         <reimplements refid="structgraphene_1_1protocol_1_1base__operation_1a23d617a6fa0921d3f5b51dd5167e7a29">validate</reimplements>
         <briefdescription>
         </briefdescription>
@@ -103,55 +110,31 @@
         </inbodydescription>
         <location file="libraries/protocol/include/graphene/protocol/market.hpp" line="253" column="23" bodyfile="libraries/protocol/market.cpp" bodystart="99" bodyend="103"/>
       </memberdef>
-      </sectiondef>
+    </sectiondef>
     <briefdescription>
     </briefdescription>
     <detaileddescription>
 <para>This operation can be used after a global settlement to bid collateral for taking over part of the debt and the settlement_fund (see BSIP-0018). </para>
     </detaileddescription>
     <inheritancegraph>
-      <node id="1">
-        <label>graphene::protocol::bid_collateral_operation</label>
-        <link refid="structgraphene_1_1protocol_1_1bid__collateral__operation"/>
-        <childnode refid="2" relation="public-inheritance">
-        </childnode>
-      </node>
       <node id="2">
         <label>graphene::protocol::base_operation</label>
         <link refid="structgraphene_1_1protocol_1_1base__operation"/>
       </node>
-    </inheritancegraph>
-    <collaborationgraph>
       <node id="1">
         <label>graphene::protocol::bid_collateral_operation</label>
         <link refid="structgraphene_1_1protocol_1_1bid__collateral__operation"/>
         <childnode refid="2" relation="public-inheritance">
         </childnode>
-        <childnode refid="3" relation="usage">
-          <edgelabel>debt_covered</edgelabel>
-          <edgelabel>fee</edgelabel>
-          <edgelabel>additional_collateral</edgelabel>
-        </childnode>
-        <childnode refid="6" relation="usage">
-          <edgelabel>bidder</edgelabel>
-        </childnode>
       </node>
+    </inheritancegraph>
+    <collaborationgraph>
       <node id="5">
-        <label>fc::safe_base&lt; int64_t &gt;</label>
+        <label>fc::safe_base&lt; T, &gt;</label>
         <link refid="structfc_1_1safe__base"/>
       </node>
       <node id="6">
         <label>account_id_type</label>
-      </node>
-      <node id="4">
-        <label>fc::safe&lt; int64_t &gt;</label>
-        <link refid="structfc_1_1safe"/>
-        <childnode refid="5" relation="public-inheritance">
-        </childnode>
-      </node>
-      <node id="2">
-        <label>graphene::protocol::base_operation</label>
-        <link refid="structgraphene_1_1protocol_1_1base__operation"/>
       </node>
       <node id="3">
         <label>graphene::protocol::asset</label>
@@ -160,8 +143,32 @@
           <edgelabel>amount</edgelabel>
         </childnode>
       </node>
+      <node id="2">
+        <label>graphene::protocol::base_operation</label>
+        <link refid="structgraphene_1_1protocol_1_1base__operation"/>
+      </node>
+      <node id="1">
+        <label>graphene::protocol::bid_collateral_operation</label>
+        <link refid="structgraphene_1_1protocol_1_1bid__collateral__operation"/>
+        <childnode refid="2" relation="public-inheritance">
+        </childnode>
+        <childnode refid="3" relation="usage">
+          <edgelabel>additional_collateral</edgelabel>
+          <edgelabel>debt_covered</edgelabel>
+          <edgelabel>fee</edgelabel>
+        </childnode>
+        <childnode refid="6" relation="usage">
+          <edgelabel>bidder</edgelabel>
+        </childnode>
+      </node>
+      <node id="4">
+        <label>fc::safe&lt; int64_t &gt;</label>
+        <link refid="structfc_1_1safe"/>
+        <childnode refid="5" relation="public-inheritance">
+        </childnode>
+      </node>
     </collaborationgraph>
-    <location file="libraries/protocol/include/graphene/protocol/market.hpp" line="242" column="1" bodyfile="libraries/protocol/include/graphene/protocol/market.hpp" bodystart="241" bodyend="254"/>
+    <location file="libraries/protocol/include/graphene/protocol/market.hpp" line="241" column="4" bodyfile="libraries/protocol/include/graphene/protocol/market.hpp" bodystart="242" bodyend="254"/>
     <listofallmembers>
       <member refid="structgraphene_1_1protocol_1_1bid__collateral__operation_1a766522b98e88ba0b333578c772b9a610" prot="public" virt="non-virtual"><scope>graphene::protocol::bid_collateral_operation</scope><name>additional_collateral</name></member>
       <member refid="structgraphene_1_1protocol_1_1bid__collateral__operation_1a34e33d162b9365be671a93a144b5dc99" prot="public" virt="non-virtual"><scope>graphene::protocol::bid_collateral_operation</scope><name>bidder</name></member>

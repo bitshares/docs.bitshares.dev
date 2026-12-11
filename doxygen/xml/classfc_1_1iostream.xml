@@ -1,5 +1,5 @@
 <?xml version='1.0' encoding='UTF-8' standalone='no'?>
-<doxygen xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="compound.xsd" version="1.8.17">
+<doxygen xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="compound.xsd" version="1.9.8" xml:lang="en-US">
   <compounddef id="classfc_1_1iostream" kind="class" language="C++" prot="public">
     <compoundname>fc::iostream</compoundname>
     <basecompoundref refid="classfc_1_1ostream" prot="public" virt="virtual">fc::ostream</basecompoundref>
@@ -13,15 +13,31 @@
     <detaileddescription>
     </detaileddescription>
     <inheritancegraph>
-      <node id="5">
-        <label>fc::tcp_socket</label>
-        <link refid="classfc_1_1tcp__socket"/>
-        <childnode refid="1" relation="public-inheritance">
+      <node id="1">
+        <label>fc::iostream</label>
+        <link refid="classfc_1_1iostream"/>
+        <childnode refid="2" relation="public-inheritance">
         </childnode>
+        <childnode refid="3" relation="public-inheritance">
+        </childnode>
+      </node>
+      <node id="3">
+        <label>fc::istream</label>
+        <link refid="classfc_1_1istream"/>
+      </node>
+      <node id="2">
+        <label>fc::ostream</label>
+        <link refid="classfc_1_1ostream"/>
       </node>
       <node id="4">
         <label>fc::stringstream</label>
         <link refid="classfc_1_1stringstream"/>
+        <childnode refid="1" relation="public-inheritance">
+        </childnode>
+      </node>
+      <node id="5">
+        <label>fc::tcp_socket</label>
+        <link refid="classfc_1_1tcp__socket"/>
         <childnode refid="1" relation="public-inheritance">
         </childnode>
       </node>
@@ -31,28 +47,8 @@
         <childnode refid="1" relation="public-inheritance">
         </childnode>
       </node>
-      <node id="3">
-        <label>fc::istream</label>
-        <link refid="classfc_1_1istream"/>
-      </node>
-      <node id="1">
-        <label>fc::iostream</label>
-        <link refid="classfc_1_1iostream"/>
-        <childnode refid="2" relation="public-inheritance">
-        </childnode>
-        <childnode refid="3" relation="public-inheritance">
-        </childnode>
-      </node>
-      <node id="2">
-        <label>fc::ostream</label>
-        <link refid="classfc_1_1ostream"/>
-      </node>
     </inheritancegraph>
     <collaborationgraph>
-      <node id="3">
-        <label>fc::istream</label>
-        <link refid="classfc_1_1istream"/>
-      </node>
       <node id="1">
         <label>fc::iostream</label>
         <link refid="classfc_1_1iostream"/>
@@ -60,13 +56,17 @@
         </childnode>
         <childnode refid="3" relation="public-inheritance">
         </childnode>
+      </node>
+      <node id="3">
+        <label>fc::istream</label>
+        <link refid="classfc_1_1istream"/>
       </node>
       <node id="2">
         <label>fc::ostream</label>
         <link refid="classfc_1_1ostream"/>
       </node>
     </collaborationgraph>
-    <location file="libraries/fc/include/fc/io/iostream.hpp" line="61" column="64" bodyfile="libraries/fc/include/fc/io/iostream.hpp" bodystart="61" bodyend="61"/>
+    <location file="libraries/fc/include/fc/io/iostream.hpp" line="61" column="3" bodyfile="libraries/fc/include/fc/io/iostream.hpp" bodystart="61" bodyend="61"/>
     <listofallmembers>
       <member refid="classfc_1_1ostream_1ab0055550951d519b5cf95c2f4d07379c" prot="public" virt="pure-virtual"><scope>fc::iostream</scope><name>close</name></member>
       <member refid="classfc_1_1ostream_1af0a9d82410120b00b036462594f05549" prot="public" virt="pure-virtual"><scope>fc::iostream</scope><name>flush</name></member>

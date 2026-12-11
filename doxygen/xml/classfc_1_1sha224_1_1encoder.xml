@@ -1,30 +1,32 @@
 <?xml version='1.0' encoding='UTF-8' standalone='no'?>
-<doxygen xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="compound.xsd" version="1.8.17">
+<doxygen xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="compound.xsd" version="1.9.8" xml:lang="en-US">
   <compounddef id="classfc_1_1sha224_1_1encoder" kind="class" language="C++" prot="public">
     <compoundname>fc::sha224::encoder</compoundname>
     <includes refid="sha224_8hpp" local="no">sha224.hpp</includes>
     <innerclass refid="structfc_1_1sha224_1_1encoder_1_1impl" prot="public">fc::sha224::encoder::impl</innerclass>
-      <sectiondef kind="private-attrib">
+    <sectiondef kind="private-attrib">
       <memberdef kind="variable" id="classfc_1_1sha224_1_1encoder_1a8332dcb481caebc1cd468f141dd11255" prot="private" static="no" mutable="no">
         <type><ref refid="classfc_1_1fwd" kindref="compound">fc::fwd</ref>&lt; <ref refid="structfc_1_1sha224_1_1encoder_1_1impl" kindref="compound">impl</ref>, 112 &gt;</type>
         <definition>fc::fwd&lt;impl,112&gt; fc::sha224::encoder::my</definition>
         <argsstring></argsstring>
         <name>my</name>
+        <qualifiedname>fc::sha224::encoder::my</qualifiedname>
         <briefdescription>
         </briefdescription>
         <detaileddescription>
         </detaileddescription>
         <inbodydescription>
         </inbodydescription>
-        <location file="libraries/fc/include/fc/crypto/sha224.hpp" line="45" column="17" bodyfile="libraries/fc/include/fc/crypto/sha224.hpp" bodystart="44" bodyend="-1"/>
+        <location file="libraries/fc/include/fc/crypto/sha224.hpp" line="45" column="17" bodyfile="libraries/fc/include/fc/crypto/sha224.hpp" bodystart="45" bodyend="-1"/>
       </memberdef>
-      </sectiondef>
-      <sectiondef kind="public-func">
+    </sectiondef>
+    <sectiondef kind="public-func">
       <memberdef kind="function" id="classfc_1_1sha224_1_1encoder_1a4ab7d1f80e18d116ffdde2685f4b5190" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
         <type></type>
         <definition>fc::sha224::encoder::encoder</definition>
         <argsstring>()</argsstring>
         <name>encoder</name>
+        <qualifiedname>fc::sha224::encoder::encoder</qualifiedname>
         <briefdescription>
         </briefdescription>
         <detaileddescription>
@@ -38,6 +40,7 @@
         <definition>fc::sha224::encoder::~encoder</definition>
         <argsstring>()</argsstring>
         <name>~encoder</name>
+        <qualifiedname>fc::sha224::encoder::~encoder</qualifiedname>
         <briefdescription>
         </briefdescription>
         <detaileddescription>
@@ -51,6 +54,7 @@
         <definition>void fc::sha224::encoder::write</definition>
         <argsstring>(const char *d, uint32_t dlen)</argsstring>
         <name>write</name>
+        <qualifiedname>fc::sha224::encoder::write</qualifiedname>
         <param>
           <type>const char *</type>
           <declname>d</declname>
@@ -72,6 +76,7 @@
         <definition>void fc::sha224::encoder::put</definition>
         <argsstring>(char c)</argsstring>
         <name>put</name>
+        <qualifiedname>fc::sha224::encoder::put</qualifiedname>
         <param>
           <type>char</type>
           <declname>c</declname>
@@ -89,6 +94,7 @@
         <definition>void fc::sha224::encoder::reset</definition>
         <argsstring>()</argsstring>
         <name>reset</name>
+        <qualifiedname>fc::sha224::encoder::reset</qualifiedname>
         <briefdescription>
         </briefdescription>
         <detaileddescription>
@@ -102,6 +108,7 @@
         <definition>sha224 fc::sha224::encoder::result</definition>
         <argsstring>()</argsstring>
         <name>result</name>
+        <qualifiedname>fc::sha224::encoder::result</qualifiedname>
         <briefdescription>
         </briefdescription>
         <detaileddescription>
@@ -110,12 +117,12 @@
         </inbodydescription>
         <location file="libraries/fc/include/fc/crypto/sha224.hpp" line="41" column="16" bodyfile="libraries/fc/src/crypto/sha224.cpp" bodystart="46" bodyend="50"/>
       </memberdef>
-      </sectiondef>
+    </sectiondef>
     <briefdescription>
     </briefdescription>
     <detaileddescription>
     </detaileddescription>
-    <location file="libraries/fc/include/fc/crypto/sha224.hpp" line="33" column="1" bodyfile="libraries/fc/include/fc/crypto/sha224.hpp" bodystart="32" bodyend="46"/>
+    <location file="libraries/fc/include/fc/crypto/sha224.hpp" line="32" column="5" bodyfile="libraries/fc/include/fc/crypto/sha224.hpp" bodystart="33" bodyend="46"/>
     <listofallmembers>
       <member refid="classfc_1_1sha224_1_1encoder_1a4ab7d1f80e18d116ffdde2685f4b5190" prot="public" virt="non-virtual"><scope>fc::sha224::encoder</scope><name>encoder</name></member>
       <member refid="classfc_1_1sha224_1_1encoder_1a8332dcb481caebc1cd468f141dd11255" prot="private" virt="non-virtual"><scope>fc::sha224::encoder</scope><name>my</name></member>

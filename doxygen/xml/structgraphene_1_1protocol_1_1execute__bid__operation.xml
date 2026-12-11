@@ -1,16 +1,17 @@
 <?xml version='1.0' encoding='UTF-8' standalone='no'?>
-<doxygen xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="compound.xsd" version="1.8.17">
+<doxygen xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="compound.xsd" version="1.9.8" xml:lang="en-US">
   <compounddef id="structgraphene_1_1protocol_1_1execute__bid__operation" kind="struct" language="C++" prot="public">
     <compoundname>graphene::protocol::execute_bid_operation</compoundname>
     <basecompoundref refid="structgraphene_1_1protocol_1_1base__operation" prot="public" virt="non-virtual">graphene::protocol::base_operation</basecompoundref>
     <includes refid="market_8hpp" local="no">market.hpp</includes>
     <innerclass refid="structgraphene_1_1protocol_1_1execute__bid__operation_1_1fee__params__t" prot="public">graphene::protocol::execute_bid_operation::fee_params_t</innerclass>
-      <sectiondef kind="public-attrib">
+    <sectiondef kind="public-attrib">
       <memberdef kind="variable" id="structgraphene_1_1protocol_1_1execute__bid__operation_1aeca190309e6eb3d40027a76cc38e4317" prot="public" static="no" mutable="no">
         <type>account_id_type</type>
         <definition>account_id_type graphene::protocol::execute_bid_operation::bidder</definition>
         <argsstring></argsstring>
         <name>bidder</name>
+        <qualifiedname>graphene::protocol::execute_bid_operation::bidder</qualifiedname>
         <briefdescription>
         </briefdescription>
         <detaileddescription>
@@ -24,6 +25,7 @@
         <definition>asset graphene::protocol::execute_bid_operation::debt</definition>
         <argsstring></argsstring>
         <name>debt</name>
+        <qualifiedname>graphene::protocol::execute_bid_operation::debt</qualifiedname>
         <briefdescription>
         </briefdescription>
         <detaileddescription>
@@ -37,6 +39,7 @@
         <definition>asset graphene::protocol::execute_bid_operation::collateral</definition>
         <argsstring></argsstring>
         <name>collateral</name>
+        <qualifiedname>graphene::protocol::execute_bid_operation::collateral</qualifiedname>
         <briefdescription>
         </briefdescription>
         <detaileddescription>
@@ -50,6 +53,7 @@
         <definition>asset graphene::protocol::execute_bid_operation::fee</definition>
         <argsstring></argsstring>
         <name>fee</name>
+        <qualifiedname>graphene::protocol::execute_bid_operation::fee</qualifiedname>
         <briefdescription>
         </briefdescription>
         <detaileddescription>
@@ -58,13 +62,14 @@
         </inbodydescription>
         <location file="libraries/protocol/include/graphene/protocol/market.hpp" line="273" column="27" bodyfile="libraries/protocol/include/graphene/protocol/market.hpp" bodystart="273" bodyend="-1"/>
       </memberdef>
-      </sectiondef>
-      <sectiondef kind="public-func">
+    </sectiondef>
+    <sectiondef kind="public-func">
       <memberdef kind="function" id="structgraphene_1_1protocol_1_1execute__bid__operation_1aac8cd8d16cc838b6eca7357518700f9f" prot="public" static="no" const="no" explicit="no" inline="yes" virt="non-virtual">
         <type></type>
         <definition>graphene::protocol::execute_bid_operation::execute_bid_operation</definition>
         <argsstring>()</argsstring>
         <name>execute_bid_operation</name>
+        <qualifiedname>graphene::protocol::execute_bid_operation::execute_bid_operation</qualifiedname>
         <briefdescription>
         </briefdescription>
         <detaileddescription>
@@ -78,6 +83,7 @@
         <definition>graphene::protocol::execute_bid_operation::execute_bid_operation</definition>
         <argsstring>(account_id_type a, asset d, asset c)</argsstring>
         <name>execute_bid_operation</name>
+        <qualifiedname>graphene::protocol::execute_bid_operation::execute_bid_operation</qualifiedname>
         <param>
           <type>account_id_type</type>
           <declname>a</declname>
@@ -103,6 +109,7 @@
         <definition>account_id_type graphene::protocol::execute_bid_operation::fee_payer</definition>
         <argsstring>() const</argsstring>
         <name>fee_payer</name>
+        <qualifiedname>graphene::protocol::execute_bid_operation::fee_payer</qualifiedname>
         <briefdescription>
         </briefdescription>
         <detaileddescription>
@@ -116,6 +123,7 @@
         <definition>void graphene::protocol::execute_bid_operation::validate</definition>
         <argsstring>() const</argsstring>
         <name>validate</name>
+        <qualifiedname>graphene::protocol::execute_bid_operation::validate</qualifiedname>
         <reimplements refid="structgraphene_1_1protocol_1_1base__operation_1a23d617a6fa0921d3f5b51dd5167e7a29">validate</reimplements>
         <briefdescription>
         </briefdescription>
@@ -130,6 +138,7 @@
         <definition>share_type graphene::protocol::execute_bid_operation::calculate_fee</definition>
         <argsstring>(const fee_params_t &amp;) const</argsstring>
         <name>calculate_fee</name>
+        <qualifiedname>graphene::protocol::execute_bid_operation::calculate_fee</qualifiedname>
         <param>
           <type>const <ref refid="structgraphene_1_1protocol_1_1execute__bid__operation_1_1fee__params__t" kindref="compound">fee_params_t</ref> &amp;</type>
         </param>
@@ -142,7 +151,7 @@
         </inbodydescription>
         <location file="libraries/protocol/include/graphene/protocol/market.hpp" line="279" column="23" bodyfile="libraries/protocol/include/graphene/protocol/market.hpp" bodystart="279" bodyend="279"/>
       </memberdef>
-      </sectiondef>
+    </sectiondef>
     <briefdescription>
     </briefdescription>
     <detaileddescription>
@@ -163,29 +172,23 @@
       </node>
     </inheritancegraph>
     <collaborationgraph>
-      <node id="5">
-        <label>fc::safe_base&lt; int64_t &gt;</label>
+      <node id="6">
+        <label>fc::safe_base&lt; T, &gt;</label>
         <link refid="structfc_1_1safe__base"/>
       </node>
-      <node id="6">
+      <node id="3">
         <label>account_id_type</label>
       </node>
       <node id="4">
-        <label>fc::safe&lt; int64_t &gt;</label>
-        <link refid="structfc_1_1safe"/>
-        <childnode refid="5" relation="public-inheritance">
+        <label>graphene::protocol::asset</label>
+        <link refid="structgraphene_1_1protocol_1_1asset"/>
+        <childnode refid="5" relation="usage">
+          <edgelabel>amount</edgelabel>
         </childnode>
       </node>
       <node id="2">
         <label>graphene::protocol::base_operation</label>
         <link refid="structgraphene_1_1protocol_1_1base__operation"/>
-      </node>
-      <node id="3">
-        <label>graphene::protocol::asset</label>
-        <link refid="structgraphene_1_1protocol_1_1asset"/>
-        <childnode refid="4" relation="usage">
-          <edgelabel>amount</edgelabel>
-        </childnode>
       </node>
       <node id="1">
         <label>graphene::protocol::execute_bid_operation</label>
@@ -193,16 +196,22 @@
         <childnode refid="2" relation="public-inheritance">
         </childnode>
         <childnode refid="3" relation="usage">
-          <edgelabel>fee</edgelabel>
-          <edgelabel>debt</edgelabel>
-          <edgelabel>collateral</edgelabel>
-        </childnode>
-        <childnode refid="6" relation="usage">
           <edgelabel>bidder</edgelabel>
+        </childnode>
+        <childnode refid="4" relation="usage">
+          <edgelabel>collateral</edgelabel>
+          <edgelabel>debt</edgelabel>
+          <edgelabel>fee</edgelabel>
+        </childnode>
+      </node>
+      <node id="5">
+        <label>fc::safe&lt; int64_t &gt;</label>
+        <link refid="structfc_1_1safe"/>
+        <childnode refid="6" relation="public-inheritance">
         </childnode>
       </node>
     </collaborationgraph>
-    <location file="libraries/protocol/include/graphene/protocol/market.hpp" line="263" column="1" bodyfile="libraries/protocol/include/graphene/protocol/market.hpp" bodystart="262" bodyend="280"/>
+    <location file="libraries/protocol/include/graphene/protocol/market.hpp" line="262" column="4" bodyfile="libraries/protocol/include/graphene/protocol/market.hpp" bodystart="263" bodyend="280"/>
     <listofallmembers>
       <member refid="structgraphene_1_1protocol_1_1execute__bid__operation_1aeca190309e6eb3d40027a76cc38e4317" prot="public" virt="non-virtual"><scope>graphene::protocol::execute_bid_operation</scope><name>bidder</name></member>
       <member refid="structgraphene_1_1protocol_1_1base__operation_1aaccb0fa71ee529cf62324baaa99988fe" prot="public" virt="non-virtual"><scope>graphene::protocol::execute_bid_operation</scope><name>calculate_data_fee</name></member>

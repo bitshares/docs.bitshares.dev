@@ -1,13 +1,14 @@
 <?xml version='1.0' encoding='UTF-8' standalone='no'?>
-<doxygen xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="compound.xsd" version="1.8.17">
+<doxygen xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="compound.xsd" version="1.9.8" xml:lang="en-US">
   <compounddef id="structgraphene_1_1net_1_1peer__connection_1_1queued__message" kind="struct" language="C++" prot="private" abstract="yes">
     <compoundname>graphene::net::peer_connection::queued_message</compoundname>
-      <sectiondef kind="public-attrib">
+    <sectiondef kind="public-attrib">
       <memberdef kind="variable" id="structgraphene_1_1net_1_1peer__connection_1_1queued__message_1ae6296508f82bc8a07a31ecf93185a42e" prot="public" static="no" mutable="no">
         <type><ref refid="classfc_1_1time__point" kindref="compound">fc::time_point</ref></type>
         <definition>fc::time_point graphene::net::peer_connection::queued_message::enqueue_time</definition>
         <argsstring></argsstring>
         <name>enqueue_time</name>
+        <qualifiedname>graphene::net::peer_connection::queued_message::enqueue_time</qualifiedname>
         <briefdescription>
         </briefdescription>
         <detaileddescription>
@@ -21,6 +22,7 @@
         <definition>fc::time_point graphene::net::peer_connection::queued_message::transmission_start_time</definition>
         <argsstring></argsstring>
         <name>transmission_start_time</name>
+        <qualifiedname>graphene::net::peer_connection::queued_message::transmission_start_time</qualifiedname>
         <briefdescription>
         </briefdescription>
         <detaileddescription>
@@ -34,6 +36,7 @@
         <definition>fc::time_point graphene::net::peer_connection::queued_message::transmission_finish_time</definition>
         <argsstring></argsstring>
         <name>transmission_finish_time</name>
+        <qualifiedname>graphene::net::peer_connection::queued_message::transmission_finish_time</qualifiedname>
         <briefdescription>
         </briefdescription>
         <detaileddescription>
@@ -42,13 +45,14 @@
         </inbodydescription>
         <location file="libraries/net/include/graphene/net/peer_connection.hpp" line="104" column="24" bodyfile="libraries/net/include/graphene/net/peer_connection.hpp" bodystart="104" bodyend="-1"/>
       </memberdef>
-      </sectiondef>
-      <sectiondef kind="public-func">
+    </sectiondef>
+    <sectiondef kind="public-func">
       <memberdef kind="function" id="structgraphene_1_1net_1_1peer__connection_1_1queued__message_1af083f61b4eb7c7bf437327022b6f5ea4" prot="public" static="no" const="no" explicit="yes" inline="yes" virt="non-virtual">
         <type></type>
         <definition>graphene::net::peer_connection::queued_message::queued_message</definition>
         <argsstring>(fc::time_point enqueue_time=fc::time_point::now())</argsstring>
         <name>queued_message</name>
+        <qualifiedname>graphene::net::peer_connection::queued_message::queued_message</qualifiedname>
         <param>
           <type><ref refid="classfc_1_1time__point" kindref="compound">fc::time_point</ref></type>
           <declname>enqueue_time</declname>
@@ -67,6 +71,7 @@
         <definition>virtual message graphene::net::peer_connection::queued_message::get_message</definition>
         <argsstring>(peer_connection_delegate *node)=0</argsstring>
         <name>get_message</name>
+        <qualifiedname>graphene::net::peer_connection::queued_message::get_message</qualifiedname>
         <param>
           <type><ref refid="classgraphene_1_1net_1_1peer__connection__delegate" kindref="compound">peer_connection_delegate</ref> *</type>
           <declname>node</declname>
@@ -84,6 +89,7 @@
         <definition>virtual size_t graphene::net::peer_connection::queued_message::get_size_in_queue</definition>
         <argsstring>()=0</argsstring>
         <name>get_size_in_queue</name>
+        <qualifiedname>graphene::net::peer_connection::queued_message::get_size_in_queue</qualifiedname>
         <briefdescription>
         </briefdescription>
         <detaileddescription>
@@ -98,6 +104,7 @@
         <definition>virtual graphene::net::peer_connection::queued_message::~queued_message</definition>
         <argsstring>()=default</argsstring>
         <name>~queued_message</name>
+        <qualifiedname>graphene::net::peer_connection::queued_message::~queued_message</qualifiedname>
         <briefdescription>
         </briefdescription>
         <detaileddescription>
@@ -106,12 +113,16 @@
         </inbodydescription>
         <location file="libraries/net/include/graphene/net/peer_connection.hpp" line="115" column="17"/>
       </memberdef>
-      </sectiondef>
+    </sectiondef>
     <briefdescription>
     </briefdescription>
     <detaileddescription>
     </detaileddescription>
     <collaborationgraph>
+      <node id="2">
+        <label>fc::time_point</label>
+        <link refid="classfc_1_1time__point"/>
+      </node>
       <node id="1">
         <label>graphene::net::peer_connection::queued_message</label>
         <childnode refid="2" relation="usage">
@@ -120,12 +131,8 @@
           <edgelabel>transmission_start_time</edgelabel>
         </childnode>
       </node>
-      <node id="2">
-        <label>fc::time_point</label>
-        <link refid="classfc_1_1time__point"/>
-      </node>
     </collaborationgraph>
-    <location file="libraries/net/include/graphene/net/peer_connection.hpp" line="101" column="1" bodyfile="libraries/net/include/graphene/net/peer_connection.hpp" bodystart="100" bodyend="116"/>
+    <location file="libraries/net/include/graphene/net/peer_connection.hpp" line="100" column="7" bodyfile="libraries/net/include/graphene/net/peer_connection.hpp" bodystart="101" bodyend="116"/>
     <listofallmembers>
       <member refid="structgraphene_1_1net_1_1peer__connection_1_1queued__message_1ae6296508f82bc8a07a31ecf93185a42e" prot="public" virt="non-virtual"><scope>graphene::net::peer_connection::queued_message</scope><name>enqueue_time</name></member>
       <member refid="structgraphene_1_1net_1_1peer__connection_1_1queued__message_1a7c7399940818183d6a0c4f112fc4e9d7" prot="public" virt="pure-virtual"><scope>graphene::net::peer_connection::queued_message</scope><name>get_message</name></member>

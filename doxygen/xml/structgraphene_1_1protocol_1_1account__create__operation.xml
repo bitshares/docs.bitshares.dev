@@ -1,17 +1,18 @@
 <?xml version='1.0' encoding='UTF-8' standalone='no'?>
-<doxygen xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="compound.xsd" version="1.8.17">
+<doxygen xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="compound.xsd" version="1.9.8" xml:lang="en-US">
   <compounddef id="structgraphene_1_1protocol_1_1account__create__operation" kind="struct" language="C++" prot="public">
     <compoundname>graphene::protocol::account_create_operation</compoundname>
     <basecompoundref refid="structgraphene_1_1protocol_1_1base__operation" prot="public" virt="non-virtual">graphene::protocol::base_operation</basecompoundref>
     <includes refid="account_8hpp" local="no">account.hpp</includes>
     <innerclass refid="structgraphene_1_1protocol_1_1account__create__operation_1_1ext" prot="public">graphene::protocol::account_create_operation::ext</innerclass>
     <innerclass refid="structgraphene_1_1protocol_1_1account__create__operation_1_1fee__params__t" prot="public">graphene::protocol::account_create_operation::fee_params_t</innerclass>
-      <sectiondef kind="public-attrib">
+    <sectiondef kind="public-attrib">
       <memberdef kind="variable" id="structgraphene_1_1protocol_1_1account__create__operation_1ad6032730387f9623f0c9cbacc13958cd" prot="public" static="no" mutable="no">
         <type><ref refid="structgraphene_1_1protocol_1_1asset" kindref="compound">asset</ref></type>
         <definition>asset graphene::protocol::account_create_operation::fee</definition>
         <argsstring></argsstring>
         <name>fee</name>
+        <qualifiedname>graphene::protocol::account_create_operation::fee</qualifiedname>
         <briefdescription>
         </briefdescription>
         <detaileddescription>
@@ -25,6 +26,7 @@
         <definition>account_id_type graphene::protocol::account_create_operation::registrar</definition>
         <argsstring></argsstring>
         <name>registrar</name>
+        <qualifiedname>graphene::protocol::account_create_operation::registrar</qualifiedname>
         <briefdescription>
 <para>This account pays the fee. Must be a lifetime member. </para>
         </briefdescription>
@@ -39,6 +41,7 @@
         <definition>account_id_type graphene::protocol::account_create_operation::referrer</definition>
         <argsstring></argsstring>
         <name>referrer</name>
+        <qualifiedname>graphene::protocol::account_create_operation::referrer</qualifiedname>
         <briefdescription>
 <para>This account receives a portion of the fee split between registrar and referrer. Must be a member. </para>
         </briefdescription>
@@ -53,6 +56,7 @@
         <definition>uint16_t graphene::protocol::account_create_operation::referrer_percent</definition>
         <argsstring></argsstring>
         <name>referrer_percent</name>
+        <qualifiedname>graphene::protocol::account_create_operation::referrer_percent</qualifiedname>
         <initializer>= 0</initializer>
         <briefdescription>
         </briefdescription>
@@ -68,6 +72,7 @@
         <definition>string graphene::protocol::account_create_operation::name</definition>
         <argsstring></argsstring>
         <name>name</name>
+        <qualifiedname>graphene::protocol::account_create_operation::name</qualifiedname>
         <briefdescription>
         </briefdescription>
         <detaileddescription>
@@ -81,6 +86,7 @@
         <definition>authority graphene::protocol::account_create_operation::owner</definition>
         <argsstring></argsstring>
         <name>owner</name>
+        <qualifiedname>graphene::protocol::account_create_operation::owner</qualifiedname>
         <briefdescription>
         </briefdescription>
         <detaileddescription>
@@ -94,6 +100,7 @@
         <definition>authority graphene::protocol::account_create_operation::active</definition>
         <argsstring></argsstring>
         <name>active</name>
+        <qualifiedname>graphene::protocol::account_create_operation::active</qualifiedname>
         <briefdescription>
         </briefdescription>
         <detaileddescription>
@@ -107,6 +114,7 @@
         <definition>account_options graphene::protocol::account_create_operation::options</definition>
         <argsstring></argsstring>
         <name>options</name>
+        <qualifiedname>graphene::protocol::account_create_operation::options</qualifiedname>
         <briefdescription>
         </briefdescription>
         <detaileddescription>
@@ -120,6 +128,7 @@
         <definition>extension&lt; ext &gt; graphene::protocol::account_create_operation::extensions</definition>
         <argsstring></argsstring>
         <name>extensions</name>
+        <qualifiedname>graphene::protocol::account_create_operation::extensions</qualifiedname>
         <briefdescription>
         </briefdescription>
         <detaileddescription>
@@ -128,13 +137,14 @@
         </inbodydescription>
         <location file="libraries/protocol/include/graphene/protocol/account.hpp" line="113" column="17" bodyfile="libraries/protocol/include/graphene/protocol/account.hpp" bodystart="113" bodyend="-1"/>
       </memberdef>
-      </sectiondef>
-      <sectiondef kind="public-func">
+    </sectiondef>
+    <sectiondef kind="public-func">
       <memberdef kind="function" id="structgraphene_1_1protocol_1_1account__create__operation_1af0c5e1537c8f62e266752b2344960db4" prot="public" static="no" const="yes" explicit="no" inline="yes" virt="non-virtual">
         <type>account_id_type</type>
         <definition>account_id_type graphene::protocol::account_create_operation::fee_payer</definition>
         <argsstring>() const</argsstring>
         <name>fee_payer</name>
+        <qualifiedname>graphene::protocol::account_create_operation::fee_payer</qualifiedname>
         <briefdescription>
         </briefdescription>
         <detaileddescription>
@@ -148,6 +158,7 @@
         <definition>void graphene::protocol::account_create_operation::validate</definition>
         <argsstring>() const</argsstring>
         <name>validate</name>
+        <qualifiedname>graphene::protocol::account_create_operation::validate</qualifiedname>
         <reimplements refid="structgraphene_1_1protocol_1_1base__operation_1a23d617a6fa0921d3f5b51dd5167e7a29">validate</reimplements>
         <briefdescription>
         </briefdescription>
@@ -162,6 +173,7 @@
         <definition>share_type graphene::protocol::account_create_operation::calculate_fee</definition>
         <argsstring>(const fee_params_t &amp;) const</argsstring>
         <name>calculate_fee</name>
+        <qualifiedname>graphene::protocol::account_create_operation::calculate_fee</qualifiedname>
         <param>
           <type>const <ref refid="structgraphene_1_1protocol_1_1account__create__operation_1_1fee__params__t" kindref="compound">fee_params_t</ref> &amp;</type>
           <defname>k</defname>
@@ -179,6 +191,7 @@
         <definition>void graphene::protocol::account_create_operation::get_required_active_authorities</definition>
         <argsstring>(flat_set&lt; account_id_type &gt; &amp;a) const</argsstring>
         <name>get_required_active_authorities</name>
+        <qualifiedname>graphene::protocol::account_create_operation::get_required_active_authorities</qualifiedname>
         <reimplements refid="structgraphene_1_1protocol_1_1base__operation_1a89ed7c6e7da93cd99bb41bc8d7e2627b">get_required_active_authorities</reimplements>
         <param>
           <type>flat_set&lt; account_id_type &gt; &amp;</type>
@@ -192,7 +205,7 @@
         </inbodydescription>
         <location file="libraries/protocol/include/graphene/protocol/account.hpp" line="119" column="12" bodyfile="libraries/protocol/include/graphene/protocol/account.hpp" bodystart="119" bodyend="125"/>
       </memberdef>
-      </sectiondef>
+    </sectiondef>
     <briefdescription>
     </briefdescription>
     <detaileddescription>
@@ -210,29 +223,28 @@
       </node>
     </inheritancegraph>
     <collaborationgraph>
-      <node id="14">
-        <label>fc::optional&lt; graphene::protocol::void_t &gt;</label>
-        <link refid="classfc_1_1optional"/>
-      </node>
-      <node id="6">
-        <label>graphene::protocol::account_options</label>
-        <link refid="structgraphene_1_1protocol_1_1account__options"/>
-        <childnode refid="7" relation="usage">
-          <edgelabel>votes</edgelabel>
-        </childnode>
-        <childnode refid="8" relation="usage">
-          <edgelabel>voting_account</edgelabel>
-        </childnode>
-        <childnode refid="9" relation="usage">
-          <edgelabel>memo_key</edgelabel>
+      <node id="16">
+        <label>graphene::protocol::extension&lt; graphene::protocol::account_create_operation::ext &gt;</label>
+        <link refid="structgraphene_1_1protocol_1_1extension"/>
+        <childnode refid="17" relation="usage">
+          <edgelabel>value</edgelabel>
         </childnode>
       </node>
       <node id="5">
-        <label>fc::safe_base&lt; int64_t &gt;</label>
+        <label>fc::safe_base&lt; T, &gt;</label>
         <link refid="structfc_1_1safe__base"/>
       </node>
-      <node id="16">
-        <label>string</label>
+      <node id="9">
+        <label>flat_map&lt; account_id_type, weight_type &gt;</label>
+      </node>
+      <node id="11">
+        <label>flat_map&lt; graphene::protocol::address, weight_type &gt;</label>
+      </node>
+      <node id="10">
+        <label>flat_map&lt; graphene::protocol::public_key_type, weight_type &gt;</label>
+      </node>
+      <node id="15">
+        <label>flat_set&lt; graphene::protocol::vote_id_type &gt;</label>
       </node>
       <node id="1">
         <label>graphene::protocol::account_create_operation</label>
@@ -243,45 +255,52 @@
           <edgelabel>fee</edgelabel>
         </childnode>
         <childnode refid="6" relation="usage">
-          <edgelabel>options</edgelabel>
-        </childnode>
-        <childnode refid="8" relation="usage">
-          <edgelabel>registrar</edgelabel>
           <edgelabel>referrer</edgelabel>
+          <edgelabel>registrar</edgelabel>
         </childnode>
-        <childnode refid="11" relation="usage">
-          <edgelabel>extensions</edgelabel>
-        </childnode>
-        <childnode refid="16" relation="usage">
+        <childnode refid="7" relation="usage">
           <edgelabel>name</edgelabel>
         </childnode>
-        <childnode refid="17" relation="usage">
+        <childnode refid="8" relation="usage">
           <edgelabel>active</edgelabel>
           <edgelabel>owner</edgelabel>
         </childnode>
-      </node>
-      <node id="20">
-        <label>flat_map&lt; graphene::protocol::address, weight_type &gt;</label>
-      </node>
-      <node id="8">
-        <label>account_id_type</label>
-      </node>
-      <node id="18">
-        <label>flat_map&lt; graphene::protocol::public_key_type, weight_type &gt;</label>
-      </node>
-      <node id="4">
-        <label>fc::safe&lt; int64_t &gt;</label>
-        <link refid="structfc_1_1safe"/>
-        <childnode refid="5" relation="public-inheritance">
+        <childnode refid="12" relation="usage">
+          <edgelabel>options</edgelabel>
+        </childnode>
+        <childnode refid="16" relation="usage">
+          <edgelabel>extensions</edgelabel>
         </childnode>
       </node>
-      <node id="10">
-        <label>fc::zero_initialized_array&lt; unsigned char, 33 &gt;</label>
-        <link refid="classfc_1_1zero__initialized__array"/>
+      <node id="17">
+        <label>graphene::protocol::account_create_operation::ext</label>
+        <link refid="structgraphene_1_1protocol_1_1account__create__operation_1_1ext"/>
+        <childnode refid="18" relation="usage">
+          <edgelabel>null_ext</edgelabel>
+        </childnode>
+        <childnode refid="19" relation="usage">
+          <edgelabel>active_special_authority</edgelabel>
+          <edgelabel>owner_special_authority</edgelabel>
+        </childnode>
+        <childnode refid="20" relation="usage">
+          <edgelabel>buyback_options</edgelabel>
+        </childnode>
       </node>
-      <node id="2">
-        <label>graphene::protocol::base_operation</label>
-        <link refid="structgraphene_1_1protocol_1_1base__operation"/>
+      <node id="6">
+        <label>account_id_type</label>
+      </node>
+      <node id="12">
+        <label>graphene::protocol::account_options</label>
+        <link refid="structgraphene_1_1protocol_1_1account__options"/>
+        <childnode refid="13" relation="usage">
+          <edgelabel>memo_key</edgelabel>
+        </childnode>
+        <childnode refid="6" relation="usage">
+          <edgelabel>voting_account</edgelabel>
+        </childnode>
+        <childnode refid="15" relation="usage">
+          <edgelabel>votes</edgelabel>
+        </childnode>
       </node>
       <node id="3">
         <label>graphene::protocol::asset</label>
@@ -290,63 +309,57 @@
           <edgelabel>amount</edgelabel>
         </childnode>
       </node>
-      <node id="12">
-        <label>graphene::protocol::account_create_operation::ext</label>
-        <link refid="structgraphene_1_1protocol_1_1account__create__operation_1_1ext"/>
-        <childnode refid="13" relation="usage">
-          <edgelabel>buyback_options</edgelabel>
-        </childnode>
-        <childnode refid="14" relation="usage">
-          <edgelabel>null_ext</edgelabel>
-        </childnode>
-        <childnode refid="15" relation="usage">
-          <edgelabel>owner_special_authority</edgelabel>
-          <edgelabel>active_special_authority</edgelabel>
-        </childnode>
-      </node>
-      <node id="13">
-        <label>fc::optional&lt; graphene::protocol::buyback_account_options &gt;</label>
-        <link refid="classfc_1_1optional"/>
-      </node>
-      <node id="11">
-        <label>graphene::protocol::extension&lt; graphene::protocol::account_create_operation::ext &gt;</label>
-        <link refid="structgraphene_1_1protocol_1_1extension"/>
-        <childnode refid="12" relation="usage">
-          <edgelabel>value</edgelabel>
-        </childnode>
-      </node>
-      <node id="9">
-        <label>graphene::protocol::public_key_type</label>
-        <link refid="structgraphene_1_1protocol_1_1public__key__type"/>
-        <childnode refid="10" relation="usage">
-          <edgelabel>key_data</edgelabel>
-        </childnode>
-      </node>
-      <node id="7">
-        <label>flat_set&lt; graphene::protocol::vote_id_type &gt;</label>
-      </node>
-      <node id="15">
-        <label>fc::optional&lt; fc::static_variant &gt;</label>
-        <link refid="classfc_1_1optional"/>
-      </node>
-      <node id="17">
+      <node id="8">
         <label>graphene::protocol::authority</label>
         <link refid="structgraphene_1_1protocol_1_1authority"/>
-        <childnode refid="18" relation="usage">
-          <edgelabel>key_auths</edgelabel>
-        </childnode>
-        <childnode refid="19" relation="usage">
+        <childnode refid="9" relation="usage">
           <edgelabel>account_auths</edgelabel>
         </childnode>
-        <childnode refid="20" relation="usage">
+        <childnode refid="10" relation="usage">
+          <edgelabel>key_auths</edgelabel>
+        </childnode>
+        <childnode refid="11" relation="usage">
           <edgelabel>address_auths</edgelabel>
         </childnode>
       </node>
+      <node id="2">
+        <label>graphene::protocol::base_operation</label>
+        <link refid="structgraphene_1_1protocol_1_1base__operation"/>
+      </node>
+      <node id="13">
+        <label>graphene::protocol::public_key_type</label>
+        <link refid="structgraphene_1_1protocol_1_1public__key__type"/>
+        <childnode refid="14" relation="usage">
+          <edgelabel>key_data</edgelabel>
+        </childnode>
+      </node>
       <node id="19">
-        <label>flat_map&lt; account_id_type, weight_type &gt;</label>
+        <label>fc::optional&lt; fc::static_variant &gt;</label>
+        <link refid="classfc_1_1optional"/>
+      </node>
+      <node id="20">
+        <label>fc::optional&lt; graphene::protocol::buyback_account_options &gt;</label>
+        <link refid="classfc_1_1optional"/>
+      </node>
+      <node id="18">
+        <label>fc::optional&lt; graphene::protocol::void_t &gt;</label>
+        <link refid="classfc_1_1optional"/>
+      </node>
+      <node id="4">
+        <label>fc::safe&lt; int64_t &gt;</label>
+        <link refid="structfc_1_1safe"/>
+        <childnode refid="5" relation="public-inheritance">
+        </childnode>
+      </node>
+      <node id="7">
+        <label>string</label>
+      </node>
+      <node id="14">
+        <label>fc::zero_initialized_array&lt; unsigned char, 33 &gt;</label>
+        <link refid="classfc_1_1zero__initialized__array"/>
       </node>
     </collaborationgraph>
-    <location file="libraries/protocol/include/graphene/protocol/account.hpp" line="82" column="1" bodyfile="libraries/protocol/include/graphene/protocol/account.hpp" bodystart="81" bodyend="126"/>
+    <location file="libraries/protocol/include/graphene/protocol/account.hpp" line="81" column="4" bodyfile="libraries/protocol/include/graphene/protocol/account.hpp" bodystart="82" bodyend="126"/>
     <listofallmembers>
       <member refid="structgraphene_1_1protocol_1_1account__create__operation_1a04cd540b35f644595bccac42f5084cae" prot="public" virt="non-virtual"><scope>graphene::protocol::account_create_operation</scope><name>active</name></member>
       <member refid="structgraphene_1_1protocol_1_1base__operation_1aaccb0fa71ee529cf62324baaa99988fe" prot="public" virt="non-virtual"><scope>graphene::protocol::account_create_operation</scope><name>calculate_data_fee</name></member>

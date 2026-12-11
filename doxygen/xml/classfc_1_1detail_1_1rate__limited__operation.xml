@@ -1,15 +1,16 @@
 <?xml version='1.0' encoding='UTF-8' standalone='no'?>
-<doxygen xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="compound.xsd" version="1.8.17">
+<doxygen xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="compound.xsd" version="1.9.8" xml:lang="en-US">
   <compounddef id="classfc_1_1detail_1_1rate__limited__operation" kind="class" language="C++" prot="public" abstract="yes">
     <compoundname>fc::detail::rate_limited_operation</compoundname>
     <derivedcompoundref refid="classfc_1_1detail_1_1rate__limited__tcp__read__operation" prot="public" virt="non-virtual">fc::detail::rate_limited_tcp_read_operation</derivedcompoundref>
     <derivedcompoundref refid="classfc_1_1detail_1_1rate__limited__tcp__write__operation" prot="public" virt="non-virtual">fc::detail::rate_limited_tcp_write_operation</derivedcompoundref>
-      <sectiondef kind="public-attrib">
+    <sectiondef kind="public-attrib">
       <memberdef kind="variable" id="classfc_1_1detail_1_1rate__limited__operation_1ae8457a63170710103e077ec951c26564" prot="public" static="no" mutable="no">
         <type>size_t</type>
         <definition>size_t fc::detail::rate_limited_operation::length</definition>
         <argsstring></argsstring>
         <name>length</name>
+        <qualifiedname>fc::detail::rate_limited_operation::length</qualifiedname>
         <briefdescription>
         </briefdescription>
         <detaileddescription>
@@ -23,6 +24,7 @@
         <definition>size_t fc::detail::rate_limited_operation::offset</definition>
         <argsstring></argsstring>
         <name>offset</name>
+        <qualifiedname>fc::detail::rate_limited_operation::offset</qualifiedname>
         <briefdescription>
         </briefdescription>
         <detaileddescription>
@@ -36,6 +38,7 @@
         <definition>size_t fc::detail::rate_limited_operation::permitted_length</definition>
         <argsstring></argsstring>
         <name>permitted_length</name>
+        <qualifiedname>fc::detail::rate_limited_operation::permitted_length</qualifiedname>
         <briefdescription>
         </briefdescription>
         <detaileddescription>
@@ -49,6 +52,7 @@
         <definition>promise&lt;size_t&gt;::ptr fc::detail::rate_limited_operation::completion_promise</definition>
         <argsstring></argsstring>
         <name>completion_promise</name>
+        <qualifiedname>fc::detail::rate_limited_operation::completion_promise</qualifiedname>
         <briefdescription>
         </briefdescription>
         <detaileddescription>
@@ -57,13 +61,14 @@
         </inbodydescription>
         <location file="libraries/fc/src/network/rate_limiting.cpp" line="26" column="30" bodyfile="libraries/fc/src/network/rate_limiting.cpp" bodystart="26" bodyend="-1"/>
       </memberdef>
-      </sectiondef>
-      <sectiondef kind="public-func">
+    </sectiondef>
+    <sectiondef kind="public-func">
       <memberdef kind="function" id="classfc_1_1detail_1_1rate__limited__operation_1aa04333ce2124f5041df4d4c29edf6c43" prot="public" static="no" const="no" explicit="no" inline="yes" virt="non-virtual">
         <type></type>
         <definition>fc::detail::rate_limited_operation::rate_limited_operation</definition>
         <argsstring>(size_t length, size_t offset, promise&lt; size_t &gt;::ptr &amp;&amp;completion_promise)</argsstring>
         <name>rate_limited_operation</name>
+        <qualifiedname>fc::detail::rate_limited_operation::rate_limited_operation</qualifiedname>
         <param>
           <type>size_t</type>
           <declname>length</declname>
@@ -89,6 +94,7 @@
         <definition>virtual void fc::detail::rate_limited_operation::perform_operation</definition>
         <argsstring>()=0</argsstring>
         <name>perform_operation</name>
+        <qualifiedname>fc::detail::rate_limited_operation::perform_operation</qualifiedname>
         <reimplementedby refid="classfc_1_1detail_1_1rate__limited__tcp__write__operation_1a333fa348b1497124ff27733ab0d5e3d8">perform_operation</reimplementedby>
         <reimplementedby refid="classfc_1_1detail_1_1rate__limited__tcp__read__operation_1a2a3b725337858366df8ba839db3e4b4b">perform_operation</reimplementedby>
         <briefdescription>
@@ -99,12 +105,16 @@
         </inbodydescription>
         <location file="libraries/fc/src/network/rate_limiting.cpp" line="37" column="20"/>
       </memberdef>
-      </sectiondef>
+    </sectiondef>
     <briefdescription>
     </briefdescription>
     <detaileddescription>
     </detaileddescription>
     <inheritancegraph>
+      <node id="1">
+        <label>fc::detail::rate_limited_operation</label>
+        <link refid="classfc_1_1detail_1_1rate__limited__operation"/>
+      </node>
       <node id="2">
         <label>fc::detail::rate_limited_tcp_read_operation</label>
         <link refid="classfc_1_1detail_1_1rate__limited__tcp__read__operation"/>
@@ -117,51 +127,47 @@
         <childnode refid="1" relation="public-inheritance">
         </childnode>
       </node>
-      <node id="1">
-        <label>fc::detail::rate_limited_operation</label>
-        <link refid="classfc_1_1detail_1_1rate__limited__operation"/>
-      </node>
     </inheritancegraph>
     <collaborationgraph>
-      <node id="6">
-        <label>size_t</label>
-      </node>
-      <node id="5">
-        <label>fc::optional&lt; size_t &gt;</label>
-        <link refid="classfc_1_1optional"/>
-      </node>
       <node id="1">
         <label>fc::detail::rate_limited_operation</label>
         <link refid="classfc_1_1detail_1_1rate__limited__operation"/>
         <childnode refid="2" relation="usage">
-          <edgelabel>completion_promise</edgelabel>
-        </childnode>
-        <childnode refid="6" relation="usage">
+          <edgelabel>length</edgelabel>
           <edgelabel>offset</edgelabel>
           <edgelabel>permitted_length</edgelabel>
-          <edgelabel>length</edgelabel>
         </childnode>
-      </node>
-      <node id="2">
-        <label>fc::promise&lt; size_t &gt;</label>
-        <link refid="classfc_1_1promise"/>
-        <childnode refid="3" relation="public-inheritance">
-        </childnode>
-        <childnode refid="5" relation="usage">
-          <edgelabel>result</edgelabel>
+        <childnode refid="3" relation="usage">
+          <edgelabel>completion_promise</edgelabel>
         </childnode>
       </node>
       <node id="4">
-        <label>std::enable_shared_from_this&lt; promise_base &gt;</label>
-      </node>
-      <node id="3">
         <label>fc::promise_base</label>
         <link refid="classfc_1_1promise__base"/>
-        <childnode refid="4" relation="public-inheritance">
+        <childnode refid="5" relation="public-inheritance">
         </childnode>
       </node>
+      <node id="6">
+        <label>fc::optional&lt; size_t &gt;</label>
+        <link refid="classfc_1_1optional"/>
+      </node>
+      <node id="3">
+        <label>fc::promise&lt; size_t &gt;</label>
+        <link refid="classfc_1_1promise"/>
+        <childnode refid="4" relation="public-inheritance">
+        </childnode>
+        <childnode refid="6" relation="usage">
+          <edgelabel>result</edgelabel>
+        </childnode>
+      </node>
+      <node id="5">
+        <label>std::enable_shared_from_this&lt; promise_base &gt;</label>
+      </node>
+      <node id="2">
+        <label>size_t</label>
+      </node>
     </collaborationgraph>
-    <location file="libraries/fc/src/network/rate_limiting.cpp" line="21" column="1" bodyfile="libraries/fc/src/network/rate_limiting.cpp" bodystart="20" bodyend="38"/>
+    <location file="libraries/fc/src/network/rate_limiting.cpp" line="20" column="5" bodyfile="libraries/fc/src/network/rate_limiting.cpp" bodystart="21" bodyend="38"/>
     <listofallmembers>
       <member refid="classfc_1_1detail_1_1rate__limited__operation_1ac8b6e31c5908b626e58252fe8048f8b9" prot="public" virt="non-virtual"><scope>fc::detail::rate_limited_operation</scope><name>completion_promise</name></member>
       <member refid="classfc_1_1detail_1_1rate__limited__operation_1ae8457a63170710103e077ec951c26564" prot="public" virt="non-virtual"><scope>fc::detail::rate_limited_operation</scope><name>length</name></member>

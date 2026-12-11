@@ -1,15 +1,16 @@
 <?xml version='1.0' encoding='UTF-8' standalone='no'?>
-<doxygen xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="compound.xsd" version="1.8.17">
+<doxygen xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="compound.xsd" version="1.9.8" xml:lang="en-US">
   <compounddef id="classfc_1_1hash160" kind="class" language="C++" prot="public">
     <compoundname>fc::hash160</compoundname>
     <includes refid="hash160_8hpp" local="no">hash160.hpp</includes>
     <innerclass refid="classfc_1_1hash160_1_1encoder" prot="public">fc::hash160::encoder</innerclass>
-      <sectiondef kind="public-attrib">
+    <sectiondef kind="public-attrib">
       <memberdef kind="variable" id="classfc_1_1hash160_1a54a69e99bb8bad4493663b1da333a7cc" prot="public" static="no" mutable="no">
         <type>boost::endian::little_uint32_buf_t</type>
         <definition>boost::endian::little_uint32_buf_t fc::hash160::_hash[5]</definition>
         <argsstring>[5]</argsstring>
         <name>_hash</name>
+        <qualifiedname>fc::hash160::_hash</qualifiedname>
         <briefdescription>
         </briefdescription>
         <detaileddescription>
@@ -18,13 +19,14 @@
         </inbodydescription>
         <location file="libraries/fc/include/fc/crypto/hash160.hpp" line="90" column="39" bodyfile="libraries/fc/include/fc/crypto/hash160.hpp" bodystart="90" bodyend="-1"/>
       </memberdef>
-      </sectiondef>
-      <sectiondef kind="public-func">
+    </sectiondef>
+    <sectiondef kind="public-func">
       <memberdef kind="function" id="classfc_1_1hash160_1a0afa9f7aab5f8daaa21112b81fa0a52d" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
         <type></type>
         <definition>fc::hash160::hash160</definition>
         <argsstring>()</argsstring>
         <name>hash160</name>
+        <qualifiedname>fc::hash160::hash160</qualifiedname>
         <briefdescription>
         </briefdescription>
         <detaileddescription>
@@ -38,6 +40,7 @@
         <definition>fc::hash160::hash160</definition>
         <argsstring>(const string &amp;hex_str)</argsstring>
         <name>hash160</name>
+        <qualifiedname>fc::hash160::hash160</qualifiedname>
         <param>
           <type>const string &amp;</type>
           <declname>hex_str</declname>
@@ -55,6 +58,7 @@
         <definition>string fc::hash160::str</definition>
         <argsstring>() const</argsstring>
         <name>str</name>
+        <qualifiedname>fc::hash160::str</qualifiedname>
         <briefdescription>
         </briefdescription>
         <detaileddescription>
@@ -68,6 +72,7 @@
         <definition>fc::hash160::operator string</definition>
         <argsstring>() const</argsstring>
         <name>operator string</name>
+        <qualifiedname>fc::hash160::operator string</qualifiedname>
         <briefdescription>
         </briefdescription>
         <detaileddescription>
@@ -81,6 +86,7 @@
         <definition>char * fc::hash160::data</definition>
         <argsstring>() const</argsstring>
         <name>data</name>
+        <qualifiedname>fc::hash160::data</qualifiedname>
         <briefdescription>
         </briefdescription>
         <detaileddescription>
@@ -89,13 +95,14 @@
         </inbodydescription>
         <location file="libraries/fc/include/fc/crypto/hash160.hpp" line="41" column="9" bodyfile="libraries/fc/src/crypto/hash160.cpp" bodystart="52" bodyend="52"/>
       </memberdef>
-      </sectiondef>
-      <sectiondef kind="public-static-func">
+    </sectiondef>
+    <sectiondef kind="public-static-func">
       <memberdef kind="function" id="classfc_1_1hash160_1ab5d0a86fb6b868d6e3977d497c6edc59" prot="public" static="yes" constexpr="yes" const="no" explicit="no" inline="yes" virt="non-virtual">
         <type>constexpr size_t</type>
         <definition>static constexpr size_t fc::hash160::data_size</definition>
         <argsstring>()</argsstring>
         <name>data_size</name>
+        <qualifiedname>fc::hash160::data_size</qualifiedname>
         <briefdescription>
         </briefdescription>
         <detaileddescription>
@@ -109,6 +116,7 @@
         <definition>hash160 fc::hash160::hash</definition>
         <argsstring>(const char *d, uint32_t dlen)</argsstring>
         <name>hash</name>
+        <qualifiedname>fc::hash160::hash</qualifiedname>
         <param>
           <type>const char *</type>
           <declname>d</declname>
@@ -130,6 +138,7 @@
         <definition>hash160 fc::hash160::hash</definition>
         <argsstring>(const string &amp;)</argsstring>
         <name>hash</name>
+        <qualifiedname>fc::hash160::hash</qualifiedname>
         <param>
           <type>const string &amp;</type>
           <defname>s</defname>
@@ -152,6 +161,7 @@
         <definition>static hash160 fc::hash160::hash</definition>
         <argsstring>(const T &amp;t)</argsstring>
         <name>hash</name>
+        <qualifiedname>fc::hash160::hash</qualifiedname>
         <param>
           <type>const T &amp;</type>
           <declname>t</declname>
@@ -164,18 +174,19 @@
         </inbodydescription>
         <location file="libraries/fc/include/fc/crypto/hash160.hpp" line="48" column="19" bodyfile="libraries/fc/include/fc/crypto/hash160.hpp" bodystart="48" bodyend="53"/>
       </memberdef>
-      </sectiondef>
-      <sectiondef kind="friend">
-      <memberdef kind="friend" id="classfc_1_1hash160_1aa69f9f85d36a33fac582c1d639ced70b" prot="public" static="no" const="no" explicit="no" inline="yes" virt="non-virtual">
+    </sectiondef>
+    <sectiondef kind="friend">
+      <memberdef kind="friend" id="classfc_1_1hash160_1a4b42d9a816a595fd0b92c8c5354cd7c1" prot="public" static="no" const="no" explicit="no" inline="yes" virt="non-virtual">
         <templateparamlist>
           <param>
             <type>typename T</type>
           </param>
         </templateparamlist>
-        <type>friend T &amp;</type>
-        <definition>T&amp; operator&lt;&lt;</definition>
+        <type>T &amp;</type>
+        <definition>T &amp; operator&lt;&lt;</definition>
         <argsstring>(T &amp;ds, const hash160 &amp;ep)</argsstring>
         <name>operator&lt;&lt;</name>
+        <qualifiedname>fc::hash160::operator&lt;&lt;</qualifiedname>
         <param>
           <type>T &amp;</type>
           <declname>ds</declname>
@@ -192,16 +203,17 @@
         </inbodydescription>
         <location file="libraries/fc/include/fc/crypto/hash160.hpp" line="72" column="18" bodyfile="libraries/fc/include/fc/crypto/hash160.hpp" bodystart="72" bodyend="75"/>
       </memberdef>
-      <memberdef kind="friend" id="classfc_1_1hash160_1a56f0c068ec84c7927fad35df2d078f96" prot="public" static="no" const="no" explicit="no" inline="yes" virt="non-virtual">
+      <memberdef kind="friend" id="classfc_1_1hash160_1ae590112d991dce778b6e94e960530639" prot="public" static="no" const="no" explicit="no" inline="yes" virt="non-virtual">
         <templateparamlist>
           <param>
             <type>typename T</type>
           </param>
         </templateparamlist>
-        <type>friend T &amp;</type>
-        <definition>T&amp; operator&gt;&gt;</definition>
+        <type>T &amp;</type>
+        <definition>T &amp; operator&gt;&gt;</definition>
         <argsstring>(T &amp;ds, hash160 &amp;ep)</argsstring>
         <name>operator&gt;&gt;</name>
+        <qualifiedname>fc::hash160::operator&gt;&gt;</qualifiedname>
         <param>
           <type>T &amp;</type>
           <declname>ds</declname>
@@ -219,10 +231,11 @@
         <location file="libraries/fc/include/fc/crypto/hash160.hpp" line="78" column="20" bodyfile="libraries/fc/include/fc/crypto/hash160.hpp" bodystart="78" bodyend="81"/>
       </memberdef>
       <memberdef kind="friend" id="classfc_1_1hash160_1a583fda8db1b00080b934d5d77945bf4f" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
-        <type>friend <ref refid="classfc_1_1hash160" kindref="compound">hash160</ref></type>
+        <type><ref refid="classfc_1_1hash160" kindref="compound">hash160</ref></type>
         <definition>hash160 operator&lt;&lt;</definition>
         <argsstring>(const hash160 &amp;h1, uint32_t i)</argsstring>
         <name>operator&lt;&lt;</name>
+        <qualifiedname>fc::hash160::operator&lt;&lt;</qualifiedname>
         <param>
           <type>const <ref refid="classfc_1_1hash160" kindref="compound">hash160</ref> &amp;</type>
           <declname>h1</declname>
@@ -240,10 +253,11 @@
         <location file="libraries/fc/include/fc/crypto/hash160.hpp" line="82" column="11" bodyfile="libraries/fc/src/crypto/hash160.cpp" bodystart="94" bodyend="98"/>
       </memberdef>
       <memberdef kind="friend" id="classfc_1_1hash160_1a0be4d24d97043494b9f54061f196060e" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
-        <type>friend bool</type>
+        <type>bool</type>
         <definition>bool operator==</definition>
         <argsstring>(const hash160 &amp;h1, const hash160 &amp;h2)</argsstring>
         <name>operator==</name>
+        <qualifiedname>fc::hash160::operator==</qualifiedname>
         <param>
           <type>const <ref refid="classfc_1_1hash160" kindref="compound">hash160</ref> &amp;</type>
           <declname>h1</declname>
@@ -261,10 +275,11 @@
         <location file="libraries/fc/include/fc/crypto/hash160.hpp" line="83" column="16" bodyfile="libraries/fc/src/crypto/hash160.cpp" bodystart="126" bodyend="128"/>
       </memberdef>
       <memberdef kind="friend" id="classfc_1_1hash160_1aaf3ca7526278bcc27027359287ff159f" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
-        <type>friend bool</type>
+        <type>bool</type>
         <definition>bool operator!=</definition>
         <argsstring>(const hash160 &amp;h1, const hash160 &amp;h2)</argsstring>
         <name>operator!=</name>
+        <qualifiedname>fc::hash160::operator!=</qualifiedname>
         <param>
           <type>const <ref refid="classfc_1_1hash160" kindref="compound">hash160</ref> &amp;</type>
           <declname>h1</declname>
@@ -282,10 +297,11 @@
         <location file="libraries/fc/include/fc/crypto/hash160.hpp" line="84" column="16" bodyfile="libraries/fc/src/crypto/hash160.cpp" bodystart="122" bodyend="124"/>
       </memberdef>
       <memberdef kind="friend" id="classfc_1_1hash160_1a6235f5626bfa42b391140f1cc0747618" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
-        <type>friend <ref refid="classfc_1_1hash160" kindref="compound">hash160</ref></type>
+        <type><ref refid="classfc_1_1hash160" kindref="compound">hash160</ref></type>
         <definition>hash160 operator^</definition>
         <argsstring>(const hash160 &amp;h1, const hash160 &amp;h2)</argsstring>
         <name>operator^</name>
+        <qualifiedname>fc::hash160::operator^</qualifiedname>
         <param>
           <type>const <ref refid="classfc_1_1hash160" kindref="compound">hash160</ref> &amp;</type>
           <declname>h1</declname>
@@ -303,10 +319,11 @@
         <location file="libraries/fc/include/fc/crypto/hash160.hpp" line="85" column="19" bodyfile="libraries/fc/src/crypto/hash160.cpp" bodystart="100" bodyend="108"/>
       </memberdef>
       <memberdef kind="friend" id="classfc_1_1hash160_1af7eb2b96da619571c5c10cc0697173ea" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
-        <type>friend bool</type>
+        <type>bool</type>
         <definition>bool operator&gt;=</definition>
         <argsstring>(const hash160 &amp;h1, const hash160 &amp;h2)</argsstring>
         <name>operator&gt;=</name>
+        <qualifiedname>fc::hash160::operator&gt;=</qualifiedname>
         <param>
           <type>const <ref refid="classfc_1_1hash160" kindref="compound">hash160</ref> &amp;</type>
           <declname>h1</declname>
@@ -324,10 +341,11 @@
         <location file="libraries/fc/include/fc/crypto/hash160.hpp" line="86" column="16" bodyfile="libraries/fc/src/crypto/hash160.cpp" bodystart="110" bodyend="112"/>
       </memberdef>
       <memberdef kind="friend" id="classfc_1_1hash160_1a2ef6bb75cb0567539064a1bf24b85af2" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
-        <type>friend bool</type>
+        <type>bool</type>
         <definition>bool operator&gt;</definition>
         <argsstring>(const hash160 &amp;h1, const hash160 &amp;h2)</argsstring>
         <name>operator&gt;</name>
+        <qualifiedname>fc::hash160::operator&gt;</qualifiedname>
         <param>
           <type>const <ref refid="classfc_1_1hash160" kindref="compound">hash160</ref> &amp;</type>
           <declname>h1</declname>
@@ -345,10 +363,11 @@
         <location file="libraries/fc/include/fc/crypto/hash160.hpp" line="87" column="16" bodyfile="libraries/fc/src/crypto/hash160.cpp" bodystart="114" bodyend="116"/>
       </memberdef>
       <memberdef kind="friend" id="classfc_1_1hash160_1afb9775e487ef9451f59519392796b65a" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
-        <type>friend bool</type>
+        <type>bool</type>
         <definition>bool operator&lt;</definition>
         <argsstring>(const hash160 &amp;h1, const hash160 &amp;h2)</argsstring>
         <name>operator&lt;</name>
+        <qualifiedname>fc::hash160::operator&lt;</qualifiedname>
         <param>
           <type>const <ref refid="classfc_1_1hash160" kindref="compound">hash160</ref> &amp;</type>
           <declname>h1</declname>
@@ -365,12 +384,12 @@
         </inbodydescription>
         <location file="libraries/fc/include/fc/crypto/hash160.hpp" line="88" column="11" bodyfile="libraries/fc/src/crypto/hash160.cpp" bodystart="118" bodyend="120"/>
       </memberdef>
-      </sectiondef>
+    </sectiondef>
     <briefdescription>
     </briefdescription>
     <detaileddescription>
     </detaileddescription>
-    <location file="libraries/fc/include/fc/crypto/hash160.hpp" line="33" column="1" bodyfile="libraries/fc/include/fc/crypto/hash160.hpp" bodystart="32" bodyend="91"/>
+    <location file="libraries/fc/include/fc/crypto/hash160.hpp" line="32" column="1" bodyfile="libraries/fc/include/fc/crypto/hash160.hpp" bodystart="33" bodyend="91"/>
     <listofallmembers>
       <member refid="classfc_1_1hash160_1a54a69e99bb8bad4493663b1da333a7cc" prot="public" virt="non-virtual"><scope>fc::hash160</scope><name>_hash</name></member>
       <member refid="classfc_1_1hash160_1a0d28caf1323020c7b647f2266e3ead25" prot="public" virt="non-virtual"><scope>fc::hash160</scope><name>data</name></member>
@@ -383,12 +402,12 @@
       <member refid="classfc_1_1hash160_1a7824cd74cfb9ea59662bb792f1e292cd" prot="public" virt="non-virtual"><scope>fc::hash160</scope><name>operator string</name></member>
       <member refid="classfc_1_1hash160_1aaf3ca7526278bcc27027359287ff159f" prot="public" virt="non-virtual"><scope>fc::hash160</scope><name>operator!=</name></member>
       <member refid="classfc_1_1hash160_1afb9775e487ef9451f59519392796b65a" prot="public" virt="non-virtual"><scope>fc::hash160</scope><name>operator&lt;</name></member>
-      <member refid="classfc_1_1hash160_1aa69f9f85d36a33fac582c1d639ced70b" prot="public" virt="non-virtual"><scope>fc::hash160</scope><name>operator&lt;&lt;</name></member>
+      <member refid="classfc_1_1hash160_1a4b42d9a816a595fd0b92c8c5354cd7c1" prot="public" virt="non-virtual"><scope>fc::hash160</scope><name>operator&lt;&lt;</name></member>
       <member refid="classfc_1_1hash160_1a583fda8db1b00080b934d5d77945bf4f" prot="public" virt="non-virtual"><scope>fc::hash160</scope><name>operator&lt;&lt;</name></member>
       <member refid="classfc_1_1hash160_1a0be4d24d97043494b9f54061f196060e" prot="public" virt="non-virtual"><scope>fc::hash160</scope><name>operator==</name></member>
       <member refid="classfc_1_1hash160_1a2ef6bb75cb0567539064a1bf24b85af2" prot="public" virt="non-virtual"><scope>fc::hash160</scope><name>operator&gt;</name></member>
       <member refid="classfc_1_1hash160_1af7eb2b96da619571c5c10cc0697173ea" prot="public" virt="non-virtual"><scope>fc::hash160</scope><name>operator&gt;=</name></member>
-      <member refid="classfc_1_1hash160_1a56f0c068ec84c7927fad35df2d078f96" prot="public" virt="non-virtual"><scope>fc::hash160</scope><name>operator&gt;&gt;</name></member>
+      <member refid="classfc_1_1hash160_1ae590112d991dce778b6e94e960530639" prot="public" virt="non-virtual"><scope>fc::hash160</scope><name>operator&gt;&gt;</name></member>
       <member refid="classfc_1_1hash160_1a6235f5626bfa42b391140f1cc0747618" prot="public" virt="non-virtual"><scope>fc::hash160</scope><name>operator^</name></member>
       <member refid="classfc_1_1hash160_1a897ac1d9b137a2cf9a07732ef02fa1bb" prot="public" virt="non-virtual"><scope>fc::hash160</scope><name>str</name></member>
     </listofallmembers>

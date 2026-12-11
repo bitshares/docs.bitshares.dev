@@ -1,72 +1,88 @@
 <?xml version='1.0' encoding='UTF-8' standalone='no'?>
-<doxygen xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="compound.xsd" version="1.8.17">
+<doxygen xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="compound.xsd" version="1.9.8" xml:lang="en-US">
   <compounddef id="structgraphene_1_1app_1_1asset__api_1_1account__asset__balance" kind="struct" language="C++" prot="public">
     <compoundname>graphene::app::asset_api::account_asset_balance</compoundname>
     <includes refid="app_2include_2graphene_2app_2api_8hpp" local="no">api.hpp</includes>
-      <sectiondef kind="public-attrib">
+    <sectiondef kind="public-attrib">
       <memberdef kind="variable" id="structgraphene_1_1app_1_1asset__api_1_1account__asset__balance_1aff6503ca29bceac42548c3aade7bb21e" prot="public" static="no" mutable="no">
         <type>string</type>
         <definition>string graphene::app::asset_api::account_asset_balance::name</definition>
         <argsstring></argsstring>
         <name>name</name>
+        <qualifiedname>graphene::app::asset_api::account_asset_balance::name</qualifiedname>
         <briefdescription>
         </briefdescription>
         <detaileddescription>
         </detaileddescription>
         <inbodydescription>
         </inbodydescription>
-        <location file="libraries/app/include/graphene/app/api.hpp" line="555" column="29" bodyfile="libraries/app/include/graphene/app/api.hpp" bodystart="555" bodyend="-1"/>
+        <location file="libraries/app/include/graphene/app/api.hpp" line="608" column="29" bodyfile="libraries/app/include/graphene/app/api.hpp" bodystart="608" bodyend="-1"/>
       </memberdef>
       <memberdef kind="variable" id="structgraphene_1_1app_1_1asset__api_1_1account__asset__balance_1af6d513271027d3a77e4bc4cbeac1b384" prot="public" static="no" mutable="no">
         <type>account_id_type</type>
         <definition>account_id_type graphene::app::asset_api::account_asset_balance::account_id</definition>
         <argsstring></argsstring>
         <name>account_id</name>
+        <qualifiedname>graphene::app::asset_api::account_asset_balance::account_id</qualifiedname>
         <briefdescription>
         </briefdescription>
         <detaileddescription>
         </detaileddescription>
         <inbodydescription>
         </inbodydescription>
-        <location file="libraries/app/include/graphene/app/api.hpp" line="556" column="29" bodyfile="libraries/app/include/graphene/app/api.hpp" bodystart="556" bodyend="-1"/>
+        <location file="libraries/app/include/graphene/app/api.hpp" line="609" column="29" bodyfile="libraries/app/include/graphene/app/api.hpp" bodystart="609" bodyend="-1"/>
       </memberdef>
       <memberdef kind="variable" id="structgraphene_1_1app_1_1asset__api_1_1account__asset__balance_1a261584b9c0a4fc4bb6d7db7c1bf4a6aa" prot="public" static="no" mutable="no">
         <type><ref refid="namespacegraphene_1_1protocol_1a69b2104c1c11eed2d17bd29b86713347" kindref="member">share_type</ref></type>
         <definition>share_type graphene::app::asset_api::account_asset_balance::amount</definition>
         <argsstring></argsstring>
         <name>amount</name>
+        <qualifiedname>graphene::app::asset_api::account_asset_balance::amount</qualifiedname>
         <briefdescription>
         </briefdescription>
         <detaileddescription>
         </detaileddescription>
         <inbodydescription>
         </inbodydescription>
-        <location file="libraries/app/include/graphene/app/api.hpp" line="557" column="29" bodyfile="libraries/app/include/graphene/app/api.hpp" bodystart="557" bodyend="-1"/>
+        <location file="libraries/app/include/graphene/app/api.hpp" line="610" column="29" bodyfile="libraries/app/include/graphene/app/api.hpp" bodystart="610" bodyend="-1"/>
       </memberdef>
-      </sectiondef>
+    </sectiondef>
     <briefdescription>
     </briefdescription>
     <detaileddescription>
     </detaileddescription>
     <collaborationgraph>
+      <node id="5">
+        <label>fc::safe_base&lt; T, &gt;</label>
+        <link refid="structfc_1_1safe__base"/>
+      </node>
       <node id="1">
         <label>graphene::app::asset_api::account_asset_balance</label>
         <link refid="structgraphene_1_1app_1_1asset__api_1_1account__asset__balance"/>
         <childnode refid="2" relation="usage">
-          <edgelabel>account_id</edgelabel>
+          <edgelabel>name</edgelabel>
         </childnode>
         <childnode refid="3" relation="usage">
-          <edgelabel>name</edgelabel>
+          <edgelabel>account_id</edgelabel>
+        </childnode>
+        <childnode refid="4" relation="usage">
+          <edgelabel>amount</edgelabel>
         </childnode>
       </node>
       <node id="3">
-        <label>string</label>
-      </node>
-      <node id="2">
         <label>account_id_type</label>
       </node>
+      <node id="4">
+        <label>fc::safe&lt; int64_t &gt;</label>
+        <link refid="structfc_1_1safe"/>
+        <childnode refid="5" relation="public-inheritance">
+        </childnode>
+      </node>
+      <node id="2">
+        <label>string</label>
+      </node>
     </collaborationgraph>
-    <location file="libraries/app/include/graphene/app/api.hpp" line="554" column="1" bodyfile="libraries/app/include/graphene/app/api.hpp" bodystart="553" bodyend="558"/>
+    <location file="libraries/app/include/graphene/app/api.hpp" line="606" column="10" bodyfile="libraries/app/include/graphene/app/api.hpp" bodystart="607" bodyend="611"/>
     <listofallmembers>
       <member refid="structgraphene_1_1app_1_1asset__api_1_1account__asset__balance_1af6d513271027d3a77e4bc4cbeac1b384" prot="public" virt="non-virtual"><scope>graphene::app::asset_api::account_asset_balance</scope><name>account_id</name></member>
       <member refid="structgraphene_1_1app_1_1asset__api_1_1account__asset__balance_1a261584b9c0a4fc4bb6d7db7c1bf4a6aa" prot="public" virt="non-virtual"><scope>graphene::app::asset_api::account_asset_balance</scope><name>amount</name></member>

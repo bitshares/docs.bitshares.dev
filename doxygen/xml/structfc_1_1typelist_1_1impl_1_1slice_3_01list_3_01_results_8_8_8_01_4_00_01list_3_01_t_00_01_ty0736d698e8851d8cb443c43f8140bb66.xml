@@ -1,5 +1,5 @@
 <?xml version='1.0' encoding='UTF-8' standalone='no'?>
-<doxygen xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="compound.xsd" version="1.8.17">
+<doxygen xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="compound.xsd" version="1.9.8" xml:lang="en-US">
   <compounddef id="structfc_1_1typelist_1_1impl_1_1slice_3_01list_3_01_results_8_8_8_01_4_00_01list_3_01_t_00_01_ty0736d698e8851d8cb443c43f8140bb66" kind="struct" language="C++" prot="public">
     <compoundname>fc::typelist::impl::slice&lt; list&lt; Results... &gt;, list&lt; T, Types... &gt;, 0, end, std::enable_if_t&lt; end !=0 &gt; &gt;</compoundname>
     <basecompoundref refid="structfc_1_1typelist_1_1impl_1_1slice" prot="public" virt="non-virtual">fc::typelist::impl::slice&lt; list&lt; Results..., T &gt;, list&lt; Types... &gt;, 0, end-1 &gt;</basecompoundref>
@@ -29,30 +29,30 @@
     <detaileddescription>
     </detaileddescription>
     <inheritancegraph>
-      <node id="2">
-        <label>fc::typelist::impl::slice&lt; list&lt; Results..., T &gt;, list&lt; Types... &gt;, 0, end-1 &gt;</label>
-        <link refid="structfc_1_1typelist_1_1impl_1_1slice"/>
-      </node>
       <node id="1">
         <label>fc::typelist::impl::slice&lt; list&lt; Results... &gt;, list&lt; T, Types... &gt;, 0, end, std::enable_if_t&lt; end !=0 &gt; &gt;</label>
         <link refid="structfc_1_1typelist_1_1impl_1_1slice_3_01list_3_01_results_8_8_8_01_4_00_01list_3_01_t_00_01_ty0736d698e8851d8cb443c43f8140bb66"/>
         <childnode refid="2" relation="public-inheritance">
         </childnode>
+      </node>
+      <node id="2">
+        <label>fc::typelist::impl::slice&lt; list&lt; Results..., T &gt;, list&lt; Types... &gt;, 0, end-1 &gt;</label>
+        <link refid="structfc_1_1typelist_1_1impl_1_1slice"/>
       </node>
     </inheritancegraph>
     <collaborationgraph>
-      <node id="2">
-        <label>fc::typelist::impl::slice&lt; list&lt; Results..., T &gt;, list&lt; Types... &gt;, 0, end-1 &gt;</label>
-        <link refid="structfc_1_1typelist_1_1impl_1_1slice"/>
-      </node>
       <node id="1">
         <label>fc::typelist::impl::slice&lt; list&lt; Results... &gt;, list&lt; T, Types... &gt;, 0, end, std::enable_if_t&lt; end !=0 &gt; &gt;</label>
         <link refid="structfc_1_1typelist_1_1impl_1_1slice_3_01list_3_01_results_8_8_8_01_4_00_01list_3_01_t_00_01_ty0736d698e8851d8cb443c43f8140bb66"/>
         <childnode refid="2" relation="public-inheritance">
         </childnode>
       </node>
+      <node id="2">
+        <label>fc::typelist::impl::slice&lt; list&lt; Results..., T &gt;, list&lt; Types... &gt;, 0, end-1 &gt;</label>
+        <link refid="structfc_1_1typelist_1_1impl_1_1slice"/>
+      </node>
     </collaborationgraph>
-    <location file="libraries/fc/include/fc/reflect/typelist.hpp" line="118" column="12" bodyfile="libraries/fc/include/fc/reflect/typelist.hpp" bodystart="117" bodyend="118"/>
+    <location file="libraries/fc/include/fc/reflect/typelist.hpp" line="117" column="1" bodyfile="libraries/fc/include/fc/reflect/typelist.hpp" bodystart="118" bodyend="118"/>
     <listofallmembers>
     </listofallmembers>
   </compounddef>

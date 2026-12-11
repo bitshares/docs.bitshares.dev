@@ -1,5 +1,5 @@
 <?xml version='1.0' encoding='UTF-8' standalone='no'?>
-<doxygen xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="compound.xsd" version="1.8.17">
+<doxygen xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="compound.xsd" version="1.9.8" xml:lang="en-US">
   <compounddef id="classfc_1_1unique__lock" kind="class" language="C++" prot="public">
     <compoundname>fc::unique_lock</compoundname>
     <includes refid="unique__lock_8hpp" local="no">unique_lock.hpp</includes>
@@ -8,12 +8,13 @@
         <type>typename T</type>
       </param>
     </templateparamlist>
-      <sectiondef kind="private-attrib">
+    <sectiondef kind="private-attrib">
       <memberdef kind="variable" id="classfc_1_1unique__lock_1ae08bad7019b074c35a8a1fb26db6dea4" prot="private" static="no" mutable="no">
         <type>bool</type>
         <definition>bool fc::unique_lock&lt; T &gt;::_locked</definition>
         <argsstring></argsstring>
         <name>_locked</name>
+        <qualifiedname>fc::unique_lock::_locked</qualifiedname>
         <briefdescription>
         </briefdescription>
         <detaileddescription>
@@ -27,6 +28,7 @@
         <definition>T&amp; fc::unique_lock&lt; T &gt;::_lock</definition>
         <argsstring></argsstring>
         <name>_lock</name>
+        <qualifiedname>fc::unique_lock::_lock</qualifiedname>
         <briefdescription>
         </briefdescription>
         <detaileddescription>
@@ -35,13 +37,14 @@
         </inbodydescription>
         <location file="libraries/fc/include/fc/thread/unique_lock.hpp" line="26" column="10" bodyfile="libraries/fc/include/fc/thread/unique_lock.hpp" bodystart="26" bodyend="-1"/>
       </memberdef>
-      </sectiondef>
-      <sectiondef kind="public-func">
+    </sectiondef>
+    <sectiondef kind="public-func">
       <memberdef kind="function" id="classfc_1_1unique__lock_1a79efa8d968dcc96feb8cd71273d97e13" prot="public" static="no" const="no" explicit="no" inline="yes" virt="non-virtual">
         <type></type>
         <definition>fc::unique_lock&lt; T &gt;::unique_lock</definition>
         <argsstring>(T &amp;l, const fc::time_point &amp;abs)</argsstring>
         <name>unique_lock</name>
+        <qualifiedname>fc::unique_lock::unique_lock</qualifiedname>
         <param>
           <type>T &amp;</type>
           <declname>l</declname>
@@ -63,6 +66,7 @@
         <definition>fc::unique_lock&lt; T &gt;::unique_lock</definition>
         <argsstring>(T &amp;l, try_to_lock_t)</argsstring>
         <name>unique_lock</name>
+        <qualifiedname>fc::unique_lock::unique_lock</qualifiedname>
         <param>
           <type>T &amp;</type>
           <declname>l</declname>
@@ -83,6 +87,7 @@
         <definition>fc::unique_lock&lt; T &gt;::unique_lock</definition>
         <argsstring>(T &amp;l)</argsstring>
         <name>unique_lock</name>
+        <qualifiedname>fc::unique_lock::unique_lock</qualifiedname>
         <param>
           <type>T &amp;</type>
           <declname>l</declname>
@@ -100,6 +105,7 @@
         <definition>fc::unique_lock&lt; T &gt;::~unique_lock</definition>
         <argsstring>()</argsstring>
         <name>~unique_lock</name>
+        <qualifiedname>fc::unique_lock::~unique_lock</qualifiedname>
         <briefdescription>
         </briefdescription>
         <detaileddescription>
@@ -113,6 +119,7 @@
         <definition>fc::unique_lock&lt; T &gt;::operator bool</definition>
         <argsstring>() const</argsstring>
         <name>operator bool</name>
+        <qualifiedname>fc::unique_lock::operator bool</qualifiedname>
         <briefdescription>
         </briefdescription>
         <detaileddescription>
@@ -126,6 +133,7 @@
         <definition>void fc::unique_lock&lt; T &gt;::unlock</definition>
         <argsstring>()</argsstring>
         <name>unlock</name>
+        <qualifiedname>fc::unique_lock::unlock</qualifiedname>
         <briefdescription>
         </briefdescription>
         <detaileddescription>
@@ -139,6 +147,7 @@
         <definition>void fc::unique_lock&lt; T &gt;::lock</definition>
         <argsstring>()</argsstring>
         <name>lock</name>
+        <qualifiedname>fc::unique_lock::lock</qualifiedname>
         <briefdescription>
         </briefdescription>
         <detaileddescription>
@@ -147,13 +156,14 @@
         </inbodydescription>
         <location file="libraries/fc/include/fc/thread/unique_lock.hpp" line="21" column="12" bodyfile="libraries/fc/include/fc/thread/unique_lock.hpp" bodystart="21" bodyend="21"/>
       </memberdef>
-      </sectiondef>
-      <sectiondef kind="private-func">
+    </sectiondef>
+    <sectiondef kind="private-func">
       <memberdef kind="function" id="classfc_1_1unique__lock_1a31e647110e6eef8e230cd86b4f0d5422" prot="private" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
         <type></type>
         <definition>fc::unique_lock&lt; T &gt;::unique_lock</definition>
         <argsstring>(const unique_lock &amp;)</argsstring>
         <name>unique_lock</name>
+        <qualifiedname>fc::unique_lock::unique_lock</qualifiedname>
         <param>
           <type>const <ref refid="classfc_1_1unique__lock" kindref="compound">unique_lock</ref> &amp;</type>
         </param>
@@ -165,11 +175,12 @@
         </inbodydescription>
         <location file="libraries/fc/include/fc/thread/unique_lock.hpp" line="23" column="7"/>
       </memberdef>
-      <memberdef kind="function" id="classfc_1_1unique__lock_1aa7fd7885f504f54795f61220278f8245" prot="private" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+      <memberdef kind="function" id="classfc_1_1unique__lock_1aeb904098c0eaa6e8d1f6957b1891feb8" prot="private" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
         <type><ref refid="classfc_1_1unique__lock" kindref="compound">unique_lock</ref> &amp;</type>
-        <definition>unique_lock&amp; fc::unique_lock&lt; T &gt;::operator=</definition>
+        <definition>unique_lock &amp; fc::unique_lock&lt; T &gt;::operator=</definition>
         <argsstring>(const unique_lock &amp;)</argsstring>
         <name>operator=</name>
+        <qualifiedname>fc::unique_lock::operator=</qualifiedname>
         <param>
           <type>const <ref refid="classfc_1_1unique__lock" kindref="compound">unique_lock</ref> &amp;</type>
         </param>
@@ -181,19 +192,19 @@
         </inbodydescription>
         <location file="libraries/fc/include/fc/thread/unique_lock.hpp" line="24" column="19"/>
       </memberdef>
-      </sectiondef>
+    </sectiondef>
     <briefdescription>
     </briefdescription>
     <detaileddescription>
 <para>Including Boost&apos;s unique lock drastically increases compile times for something that is this trivial! </para>
     </detaileddescription>
-    <location file="libraries/fc/include/fc/thread/unique_lock.hpp" line="13" column="20" bodyfile="libraries/fc/include/fc/thread/unique_lock.hpp" bodystart="13" bodyend="27"/>
+    <location file="libraries/fc/include/fc/thread/unique_lock.hpp" line="13" column="3" bodyfile="libraries/fc/include/fc/thread/unique_lock.hpp" bodystart="13" bodyend="27"/>
     <listofallmembers>
       <member refid="classfc_1_1unique__lock_1a1adb50eb1da551e67d9e8171054fa5b2" prot="private" virt="non-virtual"><scope>fc::unique_lock</scope><name>_lock</name></member>
       <member refid="classfc_1_1unique__lock_1ae08bad7019b074c35a8a1fb26db6dea4" prot="private" virt="non-virtual"><scope>fc::unique_lock</scope><name>_locked</name></member>
       <member refid="classfc_1_1unique__lock_1abda2bf6246d8d1c6e9aa1e05f2b31259" prot="public" virt="non-virtual"><scope>fc::unique_lock</scope><name>lock</name></member>
       <member refid="classfc_1_1unique__lock_1a8d594c1520df4eddadd042e926517041" prot="public" virt="non-virtual"><scope>fc::unique_lock</scope><name>operator bool</name></member>
-      <member refid="classfc_1_1unique__lock_1aa7fd7885f504f54795f61220278f8245" prot="private" virt="non-virtual"><scope>fc::unique_lock</scope><name>operator=</name></member>
+      <member refid="classfc_1_1unique__lock_1aeb904098c0eaa6e8d1f6957b1891feb8" prot="private" virt="non-virtual"><scope>fc::unique_lock</scope><name>operator=</name></member>
       <member refid="classfc_1_1unique__lock_1a79efa8d968dcc96feb8cd71273d97e13" prot="public" virt="non-virtual"><scope>fc::unique_lock</scope><name>unique_lock</name></member>
       <member refid="classfc_1_1unique__lock_1adc9c8efa3bf59120421ee872600f001b" prot="public" virt="non-virtual"><scope>fc::unique_lock</scope><name>unique_lock</name></member>
       <member refid="classfc_1_1unique__lock_1acc3f12d80935ca8e747b6896d6edea7e" prot="public" virt="non-virtual"><scope>fc::unique_lock</scope><name>unique_lock</name></member>

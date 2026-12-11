@@ -1,13 +1,14 @@
 <?xml version='1.0' encoding='UTF-8' standalone='no'?>
-<doxygen xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="compound.xsd" version="1.8.17">
+<doxygen xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="compound.xsd" version="1.9.8" xml:lang="en-US">
   <compounddef id="namespacefc_1_1asio_1_1tcp" kind="namespace" language="C++">
     <compoundname>fc::asio::tcp</compoundname>
-      <sectiondef kind="typedef">
-      <memberdef kind="typedef" id="namespacefc_1_1asio_1_1tcp_1aaaf875000d53a6ec4c33850f99fb2e88" prot="public" static="no">
+    <sectiondef kind="typedef">
+      <memberdef kind="typedef" id="namespacefc_1_1asio_1_1tcp_1aaaf875000d53a6ec4c33850f99fb2e88" prot="protected" static="no">
         <type>boost::asio::ip::tcp::endpoint</type>
         <definition>typedef boost::asio::ip::tcp::endpoint fc::asio::tcp::endpoint</definition>
         <argsstring></argsstring>
         <name>endpoint</name>
+        <qualifiedname>fc::asio::tcp::endpoint</qualifiedname>
         <briefdescription>
         </briefdescription>
         <detaileddescription>
@@ -16,11 +17,12 @@
         </inbodydescription>
         <location file="libraries/fc/include/fc/asio.hpp" line="239" column="48" bodyfile="libraries/fc/include/fc/asio.hpp" bodystart="239" bodyend="-1"/>
       </memberdef>
-      <memberdef kind="typedef" id="namespacefc_1_1asio_1_1tcp_1a75d025373d4bfb1b40a5f062481d9c01" prot="public" static="no">
+      <memberdef kind="typedef" id="namespacefc_1_1asio_1_1tcp_1a75d025373d4bfb1b40a5f062481d9c01" prot="protected" static="no">
         <type>boost::asio::ip::tcp::resolver::iterator</type>
         <definition>typedef boost::asio::ip::tcp::resolver::iterator fc::asio::tcp::resolver_iterator</definition>
         <argsstring></argsstring>
         <name>resolver_iterator</name>
+        <qualifiedname>fc::asio::tcp::resolver_iterator</qualifiedname>
         <briefdescription>
         </briefdescription>
         <detaileddescription>
@@ -29,11 +31,12 @@
         </inbodydescription>
         <location file="libraries/fc/include/fc/asio.hpp" line="240" column="58" bodyfile="libraries/fc/include/fc/asio.hpp" bodystart="240" bodyend="-1"/>
       </memberdef>
-      <memberdef kind="typedef" id="namespacefc_1_1asio_1_1tcp_1a33c61cce84a2a8f3bde1421ad2140470" prot="public" static="no">
+      <memberdef kind="typedef" id="namespacefc_1_1asio_1_1tcp_1a33c61cce84a2a8f3bde1421ad2140470" prot="protected" static="no">
         <type>boost::asio::ip::tcp::resolver</type>
         <definition>typedef boost::asio::ip::tcp::resolver fc::asio::tcp::resolver</definition>
         <argsstring></argsstring>
         <name>resolver</name>
+        <qualifiedname>fc::asio::tcp::resolver</qualifiedname>
         <briefdescription>
         </briefdescription>
         <detaileddescription>
@@ -42,13 +45,14 @@
         </inbodydescription>
         <location file="libraries/fc/include/fc/asio.hpp" line="241" column="48" bodyfile="libraries/fc/include/fc/asio.hpp" bodystart="241" bodyend="-1"/>
       </memberdef>
-      </sectiondef>
-      <sectiondef kind="func">
-      <memberdef kind="function" id="namespacefc_1_1asio_1_1tcp_1a073e5a0c5d24d9894ff4da05a51b808b" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+    </sectiondef>
+    <sectiondef kind="func">
+      <memberdef kind="function" id="namespacefc_1_1asio_1_1tcp_1a073e5a0c5d24d9894ff4da05a51b808b" prot="protected" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
         <type>std::vector&lt; <ref refid="namespacefc_1_1asio_1_1tcp_1aaaf875000d53a6ec4c33850f99fb2e88" kindref="member">endpoint</ref> &gt;</type>
         <definition>std::vector&lt; boost::asio::ip::tcp::endpoint &gt; fc::asio::tcp::resolve</definition>
         <argsstring>(const std::string &amp;hostname, const std::string &amp;port)</argsstring>
         <name>resolve</name>
+        <qualifiedname>fc::asio::tcp::resolve</qualifiedname>
         <param>
           <type>const std::string &amp;</type>
           <declname>hostname</declname>
@@ -65,7 +69,7 @@
         </inbodydescription>
         <location file="libraries/fc/src/asio.cpp" line="225" column="19" bodyfile="libraries/fc/src/asio.cpp" bodystart="225" bodyend="236" declfile="libraries/fc/include/fc/asio.hpp" declline="242" declcolumn="21"/>
       </memberdef>
-      <memberdef kind="function" id="namespacefc_1_1asio_1_1tcp_1ab3a80fca97a6bb0e2f3e68d636cbee47" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+      <memberdef kind="function" id="namespacefc_1_1asio_1_1tcp_1ab3a80fca97a6bb0e2f3e68d636cbee47" prot="protected" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
         <templateparamlist>
           <param>
             <type>typename SocketType</type>
@@ -78,6 +82,7 @@
         <definition>void fc::asio::tcp::accept</definition>
         <argsstring>(AcceptorType &amp;acc, SocketType &amp;sock)</argsstring>
         <name>accept</name>
+        <qualifiedname>fc::asio::tcp::accept</qualifiedname>
         <param>
           <type>AcceptorType &amp;</type>
           <declname>acc</declname>
@@ -110,7 +115,7 @@
         </inbodydescription>
         <location file="libraries/fc/include/fc/asio.hpp" line="250" column="14" bodyfile="libraries/fc/include/fc/asio.hpp" bodystart="250" bodyend="255"/>
       </memberdef>
-      <memberdef kind="function" id="namespacefc_1_1asio_1_1tcp_1af9153d258164729d82d01361ae7f2d62" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+      <memberdef kind="function" id="namespacefc_1_1asio_1_1tcp_1af9153d258164729d82d01361ae7f2d62" prot="protected" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
         <templateparamlist>
           <param>
             <type>typename AsyncSocket</type>
@@ -123,6 +128,7 @@
         <definition>void fc::asio::tcp::connect</definition>
         <argsstring>(AsyncSocket &amp;sock, const EndpointType &amp;ep)</argsstring>
         <name>connect</name>
+        <qualifiedname>fc::asio::tcp::connect</qualifiedname>
         <param>
           <type>AsyncSocket &amp;</type>
           <declname>sock</declname>
@@ -153,11 +159,11 @@
         </inbodydescription>
         <location file="libraries/fc/include/fc/asio.hpp" line="262" column="14" bodyfile="libraries/fc/include/fc/asio.hpp" bodystart="262" bodyend="267"/>
       </memberdef>
-      </sectiondef>
+    </sectiondef>
     <briefdescription>
     </briefdescription>
     <detaileddescription>
     </detaileddescription>
-    <location file="libraries/fc/include/fc/asio.hpp" line="238" column="17"/>
+    <location file="libraries/fc/include/fc/asio.hpp" line="238" column="5"/>
   </compounddef>
 </doxygen>

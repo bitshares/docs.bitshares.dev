@@ -1,14 +1,15 @@
 <?xml version='1.0' encoding='UTF-8' standalone='no'?>
-<doxygen xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="compound.xsd" version="1.8.17">
+<doxygen xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="compound.xsd" version="1.9.8" xml:lang="en-US">
   <compounddef id="structgraphene_1_1protocol_1_1account__update__operation_1_1ext" kind="struct" language="C++" prot="public">
     <compoundname>graphene::protocol::account_update_operation::ext</compoundname>
     <includes refid="account_8hpp" local="no">account.hpp</includes>
-      <sectiondef kind="public-attrib">
+    <sectiondef kind="public-attrib">
       <memberdef kind="variable" id="structgraphene_1_1protocol_1_1account__update__operation_1_1ext_1a6536e3954c7a945eaf9873d17f36bce5" prot="public" static="no" mutable="no">
         <type><ref refid="classfc_1_1optional" kindref="compound">optional</ref>&lt; <ref refid="structgraphene_1_1protocol_1_1void__t" kindref="compound">void_t</ref> &gt;</type>
         <definition>optional&lt; void_t &gt; graphene::protocol::account_update_operation::ext::null_ext</definition>
         <argsstring></argsstring>
         <name>null_ext</name>
+        <qualifiedname>graphene::protocol::account_update_operation::ext::null_ext</qualifiedname>
         <briefdescription>
         </briefdescription>
         <detaileddescription>
@@ -22,6 +23,7 @@
         <definition>optional&lt; special_authority &gt; graphene::protocol::account_update_operation::ext::owner_special_authority</definition>
         <argsstring></argsstring>
         <name>owner_special_authority</name>
+        <qualifiedname>graphene::protocol::account_update_operation::ext::owner_special_authority</qualifiedname>
         <briefdescription>
         </briefdescription>
         <detaileddescription>
@@ -35,6 +37,7 @@
         <definition>optional&lt; special_authority &gt; graphene::protocol::account_update_operation::ext::active_special_authority</definition>
         <argsstring></argsstring>
         <name>active_special_authority</name>
+        <qualifiedname>graphene::protocol::account_update_operation::ext::active_special_authority</qualifiedname>
         <briefdescription>
         </briefdescription>
         <detaileddescription>
@@ -43,16 +46,12 @@
         </inbodydescription>
         <location file="libraries/protocol/include/graphene/protocol/account.hpp" line="142" column="19" bodyfile="libraries/protocol/include/graphene/protocol/account.hpp" bodystart="142" bodyend="-1"/>
       </memberdef>
-      </sectiondef>
+    </sectiondef>
     <briefdescription>
     </briefdescription>
     <detaileddescription>
     </detaileddescription>
     <collaborationgraph>
-      <node id="2">
-        <label>fc::optional&lt; graphene::protocol::void_t &gt;</label>
-        <link refid="classfc_1_1optional"/>
-      </node>
       <node id="1">
         <label>graphene::protocol::account_update_operation::ext</label>
         <link refid="structgraphene_1_1protocol_1_1account__update__operation_1_1ext"/>
@@ -60,16 +59,20 @@
           <edgelabel>null_ext</edgelabel>
         </childnode>
         <childnode refid="3" relation="usage">
-          <edgelabel>owner_special_authority</edgelabel>
           <edgelabel>active_special_authority</edgelabel>
+          <edgelabel>owner_special_authority</edgelabel>
         </childnode>
       </node>
       <node id="3">
         <label>fc::optional&lt; fc::static_variant &gt;</label>
         <link refid="classfc_1_1optional"/>
       </node>
+      <node id="2">
+        <label>fc::optional&lt; graphene::protocol::void_t &gt;</label>
+        <link refid="classfc_1_1optional"/>
+      </node>
     </collaborationgraph>
-    <location file="libraries/protocol/include/graphene/protocol/account.hpp" line="139" column="1" bodyfile="libraries/protocol/include/graphene/protocol/account.hpp" bodystart="138" bodyend="143"/>
+    <location file="libraries/protocol/include/graphene/protocol/account.hpp" line="138" column="7" bodyfile="libraries/protocol/include/graphene/protocol/account.hpp" bodystart="139" bodyend="143"/>
     <listofallmembers>
       <member refid="structgraphene_1_1protocol_1_1account__update__operation_1_1ext_1a1a838f1c8333be1a3fc941c75e8561a4" prot="public" virt="non-virtual"><scope>graphene::protocol::account_update_operation::ext</scope><name>active_special_authority</name></member>
       <member refid="structgraphene_1_1protocol_1_1account__update__operation_1_1ext_1a6536e3954c7a945eaf9873d17f36bce5" prot="public" virt="non-virtual"><scope>graphene::protocol::account_update_operation::ext</scope><name>null_ext</name></member>

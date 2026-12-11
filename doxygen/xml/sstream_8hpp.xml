@@ -1,5 +1,5 @@
 <?xml version='1.0' encoding='UTF-8' standalone='no'?>
-<doxygen xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="compound.xsd" version="1.8.17">
+<doxygen xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="compound.xsd" version="1.9.8" xml:lang="en-US">
   <compounddef id="sstream_8hpp" kind="file" language="C++">
     <compoundname>sstream.hpp</compoundname>
     <includes refid="iostream_8hpp" local="no">fc/io/iostream.hpp</includes>
@@ -18,6 +18,10 @@
     <includedby refid="variant_8cpp" local="no">libraries/fc/src/variant.cpp</includedby>
     <includedby refid="wallet__results_8cpp" local="no">libraries/wallet/wallet_results.cpp</includedby>
     <incdepgraph>
+      <node id="5">
+        <label>fc/fwd.hpp</label>
+        <link refid="fwd_8hpp"/>
+      </node>
       <node id="2">
         <label>fc/io/iostream.hpp</label>
         <link refid="iostream_8hpp"/>
@@ -25,13 +29,6 @@
         </childnode>
         <childnode refid="4" relation="include">
         </childnode>
-      </node>
-      <node id="5">
-        <label>fc/fwd.hpp</label>
-        <link refid="fwd_8hpp"/>
-      </node>
-      <node id="4">
-        <label>string</label>
       </node>
       <node id="1">
         <label>libraries/fc/include/fc/io/sstream.hpp</label>
@@ -44,73 +41,16 @@
       <node id="3">
         <label>memory</label>
       </node>
+      <node id="4">
+        <label>string</label>
+      </node>
     </incdepgraph>
     <invincdepgraph>
-      <node id="10">
-        <label>libraries/fc/src/network/http/http_connection.cpp</label>
-        <link refid="http__connection_8cpp"/>
-      </node>
-      <node id="14">
-        <label>libraries/fc/src/time.cpp</label>
-        <link refid="time_8cpp"/>
-      </node>
-      <node id="13">
-        <label>libraries/fc/src/thread/thread.cpp</label>
-        <link refid="thread_8cpp"/>
-      </node>
-      <node id="5">
-        <label>libraries/fc/src/rpc/cli.cpp</label>
-        <link refid="cli_8cpp"/>
-      </node>
-      <node id="3">
-        <label>libraries/fc/src/io/json.cpp</label>
-        <link refid="json_8cpp"/>
-      </node>
       <node id="2">
         <label>libraries/fc/include/fc/io/json_relaxed.hpp</label>
         <link refid="json__relaxed_8hpp"/>
         <childnode refid="3" relation="include">
         </childnode>
-      </node>
-      <node id="11">
-        <label>libraries/fc/src/network/url.cpp</label>
-        <link refid="url_8cpp"/>
-      </node>
-      <node id="9">
-        <label>libraries/fc/src/io/sstream.cpp</label>
-        <link refid="sstream_8cpp"/>
-      </node>
-      <node id="7">
-        <label>libraries/fc/src/exception.cpp</label>
-        <link refid="exception_8cpp"/>
-      </node>
-      <node id="4">
-        <label>libraries/fc/include/fc/rpc/cli.hpp</label>
-        <link refid="cli_8hpp"/>
-        <childnode refid="5" relation="include">
-        </childnode>
-        <childnode refid="6" relation="include">
-        </childnode>
-      </node>
-      <node id="15">
-        <label>libraries/fc/src/variant.cpp</label>
-        <link refid="variant_8cpp"/>
-      </node>
-      <node id="12">
-        <label>libraries/fc/src/string.cpp</label>
-        <link refid="string_8cpp"/>
-      </node>
-      <node id="6">
-        <label>libraries/wallet/wallet.cpp</label>
-        <link refid="wallet_8cpp"/>
-      </node>
-      <node id="8">
-        <label>libraries/fc/src/io/iostream.cpp</label>
-        <link refid="iostream_8cpp"/>
-      </node>
-      <node id="16">
-        <label>libraries/wallet/wallet_results.cpp</label>
-        <link refid="wallet__results_8cpp"/>
       </node>
       <node id="1">
         <label>libraries/fc/include/fc/io/sstream.hpp</label>
@@ -141,6 +81,66 @@
         </childnode>
         <childnode refid="16" relation="include">
         </childnode>
+      </node>
+      <node id="4">
+        <label>libraries/fc/include/fc/rpc/cli.hpp</label>
+        <link refid="cli_8hpp"/>
+        <childnode refid="5" relation="include">
+        </childnode>
+        <childnode refid="6" relation="include">
+        </childnode>
+      </node>
+      <node id="7">
+        <label>libraries/fc/src/exception.cpp</label>
+        <link refid="exception_8cpp"/>
+      </node>
+      <node id="8">
+        <label>libraries/fc/src/io/iostream.cpp</label>
+        <link refid="iostream_8cpp"/>
+      </node>
+      <node id="3">
+        <label>libraries/fc/src/io/json.cpp</label>
+        <link refid="json_8cpp"/>
+      </node>
+      <node id="9">
+        <label>libraries/fc/src/io/sstream.cpp</label>
+        <link refid="sstream_8cpp"/>
+      </node>
+      <node id="10">
+        <label>libraries/fc/src/network/http/http_connection.cpp</label>
+        <link refid="http__connection_8cpp"/>
+      </node>
+      <node id="11">
+        <label>libraries/fc/src/network/url.cpp</label>
+        <link refid="url_8cpp"/>
+      </node>
+      <node id="5">
+        <label>libraries/fc/src/rpc/cli.cpp</label>
+        <link refid="cli_8cpp"/>
+      </node>
+      <node id="12">
+        <label>libraries/fc/src/string.cpp</label>
+        <link refid="string_8cpp"/>
+      </node>
+      <node id="13">
+        <label>libraries/fc/src/thread/thread.cpp</label>
+        <link refid="thread_8cpp"/>
+      </node>
+      <node id="14">
+        <label>libraries/fc/src/time.cpp</label>
+        <link refid="time_8cpp"/>
+      </node>
+      <node id="15">
+        <label>libraries/fc/src/variant.cpp</label>
+        <link refid="variant_8cpp"/>
+      </node>
+      <node id="6">
+        <label>libraries/wallet/wallet.cpp</label>
+        <link refid="wallet_8cpp"/>
+      </node>
+      <node id="16">
+        <label>libraries/wallet/wallet_results.cpp</label>
+        <link refid="wallet__results_8cpp"/>
       </node>
     </invincdepgraph>
     <innerclass refid="classfc_1_1stringstream" prot="public">fc::stringstream</innerclass>

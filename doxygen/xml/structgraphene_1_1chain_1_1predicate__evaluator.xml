@@ -1,13 +1,14 @@
 <?xml version='1.0' encoding='UTF-8' standalone='no'?>
-<doxygen xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="compound.xsd" version="1.8.17">
+<doxygen xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="compound.xsd" version="1.9.8" xml:lang="en-US">
   <compounddef id="structgraphene_1_1chain_1_1predicate__evaluator" kind="struct" language="C++" prot="public">
     <compoundname>graphene::chain::predicate_evaluator</compoundname>
-      <sectiondef kind="public-type">
+    <sectiondef kind="public-type">
       <memberdef kind="typedef" id="structgraphene_1_1chain_1_1predicate__evaluator_1a9deb39a5ff1d6e99985cc8b4130e96a4" prot="public" static="no">
         <type>void</type>
         <definition>typedef void graphene::chain::predicate_evaluator::result_type</definition>
         <argsstring></argsstring>
         <name>result_type</name>
+        <qualifiedname>graphene::chain::predicate_evaluator::result_type</qualifiedname>
         <briefdescription>
         </briefdescription>
         <detaileddescription>
@@ -16,13 +17,14 @@
         </inbodydescription>
         <location file="libraries/chain/assert_evaluator.cpp" line="35" column="17" bodyfile="libraries/chain/assert_evaluator.cpp" bodystart="35" bodyend="-1"/>
       </memberdef>
-      </sectiondef>
-      <sectiondef kind="public-attrib">
+    </sectiondef>
+    <sectiondef kind="public-attrib">
       <memberdef kind="variable" id="structgraphene_1_1chain_1_1predicate__evaluator_1a9805fbc50a0030aa70f7b6a439b90bf4" prot="public" static="no" mutable="no">
         <type>const <ref refid="classgraphene_1_1chain_1_1database" kindref="compound">database</ref> &amp;</type>
         <definition>const database&amp; graphene::chain::predicate_evaluator::db</definition>
         <argsstring></argsstring>
         <name>db</name>
+        <qualifiedname>graphene::chain::predicate_evaluator::db</qualifiedname>
         <briefdescription>
         </briefdescription>
         <detaileddescription>
@@ -31,13 +33,14 @@
         </inbodydescription>
         <location file="libraries/chain/assert_evaluator.cpp" line="36" column="19" bodyfile="libraries/chain/assert_evaluator.cpp" bodystart="36" bodyend="-1"/>
       </memberdef>
-      </sectiondef>
-      <sectiondef kind="public-func">
+    </sectiondef>
+    <sectiondef kind="public-func">
       <memberdef kind="function" id="structgraphene_1_1chain_1_1predicate__evaluator_1a7ceee226d4053e2061d900e735e8850a" prot="public" static="no" const="no" explicit="no" inline="yes" virt="non-virtual">
         <type></type>
         <definition>graphene::chain::predicate_evaluator::predicate_evaluator</definition>
         <argsstring>(const database &amp;d)</argsstring>
         <name>predicate_evaluator</name>
+        <qualifiedname>graphene::chain::predicate_evaluator::predicate_evaluator</qualifiedname>
         <param>
           <type>const <ref refid="classgraphene_1_1chain_1_1database" kindref="compound">database</ref> &amp;</type>
           <declname>d</declname>
@@ -55,6 +58,7 @@
         <definition>void graphene::chain::predicate_evaluator::operator()</definition>
         <argsstring>(const account_name_eq_lit_predicate &amp;p) const</argsstring>
         <name>operator()</name>
+        <qualifiedname>graphene::chain::predicate_evaluator::operator()</qualifiedname>
         <param>
           <type>const <ref refid="structgraphene_1_1protocol_1_1account__name__eq__lit__predicate" kindref="compound">account_name_eq_lit_predicate</ref> &amp;</type>
           <declname>p</declname>
@@ -72,6 +76,7 @@
         <definition>void graphene::chain::predicate_evaluator::operator()</definition>
         <argsstring>(const asset_symbol_eq_lit_predicate &amp;p) const</argsstring>
         <name>operator()</name>
+        <qualifiedname>graphene::chain::predicate_evaluator::operator()</qualifiedname>
         <param>
           <type>const <ref refid="structgraphene_1_1protocol_1_1asset__symbol__eq__lit__predicate" kindref="compound">asset_symbol_eq_lit_predicate</ref> &amp;</type>
           <declname>p</declname>
@@ -89,6 +94,7 @@
         <definition>void graphene::chain::predicate_evaluator::operator()</definition>
         <argsstring>(const block_id_predicate &amp;p) const</argsstring>
         <name>operator()</name>
+        <qualifiedname>graphene::chain::predicate_evaluator::operator()</qualifiedname>
         <param>
           <type>const <ref refid="structgraphene_1_1protocol_1_1block__id__predicate" kindref="compound">block_id_predicate</ref> &amp;</type>
           <declname>p</declname>
@@ -101,7 +107,7 @@
         </inbodydescription>
         <location file="libraries/chain/assert_evaluator.cpp" line="48" column="9" bodyfile="libraries/chain/assert_evaluator.cpp" bodystart="48" bodyend="51"/>
       </memberdef>
-      </sectiondef>
+    </sectiondef>
     <briefdescription>
     </briefdescription>
     <detaileddescription>
@@ -110,20 +116,6 @@
       <node id="5">
         <label>fc::time_point_sec</label>
         <link refid="classfc_1_1time__point__sec"/>
-      </node>
-      <node id="3">
-        <label>graphene::db::object_database</label>
-        <link refid="classgraphene_1_1db_1_1object__database"/>
-        <childnode refid="4" relation="usage">
-          <edgelabel>_undo_db</edgelabel>
-        </childnode>
-      </node>
-      <node id="1">
-        <label>graphene::chain::predicate_evaluator</label>
-        <link refid="structgraphene_1_1chain_1_1predicate__evaluator"/>
-        <childnode refid="2" relation="usage">
-          <edgelabel>db</edgelabel>
-        </childnode>
       </node>
       <node id="2">
         <label>graphene::chain::database</label>
@@ -134,12 +126,26 @@
           <edgelabel>_current_block_time</edgelabel>
         </childnode>
       </node>
+      <node id="1">
+        <label>graphene::chain::predicate_evaluator</label>
+        <link refid="structgraphene_1_1chain_1_1predicate__evaluator"/>
+        <childnode refid="2" relation="usage">
+          <edgelabel>db</edgelabel>
+        </childnode>
+      </node>
+      <node id="3">
+        <label>graphene::db::object_database</label>
+        <link refid="classgraphene_1_1db_1_1object__database"/>
+        <childnode refid="4" relation="usage">
+          <edgelabel>_undo_db</edgelabel>
+        </childnode>
+      </node>
       <node id="4">
         <label>graphene::db::undo_database</label>
         <link refid="classgraphene_1_1db_1_1undo__database"/>
       </node>
     </collaborationgraph>
-    <location file="libraries/chain/assert_evaluator.cpp" line="34" column="1" bodyfile="libraries/chain/assert_evaluator.cpp" bodystart="33" bodyend="52"/>
+    <location file="libraries/chain/assert_evaluator.cpp" line="33" column="1" bodyfile="libraries/chain/assert_evaluator.cpp" bodystart="34" bodyend="52"/>
     <listofallmembers>
       <member refid="structgraphene_1_1chain_1_1predicate__evaluator_1a9805fbc50a0030aa70f7b6a439b90bf4" prot="public" virt="non-virtual"><scope>graphene::chain::predicate_evaluator</scope><name>db</name></member>
       <member refid="structgraphene_1_1chain_1_1predicate__evaluator_1a27a643e8aa96cbef9fc1b99dc86f1727" prot="public" virt="non-virtual"><scope>graphene::chain::predicate_evaluator</scope><name>operator()</name></member>

@@ -1,41 +1,44 @@
 <?xml version='1.0' encoding='UTF-8' standalone='no'?>
-<doxygen xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="compound.xsd" version="1.8.17">
+<doxygen xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="compound.xsd" version="1.9.8" xml:lang="en-US">
   <compounddef id="structgraphene_1_1es__objects_1_1detail_1_1data__loader" kind="struct" language="C++" prot="public">
     <compoundname>graphene::es_objects::detail::data_loader</compoundname>
-      <sectiondef kind="public-attrib">
+    <sectiondef kind="public-attrib">
       <memberdef kind="variable" id="structgraphene_1_1es__objects_1_1detail_1_1data__loader_1a57da11fdf4ab6b993da1f52bba68a3b0" prot="public" static="no" mutable="no">
         <type><ref refid="classgraphene_1_1es__objects_1_1detail_1_1es__objects__plugin__impl" kindref="compound">es_objects_plugin_impl</ref> *</type>
         <definition>es_objects_plugin_impl* graphene::es_objects::detail::data_loader::my</definition>
         <argsstring></argsstring>
         <name>my</name>
+        <qualifiedname>graphene::es_objects::detail::data_loader::my</qualifiedname>
         <briefdescription>
         </briefdescription>
         <detaileddescription>
         </detaileddescription>
         <inbodydescription>
         </inbodydescription>
-        <location file="libraries/plugins/es_objects/es_objects.cpp" line="147" column="27" bodyfile="libraries/plugins/es_objects/es_objects.cpp" bodystart="147" bodyend="-1"/>
+        <location file="libraries/plugins/es_objects/es_objects.cpp" line="148" column="27" bodyfile="libraries/plugins/es_objects/es_objects.cpp" bodystart="148" bodyend="-1"/>
       </memberdef>
       <memberdef kind="variable" id="structgraphene_1_1es__objects_1_1detail_1_1data__loader_1a8fea031aa775c1465bf7f769d7a259a1" prot="public" static="no" mutable="no">
         <type><ref refid="classgraphene_1_1chain_1_1database" kindref="compound">graphene::chain::database</ref> &amp;</type>
         <definition>graphene::chain::database&amp; graphene::es_objects::detail::data_loader::db</definition>
         <argsstring></argsstring>
         <name>db</name>
+        <qualifiedname>graphene::es_objects::detail::data_loader::db</qualifiedname>
         <briefdescription>
         </briefdescription>
         <detaileddescription>
         </detaileddescription>
         <inbodydescription>
         </inbodydescription>
-        <location file="libraries/plugins/es_objects/es_objects.cpp" line="148" column="30" bodyfile="libraries/plugins/es_objects/es_objects.cpp" bodystart="148" bodyend="-1"/>
+        <location file="libraries/plugins/es_objects/es_objects.cpp" line="149" column="30" bodyfile="libraries/plugins/es_objects/es_objects.cpp" bodystart="149" bodyend="-1"/>
       </memberdef>
-      </sectiondef>
-      <sectiondef kind="public-func">
+    </sectiondef>
+    <sectiondef kind="public-func">
       <memberdef kind="function" id="structgraphene_1_1es__objects_1_1detail_1_1data__loader_1a9bbad30aa6e7e11ec1638cf339913696" prot="public" static="no" const="no" explicit="yes" inline="yes" virt="non-virtual">
         <type></type>
         <definition>graphene::es_objects::detail::data_loader::data_loader</definition>
         <argsstring>(es_objects_plugin_impl *_my)</argsstring>
         <name>data_loader</name>
+        <qualifiedname>graphene::es_objects::detail::data_loader::data_loader</qualifiedname>
         <param>
           <type><ref refid="classgraphene_1_1es__objects_1_1detail_1_1es__objects__plugin__impl" kindref="compound">es_objects_plugin_impl</ref> *</type>
           <declname>_my</declname>
@@ -46,7 +49,7 @@
         </detaileddescription>
         <inbodydescription>
         </inbodydescription>
-        <location file="libraries/plugins/es_objects/es_objects.cpp" line="150" column="13" bodyfile="libraries/plugins/es_objects/es_objects.cpp" bodystart="150" bodyend="153"/>
+        <location file="libraries/plugins/es_objects/es_objects.cpp" line="151" column="13" bodyfile="libraries/plugins/es_objects/es_objects.cpp" bodystart="151" bodyend="154"/>
       </memberdef>
       <memberdef kind="function" id="structgraphene_1_1es__objects_1_1detail_1_1data__loader_1a5c123222f759ef1e752cec572b5fbb2f" prot="public" static="no" const="no" explicit="no" inline="yes" virt="non-virtual">
         <templateparamlist>
@@ -58,6 +61,7 @@
         <definition>void graphene::es_objects::detail::data_loader::load</definition>
         <argsstring>(const es_objects_plugin_impl::plugin_options::object_options &amp;opt, bool force_delete=false)</argsstring>
         <name>load</name>
+        <qualifiedname>graphene::es_objects::detail::data_loader::load</qualifiedname>
         <param>
           <type>const <ref refid="structgraphene_1_1es__objects_1_1detail_1_1es__objects__plugin__impl_1_1plugin__options_1_1object__options" kindref="compound">es_objects_plugin_impl::plugin_options::object_options</ref> &amp;</type>
           <declname>opt</declname>
@@ -73,9 +77,9 @@
         </detaileddescription>
         <inbodydescription>
         </inbodydescription>
-        <location file="libraries/plugins/es_objects/es_objects.cpp" line="156" column="9" bodyfile="libraries/plugins/es_objects/es_objects.cpp" bodystart="156" bodyend="176"/>
+        <location file="libraries/plugins/es_objects/es_objects.cpp" line="157" column="9" bodyfile="libraries/plugins/es_objects/es_objects.cpp" bodystart="157" bodyend="177"/>
       </memberdef>
-      </sectiondef>
+    </sectiondef>
     <briefdescription>
     </briefdescription>
     <detaileddescription>
@@ -85,12 +89,25 @@
         <label>fc::time_point_sec</label>
         <link refid="classfc_1_1time__point__sec"/>
       </node>
+      <node id="3">
+        <label>graphene::chain::database</label>
+        <link refid="classgraphene_1_1chain_1_1database"/>
+        <childnode refid="4" relation="public-inheritance">
+        </childnode>
+        <childnode refid="6" relation="usage">
+          <edgelabel>_current_block_time</edgelabel>
+        </childnode>
+      </node>
       <node id="4">
         <label>graphene::db::object_database</label>
         <link refid="classgraphene_1_1db_1_1object__database"/>
         <childnode refid="5" relation="usage">
           <edgelabel>_undo_db</edgelabel>
         </childnode>
+      </node>
+      <node id="5">
+        <label>graphene::db::undo_database</label>
+        <link refid="classgraphene_1_1db_1_1undo__database"/>
       </node>
       <node id="1">
         <label>graphene::es_objects::detail::data_loader</label>
@@ -106,21 +123,8 @@
         <label>graphene::es_objects::detail::es_objects_plugin_impl</label>
         <link refid="classgraphene_1_1es__objects_1_1detail_1_1es__objects__plugin__impl"/>
       </node>
-      <node id="3">
-        <label>graphene::chain::database</label>
-        <link refid="classgraphene_1_1chain_1_1database"/>
-        <childnode refid="4" relation="public-inheritance">
-        </childnode>
-        <childnode refid="6" relation="usage">
-          <edgelabel>_current_block_time</edgelabel>
-        </childnode>
-      </node>
-      <node id="5">
-        <label>graphene::db::undo_database</label>
-        <link refid="classgraphene_1_1db_1_1undo__database"/>
-      </node>
     </collaborationgraph>
-    <location file="libraries/plugins/es_objects/es_objects.cpp" line="146" column="1" bodyfile="libraries/plugins/es_objects/es_objects.cpp" bodystart="145" bodyend="177"/>
+    <location file="libraries/plugins/es_objects/es_objects.cpp" line="146" column="1" bodyfile="libraries/plugins/es_objects/es_objects.cpp" bodystart="147" bodyend="178"/>
     <listofallmembers>
       <member refid="structgraphene_1_1es__objects_1_1detail_1_1data__loader_1a9bbad30aa6e7e11ec1638cf339913696" prot="public" virt="non-virtual"><scope>graphene::es_objects::detail::data_loader</scope><name>data_loader</name></member>
       <member refid="structgraphene_1_1es__objects_1_1detail_1_1data__loader_1a8fea031aa775c1465bf7f769d7a259a1" prot="public" virt="non-virtual"><scope>graphene::es_objects::detail::data_loader</scope><name>db</name></member>

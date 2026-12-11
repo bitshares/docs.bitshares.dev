@@ -1,14 +1,15 @@
 <?xml version='1.0' encoding='UTF-8' standalone='no'?>
-<doxygen xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="compound.xsd" version="1.8.17">
+<doxygen xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="compound.xsd" version="1.9.8" xml:lang="en-US">
   <compounddef id="structgraphene_1_1chain_1_1detail_1_1pending__transactions__restorer" kind="struct" language="C++" prot="public">
     <compoundname>graphene::chain::detail::pending_transactions_restorer</compoundname>
     <includes refid="db__with_8hpp" local="no">db_with.hpp</includes>
-      <sectiondef kind="public-attrib">
+    <sectiondef kind="public-attrib">
       <memberdef kind="variable" id="structgraphene_1_1chain_1_1detail_1_1pending__transactions__restorer_1a97c22ea27c63ae759390f9e52c417568" prot="public" static="no" mutable="no">
         <type><ref refid="classgraphene_1_1chain_1_1database" kindref="compound">database</ref> &amp;</type>
         <definition>database&amp; graphene::chain::detail::pending_transactions_restorer::_db</definition>
         <argsstring></argsstring>
         <name>_db</name>
+        <qualifiedname>graphene::chain::detail::pending_transactions_restorer::_db</qualifiedname>
         <briefdescription>
         </briefdescription>
         <detaileddescription>
@@ -22,6 +23,7 @@
         <definition>std::vector&lt; processed_transaction &gt; graphene::chain::detail::pending_transactions_restorer::_pending_transactions</definition>
         <argsstring></argsstring>
         <name>_pending_transactions</name>
+        <qualifiedname>graphene::chain::detail::pending_transactions_restorer::_pending_transactions</qualifiedname>
         <briefdescription>
         </briefdescription>
         <detaileddescription>
@@ -30,13 +32,14 @@
         </inbodydescription>
         <location file="libraries/chain/include/graphene/chain/db_with.hpp" line="104" column="16" bodyfile="libraries/chain/include/graphene/chain/db_with.hpp" bodystart="104" bodyend="-1"/>
       </memberdef>
-      </sectiondef>
-      <sectiondef kind="public-func">
+    </sectiondef>
+    <sectiondef kind="public-func">
       <memberdef kind="function" id="structgraphene_1_1chain_1_1detail_1_1pending__transactions__restorer_1ad5f55f201ab5622951f421a4370384eb" prot="public" static="no" const="no" explicit="no" inline="yes" virt="non-virtual">
         <type></type>
         <definition>graphene::chain::detail::pending_transactions_restorer::pending_transactions_restorer</definition>
         <argsstring>(database &amp;db, std::vector&lt; processed_transaction &gt; &amp;&amp;pending_transactions)</argsstring>
         <name>pending_transactions_restorer</name>
+        <qualifiedname>graphene::chain::detail::pending_transactions_restorer::pending_transactions_restorer</qualifiedname>
         <param>
           <type><ref refid="classgraphene_1_1chain_1_1database" kindref="compound">database</ref> &amp;</type>
           <declname>db</declname>
@@ -58,6 +61,7 @@
         <definition>graphene::chain::detail::pending_transactions_restorer::~pending_transactions_restorer</definition>
         <argsstring>()</argsstring>
         <name>~pending_transactions_restorer</name>
+        <qualifiedname>graphene::chain::detail::pending_transactions_restorer::~pending_transactions_restorer</qualifiedname>
         <briefdescription>
         </briefdescription>
         <detaileddescription>
@@ -66,7 +70,7 @@
         </inbodydescription>
         <location file="libraries/chain/include/graphene/chain/db_with.hpp" line="77" column="4" bodyfile="libraries/chain/include/graphene/chain/db_with.hpp" bodystart="77" bodyend="101"/>
       </memberdef>
-      </sectiondef>
+    </sectiondef>
     <briefdescription>
     </briefdescription>
     <detaileddescription>
@@ -78,13 +82,6 @@
         <label>fc::time_point_sec</label>
         <link refid="classfc_1_1time__point__sec"/>
       </node>
-      <node id="3">
-        <label>graphene::db::object_database</label>
-        <link refid="classgraphene_1_1db_1_1object__database"/>
-        <childnode refid="4" relation="usage">
-          <edgelabel>_undo_db</edgelabel>
-        </childnode>
-      </node>
       <node id="2">
         <label>graphene::chain::database</label>
         <link refid="classgraphene_1_1chain_1_1database"/>
@@ -94,10 +91,6 @@
           <edgelabel>_current_block_time</edgelabel>
         </childnode>
       </node>
-      <node id="4">
-        <label>graphene::db::undo_database</label>
-        <link refid="classgraphene_1_1db_1_1undo__database"/>
-      </node>
       <node id="1">
         <label>graphene::chain::detail::pending_transactions_restorer</label>
         <link refid="structgraphene_1_1chain_1_1detail_1_1pending__transactions__restorer"/>
@@ -105,8 +98,19 @@
           <edgelabel>_db</edgelabel>
         </childnode>
       </node>
+      <node id="3">
+        <label>graphene::db::object_database</label>
+        <link refid="classgraphene_1_1db_1_1object__database"/>
+        <childnode refid="4" relation="usage">
+          <edgelabel>_undo_db</edgelabel>
+        </childnode>
+      </node>
+      <node id="4">
+        <label>graphene::db::undo_database</label>
+        <link refid="classgraphene_1_1db_1_1undo__database"/>
+      </node>
     </collaborationgraph>
-    <location file="libraries/chain/include/graphene/chain/db_with.hpp" line="70" column="1" bodyfile="libraries/chain/include/graphene/chain/db_with.hpp" bodystart="69" bodyend="105"/>
+    <location file="libraries/chain/include/graphene/chain/db_with.hpp" line="69" column="1" bodyfile="libraries/chain/include/graphene/chain/db_with.hpp" bodystart="70" bodyend="105"/>
     <listofallmembers>
       <member refid="structgraphene_1_1chain_1_1detail_1_1pending__transactions__restorer_1a97c22ea27c63ae759390f9e52c417568" prot="public" virt="non-virtual"><scope>graphene::chain::detail::pending_transactions_restorer</scope><name>_db</name></member>
       <member refid="structgraphene_1_1chain_1_1detail_1_1pending__transactions__restorer_1ab6195540c02447ec3da39322cbb62fa6" prot="public" virt="non-virtual"><scope>graphene::chain::detail::pending_transactions_restorer</scope><name>_pending_transactions</name></member>

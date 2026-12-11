@@ -1,12 +1,13 @@
 <?xml version='1.0' encoding='UTF-8' standalone='no'?>
-<doxygen xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="compound.xsd" version="1.8.17">
+<doxygen xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="compound.xsd" version="1.9.8" xml:lang="en-US">
   <compounddef id="structfc_1_1console__appender_1_1color" kind="struct" language="C++" prot="public">
     <compoundname>fc::console_appender::color</compoundname>
     <includes refid="console__appender_8hpp" local="no">console_appender.hpp</includes>
-      <sectiondef kind="public-type">
+    <sectiondef kind="public-type">
       <memberdef kind="enum" id="structfc_1_1console__appender_1_1color_1ae3f964a317f52c91550bd98bb4e4402d" prot="public" static="no" strong="no">
         <type></type>
         <name>type</name>
+        <qualifiedname>fc::console_appender::color::type</qualifiedname>
         <enumvalue id="structfc_1_1console__appender_1_1color_1ae3f964a317f52c91550bd98bb4e4402da47dcfc9a3c21cc4f7f036d1a131fb409" prot="public">
           <name>red</name>
           <briefdescription>
@@ -69,14 +70,14 @@
         </detaileddescription>
         <inbodydescription>
         </inbodydescription>
-        <location file="libraries/fc/include/fc/log/console_appender.hpp" line="13" column="26" bodyfile="libraries/fc/include/fc/log/console_appender.hpp" bodystart="13" bodyend="22"/>
+        <location file="libraries/fc/include/fc/log/console_appender.hpp" line="13" column="17" bodyfile="libraries/fc/include/fc/log/console_appender.hpp" bodystart="13" bodyend="22"/>
       </memberdef>
-      </sectiondef>
+    </sectiondef>
     <briefdescription>
     </briefdescription>
     <detaileddescription>
     </detaileddescription>
-    <location file="libraries/fc/include/fc/log/console_appender.hpp" line="12" column="1" bodyfile="libraries/fc/include/fc/log/console_appender.hpp" bodystart="11" bodyend="23"/>
+    <location file="libraries/fc/include/fc/log/console_appender.hpp" line="11" column="13" bodyfile="libraries/fc/include/fc/log/console_appender.hpp" bodystart="12" bodyend="23"/>
     <listofallmembers>
       <member refid="structfc_1_1console__appender_1_1color_1ae3f964a317f52c91550bd98bb4e4402dafce63670b6f724afdc0f1c569180076a" prot="public" virt="non-virtual"><scope>fc::console_appender::color</scope><name>blue</name></member>
       <member refid="structfc_1_1console__appender_1_1color_1ae3f964a317f52c91550bd98bb4e4402da87a1bab8807775aeddb7402f648532ba" prot="public" virt="non-virtual"><scope>fc::console_appender::color</scope><name>brown</name></member>

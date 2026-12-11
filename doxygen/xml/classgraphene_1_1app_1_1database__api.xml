@@ -1,23 +1,24 @@
 <?xml version='1.0' encoding='UTF-8' standalone='no'?>
-<doxygen xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="compound.xsd" version="1.8.17">
+<doxygen xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="compound.xsd" version="1.9.8" xml:lang="en-US">
   <compounddef id="classgraphene_1_1app_1_1database__api" kind="class" language="C++" prot="public">
     <compoundname>graphene::app::database_api</compoundname>
     <includes refid="database__api_8hpp" local="no">database_api.hpp</includes>
-      <sectiondef kind="user-defined">
+    <sectiondef kind="user-defined">
       <memberdef kind="function" id="classgraphene_1_1app_1_1database__api_1a20b46d7e5663c52b0ea882566081be63" prot="public" static="no" const="yes" explicit="no" inline="no" virt="non-virtual">
         <type>vector&lt; <ref refid="classgraphene_1_1chain_1_1samet__fund__object" kindref="compound">samet_fund_object</ref> &gt;</type>
         <definition>vector&lt; samet_fund_object &gt; graphene::app::database_api::list_samet_funds</definition>
         <argsstring>(const optional&lt; uint32_t &gt; &amp;limit=optional&lt; uint32_t &gt;(), const optional&lt; samet_fund_id_type &gt; &amp;start_id=optional&lt; samet_fund_id_type &gt;()) const</argsstring>
         <name>list_samet_funds</name>
+        <qualifiedname>graphene::app::database_api::list_samet_funds</qualifiedname>
         <param>
-          <type>const optional&lt; uint32_t &gt; &amp;</type>
+          <type>const <ref refid="classfc_1_1optional" kindref="compound">optional</ref>&lt; uint32_t &gt; &amp;</type>
           <declname>limit</declname>
-          <defval>optional&lt; uint32_t &gt;()</defval>
+          <defval><ref refid="classfc_1_1optional" kindref="compound">optional</ref>&lt; uint32_t &gt;()</defval>
         </param>
         <param>
-          <type>const optional&lt; samet_fund_id_type &gt; &amp;</type>
+          <type>const <ref refid="classfc_1_1optional" kindref="compound">optional</ref>&lt; samet_fund_id_type &gt; &amp;</type>
           <declname>start_id</declname>
-          <defval>optional&lt; samet_fund_id_type &gt;()</defval>
+          <defval><ref refid="classfc_1_1optional" kindref="compound">optional</ref>&lt; samet_fund_id_type &gt;()</defval>
         </param>
         <briefdescription>
 <para>Get a list of SameT Funds. </para>
@@ -60,19 +61,20 @@
         <definition>vector&lt; samet_fund_object &gt; graphene::app::database_api::get_samet_funds_by_owner</definition>
         <argsstring>(const std::string &amp;account_name_or_id, const optional&lt; uint32_t &gt; &amp;limit=optional&lt; uint32_t &gt;(), const optional&lt; samet_fund_id_type &gt; &amp;start_id=optional&lt; samet_fund_id_type &gt;()) const</argsstring>
         <name>get_samet_funds_by_owner</name>
+        <qualifiedname>graphene::app::database_api::get_samet_funds_by_owner</qualifiedname>
         <param>
           <type>const std::string &amp;</type>
           <declname>account_name_or_id</declname>
         </param>
         <param>
-          <type>const optional&lt; uint32_t &gt; &amp;</type>
+          <type>const <ref refid="classfc_1_1optional" kindref="compound">optional</ref>&lt; uint32_t &gt; &amp;</type>
           <declname>limit</declname>
-          <defval>optional&lt; uint32_t &gt;()</defval>
+          <defval><ref refid="classfc_1_1optional" kindref="compound">optional</ref>&lt; uint32_t &gt;()</defval>
         </param>
         <param>
-          <type>const optional&lt; samet_fund_id_type &gt; &amp;</type>
+          <type>const <ref refid="classfc_1_1optional" kindref="compound">optional</ref>&lt; samet_fund_id_type &gt; &amp;</type>
           <declname>start_id</declname>
-          <defval>optional&lt; samet_fund_id_type &gt;()</defval>
+          <defval><ref refid="classfc_1_1optional" kindref="compound">optional</ref>&lt; samet_fund_id_type &gt;()</defval>
         </param>
         <briefdescription>
 <para>Get a list of SameT Funds by the name or ID of the owner account. </para>
@@ -124,19 +126,20 @@
         <definition>vector&lt; samet_fund_object &gt; graphene::app::database_api::get_samet_funds_by_asset</definition>
         <argsstring>(const std::string &amp;asset_symbol_or_id, const optional&lt; uint32_t &gt; &amp;limit=optional&lt; uint32_t &gt;(), const optional&lt; samet_fund_id_type &gt; &amp;start_id=optional&lt; samet_fund_id_type &gt;()) const</argsstring>
         <name>get_samet_funds_by_asset</name>
+        <qualifiedname>graphene::app::database_api::get_samet_funds_by_asset</qualifiedname>
         <param>
           <type>const std::string &amp;</type>
           <declname>asset_symbol_or_id</declname>
         </param>
         <param>
-          <type>const optional&lt; uint32_t &gt; &amp;</type>
+          <type>const <ref refid="classfc_1_1optional" kindref="compound">optional</ref>&lt; uint32_t &gt; &amp;</type>
           <declname>limit</declname>
-          <defval>optional&lt; uint32_t &gt;()</defval>
+          <defval><ref refid="classfc_1_1optional" kindref="compound">optional</ref>&lt; uint32_t &gt;()</defval>
         </param>
         <param>
-          <type>const optional&lt; samet_fund_id_type &gt; &amp;</type>
+          <type>const <ref refid="classfc_1_1optional" kindref="compound">optional</ref>&lt; samet_fund_id_type &gt; &amp;</type>
           <declname>start_id</declname>
-          <defval>optional&lt; samet_fund_id_type &gt;()</defval>
+          <defval><ref refid="classfc_1_1optional" kindref="compound">optional</ref>&lt; samet_fund_id_type &gt;()</defval>
         </param>
         <briefdescription>
 <para>Get a list of SameT Funds by the symbol or ID of the asset type. </para>
@@ -183,22 +186,23 @@
         </inbodydescription>
         <location file="libraries/app/include/graphene/app/database_api.hpp" line="922" column="14" bodyfile="libraries/app/database_api.cpp" bodystart="2035" bodyend="2046"/>
       </memberdef>
-      </sectiondef>
-      <sectiondef kind="user-defined">
+    </sectiondef>
+    <sectiondef kind="user-defined">
       <memberdef kind="function" id="classgraphene_1_1app_1_1database__api_1ae88a4c2140cf8e973326c6a32213eb72" prot="public" static="no" const="yes" explicit="no" inline="no" virt="non-virtual">
         <type>vector&lt; <ref refid="classgraphene_1_1chain_1_1credit__offer__object" kindref="compound">credit_offer_object</ref> &gt;</type>
         <definition>vector&lt; credit_offer_object &gt; graphene::app::database_api::list_credit_offers</definition>
         <argsstring>(const optional&lt; uint32_t &gt; &amp;limit=optional&lt; uint32_t &gt;(), const optional&lt; credit_offer_id_type &gt; &amp;start_id=optional&lt; credit_offer_id_type &gt;()) const</argsstring>
         <name>list_credit_offers</name>
+        <qualifiedname>graphene::app::database_api::list_credit_offers</qualifiedname>
         <param>
-          <type>const optional&lt; uint32_t &gt; &amp;</type>
+          <type>const <ref refid="classfc_1_1optional" kindref="compound">optional</ref>&lt; uint32_t &gt; &amp;</type>
           <declname>limit</declname>
-          <defval>optional&lt; uint32_t &gt;()</defval>
+          <defval><ref refid="classfc_1_1optional" kindref="compound">optional</ref>&lt; uint32_t &gt;()</defval>
         </param>
         <param>
-          <type>const optional&lt; credit_offer_id_type &gt; &amp;</type>
+          <type>const <ref refid="classfc_1_1optional" kindref="compound">optional</ref>&lt; credit_offer_id_type &gt; &amp;</type>
           <declname>start_id</declname>
-          <defval>optional&lt; credit_offer_id_type &gt;()</defval>
+          <defval><ref refid="classfc_1_1optional" kindref="compound">optional</ref>&lt; credit_offer_id_type &gt;()</defval>
         </param>
         <briefdescription>
 <para>Get a list of credit offers. </para>
@@ -241,19 +245,20 @@
         <definition>vector&lt; credit_offer_object &gt; graphene::app::database_api::get_credit_offers_by_owner</definition>
         <argsstring>(const std::string &amp;account_name_or_id, const optional&lt; uint32_t &gt; &amp;limit=optional&lt; uint32_t &gt;(), const optional&lt; credit_offer_id_type &gt; &amp;start_id=optional&lt; credit_offer_id_type &gt;()) const</argsstring>
         <name>get_credit_offers_by_owner</name>
+        <qualifiedname>graphene::app::database_api::get_credit_offers_by_owner</qualifiedname>
         <param>
           <type>const std::string &amp;</type>
           <declname>account_name_or_id</declname>
         </param>
         <param>
-          <type>const optional&lt; uint32_t &gt; &amp;</type>
+          <type>const <ref refid="classfc_1_1optional" kindref="compound">optional</ref>&lt; uint32_t &gt; &amp;</type>
           <declname>limit</declname>
-          <defval>optional&lt; uint32_t &gt;()</defval>
+          <defval><ref refid="classfc_1_1optional" kindref="compound">optional</ref>&lt; uint32_t &gt;()</defval>
         </param>
         <param>
-          <type>const optional&lt; credit_offer_id_type &gt; &amp;</type>
+          <type>const <ref refid="classfc_1_1optional" kindref="compound">optional</ref>&lt; credit_offer_id_type &gt; &amp;</type>
           <declname>start_id</declname>
-          <defval>optional&lt; credit_offer_id_type &gt;()</defval>
+          <defval><ref refid="classfc_1_1optional" kindref="compound">optional</ref>&lt; credit_offer_id_type &gt;()</defval>
         </param>
         <briefdescription>
 <para>Get a list of credit offers by the name or ID of the owner account. </para>
@@ -305,19 +310,20 @@
         <definition>vector&lt; credit_offer_object &gt; graphene::app::database_api::get_credit_offers_by_asset</definition>
         <argsstring>(const std::string &amp;asset_symbol_or_id, const optional&lt; uint32_t &gt; &amp;limit=optional&lt; uint32_t &gt;(), const optional&lt; credit_offer_id_type &gt; &amp;start_id=optional&lt; credit_offer_id_type &gt;()) const</argsstring>
         <name>get_credit_offers_by_asset</name>
+        <qualifiedname>graphene::app::database_api::get_credit_offers_by_asset</qualifiedname>
         <param>
           <type>const std::string &amp;</type>
           <declname>asset_symbol_or_id</declname>
         </param>
         <param>
-          <type>const optional&lt; uint32_t &gt; &amp;</type>
+          <type>const <ref refid="classfc_1_1optional" kindref="compound">optional</ref>&lt; uint32_t &gt; &amp;</type>
           <declname>limit</declname>
-          <defval>optional&lt; uint32_t &gt;()</defval>
+          <defval><ref refid="classfc_1_1optional" kindref="compound">optional</ref>&lt; uint32_t &gt;()</defval>
         </param>
         <param>
-          <type>const optional&lt; credit_offer_id_type &gt; &amp;</type>
+          <type>const <ref refid="classfc_1_1optional" kindref="compound">optional</ref>&lt; credit_offer_id_type &gt; &amp;</type>
           <declname>start_id</declname>
-          <defval>optional&lt; credit_offer_id_type &gt;()</defval>
+          <defval><ref refid="classfc_1_1optional" kindref="compound">optional</ref>&lt; credit_offer_id_type &gt;()</defval>
         </param>
         <briefdescription>
 <para>Get a list of credit offers by the symbol or ID of the asset type. </para>
@@ -369,15 +375,16 @@
         <definition>vector&lt; credit_deal_object &gt; graphene::app::database_api::list_credit_deals</definition>
         <argsstring>(const optional&lt; uint32_t &gt; &amp;limit=optional&lt; uint32_t &gt;(), const optional&lt; credit_deal_id_type &gt; &amp;start_id=optional&lt; credit_deal_id_type &gt;()) const</argsstring>
         <name>list_credit_deals</name>
+        <qualifiedname>graphene::app::database_api::list_credit_deals</qualifiedname>
         <param>
-          <type>const optional&lt; uint32_t &gt; &amp;</type>
+          <type>const <ref refid="classfc_1_1optional" kindref="compound">optional</ref>&lt; uint32_t &gt; &amp;</type>
           <declname>limit</declname>
-          <defval>optional&lt; uint32_t &gt;()</defval>
+          <defval><ref refid="classfc_1_1optional" kindref="compound">optional</ref>&lt; uint32_t &gt;()</defval>
         </param>
         <param>
-          <type>const optional&lt; credit_deal_id_type &gt; &amp;</type>
+          <type>const <ref refid="classfc_1_1optional" kindref="compound">optional</ref>&lt; credit_deal_id_type &gt; &amp;</type>
           <declname>start_id</declname>
-          <defval>optional&lt; credit_deal_id_type &gt;()</defval>
+          <defval><ref refid="classfc_1_1optional" kindref="compound">optional</ref>&lt; credit_deal_id_type &gt;()</defval>
         </param>
         <briefdescription>
 <para>Get a list of credit deals. </para>
@@ -420,19 +427,20 @@
         <definition>vector&lt; credit_deal_object &gt; graphene::app::database_api::get_credit_deals_by_offer_id</definition>
         <argsstring>(const credit_offer_id_type &amp;offer_id, const optional&lt; uint32_t &gt; &amp;limit=optional&lt; uint32_t &gt;(), const optional&lt; credit_deal_id_type &gt; &amp;start_id=optional&lt; credit_deal_id_type &gt;()) const</argsstring>
         <name>get_credit_deals_by_offer_id</name>
+        <qualifiedname>graphene::app::database_api::get_credit_deals_by_offer_id</qualifiedname>
         <param>
           <type>const credit_offer_id_type &amp;</type>
           <declname>offer_id</declname>
         </param>
         <param>
-          <type>const optional&lt; uint32_t &gt; &amp;</type>
+          <type>const <ref refid="classfc_1_1optional" kindref="compound">optional</ref>&lt; uint32_t &gt; &amp;</type>
           <declname>limit</declname>
-          <defval>optional&lt; uint32_t &gt;()</defval>
+          <defval><ref refid="classfc_1_1optional" kindref="compound">optional</ref>&lt; uint32_t &gt;()</defval>
         </param>
         <param>
-          <type>const optional&lt; credit_deal_id_type &gt; &amp;</type>
+          <type>const <ref refid="classfc_1_1optional" kindref="compound">optional</ref>&lt; credit_deal_id_type &gt; &amp;</type>
           <declname>start_id</declname>
-          <defval>optional&lt; credit_deal_id_type &gt;()</defval>
+          <defval><ref refid="classfc_1_1optional" kindref="compound">optional</ref>&lt; credit_deal_id_type &gt;()</defval>
         </param>
         <briefdescription>
 <para>Get a list of credit deals by the ID of a credit offer. </para>
@@ -484,19 +492,20 @@
         <definition>vector&lt; credit_deal_object &gt; graphene::app::database_api::get_credit_deals_by_offer_owner</definition>
         <argsstring>(const std::string &amp;account_name_or_id, const optional&lt; uint32_t &gt; &amp;limit=optional&lt; uint32_t &gt;(), const optional&lt; credit_deal_id_type &gt; &amp;start_id=optional&lt; credit_deal_id_type &gt;()) const</argsstring>
         <name>get_credit_deals_by_offer_owner</name>
+        <qualifiedname>graphene::app::database_api::get_credit_deals_by_offer_owner</qualifiedname>
         <param>
           <type>const std::string &amp;</type>
           <declname>account_name_or_id</declname>
         </param>
         <param>
-          <type>const optional&lt; uint32_t &gt; &amp;</type>
+          <type>const <ref refid="classfc_1_1optional" kindref="compound">optional</ref>&lt; uint32_t &gt; &amp;</type>
           <declname>limit</declname>
-          <defval>optional&lt; uint32_t &gt;()</defval>
+          <defval><ref refid="classfc_1_1optional" kindref="compound">optional</ref>&lt; uint32_t &gt;()</defval>
         </param>
         <param>
-          <type>const optional&lt; credit_deal_id_type &gt; &amp;</type>
+          <type>const <ref refid="classfc_1_1optional" kindref="compound">optional</ref>&lt; credit_deal_id_type &gt; &amp;</type>
           <declname>start_id</declname>
-          <defval>optional&lt; credit_deal_id_type &gt;()</defval>
+          <defval><ref refid="classfc_1_1optional" kindref="compound">optional</ref>&lt; credit_deal_id_type &gt;()</defval>
         </param>
         <briefdescription>
 <para>Get a list of credit deals by the name or ID of a credit offer owner account. </para>
@@ -548,19 +557,20 @@
         <definition>vector&lt; credit_deal_object &gt; graphene::app::database_api::get_credit_deals_by_borrower</definition>
         <argsstring>(const std::string &amp;account_name_or_id, const optional&lt; uint32_t &gt; &amp;limit=optional&lt; uint32_t &gt;(), const optional&lt; credit_deal_id_type &gt; &amp;start_id=optional&lt; credit_deal_id_type &gt;()) const</argsstring>
         <name>get_credit_deals_by_borrower</name>
+        <qualifiedname>graphene::app::database_api::get_credit_deals_by_borrower</qualifiedname>
         <param>
           <type>const std::string &amp;</type>
           <declname>account_name_or_id</declname>
         </param>
         <param>
-          <type>const optional&lt; uint32_t &gt; &amp;</type>
+          <type>const <ref refid="classfc_1_1optional" kindref="compound">optional</ref>&lt; uint32_t &gt; &amp;</type>
           <declname>limit</declname>
-          <defval>optional&lt; uint32_t &gt;()</defval>
+          <defval><ref refid="classfc_1_1optional" kindref="compound">optional</ref>&lt; uint32_t &gt;()</defval>
         </param>
         <param>
-          <type>const optional&lt; credit_deal_id_type &gt; &amp;</type>
+          <type>const <ref refid="classfc_1_1optional" kindref="compound">optional</ref>&lt; credit_deal_id_type &gt; &amp;</type>
           <declname>start_id</declname>
-          <defval>optional&lt; credit_deal_id_type &gt;()</defval>
+          <defval><ref refid="classfc_1_1optional" kindref="compound">optional</ref>&lt; credit_deal_id_type &gt;()</defval>
         </param>
         <briefdescription>
 <para>Get a list of credit deals by the name or ID of a borrower account. </para>
@@ -612,19 +622,20 @@
         <definition>vector&lt; credit_deal_object &gt; graphene::app::database_api::get_credit_deals_by_debt_asset</definition>
         <argsstring>(const std::string &amp;asset_symbol_or_id, const optional&lt; uint32_t &gt; &amp;limit=optional&lt; uint32_t &gt;(), const optional&lt; credit_deal_id_type &gt; &amp;start_id=optional&lt; credit_deal_id_type &gt;()) const</argsstring>
         <name>get_credit_deals_by_debt_asset</name>
+        <qualifiedname>graphene::app::database_api::get_credit_deals_by_debt_asset</qualifiedname>
         <param>
           <type>const std::string &amp;</type>
           <declname>asset_symbol_or_id</declname>
         </param>
         <param>
-          <type>const optional&lt; uint32_t &gt; &amp;</type>
+          <type>const <ref refid="classfc_1_1optional" kindref="compound">optional</ref>&lt; uint32_t &gt; &amp;</type>
           <declname>limit</declname>
-          <defval>optional&lt; uint32_t &gt;()</defval>
+          <defval><ref refid="classfc_1_1optional" kindref="compound">optional</ref>&lt; uint32_t &gt;()</defval>
         </param>
         <param>
-          <type>const optional&lt; credit_deal_id_type &gt; &amp;</type>
+          <type>const <ref refid="classfc_1_1optional" kindref="compound">optional</ref>&lt; credit_deal_id_type &gt; &amp;</type>
           <declname>start_id</declname>
-          <defval>optional&lt; credit_deal_id_type &gt;()</defval>
+          <defval><ref refid="classfc_1_1optional" kindref="compound">optional</ref>&lt; credit_deal_id_type &gt;()</defval>
         </param>
         <briefdescription>
 <para>Get a list of credit deals by the symbol or ID of the debt asset type. </para>
@@ -676,19 +687,20 @@
         <definition>vector&lt; credit_deal_object &gt; graphene::app::database_api::get_credit_deals_by_collateral_asset</definition>
         <argsstring>(const std::string &amp;asset_symbol_or_id, const optional&lt; uint32_t &gt; &amp;limit=optional&lt; uint32_t &gt;(), const optional&lt; credit_deal_id_type &gt; &amp;start_id=optional&lt; credit_deal_id_type &gt;()) const</argsstring>
         <name>get_credit_deals_by_collateral_asset</name>
+        <qualifiedname>graphene::app::database_api::get_credit_deals_by_collateral_asset</qualifiedname>
         <param>
           <type>const std::string &amp;</type>
           <declname>asset_symbol_or_id</declname>
         </param>
         <param>
-          <type>const optional&lt; uint32_t &gt; &amp;</type>
+          <type>const <ref refid="classfc_1_1optional" kindref="compound">optional</ref>&lt; uint32_t &gt; &amp;</type>
           <declname>limit</declname>
-          <defval>optional&lt; uint32_t &gt;()</defval>
+          <defval><ref refid="classfc_1_1optional" kindref="compound">optional</ref>&lt; uint32_t &gt;()</defval>
         </param>
         <param>
-          <type>const optional&lt; credit_deal_id_type &gt; &amp;</type>
+          <type>const <ref refid="classfc_1_1optional" kindref="compound">optional</ref>&lt; credit_deal_id_type &gt; &amp;</type>
           <declname>start_id</declname>
-          <defval>optional&lt; credit_deal_id_type &gt;()</defval>
+          <defval><ref refid="classfc_1_1optional" kindref="compound">optional</ref>&lt; credit_deal_id_type &gt;()</defval>
         </param>
         <briefdescription>
 <para>Get a list of credit deals by the symbol or ID of the collateral asset type. </para>
@@ -735,13 +747,14 @@
         </inbodydescription>
         <location file="libraries/app/include/graphene/app/database_api.hpp" line="1111" column="14" bodyfile="libraries/app/database_api.cpp" bodystart="2154" bodyend="2165"/>
       </memberdef>
-      </sectiondef>
-      <sectiondef kind="private-attrib">
+    </sectiondef>
+    <sectiondef kind="private-attrib">
       <memberdef kind="variable" id="classgraphene_1_1app_1_1database__api_1a5b8f07ff78c43a35bbda1afe09ab29c1" prot="private" static="no" mutable="no">
         <type>std::shared_ptr&lt; <ref refid="classgraphene_1_1app_1_1database__api__impl" kindref="compound">database_api_impl</ref> &gt;</type>
         <definition>std::shared_ptr&lt; database_api_impl &gt; graphene::app::database_api::my</definition>
         <argsstring></argsstring>
         <name>my</name>
+        <qualifiedname>graphene::app::database_api::my</qualifiedname>
         <briefdescription>
         </briefdescription>
         <detaileddescription>
@@ -750,13 +763,14 @@
         </inbodydescription>
         <location file="libraries/app/include/graphene/app/database_api.hpp" line="1461" column="23" bodyfile="libraries/app/include/graphene/app/database_api.hpp" bodystart="1461" bodyend="-1"/>
       </memberdef>
-      </sectiondef>
-      <sectiondef kind="public-func">
+    </sectiondef>
+    <sectiondef kind="public-func">
       <memberdef kind="function" id="classgraphene_1_1app_1_1database__api_1ad81929c19600a30b92e8c387338264ab" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
         <type></type>
         <definition>graphene::app::database_api::database_api</definition>
         <argsstring>(graphene::chain::database &amp;db, const application_options *app_options=nullptr)</argsstring>
         <name>database_api</name>
+        <qualifiedname>graphene::app::database_api::database_api</qualifiedname>
         <param>
           <type><ref refid="classgraphene_1_1chain_1_1database" kindref="compound">graphene::chain::database</ref> &amp;</type>
           <declname>db</declname>
@@ -779,6 +793,7 @@
         <definition>graphene::app::database_api::~database_api</definition>
         <argsstring>()</argsstring>
         <name>~database_api</name>
+        <qualifiedname>graphene::app::database_api::~database_api</qualifiedname>
         <briefdescription>
         </briefdescription>
         <detaileddescription>
@@ -792,14 +807,15 @@
         <definition>fc::variants graphene::app::database_api::get_objects</definition>
         <argsstring>(const vector&lt; object_id_type &gt; &amp;ids, optional&lt; bool &gt; subscribe=optional&lt; bool &gt;()) const</argsstring>
         <name>get_objects</name>
+        <qualifiedname>graphene::app::database_api::get_objects</qualifiedname>
         <param>
-          <type>const vector&lt; object_id_type &gt; &amp;</type>
+          <type>const vector&lt; <ref refid="structgraphene_1_1db_1_1object__id__type" kindref="compound">object_id_type</ref> &gt; &amp;</type>
           <declname>ids</declname>
         </param>
         <param>
-          <type>optional&lt; bool &gt;</type>
+          <type><ref refid="classfc_1_1optional" kindref="compound">optional</ref>&lt; bool &gt;</type>
           <declname>subscribe</declname>
-          <defval>optional&lt; bool &gt;()</defval>
+          <defval><ref refid="classfc_1_1optional" kindref="compound">optional</ref>&lt; bool &gt;()</defval>
         </param>
         <briefdescription>
 <para>Get the objects corresponding to the provided IDs. </para>
@@ -837,8 +853,9 @@ If any of the provided IDs does not map to an object, a null variant is returned
         <definition>void graphene::app::database_api::set_subscribe_callback</definition>
         <argsstring>(std::function&lt; void(const variant &amp;)&gt; cb, bool notify_remove_create)</argsstring>
         <name>set_subscribe_callback</name>
+        <qualifiedname>graphene::app::database_api::set_subscribe_callback</qualifiedname>
         <param>
-          <type>std::function&lt; void(const variant &amp;)&gt;</type>
+          <type>std::function&lt; void(const <ref refid="classfc_1_1variant" kindref="compound">variant</ref> &amp;)&gt;</type>
           <declname>cb</declname>
         </param>
         <param>
@@ -877,6 +894,7 @@ Note: auto-subscription is enabled by default and can be disabled with <ref refi
         <definition>void graphene::app::database_api::set_auto_subscription</definition>
         <argsstring>(bool enable)</argsstring>
         <name>set_auto_subscription</name>
+        <qualifiedname>graphene::app::database_api::set_auto_subscription</qualifiedname>
         <param>
           <type>bool</type>
           <declname>enable</declname>
@@ -919,8 +937,9 @@ Impacts behavior of these APIs:<itemizedlist>
         <definition>void graphene::app::database_api::set_pending_transaction_callback</definition>
         <argsstring>(std::function&lt; void(const variant &amp;signed_transaction_object)&gt; cb)</argsstring>
         <name>set_pending_transaction_callback</name>
+        <qualifiedname>graphene::app::database_api::set_pending_transaction_callback</qualifiedname>
         <param>
-          <type>std::function&lt; void(const variant &amp;signed_transaction_object)&gt;</type>
+          <type>std::function&lt; void(const <ref refid="classfc_1_1variant" kindref="compound">variant</ref> &amp;signed_transaction_object)&gt;</type>
           <declname>cb</declname>
         </param>
         <briefdescription>
@@ -947,8 +966,9 @@ Note: a transaction can be pushed to database and be popped from database severa
         <definition>void graphene::app::database_api::set_block_applied_callback</definition>
         <argsstring>(std::function&lt; void(const variant &amp;block_id)&gt; cb)</argsstring>
         <name>set_block_applied_callback</name>
+        <qualifiedname>graphene::app::database_api::set_block_applied_callback</qualifiedname>
         <param>
-          <type>std::function&lt; void(const variant &amp;block_id)&gt;</type>
+          <type>std::function&lt; void(const <ref refid="classfc_1_1variant" kindref="compound">variant</ref> &amp;block_id)&gt;</type>
           <declname>cb</declname>
         </param>
         <briefdescription>
@@ -975,6 +995,7 @@ Note: a transaction can be pushed to database and be popped from database severa
         <definition>void graphene::app::database_api::cancel_all_subscriptions</definition>
         <argsstring>()</argsstring>
         <name>cancel_all_subscriptions</name>
+        <qualifiedname>graphene::app::database_api::cancel_all_subscriptions</qualifiedname>
         <briefdescription>
 <para>Stop receiving any notifications. </para>
         </briefdescription>
@@ -986,18 +1007,19 @@ Note: a transaction can be pushed to database and be popped from database severa
         <location file="libraries/app/include/graphene/app/database_api.hpp" line="149" column="12" bodyfile="libraries/app/database_api.cpp" bodystart="216" bodyend="219"/>
       </memberdef>
       <memberdef kind="function" id="classgraphene_1_1app_1_1database__api_1a27ae68393da89f5f225c9906a8d568eb" prot="public" static="no" const="yes" explicit="no" inline="no" virt="non-virtual">
-        <type>optional&lt; <ref refid="structgraphene_1_1app_1_1maybe__signed__block__header" kindref="compound">maybe_signed_block_header</ref> &gt;</type>
+        <type><ref refid="classfc_1_1optional" kindref="compound">optional</ref>&lt; <ref refid="structgraphene_1_1app_1_1maybe__signed__block__header" kindref="compound">maybe_signed_block_header</ref> &gt;</type>
         <definition>optional&lt; maybe_signed_block_header &gt; graphene::app::database_api::get_block_header</definition>
         <argsstring>(uint32_t block_num, const optional&lt; bool &gt; &amp;with_witness_signature=optional&lt; bool &gt;()) const</argsstring>
         <name>get_block_header</name>
+        <qualifiedname>graphene::app::database_api::get_block_header</qualifiedname>
         <param>
           <type>uint32_t</type>
           <declname>block_num</declname>
         </param>
         <param>
-          <type>const optional&lt; bool &gt; &amp;</type>
+          <type>const <ref refid="classfc_1_1optional" kindref="compound">optional</ref>&lt; bool &gt; &amp;</type>
           <declname>with_witness_signature</declname>
-          <defval>optional&lt; bool &gt;()</defval>
+          <defval><ref refid="classfc_1_1optional" kindref="compound">optional</ref>&lt; bool &gt;()</defval>
         </param>
         <briefdescription>
 <para>Retrieve a block header. </para>
@@ -1029,18 +1051,19 @@ Note: a transaction can be pushed to database and be popped from database severa
         <location file="libraries/app/include/graphene/app/database_api.hpp" line="162" column="16" bodyfile="libraries/app/database_api.cpp" bodystart="241" bodyend="246"/>
       </memberdef>
       <memberdef kind="function" id="classgraphene_1_1app_1_1database__api_1a6d51f441fb5e1ed12b06ecd8b2f95321" prot="public" static="no" const="yes" explicit="no" inline="no" virt="non-virtual">
-        <type>map&lt; uint32_t, optional&lt; <ref refid="structgraphene_1_1app_1_1maybe__signed__block__header" kindref="compound">maybe_signed_block_header</ref> &gt; &gt;</type>
+        <type>map&lt; uint32_t, <ref refid="classfc_1_1optional" kindref="compound">optional</ref>&lt; <ref refid="structgraphene_1_1app_1_1maybe__signed__block__header" kindref="compound">maybe_signed_block_header</ref> &gt; &gt;</type>
         <definition>map&lt; uint32_t, optional&lt; maybe_signed_block_header &gt; &gt; graphene::app::database_api::get_block_header_batch</definition>
         <argsstring>(const vector&lt; uint32_t &gt; &amp;block_nums, const optional&lt; bool &gt; &amp;with_witness_signatures=optional&lt; bool &gt;()) const</argsstring>
         <name>get_block_header_batch</name>
+        <qualifiedname>graphene::app::database_api::get_block_header_batch</qualifiedname>
         <param>
           <type>const vector&lt; uint32_t &gt; &amp;</type>
           <declname>block_nums</declname>
         </param>
         <param>
-          <type>const optional&lt; bool &gt; &amp;</type>
+          <type>const <ref refid="classfc_1_1optional" kindref="compound">optional</ref>&lt; bool &gt; &amp;</type>
           <declname>with_witness_signatures</declname>
-          <defval>optional&lt; bool &gt;()</defval>
+          <defval><ref refid="classfc_1_1optional" kindref="compound">optional</ref>&lt; bool &gt;()</defval>
         </param>
         <briefdescription>
 <para>Retrieve multiple block headers by block numbers. </para>
@@ -1072,10 +1095,11 @@ Note: a transaction can be pushed to database and be popped from database severa
         <location file="libraries/app/include/graphene/app/database_api.hpp" line="173" column="11" bodyfile="libraries/app/database_api.cpp" bodystart="257" bodyend="262"/>
       </memberdef>
       <memberdef kind="function" id="classgraphene_1_1app_1_1database__api_1a865cb0a6e29f07e8854ffe092adb503e" prot="public" static="no" const="yes" explicit="no" inline="no" virt="non-virtual">
-        <type>optional&lt; <ref refid="classgraphene_1_1protocol_1_1signed__block" kindref="compound">signed_block</ref> &gt;</type>
+        <type><ref refid="classfc_1_1optional" kindref="compound">optional</ref>&lt; <ref refid="classgraphene_1_1protocol_1_1signed__block" kindref="compound">signed_block</ref> &gt;</type>
         <definition>optional&lt; signed_block &gt; graphene::app::database_api::get_block</definition>
         <argsstring>(uint32_t block_num) const</argsstring>
         <name>get_block</name>
+        <qualifiedname>graphene::app::database_api::get_block</qualifiedname>
         <param>
           <type>uint32_t</type>
           <declname>block_num</declname>
@@ -1106,6 +1130,7 @@ Note: a transaction can be pushed to database and be popped from database severa
         <definition>processed_transaction graphene::app::database_api::get_transaction</definition>
         <argsstring>(uint32_t block_num, uint32_t trx_in_block) const</argsstring>
         <name>get_transaction</name>
+        <qualifiedname>graphene::app::database_api::get_transaction</qualifiedname>
         <param>
           <type>uint32_t</type>
           <declname>block_num</declname>
@@ -1144,12 +1169,13 @@ Note: a transaction can be pushed to database and be popped from database severa
         <location file="libraries/app/include/graphene/app/database_api.hpp" line="190" column="29" bodyfile="libraries/app/database_api.cpp" bodystart="285" bodyend="288"/>
       </memberdef>
       <memberdef kind="function" id="classgraphene_1_1app_1_1database__api_1a8a17f68497a018e2886abf23f354e278" prot="public" static="no" const="yes" explicit="no" inline="no" virt="non-virtual">
-        <type>optional&lt; signed_transaction &gt;</type>
+        <type><ref refid="classfc_1_1optional" kindref="compound">optional</ref>&lt; <ref refid="classgraphene_1_1protocol_1_1signed__transaction" kindref="compound">signed_transaction</ref> &gt;</type>
         <definition>optional&lt; signed_transaction &gt; graphene::app::database_api::get_recent_transaction_by_id</definition>
         <argsstring>(const transaction_id_type &amp;txid) const</argsstring>
         <name>get_recent_transaction_by_id</name>
+        <qualifiedname>graphene::app::database_api::get_recent_transaction_by_id</qualifiedname>
         <param>
-          <type>const transaction_id_type &amp;</type>
+          <type>const <ref refid="namespacegraphene_1_1protocol_1a040f9f71bff896e89dc9ee3ff92bb076" kindref="member">transaction_id_type</ref> &amp;</type>
           <declname>txid</declname>
         </param>
         <briefdescription>
@@ -1178,6 +1204,7 @@ Note: a transaction can be pushed to database and be popped from database severa
         <definition>chain_property_object graphene::app::database_api::get_chain_properties</definition>
         <argsstring>() const</argsstring>
         <name>get_chain_properties</name>
+        <qualifiedname>graphene::app::database_api::get_chain_properties</qualifiedname>
         <briefdescription>
 <para>Retrieve the <ref refid="classgraphene_1_1chain_1_1chain__property__object" kindref="compound">graphene::chain::chain_property_object</ref> associated with the chain. </para>
         </briefdescription>
@@ -1192,6 +1219,7 @@ Note: a transaction can be pushed to database and be popped from database severa
         <definition>global_property_object graphene::app::database_api::get_global_properties</definition>
         <argsstring>() const</argsstring>
         <name>get_global_properties</name>
+        <qualifiedname>graphene::app::database_api::get_global_properties</qualifiedname>
         <briefdescription>
 <para>Retrieve the current <ref refid="classgraphene_1_1chain_1_1global__property__object" kindref="compound">graphene::chain::global_property_object</ref>. </para>
         </briefdescription>
@@ -1206,6 +1234,7 @@ Note: a transaction can be pushed to database and be popped from database severa
         <definition>fc::variant_object graphene::app::database_api::get_config</definition>
         <argsstring>() const</argsstring>
         <name>get_config</name>
+        <qualifiedname>graphene::app::database_api::get_config</qualifiedname>
         <briefdescription>
 <para>Retrieve compile-time constants. </para>
         </briefdescription>
@@ -1220,6 +1249,7 @@ Note: a transaction can be pushed to database and be popped from database severa
         <definition>chain_id_type graphene::app::database_api::get_chain_id</definition>
         <argsstring>() const</argsstring>
         <name>get_chain_id</name>
+        <qualifiedname>graphene::app::database_api::get_chain_id</qualifiedname>
         <briefdescription>
 <para>Get the chain ID. </para>
         </briefdescription>
@@ -1234,6 +1264,7 @@ Note: a transaction can be pushed to database and be popped from database severa
         <definition>dynamic_global_property_object graphene::app::database_api::get_dynamic_global_properties</definition>
         <argsstring>() const</argsstring>
         <name>get_dynamic_global_properties</name>
+        <qualifiedname>graphene::app::database_api::get_dynamic_global_properties</qualifiedname>
         <briefdescription>
 <para>Retrieve the current <ref refid="classgraphene_1_1chain_1_1dynamic__global__property__object" kindref="compound">graphene::chain::dynamic_global_property_object</ref>. </para>
         </briefdescription>
@@ -1244,10 +1275,11 @@ Note: a transaction can be pushed to database and be popped from database severa
         <location file="libraries/app/include/graphene/app/database_api.hpp" line="229" column="38" bodyfile="libraries/app/database_api.cpp" bodystart="353" bodyend="356"/>
       </memberdef>
       <memberdef kind="function" id="classgraphene_1_1app_1_1database__api_1a6292d6c9f41e9bf467b105eab60d8ead" prot="public" static="no" const="yes" explicit="no" inline="no" virt="non-virtual">
-        <type>object_id_type</type>
+        <type><ref refid="structgraphene_1_1db_1_1object__id__type" kindref="compound">object_id_type</ref></type>
         <definition>object_id_type graphene::app::database_api::get_next_object_id</definition>
         <argsstring>(uint8_t space_id, uint8_t type_id, bool with_pending_transactions) const</argsstring>
         <name>get_next_object_id</name>
+        <qualifiedname>graphene::app::database_api::get_next_object_id</qualifiedname>
         <param>
           <type>uint8_t</type>
           <declname>space_id</declname>
@@ -1311,8 +1343,9 @@ Note: a transaction can be pushed to database and be popped from database severa
         <definition>vector&lt; flat_set&lt; account_id_type &gt; &gt; graphene::app::database_api::get_key_references</definition>
         <argsstring>(vector&lt; public_key_type &gt; keys) const</argsstring>
         <name>get_key_references</name>
+        <qualifiedname>graphene::app::database_api::get_key_references</qualifiedname>
         <param>
-          <type>vector&lt; public_key_type &gt;</type>
+          <type>vector&lt; <ref refid="structgraphene_1_1protocol_1_1public__key__type" kindref="compound">public_key_type</ref> &gt;</type>
           <declname>keys</declname>
         </param>
         <briefdescription>
@@ -1341,6 +1374,7 @@ Note: a transaction can be pushed to database and be popped from database severa
         <definition>bool graphene::app::database_api::is_public_key_registered</definition>
         <argsstring>(string public_key) const</argsstring>
         <name>is_public_key_registered</name>
+        <qualifiedname>graphene::app::database_api::is_public_key_registered</qualifiedname>
         <param>
           <type>string</type>
           <declname>public_key</declname>
@@ -1370,6 +1404,7 @@ Note: a transaction can be pushed to database and be popped from database severa
         <definition>account_id_type graphene::app::database_api::get_account_id_from_string</definition>
         <argsstring>(const std::string &amp;name_or_id) const</argsstring>
         <name>get_account_id_from_string</name>
+        <qualifiedname>graphene::app::database_api::get_account_id_from_string</qualifiedname>
         <param>
           <type>const std::string &amp;</type>
           <declname>name_or_id</declname>
@@ -1396,18 +1431,19 @@ Note: a transaction can be pushed to database and be popped from database severa
         <location file="libraries/app/include/graphene/app/database_api.hpp" line="275" column="23" bodyfile="libraries/app/database_api.cpp" bodystart="487" bodyend="490"/>
       </memberdef>
       <memberdef kind="function" id="classgraphene_1_1app_1_1database__api_1a4d888f7e9c38f0465e5346cbdf23e955" prot="public" static="no" const="yes" explicit="no" inline="no" virt="non-virtual">
-        <type>vector&lt; optional&lt; <ref refid="classgraphene_1_1chain_1_1account__object" kindref="compound">account_object</ref> &gt; &gt;</type>
+        <type>vector&lt; <ref refid="classfc_1_1optional" kindref="compound">optional</ref>&lt; <ref refid="classgraphene_1_1chain_1_1account__object" kindref="compound">account_object</ref> &gt; &gt;</type>
         <definition>vector&lt; optional&lt; account_object &gt; &gt; graphene::app::database_api::get_accounts</definition>
         <argsstring>(const vector&lt; std::string &gt; &amp;account_names_or_ids, optional&lt; bool &gt; subscribe=optional&lt; bool &gt;()) const</argsstring>
         <name>get_accounts</name>
+        <qualifiedname>graphene::app::database_api::get_accounts</qualifiedname>
         <param>
           <type>const vector&lt; std::string &gt; &amp;</type>
           <declname>account_names_or_ids</declname>
         </param>
         <param>
-          <type>optional&lt; bool &gt;</type>
+          <type><ref refid="classfc_1_1optional" kindref="compound">optional</ref>&lt; bool &gt;</type>
           <declname>subscribe</declname>
-          <defval>optional&lt; bool &gt;()</defval>
+          <defval><ref refid="classfc_1_1optional" kindref="compound">optional</ref>&lt; bool &gt;()</defval>
         </param>
         <briefdescription>
 <para>Get a list of accounts by names or IDs. </para>
@@ -1443,14 +1479,15 @@ This function has semantics identical to <ref refid="classgraphene_1_1app_1_1dat
         <definition>std::map&lt; string, full_account, std::less&lt;&gt; &gt; graphene::app::database_api::get_full_accounts</definition>
         <argsstring>(const vector&lt; string &gt; &amp;names_or_ids, const optional&lt; bool &gt; &amp;subscribe=optional&lt; bool &gt;()) const</argsstring>
         <name>get_full_accounts</name>
+        <qualifiedname>graphene::app::database_api::get_full_accounts</qualifiedname>
         <param>
           <type>const vector&lt; string &gt; &amp;</type>
           <declname>names_or_ids</declname>
         </param>
         <param>
-          <type>const optional&lt; bool &gt; &amp;</type>
+          <type>const <ref refid="classfc_1_1optional" kindref="compound">optional</ref>&lt; bool &gt; &amp;</type>
           <declname>subscribe</declname>
-          <defval>optional&lt; bool &gt;()</defval>
+          <defval><ref refid="classfc_1_1optional" kindref="compound">optional</ref>&lt; bool &gt;()</defval>
         </param>
         <briefdescription>
 <para>Fetch objects relevant to the specified accounts and optionally subscribe to updates. </para>
@@ -1490,6 +1527,7 @@ This function fetches relevant objects for the given accounts, and subscribes to
         <definition>vector&lt; account_statistics_object &gt; graphene::app::database_api::get_top_voters</definition>
         <argsstring>(uint32_t limit) const</argsstring>
         <name>get_top_voters</name>
+        <qualifiedname>graphene::app::database_api::get_top_voters</qualifiedname>
         <param>
           <type>uint32_t</type>
           <declname>limit</declname>
@@ -1516,10 +1554,11 @@ This function fetches relevant objects for the given accounts, and subscribes to
         <location file="libraries/app/include/graphene/app/database_api.hpp" line="319" column="14" bodyfile="libraries/app/database_api.cpp" bodystart="701" bodyend="704"/>
       </memberdef>
       <memberdef kind="function" id="classgraphene_1_1app_1_1database__api_1a038218b56f3325924dedd39622b9bbb9" prot="public" static="no" const="yes" explicit="no" inline="no" virt="non-virtual">
-        <type>optional&lt; <ref refid="classgraphene_1_1chain_1_1account__object" kindref="compound">account_object</ref> &gt;</type>
+        <type><ref refid="classfc_1_1optional" kindref="compound">optional</ref>&lt; <ref refid="classgraphene_1_1chain_1_1account__object" kindref="compound">account_object</ref> &gt;</type>
         <definition>optional&lt; account_object &gt; graphene::app::database_api::get_account_by_name</definition>
         <argsstring>(string name) const</argsstring>
         <name>get_account_by_name</name>
+        <qualifiedname>graphene::app::database_api::get_account_by_name</qualifiedname>
         <param>
           <type>string</type>
           <declname>name</declname>
@@ -1550,6 +1589,7 @@ This function fetches relevant objects for the given accounts, and subscribes to
         <definition>vector&lt; account_id_type &gt; graphene::app::database_api::get_account_references</definition>
         <argsstring>(const std::string account_name_or_id) const</argsstring>
         <name>get_account_references</name>
+        <qualifiedname>graphene::app::database_api::get_account_references</qualifiedname>
         <param>
           <type>const std::string</type>
           <declname>account_name_or_id</declname>
@@ -1576,10 +1616,11 @@ This function fetches relevant objects for the given accounts, and subscribes to
         <location file="libraries/app/include/graphene/app/database_api.hpp" line="333" column="14" bodyfile="libraries/app/database_api.cpp" bodystart="741" bodyend="744"/>
       </memberdef>
       <memberdef kind="function" id="classgraphene_1_1app_1_1database__api_1a2387dfaadd10588b1253e1453640a56d" prot="public" static="no" const="yes" explicit="no" inline="no" virt="non-virtual">
-        <type>vector&lt; optional&lt; <ref refid="classgraphene_1_1chain_1_1account__object" kindref="compound">account_object</ref> &gt; &gt;</type>
+        <type>vector&lt; <ref refid="classfc_1_1optional" kindref="compound">optional</ref>&lt; <ref refid="classgraphene_1_1chain_1_1account__object" kindref="compound">account_object</ref> &gt; &gt;</type>
         <definition>vector&lt; optional&lt; account_object &gt; &gt; graphene::app::database_api::lookup_account_names</definition>
         <argsstring>(const vector&lt; string &gt; &amp;account_names) const</argsstring>
         <name>lookup_account_names</name>
+        <qualifiedname>graphene::app::database_api::lookup_account_names</qualifiedname>
         <param>
           <type>const vector&lt; string &gt; &amp;</type>
           <declname>account_names</declname>
@@ -1610,6 +1651,7 @@ This function has semantics identical to <ref refid="classgraphene_1_1app_1_1dat
         <definition>map&lt; string, account_id_type, std::less&lt;&gt; &gt; graphene::app::database_api::lookup_accounts</definition>
         <argsstring>(const string &amp;lower_bound_name, uint32_t limit, const optional&lt; bool &gt; &amp;subscribe=optional&lt; bool &gt;()) const</argsstring>
         <name>lookup_accounts</name>
+        <qualifiedname>graphene::app::database_api::lookup_accounts</qualifiedname>
         <param>
           <type>const string &amp;</type>
           <declname>lower_bound_name</declname>
@@ -1619,9 +1661,9 @@ This function has semantics identical to <ref refid="classgraphene_1_1app_1_1dat
           <declname>limit</declname>
         </param>
         <param>
-          <type>const optional&lt; bool &gt; &amp;</type>
+          <type>const <ref refid="classfc_1_1optional" kindref="compound">optional</ref>&lt; bool &gt; &amp;</type>
           <declname>subscribe</declname>
-          <defval>optional&lt; bool &gt;()</defval>
+          <defval><ref refid="classfc_1_1optional" kindref="compound">optional</ref>&lt; bool &gt;()</defval>
         </param>
         <briefdescription>
 <para>Get names and IDs for registered accounts. </para>
@@ -1667,6 +1709,7 @@ This function has semantics identical to <ref refid="classgraphene_1_1app_1_1dat
         <definition>vector&lt; asset &gt; graphene::app::database_api::get_account_balances</definition>
         <argsstring>(const std::string &amp;account_name_or_id, const flat_set&lt; asset_id_type &gt; &amp;assets) const</argsstring>
         <name>get_account_balances</name>
+        <qualifiedname>graphene::app::database_api::get_account_balances</qualifiedname>
         <param>
           <type>const std::string &amp;</type>
           <declname>account_name_or_id</declname>
@@ -1709,6 +1752,7 @@ This function has semantics identical to <ref refid="classgraphene_1_1app_1_1dat
         <definition>vector&lt; asset &gt; graphene::app::database_api::get_named_account_balances</definition>
         <argsstring>(const std::string &amp;name, const flat_set&lt; asset_id_type &gt; &amp;assets) const</argsstring>
         <name>get_named_account_balances</name>
+        <qualifiedname>graphene::app::database_api::get_named_account_balances</qualifiedname>
         <param>
           <type>const std::string &amp;</type>
           <declname>name</declname>
@@ -1731,8 +1775,9 @@ This function has semantics identical to <ref refid="classgraphene_1_1app_1_1dat
         <definition>vector&lt; balance_object &gt; graphene::app::database_api::get_balance_objects</definition>
         <argsstring>(const vector&lt; address &gt; &amp;addrs) const</argsstring>
         <name>get_balance_objects</name>
+        <qualifiedname>graphene::app::database_api::get_balance_objects</qualifiedname>
         <param>
-          <type>const vector&lt; address &gt; &amp;</type>
+          <type>const vector&lt; <ref refid="classgraphene_1_1protocol_1_1address" kindref="compound">address</ref> &gt; &amp;</type>
           <declname>addrs</declname>
         </param>
         <briefdescription>
@@ -1761,6 +1806,7 @@ This function has semantics identical to <ref refid="classgraphene_1_1app_1_1dat
         <definition>vector&lt; asset &gt; graphene::app::database_api::get_vested_balances</definition>
         <argsstring>(const vector&lt; balance_id_type &gt; &amp;objs) const</argsstring>
         <name>get_vested_balances</name>
+        <qualifiedname>graphene::app::database_api::get_vested_balances</qualifiedname>
         <param>
           <type>const vector&lt; balance_id_type &gt; &amp;</type>
           <declname>objs</declname>
@@ -1791,6 +1837,7 @@ This function has semantics identical to <ref refid="classgraphene_1_1app_1_1dat
         <definition>vector&lt; vesting_balance_object &gt; graphene::app::database_api::get_vesting_balances</definition>
         <argsstring>(const std::string account_name_or_id) const</argsstring>
         <name>get_vesting_balances</name>
+        <qualifiedname>graphene::app::database_api::get_vesting_balances</qualifiedname>
         <param>
           <type>const std::string</type>
           <declname>account_name_or_id</declname>
@@ -1821,6 +1868,7 @@ This function has semantics identical to <ref refid="classgraphene_1_1app_1_1dat
         <definition>uint64_t graphene::app::database_api::get_account_count</definition>
         <argsstring>() const</argsstring>
         <name>get_account_count</name>
+        <qualifiedname>graphene::app::database_api::get_account_count</qualifiedname>
         <briefdescription>
 <para>Get the total number of accounts registered with the blockchain. </para>
         </briefdescription>
@@ -1835,6 +1883,7 @@ This function has semantics identical to <ref refid="classgraphene_1_1app_1_1dat
         <definition>asset_id_type graphene::app::database_api::get_asset_id_from_string</definition>
         <argsstring>(const std::string &amp;symbol_or_id) const</argsstring>
         <name>get_asset_id_from_string</name>
+        <qualifiedname>graphene::app::database_api::get_asset_id_from_string</qualifiedname>
         <param>
           <type>const std::string &amp;</type>
           <declname>symbol_or_id</declname>
@@ -1861,18 +1910,19 @@ This function has semantics identical to <ref refid="classgraphene_1_1app_1_1dat
         <location file="libraries/app/include/graphene/app/database_api.hpp" line="413" column="21" bodyfile="libraries/app/database_api.cpp" bodystart="941" bodyend="944"/>
       </memberdef>
       <memberdef kind="function" id="classgraphene_1_1app_1_1database__api_1a836ed951450422027852b7d74b419885" prot="public" static="no" const="yes" explicit="no" inline="no" virt="non-virtual">
-        <type>vector&lt; optional&lt; <ref refid="structgraphene_1_1app_1_1extended__asset__object" kindref="compound">extended_asset_object</ref> &gt; &gt;</type>
+        <type>vector&lt; <ref refid="classfc_1_1optional" kindref="compound">optional</ref>&lt; <ref refid="structgraphene_1_1app_1_1extended__asset__object" kindref="compound">extended_asset_object</ref> &gt; &gt;</type>
         <definition>vector&lt; optional&lt; extended_asset_object &gt; &gt; graphene::app::database_api::get_assets</definition>
         <argsstring>(const vector&lt; std::string &gt; &amp;asset_symbols_or_ids, optional&lt; bool &gt; subscribe=optional&lt; bool &gt;()) const</argsstring>
         <name>get_assets</name>
+        <qualifiedname>graphene::app::database_api::get_assets</qualifiedname>
         <param>
           <type>const vector&lt; std::string &gt; &amp;</type>
           <declname>asset_symbols_or_ids</declname>
         </param>
         <param>
-          <type>optional&lt; bool &gt;</type>
+          <type><ref refid="classfc_1_1optional" kindref="compound">optional</ref>&lt; bool &gt;</type>
           <declname>subscribe</declname>
-          <defval>optional&lt; bool &gt;()</defval>
+          <defval><ref refid="classfc_1_1optional" kindref="compound">optional</ref>&lt; bool &gt;()</defval>
         </param>
         <briefdescription>
 <para>Get a list of assets by symbol names or IDs. </para>
@@ -1908,6 +1958,7 @@ This function has semantics identical to <ref refid="classgraphene_1_1app_1_1dat
         <definition>vector&lt; extended_asset_object &gt; graphene::app::database_api::list_assets</definition>
         <argsstring>(const string &amp;lower_bound_symbol, uint32_t limit) const</argsstring>
         <name>list_assets</name>
+        <qualifiedname>graphene::app::database_api::list_assets</qualifiedname>
         <param>
           <type>const string &amp;</type>
           <declname>lower_bound_symbol</declname>
@@ -1946,10 +1997,11 @@ This function has semantics identical to <ref refid="classgraphene_1_1app_1_1dat
         <location file="libraries/app/include/graphene/app/database_api.hpp" line="435" column="14" bodyfile="libraries/app/database_api.cpp" bodystart="972" bodyend="975"/>
       </memberdef>
       <memberdef kind="function" id="classgraphene_1_1app_1_1database__api_1a0d263bd65e3c8221fc6fa83000661e0e" prot="public" static="no" const="yes" explicit="no" inline="no" virt="non-virtual">
-        <type>vector&lt; optional&lt; <ref refid="structgraphene_1_1app_1_1extended__asset__object" kindref="compound">extended_asset_object</ref> &gt; &gt;</type>
+        <type>vector&lt; <ref refid="classfc_1_1optional" kindref="compound">optional</ref>&lt; <ref refid="structgraphene_1_1app_1_1extended__asset__object" kindref="compound">extended_asset_object</ref> &gt; &gt;</type>
         <definition>vector&lt; optional&lt; extended_asset_object &gt; &gt; graphene::app::database_api::lookup_asset_symbols</definition>
         <argsstring>(const vector&lt; string &gt; &amp;symbols_or_ids) const</argsstring>
         <name>lookup_asset_symbols</name>
+        <qualifiedname>graphene::app::database_api::lookup_asset_symbols</qualifiedname>
         <param>
           <type>const vector&lt; string &gt; &amp;</type>
           <declname>symbols_or_ids</declname>
@@ -1980,6 +2032,7 @@ This function has semantics identical to <ref refid="classgraphene_1_1app_1_1dat
         <definition>uint64_t graphene::app::database_api::get_asset_count</definition>
         <argsstring>() const</argsstring>
         <name>get_asset_count</name>
+        <qualifiedname>graphene::app::database_api::get_asset_count</qualifiedname>
         <briefdescription>
 <para>Get assets count. </para>
         </briefdescription>
@@ -1997,6 +2050,7 @@ This function has semantics identical to <ref refid="classgraphene_1_1app_1_1dat
         <definition>vector&lt; extended_asset_object &gt; graphene::app::database_api::get_assets_by_issuer</definition>
         <argsstring>(const std::string &amp;issuer_name_or_id, asset_id_type start, uint32_t limit) const</argsstring>
         <name>get_assets_by_issuer</name>
+        <qualifiedname>graphene::app::database_api::get_assets_by_issuer</qualifiedname>
         <param>
           <type>const std::string &amp;</type>
           <declname>issuer_name_or_id</declname>
@@ -2051,6 +2105,7 @@ This function has semantics identical to <ref refid="classgraphene_1_1app_1_1dat
         <definition>vector&lt; limit_order_object &gt; graphene::app::database_api::get_limit_orders</definition>
         <argsstring>(std::string a, std::string b, uint32_t limit) const</argsstring>
         <name>get_limit_orders</name>
+        <qualifiedname>graphene::app::database_api::get_limit_orders</qualifiedname>
         <param>
           <type>std::string</type>
           <declname>a</declname>
@@ -2105,19 +2160,20 @@ This function has semantics identical to <ref refid="classgraphene_1_1app_1_1dat
         <definition>vector&lt; limit_order_object &gt; graphene::app::database_api::get_limit_orders_by_account</definition>
         <argsstring>(const string &amp;account_name_or_id, const optional&lt; uint32_t &gt; &amp;limit=optional&lt; uint32_t &gt;(), const optional&lt; limit_order_id_type &gt; &amp;start_id=optional&lt; limit_order_id_type &gt;())</argsstring>
         <name>get_limit_orders_by_account</name>
+        <qualifiedname>graphene::app::database_api::get_limit_orders_by_account</qualifiedname>
         <param>
           <type>const string &amp;</type>
           <declname>account_name_or_id</declname>
         </param>
         <param>
-          <type>const optional&lt; uint32_t &gt; &amp;</type>
+          <type>const <ref refid="classfc_1_1optional" kindref="compound">optional</ref>&lt; uint32_t &gt; &amp;</type>
           <declname>limit</declname>
-          <defval>optional&lt; uint32_t &gt;()</defval>
+          <defval><ref refid="classfc_1_1optional" kindref="compound">optional</ref>&lt; uint32_t &gt;()</defval>
         </param>
         <param>
-          <type>const optional&lt; limit_order_id_type &gt; &amp;</type>
+          <type>const <ref refid="classfc_1_1optional" kindref="compound">optional</ref>&lt; limit_order_id_type &gt; &amp;</type>
           <declname>start_id</declname>
-          <defval>optional&lt; limit_order_id_type &gt;()</defval>
+          <defval><ref refid="classfc_1_1optional" kindref="compound">optional</ref>&lt; limit_order_id_type &gt;()</defval>
         </param>
         <briefdescription>
 <para>Fetch open limit orders in all markets relevant to the specified account, ordered by ID. </para>
@@ -2169,6 +2225,7 @@ This function has semantics identical to <ref refid="classgraphene_1_1app_1_1dat
         <definition>vector&lt; limit_order_object &gt; graphene::app::database_api::get_account_limit_orders</definition>
         <argsstring>(const string &amp;account_name_or_id, const string &amp;base, const string &amp;quote, uint32_t limit=application_options::get_default().api_limit_get_account_limit_orders, optional&lt; limit_order_id_type &gt; ostart_id=optional&lt; limit_order_id_type &gt;(), optional&lt; price &gt; ostart_price=optional&lt; price &gt;())</argsstring>
         <name>get_account_limit_orders</name>
+        <qualifiedname>graphene::app::database_api::get_account_limit_orders</qualifiedname>
         <param>
           <type>const string &amp;</type>
           <declname>account_name_or_id</declname>
@@ -2187,14 +2244,14 @@ This function has semantics identical to <ref refid="classgraphene_1_1app_1_1dat
           <defval><ref refid="classgraphene_1_1app_1_1application__options_1a81caf0c8ace863de19903484f0166e0b" kindref="member">application_options::get_default</ref>().api_limit_get_account_limit_orders</defval>
         </param>
         <param>
-          <type>optional&lt; limit_order_id_type &gt;</type>
+          <type><ref refid="classfc_1_1optional" kindref="compound">optional</ref>&lt; limit_order_id_type &gt;</type>
           <declname>ostart_id</declname>
-          <defval>optional&lt; limit_order_id_type &gt;()</defval>
+          <defval><ref refid="classfc_1_1optional" kindref="compound">optional</ref>&lt; limit_order_id_type &gt;()</defval>
         </param>
         <param>
-          <type>optional&lt; price &gt;</type>
+          <type><ref refid="classfc_1_1optional" kindref="compound">optional</ref>&lt; <ref refid="structgraphene_1_1protocol_1_1price" kindref="compound">price</ref> &gt;</type>
           <declname>ostart_price</declname>
-          <defval>optional&lt; price &gt;()</defval>
+          <defval><ref refid="classfc_1_1optional" kindref="compound">optional</ref>&lt; <ref refid="structgraphene_1_1protocol_1_1price" kindref="compound">price</ref> &gt;()</defval>
         </param>
         <briefdescription>
 <para>Fetch all orders relevant to the specified account and specified market, result orders are sorted descendingly by price. </para>
@@ -2268,6 +2325,7 @@ This function has semantics identical to <ref refid="classgraphene_1_1app_1_1dat
         <definition>vector&lt; call_order_object &gt; graphene::app::database_api::get_call_orders</definition>
         <argsstring>(const std::string &amp;a, uint32_t limit) const</argsstring>
         <name>get_call_orders</name>
+        <qualifiedname>graphene::app::database_api::get_call_orders</qualifiedname>
         <param>
           <type>const std::string &amp;</type>
           <declname>a</declname>
@@ -2310,6 +2368,7 @@ This function has semantics identical to <ref refid="classgraphene_1_1app_1_1dat
         <definition>vector&lt; call_order_object &gt; graphene::app::database_api::get_call_orders_by_account</definition>
         <argsstring>(const std::string &amp;account_name_or_id, asset_id_type start, uint32_t limit) const</argsstring>
         <name>get_call_orders_by_account</name>
+        <qualifiedname>graphene::app::database_api::get_call_orders_by_account</qualifiedname>
         <param>
           <type>const std::string &amp;</type>
           <declname>account_name_or_id</declname>
@@ -2364,6 +2423,7 @@ This function has semantics identical to <ref refid="classgraphene_1_1app_1_1dat
         <definition>vector&lt; force_settlement_object &gt; graphene::app::database_api::get_settle_orders</definition>
         <argsstring>(const std::string &amp;a, uint32_t limit) const</argsstring>
         <name>get_settle_orders</name>
+        <qualifiedname>graphene::app::database_api::get_settle_orders</qualifiedname>
         <param>
           <type>const std::string &amp;</type>
           <declname>a</declname>
@@ -2406,6 +2466,7 @@ This function has semantics identical to <ref refid="classgraphene_1_1app_1_1dat
         <definition>vector&lt; force_settlement_object &gt; graphene::app::database_api::get_settle_orders_by_account</definition>
         <argsstring>(const std::string &amp;account_name_or_id, force_settlement_id_type start, uint32_t limit) const</argsstring>
         <name>get_settle_orders_by_account</name>
+        <qualifiedname>graphene::app::database_api::get_settle_orders_by_account</qualifiedname>
         <param>
           <type>const std::string &amp;</type>
           <declname>account_name_or_id</declname>
@@ -2462,6 +2523,7 @@ This function has semantics identical to <ref refid="classgraphene_1_1app_1_1dat
         <definition>vector&lt; collateral_bid_object &gt; graphene::app::database_api::get_collateral_bids</definition>
         <argsstring>(const std::string &amp;a, uint32_t limit, uint32_t start) const</argsstring>
         <name>get_collateral_bids</name>
+        <qualifiedname>graphene::app::database_api::get_collateral_bids</qualifiedname>
         <param>
           <type>const std::string &amp;</type>
           <declname>a</declname>
@@ -2516,6 +2578,7 @@ This function has semantics identical to <ref refid="classgraphene_1_1app_1_1dat
         <definition>vector&lt; call_order_object &gt; graphene::app::database_api::get_margin_positions</definition>
         <argsstring>(const std::string &amp;account_name_or_id) const</argsstring>
         <name>get_margin_positions</name>
+        <qualifiedname>graphene::app::database_api::get_margin_positions</qualifiedname>
         <param>
           <type>const std::string &amp;</type>
           <declname>account_name_or_id</declname>
@@ -2546,8 +2609,9 @@ Similar to <ref refid="classgraphene_1_1app_1_1database__api_1a78eb082a3a0cfb33c
         <definition>void graphene::app::database_api::subscribe_to_market</definition>
         <argsstring>(std::function&lt; void(const variant &amp;)&gt; callback, const std::string &amp;a, const std::string &amp;b)</argsstring>
         <name>subscribe_to_market</name>
+        <qualifiedname>graphene::app::database_api::subscribe_to_market</qualifiedname>
         <param>
-          <type>std::function&lt; void(const variant &amp;)&gt;</type>
+          <type>std::function&lt; void(const <ref refid="classfc_1_1variant" kindref="compound">variant</ref> &amp;)&gt;</type>
           <declname>callback</declname>
         </param>
         <param>
@@ -2598,6 +2662,7 @@ Callback will be passed a variant containing a vector&lt;pair&lt;operation, oper
         <definition>void graphene::app::database_api::unsubscribe_from_market</definition>
         <argsstring>(const std::string &amp;a, const std::string &amp;b)</argsstring>
         <name>unsubscribe_from_market</name>
+        <qualifiedname>graphene::app::database_api::unsubscribe_from_market</qualifiedname>
         <param>
           <type>const std::string &amp;</type>
           <declname>a</declname>
@@ -2638,6 +2703,7 @@ Callback will be passed a variant containing a vector&lt;pair&lt;operation, oper
         <definition>market_ticker graphene::app::database_api::get_ticker</definition>
         <argsstring>(const string &amp;base, const string &amp;quote) const</argsstring>
         <name>get_ticker</name>
+        <qualifiedname>graphene::app::database_api::get_ticker</qualifiedname>
         <param>
           <type>const string &amp;</type>
           <declname>base</declname>
@@ -2680,6 +2746,7 @@ Callback will be passed a variant containing a vector&lt;pair&lt;operation, oper
         <definition>market_volume graphene::app::database_api::get_24_volume</definition>
         <argsstring>(const string &amp;base, const string &amp;quote) const</argsstring>
         <name>get_24_volume</name>
+        <qualifiedname>graphene::app::database_api::get_24_volume</qualifiedname>
         <param>
           <type>const string &amp;</type>
           <declname>base</declname>
@@ -2722,6 +2789,7 @@ Callback will be passed a variant containing a vector&lt;pair&lt;operation, oper
         <definition>order_book graphene::app::database_api::get_order_book</definition>
         <argsstring>(const string &amp;base, const string &amp;quote, uint32_t limit=application_options::get_default().api_limit_get_order_book) const</argsstring>
         <name>get_order_book</name>
+        <qualifiedname>graphene::app::database_api::get_order_book</qualifiedname>
         <param>
           <type>const string &amp;</type>
           <declname>base</declname>
@@ -2777,6 +2845,7 @@ Callback will be passed a variant containing a vector&lt;pair&lt;operation, oper
         <definition>vector&lt; market_ticker &gt; graphene::app::database_api::get_top_markets</definition>
         <argsstring>(uint32_t limit) const</argsstring>
         <name>get_top_markets</name>
+        <qualifiedname>graphene::app::database_api::get_top_markets</qualifiedname>
         <param>
           <type>uint32_t</type>
           <declname>limit</declname>
@@ -2809,6 +2878,7 @@ Callback will be passed a variant containing a vector&lt;pair&lt;operation, oper
         <definition>vector&lt; market_trade &gt; graphene::app::database_api::get_trade_history</definition>
         <argsstring>(const string &amp;base, const string &amp;quote, fc::time_point_sec start, fc::time_point_sec stop, uint32_t limit=application_options::get_default().api_limit_get_trade_history) const</argsstring>
         <name>get_trade_history</name>
+        <qualifiedname>graphene::app::database_api::get_trade_history</qualifiedname>
         <param>
           <type>const string &amp;</type>
           <declname>base</declname>
@@ -2890,6 +2960,7 @@ Callback will be passed a variant containing a vector&lt;pair&lt;operation, oper
         <definition>vector&lt; market_trade &gt; graphene::app::database_api::get_trade_history_by_sequence</definition>
         <argsstring>(const string &amp;base, const string &amp;quote, int64_t start, fc::time_point_sec stop, uint32_t limit=application_options::get_default().api_limit_get_trade_history_by_sequence) const</argsstring>
         <name>get_trade_history_by_sequence</name>
+        <qualifiedname>graphene::app::database_api::get_trade_history_by_sequence</qualifiedname>
         <param>
           <type>const string &amp;</type>
           <declname>base</declname>
@@ -2971,18 +3042,19 @@ Callback will be passed a variant containing a vector&lt;pair&lt;operation, oper
         <definition>vector&lt; extended_liquidity_pool_object &gt; graphene::app::database_api::list_liquidity_pools</definition>
         <argsstring>(const optional&lt; uint32_t &gt; &amp;limit=optional&lt; uint32_t &gt;(), const optional&lt; liquidity_pool_id_type &gt; &amp;start_id=optional&lt; liquidity_pool_id_type &gt;(), const optional&lt; bool &gt; &amp;with_statistics=false) const</argsstring>
         <name>list_liquidity_pools</name>
+        <qualifiedname>graphene::app::database_api::list_liquidity_pools</qualifiedname>
         <param>
-          <type>const optional&lt; uint32_t &gt; &amp;</type>
+          <type>const <ref refid="classfc_1_1optional" kindref="compound">optional</ref>&lt; uint32_t &gt; &amp;</type>
           <declname>limit</declname>
-          <defval>optional&lt; uint32_t &gt;()</defval>
+          <defval><ref refid="classfc_1_1optional" kindref="compound">optional</ref>&lt; uint32_t &gt;()</defval>
         </param>
         <param>
-          <type>const optional&lt; liquidity_pool_id_type &gt; &amp;</type>
+          <type>const <ref refid="classfc_1_1optional" kindref="compound">optional</ref>&lt; liquidity_pool_id_type &gt; &amp;</type>
           <declname>start_id</declname>
-          <defval>optional&lt; liquidity_pool_id_type &gt;()</defval>
+          <defval><ref refid="classfc_1_1optional" kindref="compound">optional</ref>&lt; liquidity_pool_id_type &gt;()</defval>
         </param>
         <param>
-          <type>const optional&lt; bool &gt; &amp;</type>
+          <type>const <ref refid="classfc_1_1optional" kindref="compound">optional</ref>&lt; bool &gt; &amp;</type>
           <declname>with_statistics</declname>
           <defval>false</defval>
         </param>
@@ -3035,22 +3107,23 @@ Callback will be passed a variant containing a vector&lt;pair&lt;operation, oper
         <definition>vector&lt; extended_liquidity_pool_object &gt; graphene::app::database_api::get_liquidity_pools_by_asset_a</definition>
         <argsstring>(const std::string &amp;asset_symbol_or_id, const optional&lt; uint32_t &gt; &amp;limit=optional&lt; uint32_t &gt;(), const optional&lt; liquidity_pool_id_type &gt; &amp;start_id=optional&lt; liquidity_pool_id_type &gt;(), const optional&lt; bool &gt; &amp;with_statistics=false) const</argsstring>
         <name>get_liquidity_pools_by_asset_a</name>
+        <qualifiedname>graphene::app::database_api::get_liquidity_pools_by_asset_a</qualifiedname>
         <param>
           <type>const std::string &amp;</type>
           <declname>asset_symbol_or_id</declname>
         </param>
         <param>
-          <type>const optional&lt; uint32_t &gt; &amp;</type>
+          <type>const <ref refid="classfc_1_1optional" kindref="compound">optional</ref>&lt; uint32_t &gt; &amp;</type>
           <declname>limit</declname>
-          <defval>optional&lt; uint32_t &gt;()</defval>
+          <defval><ref refid="classfc_1_1optional" kindref="compound">optional</ref>&lt; uint32_t &gt;()</defval>
         </param>
         <param>
-          <type>const optional&lt; liquidity_pool_id_type &gt; &amp;</type>
+          <type>const <ref refid="classfc_1_1optional" kindref="compound">optional</ref>&lt; liquidity_pool_id_type &gt; &amp;</type>
           <declname>start_id</declname>
-          <defval>optional&lt; liquidity_pool_id_type &gt;()</defval>
+          <defval><ref refid="classfc_1_1optional" kindref="compound">optional</ref>&lt; liquidity_pool_id_type &gt;()</defval>
         </param>
         <param>
-          <type>const optional&lt; bool &gt; &amp;</type>
+          <type>const <ref refid="classfc_1_1optional" kindref="compound">optional</ref>&lt; bool &gt; &amp;</type>
           <declname>with_statistics</declname>
           <defval>false</defval>
         </param>
@@ -3112,22 +3185,23 @@ Callback will be passed a variant containing a vector&lt;pair&lt;operation, oper
         <definition>vector&lt; extended_liquidity_pool_object &gt; graphene::app::database_api::get_liquidity_pools_by_asset_b</definition>
         <argsstring>(const std::string &amp;asset_symbol_or_id, const optional&lt; uint32_t &gt; &amp;limit=optional&lt; uint32_t &gt;(), const optional&lt; liquidity_pool_id_type &gt; &amp;start_id=optional&lt; liquidity_pool_id_type &gt;(), const optional&lt; bool &gt; &amp;with_statistics=false) const</argsstring>
         <name>get_liquidity_pools_by_asset_b</name>
+        <qualifiedname>graphene::app::database_api::get_liquidity_pools_by_asset_b</qualifiedname>
         <param>
           <type>const std::string &amp;</type>
           <declname>asset_symbol_or_id</declname>
         </param>
         <param>
-          <type>const optional&lt; uint32_t &gt; &amp;</type>
+          <type>const <ref refid="classfc_1_1optional" kindref="compound">optional</ref>&lt; uint32_t &gt; &amp;</type>
           <declname>limit</declname>
-          <defval>optional&lt; uint32_t &gt;()</defval>
+          <defval><ref refid="classfc_1_1optional" kindref="compound">optional</ref>&lt; uint32_t &gt;()</defval>
         </param>
         <param>
-          <type>const optional&lt; liquidity_pool_id_type &gt; &amp;</type>
+          <type>const <ref refid="classfc_1_1optional" kindref="compound">optional</ref>&lt; liquidity_pool_id_type &gt; &amp;</type>
           <declname>start_id</declname>
-          <defval>optional&lt; liquidity_pool_id_type &gt;()</defval>
+          <defval><ref refid="classfc_1_1optional" kindref="compound">optional</ref>&lt; liquidity_pool_id_type &gt;()</defval>
         </param>
         <param>
-          <type>const optional&lt; bool &gt; &amp;</type>
+          <type>const <ref refid="classfc_1_1optional" kindref="compound">optional</ref>&lt; bool &gt; &amp;</type>
           <declname>with_statistics</declname>
           <defval>false</defval>
         </param>
@@ -3189,22 +3263,23 @@ Callback will be passed a variant containing a vector&lt;pair&lt;operation, oper
         <definition>vector&lt; extended_liquidity_pool_object &gt; graphene::app::database_api::get_liquidity_pools_by_one_asset</definition>
         <argsstring>(const std::string &amp;asset_symbol_or_id, const optional&lt; uint32_t &gt; &amp;limit=optional&lt; uint32_t &gt;(), const optional&lt; liquidity_pool_id_type &gt; &amp;start_id=optional&lt; liquidity_pool_id_type &gt;(), const optional&lt; bool &gt; &amp;with_statistics=false) const</argsstring>
         <name>get_liquidity_pools_by_one_asset</name>
+        <qualifiedname>graphene::app::database_api::get_liquidity_pools_by_one_asset</qualifiedname>
         <param>
           <type>const std::string &amp;</type>
           <declname>asset_symbol_or_id</declname>
         </param>
         <param>
-          <type>const optional&lt; uint32_t &gt; &amp;</type>
+          <type>const <ref refid="classfc_1_1optional" kindref="compound">optional</ref>&lt; uint32_t &gt; &amp;</type>
           <declname>limit</declname>
-          <defval>optional&lt; uint32_t &gt;()</defval>
+          <defval><ref refid="classfc_1_1optional" kindref="compound">optional</ref>&lt; uint32_t &gt;()</defval>
         </param>
         <param>
-          <type>const optional&lt; liquidity_pool_id_type &gt; &amp;</type>
+          <type>const <ref refid="classfc_1_1optional" kindref="compound">optional</ref>&lt; liquidity_pool_id_type &gt; &amp;</type>
           <declname>start_id</declname>
-          <defval>optional&lt; liquidity_pool_id_type &gt;()</defval>
+          <defval><ref refid="classfc_1_1optional" kindref="compound">optional</ref>&lt; liquidity_pool_id_type &gt;()</defval>
         </param>
         <param>
-          <type>const optional&lt; bool &gt; &amp;</type>
+          <type>const <ref refid="classfc_1_1optional" kindref="compound">optional</ref>&lt; bool &gt; &amp;</type>
           <declname>with_statistics</declname>
           <defval>false</defval>
         </param>
@@ -3266,6 +3341,7 @@ Callback will be passed a variant containing a vector&lt;pair&lt;operation, oper
         <definition>vector&lt; extended_liquidity_pool_object &gt; graphene::app::database_api::get_liquidity_pools_by_both_assets</definition>
         <argsstring>(const std::string &amp;asset_symbol_or_id_a, const std::string &amp;asset_symbol_or_id_b, const optional&lt; uint32_t &gt; &amp;limit=optional&lt; uint32_t &gt;(), const optional&lt; liquidity_pool_id_type &gt; &amp;start_id=optional&lt; liquidity_pool_id_type &gt;(), const optional&lt; bool &gt; &amp;with_statistics=false) const</argsstring>
         <name>get_liquidity_pools_by_both_assets</name>
+        <qualifiedname>graphene::app::database_api::get_liquidity_pools_by_both_assets</qualifiedname>
         <param>
           <type>const std::string &amp;</type>
           <declname>asset_symbol_or_id_a</declname>
@@ -3275,17 +3351,17 @@ Callback will be passed a variant containing a vector&lt;pair&lt;operation, oper
           <declname>asset_symbol_or_id_b</declname>
         </param>
         <param>
-          <type>const optional&lt; uint32_t &gt; &amp;</type>
+          <type>const <ref refid="classfc_1_1optional" kindref="compound">optional</ref>&lt; uint32_t &gt; &amp;</type>
           <declname>limit</declname>
-          <defval>optional&lt; uint32_t &gt;()</defval>
+          <defval><ref refid="classfc_1_1optional" kindref="compound">optional</ref>&lt; uint32_t &gt;()</defval>
         </param>
         <param>
-          <type>const optional&lt; liquidity_pool_id_type &gt; &amp;</type>
+          <type>const <ref refid="classfc_1_1optional" kindref="compound">optional</ref>&lt; liquidity_pool_id_type &gt; &amp;</type>
           <declname>start_id</declname>
-          <defval>optional&lt; liquidity_pool_id_type &gt;()</defval>
+          <defval><ref refid="classfc_1_1optional" kindref="compound">optional</ref>&lt; liquidity_pool_id_type &gt;()</defval>
         </param>
         <param>
-          <type>const optional&lt; bool &gt; &amp;</type>
+          <type>const <ref refid="classfc_1_1optional" kindref="compound">optional</ref>&lt; bool &gt; &amp;</type>
           <declname>with_statistics</declname>
           <defval>false</defval>
         </param>
@@ -3351,21 +3427,22 @@ Callback will be passed a variant containing a vector&lt;pair&lt;operation, oper
         <location file="libraries/app/include/graphene/app/database_api.hpp" line="794" column="14" bodyfile="libraries/app/database_api.cpp" bodystart="1843" bodyend="1860"/>
       </memberdef>
       <memberdef kind="function" id="classgraphene_1_1app_1_1database__api_1a303a0450f921caf2fdfbb7208fcdb5ea" prot="public" static="no" const="yes" explicit="no" inline="no" virt="non-virtual">
-        <type>vector&lt; optional&lt; <ref refid="structgraphene_1_1app_1_1extended__liquidity__pool__object" kindref="compound">extended_liquidity_pool_object</ref> &gt; &gt;</type>
+        <type>vector&lt; <ref refid="classfc_1_1optional" kindref="compound">optional</ref>&lt; <ref refid="structgraphene_1_1app_1_1extended__liquidity__pool__object" kindref="compound">extended_liquidity_pool_object</ref> &gt; &gt;</type>
         <definition>vector&lt; optional&lt; extended_liquidity_pool_object &gt; &gt; graphene::app::database_api::get_liquidity_pools</definition>
         <argsstring>(const vector&lt; liquidity_pool_id_type &gt; &amp;ids, const optional&lt; bool &gt; &amp;subscribe=optional&lt; bool &gt;(), const optional&lt; bool &gt; &amp;with_statistics=false) const</argsstring>
         <name>get_liquidity_pools</name>
+        <qualifiedname>graphene::app::database_api::get_liquidity_pools</qualifiedname>
         <param>
           <type>const vector&lt; liquidity_pool_id_type &gt; &amp;</type>
           <declname>ids</declname>
         </param>
         <param>
-          <type>const optional&lt; bool &gt; &amp;</type>
+          <type>const <ref refid="classfc_1_1optional" kindref="compound">optional</ref>&lt; bool &gt; &amp;</type>
           <declname>subscribe</declname>
-          <defval>optional&lt; bool &gt;()</defval>
+          <defval><ref refid="classfc_1_1optional" kindref="compound">optional</ref>&lt; bool &gt;()</defval>
         </param>
         <param>
-          <type>const optional&lt; bool &gt; &amp;</type>
+          <type>const <ref refid="classfc_1_1optional" kindref="compound">optional</ref>&lt; bool &gt; &amp;</type>
           <declname>with_statistics</declname>
           <defval>false</defval>
         </param>
@@ -3409,21 +3486,22 @@ Callback will be passed a variant containing a vector&lt;pair&lt;operation, oper
         <location file="libraries/app/include/graphene/app/database_api.hpp" line="815" column="14" bodyfile="libraries/app/database_api.cpp" bodystart="1862" bodyend="1871"/>
       </memberdef>
       <memberdef kind="function" id="classgraphene_1_1app_1_1database__api_1a404ef050664db7f873988d36c5e4395a" prot="public" static="no" const="yes" explicit="no" inline="no" virt="non-virtual">
-        <type>vector&lt; optional&lt; <ref refid="structgraphene_1_1app_1_1extended__liquidity__pool__object" kindref="compound">extended_liquidity_pool_object</ref> &gt; &gt;</type>
+        <type>vector&lt; <ref refid="classfc_1_1optional" kindref="compound">optional</ref>&lt; <ref refid="structgraphene_1_1app_1_1extended__liquidity__pool__object" kindref="compound">extended_liquidity_pool_object</ref> &gt; &gt;</type>
         <definition>vector&lt; optional&lt; extended_liquidity_pool_object &gt; &gt; graphene::app::database_api::get_liquidity_pools_by_share_asset</definition>
         <argsstring>(const vector&lt; std::string &gt; &amp;asset_symbols_or_ids, const optional&lt; bool &gt; &amp;subscribe=optional&lt; bool &gt;(), const optional&lt; bool &gt; &amp;with_statistics=false) const</argsstring>
         <name>get_liquidity_pools_by_share_asset</name>
+        <qualifiedname>graphene::app::database_api::get_liquidity_pools_by_share_asset</qualifiedname>
         <param>
           <type>const vector&lt; std::string &gt; &amp;</type>
           <declname>asset_symbols_or_ids</declname>
         </param>
         <param>
-          <type>const optional&lt; bool &gt; &amp;</type>
+          <type>const <ref refid="classfc_1_1optional" kindref="compound">optional</ref>&lt; bool &gt; &amp;</type>
           <declname>subscribe</declname>
-          <defval>optional&lt; bool &gt;()</defval>
+          <defval><ref refid="classfc_1_1optional" kindref="compound">optional</ref>&lt; bool &gt;()</defval>
         </param>
         <param>
-          <type>const optional&lt; bool &gt; &amp;</type>
+          <type>const <ref refid="classfc_1_1optional" kindref="compound">optional</ref>&lt; bool &gt; &amp;</type>
           <declname>with_statistics</declname>
           <defval>false</defval>
         </param>
@@ -3471,22 +3549,23 @@ Callback will be passed a variant containing a vector&lt;pair&lt;operation, oper
         <definition>vector&lt; extended_liquidity_pool_object &gt; graphene::app::database_api::get_liquidity_pools_by_owner</definition>
         <argsstring>(const std::string &amp;account_name_or_id, const optional&lt; uint32_t &gt; &amp;limit=optional&lt; uint32_t &gt;(), const optional&lt; asset_id_type &gt; &amp;start_id=optional&lt; asset_id_type &gt;(), const optional&lt; bool &gt; &amp;with_statistics=false) const</argsstring>
         <name>get_liquidity_pools_by_owner</name>
+        <qualifiedname>graphene::app::database_api::get_liquidity_pools_by_owner</qualifiedname>
         <param>
           <type>const std::string &amp;</type>
           <declname>account_name_or_id</declname>
         </param>
         <param>
-          <type>const optional&lt; uint32_t &gt; &amp;</type>
+          <type>const <ref refid="classfc_1_1optional" kindref="compound">optional</ref>&lt; uint32_t &gt; &amp;</type>
           <declname>limit</declname>
-          <defval>optional&lt; uint32_t &gt;()</defval>
+          <defval><ref refid="classfc_1_1optional" kindref="compound">optional</ref>&lt; uint32_t &gt;()</defval>
         </param>
         <param>
-          <type>const optional&lt; asset_id_type &gt; &amp;</type>
+          <type>const <ref refid="classfc_1_1optional" kindref="compound">optional</ref>&lt; asset_id_type &gt; &amp;</type>
           <declname>start_id</declname>
-          <defval>optional&lt; asset_id_type &gt;()</defval>
+          <defval><ref refid="classfc_1_1optional" kindref="compound">optional</ref>&lt; asset_id_type &gt;()</defval>
         </param>
         <param>
-          <type>const optional&lt; bool &gt; &amp;</type>
+          <type>const <ref refid="classfc_1_1optional" kindref="compound">optional</ref>&lt; bool &gt; &amp;</type>
           <declname>with_statistics</declname>
           <defval>false</defval>
         </param>
@@ -3544,10 +3623,11 @@ Callback will be passed a variant containing a vector&lt;pair&lt;operation, oper
         <location file="libraries/app/include/graphene/app/database_api.hpp" line="856" column="14" bodyfile="libraries/app/database_api.cpp" bodystart="1953" bodyend="1964"/>
       </memberdef>
       <memberdef kind="function" id="classgraphene_1_1app_1_1database__api_1a74f6a78e1b086b71d76c13c61344373a" prot="public" static="no" const="yes" explicit="no" inline="no" virt="non-virtual">
-        <type>vector&lt; optional&lt; <ref refid="classgraphene_1_1chain_1_1witness__object" kindref="compound">witness_object</ref> &gt; &gt;</type>
+        <type>vector&lt; <ref refid="classfc_1_1optional" kindref="compound">optional</ref>&lt; <ref refid="classgraphene_1_1chain_1_1witness__object" kindref="compound">witness_object</ref> &gt; &gt;</type>
         <definition>vector&lt; optional&lt; witness_object &gt; &gt; graphene::app::database_api::get_witnesses</definition>
         <argsstring>(const vector&lt; witness_id_type &gt; &amp;witness_ids) const</argsstring>
         <name>get_witnesses</name>
+        <qualifiedname>graphene::app::database_api::get_witnesses</qualifiedname>
         <param>
           <type>const vector&lt; witness_id_type &gt; &amp;</type>
           <declname>witness_ids</declname>
@@ -3578,6 +3658,7 @@ This function has semantics identical to <ref refid="classgraphene_1_1app_1_1dat
         <definition>fc::optional&lt; witness_object &gt; graphene::app::database_api::get_witness_by_account</definition>
         <argsstring>(const std::string &amp;account_name_or_id) const</argsstring>
         <name>get_witness_by_account</name>
+        <qualifiedname>graphene::app::database_api::get_witness_by_account</qualifiedname>
         <param>
           <type>const std::string &amp;</type>
           <declname>account_name_or_id</declname>
@@ -3608,6 +3689,7 @@ This function has semantics identical to <ref refid="classgraphene_1_1app_1_1dat
         <definition>map&lt; string, witness_id_type, std::less&lt;&gt; &gt; graphene::app::database_api::lookup_witness_accounts</definition>
         <argsstring>(const string &amp;lower_bound_name, uint32_t limit) const</argsstring>
         <name>lookup_witness_accounts</name>
+        <qualifiedname>graphene::app::database_api::lookup_witness_accounts</qualifiedname>
         <param>
           <type>const string &amp;</type>
           <declname>lower_bound_name</declname>
@@ -3650,6 +3732,7 @@ This function has semantics identical to <ref refid="classgraphene_1_1app_1_1dat
         <definition>uint64_t graphene::app::database_api::get_witness_count</definition>
         <argsstring>() const</argsstring>
         <name>get_witness_count</name>
+        <qualifiedname>graphene::app::database_api::get_witness_count</qualifiedname>
         <briefdescription>
 <para>Get the total number of witnesses registered with the blockchain. </para>
         </briefdescription>
@@ -3660,10 +3743,11 @@ This function has semantics identical to <ref refid="classgraphene_1_1app_1_1dat
         <location file="libraries/app/include/graphene/app/database_api.hpp" line="1151" column="16" bodyfile="libraries/app/database_api.cpp" bodystart="2245" bodyend="2248"/>
       </memberdef>
       <memberdef kind="function" id="classgraphene_1_1app_1_1database__api_1aacfac5de7a9265a073b678812e26e729" prot="public" static="no" const="yes" explicit="no" inline="no" virt="non-virtual">
-        <type>vector&lt; optional&lt; <ref refid="classgraphene_1_1chain_1_1committee__member__object" kindref="compound">committee_member_object</ref> &gt; &gt;</type>
+        <type>vector&lt; <ref refid="classfc_1_1optional" kindref="compound">optional</ref>&lt; <ref refid="classgraphene_1_1chain_1_1committee__member__object" kindref="compound">committee_member_object</ref> &gt; &gt;</type>
         <definition>vector&lt; optional&lt; committee_member_object &gt; &gt; graphene::app::database_api::get_committee_members</definition>
         <argsstring>(const vector&lt; committee_member_id_type &gt; &amp;committee_member_ids) const</argsstring>
         <name>get_committee_members</name>
+        <qualifiedname>graphene::app::database_api::get_committee_members</qualifiedname>
         <param>
           <type>const vector&lt; committee_member_id_type &gt; &amp;</type>
           <declname>committee_member_ids</declname>
@@ -3694,6 +3778,7 @@ This function has semantics identical to <ref refid="classgraphene_1_1app_1_1dat
         <definition>fc::optional&lt; committee_member_object &gt; graphene::app::database_api::get_committee_member_by_account</definition>
         <argsstring>(const string &amp;account_name_or_id) const</argsstring>
         <name>get_committee_member_by_account</name>
+        <qualifiedname>graphene::app::database_api::get_committee_member_by_account</qualifiedname>
         <param>
           <type>const string &amp;</type>
           <declname>account_name_or_id</declname>
@@ -3724,6 +3809,7 @@ This function has semantics identical to <ref refid="classgraphene_1_1app_1_1dat
         <definition>map&lt; string, committee_member_id_type, std::less&lt;&gt; &gt; graphene::app::database_api::lookup_committee_member_accounts</definition>
         <argsstring>(const string &amp;lower_bound_name, uint32_t limit) const</argsstring>
         <name>lookup_committee_member_accounts</name>
+        <qualifiedname>graphene::app::database_api::lookup_committee_member_accounts</qualifiedname>
         <param>
           <type>const string &amp;</type>
           <declname>lower_bound_name</declname>
@@ -3766,6 +3852,7 @@ This function has semantics identical to <ref refid="classgraphene_1_1app_1_1dat
         <definition>uint64_t graphene::app::database_api::get_committee_count</definition>
         <argsstring>() const</argsstring>
         <name>get_committee_count</name>
+        <qualifiedname>graphene::app::database_api::get_committee_count</qualifiedname>
         <briefdescription>
 <para>Get the total number of committee registered with the blockchain. </para>
         </briefdescription>
@@ -3780,10 +3867,11 @@ This function has semantics identical to <ref refid="classgraphene_1_1app_1_1dat
         <definition>vector&lt; worker_object &gt; graphene::app::database_api::get_all_workers</definition>
         <argsstring>(const optional&lt; bool &gt; &amp;is_expired=optional&lt; bool &gt;()) const</argsstring>
         <name>get_all_workers</name>
+        <qualifiedname>graphene::app::database_api::get_all_workers</qualifiedname>
         <param>
-          <type>const optional&lt; bool &gt; &amp;</type>
+          <type>const <ref refid="classfc_1_1optional" kindref="compound">optional</ref>&lt; bool &gt; &amp;</type>
           <declname>is_expired</declname>
-          <defval>optional&lt; bool &gt;()</defval>
+          <defval><ref refid="classfc_1_1optional" kindref="compound">optional</ref>&lt; bool &gt;()</defval>
         </param>
         <briefdescription>
 <para>Get workers. </para>
@@ -3811,6 +3899,7 @@ This function has semantics identical to <ref refid="classgraphene_1_1app_1_1dat
         <definition>vector&lt; worker_object &gt; graphene::app::database_api::get_workers_by_account</definition>
         <argsstring>(const std::string &amp;account_name_or_id) const</argsstring>
         <name>get_workers_by_account</name>
+        <qualifiedname>graphene::app::database_api::get_workers_by_account</qualifiedname>
         <param>
           <type>const std::string &amp;</type>
           <declname>account_name_or_id</declname>
@@ -3841,6 +3930,7 @@ This function has semantics identical to <ref refid="classgraphene_1_1app_1_1dat
         <definition>uint64_t graphene::app::database_api::get_worker_count</definition>
         <argsstring>() const</argsstring>
         <name>get_worker_count</name>
+        <qualifiedname>graphene::app::database_api::get_worker_count</qualifiedname>
         <briefdescription>
 <para>Get the total number of workers registered with the blockchain. </para>
         </briefdescription>
@@ -3851,12 +3941,13 @@ This function has semantics identical to <ref refid="classgraphene_1_1app_1_1dat
         <location file="libraries/app/include/graphene/app/database_api.hpp" line="1213" column="16" bodyfile="libraries/app/database_api.cpp" bodystart="2405" bodyend="2408"/>
       </memberdef>
       <memberdef kind="function" id="classgraphene_1_1app_1_1database__api_1a68b9a93c530b3fa4bb77d5d57b96fab3" prot="public" static="no" const="yes" explicit="no" inline="no" virt="non-virtual">
-        <type>vector&lt; variant &gt;</type>
+        <type>vector&lt; <ref refid="classfc_1_1variant" kindref="compound">variant</ref> &gt;</type>
         <definition>vector&lt; variant &gt; graphene::app::database_api::lookup_vote_ids</definition>
         <argsstring>(const vector&lt; vote_id_type &gt; &amp;votes) const</argsstring>
         <name>lookup_vote_ids</name>
+        <qualifiedname>graphene::app::database_api::lookup_vote_ids</qualifiedname>
         <param>
-          <type>const vector&lt; vote_id_type &gt; &amp;</type>
+          <type>const vector&lt; <ref refid="structgraphene_1_1protocol_1_1vote__id__type" kindref="compound">vote_id_type</ref> &gt; &amp;</type>
           <declname>votes</declname>
         </param>
         <briefdescription>
@@ -3886,8 +3977,9 @@ This will be a mixture of committee_member_objects, witness_objects, and worker_
         <definition>std::string graphene::app::database_api::get_transaction_hex</definition>
         <argsstring>(const signed_transaction &amp;trx) const</argsstring>
         <name>get_transaction_hex</name>
+        <qualifiedname>graphene::app::database_api::get_transaction_hex</qualifiedname>
         <param>
-          <type>const signed_transaction &amp;</type>
+          <type>const <ref refid="classgraphene_1_1protocol_1_1signed__transaction" kindref="compound">signed_transaction</ref> &amp;</type>
           <declname>trx</declname>
         </param>
         <briefdescription>
@@ -3916,8 +4008,9 @@ This will be a mixture of committee_member_objects, witness_objects, and worker_
         <definition>std::string graphene::app::database_api::get_transaction_hex_without_sig</definition>
         <argsstring>(const transaction &amp;trx) const</argsstring>
         <name>get_transaction_hex_without_sig</name>
+        <qualifiedname>graphene::app::database_api::get_transaction_hex_without_sig</qualifiedname>
         <param>
-          <type>const transaction &amp;</type>
+          <type>const <ref refid="classgraphene_1_1protocol_1_1transaction" kindref="compound">transaction</ref> &amp;</type>
           <declname>trx</declname>
         </param>
         <briefdescription>
@@ -3942,16 +4035,17 @@ This will be a mixture of committee_member_objects, witness_objects, and worker_
         <location file="libraries/app/include/graphene/app/database_api.hpp" line="1251" column="19" bodyfile="libraries/app/database_api.cpp" bodystart="2510" bodyend="2514"/>
       </memberdef>
       <memberdef kind="function" id="classgraphene_1_1app_1_1database__api_1a9ae2eb6a83c27a7b4eec2b00ee8ba371" prot="public" static="no" const="yes" explicit="no" inline="no" virt="non-virtual">
-        <type>set&lt; public_key_type &gt;</type>
+        <type>set&lt; <ref refid="structgraphene_1_1protocol_1_1public__key__type" kindref="compound">public_key_type</ref> &gt;</type>
         <definition>set&lt; public_key_type &gt; graphene::app::database_api::get_required_signatures</definition>
         <argsstring>(const signed_transaction &amp;trx, const flat_set&lt; public_key_type &gt; &amp;available_keys) const</argsstring>
         <name>get_required_signatures</name>
+        <qualifiedname>graphene::app::database_api::get_required_signatures</qualifiedname>
         <param>
-          <type>const signed_transaction &amp;</type>
+          <type>const <ref refid="classgraphene_1_1protocol_1_1signed__transaction" kindref="compound">signed_transaction</ref> &amp;</type>
           <declname>trx</declname>
         </param>
         <param>
-          <type>const flat_set&lt; public_key_type &gt; &amp;</type>
+          <type>const flat_set&lt; <ref refid="structgraphene_1_1protocol_1_1public__key__type" kindref="compound">public_key_type</ref> &gt; &amp;</type>
           <declname>available_keys</declname>
         </param>
         <briefdescription>
@@ -3984,12 +4078,13 @@ This will be a mixture of committee_member_objects, witness_objects, and worker_
         <location file="libraries/app/include/graphene/app/database_api.hpp" line="1262" column="11" bodyfile="libraries/app/database_api.cpp" bodystart="2522" bodyend="2526"/>
       </memberdef>
       <memberdef kind="function" id="classgraphene_1_1app_1_1database__api_1ae62878047f99b974282302825086d369" prot="public" static="no" const="yes" explicit="no" inline="no" virt="non-virtual">
-        <type>set&lt; public_key_type &gt;</type>
+        <type>set&lt; <ref refid="structgraphene_1_1protocol_1_1public__key__type" kindref="compound">public_key_type</ref> &gt;</type>
         <definition>set&lt; public_key_type &gt; graphene::app::database_api::get_potential_signatures</definition>
         <argsstring>(const signed_transaction &amp;trx) const</argsstring>
         <name>get_potential_signatures</name>
+        <qualifiedname>graphene::app::database_api::get_potential_signatures</qualifiedname>
         <param>
-          <type>const signed_transaction &amp;</type>
+          <type>const <ref refid="classgraphene_1_1protocol_1_1signed__transaction" kindref="compound">signed_transaction</ref> &amp;</type>
           <declname>trx</declname>
         </param>
         <briefdescription>
@@ -4014,12 +4109,13 @@ This will be a mixture of committee_member_objects, witness_objects, and worker_
         <location file="libraries/app/include/graphene/app/database_api.hpp" line="1273" column="11" bodyfile="libraries/app/database_api.cpp" bodystart="2544" bodyend="2547"/>
       </memberdef>
       <memberdef kind="function" id="classgraphene_1_1app_1_1database__api_1ae40d3a430ca023b53c09f92351d9e904" prot="public" static="no" const="yes" explicit="no" inline="no" virt="non-virtual">
-        <type>set&lt; address &gt;</type>
+        <type>set&lt; <ref refid="classgraphene_1_1protocol_1_1address" kindref="compound">address</ref> &gt;</type>
         <definition>set&lt; address &gt; graphene::app::database_api::get_potential_address_signatures</definition>
         <argsstring>(const signed_transaction &amp;trx) const</argsstring>
         <name>get_potential_address_signatures</name>
+        <qualifiedname>graphene::app::database_api::get_potential_address_signatures</qualifiedname>
         <param>
-          <type>const signed_transaction &amp;</type>
+          <type>const <ref refid="classgraphene_1_1protocol_1_1signed__transaction" kindref="compound">signed_transaction</ref> &amp;</type>
           <declname>trx</declname>
         </param>
         <briefdescription>
@@ -4048,8 +4144,9 @@ This will be a mixture of committee_member_objects, witness_objects, and worker_
         <definition>bool graphene::app::database_api::verify_authority</definition>
         <argsstring>(const signed_transaction &amp;trx) const</argsstring>
         <name>verify_authority</name>
+        <qualifiedname>graphene::app::database_api::verify_authority</qualifiedname>
         <param>
-          <type>const signed_transaction &amp;</type>
+          <type>const <ref refid="classgraphene_1_1protocol_1_1signed__transaction" kindref="compound">signed_transaction</ref> &amp;</type>
           <declname>trx</declname>
         </param>
         <briefdescription>
@@ -4077,12 +4174,13 @@ This will be a mixture of committee_member_objects, witness_objects, and worker_
         <definition>bool graphene::app::database_api::verify_account_authority</definition>
         <argsstring>(const string &amp;account_name_or_id, const flat_set&lt; public_key_type &gt; &amp;signers) const</argsstring>
         <name>verify_account_authority</name>
+        <qualifiedname>graphene::app::database_api::verify_account_authority</qualifiedname>
         <param>
           <type>const string &amp;</type>
           <declname>account_name_or_id</declname>
         </param>
         <param>
-          <type>const flat_set&lt; public_key_type &gt; &amp;</type>
+          <type>const flat_set&lt; <ref refid="structgraphene_1_1protocol_1_1public__key__type" kindref="compound">public_key_type</ref> &gt; &amp;</type>
           <declname>signers</declname>
         </param>
         <briefdescription>
@@ -4119,8 +4217,9 @@ This will be a mixture of committee_member_objects, witness_objects, and worker_
         <definition>processed_transaction graphene::app::database_api::validate_transaction</definition>
         <argsstring>(const signed_transaction &amp;trx) const</argsstring>
         <name>validate_transaction</name>
+        <qualifiedname>graphene::app::database_api::validate_transaction</qualifiedname>
         <param>
-          <type>const signed_transaction &amp;</type>
+          <type>const <ref refid="classgraphene_1_1protocol_1_1signed__transaction" kindref="compound">signed_transaction</ref> &amp;</type>
           <declname>trx</declname>
         </param>
         <briefdescription>
@@ -4149,8 +4248,9 @@ This will be a mixture of committee_member_objects, witness_objects, and worker_
         <definition>vector&lt; fc::variant &gt; graphene::app::database_api::get_required_fees</definition>
         <argsstring>(const vector&lt; operation &gt; &amp;ops, const std::string &amp;asset_symbol_or_id) const</argsstring>
         <name>get_required_fees</name>
+        <qualifiedname>graphene::app::database_api::get_required_fees</qualifiedname>
         <param>
-          <type>const vector&lt; operation &gt; &amp;</type>
+          <type>const vector&lt; <ref refid="group__operations_1gad4674c1a800a9c624a13e1243dcbe967" kindref="member">operation</ref> &gt; &amp;</type>
           <declname>ops</declname>
         </param>
         <param>
@@ -4191,6 +4291,7 @@ This will be a mixture of committee_member_objects, witness_objects, and worker_
         <definition>vector&lt; proposal_object &gt; graphene::app::database_api::get_proposed_transactions</definition>
         <argsstring>(const std::string account_name_or_id) const</argsstring>
         <name>get_proposed_transactions</name>
+        <qualifiedname>graphene::app::database_api::get_proposed_transactions</qualifiedname>
         <param>
           <type>const std::string</type>
           <declname>account_name_or_id</declname>
@@ -4221,6 +4322,7 @@ This will be a mixture of committee_member_objects, witness_objects, and worker_
         <definition>vector&lt; blinded_balance_object &gt; graphene::app::database_api::get_blinded_balances</definition>
         <argsstring>(const flat_set&lt; commitment_type &gt; &amp;commitments) const</argsstring>
         <name>get_blinded_balances</name>
+        <qualifiedname>graphene::app::database_api::get_blinded_balances</qualifiedname>
         <param>
           <type>const flat_set&lt; commitment_type &gt; &amp;</type>
           <declname>commitments</declname>
@@ -4251,6 +4353,7 @@ This will be a mixture of committee_member_objects, witness_objects, and worker_
         <definition>vector&lt; withdraw_permission_object &gt; graphene::app::database_api::get_withdraw_permissions_by_giver</definition>
         <argsstring>(const std::string account_name_or_id, withdraw_permission_id_type start, uint32_t limit) const</argsstring>
         <name>get_withdraw_permissions_by_giver</name>
+        <qualifiedname>graphene::app::database_api::get_withdraw_permissions_by_giver</qualifiedname>
         <param>
           <type>const std::string</type>
           <declname>account_name_or_id</declname>
@@ -4305,6 +4408,7 @@ This will be a mixture of committee_member_objects, witness_objects, and worker_
         <definition>vector&lt; withdraw_permission_object &gt; graphene::app::database_api::get_withdraw_permissions_by_recipient</definition>
         <argsstring>(const std::string account_name_or_id, withdraw_permission_id_type start, uint32_t limit) const</argsstring>
         <name>get_withdraw_permissions_by_recipient</name>
+        <qualifiedname>graphene::app::database_api::get_withdraw_permissions_by_recipient</qualifiedname>
         <param>
           <type>const std::string</type>
           <declname>account_name_or_id</declname>
@@ -4355,18 +4459,19 @@ This will be a mixture of committee_member_objects, witness_objects, and worker_
         <location file="libraries/app/include/graphene/app/database_api.hpp" line="1365" column="14" bodyfile="libraries/app/database_api.cpp" bodystart="2868" bodyend="2874"/>
       </memberdef>
       <memberdef kind="function" id="classgraphene_1_1app_1_1database__api_1a81ed3d0c944b228f001f19f3c790b6fd" prot="public" static="no" const="yes" explicit="no" inline="no" virt="non-virtual">
-        <type>optional&lt; <ref refid="classgraphene_1_1chain_1_1htlc__object" kindref="compound">htlc_object</ref> &gt;</type>
+        <type><ref refid="classfc_1_1optional" kindref="compound">optional</ref>&lt; <ref refid="classgraphene_1_1chain_1_1htlc__object" kindref="compound">htlc_object</ref> &gt;</type>
         <definition>optional&lt; htlc_object &gt; graphene::app::database_api::get_htlc</definition>
         <argsstring>(htlc_id_type id, optional&lt; bool &gt; subscribe=optional&lt; bool &gt;()) const</argsstring>
         <name>get_htlc</name>
+        <qualifiedname>graphene::app::database_api::get_htlc</qualifiedname>
         <param>
           <type>htlc_id_type</type>
           <declname>id</declname>
         </param>
         <param>
-          <type>optional&lt; bool &gt;</type>
+          <type><ref refid="classfc_1_1optional" kindref="compound">optional</ref>&lt; bool &gt;</type>
           <declname>subscribe</declname>
-          <defval>optional&lt; bool &gt;()</defval>
+          <defval><ref refid="classfc_1_1optional" kindref="compound">optional</ref>&lt; bool &gt;()</defval>
         </param>
         <briefdescription>
 <para>Get HTLC object. </para>
@@ -4402,6 +4507,7 @@ This will be a mixture of committee_member_objects, witness_objects, and worker_
         <definition>vector&lt; htlc_object &gt; graphene::app::database_api::get_htlc_by_from</definition>
         <argsstring>(const std::string account_name_or_id, htlc_id_type start, uint32_t limit) const</argsstring>
         <name>get_htlc_by_from</name>
+        <qualifiedname>graphene::app::database_api::get_htlc_by_from</qualifiedname>
         <param>
           <type>const std::string</type>
           <declname>account_name_or_id</declname>
@@ -4456,6 +4562,7 @@ This will be a mixture of committee_member_objects, witness_objects, and worker_
         <definition>vector&lt; htlc_object &gt; graphene::app::database_api::get_htlc_by_to</definition>
         <argsstring>(const std::string account_name_or_id, htlc_id_type start, uint32_t limit) const</argsstring>
         <name>get_htlc_by_to</name>
+        <qualifiedname>graphene::app::database_api::get_htlc_by_to</qualifiedname>
         <param>
           <type>const std::string</type>
           <declname>account_name_or_id</declname>
@@ -4510,6 +4617,7 @@ This will be a mixture of committee_member_objects, witness_objects, and worker_
         <definition>vector&lt; htlc_object &gt; graphene::app::database_api::list_htlcs</definition>
         <argsstring>(const htlc_id_type start, uint32_t limit) const</argsstring>
         <name>list_htlcs</name>
+        <qualifiedname>graphene::app::database_api::list_htlcs</qualifiedname>
         <param>
           <type>const htlc_id_type</type>
           <declname>start</declname>
@@ -4552,15 +4660,16 @@ This will be a mixture of committee_member_objects, witness_objects, and worker_
         <definition>vector&lt; ticket_object &gt; graphene::app::database_api::list_tickets</definition>
         <argsstring>(const optional&lt; uint32_t &gt; &amp;limit=optional&lt; uint32_t &gt;(), const optional&lt; ticket_id_type &gt; &amp;start_id=optional&lt; ticket_id_type &gt;()) const</argsstring>
         <name>list_tickets</name>
+        <qualifiedname>graphene::app::database_api::list_tickets</qualifiedname>
         <param>
-          <type>const optional&lt; uint32_t &gt; &amp;</type>
+          <type>const <ref refid="classfc_1_1optional" kindref="compound">optional</ref>&lt; uint32_t &gt; &amp;</type>
           <declname>limit</declname>
-          <defval>optional&lt; uint32_t &gt;()</defval>
+          <defval><ref refid="classfc_1_1optional" kindref="compound">optional</ref>&lt; uint32_t &gt;()</defval>
         </param>
         <param>
-          <type>const optional&lt; ticket_id_type &gt; &amp;</type>
+          <type>const <ref refid="classfc_1_1optional" kindref="compound">optional</ref>&lt; ticket_id_type &gt; &amp;</type>
           <declname>start_id</declname>
-          <defval>optional&lt; ticket_id_type &gt;()</defval>
+          <defval><ref refid="classfc_1_1optional" kindref="compound">optional</ref>&lt; ticket_id_type &gt;()</defval>
         </param>
         <briefdescription>
 <para>Get a list of tickets. </para>
@@ -4603,19 +4712,20 @@ This will be a mixture of committee_member_objects, witness_objects, and worker_
         <definition>vector&lt; ticket_object &gt; graphene::app::database_api::get_tickets_by_account</definition>
         <argsstring>(const std::string &amp;account_name_or_id, const optional&lt; uint32_t &gt; &amp;limit=optional&lt; uint32_t &gt;(), const optional&lt; ticket_id_type &gt; &amp;start_id=optional&lt; ticket_id_type &gt;()) const</argsstring>
         <name>get_tickets_by_account</name>
+        <qualifiedname>graphene::app::database_api::get_tickets_by_account</qualifiedname>
         <param>
           <type>const std::string &amp;</type>
           <declname>account_name_or_id</declname>
         </param>
         <param>
-          <type>const optional&lt; uint32_t &gt; &amp;</type>
+          <type>const <ref refid="classfc_1_1optional" kindref="compound">optional</ref>&lt; uint32_t &gt; &amp;</type>
           <declname>limit</declname>
-          <defval>optional&lt; uint32_t &gt;()</defval>
+          <defval><ref refid="classfc_1_1optional" kindref="compound">optional</ref>&lt; uint32_t &gt;()</defval>
         </param>
         <param>
-          <type>const optional&lt; ticket_id_type &gt; &amp;</type>
+          <type>const <ref refid="classfc_1_1optional" kindref="compound">optional</ref>&lt; ticket_id_type &gt; &amp;</type>
           <declname>start_id</declname>
-          <defval>optional&lt; ticket_id_type &gt;()</defval>
+          <defval><ref refid="classfc_1_1optional" kindref="compound">optional</ref>&lt; ticket_id_type &gt;()</defval>
         </param>
         <briefdescription>
 <para>Get a list of tickets by the name or ID of the owner account. </para>
@@ -4662,14 +4772,14 @@ This will be a mixture of committee_member_objects, witness_objects, and worker_
         </inbodydescription>
         <location file="libraries/app/include/graphene/app/database_api.hpp" line="1455" column="14" bodyfile="libraries/app/database_api.cpp" bodystart="3023" bodyend="3034"/>
       </memberdef>
-      </sectiondef>
+    </sectiondef>
     <briefdescription>
 <para>The <ref refid="classgraphene_1_1app_1_1database__api" kindref="compound">database_api</ref> class implements the RPC API for the chain database. </para>
     </briefdescription>
     <detaileddescription>
 <para>This API exposes accessors on the database which query state tracked by a blockchain validating node. This API is read-only; all modifications to the database must be performed via transactions. Transactions are broadcast via the <ref refid="classgraphene_1_1app_1_1network__broadcast__api" kindref="compound">network_broadcast_api</ref>. </para>
     </detaileddescription>
-    <location file="libraries/app/include/graphene/app/database_api.hpp" line="71" column="1" bodyfile="libraries/app/include/graphene/app/database_api.hpp" bodystart="70" bodyend="1462"/>
+    <location file="libraries/app/include/graphene/app/database_api.hpp" line="70" column="1" bodyfile="libraries/app/include/graphene/app/database_api.hpp" bodystart="71" bodyend="1462"/>
     <listofallmembers>
       <member refid="classgraphene_1_1app_1_1database__api_1a0c3f545dec20b073131bbd7466940c6f" prot="public" virt="non-virtual"><scope>graphene::app::database_api</scope><name>cancel_all_subscriptions</name></member>
       <member refid="classgraphene_1_1app_1_1database__api_1ad81929c19600a30b92e8c387338264ab" prot="public" virt="non-virtual"><scope>graphene::app::database_api</scope><name>database_api</name></member>

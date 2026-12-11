@@ -1,5 +1,5 @@
 <?xml version='1.0' encoding='UTF-8' standalone='no'?>
-<doxygen xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="compound.xsd" version="1.8.17">
+<doxygen xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="compound.xsd" version="1.9.8" xml:lang="en-US">
   <compounddef id="classfc_1_1detail_1_1callback__functor_3_01void_07_args_8_8_8_08_4" kind="class" language="C++" prot="public">
     <compoundname>fc::detail::callback_functor&lt; void(Args...)&gt;</compoundname>
     <includes refid="api__connection_8hpp" local="no">api_connection.hpp</includes>
@@ -10,12 +10,13 @@
         <defname>Args</defname>
       </param>
     </templateparamlist>
-      <sectiondef kind="public-type">
+    <sectiondef kind="public-type">
       <memberdef kind="typedef" id="classfc_1_1detail_1_1callback__functor_3_01void_07_args_8_8_8_08_4_1a6bf9e30682f6223c8628a6c170f1f45f" prot="public" static="no">
         <type>void</type>
         <definition>typedef void fc::detail::callback_functor&lt; void(Args...)&gt;::result_type</definition>
         <argsstring></argsstring>
         <name>result_type</name>
+        <qualifiedname>fc::detail::callback_functor&lt; void(Args...)&gt;::result_type</qualifiedname>
         <briefdescription>
         </briefdescription>
         <detaileddescription>
@@ -24,13 +25,14 @@
         </inbodydescription>
         <location file="libraries/fc/include/fc/rpc/api_connection.hpp" line="545" column="24" bodyfile="libraries/fc/include/fc/rpc/api_connection.hpp" bodystart="545" bodyend="-1"/>
       </memberdef>
-      </sectiondef>
-      <sectiondef kind="private-attrib">
+    </sectiondef>
+    <sectiondef kind="private-attrib">
       <memberdef kind="variable" id="classfc_1_1detail_1_1callback__functor_3_01void_07_args_8_8_8_08_4_1a01ffe8be18161cd6a788caeb09a663df" prot="private" static="no" mutable="no">
         <type>uint64_t</type>
         <definition>uint64_t fc::detail::callback_functor&lt; void(Args...)&gt;::_callback_id</definition>
         <argsstring></argsstring>
         <name>_callback_id</name>
+        <qualifiedname>fc::detail::callback_functor&lt; void(Args...)&gt;::_callback_id</qualifiedname>
         <briefdescription>
         </briefdescription>
         <detaileddescription>
@@ -44,6 +46,7 @@
         <definition>std::weak_ptr&lt; fc::api_connection &gt; fc::detail::callback_functor&lt; void(Args...)&gt;::_api_connection</definition>
         <argsstring></argsstring>
         <name>_api_connection</name>
+        <qualifiedname>fc::detail::callback_functor&lt; void(Args...)&gt;::_api_connection</qualifiedname>
         <briefdescription>
         </briefdescription>
         <detaileddescription>
@@ -52,13 +55,14 @@
         </inbodydescription>
         <location file="libraries/fc/include/fc/rpc/api_connection.hpp" line="561" column="25" bodyfile="libraries/fc/include/fc/rpc/api_connection.hpp" bodystart="561" bodyend="-1"/>
       </memberdef>
-      </sectiondef>
-      <sectiondef kind="public-func">
+    </sectiondef>
+    <sectiondef kind="public-func">
       <memberdef kind="function" id="classfc_1_1detail_1_1callback__functor_3_01void_07_args_8_8_8_08_4_1a1efc9675261132f25c81b254a6ec6963" prot="public" static="no" const="no" explicit="no" inline="yes" virt="non-virtual">
         <type></type>
         <definition>fc::detail::callback_functor&lt; void(Args...)&gt;::callback_functor</definition>
         <argsstring>(std::weak_ptr&lt; fc::api_connection &gt; con, uint64_t id)</argsstring>
         <name>callback_functor</name>
+        <qualifiedname>fc::detail::callback_functor&lt; void(Args...)&gt;::callback_functor</qualifiedname>
         <param>
           <type>std::weak_ptr&lt; <ref refid="classfc_1_1api__connection" kindref="compound">fc::api_connection</ref> &gt;</type>
           <declname>con</declname>
@@ -80,6 +84,7 @@
         <definition>void fc::detail::callback_functor&lt; void(Args...)&gt;::operator()</definition>
         <argsstring>(Args... args) const</argsstring>
         <name>operator()</name>
+        <qualifiedname>fc::detail::callback_functor&lt; void(Args...)&gt;::operator()</qualifiedname>
         <param>
           <type>Args...</type>
           <declname>args</declname>
@@ -92,12 +97,12 @@
         </inbodydescription>
         <location file="libraries/fc/include/fc/rpc/api_connection.hpp" line="550" column="16" bodyfile="libraries/fc/include/fc/rpc/api_connection.hpp" bodystart="550" bodyend="557"/>
       </memberdef>
-      </sectiondef>
+    </sectiondef>
     <briefdescription>
     </briefdescription>
     <detaileddescription>
     </detaileddescription>
-    <location file="libraries/fc/include/fc/rpc/api_connection.hpp" line="543" column="1" bodyfile="libraries/fc/include/fc/rpc/api_connection.hpp" bodystart="542" bodyend="562"/>
+    <location file="libraries/fc/include/fc/rpc/api_connection.hpp" line="542" column="7" bodyfile="libraries/fc/include/fc/rpc/api_connection.hpp" bodystart="543" bodyend="562"/>
     <listofallmembers>
       <member refid="classfc_1_1detail_1_1callback__functor_3_01void_07_args_8_8_8_08_4_1ae0fa47cc57662e7d6dc0dbc259598bb2" prot="private" virt="non-virtual"><scope>fc::detail::callback_functor&lt; void(Args...)&gt;</scope><name>_api_connection</name></member>
       <member refid="classfc_1_1detail_1_1callback__functor_3_01void_07_args_8_8_8_08_4_1a01ffe8be18161cd6a788caeb09a663df" prot="private" virt="non-virtual"><scope>fc::detail::callback_functor&lt; void(Args...)&gt;</scope><name>_callback_id</name></member>

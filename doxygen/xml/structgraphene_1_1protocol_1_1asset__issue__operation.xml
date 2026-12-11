@@ -1,16 +1,17 @@
 <?xml version='1.0' encoding='UTF-8' standalone='no'?>
-<doxygen xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="compound.xsd" version="1.8.17">
+<doxygen xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="compound.xsd" version="1.9.8" xml:lang="en-US">
   <compounddef id="structgraphene_1_1protocol_1_1asset__issue__operation" kind="struct" language="C++" prot="public">
     <compoundname>graphene::protocol::asset_issue_operation</compoundname>
     <basecompoundref refid="structgraphene_1_1protocol_1_1base__operation" prot="public" virt="non-virtual">graphene::protocol::base_operation</basecompoundref>
     <includes refid="asset__ops_8hpp" local="no">asset_ops.hpp</includes>
     <innerclass refid="structgraphene_1_1protocol_1_1asset__issue__operation_1_1fee__params__t" prot="public">graphene::protocol::asset_issue_operation::fee_params_t</innerclass>
-      <sectiondef kind="public-attrib">
+    <sectiondef kind="public-attrib">
       <memberdef kind="variable" id="structgraphene_1_1protocol_1_1asset__issue__operation_1ab1cfa5e4950108515d8e8946cd6c42d5" prot="public" static="no" mutable="no">
         <type><ref refid="structgraphene_1_1protocol_1_1asset" kindref="compound">asset</ref></type>
         <definition>asset graphene::protocol::asset_issue_operation::fee</definition>
         <argsstring></argsstring>
         <name>fee</name>
+        <qualifiedname>graphene::protocol::asset_issue_operation::fee</qualifiedname>
         <briefdescription>
         </briefdescription>
         <detaileddescription>
@@ -24,6 +25,7 @@
         <definition>account_id_type graphene::protocol::asset_issue_operation::issuer</definition>
         <argsstring></argsstring>
         <name>issuer</name>
+        <qualifiedname>graphene::protocol::asset_issue_operation::issuer</qualifiedname>
         <briefdescription>
 <para>Must be asset_to_issue-&gt;asset_id-&gt;issuer. </para>
         </briefdescription>
@@ -38,6 +40,7 @@
         <definition>asset graphene::protocol::asset_issue_operation::asset_to_issue</definition>
         <argsstring></argsstring>
         <name>asset_to_issue</name>
+        <qualifiedname>graphene::protocol::asset_issue_operation::asset_to_issue</qualifiedname>
         <briefdescription>
         </briefdescription>
         <detaileddescription>
@@ -51,6 +54,7 @@
         <definition>account_id_type graphene::protocol::asset_issue_operation::issue_to_account</definition>
         <argsstring></argsstring>
         <name>issue_to_account</name>
+        <qualifiedname>graphene::protocol::asset_issue_operation::issue_to_account</qualifiedname>
         <briefdescription>
         </briefdescription>
         <detaileddescription>
@@ -64,6 +68,7 @@
         <definition>optional&lt;memo_data&gt; graphene::protocol::asset_issue_operation::memo</definition>
         <argsstring></argsstring>
         <name>memo</name>
+        <qualifiedname>graphene::protocol::asset_issue_operation::memo</qualifiedname>
         <briefdescription>
         </briefdescription>
         <detaileddescription>
@@ -78,6 +83,7 @@
         <definition>extensions_type graphene::protocol::asset_issue_operation::extensions</definition>
         <argsstring></argsstring>
         <name>extensions</name>
+        <qualifiedname>graphene::protocol::asset_issue_operation::extensions</qualifiedname>
         <briefdescription>
         </briefdescription>
         <detaileddescription>
@@ -86,13 +92,14 @@
         </inbodydescription>
         <location file="libraries/protocol/include/graphene/protocol/asset_ops.hpp" line="500" column="28" bodyfile="libraries/protocol/include/graphene/protocol/asset_ops.hpp" bodystart="500" bodyend="-1"/>
       </memberdef>
-      </sectiondef>
-      <sectiondef kind="public-func">
+    </sectiondef>
+    <sectiondef kind="public-func">
       <memberdef kind="function" id="structgraphene_1_1protocol_1_1asset__issue__operation_1a25c77cc4ef1f77c9069e75fca235db59" prot="public" static="no" const="yes" explicit="no" inline="yes" virt="non-virtual">
         <type>account_id_type</type>
         <definition>account_id_type graphene::protocol::asset_issue_operation::fee_payer</definition>
         <argsstring>() const</argsstring>
         <name>fee_payer</name>
+        <qualifiedname>graphene::protocol::asset_issue_operation::fee_payer</qualifiedname>
         <briefdescription>
         </briefdescription>
         <detaileddescription>
@@ -106,6 +113,7 @@
         <definition>void graphene::protocol::asset_issue_operation::validate</definition>
         <argsstring>() const</argsstring>
         <name>validate</name>
+        <qualifiedname>graphene::protocol::asset_issue_operation::validate</qualifiedname>
         <reimplements refid="structgraphene_1_1protocol_1_1base__operation_1a23d617a6fa0921d3f5b51dd5167e7a29">validate</reimplements>
         <briefdescription>
         </briefdescription>
@@ -120,6 +128,7 @@
         <definition>share_type graphene::protocol::asset_issue_operation::calculate_fee</definition>
         <argsstring>(const fee_params_t &amp;k) const</argsstring>
         <name>calculate_fee</name>
+        <qualifiedname>graphene::protocol::asset_issue_operation::calculate_fee</qualifiedname>
         <param>
           <type>const <ref refid="structgraphene_1_1protocol_1_1asset__issue__operation_1_1fee__params__t" kindref="compound">fee_params_t</ref> &amp;</type>
           <declname>k</declname>
@@ -132,7 +141,7 @@
         </inbodydescription>
         <location file="libraries/protocol/include/graphene/protocol/asset_ops.hpp" line="504" column="23" bodyfile="libraries/protocol/asset_ops.cpp" bodystart="77" bodyend="80"/>
       </memberdef>
-      </sectiondef>
+    </sectiondef>
     <briefdescription>
     </briefdescription>
     <detaileddescription>
@@ -151,20 +160,17 @@
     </inheritancegraph>
     <collaborationgraph>
       <node id="5">
-        <label>fc::safe_base&lt; int64_t &gt;</label>
+        <label>fc::safe_base&lt; T, &gt;</label>
         <link refid="structfc_1_1safe__base"/>
       </node>
       <node id="6">
         <label>account_id_type</label>
       </node>
-      <node id="7">
-        <label>fc::optional&lt; graphene::protocol::memo_data &gt;</label>
-        <link refid="classfc_1_1optional"/>
-      </node>
-      <node id="4">
-        <label>fc::safe&lt; int64_t &gt;</label>
-        <link refid="structfc_1_1safe"/>
-        <childnode refid="5" relation="public-inheritance">
+      <node id="3">
+        <label>graphene::protocol::asset</label>
+        <link refid="structgraphene_1_1protocol_1_1asset"/>
+        <childnode refid="4" relation="usage">
+          <edgelabel>amount</edgelabel>
         </childnode>
       </node>
       <node id="1">
@@ -173,8 +179,8 @@
         <childnode refid="2" relation="public-inheritance">
         </childnode>
         <childnode refid="3" relation="usage">
-          <edgelabel>fee</edgelabel>
           <edgelabel>asset_to_issue</edgelabel>
+          <edgelabel>fee</edgelabel>
         </childnode>
         <childnode refid="6" relation="usage">
           <edgelabel>issue_to_account</edgelabel>
@@ -188,15 +194,18 @@
         <label>graphene::protocol::base_operation</label>
         <link refid="structgraphene_1_1protocol_1_1base__operation"/>
       </node>
-      <node id="3">
-        <label>graphene::protocol::asset</label>
-        <link refid="structgraphene_1_1protocol_1_1asset"/>
-        <childnode refid="4" relation="usage">
-          <edgelabel>amount</edgelabel>
+      <node id="7">
+        <label>fc::optional&lt; graphene::protocol::memo_data &gt;</label>
+        <link refid="classfc_1_1optional"/>
+      </node>
+      <node id="4">
+        <label>fc::safe&lt; int64_t &gt;</label>
+        <link refid="structfc_1_1safe"/>
+        <childnode refid="5" relation="public-inheritance">
         </childnode>
       </node>
     </collaborationgraph>
-    <location file="libraries/protocol/include/graphene/protocol/asset_ops.hpp" line="486" column="1" bodyfile="libraries/protocol/include/graphene/protocol/asset_ops.hpp" bodystart="485" bodyend="505"/>
+    <location file="libraries/protocol/include/graphene/protocol/asset_ops.hpp" line="485" column="4" bodyfile="libraries/protocol/include/graphene/protocol/asset_ops.hpp" bodystart="486" bodyend="505"/>
     <listofallmembers>
       <member refid="structgraphene_1_1protocol_1_1asset__issue__operation_1a13beca1054d01e9e6854de96928d1950" prot="public" virt="non-virtual"><scope>graphene::protocol::asset_issue_operation</scope><name>asset_to_issue</name></member>
       <member refid="structgraphene_1_1protocol_1_1base__operation_1aaccb0fa71ee529cf62324baaa99988fe" prot="public" virt="non-virtual"><scope>graphene::protocol::asset_issue_operation</scope><name>calculate_data_fee</name></member>

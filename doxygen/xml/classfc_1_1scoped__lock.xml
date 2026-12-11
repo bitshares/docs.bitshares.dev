@@ -1,5 +1,5 @@
 <?xml version='1.0' encoding='UTF-8' standalone='no'?>
-<doxygen xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="compound.xsd" version="1.8.17">
+<doxygen xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="compound.xsd" version="1.9.8" xml:lang="en-US">
   <compounddef id="classfc_1_1scoped__lock" kind="class" language="C++" prot="public">
     <compoundname>fc::scoped_lock</compoundname>
     <includes refid="scoped__lock_8hpp" local="no">scoped_lock.hpp</includes>
@@ -8,12 +8,13 @@
         <type>typename T</type>
       </param>
     </templateparamlist>
-      <sectiondef kind="public-attrib">
+    <sectiondef kind="public-attrib">
       <memberdef kind="variable" id="classfc_1_1scoped__lock_1a70b12ad19201cd0494a8d5a67ffcc8f3" prot="public" static="no" mutable="no">
         <type>T &amp;</type>
         <definition>T&amp; fc::scoped_lock&lt; T &gt;::_lock</definition>
         <argsstring></argsstring>
         <name>_lock</name>
+        <qualifiedname>fc::scoped_lock::_lock</qualifiedname>
         <briefdescription>
         </briefdescription>
         <detaileddescription>
@@ -22,13 +23,14 @@
         </inbodydescription>
         <location file="libraries/fc/include/fc/thread/scoped_lock.hpp" line="9" column="12" bodyfile="libraries/fc/include/fc/thread/scoped_lock.hpp" bodystart="9" bodyend="-1"/>
       </memberdef>
-      </sectiondef>
-      <sectiondef kind="public-func">
+    </sectiondef>
+    <sectiondef kind="public-func">
       <memberdef kind="function" id="classfc_1_1scoped__lock_1ad9ddcc6849ff08bbd14c04af77af577d" prot="public" static="no" const="no" explicit="no" inline="yes" virt="non-virtual">
         <type></type>
         <definition>fc::scoped_lock&lt; T &gt;::scoped_lock</definition>
         <argsstring>(T &amp;l)</argsstring>
         <name>scoped_lock</name>
+        <qualifiedname>fc::scoped_lock::scoped_lock</qualifiedname>
         <param>
           <type>T &amp;</type>
           <declname>l</declname>
@@ -46,6 +48,7 @@
         <definition>fc::scoped_lock&lt; T &gt;::~scoped_lock</definition>
         <argsstring>()</argsstring>
         <name>~scoped_lock</name>
+        <qualifiedname>fc::scoped_lock::~scoped_lock</qualifiedname>
         <briefdescription>
         </briefdescription>
         <detaileddescription>
@@ -54,12 +57,12 @@
         </inbodydescription>
         <location file="libraries/fc/include/fc/thread/scoped_lock.hpp" line="8" column="10" bodyfile="libraries/fc/include/fc/thread/scoped_lock.hpp" bodystart="8" bodyend="8"/>
       </memberdef>
-      </sectiondef>
+    </sectiondef>
     <briefdescription>
     </briefdescription>
     <detaileddescription>
     </detaileddescription>
-    <location file="libraries/fc/include/fc/thread/scoped_lock.hpp" line="5" column="21" bodyfile="libraries/fc/include/fc/thread/scoped_lock.hpp" bodystart="5" bodyend="10"/>
+    <location file="libraries/fc/include/fc/thread/scoped_lock.hpp" line="5" column="4" bodyfile="libraries/fc/include/fc/thread/scoped_lock.hpp" bodystart="5" bodyend="10"/>
     <listofallmembers>
       <member refid="classfc_1_1scoped__lock_1a70b12ad19201cd0494a8d5a67ffcc8f3" prot="public" virt="non-virtual"><scope>fc::scoped_lock</scope><name>_lock</name></member>
       <member refid="classfc_1_1scoped__lock_1ad9ddcc6849ff08bbd14c04af77af577d" prot="public" virt="non-virtual"><scope>fc::scoped_lock</scope><name>scoped_lock</name></member>

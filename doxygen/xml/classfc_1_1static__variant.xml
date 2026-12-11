@@ -1,8 +1,8 @@
 <?xml version='1.0' encoding='UTF-8' standalone='no'?>
-<doxygen xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="compound.xsd" version="1.8.17">
+<doxygen xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="compound.xsd" version="1.9.8" xml:lang="en-US">
   <compounddef id="classfc_1_1static__variant" kind="class" language="C++" prot="public">
     <compoundname>fc::static_variant</compoundname>
-    <includes refid="raw__fwd_8hpp" local="no">raw_fwd.hpp</includes>
+    <includes refid="static__variant_8hpp" local="no">static_variant.hpp</includes>
     <innerclass refid="structfc_1_1static__variant_1_1import__helper" prot="protected">fc::static_variant::import_helper</innerclass>
     <innerclass refid="structfc_1_1static__variant_1_1import__helper_3_01_t_00_01type__in__typelist_3_01_t_01_4_01_4" prot="protected">fc::static_variant::import_helper&lt; T, type_in_typelist&lt; T &gt; &gt;</innerclass>
     <innerclass refid="structfc_1_1static__variant_1_1tag" prot="public">fc::static_variant::tag</innerclass>
@@ -15,12 +15,13 @@
         <defname>Types</defname>
       </param>
     </templateparamlist>
-      <sectiondef kind="public-type">
+    <sectiondef kind="public-type">
       <memberdef kind="typedef" id="classfc_1_1static__variant_1aba87b38cb3bcf33da8b38323211fdcb7" prot="public" static="no">
         <type>int64_t</type>
         <definition>using fc::static_variant&lt; Types &gt;::tag_type =  int64_t</definition>
         <argsstring></argsstring>
         <name>tag_type</name>
+        <qualifiedname>fc::static_variant::tag_type</qualifiedname>
         <briefdescription>
         </briefdescription>
         <detaileddescription>
@@ -34,6 +35,7 @@
         <definition>using fc::static_variant&lt; Types &gt;::list =  typelist::list&lt;Types...&gt;</definition>
         <argsstring></argsstring>
         <name>list</name>
+        <qualifiedname>fc::static_variant::list</qualifiedname>
         <briefdescription>
         </briefdescription>
         <detaileddescription>
@@ -47,6 +49,7 @@
         <definition>using fc::static_variant&lt; Types &gt;::flat_set_type =  flat_set&lt;static_variant, type_lt&gt;</definition>
         <argsstring></argsstring>
         <name>flat_set_type</name>
+        <qualifiedname>fc::static_variant::flat_set_type</qualifiedname>
         <briefdescription>
         </briefdescription>
         <detaileddescription>
@@ -55,8 +58,8 @@
         </inbodydescription>
         <location file="libraries/fc/include/fc/static_variant.hpp" line="132" column="5" bodyfile="libraries/fc/include/fc/static_variant.hpp" bodystart="132" bodyend="-1"/>
       </memberdef>
-      </sectiondef>
-      <sectiondef kind="protected-type">
+    </sectiondef>
+    <sectiondef kind="protected-type">
       <memberdef kind="typedef" id="classfc_1_1static__variant_1a38b3a37de693251654e02a796402c37c" prot="protected" static="no">
         <templateparamlist>
           <param>
@@ -67,6 +70,7 @@
         <definition>using fc::static_variant&lt; Types &gt;::type_in_typelist =  std::enable_if_t&lt;typelist::index_of&lt;list, X&gt;() != -1&gt;</definition>
         <argsstring></argsstring>
         <name>type_in_typelist</name>
+        <qualifiedname>fc::static_variant::type_in_typelist</qualifiedname>
         <briefdescription>
         </briefdescription>
         <detaileddescription>
@@ -75,13 +79,14 @@
         </inbodydescription>
         <location file="libraries/fc/include/fc/static_variant.hpp" line="56" column="5" bodyfile="libraries/fc/include/fc/static_variant.hpp" bodystart="56" bodyend="-1"/>
       </memberdef>
-      </sectiondef>
-      <sectiondef kind="protected-attrib">
+    </sectiondef>
+    <sectiondef kind="protected-attrib">
       <memberdef kind="variable" id="classfc_1_1static__variant_1af7bccf217a452e1673051f613c6f844a" prot="protected" static="no" mutable="no">
         <type><ref refid="classfc_1_1static__variant_1aba87b38cb3bcf33da8b38323211fdcb7" kindref="member">tag_type</ref></type>
         <definition>tag_type fc::static_variant&lt; Types &gt;::_tag</definition>
         <argsstring></argsstring>
         <name>_tag</name>
+        <qualifiedname>fc::static_variant::_tag</qualifiedname>
         <briefdescription>
         </briefdescription>
         <detaileddescription>
@@ -95,6 +100,7 @@
         <definition>impl::dynamic_storage fc::static_variant&lt; Types &gt;::storage</definition>
         <argsstring></argsstring>
         <name>storage</name>
+        <qualifiedname>fc::static_variant::storage</qualifiedname>
         <briefdescription>
         </briefdescription>
         <detaileddescription>
@@ -103,8 +109,8 @@
         </inbodydescription>
         <location file="libraries/fc/include/fc/static_variant.hpp" line="59" column="27" bodyfile="libraries/fc/include/fc/static_variant.hpp" bodystart="59" bodyend="-1"/>
       </memberdef>
-      </sectiondef>
-      <sectiondef kind="protected-func">
+    </sectiondef>
+    <sectiondef kind="protected-func">
       <memberdef kind="function" id="classfc_1_1static__variant_1abd3a3e46a8f4558e5b0893a662415bf7" prot="protected" static="no" const="no" explicit="no" inline="yes" virt="non-virtual">
         <templateparamlist>
           <param>
@@ -119,6 +125,7 @@
         <definition>void fc::static_variant&lt; Types &gt;::init</definition>
         <argsstring>(const X &amp;x)</argsstring>
         <name>init</name>
+        <qualifiedname>fc::static_variant::init</qualifiedname>
         <param>
           <type>const X &amp;</type>
           <declname>x</declname>
@@ -145,6 +152,7 @@
         <definition>void fc::static_variant&lt; Types &gt;::init</definition>
         <argsstring>(X &amp;&amp;x)</argsstring>
         <name>init</name>
+        <qualifiedname>fc::static_variant::init</qualifiedname>
         <param>
           <type>X &amp;&amp;</type>
           <declname>x</declname>
@@ -162,6 +170,7 @@
         <definition>void fc::static_variant&lt; Types &gt;::init_from_tag</definition>
         <argsstring>(tag_type tag)</argsstring>
         <name>init_from_tag</name>
+        <qualifiedname>fc::static_variant::init_from_tag</qualifiedname>
         <param>
           <type><ref refid="classfc_1_1static__variant_1aba87b38cb3bcf33da8b38323211fdcb7" kindref="member">tag_type</ref></type>
           <declname>tag</declname>
@@ -179,6 +188,7 @@
         <definition>void fc::static_variant&lt; Types &gt;::clean</definition>
         <argsstring>()</argsstring>
         <name>clean</name>
+        <qualifiedname>fc::static_variant::clean</qualifiedname>
         <briefdescription>
         </briefdescription>
         <detaileddescription>
@@ -187,8 +197,8 @@
         </inbodydescription>
         <location file="libraries/fc/include/fc/static_variant.hpp" line="89" column="10" bodyfile="libraries/fc/include/fc/static_variant.hpp" bodystart="89" bodyend="96"/>
       </memberdef>
-      </sectiondef>
-      <sectiondef kind="public-static-func">
+    </sectiondef>
+    <sectiondef kind="public-static-func">
       <memberdef kind="function" id="classfc_1_1static__variant_1a2f48c6f1af1627152cda7373180c8680" prot="public" static="yes" const="no" explicit="no" inline="yes" virt="non-virtual">
         <templateparamlist>
           <param>
@@ -201,6 +211,7 @@
         <definition>static static_variant fc::static_variant&lt; Types &gt;::import_from</definition>
         <argsstring>(const static_variant&lt; Other... &gt; &amp;other)</argsstring>
         <name>import_from</name>
+        <qualifiedname>fc::static_variant::import_from</qualifiedname>
         <param>
           <type>const <ref refid="classfc_1_1static__variant" kindref="compound">static_variant</ref>&lt; Other... &gt; &amp;</type>
           <declname>other</declname>
@@ -226,6 +237,7 @@
         <definition>static static_variant fc::static_variant&lt; Types &gt;::import_from</definition>
         <argsstring>(static_variant&lt; Other... &gt; &amp;&amp;other)</argsstring>
         <name>import_from</name>
+        <qualifiedname>fc::static_variant::import_from</qualifiedname>
         <param>
           <type><ref refid="classfc_1_1static__variant" kindref="compound">static_variant</ref>&lt; Other... &gt; &amp;&amp;</type>
           <declname>other</declname>
@@ -249,6 +261,7 @@
         <definition>static visitor::result_type fc::static_variant&lt; Types &gt;::visit</definition>
         <argsstring>(tag_type tag, visitor &amp;v, void *data)</argsstring>
         <name>visit</name>
+        <qualifiedname>fc::static_variant::visit</qualifiedname>
         <param>
           <type><ref refid="classfc_1_1static__variant_1aba87b38cb3bcf33da8b38323211fdcb7" kindref="member">tag_type</ref></type>
           <declname>tag</declname>
@@ -279,6 +292,7 @@
         <definition>static visitor::result_type fc::static_variant&lt; Types &gt;::visit</definition>
         <argsstring>(tag_type tag, const visitor &amp;v, void *data)</argsstring>
         <name>visit</name>
+        <qualifiedname>fc::static_variant::visit</qualifiedname>
         <param>
           <type><ref refid="classfc_1_1static__variant_1aba87b38cb3bcf33da8b38323211fdcb7" kindref="member">tag_type</ref></type>
           <declname>tag</declname>
@@ -309,6 +323,7 @@
         <definition>static visitor::result_type fc::static_variant&lt; Types &gt;::visit</definition>
         <argsstring>(tag_type tag, visitor &amp;v, const void *data)</argsstring>
         <name>visit</name>
+        <qualifiedname>fc::static_variant::visit</qualifiedname>
         <param>
           <type><ref refid="classfc_1_1static__variant_1aba87b38cb3bcf33da8b38323211fdcb7" kindref="member">tag_type</ref></type>
           <declname>tag</declname>
@@ -339,6 +354,7 @@
         <definition>static visitor::result_type fc::static_variant&lt; Types &gt;::visit</definition>
         <argsstring>(tag_type tag, const visitor &amp;v, const void *data)</argsstring>
         <name>visit</name>
+        <qualifiedname>fc::static_variant::visit</qualifiedname>
         <param>
           <type><ref refid="classfc_1_1static__variant_1aba87b38cb3bcf33da8b38323211fdcb7" kindref="member">tag_type</ref></type>
           <declname>tag</declname>
@@ -364,6 +380,7 @@
         <definition>static constexpr size_t fc::static_variant&lt; Types &gt;::count</definition>
         <argsstring>()</argsstring>
         <name>count</name>
+        <qualifiedname>fc::static_variant::count</qualifiedname>
         <briefdescription>
         </briefdescription>
         <detaileddescription>
@@ -372,13 +389,14 @@
         </inbodydescription>
         <location file="libraries/fc/include/fc/static_variant.hpp" line="319" column="29" bodyfile="libraries/fc/include/fc/static_variant.hpp" bodystart="319" bodyend="319"/>
       </memberdef>
-      </sectiondef>
-      <sectiondef kind="public-func">
+    </sectiondef>
+    <sectiondef kind="public-func">
       <memberdef kind="function" id="classfc_1_1static__variant_1af150f40b5b3860e28be1ef0710dc9718" prot="public" static="no" const="no" explicit="no" inline="yes" virt="non-virtual">
         <type></type>
         <definition>fc::static_variant&lt; Types &gt;::static_variant</definition>
         <argsstring>()</argsstring>
         <name>static_variant</name>
+        <qualifiedname>fc::static_variant::static_variant</qualifiedname>
         <briefdescription>
         </briefdescription>
         <detaileddescription>
@@ -399,6 +417,7 @@
         <definition>fc::static_variant&lt; Types &gt;::static_variant</definition>
         <argsstring>(const static_variant&lt; Other... &gt; &amp;cpy)</argsstring>
         <name>static_variant</name>
+        <qualifiedname>fc::static_variant::static_variant</qualifiedname>
         <param>
           <type>const <ref refid="classfc_1_1static__variant" kindref="compound">static_variant</ref>&lt; Other... &gt; &amp;</type>
           <declname>cpy</declname>
@@ -416,6 +435,7 @@
         <definition>fc::static_variant&lt; Types &gt;::static_variant</definition>
         <argsstring>(const static_variant &amp;cpy)</argsstring>
         <name>static_variant</name>
+        <qualifiedname>fc::static_variant::static_variant</qualifiedname>
         <param>
           <type>const <ref refid="classfc_1_1static__variant" kindref="compound">static_variant</ref> &amp;</type>
           <declname>cpy</declname>
@@ -433,6 +453,7 @@
         <definition>fc::static_variant&lt; Types &gt;::static_variant</definition>
         <argsstring>(static_variant &amp;&amp;mv)</argsstring>
         <name>static_variant</name>
+        <qualifiedname>fc::static_variant::static_variant</qualifiedname>
         <param>
           <type><ref refid="classfc_1_1static__variant" kindref="compound">static_variant</ref> &amp;&amp;</type>
           <declname>mv</declname>
@@ -457,6 +478,7 @@
         <definition>fc::static_variant&lt; Types &gt;::static_variant</definition>
         <argsstring>(static_variant&lt; Other... &gt; &amp;&amp;mv)</argsstring>
         <name>static_variant</name>
+        <qualifiedname>fc::static_variant::static_variant</qualifiedname>
         <param>
           <type><ref refid="classfc_1_1static__variant" kindref="compound">static_variant</ref>&lt; Other... &gt; &amp;&amp;</type>
           <declname>mv</declname>
@@ -483,6 +505,7 @@
         <definition>fc::static_variant&lt; Types &gt;::static_variant</definition>
         <argsstring>(const X &amp;v)</argsstring>
         <name>static_variant</name>
+        <qualifiedname>fc::static_variant::static_variant</qualifiedname>
         <param>
           <type>const X &amp;</type>
           <declname>v</declname>
@@ -509,6 +532,7 @@
         <definition>fc::static_variant&lt; Types &gt;::static_variant</definition>
         <argsstring>(X &amp;&amp;v)</argsstring>
         <name>static_variant</name>
+        <qualifiedname>fc::static_variant::static_variant</qualifiedname>
         <param>
           <type>X &amp;&amp;</type>
           <declname>v</declname>
@@ -526,6 +550,7 @@
         <definition>fc::static_variant&lt; Types &gt;::~static_variant</definition>
         <argsstring>()</argsstring>
         <name>~static_variant</name>
+        <qualifiedname>fc::static_variant::~static_variant</qualifiedname>
         <briefdescription>
         </briefdescription>
         <detaileddescription>
@@ -534,7 +559,7 @@
         </inbodydescription>
         <location file="libraries/fc/include/fc/static_variant.hpp" line="197" column="5" bodyfile="libraries/fc/include/fc/static_variant.hpp" bodystart="197" bodyend="199"/>
       </memberdef>
-      <memberdef kind="function" id="classfc_1_1static__variant_1a32f2b7544df5c070ac8d4c935fe9036c" prot="public" static="no" const="no" explicit="no" inline="yes" virt="non-virtual">
+      <memberdef kind="function" id="classfc_1_1static__variant_1af17ad0db2104fffc219c9176aa8efea5" prot="public" static="no" const="no" explicit="no" inline="yes" virt="non-virtual">
         <templateparamlist>
           <param>
             <type>typename X</type>
@@ -545,9 +570,10 @@
           </param>
         </templateparamlist>
         <type><ref refid="classfc_1_1static__variant" kindref="compound">static_variant</ref> &amp;</type>
-        <definition>static_variant&amp; fc::static_variant&lt; Types &gt;::operator=</definition>
+        <definition>static_variant &amp; fc::static_variant&lt; Types &gt;::operator=</definition>
         <argsstring>(const X &amp;v)</argsstring>
         <name>operator=</name>
+        <qualifiedname>fc::static_variant::operator=</qualifiedname>
         <param>
           <type>const X &amp;</type>
           <declname>v</declname>
@@ -560,11 +586,12 @@
         </inbodydescription>
         <location file="libraries/fc/include/fc/static_variant.hpp" line="202" column="20" bodyfile="libraries/fc/include/fc/static_variant.hpp" bodystart="202" bodyend="206"/>
       </memberdef>
-      <memberdef kind="function" id="classfc_1_1static__variant_1aba7bff21c84651e5c173e83970e89068" prot="public" static="no" const="no" explicit="no" inline="yes" virt="non-virtual">
+      <memberdef kind="function" id="classfc_1_1static__variant_1a9d59140e95dfa9fe6fdf9cde77b87f98" prot="public" static="no" const="no" explicit="no" inline="yes" virt="non-virtual">
         <type><ref refid="classfc_1_1static__variant" kindref="compound">static_variant</ref> &amp;</type>
-        <definition>static_variant&amp; fc::static_variant&lt; Types &gt;::operator=</definition>
+        <definition>static_variant &amp; fc::static_variant&lt; Types &gt;::operator=</definition>
         <argsstring>(const static_variant &amp;v)</argsstring>
         <name>operator=</name>
+        <qualifiedname>fc::static_variant::operator=</qualifiedname>
         <param>
           <type>const <ref refid="classfc_1_1static__variant" kindref="compound">static_variant</ref> &amp;</type>
           <declname>v</declname>
@@ -577,11 +604,12 @@
         </inbodydescription>
         <location file="libraries/fc/include/fc/static_variant.hpp" line="207" column="20" bodyfile="libraries/fc/include/fc/static_variant.hpp" bodystart="207" bodyend="215"/>
       </memberdef>
-      <memberdef kind="function" id="classfc_1_1static__variant_1abd8fecdd03a65f1045cdac2875eddd88" prot="public" static="no" const="no" explicit="no" inline="yes" virt="non-virtual">
+      <memberdef kind="function" id="classfc_1_1static__variant_1a52af6e7e54aa38f5f8d90fbec5d85ff6" prot="public" static="no" const="no" explicit="no" inline="yes" virt="non-virtual">
         <type><ref refid="classfc_1_1static__variant" kindref="compound">static_variant</ref> &amp;</type>
-        <definition>static_variant&amp; fc::static_variant&lt; Types &gt;::operator=</definition>
+        <definition>static_variant &amp; fc::static_variant&lt; Types &gt;::operator=</definition>
         <argsstring>(static_variant &amp;&amp;v)</argsstring>
         <name>operator=</name>
+        <qualifiedname>fc::static_variant::operator=</qualifiedname>
         <param>
           <type><ref refid="classfc_1_1static__variant" kindref="compound">static_variant</ref> &amp;&amp;</type>
           <declname>v</declname>
@@ -594,7 +622,7 @@
         </inbodydescription>
         <location file="libraries/fc/include/fc/static_variant.hpp" line="216" column="20" bodyfile="libraries/fc/include/fc/static_variant.hpp" bodystart="216" bodyend="224"/>
       </memberdef>
-      <memberdef kind="function" id="classfc_1_1static__variant_1a9dc9edbccc8adc738c5f86dff8fdfc62" prot="public" static="no" const="no" explicit="no" inline="yes" virt="non-virtual">
+      <memberdef kind="function" id="classfc_1_1static__variant_1a754ccce103476fd8cf801e4e82f50eb7" prot="public" static="no" const="no" explicit="no" inline="yes" virt="non-virtual">
         <templateparamlist>
           <param>
             <type>typename X</type>
@@ -605,9 +633,10 @@
           </param>
         </templateparamlist>
         <type>X &amp;</type>
-        <definition>X&amp; fc::static_variant&lt; Types &gt;::get</definition>
+        <definition>X &amp; fc::static_variant&lt; Types &gt;::get</definition>
         <argsstring>()</argsstring>
         <name>get</name>
+        <qualifiedname>fc::static_variant::get</qualifiedname>
         <briefdescription>
         </briefdescription>
         <detaileddescription>
@@ -616,7 +645,7 @@
         </inbodydescription>
         <location file="libraries/fc/include/fc/static_variant.hpp" line="236" column="7" bodyfile="libraries/fc/include/fc/static_variant.hpp" bodystart="236" bodyend="244"/>
       </memberdef>
-      <memberdef kind="function" id="classfc_1_1static__variant_1a483073cdc1ddcb54c05cb05685356be0" prot="public" static="no" const="yes" explicit="no" inline="yes" virt="non-virtual">
+      <memberdef kind="function" id="classfc_1_1static__variant_1a8965c51e511dd445777f820f2505b89b" prot="public" static="no" const="yes" explicit="no" inline="yes" virt="non-virtual">
         <templateparamlist>
           <param>
             <type>typename X</type>
@@ -627,9 +656,10 @@
           </param>
         </templateparamlist>
         <type>const X &amp;</type>
-        <definition>const X&amp; fc::static_variant&lt; Types &gt;::get</definition>
+        <definition>const X &amp; fc::static_variant&lt; Types &gt;::get</definition>
         <argsstring>() const</argsstring>
         <name>get</name>
+        <qualifiedname>fc::static_variant::get</qualifiedname>
         <briefdescription>
         </briefdescription>
         <detaileddescription>
@@ -648,6 +678,7 @@
         <definition>visitor::result_type fc::static_variant&lt; Types &gt;::visit</definition>
         <argsstring>(visitor &amp;v)</argsstring>
         <name>visit</name>
+        <qualifiedname>fc::static_variant::visit</qualifiedname>
         <param>
           <type>visitor &amp;</type>
           <declname>v</declname>
@@ -670,6 +701,7 @@
         <definition>visitor::result_type fc::static_variant&lt; Types &gt;::visit</definition>
         <argsstring>(const visitor &amp;v)</argsstring>
         <name>visit</name>
+        <qualifiedname>fc::static_variant::visit</qualifiedname>
         <param>
           <type>const visitor &amp;</type>
           <declname>v</declname>
@@ -692,6 +724,7 @@
         <definition>visitor::result_type fc::static_variant&lt; Types &gt;::visit</definition>
         <argsstring>(visitor &amp;v) const</argsstring>
         <name>visit</name>
+        <qualifiedname>fc::static_variant::visit</qualifiedname>
         <param>
           <type>visitor &amp;</type>
           <declname>v</declname>
@@ -714,6 +747,7 @@
         <definition>visitor::result_type fc::static_variant&lt; Types &gt;::visit</definition>
         <argsstring>(const visitor &amp;v) const</argsstring>
         <name>visit</name>
+        <qualifiedname>fc::static_variant::visit</qualifiedname>
         <param>
           <type>const visitor &amp;</type>
           <declname>v</declname>
@@ -731,6 +765,7 @@
         <definition>void fc::static_variant&lt; Types &gt;::set_which</definition>
         <argsstring>(tag_type tag)</argsstring>
         <name>set_which</name>
+        <qualifiedname>fc::static_variant::set_which</qualifiedname>
         <param>
           <type><ref refid="classfc_1_1static__variant_1aba87b38cb3bcf33da8b38323211fdcb7" kindref="member">tag_type</ref></type>
           <declname>tag</declname>
@@ -748,6 +783,7 @@
         <definition>tag_type fc::static_variant&lt; Types &gt;::which</definition>
         <argsstring>() const</argsstring>
         <name>which</name>
+        <qualifiedname>fc::static_variant::which</qualifiedname>
         <briefdescription>
         </briefdescription>
         <detaileddescription>
@@ -766,6 +802,7 @@
         <definition>bool fc::static_variant&lt; Types &gt;::is_type</definition>
         <argsstring>() const</argsstring>
         <name>is_type</name>
+        <qualifiedname>fc::static_variant::is_type</qualifiedname>
         <briefdescription>
         </briefdescription>
         <detaileddescription>
@@ -774,13 +811,14 @@
         </inbodydescription>
         <location file="libraries/fc/include/fc/static_variant.hpp" line="332" column="10" bodyfile="libraries/fc/include/fc/static_variant.hpp" bodystart="332" bodyend="332"/>
       </memberdef>
-      </sectiondef>
-      <sectiondef kind="friend">
+    </sectiondef>
+    <sectiondef kind="friend">
       <memberdef kind="friend" id="classfc_1_1static__variant_1a4f8bf4c32a2bf2ce7c91a81a1fcd3b8c" prot="public" static="no" const="no" explicit="no" inline="yes" virt="non-virtual">
-        <type>friend bool</type>
+        <type>bool</type>
         <definition>bool operator==</definition>
         <argsstring>(const static_variant &amp;a, const static_variant &amp;b)</argsstring>
         <name>operator==</name>
+        <qualifiedname>fc::static_variant::operator==</qualifiedname>
         <param>
           <type>const <ref refid="classfc_1_1static__variant" kindref="compound">static_variant</ref> &amp;</type>
           <declname>a</declname>
@@ -797,12 +835,16 @@
         </inbodydescription>
         <location file="libraries/fc/include/fc/static_variant.hpp" line="226" column="17" bodyfile="libraries/fc/include/fc/static_variant.hpp" bodystart="226" bodyend="233"/>
       </memberdef>
-      </sectiondef>
+    </sectiondef>
     <briefdescription>
     </briefdescription>
     <detaileddescription>
     </detaileddescription>
     <collaborationgraph>
+      <node id="2">
+        <label>fc::impl::dynamic_storage</label>
+        <link refid="classfc_1_1impl_1_1dynamic__storage"/>
+      </node>
       <node id="1">
         <label>fc::static_variant&lt; Types &gt;</label>
         <link refid="classfc_1_1static__variant"/>
@@ -810,19 +852,15 @@
           <edgelabel>storage</edgelabel>
         </childnode>
       </node>
-      <node id="2">
-        <label>fc::impl::dynamic_storage</label>
-        <link refid="classfc_1_1impl_1_1dynamic__storage"/>
-      </node>
     </collaborationgraph>
-    <location file="libraries/fc/include/fc/io/raw_fwd.hpp" line="27" column="14" bodyfile="libraries/fc/include/fc/io/raw_fwd.hpp" bodystart="27" bodyend="-1"/>
+    <location file="libraries/fc/include/fc/static_variant.hpp" line="44" column="1" bodyfile="libraries/fc/include/fc/static_variant.hpp" bodystart="44" bodyend="333"/>
     <listofallmembers>
       <member refid="classfc_1_1static__variant_1af7bccf217a452e1673051f613c6f844a" prot="protected" virt="non-virtual"><scope>fc::static_variant</scope><name>_tag</name></member>
       <member refid="classfc_1_1static__variant_1a53f125b737e8ea2c32e11b9614baebc5" prot="protected" virt="non-virtual"><scope>fc::static_variant</scope><name>clean</name></member>
       <member refid="classfc_1_1static__variant_1a4619c2fb92a1ee1b5ba992a2175e868b" prot="public" virt="non-virtual"><scope>fc::static_variant</scope><name>count</name></member>
       <member refid="classfc_1_1static__variant_1af88f7f04dd15f07ade8335a911542561" prot="public" virt="non-virtual"><scope>fc::static_variant</scope><name>flat_set_type</name></member>
-      <member refid="classfc_1_1static__variant_1a9dc9edbccc8adc738c5f86dff8fdfc62" prot="public" virt="non-virtual"><scope>fc::static_variant</scope><name>get</name></member>
-      <member refid="classfc_1_1static__variant_1a483073cdc1ddcb54c05cb05685356be0" prot="public" virt="non-virtual"><scope>fc::static_variant</scope><name>get</name></member>
+      <member refid="classfc_1_1static__variant_1a754ccce103476fd8cf801e4e82f50eb7" prot="public" virt="non-virtual"><scope>fc::static_variant</scope><name>get</name></member>
+      <member refid="classfc_1_1static__variant_1a8965c51e511dd445777f820f2505b89b" prot="public" virt="non-virtual"><scope>fc::static_variant</scope><name>get</name></member>
       <member refid="classfc_1_1static__variant_1a2f48c6f1af1627152cda7373180c8680" prot="public" virt="non-virtual"><scope>fc::static_variant</scope><name>import_from</name></member>
       <member refid="classfc_1_1static__variant_1ac3c523426f6d203b8da7f64802f58275" prot="public" virt="non-virtual"><scope>fc::static_variant</scope><name>import_from</name></member>
       <member refid="classfc_1_1static__variant_1abd3a3e46a8f4558e5b0893a662415bf7" prot="protected" virt="non-virtual"><scope>fc::static_variant</scope><name>init</name></member>
@@ -830,9 +868,9 @@
       <member refid="classfc_1_1static__variant_1a7e3fa4109db2099c03f2ab3b954b8660" prot="protected" virt="non-virtual"><scope>fc::static_variant</scope><name>init_from_tag</name></member>
       <member refid="classfc_1_1static__variant_1a38c5425760ec21725f8fb9c2018b3cb7" prot="public" virt="non-virtual"><scope>fc::static_variant</scope><name>is_type</name></member>
       <member refid="classfc_1_1static__variant_1a03ad0667ee25a15d94667b7d3c7604ed" prot="public" virt="non-virtual"><scope>fc::static_variant</scope><name>list</name></member>
-      <member refid="classfc_1_1static__variant_1a32f2b7544df5c070ac8d4c935fe9036c" prot="public" virt="non-virtual"><scope>fc::static_variant</scope><name>operator=</name></member>
-      <member refid="classfc_1_1static__variant_1aba7bff21c84651e5c173e83970e89068" prot="public" virt="non-virtual"><scope>fc::static_variant</scope><name>operator=</name></member>
-      <member refid="classfc_1_1static__variant_1abd8fecdd03a65f1045cdac2875eddd88" prot="public" virt="non-virtual"><scope>fc::static_variant</scope><name>operator=</name></member>
+      <member refid="classfc_1_1static__variant_1af17ad0db2104fffc219c9176aa8efea5" prot="public" virt="non-virtual"><scope>fc::static_variant</scope><name>operator=</name></member>
+      <member refid="classfc_1_1static__variant_1a9d59140e95dfa9fe6fdf9cde77b87f98" prot="public" virt="non-virtual"><scope>fc::static_variant</scope><name>operator=</name></member>
+      <member refid="classfc_1_1static__variant_1a52af6e7e54aa38f5f8d90fbec5d85ff6" prot="public" virt="non-virtual"><scope>fc::static_variant</scope><name>operator=</name></member>
       <member refid="classfc_1_1static__variant_1a4f8bf4c32a2bf2ce7c91a81a1fcd3b8c" prot="public" virt="non-virtual"><scope>fc::static_variant</scope><name>operator==</name></member>
       <member refid="classfc_1_1static__variant_1a00a7b4405889f8c91024b884f47540fb" prot="public" virt="non-virtual"><scope>fc::static_variant</scope><name>set_which</name></member>
       <member refid="classfc_1_1static__variant_1af150f40b5b3860e28be1ef0710dc9718" prot="public" virt="non-virtual"><scope>fc::static_variant</scope><name>static_variant</name></member>

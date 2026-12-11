@@ -1,15 +1,16 @@
 <?xml version='1.0' encoding='UTF-8' standalone='no'?>
-<doxygen xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="compound.xsd" version="1.8.17">
+<doxygen xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="compound.xsd" version="1.9.8" xml:lang="en-US">
   <compounddef id="classfc_1_1temp__file" kind="class" language="C++" prot="public">
     <compoundname>fc::temp_file</compoundname>
     <basecompoundref refid="classfc_1_1temp__file__base" prot="public" virt="non-virtual">fc::temp_file_base</basecompoundref>
     <includes refid="filesystem_8hpp" local="no">filesystem.hpp</includes>
-      <sectiondef kind="public-func">
+    <sectiondef kind="public-func">
       <memberdef kind="function" id="classfc_1_1temp__file_1a37fddc3a8cb16677958faa273501bcf9" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
         <type></type>
         <definition>fc::temp_file::temp_file</definition>
         <argsstring>(temp_file &amp;&amp;other)</argsstring>
         <name>temp_file</name>
+        <qualifiedname>fc::temp_file::temp_file</qualifiedname>
         <param>
           <type><ref refid="classfc_1_1temp__file" kindref="compound">temp_file</ref> &amp;&amp;</type>
           <declname>other</declname>
@@ -27,6 +28,7 @@
         <definition>temp_file &amp; fc::temp_file::operator=</definition>
         <argsstring>(temp_file &amp;&amp;other)</argsstring>
         <name>operator=</name>
+        <qualifiedname>fc::temp_file::operator=</qualifiedname>
         <param>
           <type><ref refid="classfc_1_1temp__file" kindref="compound">temp_file</ref> &amp;&amp;</type>
           <declname>other</declname>
@@ -44,6 +46,7 @@
         <definition>fc::temp_file::temp_file</definition>
         <argsstring>(const fc::path &amp;tempFolder=fc::temp_directory_path(), bool create=false)</argsstring>
         <name>temp_file</name>
+        <qualifiedname>fc::temp_file::temp_file</qualifiedname>
         <param>
           <type>const <ref refid="classfc_1_1path" kindref="compound">fc::path</ref> &amp;</type>
           <declname>tempFolder</declname>
@@ -62,25 +65,31 @@
         </inbodydescription>
         <location file="libraries/fc/include/fc/filesystem.hpp" line="216" column="6" bodyfile="libraries/fc/src/filesystem.cpp" bodystart="364" bodyend="376"/>
       </memberdef>
-      </sectiondef>
+    </sectiondef>
     <briefdescription>
     </briefdescription>
     <detaileddescription>
 <para>Class which creates a temporary directory inside an existing temporary directory. </para>
     </detaileddescription>
     <inheritancegraph>
-      <node id="2">
-        <label>fc::temp_file_base</label>
-        <link refid="classfc_1_1temp__file__base"/>
-      </node>
       <node id="1">
         <label>fc::temp_file</label>
         <link refid="classfc_1_1temp__file"/>
         <childnode refid="2" relation="public-inheritance">
         </childnode>
       </node>
+      <node id="2">
+        <label>fc::temp_file_base</label>
+        <link refid="classfc_1_1temp__file__base"/>
+      </node>
     </inheritancegraph>
     <collaborationgraph>
+      <node id="1">
+        <label>fc::temp_file</label>
+        <link refid="classfc_1_1temp__file"/>
+        <childnode refid="2" relation="public-inheritance">
+        </childnode>
+      </node>
       <node id="2">
         <label>fc::temp_file_base</label>
         <link refid="classfc_1_1temp__file__base"/>
@@ -88,18 +97,12 @@
           <edgelabel>_path</edgelabel>
         </childnode>
       </node>
-      <node id="1">
-        <label>fc::temp_file</label>
-        <link refid="classfc_1_1temp__file"/>
-        <childnode refid="2" relation="public-inheritance">
-        </childnode>
-      </node>
       <node id="3">
         <label>fc::optional&lt; fc::path &gt;</label>
         <link refid="classfc_1_1optional"/>
       </node>
     </collaborationgraph>
-    <location file="libraries/fc/include/fc/filesystem.hpp" line="212" column="1" bodyfile="libraries/fc/include/fc/filesystem.hpp" bodystart="211" bodyend="217"/>
+    <location file="libraries/fc/include/fc/filesystem.hpp" line="211" column="3" bodyfile="libraries/fc/include/fc/filesystem.hpp" bodystart="212" bodyend="217"/>
     <listofallmembers>
       <member refid="classfc_1_1temp__file__base_1a69e1eb6507b6d0a7fef8280235cbe0bd" prot="protected" virt="non-virtual"><scope>fc::temp_file</scope><name>_path</name></member>
       <member refid="classfc_1_1temp__file__base_1acaeded53c182bd84c6f76ebbf38f76ce" prot="public" virt="non-virtual"><scope>fc::temp_file</scope><name>operator bool</name></member>

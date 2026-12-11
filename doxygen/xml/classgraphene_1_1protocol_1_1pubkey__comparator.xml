@@ -1,14 +1,15 @@
 <?xml version='1.0' encoding='UTF-8' standalone='no'?>
-<doxygen xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="compound.xsd" version="1.8.17">
+<doxygen xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="compound.xsd" version="1.9.8" xml:lang="en-US">
   <compounddef id="classgraphene_1_1protocol_1_1pubkey__comparator" kind="class" language="C++" prot="public">
     <compoundname>graphene::protocol::pubkey_comparator</compoundname>
     <includes refid="protocol_2include_2graphene_2protocol_2types_8hpp" local="no">types.hpp</includes>
-      <sectiondef kind="public-func">
+    <sectiondef kind="public-func">
       <memberdef kind="function" id="classgraphene_1_1protocol_1_1pubkey__comparator_1a75fca3011f03e7eaf88cbfb1ed4b4535" prot="public" static="no" const="yes" explicit="no" inline="yes" virt="non-virtual">
         <type>bool</type>
         <definition>bool graphene::protocol::pubkey_comparator::operator()</definition>
         <argsstring>(const public_key_type &amp;a, const public_key_type &amp;b) const</argsstring>
         <name>operator()</name>
+        <qualifiedname>graphene::protocol::pubkey_comparator::operator()</qualifiedname>
         <param>
           <type>const <ref refid="structgraphene_1_1protocol_1_1public__key__type" kindref="compound">public_key_type</ref> &amp;</type>
           <declname>a</declname>
@@ -25,12 +26,12 @@
         </inbodydescription>
         <location file="libraries/protocol/include/graphene/protocol/types.hpp" line="334" column="17" bodyfile="libraries/protocol/include/graphene/protocol/types.hpp" bodystart="334" bodyend="336"/>
       </memberdef>
-      </sectiondef>
+    </sectiondef>
     <briefdescription>
     </briefdescription>
     <detaileddescription>
     </detaileddescription>
-    <location file="libraries/protocol/include/graphene/protocol/types.hpp" line="332" column="24" bodyfile="libraries/protocol/include/graphene/protocol/types.hpp" bodystart="332" bodyend="337"/>
+    <location file="libraries/protocol/include/graphene/protocol/types.hpp" line="332" column="1" bodyfile="libraries/protocol/include/graphene/protocol/types.hpp" bodystart="332" bodyend="337"/>
     <listofallmembers>
       <member refid="classgraphene_1_1protocol_1_1pubkey__comparator_1a75fca3011f03e7eaf88cbfb1ed4b4535" prot="public" virt="non-virtual"><scope>graphene::protocol::pubkey_comparator</scope><name>operator()</name></member>
     </listofallmembers>

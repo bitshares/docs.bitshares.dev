@@ -1,16 +1,17 @@
 <?xml version='1.0' encoding='UTF-8' standalone='no'?>
-<doxygen xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="compound.xsd" version="1.8.17">
+<doxygen xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="compound.xsd" version="1.9.8" xml:lang="en-US">
   <compounddef id="structgraphene_1_1protocol_1_1htlc__refund__operation" kind="struct" language="C++" prot="public">
     <compoundname>graphene::protocol::htlc_refund_operation</compoundname>
     <basecompoundref refid="structgraphene_1_1protocol_1_1base__operation" prot="public" virt="non-virtual">graphene::protocol::base_operation</basecompoundref>
     <includes refid="htlc_8hpp" local="no">htlc.hpp</includes>
     <innerclass refid="structgraphene_1_1protocol_1_1htlc__refund__operation_1_1fee__params__t" prot="public">graphene::protocol::htlc_refund_operation::fee_params_t</innerclass>
-      <sectiondef kind="public-attrib">
+    <sectiondef kind="public-attrib">
       <memberdef kind="variable" id="structgraphene_1_1protocol_1_1htlc__refund__operation_1a44850b460f90196d4db37cdcb919ba1e" prot="public" static="no" mutable="no">
         <type><ref refid="structgraphene_1_1protocol_1_1asset" kindref="compound">asset</ref></type>
         <definition>asset graphene::protocol::htlc_refund_operation::fee</definition>
         <argsstring></argsstring>
         <name>fee</name>
+        <qualifiedname>graphene::protocol::htlc_refund_operation::fee</qualifiedname>
         <briefdescription>
         </briefdescription>
         <detaileddescription>
@@ -24,6 +25,7 @@
         <definition>htlc_id_type graphene::protocol::htlc_refund_operation::htlc_id</definition>
         <argsstring></argsstring>
         <name>htlc_id</name>
+        <qualifiedname>graphene::protocol::htlc_refund_operation::htlc_id</qualifiedname>
         <briefdescription>
         </briefdescription>
         <detaileddescription>
@@ -37,6 +39,7 @@
         <definition>account_id_type graphene::protocol::htlc_refund_operation::to</definition>
         <argsstring></argsstring>
         <name>to</name>
+        <qualifiedname>graphene::protocol::htlc_refund_operation::to</qualifiedname>
         <briefdescription>
         </briefdescription>
         <detaileddescription>
@@ -50,6 +53,7 @@
         <definition>account_id_type graphene::protocol::htlc_refund_operation::original_htlc_recipient</definition>
         <argsstring></argsstring>
         <name>original_htlc_recipient</name>
+        <qualifiedname>graphene::protocol::htlc_refund_operation::original_htlc_recipient</qualifiedname>
         <briefdescription>
         </briefdescription>
         <detaileddescription>
@@ -63,19 +67,21 @@
         <definition>asset graphene::protocol::htlc_refund_operation::htlc_amount</definition>
         <argsstring></argsstring>
         <name>htlc_amount</name>
+        <qualifiedname>graphene::protocol::htlc_refund_operation::htlc_amount</qualifiedname>
         <briefdescription>
         </briefdescription>
         <detaileddescription>
         </detaileddescription>
         <inbodydescription>
         </inbodydescription>
-        <location file="libraries/protocol/include/graphene/protocol/htlc.hpp" line="210" column="16" bodyfile="libraries/protocol/include/graphene/protocol/htlc.hpp" bodystart="209" bodyend="-1"/>
+        <location file="libraries/protocol/include/graphene/protocol/htlc.hpp" line="210" column="16" bodyfile="libraries/protocol/include/graphene/protocol/htlc.hpp" bodystart="210" bodyend="-1"/>
       </memberdef>
       <memberdef kind="variable" id="structgraphene_1_1protocol_1_1htlc__refund__operation_1aa8ada827521aeeebcb0ae851671667d6" prot="public" static="no" mutable="no">
         <type><ref refid="namespacegraphene_1_1protocol_1a8edbef4035c72a541a106ad51d004606" kindref="member">htlc_hash</ref></type>
         <definition>htlc_hash graphene::protocol::htlc_refund_operation::htlc_preimage_hash</definition>
         <argsstring></argsstring>
         <name>htlc_preimage_hash</name>
+        <qualifiedname>graphene::protocol::htlc_refund_operation::htlc_preimage_hash</qualifiedname>
         <briefdescription>
         </briefdescription>
         <detaileddescription>
@@ -89,6 +95,7 @@
         <definition>uint16_t graphene::protocol::htlc_refund_operation::htlc_preimage_size</definition>
         <argsstring></argsstring>
         <name>htlc_preimage_size</name>
+        <qualifiedname>graphene::protocol::htlc_refund_operation::htlc_preimage_size</qualifiedname>
         <briefdescription>
         </briefdescription>
         <detaileddescription>
@@ -97,13 +104,14 @@
         </inbodydescription>
         <location file="libraries/protocol/include/graphene/protocol/htlc.hpp" line="212" column="19" bodyfile="libraries/protocol/include/graphene/protocol/htlc.hpp" bodystart="212" bodyend="-1"/>
       </memberdef>
-      </sectiondef>
-      <sectiondef kind="public-func">
+    </sectiondef>
+    <sectiondef kind="public-func">
       <memberdef kind="function" id="structgraphene_1_1protocol_1_1htlc__refund__operation_1a9ac16fac899ee8e7d563b221e8d41e19" prot="public" static="no" const="no" explicit="no" inline="yes" virt="non-virtual">
         <type></type>
         <definition>graphene::protocol::htlc_refund_operation::htlc_refund_operation</definition>
         <argsstring>()</argsstring>
         <name>htlc_refund_operation</name>
+        <qualifiedname>graphene::protocol::htlc_refund_operation::htlc_refund_operation</qualifiedname>
         <briefdescription>
         </briefdescription>
         <detaileddescription>
@@ -117,6 +125,7 @@
         <definition>graphene::protocol::htlc_refund_operation::htlc_refund_operation</definition>
         <argsstring>(const htlc_id_type &amp;htlc_id, const account_id_type &amp;htlc_from, const account_id_type &amp;htlc_to, const asset &amp;amount, const htlc_hash &amp;preimage_hash, uint16_t preimage_size)</argsstring>
         <name>htlc_refund_operation</name>
+        <qualifiedname>graphene::protocol::htlc_refund_operation::htlc_refund_operation</qualifiedname>
         <param>
           <type>const htlc_id_type &amp;</type>
           <declname>htlc_id</declname>
@@ -154,6 +163,7 @@
         <definition>account_id_type graphene::protocol::htlc_refund_operation::fee_payer</definition>
         <argsstring>() const</argsstring>
         <name>fee_payer</name>
+        <qualifiedname>graphene::protocol::htlc_refund_operation::fee_payer</qualifiedname>
         <briefdescription>
         </briefdescription>
         <detaileddescription>
@@ -167,6 +177,7 @@
         <definition>void graphene::protocol::htlc_refund_operation::validate</definition>
         <argsstring>() const</argsstring>
         <name>validate</name>
+        <qualifiedname>graphene::protocol::htlc_refund_operation::validate</qualifiedname>
         <reimplements refid="structgraphene_1_1protocol_1_1base__operation_1a23d617a6fa0921d3f5b51dd5167e7a29">validate</reimplements>
         <briefdescription>
         </briefdescription>
@@ -181,6 +192,7 @@
         <definition>share_type graphene::protocol::htlc_refund_operation::calculate_fee</definition>
         <argsstring>(const fee_params_t &amp;k) const</argsstring>
         <name>calculate_fee</name>
+        <qualifiedname>graphene::protocol::htlc_refund_operation::calculate_fee</qualifiedname>
         <param>
           <type>const <ref refid="structgraphene_1_1protocol_1_1htlc__refund__operation_1_1fee__params__t" kindref="compound">fee_params_t</ref> &amp;</type>
           <declname>k</declname>
@@ -199,6 +211,7 @@
         <definition>account_id_type graphene::protocol::htlc_refund_operation::htlc_from</definition>
         <argsstring>() const</argsstring>
         <name>htlc_from</name>
+        <qualifiedname>graphene::protocol::htlc_refund_operation::htlc_from</qualifiedname>
         <briefdescription>
         </briefdescription>
         <detaileddescription>
@@ -212,6 +225,7 @@
         <definition>account_id_type graphene::protocol::htlc_refund_operation::htlc_to</definition>
         <argsstring>() const</argsstring>
         <name>htlc_to</name>
+        <qualifiedname>graphene::protocol::htlc_refund_operation::htlc_to</qualifiedname>
         <briefdescription>
         </briefdescription>
         <detaileddescription>
@@ -220,24 +234,46 @@
         </inbodydescription>
         <location file="libraries/protocol/include/graphene/protocol/htlc.hpp" line="209" column="26" bodyfile="libraries/protocol/include/graphene/protocol/htlc.hpp" bodystart="209" bodyend="209"/>
       </memberdef>
-      </sectiondef>
+    </sectiondef>
     <briefdescription>
     </briefdescription>
     <detaileddescription>
     </detaileddescription>
     <inheritancegraph>
+      <node id="2">
+        <label>graphene::protocol::base_operation</label>
+        <link refid="structgraphene_1_1protocol_1_1base__operation"/>
+      </node>
       <node id="1">
         <label>graphene::protocol::htlc_refund_operation</label>
         <link refid="structgraphene_1_1protocol_1_1htlc__refund__operation"/>
         <childnode refid="2" relation="public-inheritance">
         </childnode>
       </node>
+    </inheritancegraph>
+    <collaborationgraph>
+      <node id="8">
+        <label>fc::impl::dynamic_storage</label>
+        <link refid="classfc_1_1impl_1_1dynamic__storage"/>
+      </node>
+      <node id="5">
+        <label>fc::safe_base&lt; T, &gt;</label>
+        <link refid="structfc_1_1safe__base"/>
+      </node>
+      <node id="6">
+        <label>account_id_type</label>
+      </node>
+      <node id="3">
+        <label>graphene::protocol::asset</label>
+        <link refid="structgraphene_1_1protocol_1_1asset"/>
+        <childnode refid="4" relation="usage">
+          <edgelabel>amount</edgelabel>
+        </childnode>
+      </node>
       <node id="2">
         <label>graphene::protocol::base_operation</label>
         <link refid="structgraphene_1_1protocol_1_1base__operation"/>
       </node>
-    </inheritancegraph>
-    <collaborationgraph>
       <node id="1">
         <label>graphene::protocol::htlc_refund_operation</label>
         <link refid="structgraphene_1_1protocol_1_1htlc__refund__operation"/>
@@ -255,9 +291,11 @@
           <edgelabel>htlc_preimage_hash</edgelabel>
         </childnode>
       </node>
-      <node id="5">
-        <label>fc::safe_base&lt; int64_t &gt;</label>
-        <link refid="structfc_1_1safe__base"/>
+      <node id="4">
+        <label>fc::safe&lt; int64_t &gt;</label>
+        <link refid="structfc_1_1safe"/>
+        <childnode refid="5" relation="public-inheritance">
+        </childnode>
       </node>
       <node id="7">
         <label>fc::static_variant&lt; htlc_algo_ripemd160, htlc_algo_sha1, htlc_algo_sha256, htlc_algo_hash160 &gt;</label>
@@ -266,32 +304,8 @@
           <edgelabel>storage</edgelabel>
         </childnode>
       </node>
-      <node id="6">
-        <label>account_id_type</label>
-      </node>
-      <node id="4">
-        <label>fc::safe&lt; int64_t &gt;</label>
-        <link refid="structfc_1_1safe"/>
-        <childnode refid="5" relation="public-inheritance">
-        </childnode>
-      </node>
-      <node id="2">
-        <label>graphene::protocol::base_operation</label>
-        <link refid="structgraphene_1_1protocol_1_1base__operation"/>
-      </node>
-      <node id="3">
-        <label>graphene::protocol::asset</label>
-        <link refid="structgraphene_1_1protocol_1_1asset"/>
-        <childnode refid="4" relation="usage">
-          <edgelabel>amount</edgelabel>
-        </childnode>
-      </node>
-      <node id="8">
-        <label>fc::impl::dynamic_storage</label>
-        <link refid="classfc_1_1impl_1_1dynamic__storage"/>
-      </node>
     </collaborationgraph>
-    <location file="libraries/protocol/include/graphene/protocol/htlc.hpp" line="188" column="1" bodyfile="libraries/protocol/include/graphene/protocol/htlc.hpp" bodystart="187" bodyend="213"/>
+    <location file="libraries/protocol/include/graphene/protocol/htlc.hpp" line="187" column="7" bodyfile="libraries/protocol/include/graphene/protocol/htlc.hpp" bodystart="188" bodyend="213"/>
     <listofallmembers>
       <member refid="structgraphene_1_1protocol_1_1base__operation_1aaccb0fa71ee529cf62324baaa99988fe" prot="public" virt="non-virtual"><scope>graphene::protocol::htlc_refund_operation</scope><name>calculate_data_fee</name></member>
       <member refid="structgraphene_1_1protocol_1_1htlc__refund__operation_1a8b3b36f9339f1192d118472a68369e9b" prot="public" virt="non-virtual"><scope>graphene::protocol::htlc_refund_operation</scope><name>calculate_fee</name></member>

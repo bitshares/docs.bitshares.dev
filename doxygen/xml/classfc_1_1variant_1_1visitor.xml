@@ -1,15 +1,16 @@
 <?xml version='1.0' encoding='UTF-8' standalone='no'?>
-<doxygen xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="compound.xsd" version="1.8.17">
+<doxygen xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="compound.xsd" version="1.9.8" xml:lang="en-US">
   <compounddef id="classfc_1_1variant_1_1visitor" kind="class" language="C++" prot="public" abstract="yes">
     <compoundname>fc::variant::visitor</compoundname>
     <derivedcompoundref refid="classfc_1_1raw_1_1variant__packer" prot="public" virt="non-virtual">fc::raw::variant_packer&lt; Stream &gt;</derivedcompoundref>
     <includes refid="variant_8hpp" local="no">variant.hpp</includes>
-      <sectiondef kind="public-func">
+    <sectiondef kind="public-func">
       <memberdef kind="function" id="classfc_1_1variant_1_1visitor_1a087dd1082ef046936a28fc3dc99fd586" prot="public" static="no" const="no" explicit="no" inline="yes" virt="virtual">
         <type></type>
         <definition>virtual fc::variant::visitor::~visitor</definition>
         <argsstring>()</argsstring>
         <name>~visitor</name>
+        <qualifiedname>fc::variant::visitor::~visitor</qualifiedname>
         <briefdescription>
         </briefdescription>
         <detaileddescription>
@@ -23,6 +24,7 @@
         <definition>virtual void fc::variant::visitor::handle</definition>
         <argsstring>() const =0</argsstring>
         <name>handle</name>
+        <qualifiedname>fc::variant::visitor::handle</qualifiedname>
         <reimplementedby refid="classfc_1_1raw_1_1variant__packer_1a4c9c58d6ba6cbf9b8f4c9465ce3a3342">handle</reimplementedby>
         <briefdescription>
 <para>handles null_type variants </para>
@@ -38,6 +40,7 @@
         <definition>virtual void fc::variant::visitor::handle</definition>
         <argsstring>(const int64_t &amp;v) const =0</argsstring>
         <name>handle</name>
+        <qualifiedname>fc::variant::visitor::handle</qualifiedname>
         <reimplementedby refid="classfc_1_1raw_1_1variant__packer_1a09e285593821d4aa8e70fa901a7e63df">handle</reimplementedby>
         <param>
           <type>const int64_t &amp;</type>
@@ -56,6 +59,7 @@
         <definition>virtual void fc::variant::visitor::handle</definition>
         <argsstring>(const uint64_t &amp;v) const =0</argsstring>
         <name>handle</name>
+        <qualifiedname>fc::variant::visitor::handle</qualifiedname>
         <reimplementedby refid="classfc_1_1raw_1_1variant__packer_1abb124fd4e0cdfc13b63ffd4c6fae123a">handle</reimplementedby>
         <param>
           <type>const uint64_t &amp;</type>
@@ -74,6 +78,7 @@
         <definition>virtual void fc::variant::visitor::handle</definition>
         <argsstring>(const double &amp;v) const =0</argsstring>
         <name>handle</name>
+        <qualifiedname>fc::variant::visitor::handle</qualifiedname>
         <reimplementedby refid="classfc_1_1raw_1_1variant__packer_1a4df0e946d5fd560c9cb88be561a0c829">handle</reimplementedby>
         <param>
           <type>const double &amp;</type>
@@ -92,6 +97,7 @@
         <definition>virtual void fc::variant::visitor::handle</definition>
         <argsstring>(const bool &amp;v) const =0</argsstring>
         <name>handle</name>
+        <qualifiedname>fc::variant::visitor::handle</qualifiedname>
         <reimplementedby refid="classfc_1_1raw_1_1variant__packer_1a35d4b90be09ab21026f47031eef7f9b8">handle</reimplementedby>
         <param>
           <type>const bool &amp;</type>
@@ -110,6 +116,7 @@
         <definition>virtual void fc::variant::visitor::handle</definition>
         <argsstring>(const std::string &amp;v) const =0</argsstring>
         <name>handle</name>
+        <qualifiedname>fc::variant::visitor::handle</qualifiedname>
         <param>
           <type>const std::string &amp;</type>
           <declname>v</declname>
@@ -127,6 +134,7 @@
         <definition>virtual void fc::variant::visitor::handle</definition>
         <argsstring>(const variant_object &amp;v) const =0</argsstring>
         <name>handle</name>
+        <qualifiedname>fc::variant::visitor::handle</qualifiedname>
         <reimplementedby refid="classfc_1_1raw_1_1variant__packer_1a34d50d78bddd262fd99ffc269e821766">handle</reimplementedby>
         <param>
           <type>const <ref refid="classfc_1_1variant__object" kindref="compound">variant_object</ref> &amp;</type>
@@ -145,6 +153,7 @@
         <definition>virtual void fc::variant::visitor::handle</definition>
         <argsstring>(const variants &amp;v) const =0</argsstring>
         <name>handle</name>
+        <qualifiedname>fc::variant::visitor::handle</qualifiedname>
         <reimplementedby refid="classfc_1_1raw_1_1variant__packer_1ad34a5dc17569814ad23b7e69f4b8b694">handle</reimplementedby>
         <param>
           <type>const <ref refid="namespacefc_1a2e5e6bdb302dfb79e684336f3fbbd8bc" kindref="member">variants</ref> &amp;</type>
@@ -158,25 +167,25 @@
         </inbodydescription>
         <location file="libraries/fc/include/fc/variant.hpp" line="263" column="28"/>
       </memberdef>
-      </sectiondef>
+    </sectiondef>
     <briefdescription>
     </briefdescription>
     <detaileddescription>
 <para>Read-only access to the content of the variant. </para>
     </detaileddescription>
     <inheritancegraph>
-      <node id="1">
-        <label>fc::variant::visitor</label>
-        <link refid="classfc_1_1variant_1_1visitor"/>
-      </node>
       <node id="2">
         <label>fc::raw::variant_packer&lt; Stream &gt;</label>
         <link refid="classfc_1_1raw_1_1variant__packer"/>
         <childnode refid="1" relation="public-inheritance">
         </childnode>
       </node>
+      <node id="1">
+        <label>fc::variant::visitor</label>
+        <link refid="classfc_1_1variant_1_1visitor"/>
+      </node>
     </inheritancegraph>
-    <location file="libraries/fc/include/fc/variant.hpp" line="252" column="1" bodyfile="libraries/fc/include/fc/variant.hpp" bodystart="251" bodyend="264"/>
+    <location file="libraries/fc/include/fc/variant.hpp" line="251" column="9" bodyfile="libraries/fc/include/fc/variant.hpp" bodystart="252" bodyend="264"/>
     <listofallmembers>
       <member refid="classfc_1_1variant_1_1visitor_1a7916c02372821c928e8ba73e00c34a8b" prot="public" virt="pure-virtual"><scope>fc::variant::visitor</scope><name>handle</name></member>
       <member refid="classfc_1_1variant_1_1visitor_1a3de444674517c39351b838d5c97b6084" prot="public" virt="pure-virtual"><scope>fc::variant::visitor</scope><name>handle</name></member>

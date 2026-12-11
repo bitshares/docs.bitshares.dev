@@ -1,14 +1,15 @@
 <?xml version='1.0' encoding='UTF-8' standalone='no'?>
-<doxygen xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="compound.xsd" version="1.8.17">
+<doxygen xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="compound.xsd" version="1.9.8" xml:lang="en-US">
   <compounddef id="structgraphene_1_1db_1_1undo__state" kind="struct" language="C++" prot="public">
     <compoundname>graphene::db::undo_state</compoundname>
     <includes refid="undo__database_8hpp" local="no">undo_database.hpp</includes>
-      <sectiondef kind="public-attrib">
+    <sectiondef kind="public-attrib">
       <memberdef kind="variable" id="structgraphene_1_1db_1_1undo__state_1af5c5efedc944cb29aade194d2c7cd5be" prot="public" static="no" mutable="no">
         <type>std::unordered_map&lt; <ref refid="structgraphene_1_1db_1_1object__id__type" kindref="compound">object_id_type</ref>, std::unique_ptr&lt; <ref refid="classgraphene_1_1db_1_1object" kindref="compound">object</ref> &gt; &gt;</type>
         <definition>std::unordered_map&lt;object_id_type, std::unique_ptr&lt;object&gt; &gt; graphene::db::undo_state::old_values</definition>
         <argsstring></argsstring>
         <name>old_values</name>
+        <qualifiedname>graphene::db::undo_state::old_values</qualifiedname>
         <briefdescription>
         </briefdescription>
         <detaileddescription>
@@ -22,6 +23,7 @@
         <definition>std::unordered_map&lt;object_id_type, object_id_type&gt; graphene::db::undo_state::old_index_next_ids</definition>
         <argsstring></argsstring>
         <name>old_index_next_ids</name>
+        <qualifiedname>graphene::db::undo_state::old_index_next_ids</qualifiedname>
         <briefdescription>
         </briefdescription>
         <detaileddescription>
@@ -35,6 +37,7 @@
         <definition>std::unordered_set&lt;object_id_type&gt; graphene::db::undo_state::new_ids</definition>
         <argsstring></argsstring>
         <name>new_ids</name>
+        <qualifiedname>graphene::db::undo_state::new_ids</qualifiedname>
         <briefdescription>
         </briefdescription>
         <detaileddescription>
@@ -48,6 +51,7 @@
         <definition>std::unordered_map&lt;object_id_type, std::unique_ptr&lt;object&gt; &gt; graphene::db::undo_state::removed</definition>
         <argsstring></argsstring>
         <name>removed</name>
+        <qualifiedname>graphene::db::undo_state::removed</qualifiedname>
         <briefdescription>
         </briefdescription>
         <detaileddescription>
@@ -56,12 +60,12 @@
         </inbodydescription>
         <location file="libraries/db/include/graphene/db/undo_database.hpp" line="38" column="26" bodyfile="libraries/db/include/graphene/db/undo_database.hpp" bodystart="38" bodyend="-1"/>
       </memberdef>
-      </sectiondef>
+    </sectiondef>
     <briefdescription>
     </briefdescription>
     <detaileddescription>
     </detaileddescription>
-    <location file="libraries/db/include/graphene/db/undo_database.hpp" line="34" column="1" bodyfile="libraries/db/include/graphene/db/undo_database.hpp" bodystart="33" bodyend="39"/>
+    <location file="libraries/db/include/graphene/db/undo_database.hpp" line="33" column="4" bodyfile="libraries/db/include/graphene/db/undo_database.hpp" bodystart="34" bodyend="39"/>
     <listofallmembers>
       <member refid="structgraphene_1_1db_1_1undo__state_1aad1e552ed7513a1e0080f93d498a5a82" prot="public" virt="non-virtual"><scope>graphene::db::undo_state</scope><name>new_ids</name></member>
       <member refid="structgraphene_1_1db_1_1undo__state_1a22fe58295bb8eea360add8e07a4b9d27" prot="public" virt="non-virtual"><scope>graphene::db::undo_state</scope><name>old_index_next_ids</name></member>

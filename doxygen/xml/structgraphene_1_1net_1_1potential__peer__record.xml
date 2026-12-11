@@ -1,14 +1,15 @@
 <?xml version='1.0' encoding='UTF-8' standalone='no'?>
-<doxygen xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="compound.xsd" version="1.8.17">
+<doxygen xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="compound.xsd" version="1.9.8" xml:lang="en-US">
   <compounddef id="structgraphene_1_1net_1_1potential__peer__record" kind="struct" language="C++" prot="public">
     <compoundname>graphene::net::potential_peer_record</compoundname>
     <includes refid="peer__database_8hpp" local="no">peer_database.hpp</includes>
-      <sectiondef kind="public-attrib">
+    <sectiondef kind="public-attrib">
       <memberdef kind="variable" id="structgraphene_1_1net_1_1potential__peer__record_1a0a28087c2b741b243ef6d2fb9490d71c" prot="public" static="no" mutable="no">
         <type><ref refid="classfc_1_1ip_1_1endpoint" kindref="compound">fc::ip::endpoint</ref></type>
         <definition>fc::ip::endpoint graphene::net::potential_peer_record::endpoint</definition>
         <argsstring></argsstring>
         <name>endpoint</name>
+        <qualifiedname>graphene::net::potential_peer_record::endpoint</qualifiedname>
         <briefdescription>
         </briefdescription>
         <detaileddescription>
@@ -22,6 +23,7 @@
         <definition>fc::time_point_sec graphene::net::potential_peer_record::last_seen_time</definition>
         <argsstring></argsstring>
         <name>last_seen_time</name>
+        <qualifiedname>graphene::net::potential_peer_record::last_seen_time</qualifiedname>
         <briefdescription>
         </briefdescription>
         <detaileddescription>
@@ -35,6 +37,7 @@
         <definition>fc::enum_type&lt;uint8_t,potential_peer_last_connection_disposition&gt; graphene::net::potential_peer_record::last_connection_disposition</definition>
         <argsstring></argsstring>
         <name>last_connection_disposition</name>
+        <qualifiedname>graphene::net::potential_peer_record::last_connection_disposition</qualifiedname>
         <briefdescription>
         </briefdescription>
         <detaileddescription>
@@ -48,6 +51,7 @@
         <definition>fc::time_point_sec graphene::net::potential_peer_record::last_connection_attempt_time</definition>
         <argsstring></argsstring>
         <name>last_connection_attempt_time</name>
+        <qualifiedname>graphene::net::potential_peer_record::last_connection_attempt_time</qualifiedname>
         <briefdescription>
         </briefdescription>
         <detaileddescription>
@@ -61,6 +65,7 @@
         <definition>uint32_t graphene::net::potential_peer_record::number_of_successful_connection_attempts</definition>
         <argsstring></argsstring>
         <name>number_of_successful_connection_attempts</name>
+        <qualifiedname>graphene::net::potential_peer_record::number_of_successful_connection_attempts</qualifiedname>
         <initializer>= 0</initializer>
         <briefdescription>
         </briefdescription>
@@ -75,6 +80,7 @@
         <definition>uint32_t graphene::net::potential_peer_record::number_of_failed_connection_attempts</definition>
         <argsstring></argsstring>
         <name>number_of_failed_connection_attempts</name>
+        <qualifiedname>graphene::net::potential_peer_record::number_of_failed_connection_attempts</qualifiedname>
         <initializer>= 0</initializer>
         <briefdescription>
         </briefdescription>
@@ -89,6 +95,7 @@
         <definition>fc::optional&lt;fc::exception&gt; graphene::net::potential_peer_record::last_error</definition>
         <argsstring></argsstring>
         <name>last_error</name>
+        <qualifiedname>graphene::net::potential_peer_record::last_error</qualifiedname>
         <briefdescription>
         </briefdescription>
         <detaileddescription>
@@ -97,13 +104,14 @@
         </inbodydescription>
         <location file="libraries/net/include/graphene/net/peer_database.hpp" line="55" column="24" bodyfile="libraries/net/include/graphene/net/peer_database.hpp" bodystart="55" bodyend="-1"/>
       </memberdef>
-      </sectiondef>
-      <sectiondef kind="public-func">
+    </sectiondef>
+    <sectiondef kind="public-func">
       <memberdef kind="function" id="structgraphene_1_1net_1_1potential__peer__record_1a02e5382b17dcb19684edd17fd4556a38" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
         <type></type>
         <definition>graphene::net::potential_peer_record::potential_peer_record</definition>
         <argsstring>()=default</argsstring>
         <name>potential_peer_record</name>
+        <qualifiedname>graphene::net::potential_peer_record::potential_peer_record</qualifiedname>
         <briefdescription>
         </briefdescription>
         <detaileddescription>
@@ -117,6 +125,7 @@
         <definition>graphene::net::potential_peer_record::potential_peer_record</definition>
         <argsstring>(const fc::ip::endpoint &amp;endpoint, const fc::time_point_sec &amp;last_seen_time=fc::time_point_sec(), potential_peer_last_connection_disposition last_connection_disposition=never_attempted_to_connect)</argsstring>
         <name>potential_peer_record</name>
+        <qualifiedname>graphene::net::potential_peer_record::potential_peer_record</qualifiedname>
         <param>
           <type>const <ref refid="classfc_1_1ip_1_1endpoint" kindref="compound">fc::ip::endpoint</ref> &amp;</type>
           <declname>endpoint</declname>
@@ -139,19 +148,23 @@
         </inbodydescription>
         <location file="libraries/net/include/graphene/net/peer_database.hpp" line="59" column="14" bodyfile="libraries/net/include/graphene/net/peer_database.hpp" bodystart="59" bodyend="66"/>
       </memberdef>
-      </sectiondef>
+    </sectiondef>
     <briefdescription>
     </briefdescription>
     <detaileddescription>
     </detaileddescription>
     <collaborationgraph>
+      <node id="4">
+        <label>fc::enum_type&lt; uint8_t, potential_peer_last_connection_disposition &gt;</label>
+        <link refid="classfc_1_1enum__type"/>
+      </node>
       <node id="2">
         <label>fc::ip::endpoint</label>
         <link refid="classfc_1_1ip_1_1endpoint"/>
       </node>
-      <node id="5">
-        <label>fc::enum_type&lt; uint8_t, potential_peer_last_connection_disposition &gt;</label>
-        <link refid="classfc_1_1enum__type"/>
+      <node id="3">
+        <label>fc::time_point_sec</label>
+        <link refid="classfc_1_1time__point__sec"/>
       </node>
       <node id="1">
         <label>graphene::net::potential_peer_record</label>
@@ -160,26 +173,22 @@
           <edgelabel>endpoint</edgelabel>
         </childnode>
         <childnode refid="3" relation="usage">
-          <edgelabel>last_seen_time</edgelabel>
           <edgelabel>last_connection_attempt_time</edgelabel>
+          <edgelabel>last_seen_time</edgelabel>
         </childnode>
         <childnode refid="4" relation="usage">
-          <edgelabel>last_error</edgelabel>
-        </childnode>
-        <childnode refid="5" relation="usage">
           <edgelabel>last_connection_disposition</edgelabel>
         </childnode>
+        <childnode refid="5" relation="usage">
+          <edgelabel>last_error</edgelabel>
+        </childnode>
       </node>
-      <node id="3">
-        <label>fc::time_point_sec</label>
-        <link refid="classfc_1_1time__point__sec"/>
-      </node>
-      <node id="4">
+      <node id="5">
         <label>fc::optional&lt; fc::exception &gt;</label>
         <link refid="classfc_1_1optional"/>
       </node>
     </collaborationgraph>
-    <location file="libraries/net/include/graphene/net/peer_database.hpp" line="48" column="1" bodyfile="libraries/net/include/graphene/net/peer_database.hpp" bodystart="47" bodyend="67"/>
+    <location file="libraries/net/include/graphene/net/peer_database.hpp" line="47" column="3" bodyfile="libraries/net/include/graphene/net/peer_database.hpp" bodystart="48" bodyend="67"/>
     <listofallmembers>
       <member refid="structgraphene_1_1net_1_1potential__peer__record_1a0a28087c2b741b243ef6d2fb9490d71c" prot="public" virt="non-virtual"><scope>graphene::net::potential_peer_record</scope><name>endpoint</name></member>
       <member refid="structgraphene_1_1net_1_1potential__peer__record_1a59173718c9e9ac2f8edd74b35c1997bb" prot="public" virt="non-virtual"><scope>graphene::net::potential_peer_record</scope><name>last_connection_attempt_time</name></member>

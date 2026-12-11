@@ -1,14 +1,15 @@
 <?xml version='1.0' encoding='UTF-8' standalone='no'?>
-<doxygen xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="compound.xsd" version="1.8.17">
+<doxygen xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="compound.xsd" version="1.9.8" xml:lang="en-US">
   <compounddef id="classgraphene_1_1wallet_1_1utility" kind="class" language="C++" prot="public">
     <compoundname>graphene::wallet::utility</compoundname>
     <includes refid="wallet__structs_8hpp" local="no">wallet_structs.hpp</includes>
-      <sectiondef kind="public-static-func">
+    <sectiondef kind="public-static-func">
       <memberdef kind="function" id="classgraphene_1_1wallet_1_1utility_1a99bd71530522311e2715d9169da8a167" prot="public" static="yes" const="no" explicit="no" inline="no" virt="non-virtual">
         <type>vector&lt; <ref refid="structgraphene_1_1wallet_1_1brain__key__info" kindref="compound">brain_key_info</ref> &gt;</type>
         <definition>vector&lt; brain_key_info &gt; graphene::wallet::utility::derive_owner_keys_from_brain_key</definition>
         <argsstring>(const string &amp;brain_key, uint32_t number_of_desired_keys=1)</argsstring>
         <name>derive_owner_keys_from_brain_key</name>
+        <qualifiedname>graphene::wallet::utility::derive_owner_keys_from_brain_key</qualifiedname>
         <param>
           <type>const string &amp;</type>
           <declname>brain_key</declname>
@@ -48,13 +49,14 @@
         </detaileddescription>
         <inbodydescription>
         </inbodydescription>
-        <location file="libraries/wallet/include/graphene/wallet/wallet_structs.hpp" line="292" column="21" bodyfile="libraries/wallet/wallet.cpp" bodystart="99" bodyend="120"/>
+        <location file="libraries/wallet/include/graphene/wallet/wallet_structs.hpp" line="289" column="21" bodyfile="libraries/wallet/wallet.cpp" bodystart="103" bodyend="124"/>
       </memberdef>
       <memberdef kind="function" id="classgraphene_1_1wallet_1_1utility_1a2c813fc0587d67ed483372ff38bb5273" prot="public" static="yes" const="no" explicit="no" inline="no" virt="non-virtual">
         <type><ref refid="structgraphene_1_1wallet_1_1brain__key__info" kindref="compound">brain_key_info</ref></type>
         <definition>brain_key_info graphene::wallet::utility::suggest_brain_key</definition>
         <argsstring>()</argsstring>
         <name>suggest_brain_key</name>
+        <qualifiedname>graphene::wallet::utility::suggest_brain_key</qualifiedname>
         <briefdescription>
         </briefdescription>
         <detaileddescription>
@@ -64,14 +66,14 @@
         </detaileddescription>
         <inbodydescription>
         </inbodydescription>
-        <location file="libraries/wallet/include/graphene/wallet/wallet_structs.hpp" line="302" column="29" bodyfile="libraries/wallet/wallet.cpp" bodystart="122" bodyend="150"/>
+        <location file="libraries/wallet/include/graphene/wallet/wallet_structs.hpp" line="299" column="29" bodyfile="libraries/wallet/wallet.cpp" bodystart="126" bodyend="154"/>
       </memberdef>
-      </sectiondef>
+    </sectiondef>
     <briefdescription>
     </briefdescription>
     <detaileddescription>
     </detaileddescription>
-    <location file="libraries/wallet/include/graphene/wallet/wallet_structs.hpp" line="276" column="14" bodyfile="libraries/wallet/include/graphene/wallet/wallet_structs.hpp" bodystart="276" bodyend="301"/>
+    <location file="libraries/wallet/include/graphene/wallet/wallet_structs.hpp" line="275" column="1" bodyfile="libraries/wallet/include/graphene/wallet/wallet_structs.hpp" bodystart="275" bodyend="300"/>
     <listofallmembers>
       <member refid="classgraphene_1_1wallet_1_1utility_1a99bd71530522311e2715d9169da8a167" prot="public" virt="non-virtual"><scope>graphene::wallet::utility</scope><name>derive_owner_keys_from_brain_key</name></member>
       <member refid="classgraphene_1_1wallet_1_1utility_1a2c813fc0587d67ed483372ff38bb5273" prot="public" virt="non-virtual"><scope>graphene::wallet::utility</scope><name>suggest_brain_key</name></member>

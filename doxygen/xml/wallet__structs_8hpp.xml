@@ -1,5 +1,5 @@
 <?xml version='1.0' encoding='UTF-8' standalone='no'?>
-<doxygen xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="compound.xsd" version="1.8.17">
+<doxygen xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="compound.xsd" version="1.9.8" xml:lang="en-US">
   <compounddef id="wallet__structs_8hpp" kind="file" language="C++">
     <compoundname>wallet_structs.hpp</compoundname>
     <includes local="no">string</includes>
@@ -7,12 +7,6 @@
     <includedby refid="wallet_8hpp" local="yes">libraries/wallet/include/graphene/wallet/wallet.hpp</includedby>
     <includedby refid="wallet__api__impl_8hpp" local="no">libraries/wallet/wallet_api_impl.hpp</includedby>
     <incdepgraph>
-      <node id="2">
-        <label>string</label>
-      </node>
-      <node id="3">
-        <label>vector</label>
-      </node>
       <node id="1">
         <label>libraries/wallet/include/graphene/wallet/wallet_structs.hpp</label>
         <link refid="wallet__structs_8hpp"/>
@@ -21,8 +15,18 @@
         <childnode refid="3" relation="include">
         </childnode>
       </node>
+      <node id="2">
+        <label>string</label>
+      </node>
+      <node id="3">
+        <label>vector</label>
+      </node>
     </incdepgraph>
     <invincdepgraph>
+      <node id="3">
+        <label>libraries/wallet/api_documentation_standin.cpp</label>
+        <link refid="api__documentation__standin_8cpp"/>
+      </node>
       <node id="2">
         <label>libraries/wallet/include/graphene/wallet/wallet.hpp</label>
         <link refid="wallet_8hpp"/>
@@ -41,25 +45,39 @@
         <childnode refid="9" relation="include">
         </childnode>
       </node>
-      <node id="17">
-        <label>libraries/wallet/wallet_voting.cpp</label>
-        <link refid="wallet__voting_8cpp"/>
+      <node id="1">
+        <label>libraries/wallet/include/graphene/wallet/wallet_structs.hpp</label>
+        <link refid="wallet__structs_8hpp"/>
+        <childnode refid="2" relation="include">
+        </childnode>
+        <childnode refid="10" relation="include">
+        </childnode>
+      </node>
+      <node id="11">
+        <label>libraries/wallet/operation_printer.cpp</label>
+        <link refid="operation__printer_8cpp"/>
+      </node>
+      <node id="12">
+        <label>libraries/wallet/operation_printer.hpp</label>
+        <link refid="operation__printer_8hpp"/>
+        <childnode refid="11" relation="include">
+        </childnode>
+        <childnode refid="4" relation="include">
+        </childnode>
+        <childnode refid="13" relation="include">
+        </childnode>
+      </node>
+      <node id="4">
+        <label>libraries/wallet/wallet.cpp</label>
+        <link refid="wallet_8cpp"/>
+      </node>
+      <node id="5">
+        <label>libraries/wallet/wallet_account.cpp</label>
+        <link refid="wallet__account_8cpp"/>
       </node>
       <node id="6">
         <label>libraries/wallet/wallet_api_impl.cpp</label>
         <link refid="wallet__api__impl_8cpp"/>
-      </node>
-      <node id="14">
-        <label>libraries/wallet/wallet_builder.cpp</label>
-        <link refid="wallet__builder_8cpp"/>
-      </node>
-      <node id="7">
-        <label>libraries/wallet/wallet_asset.cpp</label>
-        <link refid="wallet__asset_8cpp"/>
-      </node>
-      <node id="9">
-        <label>libraries/wallet/wallet_transfer.cpp</label>
-        <link refid="wallet__transfer_8cpp"/>
       </node>
       <node id="10">
         <label>libraries/wallet/wallet_api_impl.hpp</label>
@@ -91,55 +109,37 @@
         <childnode refid="17" relation="include">
         </childnode>
       </node>
-      <node id="3">
-        <label>libraries/wallet/api_documentation_standin.cpp</label>
-        <link refid="api__documentation__standin_8cpp"/>
+      <node id="7">
+        <label>libraries/wallet/wallet_asset.cpp</label>
+        <link refid="wallet__asset_8cpp"/>
+      </node>
+      <node id="14">
+        <label>libraries/wallet/wallet_builder.cpp</label>
+        <link refid="wallet__builder_8cpp"/>
       </node>
       <node id="15">
         <label>libraries/wallet/wallet_debug.cpp</label>
         <link refid="wallet__debug_8cpp"/>
       </node>
-      <node id="8">
-        <label>libraries/wallet/wallet_sign.cpp</label>
-        <link refid="wallet__sign_8cpp"/>
-      </node>
-      <node id="12">
-        <label>libraries/wallet/operation_printer.cpp</label>
-        <link refid="operation__printer_8cpp"/>
-      </node>
-      <node id="1">
-        <label>libraries/wallet/include/graphene/wallet/wallet_structs.hpp</label>
-        <link refid="wallet__structs_8hpp"/>
-        <childnode refid="2" relation="include">
-        </childnode>
-        <childnode refid="10" relation="include">
-        </childnode>
-      </node>
-      <node id="5">
-        <label>libraries/wallet/wallet_account.cpp</label>
-        <link refid="wallet__account_8cpp"/>
-      </node>
-      <node id="4">
-        <label>libraries/wallet/wallet.cpp</label>
-        <link refid="wallet_8cpp"/>
-      </node>
       <node id="16">
         <label>libraries/wallet/wallet_network.cpp</label>
         <link refid="wallet__network_8cpp"/>
       </node>
-      <node id="11">
-        <label>libraries/wallet/operation_printer.hpp</label>
-        <link refid="operation__printer_8hpp"/>
-        <childnode refid="12" relation="include">
-        </childnode>
-        <childnode refid="4" relation="include">
-        </childnode>
-        <childnode refid="13" relation="include">
-        </childnode>
-      </node>
       <node id="13">
         <label>libraries/wallet/wallet_results.cpp</label>
         <link refid="wallet__results_8cpp"/>
+      </node>
+      <node id="8">
+        <label>libraries/wallet/wallet_sign.cpp</label>
+        <link refid="wallet__sign_8cpp"/>
+      </node>
+      <node id="9">
+        <label>libraries/wallet/wallet_transfer.cpp</label>
+        <link refid="wallet__transfer_8cpp"/>
+      </node>
+      <node id="17">
+        <label>libraries/wallet/wallet_voting.cpp</label>
+        <link refid="wallet__voting_8cpp"/>
       </node>
     </invincdepgraph>
     <innerclass refid="structgraphene_1_1wallet_1_1plain__keys" prot="public">graphene::wallet::plain_keys</innerclass>

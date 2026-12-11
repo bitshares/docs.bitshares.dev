@@ -1,15 +1,16 @@
 <?xml version='1.0' encoding='UTF-8' standalone='no'?>
-<doxygen xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="compound.xsd" version="1.8.17">
+<doxygen xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="compound.xsd" version="1.9.8" xml:lang="en-US">
   <compounddef id="classgraphene_1_1chain_1_1asset__bitasset__data__object" kind="class" language="C++" prot="public">
     <compoundname>graphene::chain::asset_bitasset_data_object</compoundname>
     <basecompoundref refid="classgraphene_1_1db_1_1abstract__object" prot="public" virt="non-virtual">graphene::db::abstract_object&lt; asset_bitasset_data_object, implementation_ids, impl_asset_bitasset_data_object_type &gt;</basecompoundref>
     <includes refid="asset__object_8hpp" local="no">asset_object.hpp</includes>
-      <sectiondef kind="user-defined">
+    <sectiondef kind="user-defined">
       <memberdef kind="variable" id="classgraphene_1_1chain_1_1asset__bitasset__data__object_1a20e77723968f0bbafe4192946fd8fd38" prot="public" static="no" mutable="no">
         <type><ref refid="structgraphene_1_1protocol_1_1price" kindref="compound">price</ref></type>
         <definition>price graphene::chain::asset_bitasset_data_object::settlement_price</definition>
         <argsstring></argsstring>
         <name>settlement_price</name>
+        <qualifiedname>graphene::chain::asset_bitasset_data_object::settlement_price</qualifiedname>
         <briefdescription>
         </briefdescription>
         <detaileddescription>
@@ -27,6 +28,7 @@
         <definition>share_type graphene::chain::asset_bitasset_data_object::settlement_fund</definition>
         <argsstring></argsstring>
         <name>settlement_fund</name>
+        <qualifiedname>graphene::chain::asset_bitasset_data_object::settlement_fund</qualifiedname>
         <briefdescription>
 <para>Amount of collateral which is available for force settlement due to global settlement. </para>
         </briefdescription>
@@ -36,13 +38,14 @@
         </inbodydescription>
         <location file="libraries/chain/include/graphene/chain/asset_object.hpp" line="313" column="21" bodyfile="libraries/chain/include/graphene/chain/asset_object.hpp" bodystart="313" bodyend="-1"/>
       </memberdef>
-      </sectiondef>
-      <sectiondef kind="user-defined">
+    </sectiondef>
+    <sectiondef kind="user-defined">
       <memberdef kind="variable" id="classgraphene_1_1chain_1_1asset__bitasset__data__object_1a07a5298f604a619cc63c75283982b1ac" prot="public" static="no" mutable="no">
         <type><ref refid="namespacegraphene_1_1protocol_1a69b2104c1c11eed2d17bd29b86713347" kindref="member">share_type</ref></type>
         <definition>share_type graphene::chain::asset_bitasset_data_object::individual_settlement_debt</definition>
         <argsstring></argsstring>
         <name>individual_settlement_debt</name>
+        <qualifiedname>graphene::chain::asset_bitasset_data_object::individual_settlement_debt</qualifiedname>
         <briefdescription>
         </briefdescription>
         <detaileddescription>
@@ -62,6 +65,7 @@
         <definition>share_type graphene::chain::asset_bitasset_data_object::individual_settlement_fund</definition>
         <argsstring></argsstring>
         <name>individual_settlement_fund</name>
+        <qualifiedname>graphene::chain::asset_bitasset_data_object::individual_settlement_fund</qualifiedname>
         <briefdescription>
 <para>Amount of collateral due to individual settlements. </para>
         </briefdescription>
@@ -71,13 +75,14 @@
         </inbodydescription>
         <location file="libraries/chain/include/graphene/chain/asset_object.hpp" line="327" column="21" bodyfile="libraries/chain/include/graphene/chain/asset_object.hpp" bodystart="327" bodyend="-1"/>
       </memberdef>
-      </sectiondef>
-      <sectiondef kind="public-attrib">
+    </sectiondef>
+    <sectiondef kind="public-attrib">
       <memberdef kind="variable" id="classgraphene_1_1chain_1_1asset__bitasset__data__object_1a566fab695c27973fb55b8eec34575709" prot="public" static="no" mutable="no">
         <type>asset_id_type</type>
         <definition>asset_id_type graphene::chain::asset_bitasset_data_object::asset_id</definition>
         <argsstring></argsstring>
         <name>asset_id</name>
+        <qualifiedname>graphene::chain::asset_bitasset_data_object::asset_id</qualifiedname>
         <briefdescription>
 <para>The asset this object belong to. </para>
         </briefdescription>
@@ -92,6 +97,7 @@
         <definition>bitasset_options graphene::chain::asset_bitasset_data_object::options</definition>
         <argsstring></argsstring>
         <name>options</name>
+        <qualifiedname>graphene::chain::asset_bitasset_data_object::options</qualifiedname>
         <briefdescription>
 <para>The tunable options for BitAssets are stored in this field. </para>
         </briefdescription>
@@ -106,6 +112,7 @@
         <definition>flat_map&lt;account_id_type, pair&lt;time_point_sec,price_feed_with_icr&gt; &gt; graphene::chain::asset_bitasset_data_object::feeds</definition>
         <argsstring></argsstring>
         <name>feeds</name>
+        <qualifiedname>graphene::chain::asset_bitasset_data_object::feeds</qualifiedname>
         <briefdescription>
         </briefdescription>
         <detaileddescription>
@@ -120,6 +127,7 @@
         <definition>price_feed_with_icr graphene::chain::asset_bitasset_data_object::median_feed</definition>
         <argsstring></argsstring>
         <name>median_feed</name>
+        <qualifiedname>graphene::chain::asset_bitasset_data_object::median_feed</qualifiedname>
         <briefdescription>
 <para>This is the median of values from the currently active feeds. </para>
         </briefdescription>
@@ -134,6 +142,7 @@
         <definition>price_feed_with_icr graphene::chain::asset_bitasset_data_object::current_feed</definition>
         <argsstring></argsstring>
         <name>current_feed</name>
+        <qualifiedname>graphene::chain::asset_bitasset_data_object::current_feed</qualifiedname>
         <briefdescription>
 <para>This is the currently active price feed, calculated from <ref refid="classgraphene_1_1chain_1_1asset__bitasset__data__object_1a06fa836f4412ec1ca52e881d84bcb78c" kindref="member">median_feed</ref> and other parameters. </para>
         </briefdescription>
@@ -148,6 +157,7 @@
         <definition>time_point_sec graphene::chain::asset_bitasset_data_object::current_feed_publication_time</definition>
         <argsstring></argsstring>
         <name>current_feed_publication_time</name>
+        <qualifiedname>graphene::chain::asset_bitasset_data_object::current_feed_publication_time</qualifiedname>
         <briefdescription>
 <para>This is the publication time of the oldest feed which was factored into current_feed. </para>
         </briefdescription>
@@ -162,6 +172,7 @@
         <definition>price graphene::chain::asset_bitasset_data_object::current_maintenance_collateralization</definition>
         <argsstring></argsstring>
         <name>current_maintenance_collateralization</name>
+        <qualifiedname>graphene::chain::asset_bitasset_data_object::current_maintenance_collateralization</qualifiedname>
         <briefdescription>
         </briefdescription>
         <detaileddescription>
@@ -176,6 +187,7 @@
         <definition>price graphene::chain::asset_bitasset_data_object::current_initial_collateralization</definition>
         <argsstring></argsstring>
         <name>current_initial_collateralization</name>
+        <qualifiedname>graphene::chain::asset_bitasset_data_object::current_initial_collateralization</qualifiedname>
         <briefdescription>
         </briefdescription>
         <detaileddescription>
@@ -190,6 +202,7 @@
         <definition>bool graphene::chain::asset_bitasset_data_object::is_prediction_market</definition>
         <argsstring></argsstring>
         <name>is_prediction_market</name>
+        <qualifiedname>graphene::chain::asset_bitasset_data_object::is_prediction_market</qualifiedname>
         <initializer>= false</initializer>
         <briefdescription>
 <para>True if this asset implements a <ref refid="group__prediction__market" kindref="compound">Prediction Market</ref>. </para>
@@ -205,6 +218,7 @@
         <definition>share_type graphene::chain::asset_bitasset_data_object::force_settled_volume</definition>
         <argsstring></argsstring>
         <name>force_settled_volume</name>
+        <qualifiedname>graphene::chain::asset_bitasset_data_object::force_settled_volume</qualifiedname>
         <briefdescription>
 <para>This is the volume of this asset which has been force-settled this maintanence interval. </para>
         </briefdescription>
@@ -219,6 +233,7 @@
         <definition>bool graphene::chain::asset_bitasset_data_object::asset_cer_updated</definition>
         <argsstring></argsstring>
         <name>asset_cer_updated</name>
+        <qualifiedname>graphene::chain::asset_bitasset_data_object::asset_cer_updated</qualifiedname>
         <initializer>= false</initializer>
         <briefdescription>
 <para>Track whether core_exchange_rate in corresponding <ref refid="classgraphene_1_1chain_1_1asset__object" kindref="compound">asset_object</ref> has updated. </para>
@@ -234,6 +249,7 @@
         <definition>bool graphene::chain::asset_bitasset_data_object::feed_cer_updated</definition>
         <argsstring></argsstring>
         <name>feed_cer_updated</name>
+        <qualifiedname>graphene::chain::asset_bitasset_data_object::feed_cer_updated</qualifiedname>
         <initializer>= false</initializer>
         <briefdescription>
 <para>Track whether core exchange rate in current feed has updated. </para>
@@ -244,13 +260,14 @@
         </inbodydescription>
         <location file="libraries/chain/include/graphene/chain/asset_object.hpp" line="376" column="15" bodyfile="libraries/chain/include/graphene/chain/asset_object.hpp" bodystart="376" bodyend="-1"/>
       </memberdef>
-      </sectiondef>
-      <sectiondef kind="public-func">
+    </sectiondef>
+    <sectiondef kind="public-func">
       <memberdef kind="function" id="classgraphene_1_1chain_1_1asset__bitasset__data__object_1a8286f0dda49b62b8e29669ce0ccd2416" prot="public" static="no" const="yes" explicit="no" inline="yes" virt="non-virtual">
         <type>bool</type>
         <definition>bool graphene::chain::asset_bitasset_data_object::is_current_feed_price_capped</definition>
         <argsstring>() const</argsstring>
         <name>is_current_feed_price_capped</name>
+        <qualifiedname>graphene::chain::asset_bitasset_data_object::is_current_feed_price_capped</qualifiedname>
         <briefdescription>
         </briefdescription>
         <detaileddescription>
@@ -267,6 +284,7 @@
         <definition>share_type graphene::chain::asset_bitasset_data_object::max_force_settlement_volume</definition>
         <argsstring>(share_type current_supply) const</argsstring>
         <name>max_force_settlement_volume</name>
+        <qualifiedname>graphene::chain::asset_bitasset_data_object::max_force_settlement_volume</qualifiedname>
         <param>
           <type><ref refid="namespacegraphene_1_1protocol_1a69b2104c1c11eed2d17bd29b86713347" kindref="member">share_type</ref></type>
           <declname>current_supply</declname>
@@ -285,6 +303,7 @@
         <definition>bool graphene::chain::asset_bitasset_data_object::is_globally_settled</definition>
         <argsstring>() const</argsstring>
         <name>is_globally_settled</name>
+        <qualifiedname>graphene::chain::asset_bitasset_data_object::is_globally_settled</qualifiedname>
         <briefdescription>
         </briefdescription>
         <detaileddescription>
@@ -301,6 +320,7 @@
         <definition>bool graphene::chain::asset_bitasset_data_object::is_individually_settled_to_fund</definition>
         <argsstring>() const</argsstring>
         <name>is_individually_settled_to_fund</name>
+        <qualifiedname>graphene::chain::asset_bitasset_data_object::is_individually_settled_to_fund</qualifiedname>
         <briefdescription>
         </briefdescription>
         <detaileddescription>
@@ -317,6 +337,7 @@
         <definition>price graphene::chain::asset_bitasset_data_object::get_individual_settlement_price</definition>
         <argsstring>() const</argsstring>
         <name>get_individual_settlement_price</name>
+        <qualifiedname>graphene::chain::asset_bitasset_data_object::get_individual_settlement_price</qualifiedname>
         <briefdescription>
 <para>Get the price of the individual settlement pool. </para>
         </briefdescription>
@@ -331,6 +352,7 @@
         <definition>bitasset_options::black_swan_response_type graphene::chain::asset_bitasset_data_object::get_black_swan_response_method</definition>
         <argsstring>() const</argsstring>
         <name>get_black_swan_response_method</name>
+        <qualifiedname>graphene::chain::asset_bitasset_data_object::get_black_swan_response_method</qualifiedname>
         <briefdescription>
 <para>Get the effective black swan response method of this bitasset. </para>
         </briefdescription>
@@ -345,6 +367,7 @@
         <definition>price graphene::chain::asset_bitasset_data_object::get_margin_call_order_price</definition>
         <argsstring>() const</argsstring>
         <name>get_margin_call_order_price</name>
+        <qualifiedname>graphene::chain::asset_bitasset_data_object::get_margin_call_order_price</qualifiedname>
         <briefdescription>
 <para>Get margin call order price (MCOP) of this bitasset. </para>
         </briefdescription>
@@ -359,6 +382,7 @@
         <definition>ratio_type graphene::chain::asset_bitasset_data_object::get_margin_call_order_ratio</definition>
         <argsstring>() const</argsstring>
         <name>get_margin_call_order_ratio</name>
+        <qualifiedname>graphene::chain::asset_bitasset_data_object::get_margin_call_order_ratio</qualifiedname>
         <briefdescription>
 <para>Get margin call order ratio (MCOR) of this bitasset. </para>
         </briefdescription>
@@ -373,6 +397,7 @@
         <definition>ratio_type graphene::chain::asset_bitasset_data_object::get_margin_call_pays_ratio</definition>
         <argsstring>() const</argsstring>
         <name>get_margin_call_pays_ratio</name>
+        <qualifiedname>graphene::chain::asset_bitasset_data_object::get_margin_call_pays_ratio</qualifiedname>
         <briefdescription>
 <para>Get margin call pays ratio (MCPR) of this bitasset. </para>
         </briefdescription>
@@ -387,6 +412,7 @@
         <definition>bool graphene::chain::asset_bitasset_data_object::need_to_update_cer</definition>
         <argsstring>() const</argsstring>
         <name>need_to_update_cer</name>
+        <qualifiedname>graphene::chain::asset_bitasset_data_object::need_to_update_cer</qualifiedname>
         <briefdescription>
 <para>Whether need to update core_exchange_rate in <ref refid="classgraphene_1_1chain_1_1asset__object" kindref="compound">asset_object</ref>. </para>
         </briefdescription>
@@ -401,6 +427,7 @@
         <definition>time_point_sec graphene::chain::asset_bitasset_data_object::feed_expiration_time</definition>
         <argsstring>() const</argsstring>
         <name>feed_expiration_time</name>
+        <qualifiedname>graphene::chain::asset_bitasset_data_object::feed_expiration_time</qualifiedname>
         <briefdescription>
 <para>The time when <ref refid="classgraphene_1_1chain_1_1asset__bitasset__data__object_1a16c8791b8387ccf5d9e4d69906e04d79" kindref="member">current_feed</ref> would expire. </para>
         </briefdescription>
@@ -415,6 +442,7 @@
         <definition>bool graphene::chain::asset_bitasset_data_object::feed_is_expired_before_hf_615</definition>
         <argsstring>(time_point_sec current_time) const</argsstring>
         <name>feed_is_expired_before_hf_615</name>
+        <qualifiedname>graphene::chain::asset_bitasset_data_object::feed_is_expired_before_hf_615</qualifiedname>
         <param>
           <type>time_point_sec</type>
           <declname>current_time</declname>
@@ -433,6 +461,7 @@
         <definition>bool graphene::chain::asset_bitasset_data_object::feed_is_expired</definition>
         <argsstring>(time_point_sec current_time) const</argsstring>
         <name>feed_is_expired</name>
+        <qualifiedname>graphene::chain::asset_bitasset_data_object::feed_is_expired</qualifiedname>
         <param>
           <type>time_point_sec</type>
           <declname>current_time</declname>
@@ -453,12 +482,13 @@
         <definition>void graphene::chain::asset_bitasset_data_object::update_median_feeds</definition>
         <argsstring>(time_point_sec current_time, time_point_sec next_maintenance_time)</argsstring>
         <name>update_median_feeds</name>
+        <qualifiedname>graphene::chain::asset_bitasset_data_object::update_median_feeds</qualifiedname>
         <param>
-          <type>time_point_sec</type>
+          <type><ref refid="classfc_1_1time__point__sec" kindref="compound">time_point_sec</ref></type>
           <declname>current_time</declname>
         </param>
         <param>
-          <type>time_point_sec</type>
+          <type><ref refid="classfc_1_1time__point__sec" kindref="compound">time_point_sec</ref></type>
           <declname>next_maintenance_time</declname>
         </param>
         <briefdescription>
@@ -469,13 +499,14 @@
         </inbodydescription>
         <location file="libraries/chain/include/graphene/chain/asset_object.hpp" line="415" column="15" bodyfile="libraries/chain/asset_object.cpp" bodystart="47" bodyend="134"/>
       </memberdef>
-      </sectiondef>
-      <sectiondef kind="private-func">
+    </sectiondef>
+    <sectiondef kind="private-func">
       <memberdef kind="function" id="classgraphene_1_1chain_1_1asset__bitasset__data__object_1af121fdfdf52730f20d6d7115bdeb698b" prot="private" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
         <type>void</type>
         <definition>void graphene::chain::asset_bitasset_data_object::refresh_cache</definition>
         <argsstring>()</argsstring>
         <name>refresh_cache</name>
+        <qualifiedname>graphene::chain::asset_bitasset_data_object::refresh_cache</qualifiedname>
         <briefdescription>
         </briefdescription>
         <detaileddescription>
@@ -485,7 +516,7 @@
         </inbodydescription>
         <location file="libraries/chain/include/graphene/chain/asset_object.hpp" line="419" column="15" bodyfile="libraries/chain/asset_object.cpp" bodystart="136" bodyend="143"/>
       </memberdef>
-      </sectiondef>
+    </sectiondef>
     <briefdescription>
 <para>contains properties that only apply to bitassets (market issued assets) </para>
     </briefdescription>
@@ -505,7 +536,7 @@
         </childnode>
       </node>
       <node id="3">
-        <label>graphene::db::base_abstract_object&lt; asset_bitasset_data_object &gt;</label>
+        <label>graphene::db::base_abstract_object&lt; DerivedClass &gt;</label>
         <link refid="classgraphene_1_1db_1_1base__abstract__object"/>
         <childnode refid="4" relation="public-inheritance">
         </childnode>
@@ -516,14 +547,75 @@
       </node>
     </inheritancegraph>
     <collaborationgraph>
-      <node id="10">
-        <label>fc::optional&lt; uint8_t &gt;</label>
-        <link refid="classfc_1_1optional"/>
-      </node>
       <node id="2">
         <label>graphene::db::abstract_object&lt; asset_bitasset_data_object, implementation_ids, impl_asset_bitasset_data_object_type &gt;</label>
         <link refid="classgraphene_1_1db_1_1abstract__object"/>
         <childnode refid="3" relation="public-inheritance">
+        </childnode>
+      </node>
+      <node id="7">
+        <label>graphene::protocol::extension&lt; graphene::protocol::bitasset_options::ext &gt;</label>
+        <link refid="structgraphene_1_1protocol_1_1extension"/>
+        <childnode refid="8" relation="usage">
+          <edgelabel>value</edgelabel>
+        </childnode>
+      </node>
+      <node id="16">
+        <label>fc::safe_base&lt; T, &gt;</label>
+        <link refid="structfc_1_1safe__base"/>
+      </node>
+      <node id="1">
+        <label>graphene::chain::asset_bitasset_data_object</label>
+        <link refid="classgraphene_1_1chain_1_1asset__bitasset__data__object"/>
+        <childnode refid="2" relation="public-inheritance">
+        </childnode>
+        <childnode refid="6" relation="usage">
+          <edgelabel>options</edgelabel>
+        </childnode>
+        <childnode refid="11" relation="usage">
+          <edgelabel>current_feed</edgelabel>
+          <edgelabel>median_feed</edgelabel>
+        </childnode>
+        <childnode refid="13" relation="usage">
+          <edgelabel>current_initial_collateralization</edgelabel>
+          <edgelabel>current_maintenance_collateralization</edgelabel>
+          <edgelabel>settlement_price</edgelabel>
+        </childnode>
+        <childnode refid="15" relation="usage">
+          <edgelabel>force_settled_volume</edgelabel>
+          <edgelabel>individual_settlement_debt</edgelabel>
+          <edgelabel>individual_settlement_fund</edgelabel>
+          <edgelabel>settlement_fund</edgelabel>
+        </childnode>
+      </node>
+      <node id="11">
+        <label>graphene::chain::price_feed_with_icr</label>
+        <link refid="structgraphene_1_1chain_1_1price__feed__with__icr"/>
+        <childnode refid="12" relation="public-inheritance">
+        </childnode>
+      </node>
+      <node id="3">
+        <label>graphene::db::base_abstract_object&lt; DerivedClass &gt;</label>
+        <link refid="classgraphene_1_1db_1_1base__abstract__object"/>
+        <childnode refid="4" relation="public-inheritance">
+        </childnode>
+      </node>
+      <node id="4">
+        <label>graphene::db::object</label>
+        <link refid="classgraphene_1_1db_1_1object"/>
+        <childnode refid="5" relation="usage">
+          <edgelabel>id</edgelabel>
+        </childnode>
+      </node>
+      <node id="5">
+        <label>graphene::db::object_id_type</label>
+        <link refid="structgraphene_1_1db_1_1object__id__type"/>
+      </node>
+      <node id="14">
+        <label>graphene::protocol::asset</label>
+        <link refid="structgraphene_1_1protocol_1_1asset"/>
+        <childnode refid="15" relation="usage">
+          <edgelabel>amount</edgelabel>
         </childnode>
       </node>
       <node id="6">
@@ -537,115 +629,53 @@
         <label>graphene::protocol::bitasset_options::ext</label>
         <link refid="structgraphene_1_1protocol_1_1bitasset__options_1_1ext"/>
         <childnode refid="9" relation="usage">
-          <edgelabel>maximum_short_squeeze_ratio</edgelabel>
-          <edgelabel>initial_collateral_ratio</edgelabel>
-          <edgelabel>margin_call_fee_ratio</edgelabel>
           <edgelabel>force_settle_fee_percent</edgelabel>
+          <edgelabel>initial_collateral_ratio</edgelabel>
           <edgelabel>maintenance_collateral_ratio</edgelabel>
+          <edgelabel>margin_call_fee_ratio</edgelabel>
+          <edgelabel>maximum_short_squeeze_ratio</edgelabel>
         </childnode>
         <childnode refid="10" relation="usage">
           <edgelabel>black_swan_response_method</edgelabel>
         </childnode>
       </node>
-      <node id="12">
-        <label>fc::safe_base&lt; int64_t &gt;</label>
-        <link refid="structfc_1_1safe__base"/>
-      </node>
-      <node id="1">
-        <label>graphene::chain::asset_bitasset_data_object</label>
-        <link refid="classgraphene_1_1chain_1_1asset__bitasset__data__object"/>
-        <childnode refid="2" relation="public-inheritance">
-        </childnode>
-        <childnode refid="6" relation="usage">
-          <edgelabel>options</edgelabel>
-        </childnode>
-        <childnode refid="11" relation="usage">
-          <edgelabel>individual_settlement_debt</edgelabel>
-          <edgelabel>individual_settlement_fund</edgelabel>
-          <edgelabel>settlement_fund</edgelabel>
-          <edgelabel>force_settled_volume</edgelabel>
-        </childnode>
-        <childnode refid="13" relation="usage">
-          <edgelabel>current_feed</edgelabel>
-          <edgelabel>median_feed</edgelabel>
-        </childnode>
-        <childnode refid="15" relation="usage">
-          <edgelabel>current_maintenance_collateralization</edgelabel>
-          <edgelabel>settlement_price</edgelabel>
-          <edgelabel>current_initial_collateralization</edgelabel>
-        </childnode>
-      </node>
-      <node id="15">
+      <node id="13">
         <label>graphene::protocol::price</label>
         <link refid="structgraphene_1_1protocol_1_1price"/>
-        <childnode refid="16" relation="usage">
+        <childnode refid="14" relation="usage">
           <edgelabel>base</edgelabel>
           <edgelabel>quote</edgelabel>
         </childnode>
       </node>
-      <node id="11">
-        <label>fc::safe&lt; int64_t &gt;</label>
-        <link refid="structfc_1_1safe"/>
-        <childnode refid="12" relation="public-inheritance">
-        </childnode>
-      </node>
-      <node id="14">
+      <node id="12">
         <label>graphene::protocol::price_feed</label>
         <link refid="structgraphene_1_1protocol_1_1price__feed"/>
-        <childnode refid="15" relation="usage">
+        <childnode refid="13" relation="usage">
           <edgelabel>core_exchange_rate</edgelabel>
           <edgelabel>settlement_price</edgelabel>
-        </childnode>
-      </node>
-      <node id="3">
-        <label>graphene::db::base_abstract_object&lt; asset_bitasset_data_object &gt;</label>
-        <link refid="classgraphene_1_1db_1_1base__abstract__object"/>
-        <childnode refid="4" relation="public-inheritance">
-        </childnode>
-      </node>
-      <node id="16">
-        <label>graphene::protocol::asset</label>
-        <link refid="structgraphene_1_1protocol_1_1asset"/>
-        <childnode refid="11" relation="usage">
-          <edgelabel>amount</edgelabel>
-        </childnode>
-      </node>
-      <node id="5">
-        <label>graphene::db::object_id_type</label>
-        <link refid="structgraphene_1_1db_1_1object__id__type"/>
-      </node>
-      <node id="13">
-        <label>graphene::chain::price_feed_with_icr</label>
-        <link refid="structgraphene_1_1chain_1_1price__feed__with__icr"/>
-        <childnode refid="14" relation="public-inheritance">
-        </childnode>
-      </node>
-      <node id="4">
-        <label>graphene::db::object</label>
-        <link refid="classgraphene_1_1db_1_1object"/>
-        <childnode refid="5" relation="usage">
-          <edgelabel>id</edgelabel>
         </childnode>
       </node>
       <node id="9">
         <label>fc::optional&lt; uint16_t &gt;</label>
         <link refid="classfc_1_1optional"/>
       </node>
-      <node id="7">
-        <label>graphene::protocol::extension&lt; graphene::protocol::bitasset_options::ext &gt;</label>
-        <link refid="structgraphene_1_1protocol_1_1extension"/>
-        <childnode refid="8" relation="usage">
-          <edgelabel>value</edgelabel>
+      <node id="10">
+        <label>fc::optional&lt; uint8_t &gt;</label>
+        <link refid="classfc_1_1optional"/>
+      </node>
+      <node id="15">
+        <label>fc::safe&lt; int64_t &gt;</label>
+        <link refid="structfc_1_1safe"/>
+        <childnode refid="16" relation="public-inheritance">
         </childnode>
       </node>
     </collaborationgraph>
-    <location file="libraries/chain/include/graphene/chain/asset_object.hpp" line="257" column="1" bodyfile="libraries/chain/include/graphene/chain/asset_object.hpp" bodystart="255" bodyend="420"/>
+    <location file="libraries/chain/include/graphene/chain/asset_object.hpp" line="255" column="4" bodyfile="libraries/chain/include/graphene/chain/asset_object.hpp" bodystart="257" bodyend="420"/>
     <listofallmembers>
       <member refid="classgraphene_1_1db_1_1abstract__object_1a62b6a9a9290a38dc05763d920186872c" prot="public" virt="non-virtual"><scope>graphene::chain::asset_bitasset_data_object</scope><name>abstract_object</name></member>
       <member refid="classgraphene_1_1chain_1_1asset__bitasset__data__object_1a5f91410db5c681ba6f2a81d769d8738a" prot="public" virt="non-virtual"><scope>graphene::chain::asset_bitasset_data_object</scope><name>asset_cer_updated</name></member>
       <member refid="classgraphene_1_1chain_1_1asset__bitasset__data__object_1a566fab695c27973fb55b8eec34575709" prot="public" virt="non-virtual"><scope>graphene::chain::asset_bitasset_data_object</scope><name>asset_id</name></member>
-      <member refid="classgraphene_1_1db_1_1base__abstract__object_1af3a4c0e78138f72a0e5fd120f4105488" prot="public" virt="non-virtual"><scope>graphene::chain::asset_bitasset_data_object</scope><name>clone</name></member>
-      <member refid="classgraphene_1_1db_1_1object_1a338c362d7ad8dec65847ed1621b0364a" prot="public" virt="pure-virtual" ambiguityscope="graphene::db::object::"><scope>graphene::chain::asset_bitasset_data_object</scope><name>clone</name></member>
+      <member refid="classgraphene_1_1db_1_1base__abstract__object_1a32b25226081a4f28a1f0a45d78d037e9" prot="public" virt="virtual"><scope>graphene::chain::asset_bitasset_data_object</scope><name>clone</name></member>
       <member refid="classgraphene_1_1chain_1_1asset__bitasset__data__object_1a16c8791b8387ccf5d9e4d69906e04d79" prot="public" virt="non-virtual"><scope>graphene::chain::asset_bitasset_data_object</scope><name>current_feed</name></member>
       <member refid="classgraphene_1_1chain_1_1asset__bitasset__data__object_1a8ff500d4aad42067bdcefa153d3d863f" prot="public" virt="non-virtual"><scope>graphene::chain::asset_bitasset_data_object</scope><name>current_feed_publication_time</name></member>
       <member refid="classgraphene_1_1chain_1_1asset__bitasset__data__object_1ad69a68d567d0e41c3273f8b000f6297e" prot="public" virt="non-virtual"><scope>graphene::chain::asset_bitasset_data_object</scope><name>current_initial_collateralization</name></member>
@@ -657,7 +687,7 @@
       <member refid="classgraphene_1_1chain_1_1asset__bitasset__data__object_1a39b2bbd562e9f2acd5e6246629b6d5e9" prot="public" virt="non-virtual"><scope>graphene::chain::asset_bitasset_data_object</scope><name>feeds</name></member>
       <member refid="classgraphene_1_1chain_1_1asset__bitasset__data__object_1a7150f03a6553d183c46191d2b718ba40" prot="public" virt="non-virtual"><scope>graphene::chain::asset_bitasset_data_object</scope><name>force_settled_volume</name></member>
       <member refid="classgraphene_1_1chain_1_1asset__bitasset__data__object_1a235ec7cc368e035f1268bd1c268b14a6" prot="public" virt="non-virtual"><scope>graphene::chain::asset_bitasset_data_object</scope><name>get_black_swan_response_method</name></member>
-      <member refid="classgraphene_1_1db_1_1abstract__object_1abdd95dc811d3bf7dbdc9aa0251129f81" prot="public" virt="non-virtual"><scope>graphene::chain::asset_bitasset_data_object</scope><name>get_id</name></member>
+      <member refid="classgraphene_1_1db_1_1abstract__object_1a2b7b4acd9b0a2166b51e89eca89910f8" prot="public" virt="non-virtual"><scope>graphene::chain::asset_bitasset_data_object</scope><name>get_id</name></member>
       <member refid="classgraphene_1_1chain_1_1asset__bitasset__data__object_1aa5188244d3131bedd0690f784efc1196" prot="public" virt="non-virtual"><scope>graphene::chain::asset_bitasset_data_object</scope><name>get_individual_settlement_price</name></member>
       <member refid="classgraphene_1_1chain_1_1asset__bitasset__data__object_1aaf0ba735a024c9af5ce2e7ce43c55e06" prot="public" virt="non-virtual"><scope>graphene::chain::asset_bitasset_data_object</scope><name>get_margin_call_order_price</name></member>
       <member refid="classgraphene_1_1chain_1_1asset__bitasset__data__object_1a3e315b446085e6148b1979225350a70f" prot="public" virt="non-virtual"><scope>graphene::chain::asset_bitasset_data_object</scope><name>get_margin_call_order_ratio</name></member>
@@ -675,16 +705,13 @@
       <member refid="classgraphene_1_1chain_1_1asset__bitasset__data__object_1ab94b9dad7f202a38716609dc3ce05bcc" prot="public" virt="non-virtual"><scope>graphene::chain::asset_bitasset_data_object</scope><name>need_to_update_cer</name></member>
       <member refid="classgraphene_1_1db_1_1base__abstract__object_1ae57a6f64a9444b2f0fa0c937be480f54" prot="public" virt="non-virtual"><scope>graphene::chain::asset_bitasset_data_object</scope><name>object</name></member>
       <member refid="classgraphene_1_1db_1_1base__abstract__object_1abc6d16d10de6c2e780d62918a458276f" prot="public" virt="non-virtual"><scope>graphene::chain::asset_bitasset_data_object</scope><name>object</name></member>
-      <member refid="classgraphene_1_1db_1_1object_1abc6d16d10de6c2e780d62918a458276f" prot="public" virt="non-virtual" ambiguityscope="graphene::db::object::"><scope>graphene::chain::asset_bitasset_data_object</scope><name>object</name></member>
       <member refid="classgraphene_1_1chain_1_1asset__bitasset__data__object_1ab630e94f98a44dfd1211b0b21bb0d58a" prot="public" virt="non-virtual"><scope>graphene::chain::asset_bitasset_data_object</scope><name>options</name></member>
-      <member refid="classgraphene_1_1db_1_1base__abstract__object_1a9ba1e81bf5d130ad4f61cc95c8c9861f" prot="public" virt="non-virtual"><scope>graphene::chain::asset_bitasset_data_object</scope><name>pack</name></member>
-      <member refid="classgraphene_1_1db_1_1object_1ae0ac940716e76ee0876fbfc3023b26eb" prot="public" virt="pure-virtual" ambiguityscope="graphene::db::object::"><scope>graphene::chain::asset_bitasset_data_object</scope><name>pack</name></member>
+      <member refid="classgraphene_1_1db_1_1base__abstract__object_1aaf29b584b66304ef97e11eb45cc39b31" prot="public" virt="virtual"><scope>graphene::chain::asset_bitasset_data_object</scope><name>pack</name></member>
       <member refid="classgraphene_1_1chain_1_1asset__bitasset__data__object_1af121fdfdf52730f20d6d7115bdeb698b" prot="private" virt="non-virtual"><scope>graphene::chain::asset_bitasset_data_object</scope><name>refresh_cache</name></member>
       <member refid="classgraphene_1_1chain_1_1asset__bitasset__data__object_1a55c343f6d6333ec3687b13c93577ee39" prot="public" virt="non-virtual"><scope>graphene::chain::asset_bitasset_data_object</scope><name>settlement_fund</name></member>
       <member refid="classgraphene_1_1chain_1_1asset__bitasset__data__object_1a20e77723968f0bbafe4192946fd8fd38" prot="public" virt="non-virtual"><scope>graphene::chain::asset_bitasset_data_object</scope><name>settlement_price</name></member>
       <member refid="classgraphene_1_1db_1_1abstract__object_1afb1fe30941a4e9e6d3ca3f4a55c9e59b" prot="public" virt="non-virtual"><scope>graphene::chain::asset_bitasset_data_object</scope><name>space_id</name></member>
-      <member refid="classgraphene_1_1db_1_1base__abstract__object_1a7dd7f3ea796b0f3ec9b4899b3e33e4b2" prot="public" virt="non-virtual"><scope>graphene::chain::asset_bitasset_data_object</scope><name>to_variant</name></member>
-      <member refid="classgraphene_1_1db_1_1object_1aca896a32d67ffbcddd2a831c87c24644" prot="public" virt="pure-virtual" ambiguityscope="graphene::db::object::"><scope>graphene::chain::asset_bitasset_data_object</scope><name>to_variant</name></member>
+      <member refid="classgraphene_1_1db_1_1base__abstract__object_1a7dd7f3ea796b0f3ec9b4899b3e33e4b2" prot="public" virt="virtual"><scope>graphene::chain::asset_bitasset_data_object</scope><name>to_variant</name></member>
       <member refid="classgraphene_1_1db_1_1abstract__object_1ab3d8c613dd39c1b04abfb7ac758246e6" prot="public" virt="non-virtual"><scope>graphene::chain::asset_bitasset_data_object</scope><name>type_id</name></member>
       <member refid="classgraphene_1_1chain_1_1asset__bitasset__data__object_1a8a463d9f2ac83fffe60c97534e992094" prot="public" virt="non-virtual"><scope>graphene::chain::asset_bitasset_data_object</scope><name>update_median_feeds</name></member>
       <member refid="classgraphene_1_1db_1_1object_1ae8f3fa315d81c80cd93cf5ea2853e65f" prot="public" virt="virtual"><scope>graphene::chain::asset_bitasset_data_object</scope><name>~object</name></member>

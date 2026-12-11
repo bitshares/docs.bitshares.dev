@@ -1,0 +1,302 @@
+<?xml version='1.0' encoding='UTF-8' standalone='no'?>
+<doxygen xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="compound.xsd" version="1.9.8" xml:lang="en-US">
+  <compounddef id="classgraphene_1_1utilities_1_1detail_1_1curl__wrapper" kind="class" language="C++" prot="public">
+    <compoundname>graphene::utilities::detail::curl_wrapper</compoundname>
+    <innerclass refid="structgraphene_1_1utilities_1_1detail_1_1curl__wrapper_1_1curl__deleter" prot="private">graphene::utilities::detail::curl_wrapper::curl_deleter</innerclass>
+    <innerclass refid="structgraphene_1_1utilities_1_1detail_1_1curl__wrapper_1_1curl__slist__deleter" prot="private">graphene::utilities::detail::curl_wrapper::curl_slist_deleter</innerclass>
+    <innerclass refid="structgraphene_1_1utilities_1_1detail_1_1curl__wrapper_1_1http__response" prot="public">graphene::utilities::detail::curl_wrapper::http_response</innerclass>
+    <innerclass refid="structgraphene_1_1utilities_1_1detail_1_1curl__wrapper_1_1http__response__code" prot="public">graphene::utilities::detail::curl_wrapper::http_response_code</innerclass>
+    <sectiondef kind="public-type">
+      <memberdef kind="enum" id="classgraphene_1_1utilities_1_1detail_1_1curl__wrapper_1a465c65862701e57aa6516d586a78a844" prot="public" static="no" strong="yes">
+        <type></type>
+        <name>http_request_method</name>
+        <qualifiedname>graphene::utilities::detail::curl_wrapper::http_request_method</qualifiedname>
+        <enumvalue id="classgraphene_1_1utilities_1_1detail_1_1curl__wrapper_1a465c65862701e57aa6516d586a78a844a90a9b84d456f88378c6b9bebc45918f1" prot="public">
+          <name>HTTP_GET</name>
+          <initializer>= 0</initializer>
+          <briefdescription>
+          </briefdescription>
+          <detaileddescription>
+          </detaileddescription>
+        </enumvalue>
+        <enumvalue id="classgraphene_1_1utilities_1_1detail_1_1curl__wrapper_1a465c65862701e57aa6516d586a78a844a1635345aae18e1204bb847f4c78a11e2" prot="public">
+          <name>HTTP_POST</name>
+          <initializer>= 1</initializer>
+          <briefdescription>
+          </briefdescription>
+          <detaileddescription>
+          </detaileddescription>
+        </enumvalue>
+        <enumvalue id="classgraphene_1_1utilities_1_1detail_1_1curl__wrapper_1a465c65862701e57aa6516d586a78a844ad397752026568e4770340e6208a4bc01" prot="public">
+          <name>HTTP_HEAD</name>
+          <initializer>= 2</initializer>
+          <briefdescription>
+          </briefdescription>
+          <detaileddescription>
+          </detaileddescription>
+        </enumvalue>
+        <enumvalue id="classgraphene_1_1utilities_1_1detail_1_1curl__wrapper_1a465c65862701e57aa6516d586a78a844ab48b1d2c4afbba8502f2cdb2bd481072" prot="public">
+          <name>HTTP_PUT</name>
+          <initializer>= 3</initializer>
+          <briefdescription>
+          </briefdescription>
+          <detaileddescription>
+          </detaileddescription>
+        </enumvalue>
+        <enumvalue id="classgraphene_1_1utilities_1_1detail_1_1curl__wrapper_1a465c65862701e57aa6516d586a78a844a12e304c13d7c0ac8e8ee4a636ffedb08" prot="public">
+          <name>HTTP_DELETE</name>
+          <initializer>= 4</initializer>
+          <briefdescription>
+          </briefdescription>
+          <detaileddescription>
+          </detaileddescription>
+        </enumvalue>
+        <enumvalue id="classgraphene_1_1utilities_1_1detail_1_1curl__wrapper_1a465c65862701e57aa6516d586a78a844a58ec7c4df34d16181f524b9ec645659c" prot="public">
+          <name>HTTP_PATCH</name>
+          <initializer>= 5</initializer>
+          <briefdescription>
+          </briefdescription>
+          <detaileddescription>
+          </detaileddescription>
+        </enumvalue>
+        <enumvalue id="classgraphene_1_1utilities_1_1detail_1_1curl__wrapper_1a465c65862701e57aa6516d586a78a844a304d975a7e3523d8469c080d59ac53c9" prot="public">
+          <name>HTTP_OPTIONS</name>
+          <initializer>= 6</initializer>
+          <briefdescription>
+          </briefdescription>
+          <detaileddescription>
+          </detaileddescription>
+        </enumvalue>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="libraries/utilities/elasticsearch.cpp" line="49" column="4" bodyfile="libraries/utilities/elasticsearch.cpp" bodystart="50" bodyend="58"/>
+      </memberdef>
+    </sectiondef>
+    <sectiondef kind="private-attrib">
+      <memberdef kind="variable" id="classgraphene_1_1utilities_1_1detail_1_1curl__wrapper_1a07457a157c68311a1e45d3060c445d19" prot="private" static="no" mutable="no">
+        <type>std::unique_ptr&lt; CURL, curl_deleter &gt;</type>
+        <definition>std::unique_ptr&lt;CURL, curl_deleter&gt; graphene::utilities::detail::curl_wrapper::curl</definition>
+        <argsstring></argsstring>
+        <name>curl</name>
+        <qualifiedname>graphene::utilities::detail::curl_wrapper::curl</qualifiedname>
+        <initializer>{ init_curl() }</initializer>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="libraries/utilities/elasticsearch.cpp" line="99" column="20" bodyfile="libraries/utilities/elasticsearch.cpp" bodystart="99" bodyend="99"/>
+      </memberdef>
+      <memberdef kind="variable" id="classgraphene_1_1utilities_1_1detail_1_1curl__wrapper_1a96e355b96675fb27a47e39ce03912579" prot="private" static="no" mutable="no">
+        <type>std::unique_ptr&lt; curl_slist, curl_slist_deleter &gt;</type>
+        <definition>std::unique_ptr&lt;curl_slist, curl_slist_deleter&gt; graphene::utilities::detail::curl_wrapper::request_headers</definition>
+        <argsstring></argsstring>
+        <name>request_headers</name>
+        <qualifiedname>graphene::utilities::detail::curl_wrapper::request_headers</qualifiedname>
+        <initializer>{ init_request_headers() }</initializer>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="libraries/utilities/elasticsearch.cpp" line="100" column="20" bodyfile="libraries/utilities/elasticsearch.cpp" bodystart="100" bodyend="100"/>
+      </memberdef>
+    </sectiondef>
+    <sectiondef kind="public-func">
+      <memberdef kind="function" id="classgraphene_1_1utilities_1_1detail_1_1curl__wrapper_1ad8e606aac8a08561ede64d88b39d236b" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+        <type></type>
+        <definition>graphene::utilities::detail::curl_wrapper::curl_wrapper</definition>
+        <argsstring>()</argsstring>
+        <name>curl_wrapper</name>
+        <qualifiedname>graphene::utilities::detail::curl_wrapper::curl_wrapper</qualifiedname>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="libraries/utilities/elasticsearch.cpp" line="46" column="4" bodyfile="libraries/utilities/elasticsearch.cpp" bodystart="156" bodyend="160"/>
+      </memberdef>
+      <memberdef kind="function" id="classgraphene_1_1utilities_1_1detail_1_1curl__wrapper_1ac2cf2f5bf58e302b156c12264b3b14e7" prot="public" static="no" const="yes" explicit="no" inline="no" virt="non-virtual">
+        <type><ref refid="structgraphene_1_1utilities_1_1detail_1_1curl__wrapper_1_1http__response" kindref="compound">http_response</ref></type>
+        <definition>curl_wrapper::http_response graphene::utilities::detail::curl_wrapper::request</definition>
+        <argsstring>(http_request_method method, const std::string &amp;url, const std::string &amp;auth, const std::string &amp;query) const</argsstring>
+        <name>request</name>
+        <qualifiedname>graphene::utilities::detail::curl_wrapper::request</qualifiedname>
+        <param>
+          <type><ref refid="classgraphene_1_1utilities_1_1detail_1_1curl__wrapper_1a465c65862701e57aa6516d586a78a844" kindref="member">http_request_method</ref></type>
+          <declname>method</declname>
+        </param>
+        <param>
+          <type>const std::string &amp;</type>
+          <declname>url</declname>
+        </param>
+        <param>
+          <type>const std::string &amp;</type>
+          <declname>auth</declname>
+        </param>
+        <param>
+          <type>const std::string &amp;</type>
+          <declname>query</declname>
+        </param>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="libraries/utilities/elasticsearch.cpp" line="74" column="18" bodyfile="libraries/utilities/elasticsearch.cpp" bodystart="174" bodyend="226"/>
+      </memberdef>
+      <memberdef kind="function" id="classgraphene_1_1utilities_1_1detail_1_1curl__wrapper_1abd7c0e4a361906abf74169c293ee41f2" prot="public" static="no" const="yes" explicit="no" inline="no" virt="non-virtual">
+        <type><ref refid="structgraphene_1_1utilities_1_1detail_1_1curl__wrapper_1_1http__response" kindref="compound">http_response</ref></type>
+        <definition>curl_wrapper::http_response graphene::utilities::detail::curl_wrapper::get</definition>
+        <argsstring>(const std::string &amp;url, const std::string &amp;auth) const</argsstring>
+        <name>get</name>
+        <qualifiedname>graphene::utilities::detail::curl_wrapper::get</qualifiedname>
+        <param>
+          <type>const std::string &amp;</type>
+          <declname>url</declname>
+        </param>
+        <param>
+          <type>const std::string &amp;</type>
+          <declname>auth</declname>
+        </param>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="libraries/utilities/elasticsearch.cpp" line="79" column="18" bodyfile="libraries/utilities/elasticsearch.cpp" bodystart="228" bodyend="231"/>
+      </memberdef>
+      <memberdef kind="function" id="classgraphene_1_1utilities_1_1detail_1_1curl__wrapper_1a8aae47977b353da02a9003b21648f149" prot="public" static="no" const="yes" explicit="no" inline="no" virt="non-virtual">
+        <type><ref refid="structgraphene_1_1utilities_1_1detail_1_1curl__wrapper_1_1http__response" kindref="compound">http_response</ref></type>
+        <definition>curl_wrapper::http_response graphene::utilities::detail::curl_wrapper::del</definition>
+        <argsstring>(const std::string &amp;url, const std::string &amp;auth) const</argsstring>
+        <name>del</name>
+        <qualifiedname>graphene::utilities::detail::curl_wrapper::del</qualifiedname>
+        <param>
+          <type>const std::string &amp;</type>
+          <declname>url</declname>
+        </param>
+        <param>
+          <type>const std::string &amp;</type>
+          <declname>auth</declname>
+        </param>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="libraries/utilities/elasticsearch.cpp" line="80" column="18" bodyfile="libraries/utilities/elasticsearch.cpp" bodystart="233" bodyend="236"/>
+      </memberdef>
+      <memberdef kind="function" id="classgraphene_1_1utilities_1_1detail_1_1curl__wrapper_1ab6db1bb8e37dedd5b7251f029583c995" prot="public" static="no" const="yes" explicit="no" inline="no" virt="non-virtual">
+        <type><ref refid="structgraphene_1_1utilities_1_1detail_1_1curl__wrapper_1_1http__response" kindref="compound">http_response</ref></type>
+        <definition>curl_wrapper::http_response graphene::utilities::detail::curl_wrapper::post</definition>
+        <argsstring>(const std::string &amp;url, const std::string &amp;auth, const std::string &amp;query) const</argsstring>
+        <name>post</name>
+        <qualifiedname>graphene::utilities::detail::curl_wrapper::post</qualifiedname>
+        <param>
+          <type>const std::string &amp;</type>
+          <declname>url</declname>
+        </param>
+        <param>
+          <type>const std::string &amp;</type>
+          <declname>auth</declname>
+        </param>
+        <param>
+          <type>const std::string &amp;</type>
+          <declname>query</declname>
+        </param>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="libraries/utilities/elasticsearch.cpp" line="81" column="18" bodyfile="libraries/utilities/elasticsearch.cpp" bodystart="238" bodyend="242"/>
+      </memberdef>
+      <memberdef kind="function" id="classgraphene_1_1utilities_1_1detail_1_1curl__wrapper_1a07bdd0e77120baaf07f326985b70951a" prot="public" static="no" const="yes" explicit="no" inline="no" virt="non-virtual">
+        <type><ref refid="structgraphene_1_1utilities_1_1detail_1_1curl__wrapper_1_1http__response" kindref="compound">http_response</ref></type>
+        <definition>curl_wrapper::http_response graphene::utilities::detail::curl_wrapper::put</definition>
+        <argsstring>(const std::string &amp;url, const std::string &amp;auth, const std::string &amp;query) const</argsstring>
+        <name>put</name>
+        <qualifiedname>graphene::utilities::detail::curl_wrapper::put</qualifiedname>
+        <param>
+          <type>const std::string &amp;</type>
+          <declname>url</declname>
+        </param>
+        <param>
+          <type>const std::string &amp;</type>
+          <declname>auth</declname>
+        </param>
+        <param>
+          <type>const std::string &amp;</type>
+          <declname>query</declname>
+        </param>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="libraries/utilities/elasticsearch.cpp" line="82" column="18" bodyfile="libraries/utilities/elasticsearch.cpp" bodystart="244" bodyend="248"/>
+      </memberdef>
+    </sectiondef>
+    <sectiondef kind="private-static-func">
+      <memberdef kind="function" id="classgraphene_1_1utilities_1_1detail_1_1curl__wrapper_1af15fa7bf969340580b7cc2de7bbcd645" prot="private" static="yes" const="no" explicit="no" inline="no" virt="non-virtual">
+        <type>CURL *</type>
+        <definition>CURL * graphene::utilities::detail::curl_wrapper::init_curl</definition>
+        <argsstring>()</argsstring>
+        <name>init_curl</name>
+        <qualifiedname>graphene::utilities::detail::curl_wrapper::init_curl</qualifiedname>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="libraries/utilities/elasticsearch.cpp" line="86" column="16" bodyfile="libraries/utilities/elasticsearch.cpp" bodystart="138" bodyend="147"/>
+      </memberdef>
+      <memberdef kind="function" id="classgraphene_1_1utilities_1_1detail_1_1curl__wrapper_1a7144bdc332751058c5defaa0ccced8fa" prot="private" static="yes" const="no" explicit="no" inline="no" virt="non-virtual">
+        <type>curl_slist *</type>
+        <definition>curl_slist * graphene::utilities::detail::curl_wrapper::init_request_headers</definition>
+        <argsstring>()</argsstring>
+        <name>init_request_headers</name>
+        <qualifiedname>graphene::utilities::detail::curl_wrapper::init_request_headers</qualifiedname>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="libraries/utilities/elasticsearch.cpp" line="87" column="22" bodyfile="libraries/utilities/elasticsearch.cpp" bodystart="149" bodyend="154"/>
+      </memberdef>
+    </sectiondef>
+    <briefdescription>
+    </briefdescription>
+    <detaileddescription>
+    </detaileddescription>
+    <location file="libraries/utilities/elasticsearch.cpp" line="43" column="1" bodyfile="libraries/utilities/elasticsearch.cpp" bodystart="44" bodyend="101"/>
+    <listofallmembers>
+      <member refid="classgraphene_1_1utilities_1_1detail_1_1curl__wrapper_1a07457a157c68311a1e45d3060c445d19" prot="private" virt="non-virtual"><scope>graphene::utilities::detail::curl_wrapper</scope><name>curl</name></member>
+      <member refid="classgraphene_1_1utilities_1_1detail_1_1curl__wrapper_1ad8e606aac8a08561ede64d88b39d236b" prot="public" virt="non-virtual"><scope>graphene::utilities::detail::curl_wrapper</scope><name>curl_wrapper</name></member>
+      <member refid="classgraphene_1_1utilities_1_1detail_1_1curl__wrapper_1a8aae47977b353da02a9003b21648f149" prot="public" virt="non-virtual"><scope>graphene::utilities::detail::curl_wrapper</scope><name>del</name></member>
+      <member refid="classgraphene_1_1utilities_1_1detail_1_1curl__wrapper_1abd7c0e4a361906abf74169c293ee41f2" prot="public" virt="non-virtual"><scope>graphene::utilities::detail::curl_wrapper</scope><name>get</name></member>
+      <member refid="classgraphene_1_1utilities_1_1detail_1_1curl__wrapper_1a465c65862701e57aa6516d586a78a844" prot="public" virt="non-virtual"><scope>graphene::utilities::detail::curl_wrapper</scope><name>http_request_method</name></member>
+      <member refid="classgraphene_1_1utilities_1_1detail_1_1curl__wrapper_1af15fa7bf969340580b7cc2de7bbcd645" prot="private" virt="non-virtual"><scope>graphene::utilities::detail::curl_wrapper</scope><name>init_curl</name></member>
+      <member refid="classgraphene_1_1utilities_1_1detail_1_1curl__wrapper_1a7144bdc332751058c5defaa0ccced8fa" prot="private" virt="non-virtual"><scope>graphene::utilities::detail::curl_wrapper</scope><name>init_request_headers</name></member>
+      <member refid="classgraphene_1_1utilities_1_1detail_1_1curl__wrapper_1ab6db1bb8e37dedd5b7251f029583c995" prot="public" virt="non-virtual"><scope>graphene::utilities::detail::curl_wrapper</scope><name>post</name></member>
+      <member refid="classgraphene_1_1utilities_1_1detail_1_1curl__wrapper_1a07bdd0e77120baaf07f326985b70951a" prot="public" virt="non-virtual"><scope>graphene::utilities::detail::curl_wrapper</scope><name>put</name></member>
+      <member refid="classgraphene_1_1utilities_1_1detail_1_1curl__wrapper_1ac2cf2f5bf58e302b156c12264b3b14e7" prot="public" virt="non-virtual"><scope>graphene::utilities::detail::curl_wrapper</scope><name>request</name></member>
+      <member refid="classgraphene_1_1utilities_1_1detail_1_1curl__wrapper_1a96e355b96675fb27a47e39ce03912579" prot="private" virt="non-virtual"><scope>graphene::utilities::detail::curl_wrapper</scope><name>request_headers</name></member>
+    </listofallmembers>
+  </compounddef>
+</doxygen>

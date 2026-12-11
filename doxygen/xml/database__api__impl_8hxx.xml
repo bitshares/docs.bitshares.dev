@@ -1,11 +1,23 @@
 <?xml version='1.0' encoding='UTF-8' standalone='no'?>
-<doxygen xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="compound.xsd" version="1.8.17">
+<doxygen xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="compound.xsd" version="1.9.8" xml:lang="en-US">
   <compounddef id="database__api__impl_8hxx" kind="file" language="C++">
     <compoundname>database_api_impl.hxx</compoundname>
     <includes refid="bloom__filter_8hpp" local="no">fc/bloom_filter.hpp</includes>
     <includes refid="database__api__helper_8hxx" local="yes">database_api_helper.hxx</includes>
     <includedby refid="database__api_8cpp" local="yes">libraries/app/database_api.cpp</includedby>
     <incdepgraph>
+      <node id="11">
+        <label>database_api_helper.hxx</label>
+        <link refid="database__api__helper_8hxx"/>
+      </node>
+      <node id="1">
+        <label>libraries/app/database_api_impl.hxx</label>
+        <link refid="database__api__impl_8hxx"/>
+        <childnode refid="2" relation="include">
+        </childnode>
+        <childnode refid="11" relation="include">
+        </childnode>
+      </node>
       <node id="2">
         <label>fc/bloom_filter.hpp</label>
         <link refid="bloom__filter_8hpp"/>
@@ -26,59 +38,47 @@
         <childnode refid="10" relation="include">
         </childnode>
       </node>
-      <node id="8">
-        <label>limits</label>
-      </node>
-      <node id="7">
-        <label>iterator</label>
-      </node>
-      <node id="11">
-        <label>database_api_helper.hxx</label>
-        <link refid="database__api__helper_8hxx"/>
+      <node id="3">
+        <label>algorithm</label>
       </node>
       <node id="4">
         <label>cmath</label>
       </node>
-      <node id="9">
-        <label>string</label>
-      </node>
-      <node id="1">
-        <label>libraries/app/database_api_impl.hxx</label>
-        <link refid="database__api__impl_8hxx"/>
-        <childnode refid="2" relation="include">
-        </childnode>
-        <childnode refid="11" relation="include">
-        </childnode>
-      </node>
-      <node id="10">
-        <label>vector</label>
+      <node id="5">
+        <label>cstddef</label>
       </node>
       <node id="6">
         <label>cstdlib</label>
       </node>
-      <node id="5">
-        <label>cstddef</label>
+      <node id="7">
+        <label>iterator</label>
       </node>
-      <node id="3">
-        <label>algorithm</label>
+      <node id="8">
+        <label>limits</label>
+      </node>
+      <node id="9">
+        <label>string</label>
+      </node>
+      <node id="10">
+        <label>vector</label>
       </node>
     </incdepgraph>
     <invincdepgraph>
+      <node id="2">
+        <label>libraries/app/database_api.cpp</label>
+        <link refid="database__api_8cpp"/>
+      </node>
       <node id="1">
         <label>libraries/app/database_api_impl.hxx</label>
         <link refid="database__api__impl_8hxx"/>
         <childnode refid="2" relation="include">
         </childnode>
-      </node>
-      <node id="2">
-        <label>libraries/app/database_api.cpp</label>
-        <link refid="database__api_8cpp"/>
       </node>
     </invincdepgraph>
     <innerclass refid="classgraphene_1_1app_1_1database__api__impl" prot="public">graphene::app::database_api_impl</innerclass>
     <innernamespace refid="namespacegraphene">graphene</innernamespace>
     <innernamespace refid="namespacegraphene_1_1app">graphene::app</innernamespace>
-      <sectiondef kind="define">
+    <sectiondef kind="define">
       <memberdef kind="define" id="database__api__impl_8hxx_1ac74e7f02100e5972baf92ac377f4c2d7" prot="public" static="no">
         <name>GET_REQUIRED_FEES_MAX_RECURSION</name>
         <initializer>4</initializer>
@@ -90,7 +90,7 @@
         </inbodydescription>
         <location file="libraries/app/database_api_impl.hxx" line="29" column="9" bodyfile="libraries/app/database_api_impl.hxx" bodystart="29" bodyend="-1"/>
       </memberdef>
-      </sectiondef>
+    </sectiondef>
     <briefdescription>
     </briefdescription>
     <detaileddescription>

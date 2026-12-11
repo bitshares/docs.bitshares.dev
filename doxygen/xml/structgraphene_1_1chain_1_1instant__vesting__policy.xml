@@ -1,14 +1,15 @@
 <?xml version='1.0' encoding='UTF-8' standalone='no'?>
-<doxygen xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="compound.xsd" version="1.8.17">
+<doxygen xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="compound.xsd" version="1.9.8" xml:lang="en-US">
   <compounddef id="structgraphene_1_1chain_1_1instant__vesting__policy" kind="struct" language="C++" prot="public">
     <compoundname>graphene::chain::instant_vesting_policy</compoundname>
     <includes refid="vesting__balance__object_8hpp" local="no">vesting_balance_object.hpp</includes>
-      <sectiondef kind="public-func">
+    <sectiondef kind="public-func">
       <memberdef kind="function" id="structgraphene_1_1chain_1_1instant__vesting__policy_1a6e425eaaa209a5f75c8c235f4aaba984" prot="public" static="no" const="yes" explicit="no" inline="no" virt="non-virtual">
         <type><ref refid="structgraphene_1_1protocol_1_1asset" kindref="compound">asset</ref></type>
         <definition>asset graphene::chain::instant_vesting_policy::get_allowed_withdraw</definition>
         <argsstring>(const vesting_policy_context &amp;ctx) const</argsstring>
         <name>get_allowed_withdraw</name>
+        <qualifiedname>graphene::chain::instant_vesting_policy::get_allowed_withdraw</qualifiedname>
         <param>
           <type>const <ref refid="structgraphene_1_1chain_1_1vesting__policy__context" kindref="compound">vesting_policy_context</ref> &amp;</type>
           <declname>ctx</declname>
@@ -26,6 +27,7 @@
         <definition>bool graphene::chain::instant_vesting_policy::is_deposit_allowed</definition>
         <argsstring>(const vesting_policy_context &amp;ctx) const</argsstring>
         <name>is_deposit_allowed</name>
+        <qualifiedname>graphene::chain::instant_vesting_policy::is_deposit_allowed</qualifiedname>
         <param>
           <type>const <ref refid="structgraphene_1_1chain_1_1vesting__policy__context" kindref="compound">vesting_policy_context</ref> &amp;</type>
           <declname>ctx</declname>
@@ -43,6 +45,7 @@
         <definition>bool graphene::chain::instant_vesting_policy::is_deposit_vested_allowed</definition>
         <argsstring>(const vesting_policy_context &amp;) const</argsstring>
         <name>is_deposit_vested_allowed</name>
+        <qualifiedname>graphene::chain::instant_vesting_policy::is_deposit_vested_allowed</qualifiedname>
         <param>
           <type>const <ref refid="structgraphene_1_1chain_1_1vesting__policy__context" kindref="compound">vesting_policy_context</ref> &amp;</type>
         </param>
@@ -59,6 +62,7 @@
         <definition>bool graphene::chain::instant_vesting_policy::is_withdraw_allowed</definition>
         <argsstring>(const vesting_policy_context &amp;ctx) const</argsstring>
         <name>is_withdraw_allowed</name>
+        <qualifiedname>graphene::chain::instant_vesting_policy::is_withdraw_allowed</qualifiedname>
         <param>
           <type>const <ref refid="structgraphene_1_1chain_1_1vesting__policy__context" kindref="compound">vesting_policy_context</ref> &amp;</type>
           <declname>ctx</declname>
@@ -76,6 +80,7 @@
         <definition>void graphene::chain::instant_vesting_policy::on_deposit</definition>
         <argsstring>(const vesting_policy_context &amp;ctx)</argsstring>
         <name>on_deposit</name>
+        <qualifiedname>graphene::chain::instant_vesting_policy::on_deposit</qualifiedname>
         <param>
           <type>const <ref refid="structgraphene_1_1chain_1_1vesting__policy__context" kindref="compound">vesting_policy_context</ref> &amp;</type>
           <declname>ctx</declname>
@@ -93,6 +98,7 @@
         <definition>void graphene::chain::instant_vesting_policy::on_deposit_vested</definition>
         <argsstring>(const vesting_policy_context &amp;)</argsstring>
         <name>on_deposit_vested</name>
+        <qualifiedname>graphene::chain::instant_vesting_policy::on_deposit_vested</qualifiedname>
         <param>
           <type>const <ref refid="structgraphene_1_1chain_1_1vesting__policy__context" kindref="compound">vesting_policy_context</ref> &amp;</type>
         </param>
@@ -109,6 +115,7 @@
         <definition>void graphene::chain::instant_vesting_policy::on_withdraw</definition>
         <argsstring>(const vesting_policy_context &amp;ctx)</argsstring>
         <name>on_withdraw</name>
+        <qualifiedname>graphene::chain::instant_vesting_policy::on_withdraw</qualifiedname>
         <param>
           <type>const <ref refid="structgraphene_1_1chain_1_1vesting__policy__context" kindref="compound">vesting_policy_context</ref> &amp;</type>
           <declname>ctx</declname>
@@ -121,14 +128,14 @@
         </inbodydescription>
         <location file="libraries/chain/include/graphene/chain/vesting_balance_object.hpp" line="134" column="12" bodyfile="libraries/chain/vesting_balance_object.cpp" bodystart="183" bodyend="185"/>
       </memberdef>
-      </sectiondef>
+    </sectiondef>
     <briefdescription>
 <para>instant vesting policy </para>
     </briefdescription>
     <detaileddescription>
 <para>This policy allows to withdraw everything that is on a balance immediately </para>
     </detaileddescription>
-    <location file="libraries/chain/include/graphene/chain/vesting_balance_object.hpp" line="127" column="1" bodyfile="libraries/chain/include/graphene/chain/vesting_balance_object.hpp" bodystart="126" bodyend="135"/>
+    <location file="libraries/chain/include/graphene/chain/vesting_balance_object.hpp" line="126" column="4" bodyfile="libraries/chain/include/graphene/chain/vesting_balance_object.hpp" bodystart="127" bodyend="135"/>
     <listofallmembers>
       <member refid="structgraphene_1_1chain_1_1instant__vesting__policy_1a6e425eaaa209a5f75c8c235f4aaba984" prot="public" virt="non-virtual"><scope>graphene::chain::instant_vesting_policy</scope><name>get_allowed_withdraw</name></member>
       <member refid="structgraphene_1_1chain_1_1instant__vesting__policy_1a61a8d73dbd09e889b4fde40bf6d4f66a" prot="public" virt="non-virtual"><scope>graphene::chain::instant_vesting_policy</scope><name>is_deposit_allowed</name></member>

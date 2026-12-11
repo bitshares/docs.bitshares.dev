@@ -1,15 +1,16 @@
 <?xml version='1.0' encoding='UTF-8' standalone='no'?>
-<doxygen xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="compound.xsd" version="1.8.17">
+<doxygen xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="compound.xsd" version="1.9.8" xml:lang="en-US">
   <compounddef id="structgraphene_1_1chain_1_1genesis__state__type_1_1initial__asset__type" kind="struct" language="C++" prot="public">
     <compoundname>graphene::chain::genesis_state_type::initial_asset_type</compoundname>
     <includes refid="genesis__state_8hpp" local="no">genesis_state.hpp</includes>
     <innerclass refid="structgraphene_1_1chain_1_1genesis__state__type_1_1initial__asset__type_1_1initial__collateral__position" prot="public">graphene::chain::genesis_state_type::initial_asset_type::initial_collateral_position</innerclass>
-      <sectiondef kind="public-attrib">
+    <sectiondef kind="public-attrib">
       <memberdef kind="variable" id="structgraphene_1_1chain_1_1genesis__state__type_1_1initial__asset__type_1a8b1315f5be516185e0e4e3c2e9da0a7a" prot="public" static="no" mutable="no">
         <type>string</type>
         <definition>string graphene::chain::genesis_state_type::initial_asset_type::symbol</definition>
         <argsstring></argsstring>
         <name>symbol</name>
+        <qualifiedname>graphene::chain::genesis_state_type::initial_asset_type::symbol</qualifiedname>
         <briefdescription>
         </briefdescription>
         <detaileddescription>
@@ -23,6 +24,7 @@
         <definition>string graphene::chain::genesis_state_type::initial_asset_type::issuer_name</definition>
         <argsstring></argsstring>
         <name>issuer_name</name>
+        <qualifiedname>graphene::chain::genesis_state_type::initial_asset_type::issuer_name</qualifiedname>
         <briefdescription>
         </briefdescription>
         <detaileddescription>
@@ -36,6 +38,7 @@
         <definition>string graphene::chain::genesis_state_type::initial_asset_type::description</definition>
         <argsstring></argsstring>
         <name>description</name>
+        <qualifiedname>graphene::chain::genesis_state_type::initial_asset_type::description</qualifiedname>
         <briefdescription>
         </briefdescription>
         <detaileddescription>
@@ -49,6 +52,7 @@
         <definition>uint8_t graphene::chain::genesis_state_type::initial_asset_type::precision</definition>
         <argsstring></argsstring>
         <name>precision</name>
+        <qualifiedname>graphene::chain::genesis_state_type::initial_asset_type::precision</qualifiedname>
         <initializer>= <ref refid="protocol_2include_2graphene_2protocol_2config_8hpp_1a030523db8d8ffb33bf76540e079af095" kindref="member">GRAPHENE_BLOCKCHAIN_PRECISION_DIGITS</ref></initializer>
         <briefdescription>
         </briefdescription>
@@ -63,6 +67,7 @@
         <definition>share_type graphene::chain::genesis_state_type::initial_asset_type::max_supply</definition>
         <argsstring></argsstring>
         <name>max_supply</name>
+        <qualifiedname>graphene::chain::genesis_state_type::initial_asset_type::max_supply</qualifiedname>
         <briefdescription>
         </briefdescription>
         <detaileddescription>
@@ -76,6 +81,7 @@
         <definition>share_type graphene::chain::genesis_state_type::initial_asset_type::accumulated_fees</definition>
         <argsstring></argsstring>
         <name>accumulated_fees</name>
+        <qualifiedname>graphene::chain::genesis_state_type::initial_asset_type::accumulated_fees</qualifiedname>
         <briefdescription>
         </briefdescription>
         <detaileddescription>
@@ -89,6 +95,7 @@
         <definition>bool graphene::chain::genesis_state_type::initial_asset_type::is_bitasset</definition>
         <argsstring></argsstring>
         <name>is_bitasset</name>
+        <qualifiedname>graphene::chain::genesis_state_type::initial_asset_type::is_bitasset</qualifiedname>
         <initializer>= false</initializer>
         <briefdescription>
         </briefdescription>
@@ -103,6 +110,7 @@
         <definition>vector&lt;initial_collateral_position&gt; graphene::chain::genesis_state_type::initial_asset_type::collateral_records</definition>
         <argsstring></argsstring>
         <name>collateral_records</name>
+        <qualifiedname>graphene::chain::genesis_state_type::initial_asset_type::collateral_records</qualifiedname>
         <briefdescription>
         </briefdescription>
         <detaileddescription>
@@ -111,37 +119,31 @@
         </inbodydescription>
         <location file="libraries/chain/include/graphene/chain/genesis_state.hpp" line="73" column="14" bodyfile="libraries/chain/include/graphene/chain/genesis_state.hpp" bodystart="73" bodyend="-1"/>
       </memberdef>
-      </sectiondef>
+    </sectiondef>
     <briefdescription>
     </briefdescription>
     <detaileddescription>
     </detaileddescription>
     <collaborationgraph>
+      <node id="4">
+        <label>fc::safe_base&lt; T, &gt;</label>
+        <link refid="structfc_1_1safe__base"/>
+      </node>
       <node id="1">
         <label>graphene::chain::genesis_state_type::initial_asset_type</label>
         <link refid="structgraphene_1_1chain_1_1genesis__state__type_1_1initial__asset__type"/>
         <childnode refid="2" relation="usage">
-          <edgelabel>collateral_records</edgelabel>
+          <edgelabel>description</edgelabel>
+          <edgelabel>issuer_name</edgelabel>
+          <edgelabel>symbol</edgelabel>
         </childnode>
         <childnode refid="3" relation="usage">
           <edgelabel>accumulated_fees</edgelabel>
           <edgelabel>max_supply</edgelabel>
         </childnode>
         <childnode refid="5" relation="usage">
-          <edgelabel>symbol</edgelabel>
-          <edgelabel>issuer_name</edgelabel>
-          <edgelabel>description</edgelabel>
+          <edgelabel>collateral_records</edgelabel>
         </childnode>
-      </node>
-      <node id="4">
-        <label>fc::safe_base&lt; int64_t &gt;</label>
-        <link refid="structfc_1_1safe__base"/>
-      </node>
-      <node id="5">
-        <label>string</label>
-      </node>
-      <node id="2">
-        <label>vector&lt; graphene::chain::genesis_state_type::initial_asset_type::initial_collateral_position &gt;</label>
       </node>
       <node id="3">
         <label>fc::safe&lt; int64_t &gt;</label>
@@ -149,8 +151,14 @@
         <childnode refid="4" relation="public-inheritance">
         </childnode>
       </node>
+      <node id="2">
+        <label>string</label>
+      </node>
+      <node id="5">
+        <label>vector&lt; graphene::chain::genesis_state_type::initial_asset_type::initial_collateral_position &gt;</label>
+      </node>
     </collaborationgraph>
-    <location file="libraries/chain/include/graphene/chain/genesis_state.hpp" line="56" column="28" bodyfile="libraries/chain/include/graphene/chain/genesis_state.hpp" bodystart="56" bodyend="74"/>
+    <location file="libraries/chain/include/graphene/chain/genesis_state.hpp" line="56" column="4" bodyfile="libraries/chain/include/graphene/chain/genesis_state.hpp" bodystart="56" bodyend="74"/>
     <listofallmembers>
       <member refid="structgraphene_1_1chain_1_1genesis__state__type_1_1initial__asset__type_1a8a5cfdc33832837ca459295529536acf" prot="public" virt="non-virtual"><scope>graphene::chain::genesis_state_type::initial_asset_type</scope><name>accumulated_fees</name></member>
       <member refid="structgraphene_1_1chain_1_1genesis__state__type_1_1initial__asset__type_1a26a01f0bb6cc44f91ddd0436467f20e1" prot="public" virt="non-virtual"><scope>graphene::chain::genesis_state_type::initial_asset_type</scope><name>collateral_records</name></member>

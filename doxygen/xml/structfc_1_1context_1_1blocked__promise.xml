@@ -1,14 +1,15 @@
 <?xml version='1.0' encoding='UTF-8' standalone='no'?>
-<doxygen xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="compound.xsd" version="1.8.17">
+<doxygen xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="compound.xsd" version="1.9.8" xml:lang="en-US">
   <compounddef id="structfc_1_1context_1_1blocked__promise" kind="struct" language="C++" prot="public">
     <compoundname>fc::context::blocked_promise</compoundname>
     <includes refid="context_8hpp" local="no">context.hpp</includes>
-      <sectiondef kind="public-attrib">
+    <sectiondef kind="public-attrib">
       <memberdef kind="variable" id="structfc_1_1context_1_1blocked__promise_1abec62a62061f161b6a119e5ba146dfb2" prot="public" static="no" mutable="no">
         <type><ref refid="classfc_1_1promise__base" kindref="compound">promise_base</ref> *</type>
         <definition>promise_base* fc::context::blocked_promise::prom</definition>
         <argsstring></argsstring>
         <name>prom</name>
+        <qualifiedname>fc::context::blocked_promise::prom</qualifiedname>
         <briefdescription>
         </briefdescription>
         <detaileddescription>
@@ -22,6 +23,7 @@
         <definition>bool fc::context::blocked_promise::required</definition>
         <argsstring></argsstring>
         <name>required</name>
+        <qualifiedname>fc::context::blocked_promise::required</qualifiedname>
         <briefdescription>
         </briefdescription>
         <detaileddescription>
@@ -30,13 +32,14 @@
         </inbodydescription>
         <location file="libraries/fc/src/thread/context.hpp" line="119" column="21" bodyfile="libraries/fc/src/thread/context.hpp" bodystart="119" bodyend="-1"/>
       </memberdef>
-      </sectiondef>
-      <sectiondef kind="public-func">
+    </sectiondef>
+    <sectiondef kind="public-func">
       <memberdef kind="function" id="structfc_1_1context_1_1blocked__promise_1a867e46d887750065b67a8b6d2abd74c2" prot="public" static="no" const="no" explicit="no" inline="yes" virt="non-virtual">
         <type></type>
         <definition>fc::context::blocked_promise::blocked_promise</definition>
         <argsstring>(promise_base *p=0, bool r=true)</argsstring>
         <name>blocked_promise</name>
+        <qualifiedname>fc::context::blocked_promise::blocked_promise</qualifiedname>
         <param>
           <type><ref refid="classfc_1_1promise__base" kindref="compound">promise_base</ref> *</type>
           <declname>p</declname>
@@ -55,7 +58,7 @@
         </inbodydescription>
         <location file="libraries/fc/src/thread/context.hpp" line="115" column="7" bodyfile="libraries/fc/src/thread/context.hpp" bodystart="115" bodyend="116"/>
       </memberdef>
-      </sectiondef>
+    </sectiondef>
     <briefdescription>
     </briefdescription>
     <detaileddescription>
@@ -68,17 +71,17 @@
           <edgelabel>prom</edgelabel>
         </childnode>
       </node>
-      <node id="3">
-        <label>std::enable_shared_from_this&lt; promise_base &gt;</label>
-      </node>
       <node id="2">
         <label>fc::promise_base</label>
         <link refid="classfc_1_1promise__base"/>
         <childnode refid="3" relation="public-inheritance">
         </childnode>
       </node>
+      <node id="3">
+        <label>std::enable_shared_from_this&lt; promise_base &gt;</label>
+      </node>
     </collaborationgraph>
-    <location file="libraries/fc/src/thread/context.hpp" line="114" column="26" bodyfile="libraries/fc/src/thread/context.hpp" bodystart="114" bodyend="120"/>
+    <location file="libraries/fc/src/thread/context.hpp" line="114" column="5" bodyfile="libraries/fc/src/thread/context.hpp" bodystart="114" bodyend="120"/>
     <listofallmembers>
       <member refid="structfc_1_1context_1_1blocked__promise_1a867e46d887750065b67a8b6d2abd74c2" prot="public" virt="non-virtual"><scope>fc::context::blocked_promise</scope><name>blocked_promise</name></member>
       <member refid="structfc_1_1context_1_1blocked__promise_1abec62a62061f161b6a119e5ba146dfb2" prot="public" virt="non-virtual"><scope>fc::context::blocked_promise</scope><name>prom</name></member>

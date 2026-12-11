@@ -1,14 +1,15 @@
 <?xml version='1.0' encoding='UTF-8' standalone='no'?>
-<doxygen xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="compound.xsd" version="1.8.17">
+<doxygen xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="compound.xsd" version="1.9.8" xml:lang="en-US">
   <compounddef id="structgraphene_1_1app_1_1more__data" kind="struct" language="C++" prot="public">
     <compoundname>graphene::app::more_data</compoundname>
     <includes refid="api__objects_8hpp" local="no">api_objects.hpp</includes>
-      <sectiondef kind="public-attrib">
+    <sectiondef kind="public-attrib">
       <memberdef kind="variable" id="structgraphene_1_1app_1_1more__data_1a85d0b5ab2b082e6bff385bf1ecd4cf17" prot="public" static="no" mutable="no">
         <type>bool</type>
         <definition>bool graphene::app::more_data::balances</definition>
         <argsstring></argsstring>
         <name>balances</name>
+        <qualifiedname>graphene::app::more_data::balances</qualifiedname>
         <initializer>= false</initializer>
         <briefdescription>
         </briefdescription>
@@ -23,6 +24,7 @@
         <definition>bool graphene::app::more_data::vesting_balances</definition>
         <argsstring></argsstring>
         <name>vesting_balances</name>
+        <qualifiedname>graphene::app::more_data::vesting_balances</qualifiedname>
         <initializer>= false</initializer>
         <briefdescription>
         </briefdescription>
@@ -37,6 +39,7 @@
         <definition>bool graphene::app::more_data::limit_orders</definition>
         <argsstring></argsstring>
         <name>limit_orders</name>
+        <qualifiedname>graphene::app::more_data::limit_orders</qualifiedname>
         <initializer>= false</initializer>
         <briefdescription>
         </briefdescription>
@@ -51,6 +54,7 @@
         <definition>bool graphene::app::more_data::call_orders</definition>
         <argsstring></argsstring>
         <name>call_orders</name>
+        <qualifiedname>graphene::app::more_data::call_orders</qualifiedname>
         <initializer>= false</initializer>
         <briefdescription>
         </briefdescription>
@@ -65,6 +69,7 @@
         <definition>bool graphene::app::more_data::settle_orders</definition>
         <argsstring></argsstring>
         <name>settle_orders</name>
+        <qualifiedname>graphene::app::more_data::settle_orders</qualifiedname>
         <initializer>= false</initializer>
         <briefdescription>
         </briefdescription>
@@ -79,6 +84,7 @@
         <definition>bool graphene::app::more_data::proposals</definition>
         <argsstring></argsstring>
         <name>proposals</name>
+        <qualifiedname>graphene::app::more_data::proposals</qualifiedname>
         <initializer>= false</initializer>
         <briefdescription>
         </briefdescription>
@@ -93,6 +99,7 @@
         <definition>bool graphene::app::more_data::assets</definition>
         <argsstring></argsstring>
         <name>assets</name>
+        <qualifiedname>graphene::app::more_data::assets</qualifiedname>
         <initializer>= false</initializer>
         <briefdescription>
         </briefdescription>
@@ -107,6 +114,7 @@
         <definition>bool graphene::app::more_data::withdraws_from</definition>
         <argsstring></argsstring>
         <name>withdraws_from</name>
+        <qualifiedname>graphene::app::more_data::withdraws_from</qualifiedname>
         <initializer>= false</initializer>
         <briefdescription>
         </briefdescription>
@@ -121,6 +129,7 @@
         <definition>bool graphene::app::more_data::withdraws_to</definition>
         <argsstring></argsstring>
         <name>withdraws_to</name>
+        <qualifiedname>graphene::app::more_data::withdraws_to</qualifiedname>
         <initializer>= false</initializer>
         <briefdescription>
         </briefdescription>
@@ -135,6 +144,7 @@
         <definition>bool graphene::app::more_data::htlcs_from</definition>
         <argsstring></argsstring>
         <name>htlcs_from</name>
+        <qualifiedname>graphene::app::more_data::htlcs_from</qualifiedname>
         <initializer>= false</initializer>
         <briefdescription>
         </briefdescription>
@@ -149,6 +159,7 @@
         <definition>bool graphene::app::more_data::htlcs_to</definition>
         <argsstring></argsstring>
         <name>htlcs_to</name>
+        <qualifiedname>graphene::app::more_data::htlcs_to</qualifiedname>
         <initializer>= false</initializer>
         <briefdescription>
         </briefdescription>
@@ -158,12 +169,12 @@
         </inbodydescription>
         <location file="libraries/app/include/graphene/app/api_objects.hpp" line="56" column="12" bodyfile="libraries/app/include/graphene/app/api_objects.hpp" bodystart="56" bodyend="-1"/>
       </memberdef>
-      </sectiondef>
+    </sectiondef>
     <briefdescription>
     </briefdescription>
     <detaileddescription>
     </detaileddescription>
-    <location file="libraries/app/include/graphene/app/api_objects.hpp" line="45" column="1" bodyfile="libraries/app/include/graphene/app/api_objects.hpp" bodystart="44" bodyend="57"/>
+    <location file="libraries/app/include/graphene/app/api_objects.hpp" line="44" column="4" bodyfile="libraries/app/include/graphene/app/api_objects.hpp" bodystart="45" bodyend="57"/>
     <listofallmembers>
       <member refid="structgraphene_1_1app_1_1more__data_1a09dcac7cb15ec67aabb6543893c77832" prot="public" virt="non-virtual"><scope>graphene::app::more_data</scope><name>assets</name></member>
       <member refid="structgraphene_1_1app_1_1more__data_1a85d0b5ab2b082e6bff385bf1ecd4cf17" prot="public" virt="non-virtual"><scope>graphene::app::more_data</scope><name>balances</name></member>

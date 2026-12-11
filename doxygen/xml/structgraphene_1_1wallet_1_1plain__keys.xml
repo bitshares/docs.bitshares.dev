@@ -1,36 +1,38 @@
 <?xml version='1.0' encoding='UTF-8' standalone='no'?>
-<doxygen xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="compound.xsd" version="1.8.17">
+<doxygen xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="compound.xsd" version="1.9.8" xml:lang="en-US">
   <compounddef id="structgraphene_1_1wallet_1_1plain__keys" kind="struct" language="C++" prot="public">
     <compoundname>graphene::wallet::plain_keys</compoundname>
     <includes refid="wallet__structs_8hpp" local="no">wallet_structs.hpp</includes>
-      <sectiondef kind="public-attrib">
+    <sectiondef kind="public-attrib">
       <memberdef kind="variable" id="structgraphene_1_1wallet_1_1plain__keys_1abc1a2d6e745cbfebd2e22b46e6538188" prot="public" static="no" mutable="no">
         <type>map&lt; <ref refid="structgraphene_1_1protocol_1_1public__key__type" kindref="compound">public_key_type</ref>, string &gt;</type>
         <definition>map&lt;public_key_type, string&gt; graphene::wallet::plain_keys::keys</definition>
         <argsstring></argsstring>
         <name>keys</name>
+        <qualifiedname>graphene::wallet::plain_keys::keys</qualifiedname>
         <briefdescription>
         </briefdescription>
         <detaileddescription>
         </detaileddescription>
         <inbodydescription>
         </inbodydescription>
-        <location file="libraries/wallet/include/graphene/wallet/wallet_structs.hpp" line="41" column="9" bodyfile="libraries/wallet/include/graphene/wallet/wallet_structs.hpp" bodystart="41" bodyend="-1"/>
+        <location file="libraries/wallet/include/graphene/wallet/wallet_structs.hpp" line="40" column="9" bodyfile="libraries/wallet/include/graphene/wallet/wallet_structs.hpp" bodystart="40" bodyend="-1"/>
       </memberdef>
       <memberdef kind="variable" id="structgraphene_1_1wallet_1_1plain__keys_1af9df84a1ea78278a8671fbef99b9b182" prot="public" static="no" mutable="no">
         <type><ref refid="classfc_1_1sha512" kindref="compound">fc::sha512</ref></type>
         <definition>fc::sha512 graphene::wallet::plain_keys::checksum</definition>
         <argsstring></argsstring>
         <name>checksum</name>
+        <qualifiedname>graphene::wallet::plain_keys::checksum</qualifiedname>
         <briefdescription>
         </briefdescription>
         <detaileddescription>
         </detaileddescription>
         <inbodydescription>
         </inbodydescription>
-        <location file="libraries/wallet/include/graphene/wallet/wallet_structs.hpp" line="42" column="34" bodyfile="libraries/wallet/include/graphene/wallet/wallet_structs.hpp" bodystart="42" bodyend="-1"/>
+        <location file="libraries/wallet/include/graphene/wallet/wallet_structs.hpp" line="41" column="34" bodyfile="libraries/wallet/include/graphene/wallet/wallet_structs.hpp" bodystart="41" bodyend="-1"/>
       </memberdef>
-      </sectiondef>
+    </sectiondef>
     <briefdescription>
     </briefdescription>
     <detaileddescription>
@@ -39,9 +41,6 @@
       <node id="3">
         <label>fc::sha512</label>
         <link refid="classfc_1_1sha512"/>
-      </node>
-      <node id="2">
-        <label>map&lt; public_key_type, string &gt;</label>
       </node>
       <node id="1">
         <label>graphene::wallet::plain_keys</label>
@@ -53,8 +52,11 @@
           <edgelabel>checksum</edgelabel>
         </childnode>
       </node>
+      <node id="2">
+        <label>map&lt; public_key_type, string &gt;</label>
+      </node>
     </collaborationgraph>
-    <location file="libraries/wallet/include/graphene/wallet/wallet_structs.hpp" line="40" column="1" bodyfile="libraries/wallet/include/graphene/wallet/wallet_structs.hpp" bodystart="39" bodyend="43"/>
+    <location file="libraries/wallet/include/graphene/wallet/wallet_structs.hpp" line="38" column="1" bodyfile="libraries/wallet/include/graphene/wallet/wallet_structs.hpp" bodystart="39" bodyend="42"/>
     <listofallmembers>
       <member refid="structgraphene_1_1wallet_1_1plain__keys_1af9df84a1ea78278a8671fbef99b9b182" prot="public" virt="non-virtual"><scope>graphene::wallet::plain_keys</scope><name>checksum</name></member>
       <member refid="structgraphene_1_1wallet_1_1plain__keys_1abc1a2d6e745cbfebd2e22b46e6538188" prot="public" virt="non-virtual"><scope>graphene::wallet::plain_keys</scope><name>keys</name></member>

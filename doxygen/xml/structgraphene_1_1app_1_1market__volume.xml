@@ -1,14 +1,15 @@
 <?xml version='1.0' encoding='UTF-8' standalone='no'?>
-<doxygen xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="compound.xsd" version="1.8.17">
+<doxygen xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="compound.xsd" version="1.9.8" xml:lang="en-US">
   <compounddef id="structgraphene_1_1app_1_1market__volume" kind="struct" language="C++" prot="public">
     <compoundname>graphene::app::market_volume</compoundname>
     <includes refid="api__objects_8hpp" local="no">api_objects.hpp</includes>
-      <sectiondef kind="public-attrib">
+    <sectiondef kind="public-attrib">
       <memberdef kind="variable" id="structgraphene_1_1app_1_1market__volume_1a37da771eb0bc8188907c0a8eeb656bbd" prot="public" static="no" mutable="no">
         <type><ref refid="classfc_1_1time__point__sec" kindref="compound">time_point_sec</ref></type>
         <definition>time_point_sec graphene::app::market_volume::time</definition>
         <argsstring></argsstring>
         <name>time</name>
+        <qualifiedname>graphene::app::market_volume::time</qualifiedname>
         <briefdescription>
         </briefdescription>
         <detaileddescription>
@@ -22,6 +23,7 @@
         <definition>string graphene::app::market_volume::base</definition>
         <argsstring></argsstring>
         <name>base</name>
+        <qualifiedname>graphene::app::market_volume::base</qualifiedname>
         <briefdescription>
         </briefdescription>
         <detaileddescription>
@@ -35,6 +37,7 @@
         <definition>string graphene::app::market_volume::quote</definition>
         <argsstring></argsstring>
         <name>quote</name>
+        <qualifiedname>graphene::app::market_volume::quote</qualifiedname>
         <briefdescription>
         </briefdescription>
         <detaileddescription>
@@ -48,6 +51,7 @@
         <definition>string graphene::app::market_volume::base_volume</definition>
         <argsstring></argsstring>
         <name>base_volume</name>
+        <qualifiedname>graphene::app::market_volume::base_volume</qualifiedname>
         <briefdescription>
         </briefdescription>
         <detaileddescription>
@@ -61,6 +65,7 @@
         <definition>string graphene::app::market_volume::quote_volume</definition>
         <argsstring></argsstring>
         <name>quote_volume</name>
+        <qualifiedname>graphene::app::market_volume::quote_volume</qualifiedname>
         <briefdescription>
         </briefdescription>
         <detaileddescription>
@@ -69,27 +74,27 @@
         </inbodydescription>
         <location file="libraries/app/include/graphene/app/api_objects.hpp" line="146" column="34" bodyfile="libraries/app/include/graphene/app/api_objects.hpp" bodystart="146" bodyend="-1"/>
       </memberdef>
-      </sectiondef>
+    </sectiondef>
     <briefdescription>
     </briefdescription>
     <detaileddescription>
     </detaileddescription>
     <collaborationgraph>
-      <node id="2">
-        <label>string</label>
-      </node>
       <node id="1">
         <label>graphene::app::market_volume</label>
         <link refid="structgraphene_1_1app_1_1market__volume"/>
         <childnode refid="2" relation="usage">
-          <edgelabel>quote_volume</edgelabel>
           <edgelabel>base</edgelabel>
-          <edgelabel>quote</edgelabel>
           <edgelabel>base_volume</edgelabel>
+          <edgelabel>quote</edgelabel>
+          <edgelabel>quote_volume</edgelabel>
         </childnode>
       </node>
+      <node id="2">
+        <label>string</label>
+      </node>
     </collaborationgraph>
-    <location file="libraries/app/include/graphene/app/api_objects.hpp" line="141" column="1" bodyfile="libraries/app/include/graphene/app/api_objects.hpp" bodystart="140" bodyend="147"/>
+    <location file="libraries/app/include/graphene/app/api_objects.hpp" line="140" column="4" bodyfile="libraries/app/include/graphene/app/api_objects.hpp" bodystart="141" bodyend="147"/>
     <listofallmembers>
       <member refid="structgraphene_1_1app_1_1market__volume_1a3f46b774ca7a860565f3a4e7c0862f16" prot="public" virt="non-virtual"><scope>graphene::app::market_volume</scope><name>base</name></member>
       <member refid="structgraphene_1_1app_1_1market__volume_1acdb9bf0ee91ef17448c1f6795a316453" prot="public" virt="non-virtual"><scope>graphene::app::market_volume</scope><name>base_volume</name></member>

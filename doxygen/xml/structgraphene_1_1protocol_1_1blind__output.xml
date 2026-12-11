@@ -1,14 +1,15 @@
 <?xml version='1.0' encoding='UTF-8' standalone='no'?>
-<doxygen xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="compound.xsd" version="1.8.17">
+<doxygen xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="compound.xsd" version="1.9.8" xml:lang="en-US">
   <compounddef id="structgraphene_1_1protocol_1_1blind__output" kind="class" language="C++" prot="public">
     <compoundname>graphene::protocol::blind_output</compoundname>
     <includes refid="confidential_8hpp" local="no">confidential.hpp</includes>
-      <sectiondef kind="public-attrib">
+    <sectiondef kind="public-attrib">
       <memberdef kind="variable" id="structgraphene_1_1protocol_1_1blind__output_1a9f769b81ea0d838c59987453005ed31c" prot="public" static="no" mutable="no">
         <type><ref refid="namespacefc_1_1ecc_1a582249fe15693cc9c040286a8ef296f8" kindref="member">fc::ecc::commitment_type</ref></type>
         <definition>fc::ecc::commitment_type graphene::protocol::blind_output::commitment</definition>
         <argsstring></argsstring>
         <name>commitment</name>
+        <qualifiedname>graphene::protocol::blind_output::commitment</qualifiedname>
         <briefdescription>
         </briefdescription>
         <detaileddescription>
@@ -22,6 +23,7 @@
         <definition>range_proof_type graphene::protocol::blind_output::range_proof</definition>
         <argsstring></argsstring>
         <name>range_proof</name>
+        <qualifiedname>graphene::protocol::blind_output::range_proof</qualifiedname>
         <briefdescription>
         </briefdescription>
         <detaileddescription>
@@ -36,6 +38,7 @@
         <definition>authority graphene::protocol::blind_output::owner</definition>
         <argsstring></argsstring>
         <name>owner</name>
+        <qualifiedname>graphene::protocol::blind_output::owner</qualifiedname>
         <briefdescription>
         </briefdescription>
         <detaileddescription>
@@ -49,6 +52,7 @@
         <definition>optional&lt;stealth_confirmation&gt; graphene::protocol::blind_output::stealth_memo</definition>
         <argsstring></argsstring>
         <name>stealth_memo</name>
+        <qualifiedname>graphene::protocol::blind_output::stealth_memo</qualifiedname>
         <briefdescription>
         </briefdescription>
         <detaileddescription>
@@ -57,7 +61,7 @@
         </inbodydescription>
         <location file="libraries/protocol/include/graphene/protocol/confidential.hpp" line="141" column="22" bodyfile="libraries/protocol/include/graphene/protocol/confidential.hpp" bodystart="141" bodyend="-1"/>
       </memberdef>
-      </sectiondef>
+    </sectiondef>
     <briefdescription>
 <para>Defines data required to create a new blind commitment. </para>
     </briefdescription>
@@ -68,54 +72,54 @@
       <node id="3">
         <label>range_proof_type</label>
       </node>
-      <node id="8">
-        <label>flat_map&lt; graphene::protocol::address, weight_type &gt;</label>
+      <node id="5">
+        <label>flat_map&lt; account_id_type, weight_type &gt;</label>
       </node>
-      <node id="1">
-        <label>graphene::protocol::blind_output</label>
-        <link refid="structgraphene_1_1protocol_1_1blind__output"/>
-        <childnode refid="2" relation="usage">
-          <edgelabel>stealth_memo</edgelabel>
-        </childnode>
-        <childnode refid="3" relation="usage">
-          <edgelabel>range_proof</edgelabel>
-        </childnode>
-        <childnode refid="4" relation="usage">
-          <edgelabel>commitment</edgelabel>
-        </childnode>
-        <childnode refid="5" relation="usage">
-          <edgelabel>owner</edgelabel>
-        </childnode>
+      <node id="7">
+        <label>flat_map&lt; graphene::protocol::address, weight_type &gt;</label>
       </node>
       <node id="6">
         <label>flat_map&lt; graphene::protocol::public_key_type, weight_type &gt;</label>
       </node>
       <node id="4">
-        <label>fc::zero_initialized_array&lt; unsigned char, 33 &gt;</label>
-        <link refid="classfc_1_1zero__initialized__array"/>
-      </node>
-      <node id="2">
-        <label>fc::optional&lt; graphene::protocol::stealth_confirmation &gt;</label>
-        <link refid="classfc_1_1optional"/>
-      </node>
-      <node id="5">
         <label>graphene::protocol::authority</label>
         <link refid="structgraphene_1_1protocol_1_1authority"/>
+        <childnode refid="5" relation="usage">
+          <edgelabel>account_auths</edgelabel>
+        </childnode>
         <childnode refid="6" relation="usage">
           <edgelabel>key_auths</edgelabel>
         </childnode>
         <childnode refid="7" relation="usage">
-          <edgelabel>account_auths</edgelabel>
-        </childnode>
-        <childnode refid="8" relation="usage">
           <edgelabel>address_auths</edgelabel>
         </childnode>
       </node>
-      <node id="7">
-        <label>flat_map&lt; account_id_type, weight_type &gt;</label>
+      <node id="1">
+        <label>graphene::protocol::blind_output</label>
+        <link refid="structgraphene_1_1protocol_1_1blind__output"/>
+        <childnode refid="2" relation="usage">
+          <edgelabel>commitment</edgelabel>
+        </childnode>
+        <childnode refid="3" relation="usage">
+          <edgelabel>range_proof</edgelabel>
+        </childnode>
+        <childnode refid="4" relation="usage">
+          <edgelabel>owner</edgelabel>
+        </childnode>
+        <childnode refid="8" relation="usage">
+          <edgelabel>stealth_memo</edgelabel>
+        </childnode>
+      </node>
+      <node id="8">
+        <label>fc::optional&lt; graphene::protocol::stealth_confirmation &gt;</label>
+        <link refid="classfc_1_1optional"/>
+      </node>
+      <node id="2">
+        <label>fc::zero_initialized_array&lt; unsigned char, 33 &gt;</label>
+        <link refid="classfc_1_1zero__initialized__array"/>
       </node>
     </collaborationgraph>
-    <location file="libraries/protocol/include/graphene/protocol/confidential.hpp" line="136" column="1" bodyfile="libraries/protocol/include/graphene/protocol/confidential.hpp" bodystart="135" bodyend="142"/>
+    <location file="libraries/protocol/include/graphene/protocol/confidential.hpp" line="135" column="1" bodyfile="libraries/protocol/include/graphene/protocol/confidential.hpp" bodystart="136" bodyend="142"/>
     <listofallmembers>
       <member refid="structgraphene_1_1protocol_1_1blind__output_1a9f769b81ea0d838c59987453005ed31c" prot="public" virt="non-virtual"><scope>graphene::protocol::blind_output</scope><name>commitment</name></member>
       <member refid="structgraphene_1_1protocol_1_1blind__output_1aefb4b4d8b5396fe9c946d270d3ab494a" prot="public" virt="non-virtual"><scope>graphene::protocol::blind_output</scope><name>owner</name></member>

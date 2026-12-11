@@ -1,14 +1,15 @@
 <?xml version='1.0' encoding='UTF-8' standalone='no'?>
-<doxygen xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="compound.xsd" version="1.8.17">
+<doxygen xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="compound.xsd" version="1.9.8" xml:lang="en-US">
   <compounddef id="structgraphene_1_1chain_1_1genesis__state__type_1_1initial__balance__type" kind="struct" language="C++" prot="public">
     <compoundname>graphene::chain::genesis_state_type::initial_balance_type</compoundname>
     <includes refid="genesis__state_8hpp" local="no">genesis_state.hpp</includes>
-      <sectiondef kind="public-attrib">
+    <sectiondef kind="public-attrib">
       <memberdef kind="variable" id="structgraphene_1_1chain_1_1genesis__state__type_1_1initial__balance__type_1ab4cdf98a4564b478cf40286d423b644a" prot="public" static="no" mutable="no">
         <type><ref refid="classgraphene_1_1protocol_1_1address" kindref="compound">address</ref></type>
         <definition>address graphene::chain::genesis_state_type::initial_balance_type::owner</definition>
         <argsstring></argsstring>
         <name>owner</name>
+        <qualifiedname>graphene::chain::genesis_state_type::initial_balance_type::owner</qualifiedname>
         <briefdescription>
         </briefdescription>
         <detaileddescription>
@@ -22,6 +23,7 @@
         <definition>string graphene::chain::genesis_state_type::initial_balance_type::asset_symbol</definition>
         <argsstring></argsstring>
         <name>asset_symbol</name>
+        <qualifiedname>graphene::chain::genesis_state_type::initial_balance_type::asset_symbol</qualifiedname>
         <briefdescription>
         </briefdescription>
         <detaileddescription>
@@ -35,6 +37,7 @@
         <definition>share_type graphene::chain::genesis_state_type::initial_balance_type::amount</definition>
         <argsstring></argsstring>
         <name>amount</name>
+        <qualifiedname>graphene::chain::genesis_state_type::initial_balance_type::amount</qualifiedname>
         <briefdescription>
         </briefdescription>
         <detaileddescription>
@@ -43,7 +46,7 @@
         </inbodydescription>
         <location file="libraries/chain/include/graphene/chain/genesis_state.hpp" line="78" column="18" bodyfile="libraries/chain/include/graphene/chain/genesis_state.hpp" bodystart="78" bodyend="-1"/>
       </memberdef>
-      </sectiondef>
+    </sectiondef>
     <briefdescription>
     </briefdescription>
     <detaileddescription>
@@ -53,17 +56,21 @@
         <label>fc::ripemd160</label>
         <link refid="classfc_1_1ripemd160"/>
       </node>
-      <node id="5">
-        <label>fc::safe_base&lt; int64_t &gt;</label>
+      <node id="6">
+        <label>fc::safe_base&lt; T, &gt;</label>
         <link refid="structfc_1_1safe__base"/>
       </node>
-      <node id="6">
-        <label>string</label>
-      </node>
-      <node id="4">
-        <label>fc::safe&lt; int64_t &gt;</label>
-        <link refid="structfc_1_1safe"/>
-        <childnode refid="5" relation="public-inheritance">
+      <node id="1">
+        <label>graphene::chain::genesis_state_type::initial_balance_type</label>
+        <link refid="structgraphene_1_1chain_1_1genesis__state__type_1_1initial__balance__type"/>
+        <childnode refid="2" relation="usage">
+          <edgelabel>owner</edgelabel>
+        </childnode>
+        <childnode refid="4" relation="usage">
+          <edgelabel>asset_symbol</edgelabel>
+        </childnode>
+        <childnode refid="5" relation="usage">
+          <edgelabel>amount</edgelabel>
         </childnode>
       </node>
       <node id="2">
@@ -73,21 +80,17 @@
           <edgelabel>addr</edgelabel>
         </childnode>
       </node>
-      <node id="1">
-        <label>graphene::chain::genesis_state_type::initial_balance_type</label>
-        <link refid="structgraphene_1_1chain_1_1genesis__state__type_1_1initial__balance__type"/>
-        <childnode refid="2" relation="usage">
-          <edgelabel>owner</edgelabel>
-        </childnode>
-        <childnode refid="4" relation="usage">
-          <edgelabel>amount</edgelabel>
-        </childnode>
-        <childnode refid="6" relation="usage">
-          <edgelabel>asset_symbol</edgelabel>
+      <node id="5">
+        <label>fc::safe&lt; int64_t &gt;</label>
+        <link refid="structfc_1_1safe"/>
+        <childnode refid="6" relation="public-inheritance">
         </childnode>
       </node>
+      <node id="4">
+        <label>string</label>
+      </node>
     </collaborationgraph>
-    <location file="libraries/chain/include/graphene/chain/genesis_state.hpp" line="75" column="30" bodyfile="libraries/chain/include/graphene/chain/genesis_state.hpp" bodystart="75" bodyend="79"/>
+    <location file="libraries/chain/include/graphene/chain/genesis_state.hpp" line="75" column="4" bodyfile="libraries/chain/include/graphene/chain/genesis_state.hpp" bodystart="75" bodyend="79"/>
     <listofallmembers>
       <member refid="structgraphene_1_1chain_1_1genesis__state__type_1_1initial__balance__type_1abeb43be87a234e1603b99bb0e3420a83" prot="public" virt="non-virtual"><scope>graphene::chain::genesis_state_type::initial_balance_type</scope><name>amount</name></member>
       <member refid="structgraphene_1_1chain_1_1genesis__state__type_1_1initial__balance__type_1a38fc1ed3c163fdde4faf2fd07efbc736" prot="public" virt="non-virtual"><scope>graphene::chain::genesis_state_type::initial_balance_type</scope><name>asset_symbol</name></member>

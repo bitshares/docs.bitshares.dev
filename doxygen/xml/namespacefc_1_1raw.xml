@@ -1,12 +1,12 @@
 <?xml version='1.0' encoding='UTF-8' standalone='no'?>
-<doxygen xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="compound.xsd" version="1.8.17">
+<doxygen xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="compound.xsd" version="1.9.8" xml:lang="en-US">
   <compounddef id="namespacefc_1_1raw" kind="namespace" language="C++">
     <compoundname>fc::raw</compoundname>
     <innerclass refid="structfc_1_1raw_1_1pack__static__variant" prot="public">fc::raw::pack_static_variant</innerclass>
     <innerclass refid="structfc_1_1raw_1_1unpack__static__variant" prot="public">fc::raw::unpack_static_variant</innerclass>
     <innerclass refid="classfc_1_1raw_1_1variant__packer" prot="public">fc::raw::variant_packer</innerclass>
     <innernamespace refid="namespacefc_1_1raw_1_1detail">fc::raw::detail</innernamespace>
-      <sectiondef kind="func">
+    <sectiondef kind="func">
       <memberdef kind="function" id="namespacefc_1_1raw_1afccb3526362b37a2489df717e89071ae" prot="public" static="no" const="no" explicit="no" inline="yes" virt="non-virtual">
         <templateparamlist>
           <param>
@@ -25,6 +25,7 @@
         <definition>void fc::raw::pack</definition>
         <argsstring>(Stream &amp;s, const flat_set&lt; T, A... &gt; &amp;value, uint32_t _max_depth)</argsstring>
         <name>pack</name>
+        <qualifiedname>fc::raw::pack</qualifiedname>
         <param>
           <type>Stream &amp;</type>
           <declname>s</declname>
@@ -63,6 +64,7 @@
         <definition>void fc::raw::unpack</definition>
         <argsstring>(Stream &amp;s, flat_set&lt; T, A... &gt; &amp;value, uint32_t _max_depth)</argsstring>
         <name>unpack</name>
+        <qualifiedname>fc::raw::unpack</qualifiedname>
         <param>
           <type>Stream &amp;</type>
           <declname>s</declname>
@@ -101,6 +103,7 @@
         <definition>void fc::raw::pack</definition>
         <argsstring>(Stream &amp;s, const flat_map&lt; K, V... &gt; &amp;value, uint32_t _max_depth)</argsstring>
         <name>pack</name>
+        <qualifiedname>fc::raw::pack</qualifiedname>
         <param>
           <type>Stream &amp;</type>
           <declname>s</declname>
@@ -142,6 +145,7 @@
         <definition>void fc::raw::unpack</definition>
         <argsstring>(Stream &amp;s, flat_map&lt; K, V, A... &gt; &amp;value, uint32_t _max_depth)</argsstring>
         <name>unpack</name>
+        <qualifiedname>fc::raw::unpack</qualifiedname>
         <param>
           <type>Stream &amp;</type>
           <declname>s</declname>
@@ -178,6 +182,7 @@
         <definition>void fc::raw::pack</definition>
         <argsstring>(Stream &amp;s, const bip::vector&lt; T, A &gt; &amp;value, uint32_t _max_depth)</argsstring>
         <name>pack</name>
+        <qualifiedname>fc::raw::pack</qualifiedname>
         <param>
           <type>Stream &amp;</type>
           <declname>s</declname>
@@ -214,6 +219,7 @@
         <definition>void fc::raw::unpack</definition>
         <argsstring>(Stream &amp;s, bip::vector&lt; T, A &gt; &amp;value, uint32_t _max_depth)</argsstring>
         <name>unpack</name>
+        <qualifiedname>fc::raw::unpack</qualifiedname>
         <param>
           <type>Stream &amp;</type>
           <declname>s</declname>
@@ -249,6 +255,7 @@
         <definition>void fc::raw::pack</definition>
         <argsstring>(Stream &amp;s, const zero_initialized_array&lt; unsigned char, N &gt; &amp;v, uint32_t _max_depth)</argsstring>
         <name>pack</name>
+        <qualifiedname>fc::raw::pack</qualifiedname>
         <param>
           <type>Stream &amp;</type>
           <declname>s</declname>
@@ -284,6 +291,7 @@
         <definition>void fc::raw::unpack</definition>
         <argsstring>(Stream &amp;s, zero_initialized_array&lt; unsigned char, N &gt; &amp;v, uint32_t _max_depth)</argsstring>
         <name>unpack</name>
+        <qualifiedname>fc::raw::unpack</qualifiedname>
         <param>
           <type>Stream &amp;</type>
           <declname>s</declname>
@@ -314,6 +322,7 @@
         <definition>void fc::raw::unpack</definition>
         <argsstring>(Stream &amp;s, fc::ecc::public_key &amp;pk, uint32_t _max_depth)</argsstring>
         <name>unpack</name>
+        <qualifiedname>fc::raw::unpack</qualifiedname>
         <param>
           <type>Stream &amp;</type>
           <declname>s</declname>
@@ -344,6 +353,7 @@
         <definition>void fc::raw::pack</definition>
         <argsstring>(Stream &amp;s, const fc::ecc::public_key &amp;pk, uint32_t _max_depth)</argsstring>
         <name>pack</name>
+        <qualifiedname>fc::raw::pack</qualifiedname>
         <param>
           <type>Stream &amp;</type>
           <declname>s</declname>
@@ -374,6 +384,7 @@
         <definition>void fc::raw::unpack</definition>
         <argsstring>(Stream &amp;s, fc::ecc::private_key &amp;pk, uint32_t _max_depth)</argsstring>
         <name>unpack</name>
+        <qualifiedname>fc::raw::unpack</qualifiedname>
         <param>
           <type>Stream &amp;</type>
           <declname>s</declname>
@@ -404,6 +415,7 @@
         <definition>void fc::raw::pack</definition>
         <argsstring>(Stream &amp;s, const fc::ecc::private_key &amp;pk, uint32_t _max_depth)</argsstring>
         <name>pack</name>
+        <qualifiedname>fc::raw::pack</qualifiedname>
         <param>
           <type>Stream &amp;</type>
           <declname>s</declname>
@@ -424,7 +436,7 @@
         </inbodydescription>
         <location file="libraries/fc/include/fc/crypto/elliptic.hpp" line="265" column="12" bodyfile="libraries/fc/include/fc/crypto/elliptic.hpp" bodystart="265" bodyend="269" declfile="libraries/fc/include/fc/io/raw_fwd.hpp" declline="107" declcolumn="21"/>
       </memberdef>
-      <memberdef kind="function" id="namespacefc_1_1raw_1a1ee2ac0fb1c66ea055c16378e4992141" prot="public" static="no" const="no" explicit="no" inline="yes" virt="non-virtual">
+      <memberdef kind="function" id="namespacefc_1_1raw_1a1ee2ac0fb1c66ea055c16378e4992141" prot="private" static="no" const="no" explicit="no" inline="yes" virt="non-virtual">
         <templateparamlist>
           <param>
             <type>typename T</type>
@@ -434,6 +446,7 @@
         <definition>void fc::raw::pack</definition>
         <argsstring>(T &amp;ds, const hash160 &amp;ep, uint32_t _max_depth)</argsstring>
         <name>pack</name>
+        <qualifiedname>fc::raw::pack</qualifiedname>
         <param>
           <type>T &amp;</type>
           <declname>ds</declname>
@@ -454,7 +467,7 @@
         </inbodydescription>
         <location file="libraries/fc/include/fc/crypto/hash160.hpp" line="96" column="16" bodyfile="libraries/fc/include/fc/crypto/hash160.hpp" bodystart="96" bodyend="98"/>
       </memberdef>
-      <memberdef kind="function" id="namespacefc_1_1raw_1ac396fcd50877c08a15b240136eac2a7b" prot="public" static="no" const="no" explicit="no" inline="yes" virt="non-virtual">
+      <memberdef kind="function" id="namespacefc_1_1raw_1ac396fcd50877c08a15b240136eac2a7b" prot="private" static="no" const="no" explicit="no" inline="yes" virt="non-virtual">
         <templateparamlist>
           <param>
             <type>typename T</type>
@@ -464,6 +477,7 @@
         <definition>void fc::raw::unpack</definition>
         <argsstring>(T &amp;ds, hash160 &amp;ep, uint32_t _max_depth)</argsstring>
         <name>unpack</name>
+        <qualifiedname>fc::raw::unpack</qualifiedname>
         <param>
           <type>T &amp;</type>
           <declname>ds</declname>
@@ -484,7 +498,7 @@
         </inbodydescription>
         <location file="libraries/fc/include/fc/crypto/hash160.hpp" line="101" column="16" bodyfile="libraries/fc/include/fc/crypto/hash160.hpp" bodystart="101" bodyend="103"/>
       </memberdef>
-      <memberdef kind="function" id="namespacefc_1_1raw_1a2d651bdb3282b9ab73d1187808fe4fe5" prot="public" static="no" const="no" explicit="no" inline="yes" virt="non-virtual">
+      <memberdef kind="function" id="namespacefc_1_1raw_1a2d651bdb3282b9ab73d1187808fe4fe5" prot="private" static="no" const="no" explicit="no" inline="yes" virt="non-virtual">
         <templateparamlist>
           <param>
             <type>typename T</type>
@@ -494,6 +508,7 @@
         <definition>void fc::raw::pack</definition>
         <argsstring>(T &amp;ds, const ripemd160 &amp;ep, uint32_t _max_depth)</argsstring>
         <name>pack</name>
+        <qualifiedname>fc::raw::pack</qualifiedname>
         <param>
           <type>T &amp;</type>
           <declname>ds</declname>
@@ -512,9 +527,9 @@
         </detaileddescription>
         <inbodydescription>
         </inbodydescription>
-        <location file="libraries/fc/include/fc/crypto/ripemd160.hpp" line="77" column="16" bodyfile="libraries/fc/include/fc/crypto/ripemd160.hpp" bodystart="77" bodyend="79"/>
+        <location file="libraries/fc/include/fc/crypto/ripemd160.hpp" line="79" column="16" bodyfile="libraries/fc/include/fc/crypto/ripemd160.hpp" bodystart="79" bodyend="81"/>
       </memberdef>
-      <memberdef kind="function" id="namespacefc_1_1raw_1ac8407dd7e8ed69eacc3c2bad4307b4e6" prot="public" static="no" const="no" explicit="no" inline="yes" virt="non-virtual">
+      <memberdef kind="function" id="namespacefc_1_1raw_1ac8407dd7e8ed69eacc3c2bad4307b4e6" prot="private" static="no" const="no" explicit="no" inline="yes" virt="non-virtual">
         <templateparamlist>
           <param>
             <type>typename T</type>
@@ -524,6 +539,7 @@
         <definition>void fc::raw::unpack</definition>
         <argsstring>(T &amp;ds, ripemd160 &amp;ep, uint32_t _max_depth)</argsstring>
         <name>unpack</name>
+        <qualifiedname>fc::raw::unpack</qualifiedname>
         <param>
           <type>T &amp;</type>
           <declname>ds</declname>
@@ -542,9 +558,9 @@
         </detaileddescription>
         <inbodydescription>
         </inbodydescription>
-        <location file="libraries/fc/include/fc/crypto/ripemd160.hpp" line="82" column="16" bodyfile="libraries/fc/include/fc/crypto/ripemd160.hpp" bodystart="82" bodyend="84"/>
+        <location file="libraries/fc/include/fc/crypto/ripemd160.hpp" line="84" column="16" bodyfile="libraries/fc/include/fc/crypto/ripemd160.hpp" bodystart="84" bodyend="86"/>
       </memberdef>
-      <memberdef kind="function" id="namespacefc_1_1raw_1a69852912ac2b9e39e1400e5380526dec" prot="public" static="no" const="no" explicit="no" inline="yes" virt="non-virtual">
+      <memberdef kind="function" id="namespacefc_1_1raw_1a69852912ac2b9e39e1400e5380526dec" prot="private" static="no" const="no" explicit="no" inline="yes" virt="non-virtual">
         <templateparamlist>
           <param>
             <type>typename T</type>
@@ -554,6 +570,7 @@
         <definition>void fc::raw::pack</definition>
         <argsstring>(T &amp;ds, const sha1 &amp;ep, uint32_t _max_depth)</argsstring>
         <name>pack</name>
+        <qualifiedname>fc::raw::pack</qualifiedname>
         <param>
           <type>T &amp;</type>
           <declname>ds</declname>
@@ -574,7 +591,7 @@
         </inbodydescription>
         <location file="libraries/fc/include/fc/crypto/sha1.hpp" line="74" column="16" bodyfile="libraries/fc/include/fc/crypto/sha1.hpp" bodystart="74" bodyend="76"/>
       </memberdef>
-      <memberdef kind="function" id="namespacefc_1_1raw_1a13d5be2b5564ebbd2d000eb9308afa5b" prot="public" static="no" const="no" explicit="no" inline="yes" virt="non-virtual">
+      <memberdef kind="function" id="namespacefc_1_1raw_1a13d5be2b5564ebbd2d000eb9308afa5b" prot="private" static="no" const="no" explicit="no" inline="yes" virt="non-virtual">
         <templateparamlist>
           <param>
             <type>typename T</type>
@@ -584,6 +601,7 @@
         <definition>void fc::raw::unpack</definition>
         <argsstring>(T &amp;ds, sha1 &amp;ep, uint32_t _max_depth)</argsstring>
         <name>unpack</name>
+        <qualifiedname>fc::raw::unpack</qualifiedname>
         <param>
           <type>T &amp;</type>
           <declname>ds</declname>
@@ -604,7 +622,7 @@
         </inbodydescription>
         <location file="libraries/fc/include/fc/crypto/sha1.hpp" line="79" column="16" bodyfile="libraries/fc/include/fc/crypto/sha1.hpp" bodystart="79" bodyend="81"/>
       </memberdef>
-      <memberdef kind="function" id="namespacefc_1_1raw_1a21eee530d5cd8d768bec65f0e8e45222" prot="public" static="no" const="no" explicit="no" inline="yes" virt="non-virtual">
+      <memberdef kind="function" id="namespacefc_1_1raw_1a21eee530d5cd8d768bec65f0e8e45222" prot="private" static="no" const="no" explicit="no" inline="yes" virt="non-virtual">
         <templateparamlist>
           <param>
             <type>typename T</type>
@@ -614,6 +632,7 @@
         <definition>void fc::raw::pack</definition>
         <argsstring>(T &amp;ds, const sha224 &amp;ep, uint32_t _max_depth)</argsstring>
         <name>pack</name>
+        <qualifiedname>fc::raw::pack</qualifiedname>
         <param>
           <type>T &amp;</type>
           <declname>ds</declname>
@@ -634,7 +653,7 @@
         </inbodydescription>
         <location file="libraries/fc/include/fc/crypto/sha224.hpp" line="74" column="16" bodyfile="libraries/fc/include/fc/crypto/sha224.hpp" bodystart="74" bodyend="76"/>
       </memberdef>
-      <memberdef kind="function" id="namespacefc_1_1raw_1aee34991b90be7c59bb911d64bdd385e6" prot="public" static="no" const="no" explicit="no" inline="yes" virt="non-virtual">
+      <memberdef kind="function" id="namespacefc_1_1raw_1aee34991b90be7c59bb911d64bdd385e6" prot="private" static="no" const="no" explicit="no" inline="yes" virt="non-virtual">
         <templateparamlist>
           <param>
             <type>typename T</type>
@@ -644,6 +663,7 @@
         <definition>void fc::raw::unpack</definition>
         <argsstring>(T &amp;ds, sha224 &amp;ep, uint32_t _max_depth)</argsstring>
         <name>unpack</name>
+        <qualifiedname>fc::raw::unpack</qualifiedname>
         <param>
           <type>T &amp;</type>
           <declname>ds</declname>
@@ -664,7 +684,7 @@
         </inbodydescription>
         <location file="libraries/fc/include/fc/crypto/sha224.hpp" line="79" column="16" bodyfile="libraries/fc/include/fc/crypto/sha224.hpp" bodystart="79" bodyend="81"/>
       </memberdef>
-      <memberdef kind="function" id="namespacefc_1_1raw_1a53f6f43c0377b2a90f707f31e5f96514" prot="public" static="no" const="no" explicit="no" inline="yes" virt="non-virtual">
+      <memberdef kind="function" id="namespacefc_1_1raw_1a53f6f43c0377b2a90f707f31e5f96514" prot="private" static="no" const="no" explicit="no" inline="yes" virt="non-virtual">
         <templateparamlist>
           <param>
             <type>typename T</type>
@@ -674,6 +694,7 @@
         <definition>void fc::raw::pack</definition>
         <argsstring>(T &amp;ds, const sha256 &amp;ep, uint32_t _max_depth)</argsstring>
         <name>pack</name>
+        <qualifiedname>fc::raw::pack</qualifiedname>
         <param>
           <type>T &amp;</type>
           <declname>ds</declname>
@@ -694,7 +715,7 @@
         </inbodydescription>
         <location file="libraries/fc/include/fc/crypto/sha256.hpp" line="77" column="16" bodyfile="libraries/fc/include/fc/crypto/sha256.hpp" bodystart="77" bodyend="79"/>
       </memberdef>
-      <memberdef kind="function" id="namespacefc_1_1raw_1a1c1e83f56b73437f7985a75eba1a3bab" prot="public" static="no" const="no" explicit="no" inline="yes" virt="non-virtual">
+      <memberdef kind="function" id="namespacefc_1_1raw_1a1c1e83f56b73437f7985a75eba1a3bab" prot="private" static="no" const="no" explicit="no" inline="yes" virt="non-virtual">
         <templateparamlist>
           <param>
             <type>typename T</type>
@@ -704,6 +725,7 @@
         <definition>void fc::raw::unpack</definition>
         <argsstring>(T &amp;ds, sha256 &amp;ep, uint32_t _max_depth)</argsstring>
         <name>unpack</name>
+        <qualifiedname>fc::raw::unpack</qualifiedname>
         <param>
           <type>T &amp;</type>
           <declname>ds</declname>
@@ -724,7 +746,7 @@
         </inbodydescription>
         <location file="libraries/fc/include/fc/crypto/sha256.hpp" line="82" column="16" bodyfile="libraries/fc/include/fc/crypto/sha256.hpp" bodystart="82" bodyend="84"/>
       </memberdef>
-      <memberdef kind="function" id="namespacefc_1_1raw_1a0150701b345a17016e87802b65b57650" prot="public" static="no" const="no" explicit="no" inline="yes" virt="non-virtual">
+      <memberdef kind="function" id="namespacefc_1_1raw_1a0150701b345a17016e87802b65b57650" prot="private" static="no" const="no" explicit="no" inline="yes" virt="non-virtual">
         <templateparamlist>
           <param>
             <type>typename T</type>
@@ -734,6 +756,7 @@
         <definition>void fc::raw::pack</definition>
         <argsstring>(T &amp;ds, const sha512 &amp;ep, uint32_t _max_depth)</argsstring>
         <name>pack</name>
+        <qualifiedname>fc::raw::pack</qualifiedname>
         <param>
           <type>T &amp;</type>
           <declname>ds</declname>
@@ -754,7 +777,7 @@
         </inbodydescription>
         <location file="libraries/fc/include/fc/crypto/sha512.hpp" line="73" column="16" bodyfile="libraries/fc/include/fc/crypto/sha512.hpp" bodystart="73" bodyend="75"/>
       </memberdef>
-      <memberdef kind="function" id="namespacefc_1_1raw_1a2818bc21b4f356706cecdcebc7830af8" prot="public" static="no" const="no" explicit="no" inline="yes" virt="non-virtual">
+      <memberdef kind="function" id="namespacefc_1_1raw_1a2818bc21b4f356706cecdcebc7830af8" prot="private" static="no" const="no" explicit="no" inline="yes" virt="non-virtual">
         <templateparamlist>
           <param>
             <type>typename T</type>
@@ -764,6 +787,7 @@
         <definition>void fc::raw::unpack</definition>
         <argsstring>(T &amp;ds, sha512 &amp;ep, uint32_t _max_depth)</argsstring>
         <name>unpack</name>
+        <qualifiedname>fc::raw::unpack</qualifiedname>
         <param>
           <type>T &amp;</type>
           <declname>ds</declname>
@@ -800,6 +824,7 @@
         <definition>void fc::raw::pack</definition>
         <argsstring>(Stream &amp;s, const fc::enum_type&lt; IntType, EnumType &gt; &amp;tp, uint32_t _max_depth)</argsstring>
         <name>pack</name>
+        <qualifiedname>fc::raw::pack</qualifiedname>
         <param>
           <type>Stream &amp;</type>
           <declname>s</declname>
@@ -836,6 +861,7 @@
         <definition>void fc::raw::unpack</definition>
         <argsstring>(Stream &amp;s, fc::enum_type&lt; IntType, EnumType &gt; &amp;tp, uint32_t _max_depth)</argsstring>
         <name>unpack</name>
+        <qualifiedname>fc::raw::unpack</qualifiedname>
         <param>
           <type>Stream &amp;</type>
           <declname>s</declname>
@@ -874,6 +900,7 @@
         <definition>void fc::raw::pack</definition>
         <argsstring>(Stream &amp;s, const Arg0 &amp;a0, Args... args, uint32_t _max_depth)</argsstring>
         <name>pack</name>
+        <qualifiedname>fc::raw::pack</qualifiedname>
         <param>
           <type>Stream &amp;</type>
           <declname>s</declname>
@@ -908,6 +935,7 @@
         <definition>void fc::raw::pack</definition>
         <argsstring>(Stream &amp;s, const uint128_t &amp;v, uint32_t _max_depth)</argsstring>
         <name>pack</name>
+        <qualifiedname>fc::raw::pack</qualifiedname>
         <param>
           <type>Stream &amp;</type>
           <declname>s</declname>
@@ -938,6 +966,7 @@
         <definition>void fc::raw::unpack</definition>
         <argsstring>(Stream &amp;s, uint128_t &amp;v, uint32_t _max_depth)</argsstring>
         <name>unpack</name>
+        <qualifiedname>fc::raw::unpack</qualifiedname>
         <param>
           <type>Stream &amp;</type>
           <declname>s</declname>
@@ -968,6 +997,7 @@
         <definition>void fc::raw::pack</definition>
         <argsstring>(Stream &amp;s, const fc::exception &amp;e, uint32_t _max_depth)</argsstring>
         <name>pack</name>
+        <qualifiedname>fc::raw::pack</qualifiedname>
         <param>
           <type>Stream &amp;</type>
           <declname>s</declname>
@@ -998,6 +1028,7 @@
         <definition>void fc::raw::unpack</definition>
         <argsstring>(Stream &amp;s, fc::exception &amp;e, uint32_t _max_depth)</argsstring>
         <name>unpack</name>
+        <qualifiedname>fc::raw::unpack</qualifiedname>
         <param>
           <type>Stream &amp;</type>
           <declname>s</declname>
@@ -1028,6 +1059,7 @@
         <definition>void fc::raw::pack</definition>
         <argsstring>(Stream &amp;s, const fc::log_message &amp;msg, uint32_t _max_depth)</argsstring>
         <name>pack</name>
+        <qualifiedname>fc::raw::pack</qualifiedname>
         <param>
           <type>Stream &amp;</type>
           <declname>s</declname>
@@ -1058,6 +1090,7 @@
         <definition>void fc::raw::unpack</definition>
         <argsstring>(Stream &amp;s, fc::log_message &amp;msg, uint32_t _max_depth)</argsstring>
         <name>unpack</name>
+        <qualifiedname>fc::raw::unpack</qualifiedname>
         <param>
           <type>Stream &amp;</type>
           <declname>s</declname>
@@ -1088,6 +1121,7 @@
         <definition>void fc::raw::pack</definition>
         <argsstring>(Stream &amp;s, const fc::path &amp;tp, uint32_t _max_depth)</argsstring>
         <name>pack</name>
+        <qualifiedname>fc::raw::pack</qualifiedname>
         <param>
           <type>Stream &amp;</type>
           <declname>s</declname>
@@ -1118,6 +1152,7 @@
         <definition>void fc::raw::unpack</definition>
         <argsstring>(Stream &amp;s, fc::path &amp;tp, uint32_t _max_depth)</argsstring>
         <name>unpack</name>
+        <qualifiedname>fc::raw::unpack</qualifiedname>
         <param>
           <type>Stream &amp;</type>
           <declname>s</declname>
@@ -1148,6 +1183,7 @@
         <definition>void fc::raw::pack</definition>
         <argsstring>(Stream &amp;s, const fc::time_point_sec &amp;tp, uint32_t _max_depth)</argsstring>
         <name>pack</name>
+        <qualifiedname>fc::raw::pack</qualifiedname>
         <param>
           <type>Stream &amp;</type>
           <declname>s</declname>
@@ -1178,6 +1214,7 @@
         <definition>void fc::raw::unpack</definition>
         <argsstring>(Stream &amp;s, fc::time_point_sec &amp;tp, uint32_t _max_depth)</argsstring>
         <name>unpack</name>
+        <qualifiedname>fc::raw::unpack</qualifiedname>
         <param>
           <type>Stream &amp;</type>
           <declname>s</declname>
@@ -1208,6 +1245,7 @@
         <definition>void fc::raw::pack</definition>
         <argsstring>(Stream &amp;s, const fc::time_point &amp;tp, uint32_t _max_depth)</argsstring>
         <name>pack</name>
+        <qualifiedname>fc::raw::pack</qualifiedname>
         <param>
           <type>Stream &amp;</type>
           <declname>s</declname>
@@ -1238,6 +1276,7 @@
         <definition>void fc::raw::unpack</definition>
         <argsstring>(Stream &amp;s, fc::time_point &amp;tp, uint32_t _max_depth)</argsstring>
         <name>unpack</name>
+        <qualifiedname>fc::raw::unpack</qualifiedname>
         <param>
           <type>Stream &amp;</type>
           <declname>s</declname>
@@ -1268,6 +1307,7 @@
         <definition>void fc::raw::pack</definition>
         <argsstring>(Stream &amp;s, const fc::microseconds &amp;usec, uint32_t _max_depth)</argsstring>
         <name>pack</name>
+        <qualifiedname>fc::raw::pack</qualifiedname>
         <param>
           <type>Stream &amp;</type>
           <declname>s</declname>
@@ -1298,6 +1338,7 @@
         <definition>void fc::raw::unpack</definition>
         <argsstring>(Stream &amp;s, fc::microseconds &amp;usec, uint32_t _max_depth)</argsstring>
         <name>unpack</name>
+        <qualifiedname>fc::raw::unpack</qualifiedname>
         <param>
           <type>Stream &amp;</type>
           <declname>s</declname>
@@ -1333,6 +1374,7 @@
         <definition>void fc::raw::pack</definition>
         <argsstring>(Stream &amp;s, const std::array&lt; char, N &gt; &amp;v, uint32_t _max_depth)</argsstring>
         <name>pack</name>
+        <qualifiedname>fc::raw::pack</qualifiedname>
         <param>
           <type>Stream &amp;</type>
           <declname>s</declname>
@@ -1368,6 +1410,7 @@
         <definition>void fc::raw::pack</definition>
         <argsstring>(Stream &amp;s, const std::array&lt; unsigned char, N &gt; &amp;v, uint32_t _max_depth)</argsstring>
         <name>pack</name>
+        <qualifiedname>fc::raw::pack</qualifiedname>
         <param>
           <type>Stream &amp;</type>
           <declname>s</declname>
@@ -1403,6 +1446,7 @@
         <definition>void fc::raw::unpack</definition>
         <argsstring>(Stream &amp;s, std::array&lt; char, N &gt; &amp;v, uint32_t _max_depth)</argsstring>
         <name>unpack</name>
+        <qualifiedname>fc::raw::unpack</qualifiedname>
         <param>
           <type>Stream &amp;</type>
           <declname>s</declname>
@@ -1438,6 +1482,7 @@
         <definition>void fc::raw::unpack</definition>
         <argsstring>(Stream &amp;s, std::array&lt; unsigned char, N &gt; &amp;v, uint32_t _max_depth)</argsstring>
         <name>unpack</name>
+        <qualifiedname>fc::raw::unpack</qualifiedname>
         <param>
           <type>Stream &amp;</type>
           <declname>s</declname>
@@ -1471,6 +1516,7 @@
         <definition>void fc::raw::pack</definition>
         <argsstring>(Stream &amp;s, const std::shared_ptr&lt; T &gt; &amp;v, uint32_t _max_depth)</argsstring>
         <name>pack</name>
+        <qualifiedname>fc::raw::pack</qualifiedname>
         <param>
           <type>Stream &amp;</type>
           <declname>s</declname>
@@ -1504,6 +1550,7 @@
         <definition>void fc::raw::unpack</definition>
         <argsstring>(Stream &amp;s, std::shared_ptr&lt; T &gt; &amp;v, uint32_t _max_depth)</argsstring>
         <name>unpack</name>
+        <qualifiedname>fc::raw::unpack</qualifiedname>
         <param>
           <type>Stream &amp;</type>
           <declname>s</declname>
@@ -1537,6 +1584,7 @@
         <definition>void fc::raw::pack</definition>
         <argsstring>(Stream &amp;s, const std::shared_ptr&lt; const T &gt; &amp;v, uint32_t _max_depth)</argsstring>
         <name>pack</name>
+        <qualifiedname>fc::raw::pack</qualifiedname>
         <param>
           <type>Stream &amp;</type>
           <declname>s</declname>
@@ -1570,6 +1618,7 @@
         <definition>void fc::raw::unpack</definition>
         <argsstring>(Stream &amp;s, std::shared_ptr&lt; const T &gt; &amp;v, uint32_t _max_depth)</argsstring>
         <name>unpack</name>
+        <qualifiedname>fc::raw::unpack</qualifiedname>
         <param>
           <type>Stream &amp;</type>
           <declname>s</declname>
@@ -1600,6 +1649,7 @@
         <definition>void fc::raw::pack</definition>
         <argsstring>(Stream &amp;s, const unsigned_int &amp;v, uint32_t _max_depth)</argsstring>
         <name>pack</name>
+        <qualifiedname>fc::raw::pack</qualifiedname>
         <param>
           <type>Stream &amp;</type>
           <declname>s</declname>
@@ -1630,6 +1680,7 @@
         <definition>void fc::raw::unpack</definition>
         <argsstring>(Stream &amp;s, unsigned_int &amp;vi, uint32_t _max_depth)</argsstring>
         <name>unpack</name>
+        <qualifiedname>fc::raw::unpack</qualifiedname>
         <param>
           <type>Stream &amp;</type>
           <declname>s</declname>
@@ -1663,6 +1714,7 @@
         <definition>void fc::raw::unpack</definition>
         <argsstring>(Stream &amp;s, const T &amp;vi, uint32_t _max_depth)</argsstring>
         <name>unpack</name>
+        <qualifiedname>fc::raw::unpack</qualifiedname>
         <param>
           <type>Stream &amp;</type>
           <declname>s</declname>
@@ -1693,6 +1745,7 @@
         <definition>void fc::raw::pack</definition>
         <argsstring>(Stream &amp;s, const char *v, uint32_t _max_depth)</argsstring>
         <name>pack</name>
+        <qualifiedname>fc::raw::pack</qualifiedname>
         <param>
           <type>Stream &amp;</type>
           <declname>s</declname>
@@ -1726,6 +1779,7 @@
         <definition>void fc::raw::pack</definition>
         <argsstring>(Stream &amp;s, const safe&lt; T &gt; &amp;v, uint32_t _max_depth)</argsstring>
         <name>pack</name>
+        <qualifiedname>fc::raw::pack</qualifiedname>
         <param>
           <type>Stream &amp;</type>
           <declname>s</declname>
@@ -1759,6 +1813,7 @@
         <definition>void fc::raw::unpack</definition>
         <argsstring>(Stream &amp;s, fc::safe&lt; T &gt; &amp;v, uint32_t _max_depth)</argsstring>
         <name>unpack</name>
+        <qualifiedname>fc::raw::unpack</qualifiedname>
         <param>
           <type>Stream &amp;</type>
           <declname>s</declname>
@@ -1800,6 +1855,7 @@
         <definition>void fc::raw::pack</definition>
         <argsstring>(Stream &amp;s, const fc::fwd&lt; T, S, Align &gt; &amp;v, uint32_t _max_depth)</argsstring>
         <name>pack</name>
+        <qualifiedname>fc::raw::pack</qualifiedname>
         <param>
           <type>Stream &amp;</type>
           <declname>s</declname>
@@ -1841,6 +1897,7 @@
         <definition>void fc::raw::unpack</definition>
         <argsstring>(Stream &amp;s, fc::fwd&lt; T, S, Align &gt; &amp;v, uint32_t _max_depth)</argsstring>
         <name>unpack</name>
+        <qualifiedname>fc::raw::unpack</qualifiedname>
         <param>
           <type>Stream &amp;</type>
           <declname>s</declname>
@@ -1874,6 +1931,7 @@
         <definition>void fc::raw::pack</definition>
         <argsstring>(Stream &amp;s, const fc::optional&lt; T &gt; &amp;v, uint32_t _max_depth)</argsstring>
         <name>pack</name>
+        <qualifiedname>fc::raw::pack</qualifiedname>
         <param>
           <type>Stream &amp;</type>
           <declname>s</declname>
@@ -1907,6 +1965,7 @@
         <definition>void fc::raw::unpack</definition>
         <argsstring>(Stream &amp;s, fc::optional&lt; T &gt; &amp;v, uint32_t _max_depth)</argsstring>
         <name>unpack</name>
+        <qualifiedname>fc::raw::unpack</qualifiedname>
         <param>
           <type>Stream &amp;</type>
           <declname>s</declname>
@@ -1937,6 +1996,7 @@
         <definition>void fc::raw::pack</definition>
         <argsstring>(Stream &amp;s, const std::vector&lt; char &gt; &amp;value, uint32_t _max_depth)</argsstring>
         <name>pack</name>
+        <qualifiedname>fc::raw::pack</qualifiedname>
         <param>
           <type>Stream &amp;</type>
           <declname>s</declname>
@@ -1967,6 +2027,7 @@
         <definition>void fc::raw::unpack</definition>
         <argsstring>(Stream &amp;s, std::vector&lt; char &gt; &amp;value, uint32_t _max_depth)</argsstring>
         <name>unpack</name>
+        <qualifiedname>fc::raw::unpack</qualifiedname>
         <param>
           <type>Stream &amp;</type>
           <declname>s</declname>
@@ -1997,6 +2058,7 @@
         <definition>void fc::raw::pack</definition>
         <argsstring>(Stream &amp;s, const std::string &amp;v, uint32_t _max_depth)</argsstring>
         <name>pack</name>
+        <qualifiedname>fc::raw::pack</qualifiedname>
         <param>
           <type>Stream &amp;</type>
           <declname>s</declname>
@@ -2027,6 +2089,7 @@
         <definition>void fc::raw::unpack</definition>
         <argsstring>(Stream &amp;s, std::string &amp;v, uint32_t _max_depth)</argsstring>
         <name>unpack</name>
+        <qualifiedname>fc::raw::unpack</qualifiedname>
         <param>
           <type>Stream &amp;</type>
           <declname>s</declname>
@@ -2057,6 +2120,7 @@
         <definition>void fc::raw::pack</definition>
         <argsstring>(Stream &amp;s, const bool &amp;v, uint32_t _max_depth)</argsstring>
         <name>pack</name>
+        <qualifiedname>fc::raw::pack</qualifiedname>
         <param>
           <type>Stream &amp;</type>
           <declname>s</declname>
@@ -2087,6 +2151,7 @@
         <definition>void fc::raw::unpack</definition>
         <argsstring>(Stream &amp;s, bool &amp;v, uint32_t _max_depth)</argsstring>
         <name>unpack</name>
+        <qualifiedname>fc::raw::unpack</qualifiedname>
         <param>
           <type>Stream &amp;</type>
           <declname>s</declname>
@@ -2120,6 +2185,7 @@
         <definition>void fc::raw::pack</definition>
         <argsstring>(Stream &amp;s, const std::unordered_set&lt; T &gt; &amp;value, uint32_t _max_depth)</argsstring>
         <name>pack</name>
+        <qualifiedname>fc::raw::pack</qualifiedname>
         <param>
           <type>Stream &amp;</type>
           <declname>s</declname>
@@ -2153,6 +2219,7 @@
         <definition>void fc::raw::unpack</definition>
         <argsstring>(Stream &amp;s, std::unordered_set&lt; T &gt; &amp;value, uint32_t _max_depth)</argsstring>
         <name>unpack</name>
+        <qualifiedname>fc::raw::unpack</qualifiedname>
         <param>
           <type>Stream &amp;</type>
           <declname>s</declname>
@@ -2189,6 +2256,7 @@
         <definition>void fc::raw::pack</definition>
         <argsstring>(Stream &amp;s, const std::pair&lt; K, V &gt; &amp;value, uint32_t _max_depth)</argsstring>
         <name>pack</name>
+        <qualifiedname>fc::raw::pack</qualifiedname>
         <param>
           <type>Stream &amp;</type>
           <declname>s</declname>
@@ -2225,6 +2293,7 @@
         <definition>void fc::raw::unpack</definition>
         <argsstring>(Stream &amp;s, std::pair&lt; K, V &gt; &amp;value, uint32_t _max_depth)</argsstring>
         <name>unpack</name>
+        <qualifiedname>fc::raw::unpack</qualifiedname>
         <param>
           <type>Stream &amp;</type>
           <declname>s</declname>
@@ -2261,6 +2330,7 @@
         <definition>void fc::raw::pack</definition>
         <argsstring>(Stream &amp;s, const std::unordered_map&lt; K, V &gt; &amp;value, uint32_t _max_depth)</argsstring>
         <name>pack</name>
+        <qualifiedname>fc::raw::pack</qualifiedname>
         <param>
           <type>Stream &amp;</type>
           <declname>s</declname>
@@ -2297,6 +2367,7 @@
         <definition>void fc::raw::unpack</definition>
         <argsstring>(Stream &amp;s, std::unordered_map&lt; K, V &gt; &amp;value, uint32_t _max_depth)</argsstring>
         <name>unpack</name>
+        <qualifiedname>fc::raw::unpack</qualifiedname>
         <param>
           <type>Stream &amp;</type>
           <declname>s</declname>
@@ -2335,6 +2406,7 @@
         <definition>void fc::raw::pack</definition>
         <argsstring>(Stream &amp;s, const std::map&lt; K, V... &gt; &amp;value, uint32_t _max_depth)</argsstring>
         <name>pack</name>
+        <qualifiedname>fc::raw::pack</qualifiedname>
         <param>
           <type>Stream &amp;</type>
           <declname>s</declname>
@@ -2376,6 +2448,7 @@
         <definition>void fc::raw::unpack</definition>
         <argsstring>(Stream &amp;s, std::map&lt; K, V, A... &gt; &amp;value, uint32_t _max_depth)</argsstring>
         <name>unpack</name>
+        <qualifiedname>fc::raw::unpack</qualifiedname>
         <param>
           <type>Stream &amp;</type>
           <declname>s</declname>
@@ -2409,6 +2482,7 @@
         <definition>void fc::raw::pack</definition>
         <argsstring>(Stream &amp;s, const std::deque&lt; T &gt; &amp;value, uint32_t _max_depth)</argsstring>
         <name>pack</name>
+        <qualifiedname>fc::raw::pack</qualifiedname>
         <param>
           <type>Stream &amp;</type>
           <declname>s</declname>
@@ -2442,6 +2516,7 @@
         <definition>void fc::raw::unpack</definition>
         <argsstring>(Stream &amp;s, std::deque&lt; T &gt; &amp;value, uint32_t _max_depth)</argsstring>
         <name>unpack</name>
+        <qualifiedname>fc::raw::unpack</qualifiedname>
         <param>
           <type>Stream &amp;</type>
           <declname>s</declname>
@@ -2475,6 +2550,7 @@
         <definition>void fc::raw::pack</definition>
         <argsstring>(Stream &amp;s, const std::vector&lt; T &gt; &amp;value, uint32_t _max_depth)</argsstring>
         <name>pack</name>
+        <qualifiedname>fc::raw::pack</qualifiedname>
         <param>
           <type>Stream &amp;</type>
           <declname>s</declname>
@@ -2508,6 +2584,7 @@
         <definition>void fc::raw::unpack</definition>
         <argsstring>(Stream &amp;s, std::vector&lt; T &gt; &amp;value, uint32_t _max_depth)</argsstring>
         <name>unpack</name>
+        <qualifiedname>fc::raw::unpack</qualifiedname>
         <param>
           <type>Stream &amp;</type>
           <declname>s</declname>
@@ -2541,6 +2618,7 @@
         <definition>void fc::raw::pack</definition>
         <argsstring>(Stream &amp;s, const std::set&lt; T &gt; &amp;value, uint32_t _max_depth)</argsstring>
         <name>pack</name>
+        <qualifiedname>fc::raw::pack</qualifiedname>
         <param>
           <type>Stream &amp;</type>
           <declname>s</declname>
@@ -2574,6 +2652,7 @@
         <definition>void fc::raw::unpack</definition>
         <argsstring>(Stream &amp;s, std::set&lt; T &gt; &amp;value, uint32_t _max_depth)</argsstring>
         <name>unpack</name>
+        <qualifiedname>fc::raw::unpack</qualifiedname>
         <param>
           <type>Stream &amp;</type>
           <declname>s</declname>
@@ -2622,6 +2701,7 @@
         <definition>void fc::raw::pack</definition>
         <argsstring>(Stream &amp;s, const boost::endian::endian_buffer&lt; O, T, N, A &gt; &amp;v, uint32_t _max_depth)</argsstring>
         <name>pack</name>
+        <qualifiedname>fc::raw::pack</qualifiedname>
         <param>
           <type>Stream &amp;</type>
           <declname>s</declname>
@@ -2670,6 +2750,7 @@
         <definition>void fc::raw::unpack</definition>
         <argsstring>(Stream &amp;s, boost::endian::endian_buffer&lt; O, T, N, A &gt; &amp;v, uint32_t _max_depth)</argsstring>
         <name>unpack</name>
+        <qualifiedname>fc::raw::unpack</qualifiedname>
         <param>
           <type>Stream &amp;</type>
           <declname>s</declname>
@@ -2703,6 +2784,7 @@
         <definition>void fc::raw::pack</definition>
         <argsstring>(Stream &amp;s, const T &amp;v, uint32_t _max_depth)</argsstring>
         <name>pack</name>
+        <qualifiedname>fc::raw::pack</qualifiedname>
         <param>
           <type>Stream &amp;</type>
           <declname>s</declname>
@@ -2736,6 +2818,7 @@
         <definition>void fc::raw::unpack</definition>
         <argsstring>(Stream &amp;s, T &amp;v, uint32_t _max_depth)</argsstring>
         <name>unpack</name>
+        <qualifiedname>fc::raw::unpack</qualifiedname>
         <param>
           <type>Stream &amp;</type>
           <declname>s</declname>
@@ -2766,6 +2849,7 @@
         <definition>size_t fc::raw::pack_size</definition>
         <argsstring>(const T &amp;v)</argsstring>
         <name>pack_size</name>
+        <qualifiedname>fc::raw::pack_size</qualifiedname>
         <param>
           <type>const T &amp;</type>
           <declname>v</declname>
@@ -2788,6 +2872,7 @@
         <definition>std::vector&lt; char &gt; fc::raw::pack</definition>
         <argsstring>(const T &amp;v, uint32_t _max_depth)</argsstring>
         <name>pack</name>
+        <qualifiedname>fc::raw::pack</qualifiedname>
         <param>
           <type>const T &amp;</type>
           <declname>v</declname>
@@ -2804,7 +2889,7 @@
         </inbodydescription>
         <location file="libraries/fc/include/fc/io/raw.hpp" line="765" column="24" bodyfile="libraries/fc/include/fc/io/raw.hpp" bodystart="765" bodyend="777" declfile="libraries/fc/include/fc/io/raw_fwd.hpp" declline="161" declcolumn="35"/>
       </memberdef>
-      <memberdef kind="function" id="namespacefc_1_1raw_1a07b515a20325194fa8276f8b130f41a9" prot="public" static="no" const="no" explicit="no" inline="yes" virt="non-virtual">
+      <memberdef kind="function" id="namespacefc_1_1raw_1a6246f153f3844bff056946cc1edfd9a2" prot="public" static="no" const="no" explicit="no" inline="yes" virt="non-virtual">
         <templateparamlist>
           <param>
             <type>typename T</type>
@@ -2816,9 +2901,10 @@
           </param>
         </templateparamlist>
         <type>std::vector&lt; char &gt;</type>
-        <definition>std::vector&lt;char&gt; fc::raw::pack</definition>
+        <definition>std::vector&lt; char &gt; fc::raw::pack</definition>
         <argsstring>(const T &amp;v, Next... next, uint32_t _max_depth)</argsstring>
         <name>pack</name>
+        <qualifiedname>fc::raw::pack</qualifiedname>
         <param>
           <type>const T &amp;</type>
           <declname>v</declname>
@@ -2849,6 +2935,7 @@
         <definition>T fc::raw::unpack</definition>
         <argsstring>(const std::vector&lt; char &gt; &amp;s, uint32_t _max_depth)</argsstring>
         <name>unpack</name>
+        <qualifiedname>fc::raw::unpack</qualifiedname>
         <param>
           <type>const std::vector&lt; char &gt; &amp;</type>
           <declname>s</declname>
@@ -2875,6 +2962,7 @@
         <definition>void fc::raw::unpack</definition>
         <argsstring>(const std::vector&lt; char &gt; &amp;s, T &amp;tmp, uint32_t _max_depth)</argsstring>
         <name>unpack</name>
+        <qualifiedname>fc::raw::unpack</qualifiedname>
         <param>
           <type>const std::vector&lt; char &gt; &amp;</type>
           <declname>s</declname>
@@ -2905,6 +2993,7 @@
         <definition>void fc::raw::pack</definition>
         <argsstring>(char *d, uint32_t s, const T &amp;v, uint32_t _max_depth)</argsstring>
         <name>pack</name>
+        <qualifiedname>fc::raw::pack</qualifiedname>
         <param>
           <type>char *</type>
           <declname>d</declname>
@@ -2939,6 +3028,7 @@
         <definition>T fc::raw::unpack</definition>
         <argsstring>(const char *d, uint32_t s, uint32_t _max_depth)</argsstring>
         <name>unpack</name>
+        <qualifiedname>fc::raw::unpack</qualifiedname>
         <param>
           <type>const char *</type>
           <declname>d</declname>
@@ -2969,6 +3059,7 @@
         <definition>void fc::raw::unpack</definition>
         <argsstring>(const char *d, uint32_t s, T &amp;v, uint32_t _max_depth)</argsstring>
         <name>unpack</name>
+        <qualifiedname>fc::raw::unpack</qualifiedname>
         <param>
           <type>const char *</type>
           <declname>d</declname>
@@ -3008,6 +3099,7 @@
         <definition>void fc::raw::pack</definition>
         <argsstring>(Stream &amp;s, const static_variant&lt; T... &gt; &amp;sv, uint32_t _max_depth)</argsstring>
         <name>pack</name>
+        <qualifiedname>fc::raw::pack</qualifiedname>
         <param>
           <type>Stream &amp;</type>
           <declname>s</declname>
@@ -3043,6 +3135,7 @@
         <definition>void fc::raw::unpack</definition>
         <argsstring>(Stream &amp;s, static_variant&lt; T... &gt; &amp;sv, uint32_t _max_depth)</argsstring>
         <name>unpack</name>
+        <qualifiedname>fc::raw::unpack</qualifiedname>
         <param>
           <type>Stream &amp;</type>
           <declname>s</declname>
@@ -3073,6 +3166,7 @@
         <definition>void fc::raw::pack</definition>
         <argsstring>(Stream &amp;s, const variant_object &amp;v, uint32_t _max_depth=FC_PACK_MAX_DEPTH)</argsstring>
         <name>pack</name>
+        <qualifiedname>fc::raw::pack</qualifiedname>
         <param>
           <type>Stream &amp;</type>
           <declname>s</declname>
@@ -3104,6 +3198,7 @@
         <definition>void fc::raw::unpack</definition>
         <argsstring>(Stream &amp;s, variant_object &amp;v, uint32_t _max_depth=FC_PACK_MAX_DEPTH)</argsstring>
         <name>unpack</name>
+        <qualifiedname>fc::raw::unpack</qualifiedname>
         <param>
           <type>Stream &amp;</type>
           <declname>s</declname>
@@ -3135,6 +3230,7 @@
         <definition>void fc::raw::pack</definition>
         <argsstring>(Stream &amp;s, const variant &amp;v, uint32_t _max_depth=FC_PACK_MAX_DEPTH)</argsstring>
         <name>pack</name>
+        <qualifiedname>fc::raw::pack</qualifiedname>
         <param>
           <type>Stream &amp;</type>
           <declname>s</declname>
@@ -3166,6 +3262,7 @@
         <definition>void fc::raw::unpack</definition>
         <argsstring>(Stream &amp;s, variant &amp;v, uint32_t _max_depth=FC_PACK_MAX_DEPTH)</argsstring>
         <name>unpack</name>
+        <qualifiedname>fc::raw::unpack</qualifiedname>
         <param>
           <type>Stream &amp;</type>
           <declname>s</declname>
@@ -3197,6 +3294,7 @@
         <definition>void fc::raw::pack</definition>
         <argsstring>(Stream &amp;s, const ip::endpoint &amp;v, uint32_t _max_depth=FC_PACK_MAX_DEPTH)</argsstring>
         <name>pack</name>
+        <qualifiedname>fc::raw::pack</qualifiedname>
         <param>
           <type>Stream &amp;</type>
           <declname>s</declname>
@@ -3228,6 +3326,7 @@
         <definition>void fc::raw::unpack</definition>
         <argsstring>(Stream &amp;s, ip::endpoint &amp;v, uint32_t _max_depth=FC_PACK_MAX_DEPTH)</argsstring>
         <name>unpack</name>
+        <qualifiedname>fc::raw::unpack</qualifiedname>
         <param>
           <type>Stream &amp;</type>
           <declname>s</declname>
@@ -3259,6 +3358,7 @@
         <definition>void fc::raw::unpack</definition>
         <argsstring>(Stream &amp;s, fc::sha224 &amp;, uint32_t _max_depth=FC_PACK_MAX_DEPTH)</argsstring>
         <name>unpack</name>
+        <qualifiedname>fc::raw::unpack</qualifiedname>
         <param>
           <type>Stream &amp;</type>
           <declname>s</declname>
@@ -3289,6 +3389,7 @@
         <definition>void fc::raw::pack</definition>
         <argsstring>(Stream &amp;s, const fc::sha224 &amp;, uint32_t _max_depth=FC_PACK_MAX_DEPTH)</argsstring>
         <name>pack</name>
+        <qualifiedname>fc::raw::pack</qualifiedname>
         <param>
           <type>Stream &amp;</type>
           <declname>s</declname>
@@ -3319,6 +3420,7 @@
         <definition>void fc::raw::unpack</definition>
         <argsstring>(Stream &amp;s, fc::sha256 &amp;, uint32_t _max_depth=FC_PACK_MAX_DEPTH)</argsstring>
         <name>unpack</name>
+        <qualifiedname>fc::raw::unpack</qualifiedname>
         <param>
           <type>Stream &amp;</type>
           <declname>s</declname>
@@ -3349,6 +3451,7 @@
         <definition>void fc::raw::pack</definition>
         <argsstring>(Stream &amp;s, const fc::sha256 &amp;, uint32_t _max_depth=FC_PACK_MAX_DEPTH)</argsstring>
         <name>pack</name>
+        <qualifiedname>fc::raw::pack</qualifiedname>
         <param>
           <type>Stream &amp;</type>
           <declname>s</declname>
@@ -3379,6 +3482,7 @@
         <definition>void fc::raw::unpack</definition>
         <argsstring>(Stream &amp;s, fc::sha512 &amp;, uint32_t _max_depth=FC_PACK_MAX_DEPTH)</argsstring>
         <name>unpack</name>
+        <qualifiedname>fc::raw::unpack</qualifiedname>
         <param>
           <type>Stream &amp;</type>
           <declname>s</declname>
@@ -3409,6 +3513,7 @@
         <definition>void fc::raw::pack</definition>
         <argsstring>(Stream &amp;s, const fc::sha512 &amp;, uint32_t _max_depth=FC_PACK_MAX_DEPTH)</argsstring>
         <name>pack</name>
+        <qualifiedname>fc::raw::pack</qualifiedname>
         <param>
           <type>Stream &amp;</type>
           <declname>s</declname>
@@ -3439,6 +3544,7 @@
         <definition>void fc::raw::unpack</definition>
         <argsstring>(Stream &amp;s, fc::ripemd160 &amp;, uint32_t _max_depth=FC_PACK_MAX_DEPTH)</argsstring>
         <name>unpack</name>
+        <qualifiedname>fc::raw::unpack</qualifiedname>
         <param>
           <type>Stream &amp;</type>
           <declname>s</declname>
@@ -3469,6 +3575,7 @@
         <definition>void fc::raw::pack</definition>
         <argsstring>(Stream &amp;s, const fc::ripemd160 &amp;, uint32_t _max_depth=FC_PACK_MAX_DEPTH)</argsstring>
         <name>pack</name>
+        <qualifiedname>fc::raw::pack</qualifiedname>
         <param>
           <type>Stream &amp;</type>
           <declname>s</declname>
@@ -3507,6 +3614,7 @@
         <definition>void fc::raw::pack</definition>
         <argsstring>(Stream &amp;s, const std::array&lt; T, N &gt; &amp;v, uint32_t _max_depth)=delete</argsstring>
         <name>pack</name>
+        <qualifiedname>fc::raw::pack</qualifiedname>
         <param>
           <type>Stream &amp;</type>
           <declname>s</declname>
@@ -3545,6 +3653,7 @@
         <definition>void fc::raw::unpack</definition>
         <argsstring>(Stream &amp;s, std::array&lt; T, N &gt; &amp;v, uint32_t _max_depth)=delete</argsstring>
         <name>unpack</name>
+        <qualifiedname>fc::raw::unpack</qualifiedname>
         <param>
           <type>Stream &amp;</type>
           <declname>s</declname>
@@ -3565,7 +3674,7 @@
         </inbodydescription>
         <location file="libraries/fc/include/fc/io/raw_fwd.hpp" line="138" column="17" declfile="libraries/fc/include/fc/io/raw_fwd.hpp" declline="138" declcolumn="17"/>
       </memberdef>
-      <memberdef kind="function" id="namespacefc_1_1raw_1afdb032ab483fcaa81ca270cc7e84a37b" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+      <memberdef kind="function" id="namespacefc_1_1raw_1afdb032ab483fcaa81ca270cc7e84a37b" prot="private" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
         <templateparamlist>
           <param>
             <type>typename Stream</type>
@@ -3575,6 +3684,7 @@
         <definition>void fc::raw::pack</definition>
         <argsstring>(Stream &amp;s, const ip::address &amp;v, uint32_t _max_depth=FC_PACK_MAX_DEPTH)</argsstring>
         <name>pack</name>
+        <qualifiedname>fc::raw::pack</qualifiedname>
         <param>
           <type>Stream &amp;</type>
           <declname>s</declname>
@@ -3596,7 +3706,7 @@
         </inbodydescription>
         <location file="libraries/fc/include/fc/network/ip.hpp" line="108" column="10" bodyfile="libraries/fc/include/fc/network/ip.hpp" bodystart="108" bodyend="112"/>
       </memberdef>
-      <memberdef kind="function" id="namespacefc_1_1raw_1ac6c30889642a67c6f39e5eb9afc260bc" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+      <memberdef kind="function" id="namespacefc_1_1raw_1ac6c30889642a67c6f39e5eb9afc260bc" prot="private" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
         <templateparamlist>
           <param>
             <type>typename Stream</type>
@@ -3606,6 +3716,7 @@
         <definition>void fc::raw::unpack</definition>
         <argsstring>(Stream &amp;s, ip::address &amp;v, uint32_t _max_depth=FC_PACK_MAX_DEPTH)</argsstring>
         <name>unpack</name>
+        <qualifiedname>fc::raw::unpack</qualifiedname>
         <param>
           <type>Stream &amp;</type>
           <declname>s</declname>
@@ -3640,6 +3751,7 @@
         <definition>void fc::raw::pack</definition>
         <argsstring>(Stream &amp;stream, const graphene::protocol::extension&lt; T &gt; &amp;value, uint32_t _max_depth=FC_PACK_MAX_DEPTH)</argsstring>
         <name>pack</name>
+        <qualifiedname>fc::raw::pack</qualifiedname>
         <param>
           <type>Stream &amp;</type>
           <declname>stream</declname>
@@ -3674,6 +3786,7 @@
         <definition>void fc::raw::unpack</definition>
         <argsstring>(Stream &amp;s, graphene::protocol::extension&lt; T &gt; &amp;value, uint32_t _max_depth=FC_PACK_MAX_DEPTH)</argsstring>
         <name>unpack</name>
+        <qualifiedname>fc::raw::unpack</qualifiedname>
         <param>
           <type>Stream &amp;</type>
           <declname>s</declname>
@@ -3695,11 +3808,12 @@
         </inbodydescription>
         <location file="libraries/protocol/include/graphene/protocol/ext.hpp" line="222" column="6" bodyfile="libraries/protocol/include/graphene/protocol/ext.hpp" bodystart="222" bodyend="230"/>
       </memberdef>
-      <memberdef kind="function" id="namespacefc_1_1raw_1a32a199697045525fbca469dfeeb161c1" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+      <memberdef kind="function" id="namespacefc_1_1raw_1a32a199697045525fbca469dfeeb161c1" prot="public" static="no" extern="yes" const="no" explicit="no" inline="no" virt="non-virtual">
         <type>template void</type>
         <definition>template void fc::raw::pack</definition>
         <argsstring>(datastream&lt; size_t &gt; &amp;s, const graphene::protocol::pts_address &amp;tx, uint32_t _max_depth)</argsstring>
         <name>pack</name>
+        <qualifiedname>fc::raw::pack</qualifiedname>
         <param>
           <type><ref refid="classfc_1_1datastream" kindref="compound">datastream</ref>&lt; size_t &gt; &amp;</type>
           <declname>s</declname>
@@ -3720,11 +3834,12 @@
         </inbodydescription>
         <location file="libraries/protocol/include/graphene/protocol/pts_address.hpp" line="90" column="25" declfile="libraries/protocol/include/graphene/protocol/pts_address.hpp" declline="90" declcolumn="25"/>
       </memberdef>
-      <memberdef kind="function" id="namespacefc_1_1raw_1a4fdc1f32e731bc06e9a99c8ce3d416fa" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+      <memberdef kind="function" id="namespacefc_1_1raw_1a4fdc1f32e731bc06e9a99c8ce3d416fa" prot="public" static="no" extern="yes" const="no" explicit="no" inline="no" virt="non-virtual">
         <type>template void</type>
         <definition>template void fc::raw::pack</definition>
         <argsstring>(datastream&lt; char * &gt; &amp;s, const graphene::protocol::pts_address &amp;tx, uint32_t _max_depth)</argsstring>
         <name>pack</name>
+        <qualifiedname>fc::raw::pack</qualifiedname>
         <param>
           <type><ref refid="classfc_1_1datastream" kindref="compound">datastream</ref>&lt; char * &gt; &amp;</type>
           <declname>s</declname>
@@ -3745,11 +3860,12 @@
         </inbodydescription>
         <location file="libraries/protocol/include/graphene/protocol/pts_address.hpp" line="92" column="25" declfile="libraries/protocol/include/graphene/protocol/pts_address.hpp" declline="92" declcolumn="25"/>
       </memberdef>
-      <memberdef kind="function" id="namespacefc_1_1raw_1a76d6fced02a7a85b9461f0ddbe632915" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+      <memberdef kind="function" id="namespacefc_1_1raw_1a76d6fced02a7a85b9461f0ddbe632915" prot="public" static="no" extern="yes" const="no" explicit="no" inline="no" virt="non-virtual">
         <type>template void</type>
         <definition>template void fc::raw::unpack</definition>
         <argsstring>(datastream&lt; const char * &gt; &amp;s, graphene::protocol::pts_address &amp;tx, uint32_t _max_depth)</argsstring>
         <name>unpack</name>
+        <qualifiedname>fc::raw::unpack</qualifiedname>
         <param>
           <type><ref refid="classfc_1_1datastream" kindref="compound">datastream</ref>&lt; const char * &gt; &amp;</type>
           <declname>s</declname>
@@ -3775,6 +3891,7 @@
         <definition>template void fc::raw::pack</definition>
         <argsstring>(datastream&lt; size_t &gt; &amp;s, const graphene::protocol::public_key_type &amp;tx, uint32_t _max_depth=FC_PACK_MAX_DEPTH)</argsstring>
         <name>pack</name>
+        <qualifiedname>fc::raw::pack</qualifiedname>
         <param>
           <type><ref refid="classfc_1_1datastream" kindref="compound">datastream</ref>&lt; size_t &gt; &amp;</type>
           <declname>s</declname>
@@ -3801,6 +3918,7 @@
         <definition>template void fc::raw::pack</definition>
         <argsstring>(datastream&lt; char * &gt; &amp;s, const graphene::protocol::public_key_type &amp;tx, uint32_t _max_depth=FC_PACK_MAX_DEPTH)</argsstring>
         <name>pack</name>
+        <qualifiedname>fc::raw::pack</qualifiedname>
         <param>
           <type><ref refid="classfc_1_1datastream" kindref="compound">datastream</ref>&lt; char * &gt; &amp;</type>
           <declname>s</declname>
@@ -3827,6 +3945,7 @@
         <definition>template void fc::raw::unpack</definition>
         <argsstring>(datastream&lt; const char * &gt; &amp;s, graphene::protocol::public_key_type &amp;tx, uint32_t _max_depth=FC_PACK_MAX_DEPTH)</argsstring>
         <name>unpack</name>
+        <qualifiedname>fc::raw::unpack</qualifiedname>
         <param>
           <type><ref refid="classfc_1_1datastream" kindref="compound">datastream</ref>&lt; const char * &gt; &amp;</type>
           <declname>s</declname>
@@ -3848,12 +3967,12 @@
         </inbodydescription>
         <location file="libraries/protocol/types.cpp" line="125" column="18" declfile="libraries/protocol/types.cpp" declline="125" declcolumn="18"/>
       </memberdef>
-      </sectiondef>
+    </sectiondef>
     <briefdescription>
     </briefdescription>
     <detaileddescription>
 <para>serializes like an IntType </para>
     </detaileddescription>
-    <location file="libraries/fc/include/fc/container/flat.hpp" line="9" column="16"/>
+    <location file="libraries/fc/include/fc/container/flat.hpp" line="9" column="4"/>
   </compounddef>
 </doxygen>

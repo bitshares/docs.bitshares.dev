@@ -1,14 +1,15 @@
 <?xml version='1.0' encoding='UTF-8' standalone='no'?>
-<doxygen xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="compound.xsd" version="1.8.17">
+<doxygen xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="compound.xsd" version="1.9.8" xml:lang="en-US">
   <compounddef id="structfc_1_1rpc_1_1error__object" kind="struct" language="C++" prot="public">
     <compoundname>fc::rpc::error_object</compoundname>
     <includes refid="state_8hpp" local="no">state.hpp</includes>
-      <sectiondef kind="public-attrib">
+    <sectiondef kind="public-attrib">
       <memberdef kind="variable" id="structfc_1_1rpc_1_1error__object_1a28e4bdc3642e35dc591bbaacadc0c968" prot="public" static="no" mutable="no">
         <type>int64_t</type>
         <definition>int64_t fc::rpc::error_object::code</definition>
         <argsstring></argsstring>
         <name>code</name>
+        <qualifiedname>fc::rpc::error_object::code</qualifiedname>
         <briefdescription>
         </briefdescription>
         <detaileddescription>
@@ -22,6 +23,7 @@
         <definition>std::string fc::rpc::error_object::message</definition>
         <argsstring></argsstring>
         <name>message</name>
+        <qualifiedname>fc::rpc::error_object::message</qualifiedname>
         <briefdescription>
         </briefdescription>
         <detaileddescription>
@@ -35,6 +37,7 @@
         <definition>optional&lt;variant&gt; fc::rpc::error_object::data</definition>
         <argsstring></argsstring>
         <name>data</name>
+        <qualifiedname>fc::rpc::error_object::data</qualifiedname>
         <briefdescription>
         </briefdescription>
         <detaileddescription>
@@ -43,31 +46,31 @@
         </inbodydescription>
         <location file="libraries/fc/include/fc/rpc/state.hpp" line="19" column="16" bodyfile="libraries/fc/include/fc/rpc/state.hpp" bodystart="19" bodyend="-1"/>
       </memberdef>
-      </sectiondef>
+    </sectiondef>
     <briefdescription>
     </briefdescription>
     <detaileddescription>
     </detaileddescription>
     <collaborationgraph>
-      <node id="3">
-        <label>string</label>
-      </node>
       <node id="1">
         <label>fc::rpc::error_object</label>
         <link refid="structfc_1_1rpc_1_1error__object"/>
         <childnode refid="2" relation="usage">
-          <edgelabel>data</edgelabel>
-        </childnode>
-        <childnode refid="3" relation="usage">
           <edgelabel>message</edgelabel>
         </childnode>
+        <childnode refid="3" relation="usage">
+          <edgelabel>data</edgelabel>
+        </childnode>
       </node>
-      <node id="2">
+      <node id="3">
         <label>fc::optional&lt; fc::variant &gt;</label>
         <link refid="classfc_1_1optional"/>
       </node>
+      <node id="2">
+        <label>string</label>
+      </node>
     </collaborationgraph>
-    <location file="libraries/fc/include/fc/rpc/state.hpp" line="16" column="1" bodyfile="libraries/fc/include/fc/rpc/state.hpp" bodystart="15" bodyend="20"/>
+    <location file="libraries/fc/include/fc/rpc/state.hpp" line="15" column="4" bodyfile="libraries/fc/include/fc/rpc/state.hpp" bodystart="16" bodyend="20"/>
     <listofallmembers>
       <member refid="structfc_1_1rpc_1_1error__object_1a28e4bdc3642e35dc591bbaacadc0c968" prot="public" virt="non-virtual"><scope>fc::rpc::error_object</scope><name>code</name></member>
       <member refid="structfc_1_1rpc_1_1error__object_1a61cd7e327f20db09b34c46d456746b44" prot="public" virt="non-virtual"><scope>fc::rpc::error_object</scope><name>data</name></member>

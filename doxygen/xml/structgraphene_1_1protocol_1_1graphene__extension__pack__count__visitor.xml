@@ -1,5 +1,5 @@
 <?xml version='1.0' encoding='UTF-8' standalone='no'?>
-<doxygen xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="compound.xsd" version="1.8.17">
+<doxygen xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="compound.xsd" version="1.9.8" xml:lang="en-US">
   <compounddef id="structgraphene_1_1protocol_1_1graphene__extension__pack__count__visitor" kind="struct" language="C++" prot="public">
     <compoundname>graphene::protocol::graphene_extension_pack_count_visitor</compoundname>
     <includes refid="ext_8hpp" local="no">ext.hpp</includes>
@@ -8,12 +8,13 @@
         <type>typename T</type>
       </param>
     </templateparamlist>
-      <sectiondef kind="public-attrib">
+    <sectiondef kind="public-attrib">
       <memberdef kind="variable" id="structgraphene_1_1protocol_1_1graphene__extension__pack__count__visitor_1a31c4f9f4066d301daa99e6fb5d32aa0d" prot="public" static="no" mutable="no">
         <type>const T &amp;</type>
         <definition>const T&amp; graphene::protocol::graphene_extension_pack_count_visitor&lt; T &gt;::value</definition>
         <argsstring></argsstring>
         <name>value</name>
+        <qualifiedname>graphene::protocol::graphene_extension_pack_count_visitor::value</qualifiedname>
         <briefdescription>
         </briefdescription>
         <detaileddescription>
@@ -27,6 +28,7 @@
         <definition>uint32_t graphene::protocol::graphene_extension_pack_count_visitor&lt; T &gt;::count</definition>
         <argsstring></argsstring>
         <name>count</name>
+        <qualifiedname>graphene::protocol::graphene_extension_pack_count_visitor::count</qualifiedname>
         <initializer>= 0</initializer>
         <briefdescription>
         </briefdescription>
@@ -36,13 +38,14 @@
         </inbodydescription>
         <location file="libraries/protocol/include/graphene/protocol/ext.hpp" line="55" column="21" bodyfile="libraries/protocol/include/graphene/protocol/ext.hpp" bodystart="55" bodyend="-1"/>
       </memberdef>
-      </sectiondef>
-      <sectiondef kind="public-func">
+    </sectiondef>
+    <sectiondef kind="public-func">
       <memberdef kind="function" id="structgraphene_1_1protocol_1_1graphene__extension__pack__count__visitor_1ab6d12b8bf856861a1c3839bfe5540bd7" prot="public" static="no" const="no" explicit="no" inline="yes" virt="non-virtual">
         <type></type>
         <definition>graphene::protocol::graphene_extension_pack_count_visitor&lt; T &gt;::graphene_extension_pack_count_visitor</definition>
         <argsstring>(const T &amp;v)</argsstring>
         <name>graphene_extension_pack_count_visitor</name>
+        <qualifiedname>graphene::protocol::graphene_extension_pack_count_visitor::graphene_extension_pack_count_visitor</qualifiedname>
         <param>
           <type>const T &amp;</type>
           <declname>v</declname>
@@ -73,6 +76,7 @@
         <definition>void graphene::protocol::graphene_extension_pack_count_visitor&lt; T &gt;::operator()</definition>
         <argsstring>(const char *name) const</argsstring>
         <name>operator()</name>
+        <qualifiedname>graphene::protocol::graphene_extension_pack_count_visitor::operator()</qualifiedname>
         <param>
           <type>const char *</type>
           <declname>name</declname>
@@ -85,12 +89,12 @@
         </inbodydescription>
         <location file="libraries/protocol/include/graphene/protocol/ext.hpp" line="49" column="9" bodyfile="libraries/protocol/include/graphene/protocol/ext.hpp" bodystart="49" bodyend="52"/>
       </memberdef>
-      </sectiondef>
+    </sectiondef>
     <briefdescription>
     </briefdescription>
     <detaileddescription>
     </detaileddescription>
-    <location file="libraries/protocol/include/graphene/protocol/ext.hpp" line="45" column="1" bodyfile="libraries/protocol/include/graphene/protocol/ext.hpp" bodystart="44" bodyend="56"/>
+    <location file="libraries/protocol/include/graphene/protocol/ext.hpp" line="44" column="1" bodyfile="libraries/protocol/include/graphene/protocol/ext.hpp" bodystart="45" bodyend="56"/>
     <listofallmembers>
       <member refid="structgraphene_1_1protocol_1_1graphene__extension__pack__count__visitor_1ac490ebf7d411315ccf55e33f2bba1462" prot="public" virt="non-virtual"><scope>graphene::protocol::graphene_extension_pack_count_visitor</scope><name>count</name></member>
       <member refid="structgraphene_1_1protocol_1_1graphene__extension__pack__count__visitor_1ab6d12b8bf856861a1c3839bfe5540bd7" prot="public" virt="non-virtual"><scope>graphene::protocol::graphene_extension_pack_count_visitor</scope><name>graphene_extension_pack_count_visitor</name></member>

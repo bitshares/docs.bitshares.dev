@@ -1,14 +1,15 @@
 <?xml version='1.0' encoding='UTF-8' standalone='no'?>
-<doxygen xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="compound.xsd" version="1.8.17">
+<doxygen xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="compound.xsd" version="1.9.8" xml:lang="en-US">
   <compounddef id="classgraphene_1_1chain_1_1hardfork__visitor__1479" kind="class" language="C++" prot="public">
     <compoundname>graphene::chain::hardfork_visitor_1479</compoundname>
     <includes refid="proposal__evaluator_8hpp" local="no">proposal_evaluator.hpp</includes>
-      <sectiondef kind="public-type">
+    <sectiondef kind="public-type">
       <memberdef kind="typedef" id="classgraphene_1_1chain_1_1hardfork__visitor__1479_1a8b0a001dd5e88e05ae3aa2cf6b7ed3ab" prot="public" static="no">
         <type>void</type>
         <definition>typedef void graphene::chain::hardfork_visitor_1479::result_type</definition>
         <argsstring></argsstring>
         <name>result_type</name>
+        <qualifiedname>graphene::chain::hardfork_visitor_1479::result_type</qualifiedname>
         <briefdescription>
         </briefdescription>
         <detaileddescription>
@@ -17,13 +18,14 @@
         </inbodydescription>
         <location file="libraries/chain/include/graphene/chain/proposal_evaluator.hpp" line="34" column="20" bodyfile="libraries/chain/include/graphene/chain/proposal_evaluator.hpp" bodystart="34" bodyend="-1"/>
       </memberdef>
-      </sectiondef>
-      <sectiondef kind="public-attrib">
+    </sectiondef>
+    <sectiondef kind="public-attrib">
       <memberdef kind="variable" id="classgraphene_1_1chain_1_1hardfork__visitor__1479_1a86459c3df3e01e32d83a906ee6cafc91" prot="public" static="no" mutable="no">
         <type>uint64_t</type>
         <definition>uint64_t graphene::chain::hardfork_visitor_1479::max_update_instance</definition>
         <argsstring></argsstring>
         <name>max_update_instance</name>
+        <qualifiedname>graphene::chain::hardfork_visitor_1479::max_update_instance</qualifiedname>
         <initializer>= 0</initializer>
         <briefdescription>
         </briefdescription>
@@ -38,6 +40,7 @@
         <definition>uint64_t graphene::chain::hardfork_visitor_1479::nested_update_count</definition>
         <argsstring></argsstring>
         <name>nested_update_count</name>
+        <qualifiedname>graphene::chain::hardfork_visitor_1479::nested_update_count</qualifiedname>
         <initializer>= 0</initializer>
         <briefdescription>
         </briefdescription>
@@ -47,8 +50,8 @@
         </inbodydescription>
         <location file="libraries/chain/include/graphene/chain/proposal_evaluator.hpp" line="37" column="16" bodyfile="libraries/chain/include/graphene/chain/proposal_evaluator.hpp" bodystart="37" bodyend="-1"/>
       </memberdef>
-      </sectiondef>
-      <sectiondef kind="public-func">
+    </sectiondef>
+    <sectiondef kind="public-func">
       <memberdef kind="function" id="classgraphene_1_1chain_1_1hardfork__visitor__1479_1ade46db2296d10992156a233439484e17" prot="public" static="no" const="yes" explicit="no" inline="yes" virt="non-virtual">
         <templateparamlist>
           <param>
@@ -59,6 +62,7 @@
         <definition>void graphene::chain::hardfork_visitor_1479::operator()</definition>
         <argsstring>(const T &amp;v) const</argsstring>
         <name>operator()</name>
+        <qualifiedname>graphene::chain::hardfork_visitor_1479::operator()</qualifiedname>
         <param>
           <type>const T &amp;</type>
           <declname>v</declname>
@@ -76,6 +80,7 @@
         <definition>void graphene::chain::hardfork_visitor_1479::operator()</definition>
         <argsstring>(const proposal_update_operation &amp;v)</argsstring>
         <name>operator()</name>
+        <qualifiedname>graphene::chain::hardfork_visitor_1479::operator()</qualifiedname>
         <param>
           <type>const <ref refid="structgraphene_1_1protocol_1_1proposal__update__operation" kindref="compound">proposal_update_operation</ref> &amp;</type>
           <declname>v</declname>
@@ -93,6 +98,7 @@
         <definition>void graphene::chain::hardfork_visitor_1479::operator()</definition>
         <argsstring>(const proposal_delete_operation &amp;v)</argsstring>
         <name>operator()</name>
+        <qualifiedname>graphene::chain::hardfork_visitor_1479::operator()</qualifiedname>
         <param>
           <type>const <ref refid="structgraphene_1_1protocol_1_1proposal__delete__operation" kindref="compound">proposal_delete_operation</ref> &amp;</type>
           <declname>v</declname>
@@ -110,6 +116,7 @@
         <definition>void graphene::chain::hardfork_visitor_1479::operator()</definition>
         <argsstring>(const graphene::chain::proposal_create_operation &amp;v)</argsstring>
         <name>operator()</name>
+        <qualifiedname>graphene::chain::hardfork_visitor_1479::operator()</qualifiedname>
         <param>
           <type>const <ref refid="structgraphene_1_1protocol_1_1proposal__create__operation" kindref="compound">graphene::chain::proposal_create_operation</ref> &amp;</type>
           <declname>v</declname>
@@ -122,12 +129,12 @@
         </inbodydescription>
         <location file="libraries/chain/include/graphene/chain/proposal_evaluator.hpp" line="47" column="12" bodyfile="libraries/chain/proposal_evaluator.cpp" bodystart="371" bodyend="375"/>
       </memberdef>
-      </sectiondef>
+    </sectiondef>
     <briefdescription>
     </briefdescription>
     <detaileddescription>
     </detaileddescription>
-    <location file="libraries/chain/include/graphene/chain/proposal_evaluator.hpp" line="32" column="1" bodyfile="libraries/chain/include/graphene/chain/proposal_evaluator.hpp" bodystart="31" bodyend="48"/>
+    <location file="libraries/chain/include/graphene/chain/proposal_evaluator.hpp" line="31" column="4" bodyfile="libraries/chain/include/graphene/chain/proposal_evaluator.hpp" bodystart="32" bodyend="48"/>
     <listofallmembers>
       <member refid="classgraphene_1_1chain_1_1hardfork__visitor__1479_1a86459c3df3e01e32d83a906ee6cafc91" prot="public" virt="non-virtual"><scope>graphene::chain::hardfork_visitor_1479</scope><name>max_update_instance</name></member>
       <member refid="classgraphene_1_1chain_1_1hardfork__visitor__1479_1a06ecf461dbf8755cf1e34058cb872b9e" prot="public" virt="non-virtual"><scope>graphene::chain::hardfork_visitor_1479</scope><name>nested_update_count</name></member>

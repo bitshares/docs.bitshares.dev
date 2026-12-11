@@ -1,5 +1,5 @@
 <?xml version='1.0' encoding='UTF-8' standalone='no'?>
-<doxygen xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="compound.xsd" version="1.8.17">
+<doxygen xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="compound.xsd" version="1.9.8" xml:lang="en-US">
   <compounddef id="structfc_1_1reflector_3_01graphene_1_1db_1_1object__id_3_01_space_i_d_00_01_type_i_d_01_4_01_4" kind="struct" language="C++" prot="public">
     <compoundname>fc::reflector&lt; graphene::db::object_id&lt; SpaceID, TypeID &gt; &gt;</compoundname>
     <includes refid="object__id_8hpp" local="no">object_id.hpp</includes>
@@ -15,10 +15,11 @@
         <defname>TypeID</defname>
       </param>
     </templateparamlist>
-      <sectiondef kind="public-type">
+    <sectiondef kind="public-type">
       <memberdef kind="enum" id="structfc_1_1reflector_3_01graphene_1_1db_1_1object__id_3_01_space_i_d_00_01_type_i_d_01_4_01_4_1af495f18e16d749a61bb96e86d5f2be04" prot="public" static="no" strong="no">
         <type></type>
         <name>member_count_enum</name>
+        <qualifiedname>fc::reflector&lt; graphene::db::object_id&lt; SpaceID, TypeID &gt; &gt;::member_count_enum</qualifiedname>
         <enumvalue id="structfc_1_1reflector_3_01graphene_1_1db_1_1object__id_3_01_space_i_d_00_01_type_i_d_01_4_01_4_1af495f18e16d749a61bb96e86d5f2be04a086a8c84b0051edee0303eec7fcd279e" prot="public">
           <name>local_member_count</name>
           <initializer>= 1</initializer>
@@ -41,13 +42,14 @@
         </detaileddescription>
         <inbodydescription>
         </inbodydescription>
-        <location file="libraries/protocol/include/graphene/protocol/object_id.hpp" line="206" column="28" bodyfile="libraries/protocol/include/graphene/protocol/object_id.hpp" bodystart="206" bodyend="209"/>
+        <location file="libraries/protocol/include/graphene/protocol/object_id.hpp" line="206" column="5" bodyfile="libraries/protocol/include/graphene/protocol/object_id.hpp" bodystart="206" bodyend="209"/>
       </memberdef>
       <memberdef kind="typedef" id="structfc_1_1reflector_3_01graphene_1_1db_1_1object__id_3_01_space_i_d_00_01_type_i_d_01_4_01_4_1af08185d326fba09ac9b691af333b5ac3" prot="public" static="no">
         <type><ref refid="structgraphene_1_1db_1_1object__id" kindref="compound">graphene::db::object_id</ref>&lt; SpaceID, TypeID &gt;</type>
         <definition>using fc::reflector&lt; graphene::db::object_id&lt; SpaceID, TypeID &gt; &gt;::type =  graphene::db::object_id&lt;SpaceID,TypeID&gt;</definition>
         <argsstring></argsstring>
         <name>type</name>
+        <qualifiedname>fc::reflector&lt; graphene::db::object_id&lt; SpaceID, TypeID &gt; &gt;::type</qualifiedname>
         <briefdescription>
         </briefdescription>
         <detaileddescription>
@@ -61,6 +63,7 @@
         <definition>using fc::reflector&lt; graphene::db::object_id&lt; SpaceID, TypeID &gt; &gt;::is_defined =  std::true_type</definition>
         <argsstring></argsstring>
         <name>is_defined</name>
+        <qualifiedname>fc::reflector&lt; graphene::db::object_id&lt; SpaceID, TypeID &gt; &gt;::is_defined</qualifiedname>
         <briefdescription>
         </briefdescription>
         <detaileddescription>
@@ -70,10 +73,11 @@
         <location file="libraries/protocol/include/graphene/protocol/object_id.hpp" line="201" column="5" bodyfile="libraries/protocol/include/graphene/protocol/object_id.hpp" bodystart="201" bodyend="-1"/>
       </memberdef>
       <memberdef kind="typedef" id="structfc_1_1reflector_3_01graphene_1_1db_1_1object__id_3_01_space_i_d_00_01_type_i_d_01_4_01_4_1a7ca3589078efbd375cc37a229a859cba" prot="public" static="no">
-        <type><ref refid="structfc_1_1typelist_1_1list" kindref="compound">typelist::list</ref>&lt; <ref refid="structfc_1_1field__reflection" kindref="compound">fc::field_reflection</ref>&lt; 0, <ref refid="structfc_1_1reflector_3_01graphene_1_1db_1_1object__id_3_01_space_i_d_00_01_type_i_d_01_4_01_4_1af08185d326fba09ac9b691af333b5ac3" kindref="member">type</ref>, <ref refid="structfc_1_1unsigned__int" kindref="compound">unsigned_int</ref>, &amp;type::instance &gt; &gt;</type>
+        <type><ref refid="structfc_1_1typelist_1_1list" kindref="compound">typelist::list</ref>&lt; <ref refid="structfc_1_1field__reflection" kindref="compound">fc::field_reflection</ref>&lt; 0, <ref refid="structfc_1_1reflector_3_01graphene_1_1db_1_1object__id_3_01_space_i_d_00_01_type_i_d_01_4_01_4_1af08185d326fba09ac9b691af333b5ac3" kindref="member">type</ref>, <ref refid="structfc_1_1unsigned__int" kindref="compound">unsigned_int</ref>, &amp;<ref refid="structgraphene_1_1db_1_1object__id_1a0e3a432662f4951ea79704ff0c2ef8b2" kindref="member">type::instance</ref> &gt; &gt;</type>
         <definition>using fc::reflector&lt; graphene::db::object_id&lt; SpaceID, TypeID &gt; &gt;::native_members =  typelist::list&lt;fc::field_reflection&lt;0, type, unsigned_int, &amp;type::instance&gt; &gt;</definition>
         <argsstring></argsstring>
         <name>native_members</name>
+        <qualifiedname>fc::reflector&lt; graphene::db::object_id&lt; SpaceID, TypeID &gt; &gt;::native_members</qualifiedname>
         <briefdescription>
         </briefdescription>
         <detaileddescription>
@@ -87,6 +91,7 @@
         <definition>using fc::reflector&lt; graphene::db::object_id&lt; SpaceID, TypeID &gt; &gt;::inherited_members =  typelist::list&lt;&gt;</definition>
         <argsstring></argsstring>
         <name>inherited_members</name>
+        <qualifiedname>fc::reflector&lt; graphene::db::object_id&lt; SpaceID, TypeID &gt; &gt;::inherited_members</qualifiedname>
         <briefdescription>
         </briefdescription>
         <detaileddescription>
@@ -100,6 +105,7 @@
         <definition>using fc::reflector&lt; graphene::db::object_id&lt; SpaceID, TypeID &gt; &gt;::members =  native_members</definition>
         <argsstring></argsstring>
         <name>members</name>
+        <qualifiedname>fc::reflector&lt; graphene::db::object_id&lt; SpaceID, TypeID &gt; &gt;::members</qualifiedname>
         <briefdescription>
         </briefdescription>
         <detaileddescription>
@@ -113,6 +119,7 @@
         <definition>using fc::reflector&lt; graphene::db::object_id&lt; SpaceID, TypeID &gt; &gt;::base_classes =  typelist::list&lt;&gt;</definition>
         <argsstring></argsstring>
         <name>base_classes</name>
+        <qualifiedname>fc::reflector&lt; graphene::db::object_id&lt; SpaceID, TypeID &gt; &gt;::base_classes</qualifiedname>
         <briefdescription>
         </briefdescription>
         <detaileddescription>
@@ -121,8 +128,8 @@
         </inbodydescription>
         <location file="libraries/protocol/include/graphene/protocol/object_id.hpp" line="205" column="5" bodyfile="libraries/protocol/include/graphene/protocol/object_id.hpp" bodystart="205" bodyend="-1"/>
       </memberdef>
-      </sectiondef>
-      <sectiondef kind="public-static-func">
+    </sectiondef>
+    <sectiondef kind="public-static-func">
       <memberdef kind="function" id="structfc_1_1reflector_3_01graphene_1_1db_1_1object__id_3_01_space_i_d_00_01_type_i_d_01_4_01_4_1a8cc1a0fce00de40b0f9dbb571455ff71" prot="public" static="yes" const="no" explicit="no" inline="yes" virt="non-virtual">
         <templateparamlist>
           <param>
@@ -133,6 +140,7 @@
         <definition>static void fc::reflector&lt; graphene::db::object_id&lt; SpaceID, TypeID &gt; &gt;::visit</definition>
         <argsstring>(const Visitor &amp;visitor)</argsstring>
         <name>visit</name>
+        <qualifiedname>fc::reflector&lt; graphene::db::object_id&lt; SpaceID, TypeID &gt; &gt;::visit</qualifiedname>
         <param>
           <type>const Visitor &amp;</type>
           <declname>visitor</declname>
@@ -145,12 +153,12 @@
         </inbodydescription>
         <location file="libraries/protocol/include/graphene/protocol/object_id.hpp" line="211" column="24" bodyfile="libraries/protocol/include/graphene/protocol/object_id.hpp" bodystart="211" bodyend="215"/>
       </memberdef>
-      </sectiondef>
+    </sectiondef>
     <briefdescription>
     </briefdescription>
     <detaileddescription>
     </detaileddescription>
-    <location file="libraries/protocol/include/graphene/protocol/object_id.hpp" line="199" column="1" bodyfile="libraries/protocol/include/graphene/protocol/object_id.hpp" bodystart="198" bodyend="216"/>
+    <location file="libraries/protocol/include/graphene/protocol/object_id.hpp" line="198" column="1" bodyfile="libraries/protocol/include/graphene/protocol/object_id.hpp" bodystart="199" bodyend="216"/>
     <listofallmembers>
       <member refid="structfc_1_1reflector_3_01graphene_1_1db_1_1object__id_3_01_space_i_d_00_01_type_i_d_01_4_01_4_1a624a511027ac83d9ea973a3ebd0cb6bd" prot="public" virt="non-virtual"><scope>fc::reflector&lt; graphene::db::object_id&lt; SpaceID, TypeID &gt; &gt;</scope><name>base_classes</name></member>
       <member refid="structfc_1_1reflector_3_01graphene_1_1db_1_1object__id_3_01_space_i_d_00_01_type_i_d_01_4_01_4_1ac80da50531d3395ad84a154a98997aba" prot="public" virt="non-virtual"><scope>fc::reflector&lt; graphene::db::object_id&lt; SpaceID, TypeID &gt; &gt;</scope><name>inherited_members</name></member>

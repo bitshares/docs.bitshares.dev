@@ -1,5 +1,5 @@
 <?xml version='1.0' encoding='UTF-8' standalone='no'?>
-<doxygen xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="compound.xsd" version="1.8.17">
+<doxygen xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="compound.xsd" version="1.9.8" xml:lang="en-US">
   <compounddef id="structfc_1_1detail_1_1extract__op" kind="struct" language="C++" prot="public">
     <compoundname>fc::detail::extract_op</compoundname>
     <includes refid="fwd__impl_8hpp" local="no">fwd_impl.hpp</includes>
@@ -11,12 +11,29 @@
         <type>typename U</type>
       </param>
     </templateparamlist>
-      <sectiondef kind="public-attrib">
+    <sectiondef kind="public-type">
+      <memberdef kind="typedef" id="structfc_1_1detail_1_1extract__op_1a893cb2eadd0f7dbf63b3e5c03c11597c" prot="public" static="no">
+        <type>decltype(*<ref refid="structfc_1_1detail_1_1extract__op_1aae89c79415bf08d14085723381016068" kindref="member">a</ref> &gt; &gt; *<ref refid="structfc_1_1detail_1_1extract__op_1aa9e824191b7b590d7a1fb6c92794d4eb" kindref="member">u</ref></type>
+        <definition>typedef decltype( *a &gt;&gt; *u fc::detail::extract_op&lt; A, U &gt;::type) </definition>
+        <argsstring>)</argsstring>
+        <name>type</name>
+        <qualifiedname>fc::detail::extract_op::type</qualifiedname>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="libraries/fc/include/fc/fwd_impl.hpp" line="38" column="26" bodyfile="libraries/fc/include/fc/fwd_impl.hpp" bodystart="38" bodyend="-1"/>
+      </memberdef>
+    </sectiondef>
+    <sectiondef kind="public-attrib">
       <memberdef kind="variable" id="structfc_1_1detail_1_1extract__op_1aae89c79415bf08d14085723381016068" prot="public" static="no" mutable="no">
         <type>A *</type>
         <definition>A* fc::detail::extract_op&lt; A, U &gt;::a</definition>
         <argsstring></argsstring>
         <name>a</name>
+        <qualifiedname>fc::detail::extract_op::a</qualifiedname>
         <briefdescription>
         </briefdescription>
         <detaileddescription>
@@ -30,6 +47,7 @@
         <definition>U* fc::detail::extract_op&lt; A, U &gt;::u</definition>
         <argsstring></argsstring>
         <name>u</name>
+        <qualifiedname>fc::detail::extract_op::u</qualifiedname>
         <briefdescription>
         </briefdescription>
         <detaileddescription>
@@ -38,28 +56,15 @@
         </inbodydescription>
         <location file="libraries/fc/include/fc/fwd_impl.hpp" line="37" column="11" bodyfile="libraries/fc/include/fc/fwd_impl.hpp" bodystart="37" bodyend="-1"/>
       </memberdef>
-      <memberdef kind="variable" id="structfc_1_1detail_1_1extract__op_1aa5b63e22fa6701ba71c2213ce4f55423" prot="public" static="no" mutable="no">
-        <type>decltype(*<ref refid="structfc_1_1detail_1_1extract__op_1aae89c79415bf08d14085723381016068" kindref="member">a</ref> &gt;&gt; *<ref refid="structfc_1_1detail_1_1extract__op_1aa9e824191b7b590d7a1fb6c92794d4eb" kindref="member">u</ref>) typedef</type>
-        <definition>decltype( *a &gt;&gt; *u ) typedef fc::detail::extract_op&lt; A, U &gt;::type</definition>
-        <argsstring></argsstring>
-        <name>type</name>
-        <briefdescription>
-        </briefdescription>
-        <detaileddescription>
-        </detaileddescription>
-        <inbodydescription>
-        </inbodydescription>
-        <location file="libraries/fc/include/fc/fwd_impl.hpp" line="38" column="26" bodyfile="libraries/fc/include/fc/fwd_impl.hpp" bodystart="38" bodyend="-1"/>
-      </memberdef>
-      </sectiondef>
+    </sectiondef>
     <briefdescription>
     </briefdescription>
     <detaileddescription>
     </detaileddescription>
-    <location file="libraries/fc/include/fc/fwd_impl.hpp" line="35" column="23" bodyfile="libraries/fc/include/fc/fwd_impl.hpp" bodystart="35" bodyend="39"/>
+    <location file="libraries/fc/include/fc/fwd_impl.hpp" line="35" column="7" bodyfile="libraries/fc/include/fc/fwd_impl.hpp" bodystart="35" bodyend="39"/>
     <listofallmembers>
       <member refid="structfc_1_1detail_1_1extract__op_1aae89c79415bf08d14085723381016068" prot="public" virt="non-virtual"><scope>fc::detail::extract_op</scope><name>a</name></member>
-      <member refid="structfc_1_1detail_1_1extract__op_1aa5b63e22fa6701ba71c2213ce4f55423" prot="public" virt="non-virtual"><scope>fc::detail::extract_op</scope><name>type</name></member>
+      <member refid="structfc_1_1detail_1_1extract__op_1a893cb2eadd0f7dbf63b3e5c03c11597c" prot="public" virt="non-virtual"><scope>fc::detail::extract_op</scope><name>type</name></member>
       <member refid="structfc_1_1detail_1_1extract__op_1aa9e824191b7b590d7a1fb6c92794d4eb" prot="public" virt="non-virtual"><scope>fc::detail::extract_op</scope><name>u</name></member>
     </listofallmembers>
   </compounddef>

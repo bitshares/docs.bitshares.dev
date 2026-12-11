@@ -1,5 +1,5 @@
 <?xml version='1.0' encoding='UTF-8' standalone='no'?>
-<doxygen xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="compound.xsd" version="1.8.17">
+<doxygen xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="compound.xsd" version="1.9.8" xml:lang="en-US">
   <compounddef id="stdio_8hpp" kind="file" language="C++">
     <compoundname>stdio.hpp</compoundname>
     <includes refid="iostream_8hpp" local="no">fc/io/iostream.hpp</includes>
@@ -22,9 +22,6 @@
         <childnode refid="4" relation="include">
         </childnode>
       </node>
-      <node id="4">
-        <label>string</label>
-      </node>
       <node id="1">
         <label>libraries/fc/include/fc/io/stdio.hpp</label>
         <link refid="stdio_8hpp"/>
@@ -34,48 +31,11 @@
       <node id="3">
         <label>memory</label>
       </node>
+      <node id="4">
+        <label>string</label>
+      </node>
     </incdepgraph>
     <invincdepgraph>
-      <node id="7">
-        <label>libraries/fc/src/log/log_message.cpp</label>
-        <link refid="log__message_8cpp"/>
-      </node>
-      <node id="10">
-        <label>libraries/fc/src/network/rate_limiting.cpp</label>
-        <link refid="rate__limiting_8cpp"/>
-      </node>
-      <node id="9">
-        <label>libraries/fc/src/network/http/http_connection.cpp</label>
-        <link refid="http__connection_8cpp"/>
-      </node>
-      <node id="8">
-        <label>libraries/fc/src/log/logger_config.cpp</label>
-        <link refid="logger__config_8cpp"/>
-      </node>
-      <node id="3">
-        <label>libraries/fc/src/rpc/cli.cpp</label>
-        <link refid="cli_8cpp"/>
-      </node>
-      <node id="6">
-        <label>libraries/fc/src/log/console_appender.cpp</label>
-        <link refid="console__appender_8cpp"/>
-      </node>
-      <node id="11">
-        <label>libraries/fc/src/network/tcp_socket.cpp</label>
-        <link refid="tcp__socket_8cpp"/>
-      </node>
-      <node id="2">
-        <label>libraries/fc/include/fc/rpc/cli.hpp</label>
-        <link refid="cli_8hpp"/>
-        <childnode refid="3" relation="include">
-        </childnode>
-        <childnode refid="4" relation="include">
-        </childnode>
-      </node>
-      <node id="12">
-        <label>libraries/fc/src/variant.cpp</label>
-        <link refid="variant_8cpp"/>
-      </node>
       <node id="1">
         <label>libraries/fc/include/fc/io/stdio.hpp</label>
         <link refid="stdio_8hpp"/>
@@ -100,13 +60,53 @@
         <childnode refid="4" relation="include">
         </childnode>
       </node>
-      <node id="4">
-        <label>libraries/wallet/wallet.cpp</label>
-        <link refid="wallet_8cpp"/>
+      <node id="2">
+        <label>libraries/fc/include/fc/rpc/cli.hpp</label>
+        <link refid="cli_8hpp"/>
+        <childnode refid="3" relation="include">
+        </childnode>
+        <childnode refid="4" relation="include">
+        </childnode>
       </node>
       <node id="5">
         <label>libraries/fc/src/io/iostream.cpp</label>
         <link refid="iostream_8cpp"/>
+      </node>
+      <node id="6">
+        <label>libraries/fc/src/log/console_appender.cpp</label>
+        <link refid="console__appender_8cpp"/>
+      </node>
+      <node id="7">
+        <label>libraries/fc/src/log/log_message.cpp</label>
+        <link refid="log__message_8cpp"/>
+      </node>
+      <node id="8">
+        <label>libraries/fc/src/log/logger_config.cpp</label>
+        <link refid="logger__config_8cpp"/>
+      </node>
+      <node id="9">
+        <label>libraries/fc/src/network/http/http_connection.cpp</label>
+        <link refid="http__connection_8cpp"/>
+      </node>
+      <node id="10">
+        <label>libraries/fc/src/network/rate_limiting.cpp</label>
+        <link refid="rate__limiting_8cpp"/>
+      </node>
+      <node id="11">
+        <label>libraries/fc/src/network/tcp_socket.cpp</label>
+        <link refid="tcp__socket_8cpp"/>
+      </node>
+      <node id="3">
+        <label>libraries/fc/src/rpc/cli.cpp</label>
+        <link refid="cli_8cpp"/>
+      </node>
+      <node id="12">
+        <label>libraries/fc/src/variant.cpp</label>
+        <link refid="variant_8cpp"/>
+      </node>
+      <node id="4">
+        <label>libraries/wallet/wallet.cpp</label>
+        <link refid="wallet_8cpp"/>
       </node>
     </invincdepgraph>
     <innerclass refid="classfc_1_1cout__t" prot="public">fc::cout_t</innerclass>

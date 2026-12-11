@@ -1,14 +1,15 @@
 <?xml version='1.0' encoding='UTF-8' standalone='no'?>
-<doxygen xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="compound.xsd" version="1.8.17">
+<doxygen xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="compound.xsd" version="1.9.8" xml:lang="en-US">
   <compounddef id="structgraphene_1_1db_1_1object__id__type" kind="struct" language="C++" prot="public">
     <compoundname>graphene::db::object_id_type</compoundname>
     <includes refid="object__id_8hpp" local="no">object_id.hpp</includes>
-      <sectiondef kind="public-static-attrib">
+    <sectiondef kind="public-static-attrib">
       <memberdef kind="variable" id="structgraphene_1_1db_1_1object__id__type_1ad8cb1f6f3ca8779ebf0b0da4d9ecb3cb" prot="public" static="yes" constexpr="yes" mutable="no">
         <type>constexpr uint8_t</type>
         <definition>constexpr uint8_t graphene::db::object_id_type::instance_bits</definition>
         <argsstring></argsstring>
         <name>instance_bits</name>
+        <qualifiedname>graphene::db::object_id_type::instance_bits</qualifiedname>
         <initializer>= 48</initializer>
         <briefdescription>
         </briefdescription>
@@ -23,6 +24,7 @@
         <definition>constexpr uint8_t graphene::db::object_id_type::type_and_instance_bits</definition>
         <argsstring></argsstring>
         <name>type_and_instance_bits</name>
+        <qualifiedname>graphene::db::object_id_type::type_and_instance_bits</qualifiedname>
         <initializer>= 56</initializer>
         <briefdescription>
         </briefdescription>
@@ -37,6 +39,7 @@
         <definition>constexpr uint64_t graphene::db::object_id_type::one_byte_mask</definition>
         <argsstring></argsstring>
         <name>one_byte_mask</name>
+        <qualifiedname>graphene::db::object_id_type::one_byte_mask</qualifiedname>
         <initializer>= 0x00ff</initializer>
         <briefdescription>
         </briefdescription>
@@ -51,6 +54,7 @@
         <definition>constexpr uint64_t graphene::db::object_id_type::max_instance</definition>
         <argsstring></argsstring>
         <name>max_instance</name>
+        <qualifiedname>graphene::db::object_id_type::max_instance</qualifiedname>
         <initializer>= 0x0000ffffffffffff</initializer>
         <briefdescription>
         </briefdescription>
@@ -60,13 +64,14 @@
         </inbodydescription>
         <location file="libraries/protocol/include/graphene/protocol/object_id.hpp" line="35" column="33" bodyfile="libraries/protocol/include/graphene/protocol/object_id.hpp" bodystart="35" bodyend="-1"/>
       </memberdef>
-      </sectiondef>
-      <sectiondef kind="public-attrib">
+    </sectiondef>
+    <sectiondef kind="public-attrib">
       <memberdef kind="variable" id="structgraphene_1_1db_1_1object__id__type_1af5016ba599b20adb394a31da994598c9" prot="public" static="no" mutable="no">
         <type>uint64_t</type>
         <definition>uint64_t graphene::db::object_id_type::number</definition>
         <argsstring></argsstring>
         <name>number</name>
+        <qualifiedname>graphene::db::object_id_type::number</qualifiedname>
         <initializer>= 0</initializer>
         <briefdescription>
         </briefdescription>
@@ -76,13 +81,14 @@
         </inbodydescription>
         <location file="libraries/protocol/include/graphene/protocol/object_id.hpp" line="83" column="16" bodyfile="libraries/protocol/include/graphene/protocol/object_id.hpp" bodystart="83" bodyend="-1"/>
       </memberdef>
-      </sectiondef>
-      <sectiondef kind="public-func">
+    </sectiondef>
+    <sectiondef kind="public-func">
       <memberdef kind="function" id="structgraphene_1_1db_1_1object__id__type_1ae6accebdf236b99eb3cc63c69cf4a23e" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
         <type></type>
         <definition>graphene::db::object_id_type::object_id_type</definition>
         <argsstring>()=default</argsstring>
         <name>object_id_type</name>
+        <qualifiedname>graphene::db::object_id_type::object_id_type</qualifiedname>
         <briefdescription>
         </briefdescription>
         <detaileddescription>
@@ -96,6 +102,7 @@
         <definition>graphene::db::object_id_type::object_id_type</definition>
         <argsstring>(uint8_t s, uint8_t t, uint64_t i)</argsstring>
         <name>object_id_type</name>
+        <qualifiedname>graphene::db::object_id_type::object_id_type</qualifiedname>
         <param>
           <type>uint8_t</type>
           <declname>s</declname>
@@ -121,6 +128,7 @@
         <definition>void graphene::db::object_id_type::reset</definition>
         <argsstring>(uint8_t s, uint8_t t, uint64_t i)</argsstring>
         <name>reset</name>
+        <qualifiedname>graphene::db::object_id_type::reset</qualifiedname>
         <param>
           <type>uint8_t</type>
           <declname>s</declname>
@@ -146,6 +154,7 @@
         <definition>uint8_t graphene::db::object_id_type::space</definition>
         <argsstring>() const</argsstring>
         <name>space</name>
+        <qualifiedname>graphene::db::object_id_type::space</qualifiedname>
         <briefdescription>
         </briefdescription>
         <detaileddescription>
@@ -159,6 +168,7 @@
         <definition>uint8_t graphene::db::object_id_type::type</definition>
         <argsstring>() const</argsstring>
         <name>type</name>
+        <qualifiedname>graphene::db::object_id_type::type</qualifiedname>
         <briefdescription>
         </briefdescription>
         <detaileddescription>
@@ -172,6 +182,7 @@
         <definition>uint16_t graphene::db::object_id_type::space_type</definition>
         <argsstring>() const</argsstring>
         <name>space_type</name>
+        <qualifiedname>graphene::db::object_id_type::space_type</qualifiedname>
         <briefdescription>
         </briefdescription>
         <detaileddescription>
@@ -185,6 +196,7 @@
         <definition>uint64_t graphene::db::object_id_type::instance</definition>
         <argsstring>() const</argsstring>
         <name>instance</name>
+        <qualifiedname>graphene::db::object_id_type::instance</qualifiedname>
         <briefdescription>
         </briefdescription>
         <detaileddescription>
@@ -198,6 +210,7 @@
         <definition>bool graphene::db::object_id_type::is_null</definition>
         <argsstring>() const</argsstring>
         <name>is_null</name>
+        <qualifiedname>graphene::db::object_id_type::is_null</qualifiedname>
         <briefdescription>
         </briefdescription>
         <detaileddescription>
@@ -211,6 +224,7 @@
         <definition>graphene::db::object_id_type::operator uint64_t</definition>
         <argsstring>() const</argsstring>
         <name>operator uint64_t</name>
+        <qualifiedname>graphene::db::object_id_type::operator uint64_t</qualifiedname>
         <briefdescription>
         </briefdescription>
         <detaileddescription>
@@ -219,11 +233,12 @@
         </inbodydescription>
         <location file="libraries/protocol/include/graphene/protocol/object_id.hpp" line="51" column="16" bodyfile="libraries/protocol/include/graphene/protocol/object_id.hpp" bodystart="51" bodyend="51"/>
       </memberdef>
-      <memberdef kind="function" id="structgraphene_1_1db_1_1object__id__type_1aafc429ede442121e43bb72de2eae0764" prot="public" static="no" const="no" explicit="no" inline="yes" virt="non-virtual">
+      <memberdef kind="function" id="structgraphene_1_1db_1_1object__id__type_1a6276f020dd3500a94562878745285205" prot="public" static="no" const="no" explicit="no" inline="yes" virt="non-virtual">
         <type><ref refid="structgraphene_1_1db_1_1object__id__type" kindref="compound">object_id_type</ref> &amp;</type>
-        <definition>object_id_type&amp; graphene::db::object_id_type::operator++</definition>
+        <definition>object_id_type &amp; graphene::db::object_id_type::operator++</definition>
         <argsstring>()</argsstring>
         <name>operator++</name>
+        <qualifiedname>graphene::db::object_id_type::operator++</qualifiedname>
         <briefdescription>
         </briefdescription>
         <detaileddescription>
@@ -242,6 +257,7 @@
         <definition>bool graphene::db::object_id_type::is</definition>
         <argsstring>() const</argsstring>
         <name>is</name>
+        <qualifiedname>graphene::db::object_id_type::is</qualifiedname>
         <briefdescription>
         </briefdescription>
         <detaileddescription>
@@ -260,6 +276,7 @@
         <definition>T graphene::db::object_id_type::as</definition>
         <argsstring>() const</argsstring>
         <name>as</name>
+        <qualifiedname>graphene::db::object_id_type::as</qualifiedname>
         <briefdescription>
         </briefdescription>
         <detaileddescription>
@@ -273,6 +290,7 @@
         <definition>graphene::db::object_id_type::operator std::string</definition>
         <argsstring>() const</argsstring>
         <name>operator std::string</name>
+        <qualifiedname>graphene::db::object_id_type::string</qualifiedname>
         <briefdescription>
         </briefdescription>
         <detaileddescription>
@@ -281,13 +299,14 @@
         </inbodydescription>
         <location file="libraries/protocol/include/graphene/protocol/object_id.hpp" line="78" column="16" bodyfile="libraries/protocol/include/graphene/protocol/object_id.hpp" bodystart="78" bodyend="81"/>
       </memberdef>
-      </sectiondef>
-      <sectiondef kind="friend">
+    </sectiondef>
+    <sectiondef kind="friend">
       <memberdef kind="friend" id="structgraphene_1_1db_1_1object__id__type_1a699ef0c1ec922f544ff710e9497db777" prot="public" static="no" const="no" explicit="no" inline="yes" virt="non-virtual">
-        <type>friend bool</type>
+        <type>bool</type>
         <definition>bool operator==</definition>
         <argsstring>(const object_id_type &amp;a, const object_id_type &amp;b)</argsstring>
         <name>operator==</name>
+        <qualifiedname>graphene::db::object_id_type::operator==</qualifiedname>
         <param>
           <type>const <ref refid="structgraphene_1_1db_1_1object__id__type" kindref="compound">object_id_type</ref> &amp;</type>
           <declname>a</declname>
@@ -305,10 +324,11 @@
         <location file="libraries/protocol/include/graphene/protocol/object_id.hpp" line="53" column="20" bodyfile="libraries/protocol/include/graphene/protocol/object_id.hpp" bodystart="53" bodyend="53"/>
       </memberdef>
       <memberdef kind="friend" id="structgraphene_1_1db_1_1object__id__type_1ad9352505082b42a5290a6d12e421fcec" prot="public" static="no" const="no" explicit="no" inline="yes" virt="non-virtual">
-        <type>friend bool</type>
+        <type>bool</type>
         <definition>bool operator!=</definition>
         <argsstring>(const object_id_type &amp;a, const object_id_type &amp;b)</argsstring>
         <name>operator!=</name>
+        <qualifiedname>graphene::db::object_id_type::operator!=</qualifiedname>
         <param>
           <type>const <ref refid="structgraphene_1_1db_1_1object__id__type" kindref="compound">object_id_type</ref> &amp;</type>
           <declname>a</declname>
@@ -326,10 +346,11 @@
         <location file="libraries/protocol/include/graphene/protocol/object_id.hpp" line="54" column="20" bodyfile="libraries/protocol/include/graphene/protocol/object_id.hpp" bodystart="54" bodyend="54"/>
       </memberdef>
       <memberdef kind="friend" id="structgraphene_1_1db_1_1object__id__type_1ad83c90526be4c6f100ea84d3e5ad9744" prot="public" static="no" const="no" explicit="no" inline="yes" virt="non-virtual">
-        <type>friend bool</type>
+        <type>bool</type>
         <definition>bool operator&lt;</definition>
         <argsstring>(const object_id_type &amp;a, const object_id_type &amp;b)</argsstring>
         <name>operator&lt;</name>
+        <qualifiedname>graphene::db::object_id_type::operator&lt;</qualifiedname>
         <param>
           <type>const <ref refid="structgraphene_1_1db_1_1object__id__type" kindref="compound">object_id_type</ref> &amp;</type>
           <declname>a</declname>
@@ -347,10 +368,11 @@
         <location file="libraries/protocol/include/graphene/protocol/object_id.hpp" line="55" column="14" bodyfile="libraries/protocol/include/graphene/protocol/object_id.hpp" bodystart="55" bodyend="55"/>
       </memberdef>
       <memberdef kind="friend" id="structgraphene_1_1db_1_1object__id__type_1a38ea22099d579327cf4ea9e8cd562bfb" prot="public" static="no" const="no" explicit="no" inline="yes" virt="non-virtual">
-        <type>friend bool</type>
+        <type>bool</type>
         <definition>bool operator&gt;</definition>
         <argsstring>(const object_id_type &amp;a, const object_id_type &amp;b)</argsstring>
         <name>operator&gt;</name>
+        <qualifiedname>graphene::db::object_id_type::operator&gt;</qualifiedname>
         <param>
           <type>const <ref refid="structgraphene_1_1db_1_1object__id__type" kindref="compound">object_id_type</ref> &amp;</type>
           <declname>a</declname>
@@ -368,10 +390,11 @@
         <location file="libraries/protocol/include/graphene/protocol/object_id.hpp" line="56" column="20" bodyfile="libraries/protocol/include/graphene/protocol/object_id.hpp" bodystart="56" bodyend="56"/>
       </memberdef>
       <memberdef kind="friend" id="structgraphene_1_1db_1_1object__id__type_1aa7b61b405df5229dd8238951b9b3d36d" prot="public" static="no" const="no" explicit="no" inline="yes" virt="non-virtual">
-        <type>friend <ref refid="structgraphene_1_1db_1_1object__id__type" kindref="compound">object_id_type</ref></type>
+        <type><ref refid="structgraphene_1_1db_1_1object__id__type" kindref="compound">object_id_type</ref></type>
         <definition>object_id_type operator+</definition>
         <argsstring>(const object_id_type &amp;a, int64_t delta)</argsstring>
         <name>operator+</name>
+        <qualifiedname>graphene::db::object_id_type::operator+</qualifiedname>
         <param>
           <type>const <ref refid="structgraphene_1_1db_1_1object__id__type" kindref="compound">object_id_type</ref> &amp;</type>
           <declname>a</declname>
@@ -389,10 +412,11 @@
         <location file="libraries/protocol/include/graphene/protocol/object_id.hpp" line="60" column="29" bodyfile="libraries/protocol/include/graphene/protocol/object_id.hpp" bodystart="60" bodyend="62"/>
       </memberdef>
       <memberdef kind="friend" id="structgraphene_1_1db_1_1object__id__type_1a260d1ba3945d0ff3202b55c1e61c78ff" prot="public" static="no" const="no" explicit="no" inline="yes" virt="non-virtual">
-        <type>friend size_t</type>
+        <type>size_t</type>
         <definition>size_t hash_value</definition>
         <argsstring>(const object_id_type &amp;v)</argsstring>
         <name>hash_value</name>
+        <qualifiedname>graphene::db::object_id_type::hash_value</qualifiedname>
         <param>
           <type>const <ref refid="structgraphene_1_1db_1_1object__id__type" kindref="compound">object_id_type</ref> &amp;</type>
           <declname>v</declname>
@@ -405,12 +429,12 @@
         </inbodydescription>
         <location file="libraries/protocol/include/graphene/protocol/object_id.hpp" line="63" column="21" bodyfile="libraries/protocol/include/graphene/protocol/object_id.hpp" bodystart="63" bodyend="63"/>
       </memberdef>
-      </sectiondef>
+    </sectiondef>
     <briefdescription>
     </briefdescription>
     <detaileddescription>
     </detaileddescription>
-    <location file="libraries/protocol/include/graphene/protocol/object_id.hpp" line="31" column="1" bodyfile="libraries/protocol/include/graphene/protocol/object_id.hpp" bodystart="30" bodyend="84"/>
+    <location file="libraries/protocol/include/graphene/protocol/object_id.hpp" line="30" column="4" bodyfile="libraries/protocol/include/graphene/protocol/object_id.hpp" bodystart="31" bodyend="84"/>
     <listofallmembers>
       <member refid="structgraphene_1_1db_1_1object__id__type_1a925aa5c97c099dc3fd59e668d0cfe475" prot="public" virt="non-virtual"><scope>graphene::db::object_id_type</scope><name>as</name></member>
       <member refid="structgraphene_1_1db_1_1object__id__type_1a260d1ba3945d0ff3202b55c1e61c78ff" prot="public" virt="non-virtual"><scope>graphene::db::object_id_type</scope><name>hash_value</name></member>
@@ -427,7 +451,7 @@
       <member refid="structgraphene_1_1db_1_1object__id__type_1abc357184b7b37059d55b9d22846dba03" prot="public" virt="non-virtual"><scope>graphene::db::object_id_type</scope><name>operator uint64_t</name></member>
       <member refid="structgraphene_1_1db_1_1object__id__type_1ad9352505082b42a5290a6d12e421fcec" prot="public" virt="non-virtual"><scope>graphene::db::object_id_type</scope><name>operator!=</name></member>
       <member refid="structgraphene_1_1db_1_1object__id__type_1aa7b61b405df5229dd8238951b9b3d36d" prot="public" virt="non-virtual"><scope>graphene::db::object_id_type</scope><name>operator+</name></member>
-      <member refid="structgraphene_1_1db_1_1object__id__type_1aafc429ede442121e43bb72de2eae0764" prot="public" virt="non-virtual"><scope>graphene::db::object_id_type</scope><name>operator++</name></member>
+      <member refid="structgraphene_1_1db_1_1object__id__type_1a6276f020dd3500a94562878745285205" prot="public" virt="non-virtual"><scope>graphene::db::object_id_type</scope><name>operator++</name></member>
       <member refid="structgraphene_1_1db_1_1object__id__type_1ad83c90526be4c6f100ea84d3e5ad9744" prot="public" virt="non-virtual"><scope>graphene::db::object_id_type</scope><name>operator&lt;</name></member>
       <member refid="structgraphene_1_1db_1_1object__id__type_1a699ef0c1ec922f544ff710e9497db777" prot="public" virt="non-virtual"><scope>graphene::db::object_id_type</scope><name>operator==</name></member>
       <member refid="structgraphene_1_1db_1_1object__id__type_1a38ea22099d579327cf4ea9e8cd562bfb" prot="public" virt="non-virtual"><scope>graphene::db::object_id_type</scope><name>operator&gt;</name></member>

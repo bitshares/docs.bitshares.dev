@@ -1,16 +1,17 @@
 <?xml version='1.0' encoding='UTF-8' standalone='no'?>
-<doxygen xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="compound.xsd" version="1.8.17">
+<doxygen xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="compound.xsd" version="1.9.8" xml:lang="en-US">
   <compounddef id="structfc_1_1get__typename_3_01int64__t_01_4" kind="struct" language="C++" prot="public">
     <compoundname>fc::get_typename&lt; int64_t &gt;</compoundname>
     <includes refid="typename_8hpp" local="no">typename.hpp</includes>
     <templateparamlist>
     </templateparamlist>
-      <sectiondef kind="public-static-func">
-      <memberdef kind="function" id="structfc_1_1get__typename_3_01int64__t_01_4_1aa2e637df81245dc4fbd661fa1c1f38ff" prot="public" static="yes" const="no" explicit="no" inline="yes" virt="non-virtual">
+    <sectiondef kind="public-static-func">
+      <memberdef kind="function" id="structfc_1_1get__typename_3_01int64__t_01_4_1a031da9a0fd8afeb6cf872f8d3a5a05d2" prot="public" static="yes" const="no" explicit="no" inline="yes" virt="non-virtual">
         <type>const char *</type>
-        <definition>static const char* fc::get_typename&lt; int64_t &gt;::name</definition>
+        <definition>static const char * fc::get_typename&lt; int64_t &gt;::name</definition>
         <argsstring>()</argsstring>
         <name>name</name>
+        <qualifiedname>fc::get_typename&lt; int64_t &gt;::name</qualifiedname>
         <briefdescription>
         </briefdescription>
         <detaileddescription>
@@ -19,14 +20,14 @@
         </inbodydescription>
         <location file="libraries/fc/include/fc/reflect/typename.hpp" line="25" column="50" bodyfile="libraries/fc/include/fc/reflect/typename.hpp" bodystart="25" bodyend="25"/>
       </memberdef>
-      </sectiondef>
+    </sectiondef>
     <briefdescription>
     </briefdescription>
     <detaileddescription>
     </detaileddescription>
-    <location file="libraries/fc/include/fc/reflect/typename.hpp" line="25" column="32" bodyfile="libraries/fc/include/fc/reflect/typename.hpp" bodystart="25" bodyend="25"/>
+    <location file="libraries/fc/include/fc/reflect/typename.hpp" line="25" column="12" bodyfile="libraries/fc/include/fc/reflect/typename.hpp" bodystart="25" bodyend="25"/>
     <listofallmembers>
-      <member refid="structfc_1_1get__typename_3_01int64__t_01_4_1aa2e637df81245dc4fbd661fa1c1f38ff" prot="public" virt="non-virtual"><scope>fc::get_typename&lt; int64_t &gt;</scope><name>name</name></member>
+      <member refid="structfc_1_1get__typename_3_01int64__t_01_4_1a031da9a0fd8afeb6cf872f8d3a5a05d2" prot="public" virt="non-virtual"><scope>fc::get_typename&lt; int64_t &gt;</scope><name>name</name></member>
     </listofallmembers>
   </compounddef>
 </doxygen>

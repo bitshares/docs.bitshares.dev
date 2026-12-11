@@ -1,0 +1,63 @@
+<?xml version='1.0' encoding='UTF-8' standalone='no'?>
+<doxygen xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="compound.xsd" version="1.9.8" xml:lang="en-US">
+  <compounddef id="structgraphene_1_1utilities_1_1detail_1_1curl__wrapper_1_1http__response__code" kind="struct" language="C++" prot="public">
+    <compoundname>graphene::utilities::detail::curl_wrapper::http_response_code</compoundname>
+    <sectiondef kind="public-static-attrib">
+      <memberdef kind="variable" id="structgraphene_1_1utilities_1_1detail_1_1curl__wrapper_1_1http__response__code_1a27fdfc7af283c0ef9417d6e3c33e4e64" prot="public" static="yes" constexpr="yes" mutable="no">
+        <type>constexpr uint16_t</type>
+        <definition>constexpr uint16_t graphene::utilities::detail::curl_wrapper::http_response_code::HTTP_200</definition>
+        <argsstring></argsstring>
+        <name>HTTP_200</name>
+        <qualifiedname>graphene::utilities::detail::curl_wrapper::http_response_code::HTTP_200</qualifiedname>
+        <initializer>= 200</initializer>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="libraries/utilities/elasticsearch.cpp" line="62" column="33" bodyfile="libraries/utilities/elasticsearch.cpp" bodystart="62" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="variable" id="structgraphene_1_1utilities_1_1detail_1_1curl__wrapper_1_1http__response__code_1a22dd3aa548cdad7fcc993761d995c1f8" prot="public" static="yes" constexpr="yes" mutable="no">
+        <type>constexpr uint16_t</type>
+        <definition>constexpr uint16_t graphene::utilities::detail::curl_wrapper::http_response_code::HTTP_401</definition>
+        <argsstring></argsstring>
+        <name>HTTP_401</name>
+        <qualifiedname>graphene::utilities::detail::curl_wrapper::http_response_code::HTTP_401</qualifiedname>
+        <initializer>= 401</initializer>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="libraries/utilities/elasticsearch.cpp" line="63" column="33" bodyfile="libraries/utilities/elasticsearch.cpp" bodystart="63" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="variable" id="structgraphene_1_1utilities_1_1detail_1_1curl__wrapper_1_1http__response__code_1a289e1cdb9a85b92567e70d60aea31a41" prot="public" static="yes" constexpr="yes" mutable="no">
+        <type>constexpr uint16_t</type>
+        <definition>constexpr uint16_t graphene::utilities::detail::curl_wrapper::http_response_code::HTTP_413</definition>
+        <argsstring></argsstring>
+        <name>HTTP_413</name>
+        <qualifiedname>graphene::utilities::detail::curl_wrapper::http_response_code::HTTP_413</qualifiedname>
+        <initializer>= 413</initializer>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="libraries/utilities/elasticsearch.cpp" line="64" column="33" bodyfile="libraries/utilities/elasticsearch.cpp" bodystart="64" bodyend="-1"/>
+      </memberdef>
+    </sectiondef>
+    <briefdescription>
+    </briefdescription>
+    <detaileddescription>
+    </detaileddescription>
+    <location file="libraries/utilities/elasticsearch.cpp" line="60" column="4" bodyfile="libraries/utilities/elasticsearch.cpp" bodystart="61" bodyend="65"/>
+    <listofallmembers>
+      <member refid="structgraphene_1_1utilities_1_1detail_1_1curl__wrapper_1_1http__response__code_1a27fdfc7af283c0ef9417d6e3c33e4e64" prot="public" virt="non-virtual"><scope>graphene::utilities::detail::curl_wrapper::http_response_code</scope><name>HTTP_200</name></member>
+      <member refid="structgraphene_1_1utilities_1_1detail_1_1curl__wrapper_1_1http__response__code_1a22dd3aa548cdad7fcc993761d995c1f8" prot="public" virt="non-virtual"><scope>graphene::utilities::detail::curl_wrapper::http_response_code</scope><name>HTTP_401</name></member>
+      <member refid="structgraphene_1_1utilities_1_1detail_1_1curl__wrapper_1_1http__response__code_1a289e1cdb9a85b92567e70d60aea31a41" prot="public" virt="non-virtual"><scope>graphene::utilities::detail::curl_wrapper::http_response_code</scope><name>HTTP_413</name></member>
+    </listofallmembers>
+  </compounddef>
+</doxygen>

@@ -1,15 +1,15 @@
 <?xml version='1.0' encoding='UTF-8' standalone='no'?>
-<doxygen xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="compound.xsd" version="1.8.17">
+<doxygen xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="compound.xsd" version="1.9.8" xml:lang="en-US">
   <compounddef id="string__escape_8cpp" kind="file" language="C++">
     <compoundname>string_escape.cpp</compoundname>
     <includes refid="string__escape_8hpp" local="no">graphene/utilities/string_escape.hpp</includes>
     <includes local="no">sstream</includes>
     <incdepgraph>
-      <node id="3">
-        <label>string</label>
-      </node>
-      <node id="4">
-        <label>sstream</label>
+      <node id="2">
+        <label>graphene/utilities/string_escape.hpp</label>
+        <link refid="string__escape_8hpp"/>
+        <childnode refid="3" relation="include">
+        </childnode>
       </node>
       <node id="1">
         <label>libraries/utilities/string_escape.cpp</label>
@@ -19,11 +19,11 @@
         <childnode refid="4" relation="include">
         </childnode>
       </node>
-      <node id="2">
-        <label>graphene/utilities/string_escape.hpp</label>
-        <link refid="string__escape_8hpp"/>
-        <childnode refid="3" relation="include">
-        </childnode>
+      <node id="4">
+        <label>sstream</label>
+      </node>
+      <node id="3">
+        <label>string</label>
       </node>
     </incdepgraph>
     <innernamespace refid="namespacegraphene">graphene</innernamespace>

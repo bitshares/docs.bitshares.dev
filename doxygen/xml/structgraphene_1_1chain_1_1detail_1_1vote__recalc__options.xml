@@ -1,80 +1,86 @@
 <?xml version='1.0' encoding='UTF-8' standalone='no'?>
-<doxygen xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="compound.xsd" version="1.8.17">
+<doxygen xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="compound.xsd" version="1.9.8" xml:lang="en-US">
   <compounddef id="structgraphene_1_1chain_1_1detail_1_1vote__recalc__options" kind="struct" language="C++" prot="public">
     <compoundname>graphene::chain::detail::vote_recalc_options</compoundname>
-      <sectiondef kind="public-attrib">
+    <sectiondef kind="public-attrib">
       <memberdef kind="variable" id="structgraphene_1_1chain_1_1detail_1_1vote__recalc__options_1a599267d27cc0011f16dbbdb94dea766f" prot="public" static="no" mutable="no">
         <type>uint32_t</type>
         <definition>uint32_t graphene::chain::detail::vote_recalc_options::full_power_seconds</definition>
         <argsstring></argsstring>
         <name>full_power_seconds</name>
+        <qualifiedname>graphene::chain::detail::vote_recalc_options::full_power_seconds</qualifiedname>
         <briefdescription>
         </briefdescription>
         <detaileddescription>
         </detaileddescription>
         <inbodydescription>
         </inbodydescription>
-        <location file="libraries/chain/db_maint.cpp" line="1196" column="16" bodyfile="libraries/chain/db_maint.cpp" bodystart="1196" bodyend="-1"/>
+        <location file="libraries/chain/db_maint.cpp" line="1202" column="16" bodyfile="libraries/chain/db_maint.cpp" bodystart="1202" bodyend="-1"/>
       </memberdef>
       <memberdef kind="variable" id="structgraphene_1_1chain_1_1detail_1_1vote__recalc__options_1ab72250a4d6058612c6e4ff660a3f4671" prot="public" static="no" mutable="no">
         <type>uint32_t</type>
         <definition>uint32_t graphene::chain::detail::vote_recalc_options::recalc_steps</definition>
         <argsstring></argsstring>
         <name>recalc_steps</name>
+        <qualifiedname>graphene::chain::detail::vote_recalc_options::recalc_steps</qualifiedname>
         <briefdescription>
         </briefdescription>
         <detaileddescription>
         </detaileddescription>
         <inbodydescription>
         </inbodydescription>
-        <location file="libraries/chain/db_maint.cpp" line="1197" column="16" bodyfile="libraries/chain/db_maint.cpp" bodystart="1197" bodyend="-1"/>
+        <location file="libraries/chain/db_maint.cpp" line="1203" column="16" bodyfile="libraries/chain/db_maint.cpp" bodystart="1203" bodyend="-1"/>
       </memberdef>
       <memberdef kind="variable" id="structgraphene_1_1chain_1_1detail_1_1vote__recalc__options_1a8f90684fefa06d321418894a885ee684" prot="public" static="no" mutable="no">
         <type>uint32_t</type>
         <definition>uint32_t graphene::chain::detail::vote_recalc_options::seconds_per_step</definition>
         <argsstring></argsstring>
         <name>seconds_per_step</name>
+        <qualifiedname>graphene::chain::detail::vote_recalc_options::seconds_per_step</qualifiedname>
         <briefdescription>
         </briefdescription>
         <detaileddescription>
         </detaileddescription>
         <inbodydescription>
         </inbodydescription>
-        <location file="libraries/chain/db_maint.cpp" line="1198" column="16" bodyfile="libraries/chain/db_maint.cpp" bodystart="1198" bodyend="-1"/>
+        <location file="libraries/chain/db_maint.cpp" line="1204" column="16" bodyfile="libraries/chain/db_maint.cpp" bodystart="1204" bodyend="-1"/>
       </memberdef>
       <memberdef kind="variable" id="structgraphene_1_1chain_1_1detail_1_1vote__recalc__options_1ac54555785e0f4ca7bbb7a00332b74b26" prot="public" static="no" mutable="no">
         <type>uint32_t</type>
         <definition>uint32_t graphene::chain::detail::vote_recalc_options::total_recalc_seconds</definition>
         <argsstring></argsstring>
         <name>total_recalc_seconds</name>
+        <qualifiedname>graphene::chain::detail::vote_recalc_options::total_recalc_seconds</qualifiedname>
         <briefdescription>
         </briefdescription>
         <detaileddescription>
         </detaileddescription>
         <inbodydescription>
         </inbodydescription>
-        <location file="libraries/chain/db_maint.cpp" line="1199" column="16" bodyfile="libraries/chain/db_maint.cpp" bodystart="1199" bodyend="-1"/>
+        <location file="libraries/chain/db_maint.cpp" line="1205" column="16" bodyfile="libraries/chain/db_maint.cpp" bodystart="1205" bodyend="-1"/>
       </memberdef>
       <memberdef kind="variable" id="structgraphene_1_1chain_1_1detail_1_1vote__recalc__options_1a53183cf84365a5d7590e30acd2e615de" prot="public" static="no" mutable="no">
         <type>vector&lt; uint16_t &gt;</type>
         <definition>vector&lt;uint16_t&gt; graphene::chain::detail::vote_recalc_options::power_percents_to_subtract</definition>
         <argsstring></argsstring>
         <name>power_percents_to_subtract</name>
+        <qualifiedname>graphene::chain::detail::vote_recalc_options::power_percents_to_subtract</qualifiedname>
         <briefdescription>
         </briefdescription>
         <detaileddescription>
         </detaileddescription>
         <inbodydescription>
         </inbodydescription>
-        <location file="libraries/chain/db_maint.cpp" line="1200" column="14" bodyfile="libraries/chain/db_maint.cpp" bodystart="1200" bodyend="-1"/>
+        <location file="libraries/chain/db_maint.cpp" line="1206" column="14" bodyfile="libraries/chain/db_maint.cpp" bodystart="1206" bodyend="-1"/>
       </memberdef>
-      </sectiondef>
-      <sectiondef kind="public-func">
+    </sectiondef>
+    <sectiondef kind="public-func">
       <memberdef kind="function" id="structgraphene_1_1chain_1_1detail_1_1vote__recalc__options_1af43e5d9ba249c54795e91d28a5be740d" prot="public" static="no" const="no" explicit="no" inline="yes" virt="non-virtual">
         <type></type>
         <definition>graphene::chain::detail::vote_recalc_options::vote_recalc_options</definition>
         <argsstring>(uint32_t f, uint32_t d, uint32_t s)</argsstring>
         <name>vote_recalc_options</name>
+        <qualifiedname>graphene::chain::detail::vote_recalc_options::vote_recalc_options</qualifiedname>
         <param>
           <type>uint32_t</type>
           <declname>f</declname>
@@ -93,13 +99,14 @@
         </detaileddescription>
         <inbodydescription>
         </inbodydescription>
-        <location file="libraries/chain/db_maint.cpp" line="1181" column="7" bodyfile="libraries/chain/db_maint.cpp" bodystart="1181" bodyend="1189"/>
+        <location file="libraries/chain/db_maint.cpp" line="1187" column="7" bodyfile="libraries/chain/db_maint.cpp" bodystart="1187" bodyend="1195"/>
       </memberdef>
       <memberdef kind="function" id="structgraphene_1_1chain_1_1detail_1_1vote__recalc__options_1a5fb80ccbd61c979df6e6d7ee4615d4e5" prot="public" static="no" const="yes" explicit="no" inline="yes" virt="non-virtual">
         <type><ref refid="structgraphene_1_1chain_1_1detail_1_1vote__recalc__times" kindref="compound">vote_recalc_times</ref></type>
         <definition>vote_recalc_times graphene::chain::detail::vote_recalc_options::get_vote_recalc_times</definition>
         <argsstring>(const time_point_sec now) const</argsstring>
         <name>get_vote_recalc_times</name>
+        <qualifiedname>graphene::chain::detail::vote_recalc_options::get_vote_recalc_times</qualifiedname>
         <param>
           <type>const <ref refid="classfc_1_1time__point__sec" kindref="compound">time_point_sec</ref></type>
           <declname>now</declname>
@@ -110,13 +117,14 @@
         </detaileddescription>
         <inbodydescription>
         </inbodydescription>
-        <location file="libraries/chain/db_maint.cpp" line="1191" column="25" bodyfile="libraries/chain/db_maint.cpp" bodystart="1191" bodyend="1194"/>
+        <location file="libraries/chain/db_maint.cpp" line="1197" column="25" bodyfile="libraries/chain/db_maint.cpp" bodystart="1197" bodyend="1200"/>
       </memberdef>
       <memberdef kind="function" id="structgraphene_1_1chain_1_1detail_1_1vote__recalc__options_1ac4cda74c63901b5839287ed8ba162ba0" prot="public" static="no" const="yes" explicit="no" inline="yes" virt="non-virtual">
         <type>uint64_t</type>
         <definition>uint64_t graphene::chain::detail::vote_recalc_options::get_recalced_voting_stake</definition>
         <argsstring>(const uint64_t stake, const time_point_sec last_vote_time, const vote_recalc_times &amp;recalc_times) const</argsstring>
         <name>get_recalced_voting_stake</name>
+        <qualifiedname>graphene::chain::detail::vote_recalc_options::get_recalced_voting_stake</qualifiedname>
         <param>
           <type>const uint64_t</type>
           <declname>stake</declname>
@@ -135,63 +143,67 @@
         </detaileddescription>
         <inbodydescription>
         </inbodydescription>
-        <location file="libraries/chain/db_maint.cpp" line="1208" column="16" bodyfile="libraries/chain/db_maint.cpp" bodystart="1208" bodyend="1221"/>
+        <location file="libraries/chain/db_maint.cpp" line="1214" column="16" bodyfile="libraries/chain/db_maint.cpp" bodystart="1214" bodyend="1227"/>
       </memberdef>
-      </sectiondef>
-      <sectiondef kind="public-static-func">
+    </sectiondef>
+    <sectiondef kind="public-static-func">
       <memberdef kind="function" id="structgraphene_1_1chain_1_1detail_1_1vote__recalc__options_1af1c13378d5d2aefd3e6d8bf5cbb89133" prot="public" static="yes" const="no" explicit="no" inline="no" virt="non-virtual">
         <type>const <ref refid="structgraphene_1_1chain_1_1detail_1_1vote__recalc__options" kindref="compound">vote_recalc_options</ref> &amp;</type>
         <definition>const vote_recalc_options &amp; graphene::chain::detail::vote_recalc_options::witness</definition>
         <argsstring>()</argsstring>
         <name>witness</name>
+        <qualifiedname>graphene::chain::detail::vote_recalc_options::witness</qualifiedname>
         <briefdescription>
         </briefdescription>
         <detaileddescription>
         </detaileddescription>
         <inbodydescription>
         </inbodydescription>
-        <location file="libraries/chain/db_maint.cpp" line="1202" column="40" bodyfile="libraries/chain/db_maint.cpp" bodystart="1224" bodyend="1228"/>
+        <location file="libraries/chain/db_maint.cpp" line="1208" column="40" bodyfile="libraries/chain/db_maint.cpp" bodystart="1230" bodyend="1234"/>
       </memberdef>
       <memberdef kind="function" id="structgraphene_1_1chain_1_1detail_1_1vote__recalc__options_1a7554d58f76e5194c299e60c78aacf803" prot="public" static="yes" const="no" explicit="no" inline="no" virt="non-virtual">
         <type>const <ref refid="structgraphene_1_1chain_1_1detail_1_1vote__recalc__options" kindref="compound">vote_recalc_options</ref> &amp;</type>
         <definition>const vote_recalc_options &amp; graphene::chain::detail::vote_recalc_options::committee</definition>
         <argsstring>()</argsstring>
         <name>committee</name>
+        <qualifiedname>graphene::chain::detail::vote_recalc_options::committee</qualifiedname>
         <briefdescription>
         </briefdescription>
         <detaileddescription>
         </detaileddescription>
         <inbodydescription>
         </inbodydescription>
-        <location file="libraries/chain/db_maint.cpp" line="1203" column="40" bodyfile="libraries/chain/db_maint.cpp" bodystart="1229" bodyend="1233"/>
+        <location file="libraries/chain/db_maint.cpp" line="1209" column="40" bodyfile="libraries/chain/db_maint.cpp" bodystart="1235" bodyend="1239"/>
       </memberdef>
       <memberdef kind="function" id="structgraphene_1_1chain_1_1detail_1_1vote__recalc__options_1ad1a716238fc0a2f39a3bf68042e1fba3" prot="public" static="yes" const="no" explicit="no" inline="no" virt="non-virtual">
         <type>const <ref refid="structgraphene_1_1chain_1_1detail_1_1vote__recalc__options" kindref="compound">vote_recalc_options</ref> &amp;</type>
         <definition>const vote_recalc_options &amp; graphene::chain::detail::vote_recalc_options::worker</definition>
         <argsstring>()</argsstring>
         <name>worker</name>
+        <qualifiedname>graphene::chain::detail::vote_recalc_options::worker</qualifiedname>
         <briefdescription>
         </briefdescription>
         <detaileddescription>
         </detaileddescription>
         <inbodydescription>
         </inbodydescription>
-        <location file="libraries/chain/db_maint.cpp" line="1204" column="40" bodyfile="libraries/chain/db_maint.cpp" bodystart="1234" bodyend="1238"/>
+        <location file="libraries/chain/db_maint.cpp" line="1210" column="40" bodyfile="libraries/chain/db_maint.cpp" bodystart="1240" bodyend="1244"/>
       </memberdef>
       <memberdef kind="function" id="structgraphene_1_1chain_1_1detail_1_1vote__recalc__options_1ae6944aa3e7e0b7feaf89fe8368a2513d" prot="public" static="yes" const="no" explicit="no" inline="no" virt="non-virtual">
         <type>const <ref refid="structgraphene_1_1chain_1_1detail_1_1vote__recalc__options" kindref="compound">vote_recalc_options</ref> &amp;</type>
         <definition>const vote_recalc_options &amp; graphene::chain::detail::vote_recalc_options::delegator</definition>
         <argsstring>()</argsstring>
         <name>delegator</name>
+        <qualifiedname>graphene::chain::detail::vote_recalc_options::delegator</qualifiedname>
         <briefdescription>
         </briefdescription>
         <detaileddescription>
         </detaileddescription>
         <inbodydescription>
         </inbodydescription>
-        <location file="libraries/chain/db_maint.cpp" line="1205" column="40" bodyfile="libraries/chain/db_maint.cpp" bodystart="1239" bodyend="1243"/>
+        <location file="libraries/chain/db_maint.cpp" line="1211" column="40" bodyfile="libraries/chain/db_maint.cpp" bodystart="1245" bodyend="1249"/>
       </memberdef>
-      </sectiondef>
+    </sectiondef>
     <briefdescription>
     </briefdescription>
     <detaileddescription>
@@ -208,7 +220,7 @@
         <label>vector&lt; uint16_t &gt;</label>
       </node>
     </collaborationgraph>
-    <location file="libraries/chain/db_maint.cpp" line="1180" column="1" bodyfile="libraries/chain/db_maint.cpp" bodystart="1179" bodyend="1222"/>
+    <location file="libraries/chain/db_maint.cpp" line="1185" column="4" bodyfile="libraries/chain/db_maint.cpp" bodystart="1186" bodyend="1228"/>
     <listofallmembers>
       <member refid="structgraphene_1_1chain_1_1detail_1_1vote__recalc__options_1a7554d58f76e5194c299e60c78aacf803" prot="public" virt="non-virtual"><scope>graphene::chain::detail::vote_recalc_options</scope><name>committee</name></member>
       <member refid="structgraphene_1_1chain_1_1detail_1_1vote__recalc__options_1ae6944aa3e7e0b7feaf89fe8368a2513d" prot="public" virt="non-virtual"><scope>graphene::chain::detail::vote_recalc_options</scope><name>delegator</name></member>

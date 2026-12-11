@@ -1,14 +1,15 @@
 <?xml version='1.0' encoding='UTF-8' standalone='no'?>
-<doxygen xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="compound.xsd" version="1.8.17">
+<doxygen xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="compound.xsd" version="1.9.8" xml:lang="en-US">
   <compounddef id="structfc_1_1logger__config" kind="struct" language="C++" prot="public">
     <compoundname>fc::logger_config</compoundname>
     <includes refid="logger__config_8hpp" local="no">logger_config.hpp</includes>
-      <sectiondef kind="public-attrib">
+    <sectiondef kind="public-attrib">
       <memberdef kind="variable" id="structfc_1_1logger__config_1a2300ca629d573fdfcb81f9031fb1b09d" prot="public" static="no" mutable="no">
         <type>string</type>
         <definition>string fc::logger_config::name</definition>
         <argsstring></argsstring>
         <name>name</name>
+        <qualifiedname>fc::logger_config::name</qualifiedname>
         <briefdescription>
         </briefdescription>
         <detaileddescription>
@@ -22,6 +23,7 @@
         <definition>ostring fc::logger_config::parent</definition>
         <argsstring></argsstring>
         <name>parent</name>
+        <qualifiedname>fc::logger_config::parent</qualifiedname>
         <briefdescription>
         </briefdescription>
         <detaileddescription>
@@ -35,6 +37,7 @@
         <definition>fc::optional&lt;log_level&gt; fc::logger_config::level</definition>
         <argsstring></argsstring>
         <name>level</name>
+        <qualifiedname>fc::logger_config::level</qualifiedname>
         <briefdescription>
 <para>if not set, then parents level is used. </para>
         </briefdescription>
@@ -49,6 +52,7 @@
         <definition>bool fc::logger_config::enabled</definition>
         <argsstring></argsstring>
         <name>enabled</name>
+        <qualifiedname>fc::logger_config::enabled</qualifiedname>
         <briefdescription>
         </briefdescription>
         <detaileddescription>
@@ -62,6 +66,7 @@
         <definition>bool fc::logger_config::additivity</definition>
         <argsstring></argsstring>
         <name>additivity</name>
+        <qualifiedname>fc::logger_config::additivity</qualifiedname>
         <briefdescription>
 <para>if any appenders are sepecified, then parent&apos;s appenders are not set. </para>
         </briefdescription>
@@ -76,6 +81,7 @@
         <definition>std::vector&lt;string&gt; fc::logger_config::appenders</definition>
         <argsstring></argsstring>
         <name>appenders</name>
+        <qualifiedname>fc::logger_config::appenders</qualifiedname>
         <briefdescription>
         </briefdescription>
         <detaileddescription>
@@ -84,13 +90,14 @@
         </inbodydescription>
         <location file="libraries/fc/include/fc/log/logger_config.hpp" line="30" column="33" bodyfile="libraries/fc/include/fc/log/logger_config.hpp" bodystart="30" bodyend="-1"/>
       </memberdef>
-      </sectiondef>
-      <sectiondef kind="public-func">
+    </sectiondef>
+    <sectiondef kind="public-func">
       <memberdef kind="function" id="structfc_1_1logger__config_1a020a3456b068f9fb809839cc8677675c" prot="public" static="no" const="no" explicit="no" inline="yes" virt="non-virtual">
         <type></type>
         <definition>fc::logger_config::logger_config</definition>
         <argsstring>(const std::string &amp;name=&quot;&quot;)</argsstring>
         <name>logger_config</name>
+        <qualifiedname>fc::logger_config::logger_config</qualifiedname>
         <param>
           <type>const std::string &amp;</type>
           <declname>name</declname>
@@ -109,6 +116,7 @@
         <definition>logger_config &amp; fc::logger_config::add_appender</definition>
         <argsstring>(const string &amp;s)</argsstring>
         <name>add_appender</name>
+        <qualifiedname>fc::logger_config::add_appender</qualifiedname>
         <param>
           <type>const string &amp;</type>
           <declname>s</declname>
@@ -121,7 +129,7 @@
         </inbodydescription>
         <location file="libraries/fc/include/fc/log/logger_config.hpp" line="32" column="21" bodyfile="libraries/fc/src/log/logger_config.cpp" bodystart="16" bodyend="16"/>
       </memberdef>
-      </sectiondef>
+    </sectiondef>
     <briefdescription>
     </briefdescription>
     <detaileddescription>
@@ -131,28 +139,28 @@
         <label>fc::logger_config</label>
         <link refid="structfc_1_1logger__config"/>
         <childnode refid="2" relation="usage">
-          <edgelabel>level</edgelabel>
+          <edgelabel>name</edgelabel>
         </childnode>
         <childnode refid="3" relation="usage">
           <edgelabel>parent</edgelabel>
         </childnode>
         <childnode refid="4" relation="usage">
-          <edgelabel>name</edgelabel>
+          <edgelabel>level</edgelabel>
         </childnode>
       </node>
       <node id="4">
-        <label>string</label>
+        <label>fc::optional&lt; fc::log_level &gt;</label>
+        <link refid="classfc_1_1optional"/>
       </node>
       <node id="3">
         <label>fc::optional&lt; std::string &gt;</label>
         <link refid="classfc_1_1optional"/>
       </node>
       <node id="2">
-        <label>fc::optional&lt; fc::log_level &gt;</label>
-        <link refid="classfc_1_1optional"/>
+        <label>string</label>
       </node>
     </collaborationgraph>
-    <location file="libraries/fc/include/fc/log/logger_config.hpp" line="21" column="23" bodyfile="libraries/fc/include/fc/log/logger_config.hpp" bodystart="21" bodyend="33"/>
+    <location file="libraries/fc/include/fc/log/logger_config.hpp" line="21" column="4" bodyfile="libraries/fc/include/fc/log/logger_config.hpp" bodystart="21" bodyend="33"/>
     <listofallmembers>
       <member refid="structfc_1_1logger__config_1a5306215de0446b2576f4592bcbcdffb0" prot="public" virt="non-virtual"><scope>fc::logger_config</scope><name>add_appender</name></member>
       <member refid="structfc_1_1logger__config_1afb73a18e65093ba8416fe855421ad553" prot="public" virt="non-virtual"><scope>fc::logger_config</scope><name>additivity</name></member>

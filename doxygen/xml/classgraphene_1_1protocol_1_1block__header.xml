@@ -1,16 +1,17 @@
 <?xml version='1.0' encoding='UTF-8' standalone='no'?>
-<doxygen xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="compound.xsd" version="1.8.17">
+<doxygen xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="compound.xsd" version="1.9.8" xml:lang="en-US">
   <compounddef id="classgraphene_1_1protocol_1_1block__header" kind="class" language="C++" prot="public">
     <compoundname>graphene::protocol::block_header</compoundname>
     <derivedcompoundref refid="structgraphene_1_1app_1_1maybe__signed__block__header" prot="public" virt="non-virtual">graphene::app::maybe_signed_block_header</derivedcompoundref>
     <derivedcompoundref refid="classgraphene_1_1protocol_1_1signed__block__header" prot="public" virt="non-virtual">graphene::protocol::signed_block_header</derivedcompoundref>
     <includes refid="block_8hpp" local="no">block.hpp</includes>
-      <sectiondef kind="public-attrib">
+    <sectiondef kind="public-attrib">
       <memberdef kind="variable" id="classgraphene_1_1protocol_1_1block__header_1a0dcf2b6f9c50755e3e3a8b94d13bbcaf" prot="public" static="no" mutable="no">
         <type><ref refid="namespacegraphene_1_1protocol_1a32e784a8edceba5506db2c130ed9cb9c" kindref="member">block_id_type</ref></type>
         <definition>block_id_type graphene::protocol::block_header::previous</definition>
         <argsstring></argsstring>
         <name>previous</name>
+        <qualifiedname>graphene::protocol::block_header::previous</qualifiedname>
         <briefdescription>
         </briefdescription>
         <detaileddescription>
@@ -24,6 +25,7 @@
         <definition>fc::time_point_sec graphene::protocol::block_header::timestamp</definition>
         <argsstring></argsstring>
         <name>timestamp</name>
+        <qualifiedname>graphene::protocol::block_header::timestamp</qualifiedname>
         <briefdescription>
         </briefdescription>
         <detaileddescription>
@@ -37,6 +39,7 @@
         <definition>witness_id_type graphene::protocol::block_header::witness</definition>
         <argsstring></argsstring>
         <name>witness</name>
+        <qualifiedname>graphene::protocol::block_header::witness</qualifiedname>
         <briefdescription>
         </briefdescription>
         <detaileddescription>
@@ -50,6 +53,7 @@
         <definition>checksum_type graphene::protocol::block_header::transaction_merkle_root</definition>
         <argsstring></argsstring>
         <name>transaction_merkle_root</name>
+        <qualifiedname>graphene::protocol::block_header::transaction_merkle_root</qualifiedname>
         <briefdescription>
         </briefdescription>
         <detaileddescription>
@@ -63,6 +67,7 @@
         <definition>extensions_type graphene::protocol::block_header::extensions</definition>
         <argsstring></argsstring>
         <name>extensions</name>
+        <qualifiedname>graphene::protocol::block_header::extensions</qualifiedname>
         <briefdescription>
         </briefdescription>
         <detaileddescription>
@@ -71,13 +76,14 @@
         </inbodydescription>
         <location file="libraries/protocol/include/graphene/protocol/block.hpp" line="40" column="37" bodyfile="libraries/protocol/include/graphene/protocol/block.hpp" bodystart="40" bodyend="-1"/>
       </memberdef>
-      </sectiondef>
-      <sectiondef kind="public-func">
+    </sectiondef>
+    <sectiondef kind="public-func">
       <memberdef kind="function" id="classgraphene_1_1protocol_1_1block__header_1abe76b6ad13a4207508595e03fac9332f" prot="public" static="no" const="yes" explicit="no" inline="no" virt="non-virtual">
         <type><ref refid="namespacegraphene_1_1protocol_1a4ba2f090fee47759ed812b7849c6fee8" kindref="member">digest_type</ref></type>
         <definition>digest_type graphene::protocol::block_header::digest</definition>
         <argsstring>() const</argsstring>
         <name>digest</name>
+        <qualifiedname>graphene::protocol::block_header::digest</qualifiedname>
         <briefdescription>
         </briefdescription>
         <detaileddescription>
@@ -91,6 +97,7 @@
         <definition>uint32_t graphene::protocol::block_header::block_num</definition>
         <argsstring>() const</argsstring>
         <name>block_num</name>
+        <qualifiedname>graphene::protocol::block_header::block_num</qualifiedname>
         <briefdescription>
         </briefdescription>
         <detaileddescription>
@@ -104,6 +111,7 @@
         <definition>virtual graphene::protocol::block_header::~block_header</definition>
         <argsstring>()=default</argsstring>
         <name>~block_header</name>
+        <qualifiedname>graphene::protocol::block_header::~block_header</qualifiedname>
         <briefdescription>
         </briefdescription>
         <detaileddescription>
@@ -112,13 +120,14 @@
         </inbodydescription>
         <location file="libraries/protocol/include/graphene/protocol/block.hpp" line="42" column="15"/>
       </memberdef>
-      </sectiondef>
-      <sectiondef kind="public-static-func">
+    </sectiondef>
+    <sectiondef kind="public-static-func">
       <memberdef kind="function" id="classgraphene_1_1protocol_1_1block__header_1a58d0846789ee12e31d3d769123244c62" prot="public" static="yes" const="no" explicit="no" inline="no" virt="non-virtual">
         <type>uint32_t</type>
         <definition>uint32_t graphene::protocol::block_header::num_from_id</definition>
         <argsstring>(const block_id_type &amp;id)</argsstring>
         <name>num_from_id</name>
+        <qualifiedname>graphene::protocol::block_header::num_from_id</qualifiedname>
         <param>
           <type>const <ref refid="namespacegraphene_1_1protocol_1a32e784a8edceba5506db2c130ed9cb9c" kindref="member">block_id_type</ref> &amp;</type>
           <declname>id</declname>
@@ -131,21 +140,21 @@
         </inbodydescription>
         <location file="libraries/protocol/include/graphene/protocol/block.hpp" line="44" column="23" bodyfile="libraries/protocol/block.cpp" bodystart="36" bodyend="39"/>
       </memberdef>
-      </sectiondef>
+    </sectiondef>
     <briefdescription>
     </briefdescription>
     <detaileddescription>
     </detaileddescription>
     <inheritancegraph>
+      <node id="2">
+        <label>graphene::app::maybe_signed_block_header</label>
+        <link refid="structgraphene_1_1app_1_1maybe__signed__block__header"/>
+        <childnode refid="1" relation="public-inheritance">
+        </childnode>
+      </node>
       <node id="1">
         <label>graphene::protocol::block_header</label>
         <link refid="classgraphene_1_1protocol_1_1block__header"/>
-      </node>
-      <node id="3">
-        <label>graphene::protocol::signed_block_header</label>
-        <link refid="classgraphene_1_1protocol_1_1signed__block__header"/>
-        <childnode refid="1" relation="public-inheritance">
-        </childnode>
       </node>
       <node id="4">
         <label>graphene::protocol::signed_block</label>
@@ -153,10 +162,16 @@
         <childnode refid="3" relation="public-inheritance">
         </childnode>
       </node>
-      <node id="2">
-        <label>graphene::app::maybe_signed_block_header</label>
-        <link refid="structgraphene_1_1app_1_1maybe__signed__block__header"/>
+      <node id="3">
+        <label>graphene::protocol::signed_block_header</label>
+        <link refid="classgraphene_1_1protocol_1_1signed__block__header"/>
         <childnode refid="1" relation="public-inheritance">
+        </childnode>
+      </node>
+      <node id="5">
+        <label>graphene::wallet::signed_block_with_info</label>
+        <link refid="structgraphene_1_1wallet_1_1signed__block__with__info"/>
+        <childnode refid="4" relation="public-inheritance">
         </childnode>
       </node>
     </inheritancegraph>
@@ -164,6 +179,10 @@
       <node id="2">
         <label>fc::ripemd160</label>
         <link refid="classfc_1_1ripemd160"/>
+      </node>
+      <node id="3">
+        <label>fc::time_point_sec</label>
+        <link refid="classfc_1_1time__point__sec"/>
       </node>
       <node id="1">
         <label>graphene::protocol::block_header</label>
@@ -176,12 +195,8 @@
           <edgelabel>timestamp</edgelabel>
         </childnode>
       </node>
-      <node id="3">
-        <label>fc::time_point_sec</label>
-        <link refid="classfc_1_1time__point__sec"/>
-      </node>
     </collaborationgraph>
-    <location file="libraries/protocol/include/graphene/protocol/block.hpp" line="30" column="1" bodyfile="libraries/protocol/include/graphene/protocol/block.hpp" bodystart="29" bodyend="45"/>
+    <location file="libraries/protocol/include/graphene/protocol/block.hpp" line="29" column="4" bodyfile="libraries/protocol/include/graphene/protocol/block.hpp" bodystart="30" bodyend="45"/>
     <listofallmembers>
       <member refid="classgraphene_1_1protocol_1_1block__header_1aeccef591a33b6e647839e6e524881e2b" prot="public" virt="non-virtual"><scope>graphene::protocol::block_header</scope><name>block_num</name></member>
       <member refid="classgraphene_1_1protocol_1_1block__header_1abe76b6ad13a4207508595e03fac9332f" prot="public" virt="non-virtual"><scope>graphene::protocol::block_header</scope><name>digest</name></member>

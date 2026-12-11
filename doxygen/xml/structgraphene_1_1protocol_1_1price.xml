@@ -1,14 +1,15 @@
 <?xml version='1.0' encoding='UTF-8' standalone='no'?>
-<doxygen xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="compound.xsd" version="1.8.17">
+<doxygen xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="compound.xsd" version="1.9.8" xml:lang="en-US">
   <compounddef id="structgraphene_1_1protocol_1_1price" kind="struct" language="C++" prot="public">
     <compoundname>graphene::protocol::price</compoundname>
     <includes refid="asset_8hpp" local="no">asset.hpp</includes>
-      <sectiondef kind="public-attrib">
+    <sectiondef kind="public-attrib">
       <memberdef kind="variable" id="structgraphene_1_1protocol_1_1price_1a43023c1d8ee6bc86c4ffff6a0974613b" prot="public" static="no" mutable="no">
         <type><ref refid="structgraphene_1_1protocol_1_1asset" kindref="compound">asset</ref></type>
         <definition>asset graphene::protocol::price::base</definition>
         <argsstring></argsstring>
         <name>base</name>
+        <qualifiedname>graphene::protocol::price::base</qualifiedname>
         <briefdescription>
         </briefdescription>
         <detaileddescription>
@@ -22,6 +23,7 @@
         <definition>asset graphene::protocol::price::quote</definition>
         <argsstring></argsstring>
         <name>quote</name>
+        <qualifiedname>graphene::protocol::price::quote</qualifiedname>
         <briefdescription>
         </briefdescription>
         <detaileddescription>
@@ -30,13 +32,14 @@
         </inbodydescription>
         <location file="libraries/protocol/include/graphene/protocol/asset.hpp" line="114" column="13" bodyfile="libraries/protocol/include/graphene/protocol/asset.hpp" bodystart="114" bodyend="-1"/>
       </memberdef>
-      </sectiondef>
-      <sectiondef kind="public-func">
+    </sectiondef>
+    <sectiondef kind="public-func">
       <memberdef kind="function" id="structgraphene_1_1protocol_1_1price_1a824fb92be6c857ebc2228c6d60a3eeb5" prot="public" static="no" const="no" explicit="yes" inline="yes" virt="non-virtual">
         <type></type>
         <definition>graphene::protocol::price::price</definition>
         <argsstring>(const asset &amp;_base=asset(), const asset &amp;_quote=asset())</argsstring>
         <name>price</name>
+        <qualifiedname>graphene::protocol::price::price</qualifiedname>
         <param>
           <type>const <ref refid="structgraphene_1_1protocol_1_1asset" kindref="compound">asset</ref> &amp;</type>
           <declname>_base</declname>
@@ -60,6 +63,7 @@
         <definition>price graphene::protocol::price::max</definition>
         <argsstring>() const</argsstring>
         <name>max</name>
+        <qualifiedname>graphene::protocol::price::max</qualifiedname>
         <briefdescription>
         </briefdescription>
         <detaileddescription>
@@ -73,6 +77,7 @@
         <definition>price graphene::protocol::price::min</definition>
         <argsstring>() const</argsstring>
         <name>min</name>
+        <qualifiedname>graphene::protocol::price::min</qualifiedname>
         <briefdescription>
         </briefdescription>
         <detaileddescription>
@@ -86,6 +91,7 @@
         <definition>double graphene::protocol::price::to_real</definition>
         <argsstring>() const</argsstring>
         <name>to_real</name>
+        <qualifiedname>graphene::protocol::price::to_real</qualifiedname>
         <briefdescription>
         </briefdescription>
         <detaileddescription>
@@ -99,6 +105,7 @@
         <definition>bool graphene::protocol::price::is_null</definition>
         <argsstring>() const</argsstring>
         <name>is_null</name>
+        <qualifiedname>graphene::protocol::price::is_null</qualifiedname>
         <briefdescription>
         </briefdescription>
         <detaileddescription>
@@ -112,6 +119,7 @@
         <definition>void graphene::protocol::price::validate</definition>
         <argsstring>(bool check_upper_bound=false) const</argsstring>
         <name>validate</name>
+        <qualifiedname>graphene::protocol::price::validate</qualifiedname>
         <param>
           <type>bool</type>
           <declname>check_upper_bound</declname>
@@ -136,13 +144,14 @@
         </inbodydescription>
         <location file="libraries/protocol/include/graphene/protocol/asset.hpp" line="132" column="12" bodyfile="libraries/protocol/asset.cpp" bodystart="235" bodyend="249"/>
       </memberdef>
-      </sectiondef>
-      <sectiondef kind="public-static-func">
+    </sectiondef>
+    <sectiondef kind="public-static-func">
       <memberdef kind="function" id="structgraphene_1_1protocol_1_1price_1a3f7ada477aad1255a7c1c084cc2a7b59" prot="public" static="yes" const="no" explicit="no" inline="no" virt="non-virtual">
         <type><ref refid="structgraphene_1_1protocol_1_1price" kindref="compound">price</ref></type>
         <definition>price graphene::protocol::price::max</definition>
         <argsstring>(asset_id_type base, asset_id_type quote)</argsstring>
         <name>max</name>
+        <qualifiedname>graphene::protocol::price::max</qualifiedname>
         <param>
           <type>asset_id_type</type>
           <declname>base</declname>
@@ -164,6 +173,7 @@
         <definition>price graphene::protocol::price::min</definition>
         <argsstring>(asset_id_type base, asset_id_type quote)</argsstring>
         <name>min</name>
+        <qualifiedname>graphene::protocol::price::min</qualifiedname>
         <param>
           <type>asset_id_type</type>
           <declname>base</declname>
@@ -185,6 +195,7 @@
         <definition>price graphene::protocol::price::call_price</definition>
         <argsstring>(const asset &amp;debt, const asset &amp;collateral, uint16_t collateral_ratio)</argsstring>
         <name>call_price</name>
+        <qualifiedname>graphene::protocol::price::call_price</qualifiedname>
         <param>
           <type>const <ref refid="structgraphene_1_1protocol_1_1asset" kindref="compound">asset</ref> &amp;</type>
           <declname>debt</declname>
@@ -215,6 +226,7 @@
         <definition>static price graphene::protocol::price::unit_price</definition>
         <argsstring>(asset_id_type a=asset_id_type())</argsstring>
         <name>unit_price</name>
+        <qualifiedname>graphene::protocol::price::unit_price</qualifiedname>
         <param>
           <type>asset_id_type</type>
           <declname>a</declname>
@@ -229,7 +241,7 @@
         </inbodydescription>
         <location file="libraries/protocol/include/graphene/protocol/asset.hpp" line="122" column="20" bodyfile="libraries/protocol/include/graphene/protocol/asset.hpp" bodystart="122" bodyend="122"/>
       </memberdef>
-      </sectiondef>
+    </sectiondef>
     <briefdescription>
 <para>The price struct stores asset prices in the BitShares system. </para>
     </briefdescription>
@@ -239,8 +251,15 @@
     </detaileddescription>
     <collaborationgraph>
       <node id="4">
-        <label>fc::safe_base&lt; int64_t &gt;</label>
+        <label>fc::safe_base&lt; T, &gt;</label>
         <link refid="structfc_1_1safe__base"/>
+      </node>
+      <node id="2">
+        <label>graphene::protocol::asset</label>
+        <link refid="structgraphene_1_1protocol_1_1asset"/>
+        <childnode refid="3" relation="usage">
+          <edgelabel>amount</edgelabel>
+        </childnode>
       </node>
       <node id="1">
         <label>graphene::protocol::price</label>
@@ -256,15 +275,8 @@
         <childnode refid="4" relation="public-inheritance">
         </childnode>
       </node>
-      <node id="2">
-        <label>graphene::protocol::asset</label>
-        <link refid="structgraphene_1_1protocol_1_1asset"/>
-        <childnode refid="3" relation="usage">
-          <edgelabel>amount</edgelabel>
-        </childnode>
-      </node>
     </collaborationgraph>
-    <location file="libraries/protocol/include/graphene/protocol/asset.hpp" line="109" column="1" bodyfile="libraries/protocol/include/graphene/protocol/asset.hpp" bodystart="108" bodyend="133"/>
+    <location file="libraries/protocol/include/graphene/protocol/asset.hpp" line="108" column="4" bodyfile="libraries/protocol/include/graphene/protocol/asset.hpp" bodystart="109" bodyend="133"/>
     <listofallmembers>
       <member refid="structgraphene_1_1protocol_1_1price_1a43023c1d8ee6bc86c4ffff6a0974613b" prot="public" virt="non-virtual"><scope>graphene::protocol::price</scope><name>base</name></member>
       <member refid="structgraphene_1_1protocol_1_1price_1a6dc82051b6bad5b90c2cd968abf81f83" prot="public" virt="non-virtual"><scope>graphene::protocol::price</scope><name>call_price</name></member>

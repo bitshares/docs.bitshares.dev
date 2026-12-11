@@ -1,16 +1,17 @@
 <?xml version='1.0' encoding='UTF-8' standalone='no'?>
-<doxygen xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="compound.xsd" version="1.8.17">
+<doxygen xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="compound.xsd" version="1.9.8" xml:lang="en-US">
   <compounddef id="classgraphene_1_1app_1_1crypto__api" kind="class" language="C++" prot="public">
     <compoundname>graphene::app::crypto_api</compoundname>
     <includes refid="app_2include_2graphene_2app_2api_8hpp" local="no">api.hpp</includes>
     <innerclass refid="structgraphene_1_1app_1_1crypto__api_1_1verify__range__proof__rewind__result" prot="public">graphene::app::crypto_api::verify_range_proof_rewind_result</innerclass>
     <innerclass refid="structgraphene_1_1app_1_1crypto__api_1_1verify__range__result" prot="public">graphene::app::crypto_api::verify_range_result</innerclass>
-      <sectiondef kind="public-func">
+    <sectiondef kind="public-func">
       <memberdef kind="function" id="classgraphene_1_1app_1_1crypto__api_1a6e64e452c062ee942237af9910183709" prot="public" static="no" const="yes" explicit="no" inline="no" virt="non-virtual">
         <type><ref refid="namespacefc_1_1ecc_1a582249fe15693cc9c040286a8ef296f8" kindref="member">fc::ecc::commitment_type</ref></type>
         <definition>fc::ecc::commitment_type graphene::app::crypto_api::blind</definition>
         <argsstring>(const fc::ecc::blind_factor_type &amp;blind, uint64_t value) const</argsstring>
         <name>blind</name>
+        <qualifiedname>graphene::app::crypto_api::blind</qualifiedname>
         <param>
           <type>const <ref refid="namespacefc_1_1ecc_1a3e4c1ecf3ceb1fb0d3aefa24532d0766" kindref="member">fc::ecc::blind_factor_type</ref> &amp;</type>
           <declname>blind</declname>
@@ -46,13 +47,14 @@
         </detaileddescription>
         <inbodydescription>
         </inbodydescription>
-        <location file="libraries/app/include/graphene/app/api.hpp" line="468" column="35" bodyfile="libraries/app/api.cpp" bodystart="825" bodyend="828"/>
+        <location file="libraries/app/include/graphene/app/api.hpp" line="521" column="35" bodyfile="libraries/app/api.cpp" bodystart="994" bodyend="997"/>
       </memberdef>
       <memberdef kind="function" id="classgraphene_1_1app_1_1crypto__api_1aff6b31fc94ea3b174a911cdcc1aa470a" prot="public" static="no" const="yes" explicit="no" inline="no" virt="non-virtual">
         <type><ref refid="namespacefc_1_1ecc_1a3e4c1ecf3ceb1fb0d3aefa24532d0766" kindref="member">fc::ecc::blind_factor_type</ref></type>
         <definition>fc::ecc::blind_factor_type graphene::app::crypto_api::blind_sum</definition>
         <argsstring>(const std::vector&lt; blind_factor_type &gt; &amp;blinds_in, uint32_t non_neg) const</argsstring>
         <name>blind_sum</name>
+        <qualifiedname>graphene::app::crypto_api::blind_sum</qualifiedname>
         <param>
           <type>const std::vector&lt; blind_factor_type &gt; &amp;</type>
           <declname>blinds_in</declname>
@@ -88,13 +90,14 @@
         </detaileddescription>
         <inbodydescription>
         </inbodydescription>
-        <location file="libraries/app/include/graphene/app/api.hpp" line="476" column="37" bodyfile="libraries/app/api.cpp" bodystart="830" bodyend="834"/>
+        <location file="libraries/app/include/graphene/app/api.hpp" line="529" column="37" bodyfile="libraries/app/api.cpp" bodystart="999" bodyend="1003"/>
       </memberdef>
       <memberdef kind="function" id="classgraphene_1_1app_1_1crypto__api_1af9b57a4284d35fc3811f3d76994a9e6b" prot="public" static="no" const="yes" explicit="no" inline="no" virt="non-virtual">
         <type>bool</type>
         <definition>bool graphene::app::crypto_api::verify_sum</definition>
         <argsstring>(const std::vector&lt; commitment_type &gt; &amp;commits_in, const std::vector&lt; commitment_type &gt; &amp;neg_commits_in, int64_t excess) const</argsstring>
         <name>verify_sum</name>
+        <qualifiedname>graphene::app::crypto_api::verify_sum</qualifiedname>
         <param>
           <type>const std::vector&lt; commitment_type &gt; &amp;</type>
           <declname>commits_in</declname>
@@ -142,13 +145,14 @@
         </detaileddescription>
         <inbodydescription>
         </inbodydescription>
-        <location file="libraries/app/include/graphene/app/api.hpp" line="487" column="15" bodyfile="libraries/app/api.cpp" bodystart="836" bodyend="841"/>
+        <location file="libraries/app/include/graphene/app/api.hpp" line="540" column="15" bodyfile="libraries/app/api.cpp" bodystart="1005" bodyend="1010"/>
       </memberdef>
       <memberdef kind="function" id="classgraphene_1_1app_1_1crypto__api_1a54002c662a92a35f926907e9a2985acf" prot="public" static="no" const="yes" explicit="no" inline="no" virt="non-virtual">
         <type><ref refid="structgraphene_1_1app_1_1crypto__api_1_1verify__range__result" kindref="compound">verify_range_result</ref></type>
         <definition>crypto_api::verify_range_result graphene::app::crypto_api::verify_range</definition>
         <argsstring>(const fc::ecc::commitment_type &amp;commit, const std::vector&lt; char &gt; &amp;proof) const</argsstring>
         <name>verify_range</name>
+        <qualifiedname>graphene::app::crypto_api::verify_range</qualifiedname>
         <param>
           <type>const <ref refid="namespacefc_1_1ecc_1a582249fe15693cc9c040286a8ef296f8" kindref="member">fc::ecc::commitment_type</ref> &amp;</type>
           <declname>commit</declname>
@@ -184,13 +188,14 @@
         </detaileddescription>
         <inbodydescription>
         </inbodydescription>
-        <location file="libraries/app/include/graphene/app/api.hpp" line="499" column="30" bodyfile="libraries/app/api.cpp" bodystart="843" bodyend="849"/>
+        <location file="libraries/app/include/graphene/app/api.hpp" line="552" column="30" bodyfile="libraries/app/api.cpp" bodystart="1012" bodyend="1018"/>
       </memberdef>
       <memberdef kind="function" id="classgraphene_1_1app_1_1crypto__api_1a54f718cd40432903de6821284efda0ca" prot="public" static="no" const="yes" explicit="no" inline="no" virt="non-virtual">
         <type>std::vector&lt; char &gt;</type>
         <definition>std::vector&lt; char &gt; graphene::app::crypto_api::range_proof_sign</definition>
         <argsstring>(uint64_t min_value, const commitment_type &amp;commit, const blind_factor_type &amp;commit_blind, const blind_factor_type &amp;nonce, int8_t base10_exp, uint8_t min_bits, uint64_t actual_value) const</argsstring>
         <name>range_proof_sign</name>
+        <qualifiedname>graphene::app::crypto_api::range_proof_sign</qualifiedname>
         <param>
           <type>uint64_t</type>
           <declname>min_value</declname>
@@ -286,13 +291,14 @@
         </detaileddescription>
         <inbodydescription>
         </inbodydescription>
-        <location file="libraries/app/include/graphene/app/api.hpp" line="514" column="22" bodyfile="libraries/app/api.cpp" bodystart="851" bodyend="860"/>
+        <location file="libraries/app/include/graphene/app/api.hpp" line="567" column="22" bodyfile="libraries/app/api.cpp" bodystart="1020" bodyend="1029"/>
       </memberdef>
       <memberdef kind="function" id="classgraphene_1_1app_1_1crypto__api_1a1abdb9bc01dd37a28a10441cdc0d30cb" prot="public" static="no" const="yes" explicit="no" inline="no" virt="non-virtual">
         <type><ref refid="structgraphene_1_1app_1_1crypto__api_1_1verify__range__proof__rewind__result" kindref="compound">verify_range_proof_rewind_result</ref></type>
         <definition>crypto_api::verify_range_proof_rewind_result graphene::app::crypto_api::verify_range_proof_rewind</definition>
         <argsstring>(const blind_factor_type &amp;nonce, const fc::ecc::commitment_type &amp;commit, const std::vector&lt; char &gt; &amp;proof) const</argsstring>
         <name>verify_range_proof_rewind</name>
+        <qualifiedname>graphene::app::crypto_api::verify_range_proof_rewind</qualifiedname>
         <param>
           <type>const blind_factor_type &amp;</type>
           <declname>nonce</declname>
@@ -340,13 +346,14 @@
         </detaileddescription>
         <inbodydescription>
         </inbodydescription>
-        <location file="libraries/app/include/graphene/app/api.hpp" line="529" column="43" bodyfile="libraries/app/api.cpp" bodystart="862" bodyend="877"/>
+        <location file="libraries/app/include/graphene/app/api.hpp" line="582" column="43" bodyfile="libraries/app/api.cpp" bodystart="1031" bodyend="1046"/>
       </memberdef>
       <memberdef kind="function" id="classgraphene_1_1app_1_1crypto__api_1a189ed35efdd7c4a0d94c0c9a8eaeda9f" prot="public" static="no" const="yes" explicit="no" inline="no" virt="non-virtual">
         <type><ref refid="structfc_1_1ecc_1_1range__proof__info" kindref="compound">fc::ecc::range_proof_info</ref></type>
         <definition>fc::ecc::range_proof_info graphene::app::crypto_api::range_get_info</definition>
         <argsstring>(const std::vector&lt; char &gt; &amp;proof) const</argsstring>
         <name>range_get_info</name>
+        <qualifiedname>graphene::app::crypto_api::range_get_info</qualifiedname>
         <param>
           <type>const std::vector&lt; char &gt; &amp;</type>
           <declname>proof</declname>
@@ -370,15 +377,15 @@
         </detaileddescription>
         <inbodydescription>
         </inbodydescription>
-        <location file="libraries/app/include/graphene/app/api.hpp" line="542" column="36" bodyfile="libraries/app/api.cpp" bodystart="879" bodyend="882"/>
+        <location file="libraries/app/include/graphene/app/api.hpp" line="595" column="36" bodyfile="libraries/app/api.cpp" bodystart="1048" bodyend="1051"/>
       </memberdef>
-      </sectiondef>
+    </sectiondef>
     <briefdescription>
 <para>The <ref refid="classgraphene_1_1app_1_1crypto__api" kindref="compound">crypto_api</ref> class allows computations related to blinded transfers. </para>
     </briefdescription>
     <detaileddescription>
     </detaileddescription>
-    <location file="libraries/app/include/graphene/app/api.hpp" line="440" column="1" bodyfile="libraries/app/include/graphene/app/api.hpp" bodystart="439" bodyend="543"/>
+    <location file="libraries/app/include/graphene/app/api.hpp" line="492" column="4" bodyfile="libraries/app/include/graphene/app/api.hpp" bodystart="493" bodyend="596"/>
     <listofallmembers>
       <member refid="classgraphene_1_1app_1_1crypto__api_1a6e64e452c062ee942237af9910183709" prot="public" virt="non-virtual"><scope>graphene::app::crypto_api</scope><name>blind</name></member>
       <member refid="classgraphene_1_1app_1_1crypto__api_1aff6b31fc94ea3b174a911cdcc1aa470a" prot="public" virt="non-virtual"><scope>graphene::app::crypto_api</scope><name>blind_sum</name></member>

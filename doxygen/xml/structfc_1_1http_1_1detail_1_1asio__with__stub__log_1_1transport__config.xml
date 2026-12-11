@@ -1,14 +1,15 @@
 <?xml version='1.0' encoding='UTF-8' standalone='no'?>
-<doxygen xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="compound.xsd" version="1.8.17">
+<doxygen xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="compound.xsd" version="1.9.8" xml:lang="en-US">
   <compounddef id="structfc_1_1http_1_1detail_1_1asio__with__stub__log_1_1transport__config" kind="struct" language="C++" prot="public">
     <compoundname>fc::http::detail::asio_with_stub_log::transport_config</compoundname>
-    <basecompoundref prot="public" virt="non-virtual">transport_config</basecompoundref>
-      <sectiondef kind="public-type">
+    <basecompoundref prot="public" virt="non-virtual">base::transport_config</basecompoundref>
+    <sectiondef kind="public-type">
       <memberdef kind="typedef" id="structfc_1_1http_1_1detail_1_1asio__with__stub__log_1_1transport__config_1a76b2e8c2ca69bb715f5eb1e4e6935eef" prot="public" static="no">
         <type><ref refid="structfc_1_1http_1_1detail_1_1asio__with__stub__log_1aa465d4a2681993cdc9daeb0f799b87c5" kindref="member">type::concurrency_type</ref></type>
         <definition>typedef type::concurrency_type fc::http::detail::asio_with_stub_log::transport_config::concurrency_type</definition>
         <argsstring></argsstring>
         <name>concurrency_type</name>
+        <qualifiedname>fc::http::detail::asio_with_stub_log::transport_config::concurrency_type</qualifiedname>
         <briefdescription>
         </briefdescription>
         <detaileddescription>
@@ -22,6 +23,7 @@
         <definition>typedef type::alog_type fc::http::detail::asio_with_stub_log::transport_config::alog_type</definition>
         <argsstring></argsstring>
         <name>alog_type</name>
+        <qualifiedname>fc::http::detail::asio_with_stub_log::transport_config::alog_type</qualifiedname>
         <briefdescription>
         </briefdescription>
         <detaileddescription>
@@ -35,6 +37,7 @@
         <definition>typedef type::elog_type fc::http::detail::asio_with_stub_log::transport_config::elog_type</definition>
         <argsstring></argsstring>
         <name>elog_type</name>
+        <qualifiedname>fc::http::detail::asio_with_stub_log::transport_config::elog_type</qualifiedname>
         <briefdescription>
         </briefdescription>
         <detaileddescription>
@@ -48,6 +51,7 @@
         <definition>typedef type::request_type fc::http::detail::asio_with_stub_log::transport_config::request_type</definition>
         <argsstring></argsstring>
         <name>request_type</name>
+        <qualifiedname>fc::http::detail::asio_with_stub_log::transport_config::request_type</qualifiedname>
         <briefdescription>
         </briefdescription>
         <detaileddescription>
@@ -61,6 +65,7 @@
         <definition>typedef type::response_type fc::http::detail::asio_with_stub_log::transport_config::response_type</definition>
         <argsstring></argsstring>
         <name>response_type</name>
+        <qualifiedname>fc::http::detail::asio_with_stub_log::transport_config::response_type</qualifiedname>
         <briefdescription>
         </briefdescription>
         <detaileddescription>
@@ -74,6 +79,7 @@
         <definition>typedef websocketpp::transport::asio::basic_socket::endpoint fc::http::detail::asio_with_stub_log::transport_config::socket_type</definition>
         <argsstring></argsstring>
         <name>socket_type</name>
+        <qualifiedname>fc::http::detail::asio_with_stub_log::transport_config::socket_type</qualifiedname>
         <briefdescription>
         </briefdescription>
         <detaileddescription>
@@ -82,14 +88,14 @@
         </inbodydescription>
         <location file="libraries/fc/src/network/http/websocket.cpp" line="87" column="76" bodyfile="libraries/fc/src/network/http/websocket.cpp" bodystart="87" bodyend="-1"/>
       </memberdef>
-      </sectiondef>
+    </sectiondef>
     <briefdescription>
     </briefdescription>
     <detaileddescription>
     </detaileddescription>
     <inheritancegraph>
       <node id="2">
-        <label>transport_config</label>
+        <label>base::transport_config</label>
       </node>
       <node id="1">
         <label>fc::http::detail::asio_with_stub_log::transport_config</label>
@@ -100,7 +106,7 @@
     </inheritancegraph>
     <collaborationgraph>
       <node id="2">
-        <label>transport_config</label>
+        <label>base::transport_config</label>
       </node>
       <node id="1">
         <label>fc::http::detail::asio_with_stub_log::transport_config</label>
@@ -109,7 +115,7 @@
         </childnode>
       </node>
     </collaborationgraph>
-    <location file="libraries/fc/src/network/http/websocket.cpp" line="81" column="63" bodyfile="libraries/fc/src/network/http/websocket.cpp" bodystart="81" bodyend="88"/>
+    <location file="libraries/fc/src/network/http/websocket.cpp" line="81" column="11" bodyfile="libraries/fc/src/network/http/websocket.cpp" bodystart="81" bodyend="88"/>
     <listofallmembers>
       <member refid="structfc_1_1http_1_1detail_1_1asio__with__stub__log_1_1transport__config_1ad6a0e14beb9573c012122832cd065f8d" prot="public" virt="non-virtual"><scope>fc::http::detail::asio_with_stub_log::transport_config</scope><name>alog_type</name></member>
       <member refid="structfc_1_1http_1_1detail_1_1asio__with__stub__log_1_1transport__config_1a76b2e8c2ca69bb715f5eb1e4e6935eef" prot="public" virt="non-virtual"><scope>fc::http::detail::asio_with_stub_log::transport_config</scope><name>concurrency_type</name></member>

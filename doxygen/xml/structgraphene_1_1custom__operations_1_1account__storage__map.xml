@@ -1,15 +1,16 @@
 <?xml version='1.0' encoding='UTF-8' standalone='no'?>
-<doxygen xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="compound.xsd" version="1.8.17">
+<doxygen xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="compound.xsd" version="1.9.8" xml:lang="en-US">
   <compounddef id="structgraphene_1_1custom__operations_1_1account__storage__map" kind="struct" language="C++" prot="public">
     <compoundname>graphene::custom_operations::account_storage_map</compoundname>
     <basecompoundref refid="structgraphene_1_1protocol_1_1base__operation" prot="public" virt="non-virtual">graphene::protocol::base_operation</basecompoundref>
     <includes refid="custom__operations_8hpp" local="no">custom_operations.hpp</includes>
-      <sectiondef kind="public-attrib">
+    <sectiondef kind="public-attrib">
       <memberdef kind="variable" id="structgraphene_1_1custom__operations_1_1account__storage__map_1a902bd5369f32b6f0f9980327d211caac" prot="public" static="no" mutable="no">
         <type>bool</type>
         <definition>bool graphene::custom_operations::account_storage_map::remove</definition>
         <argsstring></argsstring>
         <name>remove</name>
+        <qualifiedname>graphene::custom_operations::account_storage_map::remove</qualifiedname>
         <briefdescription>
         </briefdescription>
         <detaileddescription>
@@ -23,6 +24,7 @@
         <definition>string graphene::custom_operations::account_storage_map::catalog</definition>
         <argsstring></argsstring>
         <name>catalog</name>
+        <qualifiedname>graphene::custom_operations::account_storage_map::catalog</qualifiedname>
         <briefdescription>
         </briefdescription>
         <detaileddescription>
@@ -36,6 +38,7 @@
         <definition>flat_map&lt;string, optional&lt;string&gt; &gt; graphene::custom_operations::account_storage_map::key_values</definition>
         <argsstring></argsstring>
         <name>key_values</name>
+        <qualifiedname>graphene::custom_operations::account_storage_map::key_values</qualifiedname>
         <briefdescription>
         </briefdescription>
         <detaileddescription>
@@ -44,13 +47,14 @@
         </inbodydescription>
         <location file="libraries/plugins/custom_operations/include/graphene/custom_operations/custom_operations.hpp" line="39" column="13" bodyfile="libraries/plugins/custom_operations/include/graphene/custom_operations/custom_operations.hpp" bodystart="39" bodyend="-1"/>
       </memberdef>
-      </sectiondef>
-      <sectiondef kind="public-func">
+    </sectiondef>
+    <sectiondef kind="public-func">
       <memberdef kind="function" id="structgraphene_1_1custom__operations_1_1account__storage__map_1a1f77c446b27590486a3ce0017359ae70" prot="public" static="no" const="yes" explicit="no" inline="no" virt="virtual">
         <type>void</type>
         <definition>void graphene::custom_operations::account_storage_map::validate</definition>
         <argsstring>() const</argsstring>
         <name>validate</name>
+        <qualifiedname>graphene::custom_operations::account_storage_map::validate</qualifiedname>
         <reimplements refid="structgraphene_1_1protocol_1_1base__operation_1a23d617a6fa0921d3f5b51dd5167e7a29">validate</reimplements>
         <briefdescription>
         </briefdescription>
@@ -60,33 +64,26 @@
         </inbodydescription>
         <location file="libraries/plugins/custom_operations/include/graphene/custom_operations/custom_operations.hpp" line="41" column="9" bodyfile="libraries/plugins/custom_operations/custom_operations.cpp" bodystart="28" bodyend="31"/>
       </memberdef>
-      </sectiondef>
+    </sectiondef>
     <briefdescription>
     </briefdescription>
     <detaileddescription>
     </detaileddescription>
     <inheritancegraph>
-      <node id="2">
-        <label>graphene::protocol::base_operation</label>
-        <link refid="structgraphene_1_1protocol_1_1base__operation"/>
-      </node>
       <node id="1">
         <label>graphene::custom_operations::account_storage_map</label>
         <link refid="structgraphene_1_1custom__operations_1_1account__storage__map"/>
         <childnode refid="2" relation="public-inheritance">
         </childnode>
       </node>
-    </inheritancegraph>
-    <collaborationgraph>
-      <node id="3">
-        <label>flat_map&lt; string, optional&lt; string &gt; &gt;</label>
-      </node>
-      <node id="4">
-        <label>string</label>
-      </node>
       <node id="2">
         <label>graphene::protocol::base_operation</label>
         <link refid="structgraphene_1_1protocol_1_1base__operation"/>
+      </node>
+    </inheritancegraph>
+    <collaborationgraph>
+      <node id="4">
+        <label>flat_map&lt; string, optional&lt; string &gt; &gt;</label>
       </node>
       <node id="1">
         <label>graphene::custom_operations::account_storage_map</label>
@@ -94,14 +91,21 @@
         <childnode refid="2" relation="public-inheritance">
         </childnode>
         <childnode refid="3" relation="usage">
-          <edgelabel>key_values</edgelabel>
-        </childnode>
-        <childnode refid="4" relation="usage">
           <edgelabel>catalog</edgelabel>
         </childnode>
+        <childnode refid="4" relation="usage">
+          <edgelabel>key_values</edgelabel>
+        </childnode>
+      </node>
+      <node id="2">
+        <label>graphene::protocol::base_operation</label>
+        <link refid="structgraphene_1_1protocol_1_1base__operation"/>
+      </node>
+      <node id="3">
+        <label>string</label>
       </node>
     </collaborationgraph>
-    <location file="libraries/plugins/custom_operations/include/graphene/custom_operations/custom_operations.hpp" line="36" column="1" bodyfile="libraries/plugins/custom_operations/include/graphene/custom_operations/custom_operations.hpp" bodystart="35" bodyend="42"/>
+    <location file="libraries/plugins/custom_operations/include/graphene/custom_operations/custom_operations.hpp" line="35" column="1" bodyfile="libraries/plugins/custom_operations/include/graphene/custom_operations/custom_operations.hpp" bodystart="36" bodyend="42"/>
     <listofallmembers>
       <member refid="structgraphene_1_1protocol_1_1base__operation_1aaccb0fa71ee529cf62324baaa99988fe" prot="public" virt="non-virtual"><scope>graphene::custom_operations::account_storage_map</scope><name>calculate_data_fee</name></member>
       <member refid="structgraphene_1_1protocol_1_1base__operation_1a0be44badcee9a648413eb906dac1d3b3" prot="public" virt="non-virtual"><scope>graphene::custom_operations::account_storage_map</scope><name>calculate_fee</name></member>

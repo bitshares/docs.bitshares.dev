@@ -1,26 +1,22 @@
 <?xml version='1.0' encoding='UTF-8' standalone='no'?>
-<doxygen xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="compound.xsd" version="1.8.17">
+<doxygen xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="compound.xsd" version="1.9.8" xml:lang="en-US">
   <compounddef id="utilities_2include_2graphene_2utilities_2git__revision_8hpp" kind="file" language="C++">
     <compoundname>git_revision.hpp</compoundname>
     <includes local="no">stdint.h</includes>
     <includedby refid="wallet_8cpp" local="no">libraries/wallet/wallet.cpp</includedby>
     <includedby refid="wallet__api__impl_8cpp" local="no">libraries/wallet/wallet_api_impl.cpp</includedby>
     <incdepgraph>
-      <node id="2">
-        <label>stdint.h</label>
-      </node>
       <node id="1">
         <label>libraries/utilities/include/graphene/utilities/git_revision.hpp</label>
         <link refid="utilities_2include_2graphene_2utilities_2git__revision_8hpp"/>
         <childnode refid="2" relation="include">
         </childnode>
       </node>
+      <node id="2">
+        <label>stdint.h</label>
+      </node>
     </incdepgraph>
     <invincdepgraph>
-      <node id="3">
-        <label>libraries/wallet/wallet_api_impl.cpp</label>
-        <link refid="wallet__api__impl_8cpp"/>
-      </node>
       <node id="1">
         <label>libraries/utilities/include/graphene/utilities/git_revision.hpp</label>
         <link refid="utilities_2include_2graphene_2utilities_2git__revision_8hpp"/>
@@ -32,6 +28,10 @@
       <node id="2">
         <label>libraries/wallet/wallet.cpp</label>
         <link refid="wallet_8cpp"/>
+      </node>
+      <node id="3">
+        <label>libraries/wallet/wallet_api_impl.cpp</label>
+        <link refid="wallet__api__impl_8cpp"/>
       </node>
     </invincdepgraph>
     <innernamespace refid="namespacegraphene">graphene</innernamespace>

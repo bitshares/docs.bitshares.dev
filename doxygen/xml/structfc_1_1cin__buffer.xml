@@ -1,13 +1,14 @@
 <?xml version='1.0' encoding='UTF-8' standalone='no'?>
-<doxygen xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="compound.xsd" version="1.8.17">
+<doxygen xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="compound.xsd" version="1.9.8" xml:lang="en-US">
   <compounddef id="structfc_1_1cin__buffer" kind="struct" language="C++" prot="public">
     <compoundname>fc::cin_buffer</compoundname>
-      <sectiondef kind="public-attrib">
+    <sectiondef kind="public-attrib">
       <memberdef kind="variable" id="structfc_1_1cin__buffer_1a5382682cd9367504502485bbe0ebcad4" prot="public" static="no" mutable="no">
         <type>boost::mutex</type>
         <definition>boost::mutex fc::cin_buffer::read_ready_mutex</definition>
         <argsstring></argsstring>
         <name>read_ready_mutex</name>
+        <qualifiedname>fc::cin_buffer::read_ready_mutex</qualifiedname>
         <briefdescription>
         </briefdescription>
         <detaileddescription>
@@ -21,6 +22,7 @@
         <definition>fc::promise&lt;void&gt;::ptr fc::cin_buffer::read_ready</definition>
         <argsstring></argsstring>
         <name>read_ready</name>
+        <qualifiedname>fc::cin_buffer::read_ready</qualifiedname>
         <briefdescription>
         </briefdescription>
         <detaileddescription>
@@ -34,6 +36,7 @@
         <definition>fc::promise&lt;void&gt;::ptr fc::cin_buffer::write_ready</definition>
         <argsstring></argsstring>
         <name>write_ready</name>
+        <qualifiedname>fc::cin_buffer::write_ready</qualifiedname>
         <briefdescription>
         </briefdescription>
         <detaileddescription>
@@ -43,10 +46,11 @@
         <location file="libraries/fc/src/io/iostream.cpp" line="60" column="23" bodyfile="libraries/fc/src/io/iostream.cpp" bodystart="60" bodyend="-1"/>
       </memberdef>
       <memberdef kind="variable" id="structfc_1_1cin__buffer_1a48d157ed4737e06537fefafecd473a59" prot="public" static="no" mutable="no">
-        <type>bool</type>
+        <type>volatile bool</type>
         <definition>volatile bool fc::cin_buffer::eof</definition>
         <argsstring></argsstring>
         <name>eof</name>
+        <qualifiedname>fc::cin_buffer::eof</qualifiedname>
         <briefdescription>
         </briefdescription>
         <detaileddescription>
@@ -56,10 +60,11 @@
         <location file="libraries/fc/src/io/iostream.cpp" line="62" column="23" bodyfile="libraries/fc/src/io/iostream.cpp" bodystart="62" bodyend="-1"/>
       </memberdef>
       <memberdef kind="variable" id="structfc_1_1cin__buffer_1a2b36c30ec1ba9faea05b277e97905115" prot="public" static="no" mutable="no">
-        <type>uint64_t</type>
+        <type>volatile uint64_t</type>
         <definition>volatile uint64_t fc::cin_buffer::write_pos</definition>
         <argsstring></argsstring>
         <name>write_pos</name>
+        <qualifiedname>fc::cin_buffer::write_pos</qualifiedname>
         <briefdescription>
         </briefdescription>
         <detaileddescription>
@@ -73,6 +78,7 @@
         <definition>char fc::cin_buffer::buf[0xfffff+1]</definition>
         <argsstring>[0xfffff+1]</argsstring>
         <name>buf</name>
+        <qualifiedname>fc::cin_buffer::buf</qualifiedname>
         <briefdescription>
         </briefdescription>
         <detaileddescription>
@@ -82,10 +88,11 @@
         <location file="libraries/fc/src/io/iostream.cpp" line="65" column="23" bodyfile="libraries/fc/src/io/iostream.cpp" bodystart="65" bodyend="-1"/>
       </memberdef>
       <memberdef kind="variable" id="structfc_1_1cin__buffer_1aaa627f4dfad728497f448d8f6d90febf" prot="public" static="no" mutable="no">
-        <type>uint64_t</type>
+        <type>volatile uint64_t</type>
         <definition>volatile uint64_t fc::cin_buffer::read_pos</definition>
         <argsstring></argsstring>
         <name>read_pos</name>
+        <qualifiedname>fc::cin_buffer::read_pos</qualifiedname>
         <briefdescription>
         </briefdescription>
         <detaileddescription>
@@ -99,6 +106,7 @@
         <definition>fc::thread fc::cin_buffer::cinthread</definition>
         <argsstring></argsstring>
         <name>cinthread</name>
+        <qualifiedname>fc::cin_buffer::cinthread</qualifiedname>
         <briefdescription>
         </briefdescription>
         <detaileddescription>
@@ -107,13 +115,14 @@
         </inbodydescription>
         <location file="libraries/fc/src/io/iostream.cpp" line="67" column="23" bodyfile="libraries/fc/src/io/iostream.cpp" bodystart="67" bodyend="-1"/>
       </memberdef>
-      </sectiondef>
-      <sectiondef kind="public-func">
+    </sectiondef>
+    <sectiondef kind="public-func">
       <memberdef kind="function" id="structfc_1_1cin__buffer_1ae119ce181041b3b7e94a83d668a48e88" prot="public" static="no" const="no" explicit="no" inline="yes" virt="non-virtual">
         <type></type>
         <definition>fc::cin_buffer::cin_buffer</definition>
         <argsstring>()</argsstring>
         <name>cin_buffer</name>
+        <qualifiedname>fc::cin_buffer::cin_buffer</qualifiedname>
         <briefdescription>
         </briefdescription>
         <detaileddescription>
@@ -127,6 +136,7 @@
         <definition>void fc::cin_buffer::read</definition>
         <argsstring>()</argsstring>
         <name>read</name>
+        <qualifiedname>fc::cin_buffer::read</qualifiedname>
         <briefdescription>
         </briefdescription>
         <detaileddescription>
@@ -135,25 +145,44 @@
         </inbodydescription>
         <location file="libraries/fc/src/io/iostream.cpp" line="22" column="14" bodyfile="libraries/fc/src/io/iostream.cpp" bodystart="22" bodyend="57"/>
       </memberdef>
-      </sectiondef>
+    </sectiondef>
     <briefdescription>
     </briefdescription>
     <detaileddescription>
     </detaileddescription>
     <collaborationgraph>
-      <node id="2">
-        <label>fc::thread</label>
-        <link refid="classfc_1_1thread"/>
-      </node>
       <node id="1">
         <label>fc::cin_buffer</label>
         <link refid="structfc_1_1cin__buffer"/>
         <childnode refid="2" relation="usage">
+          <edgelabel>read_ready</edgelabel>
+          <edgelabel>write_ready</edgelabel>
+        </childnode>
+        <childnode refid="5" relation="usage">
           <edgelabel>cinthread</edgelabel>
         </childnode>
       </node>
+      <node id="2">
+        <label>fc::promise&lt; void &gt;</label>
+        <link refid="classfc_1_1promise_3_01void_01_4"/>
+        <childnode refid="3" relation="public-inheritance">
+        </childnode>
+      </node>
+      <node id="3">
+        <label>fc::promise_base</label>
+        <link refid="classfc_1_1promise__base"/>
+        <childnode refid="4" relation="public-inheritance">
+        </childnode>
+      </node>
+      <node id="5">
+        <label>fc::thread</label>
+        <link refid="classfc_1_1thread"/>
+      </node>
+      <node id="4">
+        <label>std::enable_shared_from_this&lt; promise_base &gt;</label>
+      </node>
     </collaborationgraph>
-    <location file="libraries/fc/src/io/iostream.cpp" line="16" column="19" bodyfile="libraries/fc/src/io/iostream.cpp" bodystart="16" bodyend="68"/>
+    <location file="libraries/fc/src/io/iostream.cpp" line="16" column="3" bodyfile="libraries/fc/src/io/iostream.cpp" bodystart="16" bodyend="68"/>
     <listofallmembers>
       <member refid="structfc_1_1cin__buffer_1a455fb59b51a7f05a2dfaa9880efe7532" prot="public" virt="non-virtual"><scope>fc::cin_buffer</scope><name>buf</name></member>
       <member refid="structfc_1_1cin__buffer_1ae119ce181041b3b7e94a83d668a48e88" prot="public" virt="non-virtual"><scope>fc::cin_buffer</scope><name>cin_buffer</name></member>

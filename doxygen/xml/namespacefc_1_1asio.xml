@@ -1,5 +1,5 @@
 <?xml version='1.0' encoding='UTF-8' standalone='no'?>
-<doxygen xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="compound.xsd" version="1.8.17">
+<doxygen xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="compound.xsd" version="1.9.8" xml:lang="en-US">
   <compounddef id="namespacefc_1_1asio" kind="namespace" language="C++">
     <compoundname>fc::asio</compoundname>
     <innerclass refid="classfc_1_1asio_1_1default__io__service__scope" prot="public">fc::asio::default_io_service_scope</innerclass>
@@ -8,12 +8,13 @@
     <innernamespace refid="namespacefc_1_1asio_1_1detail">fc::asio::detail</innernamespace>
     <innernamespace refid="namespacefc_1_1asio_1_1tcp">fc::asio::tcp</innernamespace>
     <innernamespace refid="namespacefc_1_1asio_1_1udp">fc::asio::udp</innernamespace>
-      <sectiondef kind="func">
+    <sectiondef kind="func">
       <memberdef kind="function" id="namespacefc_1_1asio_1a25f142c1704b75ed97e1106a9c29f4b5" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
         <type>boost::asio::io_service &amp;</type>
         <definition>boost::asio::io_service &amp; fc::asio::default_io_service</definition>
         <argsstring>()</argsstring>
         <name>default_io_service</name>
+        <qualifiedname>fc::asio::default_io_service</qualifiedname>
         <briefdescription>
         </briefdescription>
         <detaileddescription>
@@ -38,6 +39,7 @@ This IO service is automatically running in its own thread to service asynchrono
         <definition>size_t fc::asio::read</definition>
         <argsstring>(AsyncReadStream &amp;s, const MutableBufferSequence &amp;buf)</argsstring>
         <name>read</name>
+        <qualifiedname>fc::asio::read</qualifiedname>
         <param>
           <type>AsyncReadStream &amp;</type>
           <declname>s</declname>
@@ -60,7 +62,7 @@ This IO service is automatically running in its own thread to service asynchrono
         </inbodydescription>
         <location file="libraries/fc/include/fc/asio.hpp" line="103" column="12" bodyfile="libraries/fc/include/fc/asio.hpp" bodystart="103" bodyend="107"/>
       </memberdef>
-      <memberdef kind="function" id="namespacefc_1_1asio_1aebe137701d4d69e5896882575791cb9e" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+      <memberdef kind="function" id="namespacefc_1_1asio_1adbdbd46c87311835029f2058ca41f0c6" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
         <templateparamlist>
           <param>
             <type>typename AsyncReadStream</type>
@@ -70,9 +72,10 @@ This IO service is automatically running in its own thread to service asynchrono
           </param>
         </templateparamlist>
         <type><ref refid="classfc_1_1future" kindref="compound">future</ref>&lt; size_t &gt;</type>
-        <definition>future&lt;size_t&gt; fc::asio::read_some</definition>
+        <definition>future&lt; size_t &gt; fc::asio::read_some</definition>
         <argsstring>(AsyncReadStream &amp;s, const MutableBufferSequence &amp;buf)</argsstring>
         <name>read_some</name>
+        <qualifiedname>fc::asio::read_some</qualifiedname>
         <param>
           <type>AsyncReadStream &amp;</type>
           <declname>s</declname>
@@ -95,16 +98,17 @@ This IO service is automatically running in its own thread to service asynchrono
         </inbodydescription>
         <location file="libraries/fc/include/fc/asio.hpp" line="122" column="12" bodyfile="libraries/fc/include/fc/asio.hpp" bodystart="122" bodyend="127"/>
       </memberdef>
-      <memberdef kind="function" id="namespacefc_1_1asio_1a94ca4a2337ac514fa496b796ad24a8fe" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+      <memberdef kind="function" id="namespacefc_1_1asio_1ae324b7f54a5202f741aa5d641af1d880" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
         <templateparamlist>
           <param>
             <type>typename AsyncReadStream</type>
           </param>
         </templateparamlist>
         <type><ref refid="classfc_1_1future" kindref="compound">future</ref>&lt; size_t &gt;</type>
-        <definition>future&lt;size_t&gt; fc::asio::read_some</definition>
+        <definition>future&lt; size_t &gt; fc::asio::read_some</definition>
         <argsstring>(AsyncReadStream &amp;s, char *buffer, size_t length, size_t offset=0)</argsstring>
         <name>read_some</name>
+        <qualifiedname>fc::asio::read_some</qualifiedname>
         <param>
           <type>AsyncReadStream &amp;</type>
           <declname>s</declname>
@@ -130,16 +134,17 @@ This IO service is automatically running in its own thread to service asynchrono
         </inbodydescription>
         <location file="libraries/fc/include/fc/asio.hpp" line="130" column="12" bodyfile="libraries/fc/include/fc/asio.hpp" bodystart="130" bodyend="136"/>
       </memberdef>
-      <memberdef kind="function" id="namespacefc_1_1asio_1a2c20b1570e884b68abce55d077cff007" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+      <memberdef kind="function" id="namespacefc_1_1asio_1aa30bede50a62fd24aa148e44e8e235b1" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
         <templateparamlist>
           <param>
             <type>typename AsyncReadStream</type>
           </param>
         </templateparamlist>
         <type><ref refid="classfc_1_1future" kindref="compound">future</ref>&lt; size_t &gt;</type>
-        <definition>future&lt;size_t&gt; fc::asio::read_some</definition>
+        <definition>future&lt; size_t &gt; fc::asio::read_some</definition>
         <argsstring>(AsyncReadStream &amp;s, const std::shared_ptr&lt; char &gt; &amp;buffer, size_t length, size_t offset)</argsstring>
         <name>read_some</name>
+        <qualifiedname>fc::asio::read_some</qualifiedname>
         <param>
           <type>AsyncReadStream &amp;</type>
           <declname>s</declname>
@@ -177,6 +182,7 @@ This IO service is automatically running in its own thread to service asynchrono
         <definition>void fc::asio::async_read_some</definition>
         <argsstring>(AsyncReadStream &amp;s, const MutableBufferSequence &amp;buf, promise&lt; size_t &gt;::ptr completion_promise)</argsstring>
         <name>async_read_some</name>
+        <qualifiedname>fc::asio::async_read_some</qualifiedname>
         <param>
           <type>AsyncReadStream &amp;</type>
           <declname>s</declname>
@@ -207,6 +213,7 @@ This IO service is automatically running in its own thread to service asynchrono
         <definition>void fc::asio::async_read_some</definition>
         <argsstring>(AsyncReadStream &amp;s, char *buffer, size_t length, promise&lt; size_t &gt;::ptr completion_promise)</argsstring>
         <name>async_read_some</name>
+        <qualifiedname>fc::asio::async_read_some</qualifiedname>
         <param>
           <type>AsyncReadStream &amp;</type>
           <declname>s</declname>
@@ -241,6 +248,7 @@ This IO service is automatically running in its own thread to service asynchrono
         <definition>void fc::asio::async_read_some</definition>
         <argsstring>(AsyncReadStream &amp;s, const std::shared_ptr&lt; char &gt; &amp;buffer, size_t length, size_t offset, promise&lt; size_t &gt;::ptr completion_promise)</argsstring>
         <name>async_read_some</name>
+        <qualifiedname>fc::asio::async_read_some</qualifiedname>
         <param>
           <type>AsyncReadStream &amp;</type>
           <declname>s</declname>
@@ -279,6 +287,7 @@ This IO service is automatically running in its own thread to service asynchrono
         <definition>size_t fc::asio::read_some</definition>
         <argsstring>(AsyncReadStream &amp;s, boost::asio::streambuf &amp;buf)</argsstring>
         <name>read_some</name>
+        <qualifiedname>fc::asio::read_some</qualifiedname>
         <param>
           <type>AsyncReadStream &amp;</type>
           <declname>s</declname>
@@ -308,6 +317,7 @@ This IO service is automatically running in its own thread to service asynchrono
         <definition>size_t fc::asio::write</definition>
         <argsstring>(AsyncWriteStream &amp;s, const ConstBufferSequence &amp;buf)</argsstring>
         <name>write</name>
+        <qualifiedname>fc::asio::write</qualifiedname>
         <param>
           <type>AsyncWriteStream &amp;</type>
           <declname>s</declname>
@@ -328,7 +338,7 @@ This IO service is automatically running in its own thread to service asynchrono
         </inbodydescription>
         <location file="libraries/fc/include/fc/asio.hpp" line="180" column="12" bodyfile="libraries/fc/include/fc/asio.hpp" bodystart="180" bodyend="184"/>
       </memberdef>
-      <memberdef kind="function" id="namespacefc_1_1asio_1a4343b53ca01ef5c71c49d80d1861cd0e" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+      <memberdef kind="function" id="namespacefc_1_1asio_1a29260cd6d2eb5ccdd8521450a9aea950" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
         <templateparamlist>
           <param>
             <type>typename AsyncWriteStream</type>
@@ -338,9 +348,10 @@ This IO service is automatically running in its own thread to service asynchrono
           </param>
         </templateparamlist>
         <type><ref refid="classfc_1_1future" kindref="compound">future</ref>&lt; size_t &gt;</type>
-        <definition>future&lt;size_t&gt; fc::asio::write_some</definition>
+        <definition>future&lt; size_t &gt; fc::asio::write_some</definition>
         <argsstring>(AsyncWriteStream &amp;s, const ConstBufferSequence &amp;buf)</argsstring>
         <name>write_some</name>
+        <qualifiedname>fc::asio::write_some</qualifiedname>
         <param>
           <type>AsyncWriteStream &amp;</type>
           <declname>s</declname>
@@ -363,16 +374,17 @@ This IO service is automatically running in its own thread to service asynchrono
         </inbodydescription>
         <location file="libraries/fc/include/fc/asio.hpp" line="192" column="12" bodyfile="libraries/fc/include/fc/asio.hpp" bodystart="192" bodyend="196"/>
       </memberdef>
-      <memberdef kind="function" id="namespacefc_1_1asio_1acb0c69f6ef665be667cfba8ba73978e2" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+      <memberdef kind="function" id="namespacefc_1_1asio_1aa18e071424831eb30793346f18e07503" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
         <templateparamlist>
           <param>
             <type>typename AsyncWriteStream</type>
           </param>
         </templateparamlist>
         <type><ref refid="classfc_1_1future" kindref="compound">future</ref>&lt; size_t &gt;</type>
-        <definition>future&lt;size_t&gt; fc::asio::write_some</definition>
+        <definition>future&lt; size_t &gt; fc::asio::write_some</definition>
         <argsstring>(AsyncWriteStream &amp;s, const char *buffer, size_t length, size_t offset=0)</argsstring>
         <name>write_some</name>
+        <qualifiedname>fc::asio::write_some</qualifiedname>
         <param>
           <type>AsyncWriteStream &amp;</type>
           <declname>s</declname>
@@ -398,16 +410,17 @@ This IO service is automatically running in its own thread to service asynchrono
         </inbodydescription>
         <location file="libraries/fc/include/fc/asio.hpp" line="199" column="12" bodyfile="libraries/fc/include/fc/asio.hpp" bodystart="199" bodyend="204"/>
       </memberdef>
-      <memberdef kind="function" id="namespacefc_1_1asio_1a99ea0588c232f80a5381b65ef77a69a2" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+      <memberdef kind="function" id="namespacefc_1_1asio_1a29d792cdae482283da3832c2321441f5" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
         <templateparamlist>
           <param>
             <type>typename AsyncWriteStream</type>
           </param>
         </templateparamlist>
         <type><ref refid="classfc_1_1future" kindref="compound">future</ref>&lt; size_t &gt;</type>
-        <definition>future&lt;size_t&gt; fc::asio::write_some</definition>
+        <definition>future&lt; size_t &gt; fc::asio::write_some</definition>
         <argsstring>(AsyncWriteStream &amp;s, const std::shared_ptr&lt; const char &gt; &amp;buffer, size_t length, size_t offset)</argsstring>
         <name>write_some</name>
+        <qualifiedname>fc::asio::write_some</qualifiedname>
         <param>
           <type>AsyncWriteStream &amp;</type>
           <declname>s</declname>
@@ -445,6 +458,7 @@ This IO service is automatically running in its own thread to service asynchrono
         <definition>void fc::asio::async_write_some</definition>
         <argsstring>(AsyncWriteStream &amp;s, const ConstBufferSequence &amp;buf, promise&lt; size_t &gt;::ptr completion_promise)</argsstring>
         <name>async_write_some</name>
+        <qualifiedname>fc::asio::async_write_some</qualifiedname>
         <param>
           <type>AsyncWriteStream &amp;</type>
           <declname>s</declname>
@@ -481,6 +495,7 @@ This IO service is automatically running in its own thread to service asynchrono
         <definition>void fc::asio::async_write_some</definition>
         <argsstring>(AsyncWriteStream &amp;s, const char *buffer, size_t length, promise&lt; size_t &gt;::ptr completion_promise)</argsstring>
         <name>async_write_some</name>
+        <qualifiedname>fc::asio::async_write_some</qualifiedname>
         <param>
           <type>AsyncWriteStream &amp;</type>
           <declname>s</declname>
@@ -515,6 +530,7 @@ This IO service is automatically running in its own thread to service asynchrono
         <definition>void fc::asio::async_write_some</definition>
         <argsstring>(AsyncWriteStream &amp;s, const std::shared_ptr&lt; const char &gt; &amp;buffer, size_t length, size_t offset, promise&lt; size_t &gt;::ptr completion_promise)</argsstring>
         <name>async_write_some</name>
+        <qualifiedname>fc::asio::async_write_some</qualifiedname>
         <param>
           <type>AsyncWriteStream &amp;</type>
           <declname>s</declname>
@@ -543,12 +559,12 @@ This IO service is automatically running in its own thread to service asynchrono
         </inbodydescription>
         <location file="libraries/fc/include/fc/asio.hpp" line="232" column="10" bodyfile="libraries/fc/include/fc/asio.hpp" bodystart="232" bodyend="236"/>
       </memberdef>
-      </sectiondef>
+    </sectiondef>
     <briefdescription>
 <para>defines fc wrappers for boost::asio functions. </para>
     </briefdescription>
     <detaileddescription>
     </detaileddescription>
-    <location file="libraries/fc/include/fc/asio.hpp" line="16" column="14"/>
+    <location file="libraries/fc/include/fc/asio.hpp" line="16" column="1"/>
   </compounddef>
 </doxygen>

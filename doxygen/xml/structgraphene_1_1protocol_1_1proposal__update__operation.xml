@@ -1,16 +1,17 @@
 <?xml version='1.0' encoding='UTF-8' standalone='no'?>
-<doxygen xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="compound.xsd" version="1.8.17">
+<doxygen xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="compound.xsd" version="1.9.8" xml:lang="en-US">
   <compounddef id="structgraphene_1_1protocol_1_1proposal__update__operation" kind="struct" language="C++" prot="public">
     <compoundname>graphene::protocol::proposal_update_operation</compoundname>
     <basecompoundref refid="structgraphene_1_1protocol_1_1base__operation" prot="public" virt="non-virtual">graphene::protocol::base_operation</basecompoundref>
     <includes refid="proposal_8hpp" local="no">proposal.hpp</includes>
     <innerclass refid="structgraphene_1_1protocol_1_1proposal__update__operation_1_1fee__params__t" prot="public">graphene::protocol::proposal_update_operation::fee_params_t</innerclass>
-      <sectiondef kind="public-attrib">
+    <sectiondef kind="public-attrib">
       <memberdef kind="variable" id="structgraphene_1_1protocol_1_1proposal__update__operation_1a539fbd9b131d17dd9cc12480c3108846" prot="public" static="no" mutable="no">
         <type>account_id_type</type>
         <definition>account_id_type graphene::protocol::proposal_update_operation::fee_paying_account</definition>
         <argsstring></argsstring>
         <name>fee_paying_account</name>
+        <qualifiedname>graphene::protocol::proposal_update_operation::fee_paying_account</qualifiedname>
         <briefdescription>
         </briefdescription>
         <detaileddescription>
@@ -24,6 +25,7 @@
         <definition>asset graphene::protocol::proposal_update_operation::fee</definition>
         <argsstring></argsstring>
         <name>fee</name>
+        <qualifiedname>graphene::protocol::proposal_update_operation::fee</qualifiedname>
         <briefdescription>
         </briefdescription>
         <detaileddescription>
@@ -37,6 +39,7 @@
         <definition>proposal_id_type graphene::protocol::proposal_update_operation::proposal</definition>
         <argsstring></argsstring>
         <name>proposal</name>
+        <qualifiedname>graphene::protocol::proposal_update_operation::proposal</qualifiedname>
         <briefdescription>
         </briefdescription>
         <detaileddescription>
@@ -50,6 +53,7 @@
         <definition>flat_set&lt;account_id_type&gt; graphene::protocol::proposal_update_operation::active_approvals_to_add</definition>
         <argsstring></argsstring>
         <name>active_approvals_to_add</name>
+        <qualifiedname>graphene::protocol::proposal_update_operation::active_approvals_to_add</qualifiedname>
         <briefdescription>
         </briefdescription>
         <detaileddescription>
@@ -63,6 +67,7 @@
         <definition>flat_set&lt;account_id_type&gt; graphene::protocol::proposal_update_operation::active_approvals_to_remove</definition>
         <argsstring></argsstring>
         <name>active_approvals_to_remove</name>
+        <qualifiedname>graphene::protocol::proposal_update_operation::active_approvals_to_remove</qualifiedname>
         <briefdescription>
         </briefdescription>
         <detaileddescription>
@@ -76,6 +81,7 @@
         <definition>flat_set&lt;account_id_type&gt; graphene::protocol::proposal_update_operation::owner_approvals_to_add</definition>
         <argsstring></argsstring>
         <name>owner_approvals_to_add</name>
+        <qualifiedname>graphene::protocol::proposal_update_operation::owner_approvals_to_add</qualifiedname>
         <briefdescription>
         </briefdescription>
         <detaileddescription>
@@ -89,6 +95,7 @@
         <definition>flat_set&lt;account_id_type&gt; graphene::protocol::proposal_update_operation::owner_approvals_to_remove</definition>
         <argsstring></argsstring>
         <name>owner_approvals_to_remove</name>
+        <qualifiedname>graphene::protocol::proposal_update_operation::owner_approvals_to_remove</qualifiedname>
         <briefdescription>
         </briefdescription>
         <detaileddescription>
@@ -102,6 +109,7 @@
         <definition>flat_set&lt;public_key_type&gt; graphene::protocol::proposal_update_operation::key_approvals_to_add</definition>
         <argsstring></argsstring>
         <name>key_approvals_to_add</name>
+        <qualifiedname>graphene::protocol::proposal_update_operation::key_approvals_to_add</qualifiedname>
         <briefdescription>
         </briefdescription>
         <detaileddescription>
@@ -115,6 +123,7 @@
         <definition>flat_set&lt;public_key_type&gt; graphene::protocol::proposal_update_operation::key_approvals_to_remove</definition>
         <argsstring></argsstring>
         <name>key_approvals_to_remove</name>
+        <qualifiedname>graphene::protocol::proposal_update_operation::key_approvals_to_remove</qualifiedname>
         <briefdescription>
         </briefdescription>
         <detaileddescription>
@@ -128,6 +137,7 @@
         <definition>extensions_type graphene::protocol::proposal_update_operation::extensions</definition>
         <argsstring></argsstring>
         <name>extensions</name>
+        <qualifiedname>graphene::protocol::proposal_update_operation::extensions</qualifiedname>
         <briefdescription>
         </briefdescription>
         <detaileddescription>
@@ -136,13 +146,14 @@
         </inbodydescription>
         <location file="libraries/protocol/include/graphene/protocol/proposal.hpp" line="135" column="34" bodyfile="libraries/protocol/include/graphene/protocol/proposal.hpp" bodystart="135" bodyend="-1"/>
       </memberdef>
-      </sectiondef>
-      <sectiondef kind="public-func">
+    </sectiondef>
+    <sectiondef kind="public-func">
       <memberdef kind="function" id="structgraphene_1_1protocol_1_1proposal__update__operation_1a4fe69bcd2533f788abc3bb951b34803c" prot="public" static="no" const="yes" explicit="no" inline="yes" virt="non-virtual">
         <type>account_id_type</type>
         <definition>account_id_type graphene::protocol::proposal_update_operation::fee_payer</definition>
         <argsstring>() const</argsstring>
         <name>fee_payer</name>
+        <qualifiedname>graphene::protocol::proposal_update_operation::fee_payer</qualifiedname>
         <briefdescription>
         </briefdescription>
         <detaileddescription>
@@ -156,6 +167,7 @@
         <definition>void graphene::protocol::proposal_update_operation::validate</definition>
         <argsstring>() const</argsstring>
         <name>validate</name>
+        <qualifiedname>graphene::protocol::proposal_update_operation::validate</qualifiedname>
         <reimplements refid="structgraphene_1_1protocol_1_1base__operation_1a23d617a6fa0921d3f5b51dd5167e7a29">validate</reimplements>
         <briefdescription>
         </briefdescription>
@@ -170,6 +182,7 @@
         <definition>share_type graphene::protocol::proposal_update_operation::calculate_fee</definition>
         <argsstring>(const fee_params_t &amp;k) const</argsstring>
         <name>calculate_fee</name>
+        <qualifiedname>graphene::protocol::proposal_update_operation::calculate_fee</qualifiedname>
         <param>
           <type>const <ref refid="structgraphene_1_1protocol_1_1proposal__update__operation_1_1fee__params__t" kindref="compound">fee_params_t</ref> &amp;</type>
           <declname>k</declname>
@@ -187,6 +200,7 @@
         <definition>void graphene::protocol::proposal_update_operation::get_required_authorities</definition>
         <argsstring>(vector&lt; authority &gt; &amp;) const</argsstring>
         <name>get_required_authorities</name>
+        <qualifiedname>graphene::protocol::proposal_update_operation::get_required_authorities</qualifiedname>
         <reimplements refid="structgraphene_1_1protocol_1_1base__operation_1aabc48ce97877c67ff560b94284a7c0bb">get_required_authorities</reimplements>
         <param>
           <type>vector&lt; <ref refid="structgraphene_1_1protocol_1_1authority" kindref="compound">authority</ref> &gt; &amp;</type>
@@ -205,6 +219,7 @@
         <definition>void graphene::protocol::proposal_update_operation::get_required_active_authorities</definition>
         <argsstring>(flat_set&lt; account_id_type &gt; &amp;) const</argsstring>
         <name>get_required_active_authorities</name>
+        <qualifiedname>graphene::protocol::proposal_update_operation::get_required_active_authorities</qualifiedname>
         <reimplements refid="structgraphene_1_1protocol_1_1base__operation_1a89ed7c6e7da93cd99bb41bc8d7e2627b">get_required_active_authorities</reimplements>
         <param>
           <type>flat_set&lt; account_id_type &gt; &amp;</type>
@@ -223,6 +238,7 @@
         <definition>void graphene::protocol::proposal_update_operation::get_required_owner_authorities</definition>
         <argsstring>(flat_set&lt; account_id_type &gt; &amp;) const</argsstring>
         <name>get_required_owner_authorities</name>
+        <qualifiedname>graphene::protocol::proposal_update_operation::get_required_owner_authorities</qualifiedname>
         <reimplements refid="structgraphene_1_1protocol_1_1base__operation_1a3251978e7bd0bb2f2fa23bcea5dee95c">get_required_owner_authorities</reimplements>
         <param>
           <type>flat_set&lt; account_id_type &gt; &amp;</type>
@@ -236,7 +252,7 @@
         </inbodydescription>
         <location file="libraries/protocol/include/graphene/protocol/proposal.hpp" line="142" column="12" bodyfile="libraries/protocol/proposal.cpp" bodystart="103" bodyend="107"/>
       </memberdef>
-      </sectiondef>
+    </sectiondef>
     <briefdescription>
 <para>The <ref refid="structgraphene_1_1protocol_1_1proposal__update__operation" kindref="compound">proposal_update_operation</ref> updates an existing transaction proposal. </para>
     </briefdescription>
@@ -247,72 +263,72 @@
 <para>If an account&apos;s owner and active authority are both required, only the owner authority may approve. An attempt to add or remove active authority approval to such a proposal will fail. </para>
     </detaileddescription>
     <inheritancegraph>
+      <node id="2">
+        <label>graphene::protocol::base_operation</label>
+        <link refid="structgraphene_1_1protocol_1_1base__operation"/>
+      </node>
       <node id="1">
         <label>graphene::protocol::proposal_update_operation</label>
         <link refid="structgraphene_1_1protocol_1_1proposal__update__operation"/>
         <childnode refid="2" relation="public-inheritance">
         </childnode>
       </node>
+    </inheritancegraph>
+    <collaborationgraph>
+      <node id="6">
+        <label>fc::safe_base&lt; T, &gt;</label>
+        <link refid="structfc_1_1safe__base"/>
+      </node>
+      <node id="7">
+        <label>flat_set&lt; account_id_type &gt;</label>
+      </node>
+      <node id="8">
+        <label>flat_set&lt; graphene::protocol::public_key_type &gt;</label>
+      </node>
+      <node id="3">
+        <label>account_id_type</label>
+      </node>
+      <node id="4">
+        <label>graphene::protocol::asset</label>
+        <link refid="structgraphene_1_1protocol_1_1asset"/>
+        <childnode refid="5" relation="usage">
+          <edgelabel>amount</edgelabel>
+        </childnode>
+      </node>
       <node id="2">
         <label>graphene::protocol::base_operation</label>
         <link refid="structgraphene_1_1protocol_1_1base__operation"/>
       </node>
-    </inheritancegraph>
-    <collaborationgraph>
       <node id="1">
         <label>graphene::protocol::proposal_update_operation</label>
         <link refid="structgraphene_1_1protocol_1_1proposal__update__operation"/>
         <childnode refid="2" relation="public-inheritance">
         </childnode>
         <childnode refid="3" relation="usage">
-          <edgelabel>fee</edgelabel>
-        </childnode>
-        <childnode refid="6" relation="usage">
           <edgelabel>fee_paying_account</edgelabel>
         </childnode>
+        <childnode refid="4" relation="usage">
+          <edgelabel>fee</edgelabel>
+        </childnode>
         <childnode refid="7" relation="usage">
-          <edgelabel>key_approvals_to_remove</edgelabel>
-          <edgelabel>key_approvals_to_add</edgelabel>
+          <edgelabel>active_approvals_to_add</edgelabel>
+          <edgelabel>active_approvals_to_remove</edgelabel>
+          <edgelabel>owner_approvals_to_add</edgelabel>
+          <edgelabel>owner_approvals_to_remove</edgelabel>
         </childnode>
         <childnode refid="8" relation="usage">
-          <edgelabel>owner_approvals_to_remove</edgelabel>
-          <edgelabel>owner_approvals_to_add</edgelabel>
-          <edgelabel>active_approvals_to_remove</edgelabel>
-          <edgelabel>active_approvals_to_add</edgelabel>
+          <edgelabel>key_approvals_to_add</edgelabel>
+          <edgelabel>key_approvals_to_remove</edgelabel>
         </childnode>
       </node>
       <node id="5">
-        <label>fc::safe_base&lt; int64_t &gt;</label>
-        <link refid="structfc_1_1safe__base"/>
-      </node>
-      <node id="6">
-        <label>account_id_type</label>
-      </node>
-      <node id="8">
-        <label>flat_set&lt; account_id_type &gt;</label>
-      </node>
-      <node id="4">
         <label>fc::safe&lt; int64_t &gt;</label>
         <link refid="structfc_1_1safe"/>
-        <childnode refid="5" relation="public-inheritance">
-        </childnode>
-      </node>
-      <node id="7">
-        <label>flat_set&lt; graphene::protocol::public_key_type &gt;</label>
-      </node>
-      <node id="2">
-        <label>graphene::protocol::base_operation</label>
-        <link refid="structgraphene_1_1protocol_1_1base__operation"/>
-      </node>
-      <node id="3">
-        <label>graphene::protocol::asset</label>
-        <link refid="structgraphene_1_1protocol_1_1asset"/>
-        <childnode refid="4" relation="usage">
-          <edgelabel>amount</edgelabel>
+        <childnode refid="6" relation="public-inheritance">
         </childnode>
       </node>
     </collaborationgraph>
-    <location file="libraries/protocol/include/graphene/protocol/proposal.hpp" line="120" column="1" bodyfile="libraries/protocol/include/graphene/protocol/proposal.hpp" bodystart="119" bodyend="143"/>
+    <location file="libraries/protocol/include/graphene/protocol/proposal.hpp" line="119" column="4" bodyfile="libraries/protocol/include/graphene/protocol/proposal.hpp" bodystart="120" bodyend="143"/>
     <listofallmembers>
       <member refid="structgraphene_1_1protocol_1_1proposal__update__operation_1a167de15b722b5ac6db562d71493e8ed4" prot="public" virt="non-virtual"><scope>graphene::protocol::proposal_update_operation</scope><name>active_approvals_to_add</name></member>
       <member refid="structgraphene_1_1protocol_1_1proposal__update__operation_1ae4fc08a41b13398be27528ca68112d1a" prot="public" virt="non-virtual"><scope>graphene::protocol::proposal_update_operation</scope><name>active_approvals_to_remove</name></member>

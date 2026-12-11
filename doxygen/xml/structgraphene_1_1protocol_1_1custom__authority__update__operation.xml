@@ -1,16 +1,17 @@
 <?xml version='1.0' encoding='UTF-8' standalone='no'?>
-<doxygen xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="compound.xsd" version="1.8.17">
+<doxygen xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="compound.xsd" version="1.9.8" xml:lang="en-US">
   <compounddef id="structgraphene_1_1protocol_1_1custom__authority__update__operation" kind="struct" language="C++" prot="public">
     <compoundname>graphene::protocol::custom_authority_update_operation</compoundname>
     <basecompoundref refid="structgraphene_1_1protocol_1_1base__operation" prot="public" virt="non-virtual">graphene::protocol::base_operation</basecompoundref>
     <includes refid="custom__authority_8hpp" local="no">custom_authority.hpp</includes>
     <innerclass refid="structgraphene_1_1protocol_1_1custom__authority__update__operation_1_1fee__params__t" prot="public">graphene::protocol::custom_authority_update_operation::fee_params_t</innerclass>
-      <sectiondef kind="public-attrib">
+    <sectiondef kind="public-attrib">
       <memberdef kind="variable" id="structgraphene_1_1protocol_1_1custom__authority__update__operation_1acf2226ff9a8913723cb543d0a741b936" prot="public" static="no" mutable="no">
         <type><ref refid="structgraphene_1_1protocol_1_1asset" kindref="compound">asset</ref></type>
         <definition>asset graphene::protocol::custom_authority_update_operation::fee</definition>
         <argsstring></argsstring>
         <name>fee</name>
+        <qualifiedname>graphene::protocol::custom_authority_update_operation::fee</qualifiedname>
         <briefdescription>
 <para>Operation fee. </para>
         </briefdescription>
@@ -25,6 +26,7 @@
         <definition>account_id_type graphene::protocol::custom_authority_update_operation::account</definition>
         <argsstring></argsstring>
         <name>account</name>
+        <qualifiedname>graphene::protocol::custom_authority_update_operation::account</qualifiedname>
         <briefdescription>
 <para>Account which owns the custom authority to update; also pays the fee. </para>
         </briefdescription>
@@ -39,6 +41,7 @@
         <definition>custom_authority_id_type graphene::protocol::custom_authority_update_operation::authority_to_update</definition>
         <argsstring></argsstring>
         <name>authority_to_update</name>
+        <qualifiedname>graphene::protocol::custom_authority_update_operation::authority_to_update</qualifiedname>
         <briefdescription>
 <para>ID of the custom authority to update. </para>
         </briefdescription>
@@ -53,6 +56,7 @@
         <definition>optional&lt;bool&gt; graphene::protocol::custom_authority_update_operation::new_enabled</definition>
         <argsstring></argsstring>
         <name>new_enabled</name>
+        <qualifiedname>graphene::protocol::custom_authority_update_operation::new_enabled</qualifiedname>
         <briefdescription>
 <para>Change to whether the custom authority is enabled or not. </para>
         </briefdescription>
@@ -67,6 +71,7 @@
         <definition>optional&lt;time_point_sec&gt; graphene::protocol::custom_authority_update_operation::new_valid_from</definition>
         <argsstring></argsstring>
         <name>new_valid_from</name>
+        <qualifiedname>graphene::protocol::custom_authority_update_operation::new_valid_from</qualifiedname>
         <briefdescription>
 <para>Change to the custom authority begin date. </para>
         </briefdescription>
@@ -81,6 +86,7 @@
         <definition>optional&lt;time_point_sec&gt; graphene::protocol::custom_authority_update_operation::new_valid_to</definition>
         <argsstring></argsstring>
         <name>new_valid_to</name>
+        <qualifiedname>graphene::protocol::custom_authority_update_operation::new_valid_to</qualifiedname>
         <briefdescription>
 <para>Change to the custom authority expiration date. </para>
         </briefdescription>
@@ -95,6 +101,7 @@
         <definition>optional&lt;authority&gt; graphene::protocol::custom_authority_update_operation::new_auth</definition>
         <argsstring></argsstring>
         <name>new_auth</name>
+        <qualifiedname>graphene::protocol::custom_authority_update_operation::new_auth</qualifiedname>
         <briefdescription>
 <para>Change to the authentication for the custom authority. </para>
         </briefdescription>
@@ -109,6 +116,7 @@
         <definition>flat_set&lt;uint16_t&gt; graphene::protocol::custom_authority_update_operation::restrictions_to_remove</definition>
         <argsstring></argsstring>
         <name>restrictions_to_remove</name>
+        <qualifiedname>graphene::protocol::custom_authority_update_operation::restrictions_to_remove</qualifiedname>
         <briefdescription>
 <para>Set of IDs of restrictions to remove. </para>
         </briefdescription>
@@ -123,6 +131,7 @@
         <definition>vector&lt;restriction&gt; graphene::protocol::custom_authority_update_operation::restrictions_to_add</definition>
         <argsstring></argsstring>
         <name>restrictions_to_add</name>
+        <qualifiedname>graphene::protocol::custom_authority_update_operation::restrictions_to_add</qualifiedname>
         <briefdescription>
 <para>Vector of new restrictions. </para>
         </briefdescription>
@@ -137,6 +146,7 @@
         <definition>extensions_type graphene::protocol::custom_authority_update_operation::extensions</definition>
         <argsstring></argsstring>
         <name>extensions</name>
+        <qualifiedname>graphene::protocol::custom_authority_update_operation::extensions</qualifiedname>
         <briefdescription>
         </briefdescription>
         <detaileddescription>
@@ -145,13 +155,14 @@
         </inbodydescription>
         <location file="libraries/protocol/include/graphene/protocol/custom_authority.hpp" line="95" column="23" bodyfile="libraries/protocol/include/graphene/protocol/custom_authority.hpp" bodystart="95" bodyend="-1"/>
       </memberdef>
-      </sectiondef>
-      <sectiondef kind="public-func">
+    </sectiondef>
+    <sectiondef kind="public-func">
       <memberdef kind="function" id="structgraphene_1_1protocol_1_1custom__authority__update__operation_1aa6a8102c164eeffd0a35070d94e47138" prot="public" static="no" const="yes" explicit="no" inline="yes" virt="non-virtual">
         <type>account_id_type</type>
         <definition>account_id_type graphene::protocol::custom_authority_update_operation::fee_payer</definition>
         <argsstring>() const</argsstring>
         <name>fee_payer</name>
+        <qualifiedname>graphene::protocol::custom_authority_update_operation::fee_payer</qualifiedname>
         <briefdescription>
         </briefdescription>
         <detaileddescription>
@@ -165,6 +176,7 @@
         <definition>void graphene::protocol::custom_authority_update_operation::validate</definition>
         <argsstring>() const</argsstring>
         <name>validate</name>
+        <qualifiedname>graphene::protocol::custom_authority_update_operation::validate</qualifiedname>
         <reimplements refid="structgraphene_1_1protocol_1_1base__operation_1a23d617a6fa0921d3f5b51dd5167e7a29">validate</reimplements>
         <briefdescription>
         </briefdescription>
@@ -179,6 +191,7 @@
         <definition>share_type graphene::protocol::custom_authority_update_operation::calculate_fee</definition>
         <argsstring>(const fee_params_t &amp;k) const</argsstring>
         <name>calculate_fee</name>
+        <qualifiedname>graphene::protocol::custom_authority_update_operation::calculate_fee</qualifiedname>
         <param>
           <type>const <ref refid="structgraphene_1_1protocol_1_1custom__authority__update__operation_1_1fee__params__t" kindref="compound">fee_params_t</ref> &amp;</type>
           <declname>k</declname>
@@ -191,36 +204,45 @@
         </inbodydescription>
         <location file="libraries/protocol/include/graphene/protocol/custom_authority.hpp" line="99" column="18" bodyfile="libraries/protocol/custom_authority.cpp" bodystart="61" bodyend="69"/>
       </memberdef>
-      </sectiondef>
+    </sectiondef>
     <briefdescription>
 <para>Update a custom authority. </para>
     </briefdescription>
     <detaileddescription>
     </detaileddescription>
     <inheritancegraph>
+      <node id="2">
+        <label>graphene::protocol::base_operation</label>
+        <link refid="structgraphene_1_1protocol_1_1base__operation"/>
+      </node>
       <node id="1">
         <label>graphene::protocol::custom_authority_update_operation</label>
         <link refid="structgraphene_1_1protocol_1_1custom__authority__update__operation"/>
         <childnode refid="2" relation="public-inheritance">
         </childnode>
       </node>
+    </inheritancegraph>
+    <collaborationgraph>
+      <node id="5">
+        <label>fc::safe_base&lt; T, &gt;</label>
+        <link refid="structfc_1_1safe__base"/>
+      </node>
+      <node id="10">
+        <label>flat_set&lt; uint16_t &gt;</label>
+      </node>
+      <node id="6">
+        <label>account_id_type</label>
+      </node>
+      <node id="3">
+        <label>graphene::protocol::asset</label>
+        <link refid="structgraphene_1_1protocol_1_1asset"/>
+        <childnode refid="4" relation="usage">
+          <edgelabel>amount</edgelabel>
+        </childnode>
+      </node>
       <node id="2">
         <label>graphene::protocol::base_operation</label>
         <link refid="structgraphene_1_1protocol_1_1base__operation"/>
-      </node>
-    </inheritancegraph>
-    <collaborationgraph>
-      <node id="11">
-        <label>fc::optional&lt; fc::time_point_sec &gt;</label>
-        <link refid="classfc_1_1optional"/>
-      </node>
-      <node id="5">
-        <label>fc::safe_base&lt; int64_t &gt;</label>
-        <link refid="structfc_1_1safe__base"/>
-      </node>
-      <node id="9">
-        <label>fc::optional&lt; bool &gt;</label>
-        <link refid="classfc_1_1optional"/>
       </node>
       <node id="1">
         <label>graphene::protocol::custom_authority_update_operation</label>
@@ -231,27 +253,36 @@
           <edgelabel>fee</edgelabel>
         </childnode>
         <childnode refid="6" relation="usage">
-          <edgelabel>new_auth</edgelabel>
-        </childnode>
-        <childnode refid="7" relation="usage">
           <edgelabel>account</edgelabel>
         </childnode>
+        <childnode refid="7" relation="usage">
+          <edgelabel>new_enabled</edgelabel>
+        </childnode>
         <childnode refid="8" relation="usage">
-          <edgelabel>restrictions_to_add</edgelabel>
+          <edgelabel>new_valid_from</edgelabel>
+          <edgelabel>new_valid_to</edgelabel>
         </childnode>
         <childnode refid="9" relation="usage">
-          <edgelabel>new_enabled</edgelabel>
+          <edgelabel>new_auth</edgelabel>
         </childnode>
         <childnode refid="10" relation="usage">
           <edgelabel>restrictions_to_remove</edgelabel>
         </childnode>
         <childnode refid="11" relation="usage">
-          <edgelabel>new_valid_to</edgelabel>
-          <edgelabel>new_valid_from</edgelabel>
+          <edgelabel>restrictions_to_add</edgelabel>
         </childnode>
       </node>
       <node id="7">
-        <label>account_id_type</label>
+        <label>fc::optional&lt; bool &gt;</label>
+        <link refid="classfc_1_1optional"/>
+      </node>
+      <node id="8">
+        <label>fc::optional&lt; fc::time_point_sec &gt;</label>
+        <link refid="classfc_1_1optional"/>
+      </node>
+      <node id="9">
+        <label>fc::optional&lt; graphene::protocol::authority &gt;</label>
+        <link refid="classfc_1_1optional"/>
       </node>
       <node id="4">
         <label>fc::safe&lt; int64_t &gt;</label>
@@ -259,29 +290,11 @@
         <childnode refid="5" relation="public-inheritance">
         </childnode>
       </node>
-      <node id="6">
-        <label>fc::optional&lt; graphene::protocol::authority &gt;</label>
-        <link refid="classfc_1_1optional"/>
-      </node>
-      <node id="2">
-        <label>graphene::protocol::base_operation</label>
-        <link refid="structgraphene_1_1protocol_1_1base__operation"/>
-      </node>
-      <node id="3">
-        <label>graphene::protocol::asset</label>
-        <link refid="structgraphene_1_1protocol_1_1asset"/>
-        <childnode refid="4" relation="usage">
-          <edgelabel>amount</edgelabel>
-        </childnode>
-      </node>
-      <node id="10">
-        <label>flat_set&lt; uint16_t &gt;</label>
-      </node>
-      <node id="8">
+      <node id="11">
         <label>vector&lt; graphene::protocol::restriction &gt;</label>
       </node>
     </collaborationgraph>
-    <location file="libraries/protocol/include/graphene/protocol/custom_authority.hpp" line="70" column="65" bodyfile="libraries/protocol/include/graphene/protocol/custom_authority.hpp" bodystart="70" bodyend="100"/>
+    <location file="libraries/protocol/include/graphene/protocol/custom_authority.hpp" line="70" column="4" bodyfile="libraries/protocol/include/graphene/protocol/custom_authority.hpp" bodystart="70" bodyend="100"/>
     <listofallmembers>
       <member refid="structgraphene_1_1protocol_1_1custom__authority__update__operation_1a96641c8c99fecbab8f211cb0533b2741" prot="public" virt="non-virtual"><scope>graphene::protocol::custom_authority_update_operation</scope><name>account</name></member>
       <member refid="structgraphene_1_1protocol_1_1custom__authority__update__operation_1a52949b87ee63fb7108d6920edc083129" prot="public" virt="non-virtual"><scope>graphene::protocol::custom_authority_update_operation</scope><name>authority_to_update</name></member>

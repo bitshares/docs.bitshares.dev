@@ -1,10 +1,10 @@
 <?xml version='1.0' encoding='UTF-8' standalone='no'?>
-<doxygen xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="compound.xsd" version="1.8.17">
+<doxygen xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="compound.xsd" version="1.9.8" xml:lang="en-US">
   <compounddef id="classgraphene_1_1app_1_1database__api__helper" kind="class" language="C++" prot="public">
     <compoundname>graphene::app::database_api_helper</compoundname>
     <derivedcompoundref refid="classgraphene_1_1app_1_1database__api__impl" prot="public" virt="non-virtual">graphene::app::database_api_impl</derivedcompoundref>
     <includes refid="database__api__helper_8hxx" local="no">database_api_helper.hxx</includes>
-      <sectiondef kind="user-defined">
+    <sectiondef kind="user-defined">
       <memberdef kind="function" id="classgraphene_1_1app_1_1database__api__helper_1ad90d7425bba21f237fc228b3351d6270" prot="public" static="no" const="yes" explicit="no" inline="yes" virt="non-virtual">
         <templateparamlist>
           <param>
@@ -15,6 +15,7 @@
         <definition>auto graphene::app::database_api_helper::make_tuple_if_multiple</definition>
         <argsstring>(X x) const</argsstring>
         <name>make_tuple_if_multiple</name>
+        <qualifiedname>graphene::app::database_api_helper::make_tuple_if_multiple</qualifiedname>
         <param>
           <type>X</type>
           <declname>x</declname>
@@ -40,6 +41,7 @@
         <definition>auto graphene::app::database_api_helper::make_tuple_if_multiple</definition>
         <argsstring>(X... x) const</argsstring>
         <name>make_tuple_if_multiple</name>
+        <qualifiedname>graphene::app::database_api_helper::make_tuple_if_multiple</qualifiedname>
         <param>
           <type>X...</type>
           <declname>x</declname>
@@ -62,6 +64,7 @@
         <definition>auto graphene::app::database_api_helper::call_end_or_upper_bound</definition>
         <argsstring>(const T &amp;t) const</argsstring>
         <name>call_end_or_upper_bound</name>
+        <qualifiedname>graphene::app::database_api_helper::call_end_or_upper_bound</qualifiedname>
         <param>
           <type>const T &amp;</type>
           <declname>t</declname>
@@ -89,6 +92,7 @@
         <definition>auto graphene::app::database_api_helper::call_end_or_upper_bound</definition>
         <argsstring>(const T &amp;t, X... x) const</argsstring>
         <name>call_end_or_upper_bound</name>
+        <qualifiedname>graphene::app::database_api_helper::call_end_or_upper_bound</qualifiedname>
         <param>
           <type>const T &amp;</type>
           <declname>t</declname>
@@ -105,7 +109,7 @@
         </inbodydescription>
         <location file="libraries/app/database_api_helper.hxx" line="61" column="9" bodyfile="libraries/app/database_api_helper.hxx" bodystart="61" bodyend="62"/>
       </memberdef>
-      <memberdef kind="function" id="classgraphene_1_1app_1_1database__api__helper_1a78bfa8142b4431eae91d450b87ca3af4" prot="public" static="no" const="yes" explicit="no" inline="yes" virt="non-virtual">
+      <memberdef kind="function" id="classgraphene_1_1app_1_1database__api__helper_1ad4eafd8da95817b531e07616478c540f" prot="public" static="no" const="yes" explicit="no" inline="yes" virt="non-virtual">
         <templateparamlist>
           <param>
             <type>typename OBJ_TYPE</type>
@@ -126,9 +130,10 @@
           </param>
         </templateparamlist>
         <type>vector&lt; OBJ_TYPE &gt;</type>
-        <definition>vector&lt;OBJ_TYPE&gt; graphene::app::database_api_helper::get_objects_by_x</definition>
+        <definition>vector&lt; OBJ_TYPE &gt; graphene::app::database_api_helper::get_objects_by_x</definition>
         <argsstring>(T application_options::*app_opt_member_ptr, const INDEX_TYPE &amp;idx, const optional&lt; uint32_t &gt; &amp;olimit, const optional&lt; OBJ_ID_TYPE &gt; &amp;ostart_id, X... x) const</argsstring>
         <name>get_objects_by_x</name>
+        <qualifiedname>graphene::app::database_api_helper::get_objects_by_x</qualifiedname>
         <param>
           <type>T application_options::*</type>
           <declname>app_opt_member_ptr</declname>
@@ -157,13 +162,14 @@
         </inbodydescription>
         <location file="libraries/app/database_api_helper.hxx" line="65" column="11" bodyfile="libraries/app/database_api_helper.hxx" bodystart="65" bodyend="95"/>
       </memberdef>
-      </sectiondef>
-      <sectiondef kind="public-attrib">
+    </sectiondef>
+    <sectiondef kind="public-attrib">
       <memberdef kind="variable" id="classgraphene_1_1app_1_1database__api__helper_1a5d29c9ad82ecfbb2a9ab6b4d2fb4e313" prot="public" static="no" mutable="no">
         <type><ref refid="classgraphene_1_1chain_1_1database" kindref="compound">graphene::chain::database</ref> &amp;</type>
         <definition>graphene::chain::database&amp; graphene::app::database_api_helper::_db</definition>
         <argsstring></argsstring>
         <name>_db</name>
+        <qualifiedname>graphene::app::database_api_helper::_db</qualifiedname>
         <briefdescription>
         </briefdescription>
         <detaileddescription>
@@ -177,6 +183,7 @@
         <definition>const application_options* graphene::app::database_api_helper::_app_options</definition>
         <argsstring></argsstring>
         <name>_app_options</name>
+        <qualifiedname>graphene::app::database_api_helper::_app_options</qualifiedname>
         <initializer>= nullptr</initializer>
         <briefdescription>
         </briefdescription>
@@ -186,13 +193,14 @@
         </inbodydescription>
         <location file="libraries/app/database_api_helper.hxx" line="36" column="30" bodyfile="libraries/app/database_api_helper.hxx" bodystart="36" bodyend="-1"/>
       </memberdef>
-      </sectiondef>
-      <sectiondef kind="public-func">
+    </sectiondef>
+    <sectiondef kind="public-func">
       <memberdef kind="function" id="classgraphene_1_1app_1_1database__api__helper_1a57f872ba11b3e28e7636545ef0728094" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
         <type></type>
         <definition>graphene::app::database_api_helper::database_api_helper</definition>
         <argsstring>(graphene::chain::database &amp;db, const application_options *app_options)</argsstring>
         <name>database_api_helper</name>
+        <qualifiedname>graphene::app::database_api_helper::database_api_helper</qualifiedname>
         <param>
           <type><ref refid="classgraphene_1_1chain_1_1database" kindref="compound">graphene::chain::database</ref> &amp;</type>
           <declname>db</declname>
@@ -214,6 +222,7 @@
         <definition>graphene::app::database_api_helper::database_api_helper</definition>
         <argsstring>(const graphene::app::application &amp;app)</argsstring>
         <name>database_api_helper</name>
+        <qualifiedname>graphene::app::database_api_helper::database_api_helper</qualifiedname>
         <param>
           <type>const <ref refid="classgraphene_1_1app_1_1application" kindref="compound">graphene::app::application</ref> &amp;</type>
           <declname>app</declname>
@@ -231,6 +240,7 @@
         <definition>const account_object * graphene::app::database_api_helper::get_account_from_string</definition>
         <argsstring>(const std::string &amp;name_or_id, bool throw_if_not_found=true) const</argsstring>
         <name>get_account_from_string</name>
+        <qualifiedname>graphene::app::database_api_helper::get_account_from_string</qualifiedname>
         <param>
           <type>const std::string &amp;</type>
           <declname>name_or_id</declname>
@@ -253,6 +263,7 @@
         <definition>const asset_object * graphene::app::database_api_helper::get_asset_from_string</definition>
         <argsstring>(const std::string &amp;symbol_or_id, bool throw_if_not_found=true) const</argsstring>
         <name>get_asset_from_string</name>
+        <qualifiedname>graphene::app::database_api_helper::get_asset_from_string</qualifiedname>
         <param>
           <type>const std::string &amp;</type>
           <declname>symbol_or_id</declname>
@@ -270,64 +281,64 @@
         </inbodydescription>
         <location file="libraries/app/database_api_helper.hxx" line="43" column="23" bodyfile="libraries/app/database_api.cpp" bodystart="3068" bodyend="3092"/>
       </memberdef>
-      </sectiondef>
+    </sectiondef>
     <briefdescription>
     </briefdescription>
     <detaileddescription>
     </detaileddescription>
     <inheritancegraph>
+      <node id="1">
+        <label>graphene::app::database_api_helper</label>
+        <link refid="classgraphene_1_1app_1_1database__api__helper"/>
+      </node>
       <node id="2">
         <label>graphene::app::database_api_impl</label>
         <link refid="classgraphene_1_1app_1_1database__api__impl"/>
         <childnode refid="1" relation="public-inheritance">
         </childnode>
       </node>
-      <node id="1">
-        <label>graphene::app::database_api_helper</label>
-        <link refid="classgraphene_1_1app_1_1database__api__helper"/>
-      </node>
     </inheritancegraph>
     <collaborationgraph>
-      <node id="6">
+      <node id="5">
         <label>fc::time_point_sec</label>
         <link refid="classfc_1_1time__point__sec"/>
       </node>
-      <node id="4">
-        <label>graphene::db::object_database</label>
-        <link refid="classgraphene_1_1db_1_1object__database"/>
-        <childnode refid="5" relation="usage">
-          <edgelabel>_undo_db</edgelabel>
-        </childnode>
-      </node>
-      <node id="2">
+      <node id="6">
         <label>graphene::app::application_options</label>
         <link refid="classgraphene_1_1app_1_1application__options"/>
-      </node>
-      <node id="3">
-        <label>graphene::chain::database</label>
-        <link refid="classgraphene_1_1chain_1_1database"/>
-        <childnode refid="4" relation="public-inheritance">
-        </childnode>
-        <childnode refid="6" relation="usage">
-          <edgelabel>_current_block_time</edgelabel>
-        </childnode>
       </node>
       <node id="1">
         <label>graphene::app::database_api_helper</label>
         <link refid="classgraphene_1_1app_1_1database__api__helper"/>
         <childnode refid="2" relation="usage">
-          <edgelabel>_app_options</edgelabel>
-        </childnode>
-        <childnode refid="3" relation="usage">
           <edgelabel>_db</edgelabel>
         </childnode>
+        <childnode refid="6" relation="usage">
+          <edgelabel>_app_options</edgelabel>
+        </childnode>
       </node>
-      <node id="5">
+      <node id="2">
+        <label>graphene::chain::database</label>
+        <link refid="classgraphene_1_1chain_1_1database"/>
+        <childnode refid="3" relation="public-inheritance">
+        </childnode>
+        <childnode refid="5" relation="usage">
+          <edgelabel>_current_block_time</edgelabel>
+        </childnode>
+      </node>
+      <node id="3">
+        <label>graphene::db::object_database</label>
+        <link refid="classgraphene_1_1db_1_1object__database"/>
+        <childnode refid="4" relation="usage">
+          <edgelabel>_undo_db</edgelabel>
+        </childnode>
+      </node>
+      <node id="4">
         <label>graphene::db::undo_database</label>
         <link refid="classgraphene_1_1db_1_1undo__database"/>
       </node>
     </collaborationgraph>
-    <location file="libraries/app/database_api_helper.hxx" line="29" column="1" bodyfile="libraries/app/database_api_helper.hxx" bodystart="28" bodyend="98"/>
+    <location file="libraries/app/database_api_helper.hxx" line="28" column="1" bodyfile="libraries/app/database_api_helper.hxx" bodystart="29" bodyend="98"/>
     <listofallmembers>
       <member refid="classgraphene_1_1app_1_1database__api__helper_1ac2880e144ca265f0ac59bb31aaf4a889" prot="public" virt="non-virtual"><scope>graphene::app::database_api_helper</scope><name>_app_options</name></member>
       <member refid="classgraphene_1_1app_1_1database__api__helper_1a5d29c9ad82ecfbb2a9ab6b4d2fb4e313" prot="public" virt="non-virtual"><scope>graphene::app::database_api_helper</scope><name>_db</name></member>
@@ -337,7 +348,7 @@
       <member refid="classgraphene_1_1app_1_1database__api__helper_1ad4fdda5e6386d31015fd91d5db0c1b32" prot="public" virt="non-virtual"><scope>graphene::app::database_api_helper</scope><name>database_api_helper</name></member>
       <member refid="classgraphene_1_1app_1_1database__api__helper_1ad57a0aa7f2cc9775c2458f5cb7b3cb19" prot="public" virt="non-virtual"><scope>graphene::app::database_api_helper</scope><name>get_account_from_string</name></member>
       <member refid="classgraphene_1_1app_1_1database__api__helper_1ad92ff45a2d96b10f3b613fbc8675febe" prot="public" virt="non-virtual"><scope>graphene::app::database_api_helper</scope><name>get_asset_from_string</name></member>
-      <member refid="classgraphene_1_1app_1_1database__api__helper_1a78bfa8142b4431eae91d450b87ca3af4" prot="public" virt="non-virtual"><scope>graphene::app::database_api_helper</scope><name>get_objects_by_x</name></member>
+      <member refid="classgraphene_1_1app_1_1database__api__helper_1ad4eafd8da95817b531e07616478c540f" prot="public" virt="non-virtual"><scope>graphene::app::database_api_helper</scope><name>get_objects_by_x</name></member>
       <member refid="classgraphene_1_1app_1_1database__api__helper_1ad90d7425bba21f237fc228b3351d6270" prot="public" virt="non-virtual"><scope>graphene::app::database_api_helper</scope><name>make_tuple_if_multiple</name></member>
       <member refid="classgraphene_1_1app_1_1database__api__helper_1a602a7d5cd75c9e94be1f49723536f3e7" prot="public" virt="non-virtual"><scope>graphene::app::database_api_helper</scope><name>make_tuple_if_multiple</name></member>
     </listofallmembers>

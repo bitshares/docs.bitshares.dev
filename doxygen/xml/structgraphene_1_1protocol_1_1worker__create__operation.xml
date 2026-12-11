@@ -1,16 +1,17 @@
 <?xml version='1.0' encoding='UTF-8' standalone='no'?>
-<doxygen xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="compound.xsd" version="1.8.17">
+<doxygen xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="compound.xsd" version="1.9.8" xml:lang="en-US">
   <compounddef id="structgraphene_1_1protocol_1_1worker__create__operation" kind="struct" language="C++" prot="public">
     <compoundname>graphene::protocol::worker_create_operation</compoundname>
     <basecompoundref refid="structgraphene_1_1protocol_1_1base__operation" prot="public" virt="non-virtual">graphene::protocol::base_operation</basecompoundref>
     <includes refid="worker_8hpp" local="no">worker.hpp</includes>
     <innerclass refid="structgraphene_1_1protocol_1_1worker__create__operation_1_1fee__params__t" prot="public">graphene::protocol::worker_create_operation::fee_params_t</innerclass>
-      <sectiondef kind="public-attrib">
+    <sectiondef kind="public-attrib">
       <memberdef kind="variable" id="structgraphene_1_1protocol_1_1worker__create__operation_1a60807a751142dbee4e8354de8dd72479" prot="public" static="no" mutable="no">
         <type><ref refid="structgraphene_1_1protocol_1_1asset" kindref="compound">asset</ref></type>
         <definition>asset graphene::protocol::worker_create_operation::fee</definition>
         <argsstring></argsstring>
         <name>fee</name>
+        <qualifiedname>graphene::protocol::worker_create_operation::fee</qualifiedname>
         <briefdescription>
         </briefdescription>
         <detaileddescription>
@@ -24,6 +25,7 @@
         <definition>account_id_type graphene::protocol::worker_create_operation::owner</definition>
         <argsstring></argsstring>
         <name>owner</name>
+        <qualifiedname>graphene::protocol::worker_create_operation::owner</qualifiedname>
         <briefdescription>
         </briefdescription>
         <detaileddescription>
@@ -37,6 +39,7 @@
         <definition>time_point_sec graphene::protocol::worker_create_operation::work_begin_date</definition>
         <argsstring></argsstring>
         <name>work_begin_date</name>
+        <qualifiedname>graphene::protocol::worker_create_operation::work_begin_date</qualifiedname>
         <briefdescription>
         </briefdescription>
         <detaileddescription>
@@ -50,6 +53,7 @@
         <definition>time_point_sec graphene::protocol::worker_create_operation::work_end_date</definition>
         <argsstring></argsstring>
         <name>work_end_date</name>
+        <qualifiedname>graphene::protocol::worker_create_operation::work_end_date</qualifiedname>
         <briefdescription>
         </briefdescription>
         <detaileddescription>
@@ -63,6 +67,7 @@
         <definition>share_type graphene::protocol::worker_create_operation::daily_pay</definition>
         <argsstring></argsstring>
         <name>daily_pay</name>
+        <qualifiedname>graphene::protocol::worker_create_operation::daily_pay</qualifiedname>
         <briefdescription>
         </briefdescription>
         <detaileddescription>
@@ -76,6 +81,7 @@
         <definition>string graphene::protocol::worker_create_operation::name</definition>
         <argsstring></argsstring>
         <name>name</name>
+        <qualifiedname>graphene::protocol::worker_create_operation::name</qualifiedname>
         <briefdescription>
         </briefdescription>
         <detaileddescription>
@@ -89,6 +95,7 @@
         <definition>string graphene::protocol::worker_create_operation::url</definition>
         <argsstring></argsstring>
         <name>url</name>
+        <qualifiedname>graphene::protocol::worker_create_operation::url</qualifiedname>
         <briefdescription>
         </briefdescription>
         <detaileddescription>
@@ -102,6 +109,7 @@
         <definition>worker_initializer graphene::protocol::worker_create_operation::initializer</definition>
         <argsstring></argsstring>
         <name>initializer</name>
+        <qualifiedname>graphene::protocol::worker_create_operation::initializer</qualifiedname>
         <briefdescription>
 <para>This should be set to the initializer appropriate for the type of worker to be created. </para>
         </briefdescription>
@@ -111,13 +119,14 @@
         </inbodydescription>
         <location file="libraries/protocol/include/graphene/protocol/worker.hpp" line="91" column="28" bodyfile="libraries/protocol/include/graphene/protocol/worker.hpp" bodystart="91" bodyend="-1"/>
       </memberdef>
-      </sectiondef>
-      <sectiondef kind="public-func">
+    </sectiondef>
+    <sectiondef kind="public-func">
       <memberdef kind="function" id="structgraphene_1_1protocol_1_1worker__create__operation_1a9339480e087b9ef7dd00c6f6eaabdc6a" prot="public" static="no" const="yes" explicit="no" inline="yes" virt="non-virtual">
         <type>account_id_type</type>
         <definition>account_id_type graphene::protocol::worker_create_operation::fee_payer</definition>
         <argsstring>() const</argsstring>
         <name>fee_payer</name>
+        <qualifiedname>graphene::protocol::worker_create_operation::fee_payer</qualifiedname>
         <briefdescription>
         </briefdescription>
         <detaileddescription>
@@ -131,6 +140,7 @@
         <definition>void graphene::protocol::worker_create_operation::validate</definition>
         <argsstring>() const</argsstring>
         <name>validate</name>
+        <qualifiedname>graphene::protocol::worker_create_operation::validate</qualifiedname>
         <reimplements refid="structgraphene_1_1protocol_1_1base__operation_1a23d617a6fa0921d3f5b51dd5167e7a29">validate</reimplements>
         <briefdescription>
         </briefdescription>
@@ -140,7 +150,7 @@
         </inbodydescription>
         <location file="libraries/protocol/include/graphene/protocol/worker.hpp" line="94" column="25" bodyfile="libraries/protocol/worker.cpp" bodystart="30" bodyend="38"/>
       </memberdef>
-      </sectiondef>
+    </sectiondef>
     <briefdescription>
 <para>Create a new worker object. </para>
     </briefdescription>
@@ -159,36 +169,20 @@
       </node>
     </inheritancegraph>
     <collaborationgraph>
-      <node id="9">
-        <label>fc::static_variant&lt; refund_worker_initializer, vesting_balance_worker_initializer, burn_worker_initializer &gt;</label>
-        <link refid="classfc_1_1static__variant"/>
-        <childnode refid="10" relation="usage">
-          <edgelabel>storage</edgelabel>
-        </childnode>
+      <node id="10">
+        <label>fc::impl::dynamic_storage</label>
+        <link refid="classfc_1_1impl_1_1dynamic__storage"/>
       </node>
       <node id="5">
-        <label>fc::safe_base&lt; int64_t &gt;</label>
+        <label>fc::safe_base&lt; T, &gt;</label>
         <link refid="structfc_1_1safe__base"/>
       </node>
-      <node id="8">
-        <label>string</label>
-      </node>
       <node id="7">
-        <label>account_id_type</label>
-      </node>
-      <node id="4">
-        <label>fc::safe&lt; int64_t &gt;</label>
-        <link refid="structfc_1_1safe"/>
-        <childnode refid="5" relation="public-inheritance">
-        </childnode>
-      </node>
-      <node id="6">
         <label>fc::time_point_sec</label>
         <link refid="classfc_1_1time__point__sec"/>
       </node>
-      <node id="2">
-        <label>graphene::protocol::base_operation</label>
-        <link refid="structgraphene_1_1protocol_1_1base__operation"/>
+      <node id="6">
+        <label>account_id_type</label>
       </node>
       <node id="3">
         <label>graphene::protocol::asset</label>
@@ -197,9 +191,9 @@
           <edgelabel>amount</edgelabel>
         </childnode>
       </node>
-      <node id="10">
-        <label>fc::impl::dynamic_storage</label>
-        <link refid="classfc_1_1impl_1_1dynamic__storage"/>
+      <node id="2">
+        <label>graphene::protocol::base_operation</label>
+        <link refid="structgraphene_1_1protocol_1_1base__operation"/>
       </node>
       <node id="1">
         <label>graphene::protocol::worker_create_operation</label>
@@ -210,25 +204,41 @@
           <edgelabel>fee</edgelabel>
         </childnode>
         <childnode refid="6" relation="usage">
-          <edgelabel>work_end_date</edgelabel>
-          <edgelabel>work_begin_date</edgelabel>
+          <edgelabel>owner</edgelabel>
         </childnode>
         <childnode refid="7" relation="usage">
-          <edgelabel>owner</edgelabel>
+          <edgelabel>work_begin_date</edgelabel>
+          <edgelabel>work_end_date</edgelabel>
         </childnode>
         <childnode refid="4" relation="usage">
           <edgelabel>daily_pay</edgelabel>
         </childnode>
         <childnode refid="8" relation="usage">
-          <edgelabel>url</edgelabel>
           <edgelabel>name</edgelabel>
+          <edgelabel>url</edgelabel>
         </childnode>
         <childnode refid="9" relation="usage">
           <edgelabel>initializer</edgelabel>
         </childnode>
       </node>
+      <node id="4">
+        <label>fc::safe&lt; int64_t &gt;</label>
+        <link refid="structfc_1_1safe"/>
+        <childnode refid="5" relation="public-inheritance">
+        </childnode>
+      </node>
+      <node id="9">
+        <label>fc::static_variant&lt; refund_worker_initializer, vesting_balance_worker_initializer, burn_worker_initializer &gt;</label>
+        <link refid="classfc_1_1static__variant"/>
+        <childnode refid="10" relation="usage">
+          <edgelabel>storage</edgelabel>
+        </childnode>
+      </node>
+      <node id="8">
+        <label>string</label>
+      </node>
     </collaborationgraph>
-    <location file="libraries/protocol/include/graphene/protocol/worker.hpp" line="80" column="1" bodyfile="libraries/protocol/include/graphene/protocol/worker.hpp" bodystart="79" bodyend="95"/>
+    <location file="libraries/protocol/include/graphene/protocol/worker.hpp" line="79" column="4" bodyfile="libraries/protocol/include/graphene/protocol/worker.hpp" bodystart="80" bodyend="95"/>
     <listofallmembers>
       <member refid="structgraphene_1_1protocol_1_1base__operation_1aaccb0fa71ee529cf62324baaa99988fe" prot="public" virt="non-virtual"><scope>graphene::protocol::worker_create_operation</scope><name>calculate_data_fee</name></member>
       <member refid="structgraphene_1_1protocol_1_1base__operation_1a0be44badcee9a648413eb906dac1d3b3" prot="public" virt="non-virtual"><scope>graphene::protocol::worker_create_operation</scope><name>calculate_fee</name></member>

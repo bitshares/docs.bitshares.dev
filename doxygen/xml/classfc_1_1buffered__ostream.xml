@@ -1,16 +1,17 @@
 <?xml version='1.0' encoding='UTF-8' standalone='no'?>
-<doxygen xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="compound.xsd" version="1.8.17">
+<doxygen xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="compound.xsd" version="1.9.8" xml:lang="en-US">
   <compounddef id="classfc_1_1buffered__ostream" kind="class" language="C++" prot="public">
     <compoundname>fc::buffered_ostream</compoundname>
     <basecompoundref refid="classfc_1_1ostream" prot="public" virt="virtual">fc::ostream</basecompoundref>
     <derivedcompoundref refid="classgraphene_1_1utilities_1_1padding__ostream" prot="public" virt="non-virtual">graphene::utilities::padding_ostream&lt; BlockSize, PaddingChar &gt;</derivedcompoundref>
     <includes refid="buffered__iostream_8hpp" local="no">buffered_iostream.hpp</includes>
-      <sectiondef kind="private-attrib">
+    <sectiondef kind="private-attrib">
       <memberdef kind="variable" id="classfc_1_1buffered__ostream_1a8dc97a089695f7519d99df63ce13ff07" prot="private" static="no" mutable="no">
         <type>std::unique_ptr&lt; <ref refid="classfc_1_1detail_1_1buffered__ostream__impl" kindref="compound">detail::buffered_ostream_impl</ref> &gt;</type>
         <definition>std::unique_ptr&lt;detail::buffered_ostream_impl&gt; fc::buffered_ostream::my</definition>
         <argsstring></argsstring>
         <name>my</name>
+        <qualifiedname>fc::buffered_ostream::my</qualifiedname>
         <briefdescription>
         </briefdescription>
         <detaileddescription>
@@ -19,13 +20,14 @@
         </inbodydescription>
         <location file="libraries/fc/include/fc/io/buffered_iostream.hpp" line="70" column="25" bodyfile="libraries/fc/include/fc/io/buffered_iostream.hpp" bodystart="70" bodyend="-1"/>
       </memberdef>
-      </sectiondef>
-      <sectiondef kind="public-func">
+    </sectiondef>
+    <sectiondef kind="public-func">
       <memberdef kind="function" id="classfc_1_1buffered__ostream_1a4367cbee8f5059b5e7e35a23b1304170" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
         <type></type>
         <definition>fc::buffered_ostream::buffered_ostream</definition>
         <argsstring>(ostream_ptr o, size_t bufsize=4096)</argsstring>
         <name>buffered_ostream</name>
+        <qualifiedname>fc::buffered_ostream::buffered_ostream</qualifiedname>
         <param>
           <type><ref refid="namespacefc_1a5ac0fab282e9b3eb115cf8204906f840" kindref="member">ostream_ptr</ref></type>
           <declname>o</declname>
@@ -48,6 +50,7 @@
         <definition>fc::buffered_ostream::buffered_ostream</definition>
         <argsstring>(buffered_ostream &amp;&amp;m)</argsstring>
         <name>buffered_ostream</name>
+        <qualifiedname>fc::buffered_ostream::buffered_ostream</qualifiedname>
         <param>
           <type><ref refid="classfc_1_1buffered__ostream" kindref="compound">buffered_ostream</ref> &amp;&amp;</type>
           <declname>m</declname>
@@ -65,6 +68,7 @@
         <definition>fc::buffered_ostream::~buffered_ostream</definition>
         <argsstring>()</argsstring>
         <name>~buffered_ostream</name>
+        <qualifiedname>fc::buffered_ostream::~buffered_ostream</qualifiedname>
         <briefdescription>
         </briefdescription>
         <detaileddescription>
@@ -78,6 +82,7 @@
         <definition>buffered_ostream &amp; fc::buffered_ostream::operator=</definition>
         <argsstring>(buffered_ostream &amp;&amp;m)</argsstring>
         <name>operator=</name>
+        <qualifiedname>fc::buffered_ostream::operator=</qualifiedname>
         <param>
           <type><ref refid="classfc_1_1buffered__ostream" kindref="compound">buffered_ostream</ref> &amp;&amp;</type>
           <declname>m</declname>
@@ -95,6 +100,7 @@
         <definition>size_t fc::buffered_ostream::writesome</definition>
         <argsstring>(const char *buf, size_t len)</argsstring>
         <name>writesome</name>
+        <qualifiedname>fc::buffered_ostream::writesome</qualifiedname>
         <reimplements refid="classfc_1_1ostream_1aac50b472ffc544ec0b171c5df21f4505">writesome</reimplements>
         <reimplementedby refid="classgraphene_1_1utilities_1_1padding__ostream_1a052b11cef81679d6b22b863954f09092">writesome</reimplementedby>
         <param>
@@ -119,6 +125,7 @@
         <definition>size_t fc::buffered_ostream::writesome</definition>
         <argsstring>(const std::shared_ptr&lt; const char &gt; &amp;buf, size_t len, size_t offset)</argsstring>
         <name>writesome</name>
+        <qualifiedname>fc::buffered_ostream::writesome</qualifiedname>
         <reimplements refid="classfc_1_1ostream_1acb234eb77ec18eef2c2aeef8f645a862">writesome</reimplements>
         <reimplementedby refid="classgraphene_1_1utilities_1_1padding__ostream_1a4a5402ba3f311a0ef8b053101c0fedcd">writesome</reimplementedby>
         <param>
@@ -146,6 +153,7 @@
         <definition>void fc::buffered_ostream::close</definition>
         <argsstring>()</argsstring>
         <name>close</name>
+        <qualifiedname>fc::buffered_ostream::close</qualifiedname>
         <reimplements refid="classfc_1_1ostream_1ab0055550951d519b5cf95c2f4d07379c">close</reimplements>
         <briefdescription>
         </briefdescription>
@@ -160,6 +168,7 @@
         <definition>void fc::buffered_ostream::flush</definition>
         <argsstring>()</argsstring>
         <name>flush</name>
+        <qualifiedname>fc::buffered_ostream::flush</qualifiedname>
         <reimplements refid="classfc_1_1ostream_1af0a9d82410120b00b036462594f05549">flush</reimplements>
         <reimplementedby refid="classgraphene_1_1utilities_1_1padding__ostream_1a8ec609c449bda9feaf6cbf63e454358f">flush</reimplementedby>
         <briefdescription>
@@ -170,7 +179,7 @@
         </inbodydescription>
         <location file="libraries/fc/include/fc/io/buffered_iostream.hpp" line="68" column="22" bodyfile="libraries/fc/src/io/buffered_iostream.cpp" bodystart="181" bodyend="200"/>
       </memberdef>
-      </sectiondef>
+    </sectiondef>
     <briefdescription>
     </briefdescription>
     <detaileddescription>
@@ -182,15 +191,15 @@
         <childnode refid="2" relation="public-inheritance">
         </childnode>
       </node>
+      <node id="2">
+        <label>fc::ostream</label>
+        <link refid="classfc_1_1ostream"/>
+      </node>
       <node id="3">
         <label>graphene::utilities::padding_ostream&lt; BlockSize, PaddingChar &gt;</label>
         <link refid="classgraphene_1_1utilities_1_1padding__ostream"/>
         <childnode refid="1" relation="public-inheritance">
         </childnode>
-      </node>
-      <node id="2">
-        <label>fc::ostream</label>
-        <link refid="classfc_1_1ostream"/>
       </node>
     </inheritancegraph>
     <collaborationgraph>
@@ -205,7 +214,7 @@
         <link refid="classfc_1_1ostream"/>
       </node>
     </collaborationgraph>
-    <location file="libraries/fc/include/fc/io/buffered_iostream.hpp" line="53" column="1" bodyfile="libraries/fc/include/fc/io/buffered_iostream.hpp" bodystart="52" bodyend="71"/>
+    <location file="libraries/fc/include/fc/io/buffered_iostream.hpp" line="52" column="4" bodyfile="libraries/fc/include/fc/io/buffered_iostream.hpp" bodystart="53" bodyend="71"/>
     <listofallmembers>
       <member refid="classfc_1_1buffered__ostream_1a4367cbee8f5059b5e7e35a23b1304170" prot="public" virt="non-virtual"><scope>fc::buffered_ostream</scope><name>buffered_ostream</name></member>
       <member refid="classfc_1_1buffered__ostream_1a14ece07d037569bcb5eccc00fcd2ad67" prot="public" virt="non-virtual"><scope>fc::buffered_ostream</scope><name>buffered_ostream</name></member>

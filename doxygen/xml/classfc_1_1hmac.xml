@@ -1,5 +1,5 @@
 <?xml version='1.0' encoding='UTF-8' standalone='no'?>
-<doxygen xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="compound.xsd" version="1.8.17">
+<doxygen xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="compound.xsd" version="1.9.8" xml:lang="en-US">
   <compounddef id="classfc_1_1hmac" kind="class" language="C++" prot="public">
     <compoundname>fc::hmac</compoundname>
     <includes refid="hmac_8hpp" local="no">hmac.hpp</includes>
@@ -8,12 +8,13 @@
         <type>typename H</type>
       </param>
     </templateparamlist>
-      <sectiondef kind="private-attrib">
+    <sectiondef kind="private-attrib">
       <memberdef kind="variable" id="classfc_1_1hmac_1aaaf592141fbd04a04450bd7df4e62837" prot="private" static="no" mutable="no">
         <type>H</type>
         <definition>H fc::hmac&lt; H &gt;::dummy</definition>
         <argsstring></argsstring>
         <name>dummy</name>
+        <qualifiedname>fc::hmac::dummy</qualifiedname>
         <briefdescription>
         </briefdescription>
         <detaileddescription>
@@ -27,6 +28,7 @@
         <definition>H::encoder fc::hmac&lt; H &gt;::encoder</definition>
         <argsstring></argsstring>
         <name>encoder</name>
+        <qualifiedname>fc::hmac::encoder</qualifiedname>
         <briefdescription>
         </briefdescription>
         <detaileddescription>
@@ -35,13 +37,14 @@
         </inbodydescription>
         <location file="libraries/fc/include/fc/crypto/hmac.hpp" line="54" column="33" bodyfile="libraries/fc/include/fc/crypto/hmac.hpp" bodystart="54" bodyend="-1"/>
       </memberdef>
-      </sectiondef>
-      <sectiondef kind="public-func">
+    </sectiondef>
+    <sectiondef kind="public-func">
       <memberdef kind="function" id="classfc_1_1hmac_1ad05dc89e24eabf7bbf8f8d076c95c744" prot="public" static="no" const="no" explicit="no" inline="yes" virt="non-virtual">
         <type></type>
         <definition>fc::hmac&lt; H &gt;::hmac</definition>
         <argsstring>()</argsstring>
         <name>hmac</name>
+        <qualifiedname>fc::hmac::hmac</qualifiedname>
         <briefdescription>
         </briefdescription>
         <detaileddescription>
@@ -55,6 +58,7 @@
         <definition>H fc::hmac&lt; H &gt;::digest</definition>
         <argsstring>(const char *c, uint32_t c_len, const char *d, uint32_t d_len)</argsstring>
         <name>digest</name>
+        <qualifiedname>fc::hmac::digest</qualifiedname>
         <param>
           <type>const char *</type>
           <declname>c</declname>
@@ -79,13 +83,14 @@
         </inbodydescription>
         <location file="libraries/fc/include/fc/crypto/hmac.hpp" line="23" column="15" bodyfile="libraries/fc/include/fc/crypto/hmac.hpp" bodystart="23" bodyend="34"/>
       </memberdef>
-      </sectiondef>
-      <sectiondef kind="private-func">
+    </sectiondef>
+    <sectiondef kind="private-func">
       <memberdef kind="function" id="classfc_1_1hmac_1a341bd08bb1c6a9777972500f59fede9a" prot="private" static="no" const="no" explicit="no" inline="yes" virt="non-virtual">
         <type>void</type>
         <definition>void fc::hmac&lt; H &gt;::add_key</definition>
         <argsstring>(const char *c, const uint32_t c_len, char pad)</argsstring>
         <name>add_key</name>
+        <qualifiedname>fc::hmac::add_key</qualifiedname>
         <param>
           <type>const char *</type>
           <declname>c</declname>
@@ -111,6 +116,7 @@
         <definition>unsigned int fc::hmac&lt; H &gt;::internal_block_size</definition>
         <argsstring>() const</argsstring>
         <name>internal_block_size</name>
+        <qualifiedname>fc::hmac::internal_block_size</qualifiedname>
         <briefdescription>
         </briefdescription>
         <detaileddescription>
@@ -124,6 +130,7 @@
         <definition>unsigned int fc::hmac&lt; sha224 &gt;::internal_block_size</definition>
         <argsstring>() const</argsstring>
         <name>internal_block_size</name>
+        <qualifiedname>fc::hmac::internal_block_size</qualifiedname>
         <briefdescription>
         </briefdescription>
         <detaileddescription>
@@ -137,6 +144,7 @@
         <definition>unsigned int fc::hmac&lt; sha256 &gt;::internal_block_size</definition>
         <argsstring>() const</argsstring>
         <name>internal_block_size</name>
+        <qualifiedname>fc::hmac::internal_block_size</qualifiedname>
         <briefdescription>
         </briefdescription>
         <detaileddescription>
@@ -150,6 +158,7 @@
         <definition>unsigned int fc::hmac&lt; sha512 &gt;::internal_block_size</definition>
         <argsstring>() const</argsstring>
         <name>internal_block_size</name>
+        <qualifiedname>fc::hmac::internal_block_size</qualifiedname>
         <briefdescription>
         </briefdescription>
         <detaileddescription>
@@ -158,12 +167,12 @@
         </inbodydescription>
         <location file="libraries/fc/src/crypto/sha512.cpp" line="101" column="23" bodyfile="libraries/fc/src/crypto/sha512.cpp" bodystart="101" bodyend="101"/>
       </memberdef>
-      </sectiondef>
+    </sectiondef>
     <briefdescription>
     </briefdescription>
     <detaileddescription>
     </detaileddescription>
-    <location file="libraries/fc/include/fc/crypto/hmac.hpp" line="19" column="1" bodyfile="libraries/fc/include/fc/crypto/hmac.hpp" bodystart="18" bodyend="55"/>
+    <location file="libraries/fc/include/fc/crypto/hmac.hpp" line="18" column="5" bodyfile="libraries/fc/include/fc/crypto/hmac.hpp" bodystart="19" bodyend="55"/>
     <listofallmembers>
       <member refid="classfc_1_1hmac_1a341bd08bb1c6a9777972500f59fede9a" prot="private" virt="non-virtual"><scope>fc::hmac</scope><name>add_key</name></member>
       <member refid="classfc_1_1hmac_1ae7f854720f2cbd191888ab47b0fe9983" prot="public" virt="non-virtual"><scope>fc::hmac</scope><name>digest</name></member>

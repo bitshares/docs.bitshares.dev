@@ -1,14 +1,15 @@
 <?xml version='1.0' encoding='UTF-8' standalone='no'?>
-<doxygen xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="compound.xsd" version="1.8.17">
+<doxygen xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="compound.xsd" version="1.9.8" xml:lang="en-US">
   <compounddef id="structgraphene_1_1net_1_1detail_1_1node__configuration" kind="struct" language="C++" prot="public">
     <compoundname>graphene::net::detail::node_configuration</compoundname>
     <includes refid="node__impl_8hxx" local="no">node_impl.hxx</includes>
-      <sectiondef kind="public-attrib">
+    <sectiondef kind="public-attrib">
       <memberdef kind="variable" id="structgraphene_1_1net_1_1detail_1_1node__configuration_1a449677799f680e5acb42c1da3441d75e" prot="public" static="no" mutable="no">
         <type><ref refid="classfc_1_1ip_1_1endpoint" kindref="compound">fc::ip::endpoint</ref></type>
         <definition>fc::ip::endpoint graphene::net::detail::node_configuration::listen_endpoint</definition>
         <argsstring></argsstring>
         <name>listen_endpoint</name>
+        <qualifiedname>graphene::net::detail::node_configuration::listen_endpoint</qualifiedname>
         <briefdescription>
         </briefdescription>
         <detaileddescription>
@@ -22,6 +23,7 @@
         <definition>fc::optional&lt;fc::ip::endpoint&gt; graphene::net::detail::node_configuration::inbound_endpoint</definition>
         <argsstring></argsstring>
         <name>inbound_endpoint</name>
+        <qualifiedname>graphene::net::detail::node_configuration::inbound_endpoint</qualifiedname>
         <briefdescription>
         </briefdescription>
         <detaileddescription>
@@ -35,6 +37,7 @@
         <definition>bool graphene::net::detail::node_configuration::accept_incoming_connections</definition>
         <argsstring></argsstring>
         <name>accept_incoming_connections</name>
+        <qualifiedname>graphene::net::detail::node_configuration::accept_incoming_connections</qualifiedname>
         <initializer>= true</initializer>
         <briefdescription>
         </briefdescription>
@@ -49,6 +52,7 @@
         <definition>bool graphene::net::detail::node_configuration::connect_to_new_peers</definition>
         <argsstring></argsstring>
         <name>connect_to_new_peers</name>
+        <qualifiedname>graphene::net::detail::node_configuration::connect_to_new_peers</qualifiedname>
         <initializer>= true</initializer>
         <briefdescription>
         </briefdescription>
@@ -63,6 +67,7 @@
         <definition>bool graphene::net::detail::node_configuration::wait_if_endpoint_is_busy</definition>
         <argsstring></argsstring>
         <name>wait_if_endpoint_is_busy</name>
+        <qualifiedname>graphene::net::detail::node_configuration::wait_if_endpoint_is_busy</qualifiedname>
         <initializer>= false</initializer>
         <briefdescription>
         </briefdescription>
@@ -77,6 +82,7 @@
         <definition>fc::ecc::private_key graphene::net::detail::node_configuration::private_key</definition>
         <argsstring></argsstring>
         <name>private_key</name>
+        <qualifiedname>graphene::net::detail::node_configuration::private_key</qualifiedname>
         <briefdescription>
         </briefdescription>
         <detaileddescription>
@@ -86,13 +92,21 @@
         </inbodydescription>
         <location file="libraries/net/node_impl.hxx" line="407" column="25" bodyfile="libraries/net/node_impl.hxx" bodystart="407" bodyend="-1"/>
       </memberdef>
-      </sectiondef>
+    </sectiondef>
     <briefdescription>
     </briefdescription>
     <detaileddescription>
 <para>This specifies configuration info for the local node. It&apos;s stored as JSON in the configuration directory (application data directory) </para>
     </detaileddescription>
     <collaborationgraph>
+      <node id="4">
+        <label>fc::ecc::private_key</label>
+        <link refid="classfc_1_1ecc_1_1private__key"/>
+      </node>
+      <node id="2">
+        <label>fc::ip::endpoint</label>
+        <link refid="classfc_1_1ip_1_1endpoint"/>
+      </node>
       <node id="1">
         <label>graphene::net::detail::node_configuration</label>
         <link refid="structgraphene_1_1net_1_1detail_1_1node__configuration"/>
@@ -100,26 +114,18 @@
           <edgelabel>listen_endpoint</edgelabel>
         </childnode>
         <childnode refid="3" relation="usage">
-          <edgelabel>private_key</edgelabel>
-        </childnode>
-        <childnode refid="4" relation="usage">
           <edgelabel>inbound_endpoint</edgelabel>
         </childnode>
-      </node>
-      <node id="2">
-        <label>fc::ip::endpoint</label>
-        <link refid="classfc_1_1ip_1_1endpoint"/>
+        <childnode refid="4" relation="usage">
+          <edgelabel>private_key</edgelabel>
+        </childnode>
       </node>
       <node id="3">
-        <label>fc::ecc::private_key</label>
-        <link refid="classfc_1_1ecc_1_1private__key"/>
-      </node>
-      <node id="4">
         <label>fc::optional&lt; fc::ip::endpoint &gt;</label>
         <link refid="classfc_1_1optional"/>
       </node>
     </collaborationgraph>
-    <location file="libraries/net/node_impl.hxx" line="395" column="1" bodyfile="libraries/net/node_impl.hxx" bodystart="394" bodyend="408"/>
+    <location file="libraries/net/node_impl.hxx" line="394" column="1" bodyfile="libraries/net/node_impl.hxx" bodystart="395" bodyend="408"/>
     <listofallmembers>
       <member refid="structgraphene_1_1net_1_1detail_1_1node__configuration_1ae0ec9b2a79b7e8ff0f50c028eacf89f0" prot="public" virt="non-virtual"><scope>graphene::net::detail::node_configuration</scope><name>accept_incoming_connections</name></member>
       <member refid="structgraphene_1_1net_1_1detail_1_1node__configuration_1a864fc9f040da35f65b0db69762d3bd2c" prot="public" virt="non-virtual"><scope>graphene::net::detail::node_configuration</scope><name>connect_to_new_peers</name></member>

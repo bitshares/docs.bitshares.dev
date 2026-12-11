@@ -1,16 +1,17 @@
 <?xml version='1.0' encoding='UTF-8' standalone='no'?>
-<doxygen xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="compound.xsd" version="1.8.17">
+<doxygen xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="compound.xsd" version="1.9.8" xml:lang="en-US">
   <compounddef id="structstd_1_1hash_3_01fc_1_1hash160_01_4" kind="struct" language="C++" prot="public">
     <compoundname>std::hash&lt; fc::hash160 &gt;</compoundname>
     <includes refid="hash160_8hpp" local="no">hash160.hpp</includes>
     <templateparamlist>
     </templateparamlist>
-      <sectiondef kind="public-func">
+    <sectiondef kind="public-func">
       <memberdef kind="function" id="structstd_1_1hash_3_01fc_1_1hash160_01_4_1a8ac27375e59173caa0da14678badef56" prot="public" static="no" const="yes" explicit="no" inline="yes" virt="non-virtual">
         <type>size_t</type>
         <definition>size_t std::hash&lt; fc::hash160 &gt;::operator()</definition>
         <argsstring>(const fc::hash160 &amp;s) const</argsstring>
         <name>operator()</name>
+        <qualifiedname>std::hash&lt; fc::hash160 &gt;::operator()</qualifiedname>
         <param>
           <type>const <ref refid="classfc_1_1hash160" kindref="compound">fc::hash160</ref> &amp;</type>
           <declname>s</declname>
@@ -23,12 +24,12 @@
         </inbodydescription>
         <location file="libraries/fc/include/fc/crypto/hash160.hpp" line="119" column="14" bodyfile="libraries/fc/include/fc/crypto/hash160.hpp" bodystart="119" bodyend="122"/>
       </memberdef>
-      </sectiondef>
+    </sectiondef>
     <briefdescription>
     </briefdescription>
     <detaileddescription>
     </detaileddescription>
-    <location file="libraries/fc/include/fc/crypto/hash160.hpp" line="118" column="1" bodyfile="libraries/fc/include/fc/crypto/hash160.hpp" bodystart="117" bodyend="123"/>
+    <location file="libraries/fc/include/fc/crypto/hash160.hpp" line="117" column="4" bodyfile="libraries/fc/include/fc/crypto/hash160.hpp" bodystart="118" bodyend="123"/>
     <listofallmembers>
       <member refid="structstd_1_1hash_3_01fc_1_1hash160_01_4_1a8ac27375e59173caa0da14678badef56" prot="public" virt="non-virtual"><scope>std::hash&lt; fc::hash160 &gt;</scope><name>operator()</name></member>
     </listofallmembers>

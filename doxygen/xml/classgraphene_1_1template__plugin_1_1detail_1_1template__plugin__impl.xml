@@ -1,28 +1,33 @@
 <?xml version='1.0' encoding='UTF-8' standalone='no'?>
-<doxygen xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="compound.xsd" version="1.8.17">
+<doxygen xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="compound.xsd" version="1.9.8" xml:lang="en-US">
   <compounddef id="classgraphene_1_1template__plugin_1_1detail_1_1template__plugin__impl" kind="class" language="C++" prot="public">
     <compoundname>graphene::template_plugin::detail::template_plugin_impl</compoundname>
-      <sectiondef kind="friend">
+    <sectiondef kind="friend">
       <memberdef kind="friend" id="classgraphene_1_1template__plugin_1_1detail_1_1template__plugin__impl_1a4b98acc13d66a55b9a11755a3f5a2b69" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
-        <type>friend class</type>
+        <type>class</type>
         <definition>friend class graphene::template_plugin::template_plugin</definition>
         <argsstring></argsstring>
         <name>graphene::template_plugin::template_plugin</name>
+        <qualifiedname>graphene::template_plugin::detail::template_plugin_impl::template_plugin</qualifiedname>
+        <param>
+          <type><ref refid="classgraphene_1_1template__plugin_1_1template__plugin" kindref="compound">graphene::template_plugin::template_plugin</ref></type>
+        </param>
         <briefdescription>
         </briefdescription>
         <detaileddescription>
         </detaileddescription>
         <inbodydescription>
         </inbodydescription>
-        <location file="libraries/plugins/template_plugin/template_plugin.cpp" line="45" column="7" bodyfile="libraries/plugins/template_plugin/template_plugin.cpp" bodystart="45" bodyend="-1"/>
+        <location file="libraries/plugins/template_plugin/template_plugin.cpp" line="45" column="20" bodyfile="libraries/plugins/template_plugin/template_plugin.cpp" bodystart="45" bodyend="-1"/>
       </memberdef>
-      </sectiondef>
-      <sectiondef kind="private-attrib">
+    </sectiondef>
+    <sectiondef kind="private-attrib">
       <memberdef kind="variable" id="classgraphene_1_1template__plugin_1_1detail_1_1template__plugin__impl_1a21b6172ea2df26a0bc57e22cb9ba8a45" prot="private" static="no" mutable="no">
         <type><ref refid="classgraphene_1_1template__plugin_1_1template__plugin" kindref="compound">template_plugin</ref> &amp;</type>
         <definition>template_plugin&amp; graphene::template_plugin::detail::template_plugin_impl::_self</definition>
         <argsstring></argsstring>
         <name>_self</name>
+        <qualifiedname>graphene::template_plugin::detail::template_plugin_impl::_self</qualifiedname>
         <briefdescription>
         </briefdescription>
         <detaileddescription>
@@ -36,6 +41,7 @@
         <definition>std::string graphene::template_plugin::detail::template_plugin_impl::_plugin_option</definition>
         <argsstring></argsstring>
         <name>_plugin_option</name>
+        <qualifiedname>graphene::template_plugin::detail::template_plugin_impl::_plugin_option</qualifiedname>
         <initializer>= &quot;&quot;</initializer>
         <briefdescription>
         </briefdescription>
@@ -45,13 +51,14 @@
         </inbodydescription>
         <location file="libraries/plugins/template_plugin/template_plugin.cpp" line="50" column="19" bodyfile="libraries/plugins/template_plugin/template_plugin.cpp" bodystart="50" bodyend="-1"/>
       </memberdef>
-      </sectiondef>
-      <sectiondef kind="public-func">
+    </sectiondef>
+    <sectiondef kind="public-func">
       <memberdef kind="function" id="classgraphene_1_1template__plugin_1_1detail_1_1template__plugin__impl_1a3743f84cd200130112332012e75cb1c6" prot="public" static="no" const="no" explicit="yes" inline="no" virt="non-virtual">
         <type></type>
         <definition>graphene::template_plugin::detail::template_plugin_impl::template_plugin_impl</definition>
         <argsstring>(template_plugin &amp;_plugin)</argsstring>
         <name>template_plugin_impl</name>
+        <qualifiedname>graphene::template_plugin::detail::template_plugin_impl::template_plugin_impl</qualifiedname>
         <param>
           <type><ref refid="classgraphene_1_1template__plugin_1_1template__plugin" kindref="compound">template_plugin</ref> &amp;</type>
           <declname>_plugin</declname>
@@ -69,6 +76,7 @@
         <definition>graphene::template_plugin::detail::template_plugin_impl::~template_plugin_impl</definition>
         <argsstring>()</argsstring>
         <name>~template_plugin_impl</name>
+        <qualifiedname>graphene::template_plugin::detail::template_plugin_impl::~template_plugin_impl</qualifiedname>
         <briefdescription>
         </briefdescription>
         <detaileddescription>
@@ -82,8 +90,9 @@
         <definition>void graphene::template_plugin::detail::template_plugin_impl::on_block</definition>
         <argsstring>(const signed_block &amp;b)</argsstring>
         <name>on_block</name>
+        <qualifiedname>graphene::template_plugin::detail::template_plugin_impl::on_block</qualifiedname>
         <param>
-          <type>const signed_block &amp;</type>
+          <type>const <ref refid="classgraphene_1_1protocol_1_1signed__block" kindref="compound">signed_block</ref> &amp;</type>
           <declname>b</declname>
         </param>
         <briefdescription>
@@ -94,11 +103,12 @@
         </inbodydescription>
         <location file="libraries/plugins/template_plugin/template_plugin.cpp" line="38" column="12" bodyfile="libraries/plugins/template_plugin/template_plugin.cpp" bodystart="54" bodyend="57"/>
       </memberdef>
-      <memberdef kind="function" id="classgraphene_1_1template__plugin_1_1detail_1_1template__plugin__impl_1af9b1324616f9dcdbdff11acaf3df10b6" prot="public" static="no" const="no" explicit="no" inline="yes" virt="non-virtual">
+      <memberdef kind="function" id="classgraphene_1_1template__plugin_1_1detail_1_1template__plugin__impl_1a0d409e02b945329c285d2826c4373196" prot="public" static="no" const="no" explicit="no" inline="yes" virt="non-virtual">
         <type><ref refid="classgraphene_1_1chain_1_1database" kindref="compound">graphene::chain::database</ref> &amp;</type>
-        <definition>graphene::chain::database&amp; graphene::template_plugin::detail::template_plugin_impl::database</definition>
+        <definition>graphene::chain::database &amp; graphene::template_plugin::detail::template_plugin_impl::database</definition>
         <argsstring>()</argsstring>
         <name>database</name>
+        <qualifiedname>graphene::template_plugin::detail::template_plugin_impl::database</qualifiedname>
         <briefdescription>
         </briefdescription>
         <detaileddescription>
@@ -107,16 +117,16 @@
         </inbodydescription>
         <location file="libraries/plugins/template_plugin/template_plugin.cpp" line="40" column="33" bodyfile="libraries/plugins/template_plugin/template_plugin.cpp" bodystart="40" bodyend="43"/>
       </memberdef>
-      </sectiondef>
+    </sectiondef>
     <briefdescription>
     </briefdescription>
     <detaileddescription>
     </detaileddescription>
-    <location file="libraries/plugins/template_plugin/template_plugin.cpp" line="33" column="1" bodyfile="libraries/plugins/template_plugin/template_plugin.cpp" bodystart="32" bodyend="52"/>
+    <location file="libraries/plugins/template_plugin/template_plugin.cpp" line="32" column="1" bodyfile="libraries/plugins/template_plugin/template_plugin.cpp" bodystart="33" bodyend="52"/>
     <listofallmembers>
       <member refid="classgraphene_1_1template__plugin_1_1detail_1_1template__plugin__impl_1a4b5967f000418f426f3de470d086cee1" prot="private" virt="non-virtual"><scope>graphene::template_plugin::detail::template_plugin_impl</scope><name>_plugin_option</name></member>
       <member refid="classgraphene_1_1template__plugin_1_1detail_1_1template__plugin__impl_1a21b6172ea2df26a0bc57e22cb9ba8a45" prot="private" virt="non-virtual"><scope>graphene::template_plugin::detail::template_plugin_impl</scope><name>_self</name></member>
-      <member refid="classgraphene_1_1template__plugin_1_1detail_1_1template__plugin__impl_1af9b1324616f9dcdbdff11acaf3df10b6" prot="public" virt="non-virtual"><scope>graphene::template_plugin::detail::template_plugin_impl</scope><name>database</name></member>
+      <member refid="classgraphene_1_1template__plugin_1_1detail_1_1template__plugin__impl_1a0d409e02b945329c285d2826c4373196" prot="public" virt="non-virtual"><scope>graphene::template_plugin::detail::template_plugin_impl</scope><name>database</name></member>
       <member refid="classgraphene_1_1template__plugin_1_1detail_1_1template__plugin__impl_1a4b98acc13d66a55b9a11755a3f5a2b69" prot="public" virt="non-virtual"><scope>graphene::template_plugin::detail::template_plugin_impl</scope><name>graphene::template_plugin::template_plugin</name></member>
       <member refid="classgraphene_1_1template__plugin_1_1detail_1_1template__plugin__impl_1a7cec8b83158d96c8682203616af616ec" prot="public" virt="non-virtual"><scope>graphene::template_plugin::detail::template_plugin_impl</scope><name>on_block</name></member>
       <member refid="classgraphene_1_1template__plugin_1_1detail_1_1template__plugin__impl_1a3743f84cd200130112332012e75cb1c6" prot="public" virt="non-virtual"><scope>graphene::template_plugin::detail::template_plugin_impl</scope><name>template_plugin_impl</name></member>

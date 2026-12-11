@@ -1,14 +1,15 @@
 <?xml version='1.0' encoding='UTF-8' standalone='no'?>
-<doxygen xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="compound.xsd" version="1.8.17">
+<doxygen xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="compound.xsd" version="1.9.8" xml:lang="en-US">
   <compounddef id="classfc_1_1ecc_1_1detail_1_1private__key__impl" kind="class" language="C++" prot="public">
     <compoundname>fc::ecc::detail::private_key_impl</compoundname>
     <includes refid="__elliptic__impl__priv_8hpp" local="no">_elliptic_impl_priv.hpp</includes>
-      <sectiondef kind="public-attrib">
+    <sectiondef kind="public-attrib">
       <memberdef kind="variable" id="classfc_1_1ecc_1_1detail_1_1private__key__impl_1aa66af36dbc6c4ac5b6fe144adcf36703" prot="public" static="no" mutable="no">
         <type><ref refid="namespacefc_1_1ecc_1aac05b92a409a08d0d6b06ce2d07eb54b" kindref="member">private_key_secret</ref></type>
         <definition>private_key_secret fc::ecc::detail::private_key_impl::_key</definition>
         <argsstring></argsstring>
         <name>_key</name>
+        <qualifiedname>fc::ecc::detail::private_key_impl::_key</qualifiedname>
         <briefdescription>
         </briefdescription>
         <detaileddescription>
@@ -17,13 +18,14 @@
         </inbodydescription>
         <location file="libraries/fc/src/crypto/_elliptic_impl_priv.hpp" line="22" column="28" bodyfile="libraries/fc/src/crypto/_elliptic_impl_priv.hpp" bodystart="22" bodyend="-1"/>
       </memberdef>
-      </sectiondef>
-      <sectiondef kind="public-func">
+    </sectiondef>
+    <sectiondef kind="public-func">
       <memberdef kind="function" id="classfc_1_1ecc_1_1detail_1_1private__key__impl_1a45c0c167f628701059d9e8bbf86b4d72" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
         <type></type>
         <definition>fc::ecc::detail::private_key_impl::private_key_impl</definition>
         <argsstring>() BOOST_NOEXCEPT</argsstring>
         <name>private_key_impl</name>
+        <qualifiedname>fc::ecc::detail::private_key_impl::private_key_impl</qualifiedname>
         <briefdescription>
         </briefdescription>
         <detaileddescription>
@@ -37,6 +39,7 @@
         <definition>fc::ecc::detail::private_key_impl::private_key_impl</definition>
         <argsstring>(const private_key_impl &amp;cpy) BOOST_NOEXCEPT</argsstring>
         <name>private_key_impl</name>
+        <qualifiedname>fc::ecc::detail::private_key_impl::private_key_impl</qualifiedname>
         <param>
           <type>const <ref refid="classfc_1_1ecc_1_1detail_1_1private__key__impl" kindref="compound">private_key_impl</ref> &amp;</type>
           <declname>cpy</declname>
@@ -54,6 +57,7 @@
         <definition>private_key_impl &amp; fc::ecc::detail::private_key_impl::operator=</definition>
         <argsstring>(const private_key_impl &amp;pk) BOOST_NOEXCEPT</argsstring>
         <name>operator=</name>
+        <qualifiedname>fc::ecc::detail::private_key_impl::operator=</qualifiedname>
         <param>
           <type>const <ref refid="classfc_1_1ecc_1_1detail_1_1private__key__impl" kindref="compound">private_key_impl</ref> &amp;</type>
           <declname>pk</declname>
@@ -66,16 +70,12 @@
         </inbodydescription>
         <location file="libraries/fc/src/crypto/_elliptic_impl_priv.hpp" line="20" column="26" bodyfile="libraries/fc/src/crypto/elliptic_impl_priv.cpp" bodystart="23" bodyend="27"/>
       </memberdef>
-      </sectiondef>
+    </sectiondef>
     <briefdescription>
     </briefdescription>
     <detaileddescription>
     </detaileddescription>
     <collaborationgraph>
-      <node id="2">
-        <label>fc::sha256</label>
-        <link refid="classfc_1_1sha256"/>
-      </node>
       <node id="1">
         <label>fc::ecc::detail::private_key_impl</label>
         <link refid="classfc_1_1ecc_1_1detail_1_1private__key__impl"/>
@@ -83,8 +83,12 @@
           <edgelabel>_key</edgelabel>
         </childnode>
       </node>
+      <node id="2">
+        <label>fc::sha256</label>
+        <link refid="classfc_1_1sha256"/>
+      </node>
     </collaborationgraph>
-    <location file="libraries/fc/src/crypto/_elliptic_impl_priv.hpp" line="15" column="1" bodyfile="libraries/fc/src/crypto/_elliptic_impl_priv.hpp" bodystart="14" bodyend="23"/>
+    <location file="libraries/fc/src/crypto/_elliptic_impl_priv.hpp" line="14" column="1" bodyfile="libraries/fc/src/crypto/_elliptic_impl_priv.hpp" bodystart="15" bodyend="23"/>
     <listofallmembers>
       <member refid="classfc_1_1ecc_1_1detail_1_1private__key__impl_1aa66af36dbc6c4ac5b6fe144adcf36703" prot="public" virt="non-virtual"><scope>fc::ecc::detail::private_key_impl</scope><name>_key</name></member>
       <member refid="classfc_1_1ecc_1_1detail_1_1private__key__impl_1a9a114d32d88f0621d7d280d7b627542d" prot="public" virt="non-virtual"><scope>fc::ecc::detail::private_key_impl</scope><name>operator=</name></member>

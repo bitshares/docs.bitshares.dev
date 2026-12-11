@@ -1,14 +1,15 @@
 <?xml version='1.0' encoding='UTF-8' standalone='no'?>
-<doxygen xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="compound.xsd" version="1.8.17">
+<doxygen xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="compound.xsd" version="1.9.8" xml:lang="en-US">
   <compounddef id="structgraphene_1_1protocol_1_1call__order__update__operation_1_1options__type" kind="struct" language="C++" prot="public">
     <compoundname>graphene::protocol::call_order_update_operation::options_type</compoundname>
     <includes refid="market_8hpp" local="no">market.hpp</includes>
-      <sectiondef kind="public-attrib">
+    <sectiondef kind="public-attrib">
       <memberdef kind="variable" id="structgraphene_1_1protocol_1_1call__order__update__operation_1_1options__type_1a298304f6aad1af198ccd259c0fb47cfa" prot="public" static="no" mutable="no">
         <type><ref refid="classfc_1_1optional" kindref="compound">optional</ref>&lt; uint16_t &gt;</type>
         <definition>optional&lt;uint16_t&gt; graphene::protocol::call_order_update_operation::options_type::target_collateral_ratio</definition>
         <argsstring></argsstring>
         <name>target_collateral_ratio</name>
+        <qualifiedname>graphene::protocol::call_order_update_operation::options_type::target_collateral_ratio</qualifiedname>
         <briefdescription>
 <para>Maximum CR to maintain when selling collateral on margin call. </para>
         </briefdescription>
@@ -18,7 +19,7 @@
         </inbodydescription>
         <location file="libraries/protocol/include/graphene/protocol/market.hpp" line="181" column="19" bodyfile="libraries/protocol/include/graphene/protocol/market.hpp" bodystart="181" bodyend="-1"/>
       </memberdef>
-      </sectiondef>
+    </sectiondef>
     <briefdescription>
     </briefdescription>
     <detaileddescription>
@@ -40,7 +41,7 @@
         <link refid="classfc_1_1optional"/>
       </node>
     </collaborationgraph>
-    <location file="libraries/protocol/include/graphene/protocol/market.hpp" line="179" column="1" bodyfile="libraries/protocol/include/graphene/protocol/market.hpp" bodystart="178" bodyend="182"/>
+    <location file="libraries/protocol/include/graphene/protocol/market.hpp" line="178" column="7" bodyfile="libraries/protocol/include/graphene/protocol/market.hpp" bodystart="179" bodyend="182"/>
     <listofallmembers>
       <member refid="structgraphene_1_1protocol_1_1call__order__update__operation_1_1options__type_1a298304f6aad1af198ccd259c0fb47cfa" prot="public" virt="non-virtual"><scope>graphene::protocol::call_order_update_operation::options_type</scope><name>target_collateral_ratio</name></member>
     </listofallmembers>
