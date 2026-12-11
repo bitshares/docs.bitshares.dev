@@ -1,16 +1,17 @@
 <?xml version='1.0' encoding='UTF-8' standalone='no'?>
-<doxygen xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="compound.xsd" version="1.8.17">
+<doxygen xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="compound.xsd" version="1.9.8" xml:lang="en-US">
   <compounddef id="classgraphene_1_1protocol_1_1precomputable__transaction" kind="class" language="C++" prot="public">
     <compoundname>graphene::protocol::precomputable_transaction</compoundname>
     <basecompoundref refid="classgraphene_1_1protocol_1_1signed__transaction" prot="public" virt="non-virtual">graphene::protocol::signed_transaction</basecompoundref>
     <derivedcompoundref refid="structgraphene_1_1protocol_1_1processed__transaction" prot="public" virt="non-virtual">graphene::protocol::processed_transaction</derivedcompoundref>
     <includes refid="transaction_8hpp" local="no">transaction.hpp</includes>
-      <sectiondef kind="protected-attrib">
+    <sectiondef kind="protected-attrib">
       <memberdef kind="variable" id="classgraphene_1_1protocol_1_1precomputable__transaction_1a8cfa21177d116026ab6a7e4fcc4c56c3" prot="protected" static="no" mutable="yes">
         <type>bool</type>
         <definition>bool graphene::protocol::precomputable_transaction::_validated</definition>
         <argsstring></argsstring>
         <name>_validated</name>
+        <qualifiedname>graphene::protocol::precomputable_transaction::_validated</qualifiedname>
         <initializer>= false</initializer>
         <briefdescription>
         </briefdescription>
@@ -25,6 +26,7 @@
         <definition>uint64_t graphene::protocol::precomputable_transaction::_packed_size</definition>
         <argsstring></argsstring>
         <name>_packed_size</name>
+        <qualifiedname>graphene::protocol::precomputable_transaction::_packed_size</qualifiedname>
         <initializer>= 0</initializer>
         <briefdescription>
         </briefdescription>
@@ -34,13 +36,14 @@
         </inbodydescription>
         <location file="libraries/protocol/include/graphene/protocol/transaction.hpp" line="246" column="24" bodyfile="libraries/protocol/include/graphene/protocol/transaction.hpp" bodystart="246" bodyend="-1"/>
       </memberdef>
-      </sectiondef>
-      <sectiondef kind="public-func">
+    </sectiondef>
+    <sectiondef kind="public-func">
       <memberdef kind="function" id="classgraphene_1_1protocol_1_1precomputable__transaction_1a93734606764cb005ad817f20e72fbb9a" prot="public" static="no" const="no" explicit="no" inline="yes" virt="non-virtual">
         <type></type>
         <definition>graphene::protocol::precomputable_transaction::precomputable_transaction</definition>
         <argsstring>()</argsstring>
         <name>precomputable_transaction</name>
+        <qualifiedname>graphene::protocol::precomputable_transaction::precomputable_transaction</qualifiedname>
         <briefdescription>
         </briefdescription>
         <detaileddescription>
@@ -54,6 +57,7 @@
         <definition>graphene::protocol::precomputable_transaction::precomputable_transaction</definition>
         <argsstring>(const signed_transaction &amp;tx)</argsstring>
         <name>precomputable_transaction</name>
+        <qualifiedname>graphene::protocol::precomputable_transaction::precomputable_transaction</qualifiedname>
         <param>
           <type>const <ref refid="classgraphene_1_1protocol_1_1signed__transaction" kindref="compound">signed_transaction</ref> &amp;</type>
           <declname>tx</declname>
@@ -71,6 +75,7 @@
         <definition>graphene::protocol::precomputable_transaction::precomputable_transaction</definition>
         <argsstring>(signed_transaction &amp;&amp;tx)</argsstring>
         <name>precomputable_transaction</name>
+        <qualifiedname>graphene::protocol::precomputable_transaction::precomputable_transaction</qualifiedname>
         <param>
           <type><ref refid="classgraphene_1_1protocol_1_1signed__transaction" kindref="compound">signed_transaction</ref> &amp;&amp;</type>
           <declname>tx</declname>
@@ -88,6 +93,7 @@
         <definition>virtual graphene::protocol::precomputable_transaction::~precomputable_transaction</definition>
         <argsstring>()=default</argsstring>
         <name>~precomputable_transaction</name>
+        <qualifiedname>graphene::protocol::precomputable_transaction::~precomputable_transaction</qualifiedname>
         <briefdescription>
         </briefdescription>
         <detaileddescription>
@@ -101,6 +107,7 @@
         <definition>const transaction_id_type &amp; graphene::protocol::precomputable_transaction::id</definition>
         <argsstring>() const override</argsstring>
         <name>id</name>
+        <qualifiedname>graphene::protocol::precomputable_transaction::id</qualifiedname>
         <reimplements refid="classgraphene_1_1protocol_1_1transaction_1ab837a9c225d37d0fe9eb952ee6bf5cc1">id</reimplements>
         <briefdescription>
         </briefdescription>
@@ -115,6 +122,7 @@
         <definition>void graphene::protocol::precomputable_transaction::validate</definition>
         <argsstring>() const override</argsstring>
         <name>validate</name>
+        <qualifiedname>graphene::protocol::precomputable_transaction::validate</qualifiedname>
         <reimplements refid="classgraphene_1_1protocol_1_1transaction_1ae691d92c2a4cbc1264ea5b698fd4df60">validate</reimplements>
         <briefdescription>
         </briefdescription>
@@ -129,6 +137,7 @@
         <definition>const flat_set&lt; public_key_type &gt; &amp; graphene::protocol::precomputable_transaction::get_signature_keys</definition>
         <argsstring>(const chain_id_type &amp;chain_id) const override</argsstring>
         <name>get_signature_keys</name>
+        <qualifiedname>graphene::protocol::precomputable_transaction::get_signature_keys</qualifiedname>
         <reimplements refid="classgraphene_1_1protocol_1_1signed__transaction_1a399bd56dd3f093b1ac3f3b92862214dc">get_signature_keys</reimplements>
         <param>
           <type>const <ref refid="namespacegraphene_1_1protocol_1a56354f39ed89f6a0a13fe90ba8228809" kindref="member">chain_id_type</ref> &amp;</type>
@@ -162,6 +171,7 @@
         <definition>uint64_t graphene::protocol::precomputable_transaction::get_packed_size</definition>
         <argsstring>() const override</argsstring>
         <name>get_packed_size</name>
+        <qualifiedname>graphene::protocol::precomputable_transaction::get_packed_size</qualifiedname>
         <reimplements refid="classgraphene_1_1protocol_1_1transaction_1a05a5400509cd28ec52ae3952918d803f">get_packed_size</reimplements>
         <briefdescription>
         </briefdescription>
@@ -171,7 +181,7 @@
         </inbodydescription>
         <location file="libraries/protocol/include/graphene/protocol/transaction.hpp" line="243" column="48" bodyfile="libraries/protocol/transaction.cpp" bodystart="448" bodyend="453"/>
       </memberdef>
-      </sectiondef>
+    </sectiondef>
     <briefdescription>
     </briefdescription>
     <detaileddescription>
@@ -202,28 +212,22 @@
       </node>
     </inheritancegraph>
     <collaborationgraph>
-      <node id="4">
+      <node id="6">
         <label>fc::ripemd160</label>
         <link refid="classfc_1_1ripemd160"/>
+      </node>
+      <node id="4">
+        <label>fc::time_point_sec</label>
+        <link refid="classfc_1_1time__point__sec"/>
+      </node>
+      <node id="8">
+        <label>flat_set&lt; graphene::protocol::public_key_type &gt;</label>
       </node>
       <node id="1">
         <label>graphene::protocol::precomputable_transaction</label>
         <link refid="classgraphene_1_1protocol_1_1precomputable__transaction"/>
         <childnode refid="2" relation="public-inheritance">
         </childnode>
-      </node>
-      <node id="8">
-        <label>flat_set&lt; graphene::protocol::public_key_type &gt;</label>
-      </node>
-      <node id="5">
-        <label>fc::time_point_sec</label>
-        <link refid="classfc_1_1time__point__sec"/>
-      </node>
-      <node id="6">
-        <label>vector&lt; fc::static_variant &gt;</label>
-      </node>
-      <node id="7">
-        <label>vector&lt; fc::zero_initialized_array &gt;</label>
       </node>
       <node id="2">
         <label>graphene::protocol::signed_transaction</label>
@@ -241,17 +245,23 @@
         <label>graphene::protocol::transaction</label>
         <link refid="classgraphene_1_1protocol_1_1transaction"/>
         <childnode refid="4" relation="usage">
-          <edgelabel>_tx_id_buffer</edgelabel>
-        </childnode>
-        <childnode refid="5" relation="usage">
           <edgelabel>expiration</edgelabel>
         </childnode>
-        <childnode refid="6" relation="usage">
+        <childnode refid="5" relation="usage">
           <edgelabel>operations</edgelabel>
         </childnode>
+        <childnode refid="6" relation="usage">
+          <edgelabel>_tx_id_buffer</edgelabel>
+        </childnode>
+      </node>
+      <node id="5">
+        <label>vector&lt; fc::static_variant &gt;</label>
+      </node>
+      <node id="7">
+        <label>vector&lt; fc::zero_initialized_array &gt;</label>
       </node>
     </collaborationgraph>
-    <location file="libraries/protocol/include/graphene/protocol/transaction.hpp" line="233" column="61" bodyfile="libraries/protocol/include/graphene/protocol/transaction.hpp" bodystart="233" bodyend="247"/>
+    <location file="libraries/protocol/include/graphene/protocol/transaction.hpp" line="233" column="4" bodyfile="libraries/protocol/include/graphene/protocol/transaction.hpp" bodystart="233" bodyend="247"/>
     <listofallmembers>
       <member refid="classgraphene_1_1protocol_1_1precomputable__transaction_1a4055c58e5ba7ffab92db18852d23b3d5" prot="protected" virt="non-virtual"><scope>graphene::protocol::precomputable_transaction</scope><name>_packed_size</name></member>
       <member refid="classgraphene_1_1protocol_1_1signed__transaction_1aadfd54dd910b56c969cfbae3a09f4da9" prot="protected" virt="non-virtual"><scope>graphene::protocol::precomputable_transaction</scope><name>_signees</name></member>
@@ -283,8 +293,8 @@
       <member refid="classgraphene_1_1protocol_1_1signed__transaction_1a4f868c01c731aed8174809f502de5d9f" prot="public" virt="non-virtual"><scope>graphene::protocol::precomputable_transaction</scope><name>signed_transaction</name></member>
       <member refid="classgraphene_1_1protocol_1_1precomputable__transaction_1aff4373557a8bf96de54ce19414755a30" prot="public" virt="virtual"><scope>graphene::protocol::precomputable_transaction</scope><name>validate</name></member>
       <member refid="classgraphene_1_1protocol_1_1signed__transaction_1a00e34f26eb30033c2d1afdfb9c573a94" prot="public" virt="non-virtual"><scope>graphene::protocol::precomputable_transaction</scope><name>verify_authority</name></member>
-      <member refid="classgraphene_1_1protocol_1_1transaction_1a00813917deaf56177dc010944765f8c4" prot="public" virt="non-virtual"><scope>graphene::protocol::precomputable_transaction</scope><name>visit</name></member>
-      <member refid="classgraphene_1_1protocol_1_1transaction_1add3323f0daeb3d5ccf3e222e5a2de9ce" prot="public" virt="non-virtual"><scope>graphene::protocol::precomputable_transaction</scope><name>visit</name></member>
+      <member refid="classgraphene_1_1protocol_1_1transaction_1a27f9b50d45f48f83d4b53c0d6195c32b" prot="public" virt="non-virtual"><scope>graphene::protocol::precomputable_transaction</scope><name>visit</name></member>
+      <member refid="classgraphene_1_1protocol_1_1transaction_1a15689b43610531bbe218fa729a2259a9" prot="public" virt="non-virtual"><scope>graphene::protocol::precomputable_transaction</scope><name>visit</name></member>
       <member refid="classgraphene_1_1protocol_1_1precomputable__transaction_1a324ad7fb889d2aecba21110aac0e370e" prot="public" virt="virtual"><scope>graphene::protocol::precomputable_transaction</scope><name>~precomputable_transaction</name></member>
       <member refid="classgraphene_1_1protocol_1_1signed__transaction_1ab5bd7fee46143f039152df1ce313786a" prot="public" virt="virtual"><scope>graphene::protocol::precomputable_transaction</scope><name>~signed_transaction</name></member>
       <member refid="classgraphene_1_1protocol_1_1transaction_1a03d9df4aeb611d900a8d18787056e682" prot="public" virt="virtual"><scope>graphene::protocol::precomputable_transaction</scope><name>~transaction</name></member>

@@ -1,16 +1,17 @@
 <?xml version='1.0' encoding='UTF-8' standalone='no'?>
-<doxygen xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="compound.xsd" version="1.8.17">
+<doxygen xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="compound.xsd" version="1.9.8" xml:lang="en-US">
   <compounddef id="structgraphene_1_1protocol_1_1credit__deal__update__operation" kind="struct" language="C++" prot="public">
     <compoundname>graphene::protocol::credit_deal_update_operation</compoundname>
     <basecompoundref refid="structgraphene_1_1protocol_1_1base__operation" prot="public" virt="non-virtual">graphene::protocol::base_operation</basecompoundref>
     <includes refid="credit__offer_8hpp" local="no">credit_offer.hpp</includes>
     <innerclass refid="structgraphene_1_1protocol_1_1credit__deal__update__operation_1_1fee__params__t" prot="public">graphene::protocol::credit_deal_update_operation::fee_params_t</innerclass>
-      <sectiondef kind="public-attrib">
+    <sectiondef kind="public-attrib">
       <memberdef kind="variable" id="structgraphene_1_1protocol_1_1credit__deal__update__operation_1ad52781a643a6e4d6ed05b5bdf72e3bfa" prot="public" static="no" mutable="no">
         <type><ref refid="structgraphene_1_1protocol_1_1asset" kindref="compound">asset</ref></type>
         <definition>asset graphene::protocol::credit_deal_update_operation::fee</definition>
         <argsstring></argsstring>
         <name>fee</name>
+        <qualifiedname>graphene::protocol::credit_deal_update_operation::fee</qualifiedname>
         <briefdescription>
 <para>Operation fee. </para>
         </briefdescription>
@@ -25,6 +26,7 @@
         <definition>account_id_type graphene::protocol::credit_deal_update_operation::account</definition>
         <argsstring></argsstring>
         <name>account</name>
+        <qualifiedname>graphene::protocol::credit_deal_update_operation::account</qualifiedname>
         <briefdescription>
 <para>The account who owns the credit deal. </para>
         </briefdescription>
@@ -39,6 +41,7 @@
         <definition>credit_deal_id_type graphene::protocol::credit_deal_update_operation::deal_id</definition>
         <argsstring></argsstring>
         <name>deal_id</name>
+        <qualifiedname>graphene::protocol::credit_deal_update_operation::deal_id</qualifiedname>
         <briefdescription>
 <para>ID of the credit deal. </para>
         </briefdescription>
@@ -53,6 +56,7 @@
         <definition>uint8_t graphene::protocol::credit_deal_update_operation::auto_repay</definition>
         <argsstring></argsstring>
         <name>auto_repay</name>
+        <qualifiedname>graphene::protocol::credit_deal_update_operation::auto_repay</qualifiedname>
         <briefdescription>
 <para>The specified automatic repayment type. </para>
         </briefdescription>
@@ -67,6 +71,7 @@
         <definition>extensions_type graphene::protocol::credit_deal_update_operation::extensions</definition>
         <argsstring></argsstring>
         <name>extensions</name>
+        <qualifiedname>graphene::protocol::credit_deal_update_operation::extensions</qualifiedname>
         <briefdescription>
 <para>Unused. Reserved for future use. </para>
         </briefdescription>
@@ -76,13 +81,14 @@
         </inbodydescription>
         <location file="libraries/protocol/include/graphene/protocol/credit_offer.hpp" line="224" column="23" bodyfile="libraries/protocol/include/graphene/protocol/credit_offer.hpp" bodystart="224" bodyend="-1"/>
       </memberdef>
-      </sectiondef>
-      <sectiondef kind="public-func">
+    </sectiondef>
+    <sectiondef kind="public-func">
       <memberdef kind="function" id="structgraphene_1_1protocol_1_1credit__deal__update__operation_1a58c437e4a3719c5deb60c2c5d9a96d23" prot="public" static="no" const="yes" explicit="no" inline="yes" virt="non-virtual">
         <type>account_id_type</type>
         <definition>account_id_type graphene::protocol::credit_deal_update_operation::fee_payer</definition>
         <argsstring>() const</argsstring>
         <name>fee_payer</name>
+        <qualifiedname>graphene::protocol::credit_deal_update_operation::fee_payer</qualifiedname>
         <briefdescription>
         </briefdescription>
         <detaileddescription>
@@ -96,6 +102,7 @@
         <definition>void graphene::protocol::credit_deal_update_operation::validate</definition>
         <argsstring>() const override</argsstring>
         <name>validate</name>
+        <qualifiedname>graphene::protocol::credit_deal_update_operation::validate</qualifiedname>
         <reimplements refid="structgraphene_1_1protocol_1_1base__operation_1a23d617a6fa0921d3f5b51dd5167e7a29">validate</reimplements>
         <briefdescription>
         </briefdescription>
@@ -105,28 +112,42 @@
         </inbodydescription>
         <location file="libraries/protocol/include/graphene/protocol/credit_offer.hpp" line="227" column="23" bodyfile="libraries/protocol/credit_offer.cpp" bodystart="166" bodyend="173"/>
       </memberdef>
-      </sectiondef>
+    </sectiondef>
     <briefdescription>
 <para>Update a credit deal. </para>
     </briefdescription>
     <detaileddescription>
     </detaileddescription>
     <inheritancegraph>
+      <node id="2">
+        <label>graphene::protocol::base_operation</label>
+        <link refid="structgraphene_1_1protocol_1_1base__operation"/>
+      </node>
       <node id="1">
         <label>graphene::protocol::credit_deal_update_operation</label>
         <link refid="structgraphene_1_1protocol_1_1credit__deal__update__operation"/>
         <childnode refid="2" relation="public-inheritance">
         </childnode>
       </node>
-      <node id="2">
-        <label>graphene::protocol::base_operation</label>
-        <link refid="structgraphene_1_1protocol_1_1base__operation"/>
-      </node>
     </inheritancegraph>
     <collaborationgraph>
       <node id="5">
-        <label>fc::safe_base&lt; int64_t &gt;</label>
+        <label>fc::safe_base&lt; T, &gt;</label>
         <link refid="structfc_1_1safe__base"/>
+      </node>
+      <node id="6">
+        <label>account_id_type</label>
+      </node>
+      <node id="3">
+        <label>graphene::protocol::asset</label>
+        <link refid="structgraphene_1_1protocol_1_1asset"/>
+        <childnode refid="4" relation="usage">
+          <edgelabel>amount</edgelabel>
+        </childnode>
+      </node>
+      <node id="2">
+        <label>graphene::protocol::base_operation</label>
+        <link refid="structgraphene_1_1protocol_1_1base__operation"/>
       </node>
       <node id="1">
         <label>graphene::protocol::credit_deal_update_operation</label>
@@ -140,28 +161,14 @@
           <edgelabel>account</edgelabel>
         </childnode>
       </node>
-      <node id="6">
-        <label>account_id_type</label>
-      </node>
       <node id="4">
         <label>fc::safe&lt; int64_t &gt;</label>
         <link refid="structfc_1_1safe"/>
         <childnode refid="5" relation="public-inheritance">
         </childnode>
       </node>
-      <node id="2">
-        <label>graphene::protocol::base_operation</label>
-        <link refid="structgraphene_1_1protocol_1_1base__operation"/>
-      </node>
-      <node id="3">
-        <label>graphene::protocol::asset</label>
-        <link refid="structgraphene_1_1protocol_1_1asset"/>
-        <childnode refid="4" relation="usage">
-          <edgelabel>amount</edgelabel>
-        </childnode>
-      </node>
     </collaborationgraph>
-    <location file="libraries/protocol/include/graphene/protocol/credit_offer.hpp" line="216" column="1" bodyfile="libraries/protocol/include/graphene/protocol/credit_offer.hpp" bodystart="215" bodyend="228"/>
+    <location file="libraries/protocol/include/graphene/protocol/credit_offer.hpp" line="215" column="4" bodyfile="libraries/protocol/include/graphene/protocol/credit_offer.hpp" bodystart="216" bodyend="228"/>
     <listofallmembers>
       <member refid="structgraphene_1_1protocol_1_1credit__deal__update__operation_1a6f2b1b72168a35c794c45285d6259bcb" prot="public" virt="non-virtual"><scope>graphene::protocol::credit_deal_update_operation</scope><name>account</name></member>
       <member refid="structgraphene_1_1protocol_1_1credit__deal__update__operation_1a89fed7bc45e4f9a02bc61104d10b8a0a" prot="public" virt="non-virtual"><scope>graphene::protocol::credit_deal_update_operation</scope><name>auto_repay</name></member>

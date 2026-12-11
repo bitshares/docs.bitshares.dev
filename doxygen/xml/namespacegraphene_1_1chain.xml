@@ -1,5 +1,5 @@
 <?xml version='1.0' encoding='UTF-8' standalone='no'?>
-<doxygen xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="compound.xsd" version="1.8.17">
+<doxygen xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="compound.xsd" version="1.9.8" xml:lang="en-US">
   <compounddef id="namespacegraphene_1_1chain" kind="namespace" language="C++">
     <compoundname>graphene::chain</compoundname>
     <innerclass refid="classgraphene_1_1chain_1_1account__balance__object" prot="public">graphene::chain::account_balance_object</innerclass>
@@ -150,10 +150,11 @@
     <innerclass refid="classgraphene_1_1chain_1_1worker__object" prot="public">graphene::chain::worker_object</innerclass>
     <innerclass refid="structgraphene_1_1chain_1_1worker__pay__visitor" prot="public">graphene::chain::worker_pay_visitor</innerclass>
     <innernamespace refid="namespacegraphene_1_1chain_1_1detail">graphene::chain::detail</innernamespace>
-      <sectiondef kind="enum">
+    <sectiondef kind="enum">
       <memberdef kind="enum" id="namespacegraphene_1_1chain_1acdb82d2f8c178aa11ccb3df23ca32ccd" prot="public" static="no" strong="no">
         <type></type>
         <name>graphene_fba_accumulator_id_enum</name>
+        <qualifiedname>graphene::chain::graphene_fba_accumulator_id_enum</qualifiedname>
         <enumvalue id="namespacegraphene_1_1chain_1acdb82d2f8c178aa11ccb3df23ca32ccdae90b1c4cdb81c92695797f50d1243025" prot="public">
           <name>fba_accumulator_id_transfer_to_blind</name>
           <initializer>= 0</initializer>
@@ -190,11 +191,12 @@
         </detaileddescription>
         <inbodydescription>
         </inbodydescription>
-        <location file="libraries/chain/include/graphene/chain/fba_accumulator_id.hpp" line="34" column="1" bodyfile="libraries/chain/include/graphene/chain/fba_accumulator_id.hpp" bodystart="33" bodyend="39"/>
+        <location file="libraries/chain/include/graphene/chain/fba_accumulator_id.hpp" line="33" column="1" bodyfile="libraries/chain/include/graphene/chain/fba_accumulator_id.hpp" bodystart="34" bodyend="39"/>
       </memberdef>
       <memberdef kind="enum" id="namespacegraphene_1_1chain_1ae480e93033db8120c349376499139095" prot="public" static="no" strong="no">
         <type></type>
         <name>ticket_status</name>
+        <qualifiedname>graphene::chain::ticket_status</qualifiedname>
         <enumvalue id="namespacegraphene_1_1chain_1ae480e93033db8120c349376499139095a5575656055a104584598422889d68c16" prot="public">
           <name>charging</name>
           <briefdescription>
@@ -230,11 +232,12 @@
         </detaileddescription>
         <inbodydescription>
         </inbodydescription>
-        <location file="libraries/chain/include/graphene/chain/ticket_object.hpp" line="42" column="1" bodyfile="libraries/chain/include/graphene/chain/ticket_object.hpp" bodystart="41" bodyend="47"/>
+        <location file="libraries/chain/include/graphene/chain/ticket_object.hpp" line="41" column="1" bodyfile="libraries/chain/include/graphene/chain/ticket_object.hpp" bodystart="42" bodyend="47"/>
       </memberdef>
       <memberdef kind="enum" id="namespacegraphene_1_1chain_1ac49190472e16bef0beceb9b63d326c96" prot="public" static="no" strong="no">
         <type></type>
         <name>ticket_version</name>
+        <qualifiedname>graphene::chain::ticket_version</qualifiedname>
         <enumvalue id="namespacegraphene_1_1chain_1ac49190472e16bef0beceb9b63d326c96aef282041b006192ddeccf197d2a7e993" prot="public">
           <name>ticket_v1</name>
           <initializer>= 1</initializer>
@@ -258,11 +261,12 @@
         </detaileddescription>
         <inbodydescription>
         </inbodydescription>
-        <location file="libraries/chain/include/graphene/chain/ticket_object.hpp" line="51" column="1" bodyfile="libraries/chain/include/graphene/chain/ticket_object.hpp" bodystart="50" bodyend="54"/>
+        <location file="libraries/chain/include/graphene/chain/ticket_object.hpp" line="50" column="1" bodyfile="libraries/chain/include/graphene/chain/ticket_object.hpp" bodystart="51" bodyend="54"/>
       </memberdef>
       <memberdef kind="enum" id="namespacegraphene_1_1chain_1a4efc4a0f6c3e0ba09fc0091955ed8bc7" prot="public" static="no" strong="yes">
         <type></type>
         <name>vesting_balance_type</name>
+        <qualifiedname>graphene::chain::vesting_balance_type</qualifiedname>
         <enumvalue id="namespacegraphene_1_1chain_1a4efc4a0f6c3e0ba09fc0091955ed8bc7ad415f0e30c471dfdd9bc4f827329ef48" prot="public">
           <name>unspecified</name>
           <briefdescription>
@@ -304,28 +308,30 @@
         </detaileddescription>
         <inbodydescription>
         </inbodydescription>
-        <location file="libraries/chain/include/graphene/chain/vesting_balance_object.hpp" line="143" column="35" bodyfile="libraries/chain/include/graphene/chain/vesting_balance_object.hpp" bodystart="143" bodyend="147"/>
+        <location file="libraries/chain/include/graphene/chain/vesting_balance_object.hpp" line="143" column="4" bodyfile="libraries/chain/include/graphene/chain/vesting_balance_object.hpp" bodystart="143" bodyend="147"/>
       </memberdef>
-      </sectiondef>
-      <sectiondef kind="typedef">
+    </sectiondef>
+    <sectiondef kind="typedef">
       <memberdef kind="typedef" id="namespacegraphene_1_1chain_1ae4b5486b79c95a308081e5b8f3cc309b" prot="public" static="no">
         <type>multi_index_container&lt; <ref refid="classgraphene_1_1chain_1_1account__balance__object" kindref="compound">account_balance_object</ref>, indexed_by&lt; ordered_unique&lt; tag&lt; by_id &gt;, member&lt; <ref refid="classgraphene_1_1db_1_1object" kindref="compound">object</ref>, <ref refid="structgraphene_1_1db_1_1object__id__type" kindref="compound">object_id_type</ref>, &amp;<ref refid="classgraphene_1_1db_1_1object_1a2ce812569d565a45dda1420cfbdf79ad" kindref="member">object::id</ref> &gt; &gt;, ordered_non_unique&lt; tag&lt; by_maintenance_flag &gt;, member&lt; <ref refid="classgraphene_1_1chain_1_1account__balance__object" kindref="compound">account_balance_object</ref>, bool, &amp;<ref refid="classgraphene_1_1chain_1_1account__balance__object_1a90e3eb098578572f0b888daeacb81f92" kindref="member">account_balance_object::maintenance_flag</ref> &gt; &gt;, ordered_unique&lt; tag&lt; by_asset_balance &gt;, composite_key&lt; <ref refid="classgraphene_1_1chain_1_1account__balance__object" kindref="compound">account_balance_object</ref>, member&lt; <ref refid="classgraphene_1_1chain_1_1account__balance__object" kindref="compound">account_balance_object</ref>, asset_id_type, &amp;<ref refid="classgraphene_1_1chain_1_1account__balance__object_1a088eddd05089d6e86ffdfbca30618ffa" kindref="member">account_balance_object::asset_type</ref> &gt;, member&lt; <ref refid="classgraphene_1_1chain_1_1account__balance__object" kindref="compound">account_balance_object</ref>, <ref refid="namespacegraphene_1_1protocol_1a69b2104c1c11eed2d17bd29b86713347" kindref="member">share_type</ref>, &amp;<ref refid="classgraphene_1_1chain_1_1account__balance__object_1aa3541b73c253bcd3d8c85a638846db8f" kindref="member">account_balance_object::balance</ref> &gt;, member&lt; <ref refid="classgraphene_1_1chain_1_1account__balance__object" kindref="compound">account_balance_object</ref>, account_id_type, &amp;<ref refid="classgraphene_1_1chain_1_1account__balance__object_1a924cc4b7671eaca7c3318284d3ea2fa0" kindref="member">account_balance_object::owner</ref> &gt; &gt;, composite_key_compare&lt; std::less&lt; asset_id_type &gt;, std::greater&lt; <ref refid="namespacegraphene_1_1protocol_1a69b2104c1c11eed2d17bd29b86713347" kindref="member">share_type</ref> &gt;, std::less&lt; account_id_type &gt; &gt; &gt; &gt; &gt;</type>
         <definition>typedef multi_index_container&lt; account_balance_object, indexed_by&lt; ordered_unique&lt; tag&lt;by_id&gt;, member&lt; object, object_id_type, &amp;object::id &gt; &gt;, ordered_non_unique&lt; tag&lt;by_maintenance_flag&gt;, member&lt; account_balance_object, bool, &amp;account_balance_object::maintenance_flag &gt; &gt;, ordered_unique&lt; tag&lt;by_asset_balance&gt;, composite_key&lt; account_balance_object, member&lt;account_balance_object, asset_id_type, &amp;account_balance_object::asset_type&gt;, member&lt;account_balance_object, share_type, &amp;account_balance_object::balance&gt;, member&lt;account_balance_object, account_id_type, &amp;account_balance_object::owner&gt; &gt;, composite_key_compare&lt; std::less&lt; asset_id_type &gt;, std::greater&lt; share_type &gt;, std::less&lt; account_id_type &gt; &gt; &gt; &gt; &gt; graphene::chain::account_balance_object_multi_index_type</definition>
         <argsstring></argsstring>
         <name>account_balance_object_multi_index_type</name>
+        <qualifiedname>graphene::chain::account_balance_object_multi_index_type</qualifiedname>
         <briefdescription>
         </briefdescription>
         <detaileddescription>
         </detaileddescription>
         <inbodydescription>
         </inbodydescription>
-        <location file="libraries/chain/include/graphene/chain/account_object.hpp" line="408" column="2" bodyfile="libraries/chain/include/graphene/chain/account_object.hpp" bodystart="384" bodyend="-1"/>
+        <location file="libraries/chain/include/graphene/chain/account_object.hpp" line="408" column="2" bodyfile="libraries/chain/include/graphene/chain/account_object.hpp" bodystart="408" bodyend="-1"/>
       </memberdef>
       <memberdef kind="typedef" id="namespacegraphene_1_1chain_1a4c78c201450b21a1df4539d4fc3165c7" prot="public" static="no">
         <type><ref refid="classgraphene_1_1db_1_1generic__index" kindref="compound">generic_index</ref>&lt; <ref refid="classgraphene_1_1chain_1_1account__balance__object" kindref="compound">account_balance_object</ref>, <ref refid="namespacegraphene_1_1chain_1ae4b5486b79c95a308081e5b8f3cc309b" kindref="member">account_balance_object_multi_index_type</ref> &gt;</type>
         <definition>typedef generic_index&lt;account_balance_object, account_balance_object_multi_index_type&gt; graphene::chain::account_balance_index</definition>
         <argsstring></argsstring>
         <name>account_balance_index</name>
+        <qualifiedname>graphene::chain::account_balance_index</qualifiedname>
         <briefdescription>
         </briefdescription>
         <detaileddescription>
@@ -339,19 +345,21 @@
         <definition>typedef multi_index_container&lt; account_object, indexed_by&lt; ordered_unique&lt; tag&lt;by_id&gt;, member&lt; object, object_id_type, &amp;object::id &gt; &gt;, ordered_unique&lt; tag&lt;by_name&gt;, member&lt;account_object, string, &amp;account_object::name&gt; &gt; &gt; &gt; graphene::chain::account_multi_index_type</definition>
         <argsstring></argsstring>
         <name>account_multi_index_type</name>
+        <qualifiedname>graphene::chain::account_multi_index_type</qualifiedname>
         <briefdescription>
         </briefdescription>
         <detaileddescription>
         </detaileddescription>
         <inbodydescription>
         </inbodydescription>
-        <location file="libraries/chain/include/graphene/chain/account_object.hpp" line="426" column="2" bodyfile="libraries/chain/include/graphene/chain/account_object.hpp" bodystart="415" bodyend="-1"/>
+        <location file="libraries/chain/include/graphene/chain/account_object.hpp" line="426" column="2" bodyfile="libraries/chain/include/graphene/chain/account_object.hpp" bodystart="426" bodyend="-1"/>
       </memberdef>
       <memberdef kind="typedef" id="namespacegraphene_1_1chain_1ad4a4b0840d255da34979146e37fcc15c" prot="public" static="no">
         <type><ref refid="classgraphene_1_1db_1_1generic__index" kindref="compound">generic_index</ref>&lt; <ref refid="classgraphene_1_1chain_1_1account__object" kindref="compound">account_object</ref>, <ref refid="namespacegraphene_1_1chain_1a2cb69664c48f3d41eb5ac8b6bc4847cc" kindref="member">account_multi_index_type</ref> &gt;</type>
         <definition>typedef generic_index&lt;account_object, account_multi_index_type&gt; graphene::chain::account_index</definition>
         <argsstring></argsstring>
         <name>account_index</name>
+        <qualifiedname>graphene::chain::account_index</qualifiedname>
         <briefdescription>
         </briefdescription>
         <detaileddescription>
@@ -365,19 +373,21 @@
         <definition>typedef multi_index_container&lt; account_statistics_object, indexed_by&lt; ordered_unique&lt; tag&lt;by_id&gt;, member&lt; object, object_id_type, &amp;object::id &gt; &gt;, ordered_unique&lt; tag&lt;by_maintenance_seq&gt;, composite_key&lt; account_statistics_object, const_mem_fun&lt;account_statistics_object, bool, &amp;account_statistics_object::need_maintenance&gt;, member&lt;account_statistics_object, string, &amp;account_statistics_object::name&gt; &gt; &gt;, ordered_non_unique&lt; tag&lt;by_voting_power_active&gt;, composite_key&lt; account_statistics_object, member&lt;account_statistics_object, time_point_sec, &amp;account_statistics_object::vote_tally_time&gt;, member&lt;account_statistics_object, uint64_t, &amp;account_statistics_object::vp_active&gt; &gt;, composite_key_compare&lt; std::greater&lt; time_point_sec &gt;, std::greater&lt; uint64_t &gt; &gt; &gt; &gt; &gt; graphene::chain::account_stats_multi_index_type</definition>
         <argsstring></argsstring>
         <name>account_stats_multi_index_type</name>
+        <qualifiedname>graphene::chain::account_stats_multi_index_type</qualifiedname>
         <briefdescription>
         </briefdescription>
         <detaileddescription>
         </detaileddescription>
         <inbodydescription>
         </inbodydescription>
-        <location file="libraries/chain/include/graphene/chain/account_object.hpp" line="462" column="2" bodyfile="libraries/chain/include/graphene/chain/account_object.hpp" bodystart="434" bodyend="-1"/>
+        <location file="libraries/chain/include/graphene/chain/account_object.hpp" line="462" column="2" bodyfile="libraries/chain/include/graphene/chain/account_object.hpp" bodystart="462" bodyend="-1"/>
       </memberdef>
       <memberdef kind="typedef" id="namespacegraphene_1_1chain_1ae8cf3ea848fa664d785e848949646384" prot="public" static="no">
         <type><ref refid="classgraphene_1_1db_1_1generic__index" kindref="compound">generic_index</ref>&lt; <ref refid="classgraphene_1_1chain_1_1account__statistics__object" kindref="compound">account_statistics_object</ref>, <ref refid="namespacegraphene_1_1chain_1a83b2bcbf4c5d9008a9241168d4d16c7b" kindref="member">account_stats_multi_index_type</ref> &gt;</type>
         <definition>typedef generic_index&lt;account_statistics_object, account_stats_multi_index_type&gt; graphene::chain::account_stats_index</definition>
         <argsstring></argsstring>
         <name>account_stats_index</name>
+        <qualifiedname>graphene::chain::account_stats_index</qualifiedname>
         <briefdescription>
         </briefdescription>
         <detaileddescription>
@@ -391,6 +401,7 @@
         <definition>using graphene::chain::bitasset_data_multi_index_type = typedef multi_index_container&lt; asset_bitasset_data_object, indexed_by&lt; ordered_unique&lt; tag&lt;by_id&gt;, member&lt; object, object_id_type, &amp;object::id &gt; &gt;, ordered_non_unique&lt; tag&lt;by_short_backing_asset&gt;, bitasset_backing_asst_extractor &gt;, ordered_unique&lt; tag&lt;by_feed_expiration&gt;, composite_key&lt; asset_bitasset_data_object, const_mem_fun&lt; asset_bitasset_data_object, time_point_sec, &amp;asset_bitasset_data_object::feed_expiration_time &gt;, member&lt; asset_bitasset_data_object, asset_id_type, &amp;asset_bitasset_data_object::asset_id &gt; &gt; &gt;, ordered_non_unique&lt; tag&lt;by_cer_update&gt;, const_mem_fun&lt; asset_bitasset_data_object, bool, &amp;asset_bitasset_data_object::need_to_update_cer &gt; &gt; &gt; &gt;</definition>
         <argsstring></argsstring>
         <name>bitasset_data_multi_index_type</name>
+        <qualifiedname>graphene::chain::bitasset_data_multi_index_type</qualifiedname>
         <briefdescription>
         </briefdescription>
         <detaileddescription>
@@ -404,6 +415,7 @@
         <definition>using graphene::chain::asset_bitasset_data_index = typedef generic_index&lt; asset_bitasset_data_object, bitasset_data_multi_index_type &gt;</definition>
         <argsstring></argsstring>
         <name>asset_bitasset_data_index</name>
+        <qualifiedname>graphene::chain::asset_bitasset_data_index</qualifiedname>
         <briefdescription>
         </briefdescription>
         <detaileddescription>
@@ -417,6 +429,7 @@
         <definition>using graphene::chain::asset_object_multi_index_type = typedef multi_index_container&lt; asset_object, indexed_by&lt; ordered_unique&lt; tag&lt;by_id&gt;, member&lt; object, object_id_type, &amp;object::id &gt; &gt;, ordered_unique&lt; tag&lt;by_symbol&gt;, member&lt;asset_object, string, &amp;asset_object::symbol&gt; &gt;, ordered_unique&lt; tag&lt;by_type&gt;, composite_key&lt; asset_object, const_mem_fun&lt;asset_object, bool, &amp;asset_object::is_market_issued&gt;, member&lt; object, object_id_type, &amp;object::id &gt; &gt; &gt;, ordered_unique&lt; tag&lt;by_issuer&gt;, composite_key&lt; asset_object, member&lt; asset_object, account_id_type, &amp;asset_object::issuer &gt;, member&lt; object, object_id_type, &amp;object::id &gt; &gt; &gt; &gt; &gt;</definition>
         <argsstring></argsstring>
         <name>asset_object_multi_index_type</name>
+        <qualifiedname>graphene::chain::asset_object_multi_index_type</qualifiedname>
         <briefdescription>
         </briefdescription>
         <detaileddescription>
@@ -430,6 +443,7 @@
         <definition>using graphene::chain::asset_index = typedef generic_index&lt; asset_object, asset_object_multi_index_type &gt;</definition>
         <argsstring></argsstring>
         <name>asset_index</name>
+        <qualifiedname>graphene::chain::asset_index</qualifiedname>
         <briefdescription>
         </briefdescription>
         <detaileddescription>
@@ -443,6 +457,7 @@
         <definition>using graphene::chain::balance_multi_index_type = typedef multi_index_container&lt; balance_object, indexed_by&lt; ordered_unique&lt; tag&lt;by_id&gt;, member&lt; object, object_id_type, &amp;object::id &gt; &gt;, ordered_non_unique&lt; tag&lt;by_owner&gt;, composite_key&lt; balance_object, member&lt;balance_object, address, &amp;balance_object::owner&gt;, const_mem_fun&lt;balance_object, asset_id_type, &amp;balance_object::asset_type&gt; &gt; &gt; &gt; &gt;</definition>
         <argsstring></argsstring>
         <name>balance_multi_index_type</name>
+        <qualifiedname>graphene::chain::balance_multi_index_type</qualifiedname>
         <briefdescription>
         </briefdescription>
         <detaileddescription>
@@ -456,6 +471,7 @@
         <definition>using graphene::chain::balance_index = typedef generic_index&lt;balance_object, balance_multi_index_type&gt;</definition>
         <argsstring></argsstring>
         <name>balance_index</name>
+        <qualifiedname>graphene::chain::balance_index</qualifiedname>
         <briefdescription>
         </briefdescription>
         <detaileddescription>
@@ -465,23 +481,25 @@
         <location file="libraries/chain/include/graphene/chain/balance_object.hpp" line="68" column="4" bodyfile="libraries/chain/include/graphene/chain/balance_object.hpp" bodystart="68" bodyend="-1"/>
       </memberdef>
       <memberdef kind="typedef" id="namespacegraphene_1_1chain_1a932a9aa2b03888d94ef585a1d2104367" prot="public" static="no">
-        <type>multi_index_container&lt; <ref refid="classgraphene_1_1chain_1_1buyback__object" kindref="compound">buyback_object</ref>, indexed_by&lt; ordered_unique&lt; tag&lt; by_id &gt;, member&lt; <ref refid="classgraphene_1_1db_1_1object" kindref="compound">object</ref>, <ref refid="structgraphene_1_1db_1_1object__id__type" kindref="compound">object_id_type</ref>, &amp;<ref refid="classgraphene_1_1db_1_1object_1a2ce812569d565a45dda1420cfbdf79ad" kindref="member">object::id</ref> &gt; &gt;, ordered_unique&lt; tag&lt; by_asset &gt;, member&lt; <ref refid="classgraphene_1_1chain_1_1buyback__object" kindref="compound">buyback_object</ref>, asset_id_type, &amp;<ref refid="classgraphene_1_1chain_1_1buyback__object_1a972380515965598a66e2e479a7249aa6" kindref="member">buyback_object::asset_to_buy</ref> &gt; &gt; &gt;&gt;</type>
+        <type>multi_index_container&lt; <ref refid="classgraphene_1_1chain_1_1buyback__object" kindref="compound">buyback_object</ref>, indexed_by&lt; ordered_unique&lt; tag&lt; by_id &gt;, member&lt; <ref refid="classgraphene_1_1db_1_1object" kindref="compound">object</ref>, <ref refid="structgraphene_1_1db_1_1object__id__type" kindref="compound">object_id_type</ref>, &amp;<ref refid="classgraphene_1_1db_1_1object_1a2ce812569d565a45dda1420cfbdf79ad" kindref="member">object::id</ref> &gt; &gt;, ordered_unique&lt; tag&lt; by_asset &gt;, member&lt; <ref refid="classgraphene_1_1chain_1_1buyback__object" kindref="compound">buyback_object</ref>, asset_id_type, &amp;<ref refid="classgraphene_1_1chain_1_1buyback__object_1a972380515965598a66e2e479a7249aa6" kindref="member">buyback_object::asset_to_buy</ref> &gt; &gt; &gt; &gt;</type>
         <definition>typedef multi_index_container&lt; buyback_object, indexed_by&lt; ordered_unique&lt; tag&lt;by_id&gt;, member&lt; object, object_id_type, &amp;object::id &gt; &gt;, ordered_unique&lt; tag&lt;by_asset&gt;, member&lt; buyback_object, asset_id_type, &amp;buyback_object::asset_to_buy&gt; &gt; &gt;&gt; graphene::chain::buyback_multi_index_type</definition>
         <argsstring></argsstring>
         <name>buyback_multi_index_type</name>
+        <qualifiedname>graphene::chain::buyback_multi_index_type</qualifiedname>
         <briefdescription>
         </briefdescription>
         <detaileddescription>
         </detaileddescription>
         <inbodydescription>
         </inbodydescription>
-        <location file="libraries/chain/include/graphene/chain/buyback_object.hpp" line="58" column="2" bodyfile="libraries/chain/include/graphene/chain/buyback_object.hpp" bodystart="50" bodyend="-1"/>
+        <location file="libraries/chain/include/graphene/chain/buyback_object.hpp" line="58" column="2" bodyfile="libraries/chain/include/graphene/chain/buyback_object.hpp" bodystart="58" bodyend="-1"/>
       </memberdef>
       <memberdef kind="typedef" id="namespacegraphene_1_1chain_1a7b63693dcd3b636ec4eee6e5c3578437" prot="public" static="no">
         <type><ref refid="classgraphene_1_1db_1_1generic__index" kindref="compound">generic_index</ref>&lt; <ref refid="classgraphene_1_1chain_1_1buyback__object" kindref="compound">buyback_object</ref>, <ref refid="namespacegraphene_1_1chain_1a932a9aa2b03888d94ef585a1d2104367" kindref="member">buyback_multi_index_type</ref> &gt;</type>
         <definition>typedef generic_index&lt; buyback_object, buyback_multi_index_type &gt; graphene::chain::buyback_index</definition>
         <argsstring></argsstring>
         <name>buyback_index</name>
+        <qualifiedname>graphene::chain::buyback_index</qualifiedname>
         <briefdescription>
         </briefdescription>
         <detaileddescription>
@@ -495,6 +513,7 @@
         <definition>using graphene::chain::committee_member_multi_index_type = typedef multi_index_container&lt; committee_member_object, indexed_by&lt; ordered_unique&lt; tag&lt;by_id&gt;, member&lt;object, object_id_type, &amp;object::id&gt; &gt;, ordered_unique&lt; tag&lt;by_account&gt;, member&lt;committee_member_object, account_id_type, &amp;committee_member_object::committee_member_account&gt; &gt;, ordered_unique&lt; tag&lt;by_vote_id&gt;, member&lt;committee_member_object, vote_id_type, &amp;committee_member_object::vote_id&gt; &gt; &gt; &gt;</definition>
         <argsstring></argsstring>
         <name>committee_member_multi_index_type</name>
+        <qualifiedname>graphene::chain::committee_member_multi_index_type</qualifiedname>
         <briefdescription>
         </briefdescription>
         <detaileddescription>
@@ -508,6 +527,7 @@
         <definition>using graphene::chain::committee_member_index = typedef generic_index&lt;committee_member_object, committee_member_multi_index_type&gt;</definition>
         <argsstring></argsstring>
         <name>committee_member_index</name>
+        <qualifiedname>graphene::chain::committee_member_index</qualifiedname>
         <briefdescription>
         </briefdescription>
         <detaileddescription>
@@ -521,6 +541,7 @@
         <definition>using graphene::chain::blinded_balance_obj_multi_idx = typedef multi_index_container&lt; blinded_balance_object, indexed_by&lt; ordered_unique&lt; tag&lt;by_id&gt;, member&lt; object, object_id_type, &amp;object::id &gt; &gt;, ordered_unique&lt; tag&lt;by_commitment&gt;, member&lt;blinded_balance_object, commitment_type, &amp;blinded_balance_object::commitment&gt; &gt; &gt; &gt;</definition>
         <argsstring></argsstring>
         <name>blinded_balance_obj_multi_idx</name>
+        <qualifiedname>graphene::chain::blinded_balance_obj_multi_idx</qualifiedname>
         <briefdescription>
         </briefdescription>
         <detaileddescription>
@@ -534,6 +555,7 @@
         <definition>using graphene::chain::blinded_balance_index = typedef generic_index&lt;blinded_balance_object, blinded_balance_obj_multi_idx&gt;</definition>
         <argsstring></argsstring>
         <name>blinded_balance_index</name>
+        <qualifiedname>graphene::chain::blinded_balance_index</qualifiedname>
         <briefdescription>
         </briefdescription>
         <detaileddescription>
@@ -547,6 +569,7 @@
         <definition>using graphene::chain::credit_offer_multi_index_type = typedef multi_index_container&lt; credit_offer_object, indexed_by&lt; ordered_unique&lt; tag&lt;by_id&gt;, member&lt; object, object_id_type, &amp;object::id &gt; &gt;, ordered_unique&lt; tag&lt;by_auto_disable_time&gt;, composite_key&lt; credit_offer_object, member&lt; credit_offer_object, bool, &amp;credit_offer_object::enabled &gt;, member&lt; credit_offer_object, time_point_sec, &amp;credit_offer_object::auto_disable_time &gt;, member&lt; object, object_id_type, &amp;object::id&gt; &gt; &gt;, ordered_unique&lt; tag&lt;by_owner&gt;, composite_key&lt; credit_offer_object, member&lt; credit_offer_object, account_id_type, &amp;credit_offer_object::owner_account &gt;, member&lt; object, object_id_type, &amp;object::id&gt; &gt; &gt;, ordered_unique&lt; tag&lt;by_asset_type&gt;, composite_key&lt; credit_offer_object, member&lt; credit_offer_object, asset_id_type, &amp;credit_offer_object::asset_type &gt;, member&lt; object, object_id_type, &amp;object::id&gt; &gt; &gt; &gt; &gt;</definition>
         <argsstring></argsstring>
         <name>credit_offer_multi_index_type</name>
+        <qualifiedname>graphene::chain::credit_offer_multi_index_type</qualifiedname>
         <briefdescription>
         </briefdescription>
         <detaileddescription>
@@ -560,6 +583,7 @@
         <definition>using graphene::chain::credit_offer_index = typedef generic_index&lt;credit_offer_object, credit_offer_multi_index_type&gt;</definition>
         <argsstring></argsstring>
         <name>credit_offer_index</name>
+        <qualifiedname>graphene::chain::credit_offer_index</qualifiedname>
         <briefdescription>
         </briefdescription>
         <detaileddescription>
@@ -573,6 +597,7 @@
         <definition>using graphene::chain::credit_deal_multi_index_type = typedef multi_index_container&lt; credit_deal_object, indexed_by&lt; ordered_unique&lt; tag&lt;by_id&gt;, member&lt; object, object_id_type, &amp;object::id &gt; &gt;, ordered_unique&lt; tag&lt;by_latest_repay_time&gt;, composite_key&lt; credit_deal_object, member&lt; credit_deal_object, time_point_sec, &amp;credit_deal_object::latest_repay_time &gt;, member&lt; object, object_id_type, &amp;object::id&gt; &gt; &gt;, ordered_unique&lt; tag&lt;by_offer_id&gt;, composite_key&lt; credit_deal_object, member&lt; credit_deal_object, credit_offer_id_type, &amp;credit_deal_object::offer_id &gt;, member&lt; object, object_id_type, &amp;object::id&gt; &gt; &gt;, ordered_unique&lt; tag&lt;by_offer_owner&gt;, composite_key&lt; credit_deal_object, member&lt; credit_deal_object, account_id_type, &amp;credit_deal_object::offer_owner &gt;, member&lt; object, object_id_type, &amp;object::id&gt; &gt; &gt;, ordered_unique&lt; tag&lt;by_borrower&gt;, composite_key&lt; credit_deal_object, member&lt; credit_deal_object, account_id_type, &amp;credit_deal_object::borrower &gt;, member&lt; object, object_id_type, &amp;object::id&gt; &gt; &gt;, ordered_unique&lt; tag&lt;by_debt_asset&gt;, composite_key&lt; credit_deal_object, member&lt; credit_deal_object, asset_id_type, &amp;credit_deal_object::debt_asset &gt;, member&lt; object, object_id_type, &amp;object::id&gt; &gt; &gt;, ordered_unique&lt; tag&lt;by_collateral_asset&gt;, composite_key&lt; credit_deal_object, member&lt; credit_deal_object, asset_id_type, &amp;credit_deal_object::collateral_asset &gt;, member&lt; object, object_id_type, &amp;object::id&gt; &gt; &gt; &gt; &gt;</definition>
         <argsstring></argsstring>
         <name>credit_deal_multi_index_type</name>
+        <qualifiedname>graphene::chain::credit_deal_multi_index_type</qualifiedname>
         <briefdescription>
         </briefdescription>
         <detaileddescription>
@@ -586,6 +611,7 @@
         <definition>using graphene::chain::credit_deal_index = typedef generic_index&lt;credit_deal_object, credit_deal_multi_index_type&gt;</definition>
         <argsstring></argsstring>
         <name>credit_deal_index</name>
+        <qualifiedname>graphene::chain::credit_deal_index</qualifiedname>
         <briefdescription>
         </briefdescription>
         <detaileddescription>
@@ -599,6 +625,7 @@
         <definition>using graphene::chain::credit_deal_summary_index_type = typedef multi_index_container&lt; credit_deal_summary_object, indexed_by&lt; ordered_unique&lt; tag&lt;by_id&gt;, member&lt; object, object_id_type, &amp;object::id &gt; &gt;, ordered_unique&lt; tag&lt;by_offer_borrower&gt;, composite_key&lt; credit_deal_summary_object, member&lt; credit_deal_summary_object, credit_offer_id_type, &amp;credit_deal_summary_object::offer_id &gt;, member&lt; credit_deal_summary_object, account_id_type, &amp;credit_deal_summary_object::borrower &gt; &gt; &gt; &gt; &gt;</definition>
         <argsstring></argsstring>
         <name>credit_deal_summary_index_type</name>
+        <qualifiedname>graphene::chain::credit_deal_summary_index_type</qualifiedname>
         <briefdescription>
         </briefdescription>
         <detaileddescription>
@@ -612,6 +639,7 @@
         <definition>using graphene::chain::credit_deal_summary_index = typedef generic_index&lt;credit_deal_summary_object, credit_deal_summary_index_type&gt;</definition>
         <argsstring></argsstring>
         <name>credit_deal_summary_index</name>
+        <qualifiedname>graphene::chain::credit_deal_summary_index</qualifiedname>
         <briefdescription>
         </briefdescription>
         <detaileddescription>
@@ -625,19 +653,21 @@
         <definition>typedef multi_index_container&lt; custom_authority_object, indexed_by&lt; ordered_unique&lt;tag&lt;by_id&gt;, member&lt;object, object_id_type, &amp;object::id&gt; &gt;, ordered_unique&lt;tag&lt;by_account_custom&gt;, composite_key&lt;custom_authority_object, member&lt;custom_authority_object, account_id_type, &amp;custom_authority_object::account&gt;, member&lt;custom_authority_object, unsigned_int, &amp;custom_authority_object::operation_type&gt;, member&lt;custom_authority_object, bool, &amp;custom_authority_object::enabled&gt;, member&lt;object, object_id_type, &amp;object::id&gt; &gt; &gt;, ordered_unique&lt;tag&lt;by_expiration&gt;, composite_key&lt;custom_authority_object, member&lt;custom_authority_object, time_point_sec, &amp;custom_authority_object::valid_to&gt;, member&lt;object, object_id_type, &amp;object::id&gt; &gt; &gt; &gt; &gt; graphene::chain::custom_authority_multi_index_type</definition>
         <argsstring></argsstring>
         <name>custom_authority_multi_index_type</name>
+        <qualifiedname>graphene::chain::custom_authority_multi_index_type</qualifiedname>
         <briefdescription>
         </briefdescription>
         <detaileddescription>
         </detaileddescription>
         <inbodydescription>
         </inbodydescription>
-        <location file="libraries/chain/include/graphene/chain/custom_authority_object.hpp" line="105" column="2" bodyfile="libraries/chain/include/graphene/chain/custom_authority_object.hpp" bodystart="82" bodyend="-1"/>
+        <location file="libraries/chain/include/graphene/chain/custom_authority_object.hpp" line="105" column="2" bodyfile="libraries/chain/include/graphene/chain/custom_authority_object.hpp" bodystart="105" bodyend="-1"/>
       </memberdef>
       <memberdef kind="typedef" id="namespacegraphene_1_1chain_1abce6d1fcc5eed0ef14a3a19d61b7880e" prot="public" static="no">
         <type><ref refid="classgraphene_1_1db_1_1generic__index" kindref="compound">generic_index</ref>&lt; <ref refid="classgraphene_1_1chain_1_1custom__authority__object" kindref="compound">custom_authority_object</ref>, <ref refid="namespacegraphene_1_1chain_1af60a2c51b8afca5091af98025a9cf772" kindref="member">custom_authority_multi_index_type</ref> &gt;</type>
         <definition>using graphene::chain::custom_authority_index = typedef generic_index&lt;custom_authority_object, custom_authority_multi_index_type&gt;</definition>
         <argsstring></argsstring>
         <name>custom_authority_index</name>
+        <qualifiedname>graphene::chain::custom_authority_index</qualifiedname>
         <briefdescription>
         </briefdescription>
         <detaileddescription>
@@ -651,6 +681,7 @@
         <definition>typedef shared_ptr&lt;fork_item&gt; graphene::chain::item_ptr</definition>
         <argsstring></argsstring>
         <name>item_ptr</name>
+        <qualifiedname>graphene::chain::item_ptr</qualifiedname>
         <briefdescription>
         </briefdescription>
         <detaileddescription>
@@ -664,6 +695,7 @@
         <definition>using graphene::chain::htlc_object_multi_index_type = typedef multi_index_container&lt; htlc_object, indexed_by&lt; ordered_unique&lt; tag&lt; by_id &gt;, member&lt; object, object_id_type, &amp;object::id &gt; &gt;, ordered_unique&lt; tag&lt; by_expiration &gt;, composite_key&lt; htlc_object, htlc_object::timelock_extractor, member&lt; object, object_id_type, &amp;object::id &gt; &gt; &gt;, ordered_unique&lt; tag&lt; by_from_id &gt;, composite_key&lt; htlc_object, htlc_object::from_extractor, member&lt; object, object_id_type, &amp;object::id &gt; &gt; &gt;, ordered_unique&lt; tag&lt; by_to_id &gt;, composite_key&lt; htlc_object, htlc_object::to_extractor, member&lt; object, object_id_type, &amp;object::id &gt; &gt; &gt; &gt; &gt;</definition>
         <argsstring></argsstring>
         <name>htlc_object_multi_index_type</name>
+        <qualifiedname>graphene::chain::htlc_object_multi_index_type</qualifiedname>
         <briefdescription>
         </briefdescription>
         <detaileddescription>
@@ -677,6 +709,7 @@
         <definition>using graphene::chain::htlc_index = typedef generic_index&lt; htlc_object, htlc_object_multi_index_type &gt;</definition>
         <argsstring></argsstring>
         <name>htlc_index</name>
+        <qualifiedname>graphene::chain::htlc_index</qualifiedname>
         <briefdescription>
         </briefdescription>
         <detaileddescription>
@@ -686,23 +719,25 @@
         <location file="libraries/chain/include/graphene/chain/htlc_object.hpp" line="116" column="4" bodyfile="libraries/chain/include/graphene/chain/htlc_object.hpp" bodystart="116" bodyend="-1"/>
       </memberdef>
       <memberdef kind="typedef" id="namespacegraphene_1_1chain_1a2afe5dd8e137dee2c346b5b9f64e4cb2" prot="public" static="no">
-        <type>multi_index_container&lt; <ref refid="classgraphene_1_1chain_1_1liquidity__pool__object" kindref="compound">liquidity_pool_object</ref>, indexed_by&lt; ordered_unique&lt; tag&lt; by_id &gt;, member&lt; <ref refid="classgraphene_1_1db_1_1object" kindref="compound">object</ref>, <ref refid="structgraphene_1_1db_1_1object__id__type" kindref="compound">object_id_type</ref>, &amp;<ref refid="classgraphene_1_1db_1_1object_1a2ce812569d565a45dda1420cfbdf79ad" kindref="member">object::id</ref> &gt; &gt;, ordered_unique&lt; tag&lt; by_share_asset &gt;, member&lt; <ref refid="classgraphene_1_1chain_1_1liquidity__pool__object" kindref="compound">liquidity_pool_object</ref>, asset_id_type, &amp;<ref refid="classgraphene_1_1chain_1_1liquidity__pool__object_1a26db66f167d22c1614e1d2c99f7ac4d7" kindref="member">liquidity_pool_object::share_asset</ref> &gt; &gt;, ordered_unique&lt; tag&lt; by_asset_a &gt;, composite_key&lt; <ref refid="classgraphene_1_1chain_1_1liquidity__pool__object" kindref="compound">liquidity_pool_object</ref>, member&lt; <ref refid="classgraphene_1_1chain_1_1liquidity__pool__object" kindref="compound">liquidity_pool_object</ref>, asset_id_type, &amp;<ref refid="classgraphene_1_1chain_1_1liquidity__pool__object_1a69d7ba539a04cd7af4beef00a5745b0d" kindref="member">liquidity_pool_object::asset_a</ref> &gt;, member&lt; <ref refid="classgraphene_1_1db_1_1object" kindref="compound">object</ref>, <ref refid="structgraphene_1_1db_1_1object__id__type" kindref="compound">object_id_type</ref>, &amp;<ref refid="classgraphene_1_1db_1_1object_1a2ce812569d565a45dda1420cfbdf79ad" kindref="member">object::id</ref> &gt; &gt; &gt;, ordered_unique&lt; tag&lt; by_asset_b &gt;, composite_key&lt; <ref refid="classgraphene_1_1chain_1_1liquidity__pool__object" kindref="compound">liquidity_pool_object</ref>, member&lt; <ref refid="classgraphene_1_1chain_1_1liquidity__pool__object" kindref="compound">liquidity_pool_object</ref>, asset_id_type, &amp;<ref refid="classgraphene_1_1chain_1_1liquidity__pool__object_1a4d4fc058999c71f0d7b61caf6e396474" kindref="member">liquidity_pool_object::asset_b</ref> &gt;, member&lt; <ref refid="classgraphene_1_1db_1_1object" kindref="compound">object</ref>, <ref refid="structgraphene_1_1db_1_1object__id__type" kindref="compound">object_id_type</ref>, &amp;<ref refid="classgraphene_1_1db_1_1object_1a2ce812569d565a45dda1420cfbdf79ad" kindref="member">object::id</ref> &gt; &gt; &gt;, ordered_unique&lt; tag&lt; by_asset_ab &gt;, composite_key&lt; <ref refid="classgraphene_1_1chain_1_1liquidity__pool__object" kindref="compound">liquidity_pool_object</ref>, member&lt; <ref refid="classgraphene_1_1chain_1_1liquidity__pool__object" kindref="compound">liquidity_pool_object</ref>, asset_id_type, &amp;<ref refid="classgraphene_1_1chain_1_1liquidity__pool__object_1a69d7ba539a04cd7af4beef00a5745b0d" kindref="member">liquidity_pool_object::asset_a</ref> &gt;, member&lt; <ref refid="classgraphene_1_1chain_1_1liquidity__pool__object" kindref="compound">liquidity_pool_object</ref>, asset_id_type, &amp;<ref refid="classgraphene_1_1chain_1_1liquidity__pool__object_1a4d4fc058999c71f0d7b61caf6e396474" kindref="member">liquidity_pool_object::asset_b</ref> &gt;, member&lt; <ref refid="classgraphene_1_1db_1_1object" kindref="compound">object</ref>, <ref refid="structgraphene_1_1db_1_1object__id__type" kindref="compound">object_id_type</ref>, &amp;<ref refid="classgraphene_1_1db_1_1object_1a2ce812569d565a45dda1420cfbdf79ad" kindref="member">object::id</ref> &gt; &gt; &gt; &gt;&gt;</type>
+        <type>multi_index_container&lt; <ref refid="classgraphene_1_1chain_1_1liquidity__pool__object" kindref="compound">liquidity_pool_object</ref>, indexed_by&lt; ordered_unique&lt; tag&lt; by_id &gt;, member&lt; <ref refid="classgraphene_1_1db_1_1object" kindref="compound">object</ref>, <ref refid="structgraphene_1_1db_1_1object__id__type" kindref="compound">object_id_type</ref>, &amp;<ref refid="classgraphene_1_1db_1_1object_1a2ce812569d565a45dda1420cfbdf79ad" kindref="member">object::id</ref> &gt; &gt;, ordered_unique&lt; tag&lt; by_share_asset &gt;, member&lt; <ref refid="classgraphene_1_1chain_1_1liquidity__pool__object" kindref="compound">liquidity_pool_object</ref>, asset_id_type, &amp;<ref refid="classgraphene_1_1chain_1_1liquidity__pool__object_1a26db66f167d22c1614e1d2c99f7ac4d7" kindref="member">liquidity_pool_object::share_asset</ref> &gt; &gt;, ordered_unique&lt; tag&lt; by_asset_a &gt;, composite_key&lt; <ref refid="classgraphene_1_1chain_1_1liquidity__pool__object" kindref="compound">liquidity_pool_object</ref>, member&lt; <ref refid="classgraphene_1_1chain_1_1liquidity__pool__object" kindref="compound">liquidity_pool_object</ref>, asset_id_type, &amp;<ref refid="classgraphene_1_1chain_1_1liquidity__pool__object_1a69d7ba539a04cd7af4beef00a5745b0d" kindref="member">liquidity_pool_object::asset_a</ref> &gt;, member&lt; <ref refid="classgraphene_1_1db_1_1object" kindref="compound">object</ref>, <ref refid="structgraphene_1_1db_1_1object__id__type" kindref="compound">object_id_type</ref>, &amp;<ref refid="classgraphene_1_1db_1_1object_1a2ce812569d565a45dda1420cfbdf79ad" kindref="member">object::id</ref> &gt; &gt; &gt;, ordered_unique&lt; tag&lt; by_asset_b &gt;, composite_key&lt; <ref refid="classgraphene_1_1chain_1_1liquidity__pool__object" kindref="compound">liquidity_pool_object</ref>, member&lt; <ref refid="classgraphene_1_1chain_1_1liquidity__pool__object" kindref="compound">liquidity_pool_object</ref>, asset_id_type, &amp;<ref refid="classgraphene_1_1chain_1_1liquidity__pool__object_1a4d4fc058999c71f0d7b61caf6e396474" kindref="member">liquidity_pool_object::asset_b</ref> &gt;, member&lt; <ref refid="classgraphene_1_1db_1_1object" kindref="compound">object</ref>, <ref refid="structgraphene_1_1db_1_1object__id__type" kindref="compound">object_id_type</ref>, &amp;<ref refid="classgraphene_1_1db_1_1object_1a2ce812569d565a45dda1420cfbdf79ad" kindref="member">object::id</ref> &gt; &gt; &gt;, ordered_unique&lt; tag&lt; by_asset_ab &gt;, composite_key&lt; <ref refid="classgraphene_1_1chain_1_1liquidity__pool__object" kindref="compound">liquidity_pool_object</ref>, member&lt; <ref refid="classgraphene_1_1chain_1_1liquidity__pool__object" kindref="compound">liquidity_pool_object</ref>, asset_id_type, &amp;<ref refid="classgraphene_1_1chain_1_1liquidity__pool__object_1a69d7ba539a04cd7af4beef00a5745b0d" kindref="member">liquidity_pool_object::asset_a</ref> &gt;, member&lt; <ref refid="classgraphene_1_1chain_1_1liquidity__pool__object" kindref="compound">liquidity_pool_object</ref>, asset_id_type, &amp;<ref refid="classgraphene_1_1chain_1_1liquidity__pool__object_1a4d4fc058999c71f0d7b61caf6e396474" kindref="member">liquidity_pool_object::asset_b</ref> &gt;, member&lt; <ref refid="classgraphene_1_1db_1_1object" kindref="compound">object</ref>, <ref refid="structgraphene_1_1db_1_1object__id__type" kindref="compound">object_id_type</ref>, &amp;<ref refid="classgraphene_1_1db_1_1object_1a2ce812569d565a45dda1420cfbdf79ad" kindref="member">object::id</ref> &gt; &gt; &gt; &gt; &gt;</type>
         <definition>typedef multi_index_container&lt; liquidity_pool_object, indexed_by&lt; ordered_unique&lt; tag&lt;by_id&gt;, member&lt; object, object_id_type, &amp;object::id &gt; &gt;, ordered_unique&lt; tag&lt;by_share_asset&gt;, member&lt; liquidity_pool_object, asset_id_type, &amp;liquidity_pool_object::share_asset &gt; &gt;, ordered_unique&lt; tag&lt;by_asset_a&gt;, composite_key&lt; liquidity_pool_object, member&lt; liquidity_pool_object, asset_id_type, &amp;liquidity_pool_object::asset_a &gt;, member&lt; object, object_id_type, &amp;object::id&gt; &gt; &gt;, ordered_unique&lt; tag&lt;by_asset_b&gt;, composite_key&lt; liquidity_pool_object, member&lt; liquidity_pool_object, asset_id_type, &amp;liquidity_pool_object::asset_b &gt;, member&lt; object, object_id_type, &amp;object::id&gt; &gt; &gt;, ordered_unique&lt; tag&lt;by_asset_ab&gt;, composite_key&lt; liquidity_pool_object, member&lt; liquidity_pool_object, asset_id_type, &amp;liquidity_pool_object::asset_a &gt;, member&lt; liquidity_pool_object, asset_id_type, &amp;liquidity_pool_object::asset_b &gt;, member&lt; object, object_id_type, &amp;object::id&gt; &gt; &gt; &gt;&gt; graphene::chain::liquidity_pool_multi_index_type</definition>
         <argsstring></argsstring>
         <name>liquidity_pool_multi_index_type</name>
+        <qualifiedname>graphene::chain::liquidity_pool_multi_index_type</qualifiedname>
         <briefdescription>
         </briefdescription>
         <detaileddescription>
         </detaileddescription>
         <inbodydescription>
         </inbodydescription>
-        <location file="libraries/chain/include/graphene/chain/liquidity_pool_object.hpp" line="96" column="2" bodyfile="libraries/chain/include/graphene/chain/liquidity_pool_object.hpp" bodystart="65" bodyend="-1"/>
+        <location file="libraries/chain/include/graphene/chain/liquidity_pool_object.hpp" line="96" column="2" bodyfile="libraries/chain/include/graphene/chain/liquidity_pool_object.hpp" bodystart="96" bodyend="-1"/>
       </memberdef>
       <memberdef kind="typedef" id="namespacegraphene_1_1chain_1a25fbcb70706f265f5109cc12895f033b" prot="public" static="no">
         <type><ref refid="classgraphene_1_1db_1_1generic__index" kindref="compound">generic_index</ref>&lt; <ref refid="classgraphene_1_1chain_1_1liquidity__pool__object" kindref="compound">liquidity_pool_object</ref>, <ref refid="namespacegraphene_1_1chain_1a2afe5dd8e137dee2c346b5b9f64e4cb2" kindref="member">liquidity_pool_multi_index_type</ref> &gt;</type>
         <definition>typedef generic_index&lt;liquidity_pool_object, liquidity_pool_multi_index_type&gt; graphene::chain::liquidity_pool_index</definition>
         <argsstring></argsstring>
         <name>liquidity_pool_index</name>
+        <qualifiedname>graphene::chain::liquidity_pool_index</qualifiedname>
         <briefdescription>
         </briefdescription>
         <detaileddescription>
@@ -712,23 +747,25 @@
         <location file="libraries/chain/include/graphene/chain/liquidity_pool_object.hpp" line="101" column="23" bodyfile="libraries/chain/include/graphene/chain/liquidity_pool_object.hpp" bodystart="101" bodyend="-1"/>
       </memberdef>
       <memberdef kind="typedef" id="namespacegraphene_1_1chain_1a43515cee19a2b4d8e7f3ba941d735b4a" prot="public" static="no">
-        <type>multi_index_container&lt; <ref refid="classgraphene_1_1chain_1_1limit__order__object" kindref="compound">limit_order_object</ref>, indexed_by&lt; ordered_unique&lt; tag&lt; by_id &gt;, member&lt; <ref refid="classgraphene_1_1db_1_1object" kindref="compound">object</ref>, <ref refid="structgraphene_1_1db_1_1object__id__type" kindref="compound">object_id_type</ref>, &amp;<ref refid="classgraphene_1_1db_1_1object_1a2ce812569d565a45dda1420cfbdf79ad" kindref="member">object::id</ref> &gt; &gt;, ordered_unique&lt; tag&lt; <ref refid="structgraphene_1_1chain_1_1by__expiration" kindref="compound">by_expiration</ref> &gt;, composite_key&lt; <ref refid="classgraphene_1_1chain_1_1limit__order__object" kindref="compound">limit_order_object</ref>, member&lt; <ref refid="classgraphene_1_1chain_1_1limit__order__object" kindref="compound">limit_order_object</ref>, <ref refid="classfc_1_1time__point__sec" kindref="compound">time_point_sec</ref>, &amp;<ref refid="classgraphene_1_1chain_1_1limit__order__object_1a5ba529f677c8917605db7f28dac8a05d" kindref="member">limit_order_object::expiration</ref> &gt;, member&lt; <ref refid="classgraphene_1_1db_1_1object" kindref="compound">object</ref>, <ref refid="structgraphene_1_1db_1_1object__id__type" kindref="compound">object_id_type</ref>, &amp;<ref refid="classgraphene_1_1db_1_1object_1a2ce812569d565a45dda1420cfbdf79ad" kindref="member">object::id</ref> &gt; &gt; &gt;, ordered_unique&lt; tag&lt; by_price &gt;, composite_key&lt; <ref refid="classgraphene_1_1chain_1_1limit__order__object" kindref="compound">limit_order_object</ref>, member&lt; <ref refid="classgraphene_1_1chain_1_1limit__order__object" kindref="compound">limit_order_object</ref>, <ref refid="structgraphene_1_1protocol_1_1price" kindref="compound">price</ref>, &amp;<ref refid="classgraphene_1_1chain_1_1limit__order__object_1ae0546fce0941e19f3128cbb31fb49199" kindref="member">limit_order_object::sell_price</ref> &gt;, member&lt; <ref refid="classgraphene_1_1db_1_1object" kindref="compound">object</ref>, <ref refid="structgraphene_1_1db_1_1object__id__type" kindref="compound">object_id_type</ref>, &amp;<ref refid="classgraphene_1_1db_1_1object_1a2ce812569d565a45dda1420cfbdf79ad" kindref="member">object::id</ref> &gt; &gt;, composite_key_compare&lt; std::greater&lt; <ref refid="structgraphene_1_1protocol_1_1price" kindref="compound">price</ref> &gt;, std::less&lt; <ref refid="structgraphene_1_1db_1_1object__id__type" kindref="compound">object_id_type</ref> &gt; &gt; &gt;, ordered_unique&lt; tag&lt; by_is_settled_debt &gt;, composite_key&lt; <ref refid="classgraphene_1_1chain_1_1limit__order__object" kindref="compound">limit_order_object</ref>, member&lt; <ref refid="classgraphene_1_1chain_1_1limit__order__object" kindref="compound">limit_order_object</ref>, bool, &amp;<ref refid="classgraphene_1_1chain_1_1limit__order__object_1aab7cfc8acccbf37683ce4966555d6ed4" kindref="member">limit_order_object::is_settled_debt</ref> &gt;, const_mem_fun&lt; <ref refid="classgraphene_1_1chain_1_1limit__order__object" kindref="compound">limit_order_object</ref>, asset_id_type, &amp;<ref refid="classgraphene_1_1chain_1_1limit__order__object_1abcb64bac3120e0006686f8aa6367f0c8" kindref="member">limit_order_object::receive_asset_id</ref> &gt;, member&lt; <ref refid="classgraphene_1_1db_1_1object" kindref="compound">object</ref>, <ref refid="structgraphene_1_1db_1_1object__id__type" kindref="compound">object_id_type</ref>, &amp;<ref refid="classgraphene_1_1db_1_1object_1a2ce812569d565a45dda1420cfbdf79ad" kindref="member">object::id</ref> &gt; &gt; &gt;, ordered_unique&lt; tag&lt; by_account &gt;, composite_key&lt; <ref refid="classgraphene_1_1chain_1_1limit__order__object" kindref="compound">limit_order_object</ref>, member&lt; <ref refid="classgraphene_1_1chain_1_1limit__order__object" kindref="compound">limit_order_object</ref>, account_id_type, &amp;<ref refid="classgraphene_1_1chain_1_1limit__order__object_1a409d8c97cfaef8aaa60286afd0ae9c26" kindref="member">limit_order_object::seller</ref> &gt;, member&lt; <ref refid="classgraphene_1_1db_1_1object" kindref="compound">object</ref>, <ref refid="structgraphene_1_1db_1_1object__id__type" kindref="compound">object_id_type</ref>, &amp;<ref refid="classgraphene_1_1db_1_1object_1a2ce812569d565a45dda1420cfbdf79ad" kindref="member">object::id</ref> &gt; &gt; &gt;, ordered_unique&lt; tag&lt; by_account_price &gt;, composite_key&lt; <ref refid="classgraphene_1_1chain_1_1limit__order__object" kindref="compound">limit_order_object</ref>, member&lt; <ref refid="classgraphene_1_1chain_1_1limit__order__object" kindref="compound">limit_order_object</ref>, account_id_type, &amp;<ref refid="classgraphene_1_1chain_1_1limit__order__object_1a409d8c97cfaef8aaa60286afd0ae9c26" kindref="member">limit_order_object::seller</ref> &gt;, member&lt; <ref refid="classgraphene_1_1chain_1_1limit__order__object" kindref="compound">limit_order_object</ref>, <ref refid="structgraphene_1_1protocol_1_1price" kindref="compound">price</ref>, &amp;<ref refid="classgraphene_1_1chain_1_1limit__order__object_1ae0546fce0941e19f3128cbb31fb49199" kindref="member">limit_order_object::sell_price</ref> &gt;, member&lt; <ref refid="classgraphene_1_1db_1_1object" kindref="compound">object</ref>, <ref refid="structgraphene_1_1db_1_1object__id__type" kindref="compound">object_id_type</ref>, &amp;<ref refid="classgraphene_1_1db_1_1object_1a2ce812569d565a45dda1420cfbdf79ad" kindref="member">object::id</ref> &gt; &gt;, composite_key_compare&lt; std::less&lt; account_id_type &gt;, std::greater&lt; <ref refid="structgraphene_1_1protocol_1_1price" kindref="compound">price</ref> &gt;, std::less&lt; <ref refid="structgraphene_1_1db_1_1object__id__type" kindref="compound">object_id_type</ref> &gt; &gt; &gt; &gt;&gt;</type>
+        <type>multi_index_container&lt; <ref refid="classgraphene_1_1chain_1_1limit__order__object" kindref="compound">limit_order_object</ref>, indexed_by&lt; ordered_unique&lt; tag&lt; by_id &gt;, member&lt; <ref refid="classgraphene_1_1db_1_1object" kindref="compound">object</ref>, <ref refid="structgraphene_1_1db_1_1object__id__type" kindref="compound">object_id_type</ref>, &amp;<ref refid="classgraphene_1_1db_1_1object_1a2ce812569d565a45dda1420cfbdf79ad" kindref="member">object::id</ref> &gt; &gt;, ordered_unique&lt; tag&lt; <ref refid="structgraphene_1_1chain_1_1by__expiration" kindref="compound">by_expiration</ref> &gt;, composite_key&lt; <ref refid="classgraphene_1_1chain_1_1limit__order__object" kindref="compound">limit_order_object</ref>, member&lt; <ref refid="classgraphene_1_1chain_1_1limit__order__object" kindref="compound">limit_order_object</ref>, <ref refid="classfc_1_1time__point__sec" kindref="compound">time_point_sec</ref>, &amp;<ref refid="classgraphene_1_1chain_1_1limit__order__object_1a5ba529f677c8917605db7f28dac8a05d" kindref="member">limit_order_object::expiration</ref> &gt;, member&lt; <ref refid="classgraphene_1_1db_1_1object" kindref="compound">object</ref>, <ref refid="structgraphene_1_1db_1_1object__id__type" kindref="compound">object_id_type</ref>, &amp;<ref refid="classgraphene_1_1db_1_1object_1a2ce812569d565a45dda1420cfbdf79ad" kindref="member">object::id</ref> &gt; &gt; &gt;, ordered_unique&lt; tag&lt; by_price &gt;, composite_key&lt; <ref refid="classgraphene_1_1chain_1_1limit__order__object" kindref="compound">limit_order_object</ref>, member&lt; <ref refid="classgraphene_1_1chain_1_1limit__order__object" kindref="compound">limit_order_object</ref>, <ref refid="structgraphene_1_1protocol_1_1price" kindref="compound">price</ref>, &amp;<ref refid="classgraphene_1_1chain_1_1limit__order__object_1ae0546fce0941e19f3128cbb31fb49199" kindref="member">limit_order_object::sell_price</ref> &gt;, member&lt; <ref refid="classgraphene_1_1db_1_1object" kindref="compound">object</ref>, <ref refid="structgraphene_1_1db_1_1object__id__type" kindref="compound">object_id_type</ref>, &amp;<ref refid="classgraphene_1_1db_1_1object_1a2ce812569d565a45dda1420cfbdf79ad" kindref="member">object::id</ref> &gt; &gt;, composite_key_compare&lt; std::greater&lt; <ref refid="structgraphene_1_1protocol_1_1price" kindref="compound">price</ref> &gt;, std::less&lt; <ref refid="structgraphene_1_1db_1_1object__id__type" kindref="compound">object_id_type</ref> &gt; &gt; &gt;, ordered_unique&lt; tag&lt; by_is_settled_debt &gt;, composite_key&lt; <ref refid="classgraphene_1_1chain_1_1limit__order__object" kindref="compound">limit_order_object</ref>, member&lt; <ref refid="classgraphene_1_1chain_1_1limit__order__object" kindref="compound">limit_order_object</ref>, bool, &amp;<ref refid="classgraphene_1_1chain_1_1limit__order__object_1aab7cfc8acccbf37683ce4966555d6ed4" kindref="member">limit_order_object::is_settled_debt</ref> &gt;, const_mem_fun&lt; <ref refid="classgraphene_1_1chain_1_1limit__order__object" kindref="compound">limit_order_object</ref>, asset_id_type, &amp;<ref refid="classgraphene_1_1chain_1_1limit__order__object_1abcb64bac3120e0006686f8aa6367f0c8" kindref="member">limit_order_object::receive_asset_id</ref> &gt;, member&lt; <ref refid="classgraphene_1_1db_1_1object" kindref="compound">object</ref>, <ref refid="structgraphene_1_1db_1_1object__id__type" kindref="compound">object_id_type</ref>, &amp;<ref refid="classgraphene_1_1db_1_1object_1a2ce812569d565a45dda1420cfbdf79ad" kindref="member">object::id</ref> &gt; &gt; &gt;, ordered_unique&lt; tag&lt; by_account &gt;, composite_key&lt; <ref refid="classgraphene_1_1chain_1_1limit__order__object" kindref="compound">limit_order_object</ref>, member&lt; <ref refid="classgraphene_1_1chain_1_1limit__order__object" kindref="compound">limit_order_object</ref>, account_id_type, &amp;<ref refid="classgraphene_1_1chain_1_1limit__order__object_1a409d8c97cfaef8aaa60286afd0ae9c26" kindref="member">limit_order_object::seller</ref> &gt;, member&lt; <ref refid="classgraphene_1_1db_1_1object" kindref="compound">object</ref>, <ref refid="structgraphene_1_1db_1_1object__id__type" kindref="compound">object_id_type</ref>, &amp;<ref refid="classgraphene_1_1db_1_1object_1a2ce812569d565a45dda1420cfbdf79ad" kindref="member">object::id</ref> &gt; &gt; &gt;, ordered_unique&lt; tag&lt; by_account_price &gt;, composite_key&lt; <ref refid="classgraphene_1_1chain_1_1limit__order__object" kindref="compound">limit_order_object</ref>, member&lt; <ref refid="classgraphene_1_1chain_1_1limit__order__object" kindref="compound">limit_order_object</ref>, account_id_type, &amp;<ref refid="classgraphene_1_1chain_1_1limit__order__object_1a409d8c97cfaef8aaa60286afd0ae9c26" kindref="member">limit_order_object::seller</ref> &gt;, member&lt; <ref refid="classgraphene_1_1chain_1_1limit__order__object" kindref="compound">limit_order_object</ref>, <ref refid="structgraphene_1_1protocol_1_1price" kindref="compound">price</ref>, &amp;<ref refid="classgraphene_1_1chain_1_1limit__order__object_1ae0546fce0941e19f3128cbb31fb49199" kindref="member">limit_order_object::sell_price</ref> &gt;, member&lt; <ref refid="classgraphene_1_1db_1_1object" kindref="compound">object</ref>, <ref refid="structgraphene_1_1db_1_1object__id__type" kindref="compound">object_id_type</ref>, &amp;<ref refid="classgraphene_1_1db_1_1object_1a2ce812569d565a45dda1420cfbdf79ad" kindref="member">object::id</ref> &gt; &gt;, composite_key_compare&lt; std::less&lt; account_id_type &gt;, std::greater&lt; <ref refid="structgraphene_1_1protocol_1_1price" kindref="compound">price</ref> &gt;, std::less&lt; <ref refid="structgraphene_1_1db_1_1object__id__type" kindref="compound">object_id_type</ref> &gt; &gt; &gt; &gt; &gt;</type>
         <definition>typedef multi_index_container&lt; limit_order_object, indexed_by&lt; ordered_unique&lt; tag&lt;by_id&gt;, member&lt; object, object_id_type, &amp;object::id &gt; &gt;, ordered_unique&lt; tag&lt;by_expiration&gt;, composite_key&lt; limit_order_object, member&lt; limit_order_object, time_point_sec, &amp;limit_order_object::expiration&gt;, member&lt; object, object_id_type, &amp;object::id&gt; &gt; &gt;, ordered_unique&lt; tag&lt;by_price&gt;, composite_key&lt; limit_order_object, member&lt; limit_order_object, price, &amp;limit_order_object::sell_price&gt;, member&lt; object, object_id_type, &amp;object::id&gt; &gt;, composite_key_compare&lt; std::greater&lt;price&gt;, std::less&lt;object_id_type&gt; &gt; &gt;, ordered_unique&lt; tag&lt;by_is_settled_debt&gt;, composite_key&lt; limit_order_object, member&lt; limit_order_object, bool, &amp;limit_order_object::is_settled_debt &gt;, const_mem_fun&lt; limit_order_object, asset_id_type, &amp;limit_order_object::receive_asset_id &gt;, member&lt; object, object_id_type, &amp;object::id&gt; &gt; &gt;, ordered_unique&lt; tag&lt;by_account&gt;, composite_key&lt; limit_order_object, member&lt;limit_order_object, account_id_type, &amp;limit_order_object::seller&gt;, member&lt;object, object_id_type, &amp;object::id&gt; &gt; &gt;, ordered_unique&lt; tag&lt;by_account_price&gt;, composite_key&lt; limit_order_object, member&lt;limit_order_object, account_id_type, &amp;limit_order_object::seller&gt;, member&lt;limit_order_object, price, &amp;limit_order_object::sell_price&gt;, member&lt;object, object_id_type, &amp;object::id&gt; &gt;, composite_key_compare&lt;std::less&lt;account_id_type&gt;, std::greater&lt;price&gt;, std::less&lt;object_id_type&gt; &gt; &gt; &gt;&gt; graphene::chain::limit_order_multi_index_type</definition>
         <argsstring></argsstring>
         <name>limit_order_multi_index_type</name>
+        <qualifiedname>graphene::chain::limit_order_multi_index_type</qualifiedname>
         <briefdescription>
         </briefdescription>
         <detaileddescription>
         </detaileddescription>
         <inbodydescription>
         </inbodydescription>
-        <location file="libraries/chain/include/graphene/chain/market_object.hpp" line="129" column="2" bodyfile="libraries/chain/include/graphene/chain/market_object.hpp" bodystart="87" bodyend="-1"/>
+        <location file="libraries/chain/include/graphene/chain/market_object.hpp" line="129" column="2" bodyfile="libraries/chain/include/graphene/chain/market_object.hpp" bodystart="129" bodyend="-1"/>
       </memberdef>
       <memberdef kind="typedef" id="namespacegraphene_1_1chain_1aaf4dd0d1046a013faacd7915c57a2576" prot="public" static="no">
         <type><ref refid="classgraphene_1_1db_1_1generic__index" kindref="compound">generic_index</ref>&lt; <ref refid="classgraphene_1_1chain_1_1limit__order__object" kindref="compound">limit_order_object</ref>, <ref refid="namespacegraphene_1_1chain_1a43515cee19a2b4d8e7f3ba941d735b4a" kindref="member">limit_order_multi_index_type</ref> &gt;</type>
         <definition>typedef generic_index&lt;limit_order_object, limit_order_multi_index_type&gt; graphene::chain::limit_order_index</definition>
         <argsstring></argsstring>
         <name>limit_order_index</name>
+        <qualifiedname>graphene::chain::limit_order_index</qualifiedname>
         <briefdescription>
         </briefdescription>
         <detaileddescription>
@@ -738,36 +775,39 @@
         <location file="libraries/chain/include/graphene/chain/market_object.hpp" line="131" column="23" bodyfile="libraries/chain/include/graphene/chain/market_object.hpp" bodystart="131" bodyend="-1"/>
       </memberdef>
       <memberdef kind="typedef" id="namespacegraphene_1_1chain_1a2e1685c221ee0974adf63bdb92ee0dd6" prot="public" static="no">
-        <type>multi_index_container&lt; <ref refid="classgraphene_1_1chain_1_1call__order__object" kindref="compound">call_order_object</ref>, indexed_by&lt; ordered_unique&lt; tag&lt; by_id &gt;, member&lt; <ref refid="classgraphene_1_1db_1_1object" kindref="compound">object</ref>, <ref refid="structgraphene_1_1db_1_1object__id__type" kindref="compound">object_id_type</ref>, &amp;<ref refid="classgraphene_1_1db_1_1object_1a2ce812569d565a45dda1420cfbdf79ad" kindref="member">object::id</ref> &gt; &gt;, ordered_unique&lt; tag&lt; by_price &gt;, composite_key&lt; <ref refid="classgraphene_1_1chain_1_1call__order__object" kindref="compound">call_order_object</ref>, member&lt; <ref refid="classgraphene_1_1chain_1_1call__order__object" kindref="compound">call_order_object</ref>, <ref refid="structgraphene_1_1protocol_1_1price" kindref="compound">price</ref>, &amp;<ref refid="classgraphene_1_1chain_1_1call__order__object_1adfd7a641c2761e4a3366db5862d95fcc" kindref="member">call_order_object::call_price</ref> &gt;, member&lt; <ref refid="classgraphene_1_1db_1_1object" kindref="compound">object</ref>, <ref refid="structgraphene_1_1db_1_1object__id__type" kindref="compound">object_id_type</ref>, &amp;<ref refid="classgraphene_1_1db_1_1object_1a2ce812569d565a45dda1420cfbdf79ad" kindref="member">object::id</ref> &gt; &gt;, composite_key_compare&lt; std::less&lt; <ref refid="structgraphene_1_1protocol_1_1price" kindref="compound">price</ref> &gt;, std::less&lt; <ref refid="structgraphene_1_1db_1_1object__id__type" kindref="compound">object_id_type</ref> &gt; &gt; &gt;, ordered_unique&lt; tag&lt; by_account &gt;, composite_key&lt; <ref refid="classgraphene_1_1chain_1_1call__order__object" kindref="compound">call_order_object</ref>, member&lt; <ref refid="classgraphene_1_1chain_1_1call__order__object" kindref="compound">call_order_object</ref>, account_id_type, &amp;<ref refid="classgraphene_1_1chain_1_1call__order__object_1ac4996a67c8cf9be42bb9275240d6bcd0" kindref="member">call_order_object::borrower</ref> &gt;, const_mem_fun&lt; <ref refid="classgraphene_1_1chain_1_1call__order__object" kindref="compound">call_order_object</ref>, asset_id_type, &amp;<ref refid="classgraphene_1_1chain_1_1call__order__object_1a9813f0b057877885697c133c67fa29a7" kindref="member">call_order_object::debt_type</ref> &gt; &gt; &gt;, ordered_unique&lt; tag&lt; by_collateral &gt;, composite_key&lt; <ref refid="classgraphene_1_1chain_1_1call__order__object" kindref="compound">call_order_object</ref>, const_mem_fun&lt; <ref refid="classgraphene_1_1chain_1_1call__order__object" kindref="compound">call_order_object</ref>, <ref refid="structgraphene_1_1protocol_1_1price" kindref="compound">price</ref>, &amp;<ref refid="classgraphene_1_1chain_1_1call__order__object_1ae002873c5f4431e4c44a4ab05593f2d0" kindref="member">call_order_object::collateralization</ref> &gt;, member&lt; <ref refid="classgraphene_1_1db_1_1object" kindref="compound">object</ref>, <ref refid="structgraphene_1_1db_1_1object__id__type" kindref="compound">object_id_type</ref>, &amp;<ref refid="classgraphene_1_1db_1_1object_1a2ce812569d565a45dda1420cfbdf79ad" kindref="member">object::id</ref> &gt; &gt; &gt; &gt;&gt;</type>
+        <type>multi_index_container&lt; <ref refid="classgraphene_1_1chain_1_1call__order__object" kindref="compound">call_order_object</ref>, indexed_by&lt; ordered_unique&lt; tag&lt; by_id &gt;, member&lt; <ref refid="classgraphene_1_1db_1_1object" kindref="compound">object</ref>, <ref refid="structgraphene_1_1db_1_1object__id__type" kindref="compound">object_id_type</ref>, &amp;<ref refid="classgraphene_1_1db_1_1object_1a2ce812569d565a45dda1420cfbdf79ad" kindref="member">object::id</ref> &gt; &gt;, ordered_unique&lt; tag&lt; by_price &gt;, composite_key&lt; <ref refid="classgraphene_1_1chain_1_1call__order__object" kindref="compound">call_order_object</ref>, member&lt; <ref refid="classgraphene_1_1chain_1_1call__order__object" kindref="compound">call_order_object</ref>, <ref refid="structgraphene_1_1protocol_1_1price" kindref="compound">price</ref>, &amp;<ref refid="classgraphene_1_1chain_1_1call__order__object_1adfd7a641c2761e4a3366db5862d95fcc" kindref="member">call_order_object::call_price</ref> &gt;, member&lt; <ref refid="classgraphene_1_1db_1_1object" kindref="compound">object</ref>, <ref refid="structgraphene_1_1db_1_1object__id__type" kindref="compound">object_id_type</ref>, &amp;<ref refid="classgraphene_1_1db_1_1object_1a2ce812569d565a45dda1420cfbdf79ad" kindref="member">object::id</ref> &gt; &gt;, composite_key_compare&lt; std::less&lt; <ref refid="structgraphene_1_1protocol_1_1price" kindref="compound">price</ref> &gt;, std::less&lt; <ref refid="structgraphene_1_1db_1_1object__id__type" kindref="compound">object_id_type</ref> &gt; &gt; &gt;, ordered_unique&lt; tag&lt; by_account &gt;, composite_key&lt; <ref refid="classgraphene_1_1chain_1_1call__order__object" kindref="compound">call_order_object</ref>, member&lt; <ref refid="classgraphene_1_1chain_1_1call__order__object" kindref="compound">call_order_object</ref>, account_id_type, &amp;<ref refid="classgraphene_1_1chain_1_1call__order__object_1ac4996a67c8cf9be42bb9275240d6bcd0" kindref="member">call_order_object::borrower</ref> &gt;, const_mem_fun&lt; <ref refid="classgraphene_1_1chain_1_1call__order__object" kindref="compound">call_order_object</ref>, asset_id_type, &amp;<ref refid="classgraphene_1_1chain_1_1call__order__object_1a9813f0b057877885697c133c67fa29a7" kindref="member">call_order_object::debt_type</ref> &gt; &gt; &gt;, ordered_unique&lt; tag&lt; by_collateral &gt;, composite_key&lt; <ref refid="classgraphene_1_1chain_1_1call__order__object" kindref="compound">call_order_object</ref>, const_mem_fun&lt; <ref refid="classgraphene_1_1chain_1_1call__order__object" kindref="compound">call_order_object</ref>, <ref refid="structgraphene_1_1protocol_1_1price" kindref="compound">price</ref>, &amp;<ref refid="classgraphene_1_1chain_1_1call__order__object_1ae002873c5f4431e4c44a4ab05593f2d0" kindref="member">call_order_object::collateralization</ref> &gt;, member&lt; <ref refid="classgraphene_1_1db_1_1object" kindref="compound">object</ref>, <ref refid="structgraphene_1_1db_1_1object__id__type" kindref="compound">object_id_type</ref>, &amp;<ref refid="classgraphene_1_1db_1_1object_1a2ce812569d565a45dda1420cfbdf79ad" kindref="member">object::id</ref> &gt; &gt; &gt; &gt; &gt;</type>
         <definition>typedef multi_index_container&lt; call_order_object, indexed_by&lt; ordered_unique&lt; tag&lt;by_id&gt;, member&lt; object, object_id_type, &amp;object::id &gt; &gt;, ordered_unique&lt; tag&lt;by_price&gt;, composite_key&lt; call_order_object, member&lt; call_order_object, price, &amp;call_order_object::call_price&gt;, member&lt; object, object_id_type, &amp;object::id&gt; &gt;, composite_key_compare&lt; std::less&lt;price&gt;, std::less&lt;object_id_type&gt; &gt; &gt;, ordered_unique&lt; tag&lt;by_account&gt;, composite_key&lt; call_order_object, member&lt; call_order_object, account_id_type, &amp;call_order_object::borrower &gt;, const_mem_fun&lt; call_order_object, asset_id_type, &amp;call_order_object::debt_type&gt; &gt; &gt;, ordered_unique&lt; tag&lt;by_collateral&gt;, composite_key&lt; call_order_object, const_mem_fun&lt; call_order_object, price, &amp;call_order_object::collateralization &gt;, member&lt; object, object_id_type, &amp;object::id &gt; &gt; &gt; &gt;&gt; graphene::chain::call_order_multi_index_type</definition>
         <argsstring></argsstring>
         <name>call_order_multi_index_type</name>
+        <qualifiedname>graphene::chain::call_order_multi_index_type</qualifiedname>
         <briefdescription>
         </briefdescription>
         <detaileddescription>
         </detaileddescription>
         <inbodydescription>
         </inbodydescription>
-        <location file="libraries/chain/include/graphene/chain/market_object.hpp" line="246" column="2" bodyfile="libraries/chain/include/graphene/chain/market_object.hpp" bodystart="220" bodyend="-1"/>
+        <location file="libraries/chain/include/graphene/chain/market_object.hpp" line="246" column="2" bodyfile="libraries/chain/include/graphene/chain/market_object.hpp" bodystart="246" bodyend="-1"/>
       </memberdef>
       <memberdef kind="typedef" id="namespacegraphene_1_1chain_1ab8e407c0dd1b68c111f9c852e0b90a7d" prot="public" static="no">
-        <type>multi_index_container&lt; <ref refid="classgraphene_1_1chain_1_1force__settlement__object" kindref="compound">force_settlement_object</ref>, indexed_by&lt; ordered_unique&lt; tag&lt; by_id &gt;, member&lt; <ref refid="classgraphene_1_1db_1_1object" kindref="compound">object</ref>, <ref refid="structgraphene_1_1db_1_1object__id__type" kindref="compound">object_id_type</ref>, &amp;<ref refid="classgraphene_1_1db_1_1object_1a2ce812569d565a45dda1420cfbdf79ad" kindref="member">object::id</ref> &gt; &gt;, ordered_unique&lt; tag&lt; by_account &gt;, composite_key&lt; <ref refid="classgraphene_1_1chain_1_1force__settlement__object" kindref="compound">force_settlement_object</ref>, member&lt; <ref refid="classgraphene_1_1chain_1_1force__settlement__object" kindref="compound">force_settlement_object</ref>, account_id_type, &amp;<ref refid="classgraphene_1_1chain_1_1force__settlement__object_1ac8de2416504f8e2f3425bb5ff459805f" kindref="member">force_settlement_object::owner</ref> &gt;, member&lt; <ref refid="classgraphene_1_1db_1_1object" kindref="compound">object</ref>, <ref refid="structgraphene_1_1db_1_1object__id__type" kindref="compound">object_id_type</ref>, &amp;<ref refid="classgraphene_1_1db_1_1object_1a2ce812569d565a45dda1420cfbdf79ad" kindref="member">object::id</ref> &gt; &gt; &gt;, ordered_unique&lt; tag&lt; <ref refid="structgraphene_1_1chain_1_1by__expiration" kindref="compound">by_expiration</ref> &gt;, composite_key&lt; <ref refid="classgraphene_1_1chain_1_1force__settlement__object" kindref="compound">force_settlement_object</ref>, const_mem_fun&lt; <ref refid="classgraphene_1_1chain_1_1force__settlement__object" kindref="compound">force_settlement_object</ref>, asset_id_type, &amp;<ref refid="classgraphene_1_1chain_1_1force__settlement__object_1a28b1ef9dc3f94196d579e093d7e569dd" kindref="member">force_settlement_object::settlement_asset_id</ref> &gt;, member&lt; <ref refid="classgraphene_1_1chain_1_1force__settlement__object" kindref="compound">force_settlement_object</ref>, <ref refid="classfc_1_1time__point__sec" kindref="compound">time_point_sec</ref>, &amp;<ref refid="classgraphene_1_1chain_1_1force__settlement__object_1a0103c99d7da425720324c3173a24c27c" kindref="member">force_settlement_object::settlement_date</ref> &gt;, member&lt; <ref refid="classgraphene_1_1db_1_1object" kindref="compound">object</ref>, <ref refid="structgraphene_1_1db_1_1object__id__type" kindref="compound">object_id_type</ref>, &amp;<ref refid="classgraphene_1_1db_1_1object_1a2ce812569d565a45dda1420cfbdf79ad" kindref="member">object::id</ref> &gt; &gt; &gt; &gt;&gt;</type>
+        <type>multi_index_container&lt; <ref refid="classgraphene_1_1chain_1_1force__settlement__object" kindref="compound">force_settlement_object</ref>, indexed_by&lt; ordered_unique&lt; tag&lt; by_id &gt;, member&lt; <ref refid="classgraphene_1_1db_1_1object" kindref="compound">object</ref>, <ref refid="structgraphene_1_1db_1_1object__id__type" kindref="compound">object_id_type</ref>, &amp;<ref refid="classgraphene_1_1db_1_1object_1a2ce812569d565a45dda1420cfbdf79ad" kindref="member">object::id</ref> &gt; &gt;, ordered_unique&lt; tag&lt; by_account &gt;, composite_key&lt; <ref refid="classgraphene_1_1chain_1_1force__settlement__object" kindref="compound">force_settlement_object</ref>, member&lt; <ref refid="classgraphene_1_1chain_1_1force__settlement__object" kindref="compound">force_settlement_object</ref>, account_id_type, &amp;<ref refid="classgraphene_1_1chain_1_1force__settlement__object_1ac8de2416504f8e2f3425bb5ff459805f" kindref="member">force_settlement_object::owner</ref> &gt;, member&lt; <ref refid="classgraphene_1_1db_1_1object" kindref="compound">object</ref>, <ref refid="structgraphene_1_1db_1_1object__id__type" kindref="compound">object_id_type</ref>, &amp;<ref refid="classgraphene_1_1db_1_1object_1a2ce812569d565a45dda1420cfbdf79ad" kindref="member">object::id</ref> &gt; &gt; &gt;, ordered_unique&lt; tag&lt; <ref refid="structgraphene_1_1chain_1_1by__expiration" kindref="compound">by_expiration</ref> &gt;, composite_key&lt; <ref refid="classgraphene_1_1chain_1_1force__settlement__object" kindref="compound">force_settlement_object</ref>, const_mem_fun&lt; <ref refid="classgraphene_1_1chain_1_1force__settlement__object" kindref="compound">force_settlement_object</ref>, asset_id_type, &amp;<ref refid="classgraphene_1_1chain_1_1force__settlement__object_1a28b1ef9dc3f94196d579e093d7e569dd" kindref="member">force_settlement_object::settlement_asset_id</ref> &gt;, member&lt; <ref refid="classgraphene_1_1chain_1_1force__settlement__object" kindref="compound">force_settlement_object</ref>, <ref refid="classfc_1_1time__point__sec" kindref="compound">time_point_sec</ref>, &amp;<ref refid="classgraphene_1_1chain_1_1force__settlement__object_1a0103c99d7da425720324c3173a24c27c" kindref="member">force_settlement_object::settlement_date</ref> &gt;, member&lt; <ref refid="classgraphene_1_1db_1_1object" kindref="compound">object</ref>, <ref refid="structgraphene_1_1db_1_1object__id__type" kindref="compound">object_id_type</ref>, &amp;<ref refid="classgraphene_1_1db_1_1object_1a2ce812569d565a45dda1420cfbdf79ad" kindref="member">object::id</ref> &gt; &gt; &gt; &gt; &gt;</type>
         <definition>typedef multi_index_container&lt; force_settlement_object, indexed_by&lt; ordered_unique&lt; tag&lt;by_id&gt;, member&lt; object, object_id_type, &amp;object::id &gt; &gt;, ordered_unique&lt; tag&lt;by_account&gt;, composite_key&lt; force_settlement_object, member&lt;force_settlement_object, account_id_type, &amp;force_settlement_object::owner&gt;, member&lt; object, object_id_type, &amp;object::id &gt; &gt; &gt;, ordered_unique&lt; tag&lt;by_expiration&gt;, composite_key&lt; force_settlement_object, const_mem_fun&lt;force_settlement_object, asset_id_type, &amp;force_settlement_object::settlement_asset_id&gt;, member&lt;force_settlement_object, time_point_sec, &amp;force_settlement_object::settlement_date&gt;, member&lt; object, object_id_type, &amp;object::id &gt; &gt; &gt; &gt;&gt; graphene::chain::force_settlement_object_multi_index_type</definition>
         <argsstring></argsstring>
         <name>force_settlement_object_multi_index_type</name>
+        <qualifiedname>graphene::chain::force_settlement_object_multi_index_type</qualifiedname>
         <briefdescription>
         </briefdescription>
         <detaileddescription>
         </detaileddescription>
         <inbodydescription>
         </inbodydescription>
-        <location file="libraries/chain/include/graphene/chain/market_object.hpp" line="267" column="2" bodyfile="libraries/chain/include/graphene/chain/market_object.hpp" bodystart="248" bodyend="-1"/>
+        <location file="libraries/chain/include/graphene/chain/market_object.hpp" line="267" column="2" bodyfile="libraries/chain/include/graphene/chain/market_object.hpp" bodystart="267" bodyend="-1"/>
       </memberdef>
       <memberdef kind="typedef" id="namespacegraphene_1_1chain_1a0e8391790f2e14737f178707d17c3317" prot="public" static="no">
-        <type>multi_index_container&lt; <ref refid="classgraphene_1_1chain_1_1collateral__bid__object" kindref="compound">collateral_bid_object</ref>, indexed_by&lt; ordered_unique&lt; tag&lt; by_id &gt;, member&lt; <ref refid="classgraphene_1_1db_1_1object" kindref="compound">object</ref>, <ref refid="structgraphene_1_1db_1_1object__id__type" kindref="compound">object_id_type</ref>, &amp;<ref refid="classgraphene_1_1db_1_1object_1a2ce812569d565a45dda1420cfbdf79ad" kindref="member">object::id</ref> &gt; &gt;, ordered_unique&lt; tag&lt; by_account &gt;, composite_key&lt; <ref refid="classgraphene_1_1chain_1_1collateral__bid__object" kindref="compound">collateral_bid_object</ref>, const_mem_fun&lt; <ref refid="classgraphene_1_1chain_1_1collateral__bid__object" kindref="compound">collateral_bid_object</ref>, asset_id_type, &amp;<ref refid="classgraphene_1_1chain_1_1collateral__bid__object_1a9a81dbffc55704cc9e41a81986d14fa9" kindref="member">collateral_bid_object::debt_type</ref> &gt;, member&lt; <ref refid="classgraphene_1_1chain_1_1collateral__bid__object" kindref="compound">collateral_bid_object</ref>, account_id_type, &amp;<ref refid="classgraphene_1_1chain_1_1collateral__bid__object_1ae942b411820989fac2636a5873d7485c" kindref="member">collateral_bid_object::bidder</ref> &gt; &gt; &gt;, ordered_unique&lt; tag&lt; by_price &gt;, composite_key&lt; <ref refid="classgraphene_1_1chain_1_1collateral__bid__object" kindref="compound">collateral_bid_object</ref>, const_mem_fun&lt; <ref refid="classgraphene_1_1chain_1_1collateral__bid__object" kindref="compound">collateral_bid_object</ref>, asset_id_type, &amp;<ref refid="classgraphene_1_1chain_1_1collateral__bid__object_1a9a81dbffc55704cc9e41a81986d14fa9" kindref="member">collateral_bid_object::debt_type</ref> &gt;, member&lt; <ref refid="classgraphene_1_1chain_1_1collateral__bid__object" kindref="compound">collateral_bid_object</ref>, <ref refid="structgraphene_1_1protocol_1_1price" kindref="compound">price</ref>, &amp;<ref refid="classgraphene_1_1chain_1_1collateral__bid__object_1a918e9c9fd9d7dadcd9144ff79dc5fb1f" kindref="member">collateral_bid_object::inv_swan_price</ref> &gt;, member&lt; <ref refid="classgraphene_1_1db_1_1object" kindref="compound">object</ref>, <ref refid="structgraphene_1_1db_1_1object__id__type" kindref="compound">object_id_type</ref>, &amp;<ref refid="classgraphene_1_1db_1_1object_1a2ce812569d565a45dda1420cfbdf79ad" kindref="member">object::id</ref> &gt; &gt;, composite_key_compare&lt; std::less&lt; asset_id_type &gt;, std::greater&lt; <ref refid="structgraphene_1_1protocol_1_1price" kindref="compound">price</ref> &gt;, std::less&lt; <ref refid="structgraphene_1_1db_1_1object__id__type" kindref="compound">object_id_type</ref> &gt; &gt; &gt; &gt;&gt;</type>
+        <type>multi_index_container&lt; <ref refid="classgraphene_1_1chain_1_1collateral__bid__object" kindref="compound">collateral_bid_object</ref>, indexed_by&lt; ordered_unique&lt; tag&lt; by_id &gt;, member&lt; <ref refid="classgraphene_1_1db_1_1object" kindref="compound">object</ref>, <ref refid="structgraphene_1_1db_1_1object__id__type" kindref="compound">object_id_type</ref>, &amp;<ref refid="classgraphene_1_1db_1_1object_1a2ce812569d565a45dda1420cfbdf79ad" kindref="member">object::id</ref> &gt; &gt;, ordered_unique&lt; tag&lt; by_account &gt;, composite_key&lt; <ref refid="classgraphene_1_1chain_1_1collateral__bid__object" kindref="compound">collateral_bid_object</ref>, const_mem_fun&lt; <ref refid="classgraphene_1_1chain_1_1collateral__bid__object" kindref="compound">collateral_bid_object</ref>, asset_id_type, &amp;<ref refid="classgraphene_1_1chain_1_1collateral__bid__object_1a9a81dbffc55704cc9e41a81986d14fa9" kindref="member">collateral_bid_object::debt_type</ref> &gt;, member&lt; <ref refid="classgraphene_1_1chain_1_1collateral__bid__object" kindref="compound">collateral_bid_object</ref>, account_id_type, &amp;<ref refid="classgraphene_1_1chain_1_1collateral__bid__object_1ae942b411820989fac2636a5873d7485c" kindref="member">collateral_bid_object::bidder</ref> &gt; &gt; &gt;, ordered_unique&lt; tag&lt; by_price &gt;, composite_key&lt; <ref refid="classgraphene_1_1chain_1_1collateral__bid__object" kindref="compound">collateral_bid_object</ref>, const_mem_fun&lt; <ref refid="classgraphene_1_1chain_1_1collateral__bid__object" kindref="compound">collateral_bid_object</ref>, asset_id_type, &amp;<ref refid="classgraphene_1_1chain_1_1collateral__bid__object_1a9a81dbffc55704cc9e41a81986d14fa9" kindref="member">collateral_bid_object::debt_type</ref> &gt;, member&lt; <ref refid="classgraphene_1_1chain_1_1collateral__bid__object" kindref="compound">collateral_bid_object</ref>, <ref refid="structgraphene_1_1protocol_1_1price" kindref="compound">price</ref>, &amp;<ref refid="classgraphene_1_1chain_1_1collateral__bid__object_1a918e9c9fd9d7dadcd9144ff79dc5fb1f" kindref="member">collateral_bid_object::inv_swan_price</ref> &gt;, member&lt; <ref refid="classgraphene_1_1db_1_1object" kindref="compound">object</ref>, <ref refid="structgraphene_1_1db_1_1object__id__type" kindref="compound">object_id_type</ref>, &amp;<ref refid="classgraphene_1_1db_1_1object_1a2ce812569d565a45dda1420cfbdf79ad" kindref="member">object::id</ref> &gt; &gt;, composite_key_compare&lt; std::less&lt; asset_id_type &gt;, std::greater&lt; <ref refid="structgraphene_1_1protocol_1_1price" kindref="compound">price</ref> &gt;, std::less&lt; <ref refid="structgraphene_1_1db_1_1object__id__type" kindref="compound">object_id_type</ref> &gt; &gt; &gt; &gt; &gt;</type>
         <definition>typedef multi_index_container&lt; collateral_bid_object, indexed_by&lt; ordered_unique&lt; tag&lt;by_id&gt;, member&lt; object, object_id_type, &amp;object::id &gt; &gt;, ordered_unique&lt; tag&lt;by_account&gt;, composite_key&lt; collateral_bid_object, const_mem_fun&lt; collateral_bid_object, asset_id_type, &amp;collateral_bid_object::debt_type&gt;, member&lt; collateral_bid_object, account_id_type, &amp;collateral_bid_object::bidder&gt; &gt; &gt;, ordered_unique&lt; tag&lt;by_price&gt;, composite_key&lt; collateral_bid_object, const_mem_fun&lt; collateral_bid_object, asset_id_type, &amp;collateral_bid_object::debt_type&gt;, member&lt; collateral_bid_object, price, &amp;collateral_bid_object::inv_swan_price &gt;, member&lt; object, object_id_type, &amp;object::id &gt; &gt;, composite_key_compare&lt; std::less&lt;asset_id_type&gt;, std::greater&lt;price&gt;, std::less&lt;object_id_type&gt; &gt; &gt; &gt;&gt; graphene::chain::collateral_bid_object_multi_index_type</definition>
         <argsstring></argsstring>
         <name>collateral_bid_object_multi_index_type</name>
+        <qualifiedname>graphene::chain::collateral_bid_object_multi_index_type</qualifiedname>
         <briefdescription>
         </briefdescription>
         <detaileddescription>
@@ -781,6 +821,7 @@
         <definition>typedef generic_index&lt;call_order_object, call_order_multi_index_type&gt; graphene::chain::call_order_index</definition>
         <argsstring></argsstring>
         <name>call_order_index</name>
+        <qualifiedname>graphene::chain::call_order_index</qualifiedname>
         <briefdescription>
         </briefdescription>
         <detaileddescription>
@@ -794,6 +835,7 @@
         <definition>typedef generic_index&lt;force_settlement_object, force_settlement_object_multi_index_type&gt; graphene::chain::force_settlement_index</definition>
         <argsstring></argsstring>
         <name>force_settlement_index</name>
+        <qualifiedname>graphene::chain::force_settlement_index</qualifiedname>
         <briefdescription>
         </briefdescription>
         <detaileddescription>
@@ -807,6 +849,7 @@
         <definition>typedef generic_index&lt;collateral_bid_object, collateral_bid_object_multi_index_type&gt; graphene::chain::collateral_bid_index</definition>
         <argsstring></argsstring>
         <name>collateral_bid_index</name>
+        <qualifiedname>graphene::chain::collateral_bid_index</qualifiedname>
         <briefdescription>
         </briefdescription>
         <detaileddescription>
@@ -820,6 +863,7 @@
         <definition>using graphene::chain::operation_history_mlti_idx_type = typedef multi_index_container&lt; operation_history_object, indexed_by&lt; ordered_unique&lt; tag&lt;by_id&gt;, member&lt; object, object_id_type, &amp;object::id &gt; &gt;, ordered_unique&lt; tag&lt;by_block&gt;, composite_key&lt; operation_history_object, member&lt; operation_history_object, uint32_t, &amp;operation_history_object::block_num&gt;, member&lt; operation_history_object, uint16_t, &amp;operation_history_object::trx_in_block&gt;, member&lt; operation_history_object, uint16_t, &amp;operation_history_object::op_in_trx&gt;, member&lt; operation_history_object, uint32_t, &amp;operation_history_object::virtual_op&gt; &gt; &gt;, ordered_unique&lt; tag&lt;by_time&gt;, composite_key&lt; operation_history_object, member&lt; operation_history_object, time_point_sec, &amp;operation_history_object::block_time&gt;, member&lt; object, object_id_type, &amp;object::id &gt; &gt;, composite_key_compare&lt; std::greater&lt; time_point_sec &gt;, std::greater&lt; object_id_type &gt; &gt; &gt; &gt; &gt;</definition>
         <argsstring></argsstring>
         <name>operation_history_mlti_idx_type</name>
+        <qualifiedname>graphene::chain::operation_history_mlti_idx_type</qualifiedname>
         <briefdescription>
         </briefdescription>
         <detaileddescription>
@@ -833,6 +877,7 @@
         <definition>using graphene::chain::operation_history_index = typedef generic_index&lt; operation_history_object, operation_history_mlti_idx_type &gt;</definition>
         <argsstring></argsstring>
         <name>operation_history_index</name>
+        <qualifiedname>graphene::chain::operation_history_index</qualifiedname>
         <briefdescription>
         </briefdescription>
         <detaileddescription>
@@ -846,6 +891,7 @@
         <definition>using graphene::chain::account_history_multi_idx_type = typedef multi_index_container&lt; account_history_object, indexed_by&lt; ordered_unique&lt; tag&lt;by_id&gt;, member&lt; object, object_id_type, &amp;object::id &gt; &gt;, ordered_unique&lt; tag&lt;by_seq&gt;, composite_key&lt; account_history_object, member&lt; account_history_object, account_id_type, &amp;account_history_object::account&gt;, member&lt; account_history_object, uint64_t, &amp;account_history_object::sequence&gt; &gt; &gt;, ordered_unique&lt; tag&lt;by_op&gt;, composite_key&lt; account_history_object, member&lt; account_history_object, account_id_type, &amp;account_history_object::account&gt;, member&lt; account_history_object, operation_history_id_type, &amp;account_history_object::operation_id&gt; &gt;, composite_key_compare&lt; std::less&lt; account_id_type &gt;, std::greater&lt; operation_history_id_type &gt; &gt; &gt;, ordered_non_unique&lt; tag&lt;by_opid&gt;, member&lt; account_history_object, operation_history_id_type, &amp;account_history_object::operation_id&gt; &gt; &gt; &gt;</definition>
         <argsstring></argsstring>
         <name>account_history_multi_idx_type</name>
+        <qualifiedname>graphene::chain::account_history_multi_idx_type</qualifiedname>
         <briefdescription>
         </briefdescription>
         <detaileddescription>
@@ -859,6 +905,7 @@
         <definition>using graphene::chain::account_history_index = typedef generic_index&lt; account_history_object, account_history_multi_idx_type &gt;</definition>
         <argsstring></argsstring>
         <name>account_history_index</name>
+        <qualifiedname>graphene::chain::account_history_index</qualifiedname>
         <briefdescription>
         </briefdescription>
         <detaileddescription>
@@ -868,10 +915,11 @@
         <location file="libraries/chain/include/graphene/chain/operation_history_object.hpp" line="165" column="4" bodyfile="libraries/chain/include/graphene/chain/operation_history_object.hpp" bodystart="165" bodyend="-1"/>
       </memberdef>
       <memberdef kind="typedef" id="namespacegraphene_1_1chain_1ad418e49a7cc240ebe3ee84adcc58cfc9" prot="public" static="no">
-        <type>boost::multi_index_container&lt; <ref refid="classgraphene_1_1chain_1_1proposal__object" kindref="compound">proposal_object</ref>, indexed_by&lt; ordered_unique&lt; tag&lt; by_id &gt;, member&lt; <ref refid="classgraphene_1_1db_1_1object" kindref="compound">object</ref>, <ref refid="structgraphene_1_1db_1_1object__id__type" kindref="compound">object_id_type</ref>, &amp;<ref refid="classgraphene_1_1db_1_1object_1a2ce812569d565a45dda1420cfbdf79ad" kindref="member">object::id</ref> &gt; &gt;, ordered_unique&lt; tag&lt; <ref refid="structgraphene_1_1chain_1_1by__expiration" kindref="compound">by_expiration</ref> &gt;, composite_key&lt; <ref refid="classgraphene_1_1chain_1_1proposal__object" kindref="compound">proposal_object</ref>, member&lt; <ref refid="classgraphene_1_1chain_1_1proposal__object" kindref="compound">proposal_object</ref>, <ref refid="classfc_1_1time__point__sec" kindref="compound">time_point_sec</ref>, &amp;<ref refid="classgraphene_1_1chain_1_1proposal__object_1aaa68f7f84d178e7141e6a66b2217bc7d" kindref="member">proposal_object::expiration_time</ref> &gt;, member&lt; <ref refid="classgraphene_1_1db_1_1object" kindref="compound">object</ref>, <ref refid="structgraphene_1_1db_1_1object__id__type" kindref="compound">object_id_type</ref>, &amp;<ref refid="classgraphene_1_1db_1_1object_1a2ce812569d565a45dda1420cfbdf79ad" kindref="member">object::id</ref> &gt; &gt; &gt; &gt;&gt;</type>
+        <type>boost::multi_index_container&lt; <ref refid="classgraphene_1_1chain_1_1proposal__object" kindref="compound">proposal_object</ref>, indexed_by&lt; ordered_unique&lt; tag&lt; by_id &gt;, member&lt; <ref refid="classgraphene_1_1db_1_1object" kindref="compound">object</ref>, <ref refid="structgraphene_1_1db_1_1object__id__type" kindref="compound">object_id_type</ref>, &amp;<ref refid="classgraphene_1_1db_1_1object_1a2ce812569d565a45dda1420cfbdf79ad" kindref="member">object::id</ref> &gt; &gt;, ordered_unique&lt; tag&lt; <ref refid="structgraphene_1_1chain_1_1by__expiration" kindref="compound">by_expiration</ref> &gt;, composite_key&lt; <ref refid="classgraphene_1_1chain_1_1proposal__object" kindref="compound">proposal_object</ref>, member&lt; <ref refid="classgraphene_1_1chain_1_1proposal__object" kindref="compound">proposal_object</ref>, <ref refid="classfc_1_1time__point__sec" kindref="compound">time_point_sec</ref>, &amp;<ref refid="classgraphene_1_1chain_1_1proposal__object_1aaa68f7f84d178e7141e6a66b2217bc7d" kindref="member">proposal_object::expiration_time</ref> &gt;, member&lt; <ref refid="classgraphene_1_1db_1_1object" kindref="compound">object</ref>, <ref refid="structgraphene_1_1db_1_1object__id__type" kindref="compound">object_id_type</ref>, &amp;<ref refid="classgraphene_1_1db_1_1object_1a2ce812569d565a45dda1420cfbdf79ad" kindref="member">object::id</ref> &gt; &gt; &gt; &gt; &gt;</type>
         <definition>typedef boost::multi_index_container&lt; proposal_object, indexed_by&lt; ordered_unique&lt; tag&lt; by_id &gt;, member&lt; object, object_id_type, &amp;object::id &gt; &gt;, ordered_unique&lt;tag&lt;by_expiration&gt;, composite_key&lt;proposal_object, member&lt;proposal_object, time_point_sec, &amp;proposal_object::expiration_time&gt;, member&lt; object, object_id_type, &amp;object::id &gt; &gt; &gt; &gt;&gt; graphene::chain::proposal_multi_index_container</definition>
         <argsstring></argsstring>
         <name>proposal_multi_index_container</name>
+        <qualifiedname>graphene::chain::proposal_multi_index_container</qualifiedname>
         <briefdescription>
         </briefdescription>
         <detaileddescription>
@@ -885,6 +933,7 @@
         <definition>typedef generic_index&lt;proposal_object, proposal_multi_index_container&gt; graphene::chain::proposal_index</definition>
         <argsstring></argsstring>
         <name>proposal_index</name>
+        <qualifiedname>graphene::chain::proposal_index</qualifiedname>
         <briefdescription>
         </briefdescription>
         <detaileddescription>
@@ -898,6 +947,7 @@
         <definition>using graphene::chain::samet_fund_multi_index_type = typedef multi_index_container&lt; samet_fund_object, indexed_by&lt; ordered_unique&lt; tag&lt;by_id&gt;, member&lt; object, object_id_type, &amp;object::id &gt; &gt;, ordered_unique&lt; tag&lt;by_unpaid&gt;, composite_key&lt; samet_fund_object, member&lt; samet_fund_object, share_type, &amp;samet_fund_object::unpaid_amount &gt;, member&lt; object, object_id_type, &amp;object::id&gt; &gt;, composite_key_compare&lt; std::greater&lt;share_type&gt;, std::less&lt;object_id_type&gt; &gt; &gt;, ordered_unique&lt; tag&lt;by_owner&gt;, composite_key&lt; samet_fund_object, member&lt; samet_fund_object, account_id_type, &amp;samet_fund_object::owner_account &gt;, member&lt; object, object_id_type, &amp;object::id&gt; &gt; &gt;, ordered_unique&lt; tag&lt;by_asset_type&gt;, composite_key&lt; samet_fund_object, member&lt; samet_fund_object, asset_id_type, &amp;samet_fund_object::asset_type &gt;, member&lt; object, object_id_type, &amp;object::id&gt; &gt; &gt; &gt; &gt;</definition>
         <argsstring></argsstring>
         <name>samet_fund_multi_index_type</name>
+        <qualifiedname>graphene::chain::samet_fund_multi_index_type</qualifiedname>
         <briefdescription>
         </briefdescription>
         <detaileddescription>
@@ -911,6 +961,7 @@
         <definition>using graphene::chain::samet_fund_index = typedef generic_index&lt;samet_fund_object, samet_fund_multi_index_type&gt;</definition>
         <argsstring></argsstring>
         <name>samet_fund_index</name>
+        <qualifiedname>graphene::chain::samet_fund_index</qualifiedname>
         <briefdescription>
         </briefdescription>
         <detaileddescription>
@@ -924,6 +975,7 @@
         <definition>using graphene::chain::special_authority_multi_idx_typ = typedef multi_index_container&lt; special_authority_object, indexed_by&lt; ordered_unique&lt; tag&lt;by_id&gt;, member&lt; object, object_id_type, &amp;object::id &gt; &gt;, ordered_unique&lt; tag&lt;by_account&gt;, member&lt; special_authority_object, account_id_type, &amp;special_authority_object::account&gt; &gt; &gt; &gt;</definition>
         <argsstring></argsstring>
         <name>special_authority_multi_idx_typ</name>
+        <qualifiedname>graphene::chain::special_authority_multi_idx_typ</qualifiedname>
         <briefdescription>
         </briefdescription>
         <detaileddescription>
@@ -937,6 +989,7 @@
         <definition>using graphene::chain::special_authority_index = typedef generic_index&lt; special_authority_object, special_authority_multi_idx_typ &gt;</definition>
         <argsstring></argsstring>
         <name>special_authority_index</name>
+        <qualifiedname>graphene::chain::special_authority_index</qualifiedname>
         <briefdescription>
         </briefdescription>
         <detaileddescription>
@@ -946,23 +999,25 @@
         <location file="libraries/chain/include/graphene/chain/special_authority_object.hpp" line="60" column="1" bodyfile="libraries/chain/include/graphene/chain/special_authority_object.hpp" bodystart="60" bodyend="-1"/>
       </memberdef>
       <memberdef kind="typedef" id="namespacegraphene_1_1chain_1a1e97d81997833870f822d3a16212d9c1" prot="public" static="no">
-        <type>multi_index_container&lt; <ref refid="classgraphene_1_1chain_1_1ticket__object" kindref="compound">ticket_object</ref>, indexed_by&lt; ordered_unique&lt; tag&lt; by_id &gt;, member&lt; <ref refid="classgraphene_1_1db_1_1object" kindref="compound">object</ref>, <ref refid="structgraphene_1_1db_1_1object__id__type" kindref="compound">object_id_type</ref>, &amp;<ref refid="classgraphene_1_1db_1_1object_1a2ce812569d565a45dda1420cfbdf79ad" kindref="member">object::id</ref> &gt; &gt;, ordered_unique&lt; tag&lt; by_next_update &gt;, composite_key&lt; <ref refid="classgraphene_1_1chain_1_1ticket__object" kindref="compound">ticket_object</ref>, member&lt; <ref refid="classgraphene_1_1chain_1_1ticket__object" kindref="compound">ticket_object</ref>, <ref refid="classfc_1_1time__point__sec" kindref="compound">time_point_sec</ref>, &amp;<ref refid="classgraphene_1_1chain_1_1ticket__object_1a2f5e76a3a11a8524c6974d4f9c93c3a5" kindref="member">ticket_object::next_auto_update_time</ref> &gt;, member&lt; <ref refid="classgraphene_1_1db_1_1object" kindref="compound">object</ref>, <ref refid="structgraphene_1_1db_1_1object__id__type" kindref="compound">object_id_type</ref>, &amp;<ref refid="classgraphene_1_1db_1_1object_1a2ce812569d565a45dda1420cfbdf79ad" kindref="member">object::id</ref> &gt; &gt; &gt;, ordered_unique&lt; tag&lt; by_account &gt;, composite_key&lt; <ref refid="classgraphene_1_1chain_1_1ticket__object" kindref="compound">ticket_object</ref>, member&lt; <ref refid="classgraphene_1_1chain_1_1ticket__object" kindref="compound">ticket_object</ref>, account_id_type, &amp;<ref refid="classgraphene_1_1chain_1_1ticket__object_1afd8ce168e046126173ff6cbb9389bad5" kindref="member">ticket_object::account</ref> &gt;, member&lt; <ref refid="classgraphene_1_1db_1_1object" kindref="compound">object</ref>, <ref refid="structgraphene_1_1db_1_1object__id__type" kindref="compound">object_id_type</ref>, &amp;<ref refid="classgraphene_1_1db_1_1object_1a2ce812569d565a45dda1420cfbdf79ad" kindref="member">object::id</ref> &gt; &gt; &gt; &gt;&gt;</type>
+        <type>multi_index_container&lt; <ref refid="classgraphene_1_1chain_1_1ticket__object" kindref="compound">ticket_object</ref>, indexed_by&lt; ordered_unique&lt; tag&lt; by_id &gt;, member&lt; <ref refid="classgraphene_1_1db_1_1object" kindref="compound">object</ref>, <ref refid="structgraphene_1_1db_1_1object__id__type" kindref="compound">object_id_type</ref>, &amp;<ref refid="classgraphene_1_1db_1_1object_1a2ce812569d565a45dda1420cfbdf79ad" kindref="member">object::id</ref> &gt; &gt;, ordered_unique&lt; tag&lt; by_next_update &gt;, composite_key&lt; <ref refid="classgraphene_1_1chain_1_1ticket__object" kindref="compound">ticket_object</ref>, member&lt; <ref refid="classgraphene_1_1chain_1_1ticket__object" kindref="compound">ticket_object</ref>, <ref refid="classfc_1_1time__point__sec" kindref="compound">time_point_sec</ref>, &amp;<ref refid="classgraphene_1_1chain_1_1ticket__object_1a2f5e76a3a11a8524c6974d4f9c93c3a5" kindref="member">ticket_object::next_auto_update_time</ref> &gt;, member&lt; <ref refid="classgraphene_1_1db_1_1object" kindref="compound">object</ref>, <ref refid="structgraphene_1_1db_1_1object__id__type" kindref="compound">object_id_type</ref>, &amp;<ref refid="classgraphene_1_1db_1_1object_1a2ce812569d565a45dda1420cfbdf79ad" kindref="member">object::id</ref> &gt; &gt; &gt;, ordered_unique&lt; tag&lt; by_account &gt;, composite_key&lt; <ref refid="classgraphene_1_1chain_1_1ticket__object" kindref="compound">ticket_object</ref>, member&lt; <ref refid="classgraphene_1_1chain_1_1ticket__object" kindref="compound">ticket_object</ref>, account_id_type, &amp;<ref refid="classgraphene_1_1chain_1_1ticket__object_1afd8ce168e046126173ff6cbb9389bad5" kindref="member">ticket_object::account</ref> &gt;, member&lt; <ref refid="classgraphene_1_1db_1_1object" kindref="compound">object</ref>, <ref refid="structgraphene_1_1db_1_1object__id__type" kindref="compound">object_id_type</ref>, &amp;<ref refid="classgraphene_1_1db_1_1object_1a2ce812569d565a45dda1420cfbdf79ad" kindref="member">object::id</ref> &gt; &gt; &gt; &gt; &gt;</type>
         <definition>typedef multi_index_container&lt; ticket_object, indexed_by&lt; ordered_unique&lt; tag&lt;by_id&gt;, member&lt; object, object_id_type, &amp;object::id &gt; &gt;, ordered_unique&lt; tag&lt;by_next_update&gt;, composite_key&lt; ticket_object, member&lt; ticket_object, time_point_sec, &amp;ticket_object::next_auto_update_time&gt;, member&lt; object, object_id_type, &amp;object::id&gt; &gt; &gt;, ordered_unique&lt; tag&lt;by_account&gt;, composite_key&lt; ticket_object, member&lt; ticket_object, account_id_type, &amp;ticket_object::account&gt;, member&lt; object, object_id_type, &amp;object::id&gt; &gt; &gt; &gt;&gt; graphene::chain::ticket_multi_index_type</definition>
         <argsstring></argsstring>
         <name>ticket_multi_index_type</name>
+        <qualifiedname>graphene::chain::ticket_multi_index_type</qualifiedname>
         <briefdescription>
         </briefdescription>
         <detaileddescription>
         </detaileddescription>
         <inbodydescription>
         </inbodydescription>
-        <location file="libraries/chain/include/graphene/chain/ticket_object.hpp" line="139" column="2" bodyfile="libraries/chain/include/graphene/chain/ticket_object.hpp" bodystart="117" bodyend="-1"/>
+        <location file="libraries/chain/include/graphene/chain/ticket_object.hpp" line="139" column="2" bodyfile="libraries/chain/include/graphene/chain/ticket_object.hpp" bodystart="139" bodyend="-1"/>
       </memberdef>
       <memberdef kind="typedef" id="namespacegraphene_1_1chain_1a2bcc2b76618541b11260aed7dd1a92ff" prot="public" static="no">
         <type><ref refid="classgraphene_1_1db_1_1generic__index" kindref="compound">generic_index</ref>&lt; <ref refid="classgraphene_1_1chain_1_1ticket__object" kindref="compound">ticket_object</ref>, <ref refid="namespacegraphene_1_1chain_1a1e97d81997833870f822d3a16212d9c1" kindref="member">ticket_multi_index_type</ref> &gt;</type>
         <definition>typedef generic_index&lt;ticket_object, ticket_multi_index_type&gt; graphene::chain::ticket_index</definition>
         <argsstring></argsstring>
         <name>ticket_index</name>
+        <qualifiedname>graphene::chain::ticket_index</qualifiedname>
         <briefdescription>
         </briefdescription>
         <detaileddescription>
@@ -976,19 +1031,21 @@
         <definition>typedef multi_index_container&lt; transaction_history_object, indexed_by&lt; ordered_unique&lt; tag&lt;by_id&gt;, member&lt; object, object_id_type, &amp;object::id &gt; &gt;, hashed_unique&lt; tag&lt;by_trx_id&gt;, BOOST_MULTI_INDEX_MEMBER(transaction_history_object, transaction_id_type, trx_id), std::hash&lt;transaction_id_type&gt; &gt;, ordered_non_unique&lt; tag&lt;by_expiration&gt;, const_mem_fun&lt; transaction_history_object, time_point_sec, &amp;transaction_history_object::get_expiration &gt; &gt; &gt; &gt; graphene::chain::transaction_multi_index_type</definition>
         <argsstring></argsstring>
         <name>transaction_multi_index_type</name>
+        <qualifiedname>graphene::chain::transaction_multi_index_type</qualifiedname>
         <briefdescription>
         </briefdescription>
         <detaileddescription>
         </detaileddescription>
         <inbodydescription>
         </inbodydescription>
-        <location file="libraries/chain/include/graphene/chain/transaction_history_object.hpp" line="65" column="2" bodyfile="libraries/chain/include/graphene/chain/transaction_history_object.hpp" bodystart="55" bodyend="-1"/>
+        <location file="libraries/chain/include/graphene/chain/transaction_history_object.hpp" line="65" column="2" bodyfile="libraries/chain/include/graphene/chain/transaction_history_object.hpp" bodystart="65" bodyend="-1"/>
       </memberdef>
       <memberdef kind="typedef" id="namespacegraphene_1_1chain_1a6735d1474fb46c8be23bffb0ea544f52" prot="public" static="no">
         <type><ref refid="classgraphene_1_1db_1_1generic__index" kindref="compound">generic_index</ref>&lt; <ref refid="classgraphene_1_1chain_1_1transaction__history__object" kindref="compound">transaction_history_object</ref>, <ref refid="namespacegraphene_1_1chain_1a3b4961928bcc772143d60f32b4a87b35" kindref="member">transaction_multi_index_type</ref> &gt;</type>
         <definition>typedef generic_index&lt;transaction_history_object, transaction_multi_index_type&gt; graphene::chain::transaction_index</definition>
         <argsstring></argsstring>
         <name>transaction_index</name>
+        <qualifiedname>graphene::chain::transaction_index</qualifiedname>
         <briefdescription>
         </briefdescription>
         <detaileddescription>
@@ -1002,6 +1059,7 @@
         <definition>typedef fc::static_variant&lt; linear_vesting_policy, cdd_vesting_policy, instant_vesting_policy &gt; graphene::chain::vesting_policy</definition>
         <argsstring></argsstring>
         <name>vesting_policy</name>
+        <qualifiedname>graphene::chain::vesting_policy</qualifiedname>
         <briefdescription>
         </briefdescription>
         <detaileddescription>
@@ -1015,6 +1073,7 @@
         <definition>typedef multi_index_container&lt; vesting_balance_object, indexed_by&lt; ordered_unique&lt; tag&lt;by_id&gt;, member&lt; object, object_id_type, &amp;object::id &gt; &gt;, ordered_non_unique&lt; tag&lt;by_account&gt;, member&lt;vesting_balance_object, account_id_type, &amp;vesting_balance_object::owner&gt; &gt;, hashed_unique&lt; tag&lt;by_vesting_type&gt;, identity&lt;vesting_balance_object&gt;, detail::vesting_balance_object_hash, detail::vesting_balance_object_equal &gt; &gt; &gt; graphene::chain::vesting_balance_multi_index_type</definition>
         <argsstring></argsstring>
         <name>vesting_balance_multi_index_type</name>
+        <qualifiedname>graphene::chain::vesting_balance_multi_index_type</qualifiedname>
         <briefdescription>
         </briefdescription>
         <detaileddescription>
@@ -1028,6 +1087,7 @@
         <definition>typedef generic_index&lt;vesting_balance_object, vesting_balance_multi_index_type&gt; graphene::chain::vesting_balance_index</definition>
         <argsstring></argsstring>
         <name>vesting_balance_index</name>
+        <qualifiedname>graphene::chain::vesting_balance_index</qualifiedname>
         <briefdescription>
         </briefdescription>
         <detaileddescription>
@@ -1041,6 +1101,7 @@
         <definition>using graphene::chain::withdraw_permission_obj_mlt_idx = typedef multi_index_container&lt; withdraw_permission_object, indexed_by&lt; ordered_unique&lt; tag&lt;by_id&gt;, member&lt; object, object_id_type, &amp;object::id &gt; &gt;, ordered_unique&lt; tag&lt;by_from&gt;, composite_key&lt; withdraw_permission_object, member&lt; withdraw_permission_object, account_id_type, &amp;withdraw_permission_object::withdraw_from_account &gt;, member&lt; object, object_id_type, &amp;object::id &gt; &gt; &gt;, ordered_unique&lt; tag&lt;by_authorized&gt;, composite_key&lt; withdraw_permission_object, member&lt; withdraw_permission_object, account_id_type, &amp;withdraw_permission_object::authorized_account &gt;, member&lt; object, object_id_type, &amp;object::id &gt; &gt; &gt;, ordered_unique&lt; tag&lt;by_expiration&gt;, composite_key&lt; withdraw_permission_object, member&lt; withdraw_permission_object, time_point_sec, &amp;withdraw_permission_object::expiration &gt;, member&lt; object, object_id_type, &amp;object::id &gt; &gt; &gt; &gt; &gt;</definition>
         <argsstring></argsstring>
         <name>withdraw_permission_obj_mlt_idx</name>
+        <qualifiedname>graphene::chain::withdraw_permission_obj_mlt_idx</qualifiedname>
         <briefdescription>
         </briefdescription>
         <detaileddescription>
@@ -1054,6 +1115,7 @@
         <definition>using graphene::chain::withdraw_permission_index = typedef generic_index&lt;withdraw_permission_object, withdraw_permission_obj_mlt_idx&gt;</definition>
         <argsstring></argsstring>
         <name>withdraw_permission_index</name>
+        <qualifiedname>graphene::chain::withdraw_permission_index</qualifiedname>
         <briefdescription>
         </briefdescription>
         <detaileddescription>
@@ -1067,6 +1129,7 @@
         <definition>using graphene::chain::witness_multi_index_type = typedef multi_index_container&lt; witness_object, indexed_by&lt; ordered_unique&lt; tag&lt;by_id&gt;, member&lt;object, object_id_type, &amp;object::id&gt; &gt;, ordered_unique&lt; tag&lt;by_account&gt;, member&lt;witness_object, account_id_type, &amp;witness_object::witness_account&gt; &gt;, ordered_unique&lt; tag&lt;by_vote_id&gt;, member&lt;witness_object, vote_id_type, &amp;witness_object::vote_id&gt; &gt; &gt; &gt;</definition>
         <argsstring></argsstring>
         <name>witness_multi_index_type</name>
+        <qualifiedname>graphene::chain::witness_multi_index_type</qualifiedname>
         <briefdescription>
         </briefdescription>
         <detaileddescription>
@@ -1080,6 +1143,7 @@
         <definition>using graphene::chain::witness_index = typedef generic_index&lt;witness_object, witness_multi_index_type&gt;</definition>
         <argsstring></argsstring>
         <name>witness_index</name>
+        <qualifiedname>graphene::chain::witness_index</qualifiedname>
         <briefdescription>
         </briefdescription>
         <detaileddescription>
@@ -1093,6 +1157,7 @@
         <definition>typedef static_variant&lt; refund_worker_type, vesting_balance_worker_type, burn_worker_type&gt; graphene::chain::worker_type</definition>
         <argsstring></argsstring>
         <name>worker_type</name>
+        <qualifiedname>graphene::chain::worker_type</qualifiedname>
         <briefdescription>
         </briefdescription>
         <detaileddescription>
@@ -1102,23 +1167,25 @@
         <location file="libraries/chain/include/graphene/chain/worker_object.hpp" line="101" column="2" bodyfile="libraries/chain/include/graphene/chain/worker_object.hpp" bodystart="101" bodyend="-1"/>
       </memberdef>
       <memberdef kind="typedef" id="namespacegraphene_1_1chain_1ae36014b154bdde599b81ee6af8b52633" prot="public" static="no">
-        <type>multi_index_container&lt; <ref refid="classgraphene_1_1chain_1_1worker__object" kindref="compound">worker_object</ref>, indexed_by&lt; ordered_unique&lt; tag&lt; by_id &gt;, member&lt; <ref refid="classgraphene_1_1db_1_1object" kindref="compound">object</ref>, <ref refid="structgraphene_1_1db_1_1object__id__type" kindref="compound">object_id_type</ref>, &amp;<ref refid="classgraphene_1_1db_1_1object_1a2ce812569d565a45dda1420cfbdf79ad" kindref="member">object::id</ref> &gt; &gt;, ordered_non_unique&lt; tag&lt; by_account &gt;, member&lt; <ref refid="classgraphene_1_1chain_1_1worker__object" kindref="compound">worker_object</ref>, account_id_type, &amp;<ref refid="classgraphene_1_1chain_1_1worker__object_1a8f85a7277840f8966a8f93b634b7d08d" kindref="member">worker_object::worker_account</ref> &gt; &gt;, ordered_unique&lt; tag&lt; by_vote_for &gt;, member&lt; <ref refid="classgraphene_1_1chain_1_1worker__object" kindref="compound">worker_object</ref>, <ref refid="structgraphene_1_1protocol_1_1vote__id__type" kindref="compound">vote_id_type</ref>, &amp;<ref refid="classgraphene_1_1chain_1_1worker__object_1a59fe30f86eb264a837de20f7060139fe" kindref="member">worker_object::vote_for</ref> &gt; &gt;, ordered_unique&lt; tag&lt; by_vote_against &gt;, member&lt; <ref refid="classgraphene_1_1chain_1_1worker__object" kindref="compound">worker_object</ref>, <ref refid="structgraphene_1_1protocol_1_1vote__id__type" kindref="compound">vote_id_type</ref>, &amp;<ref refid="classgraphene_1_1chain_1_1worker__object_1a04502ac21107ce051c9d4eac2417061a" kindref="member">worker_object::vote_against</ref> &gt; &gt;, ordered_non_unique&lt; tag&lt; by_end_date &gt;, member&lt; <ref refid="classgraphene_1_1chain_1_1worker__object" kindref="compound">worker_object</ref>, <ref refid="classfc_1_1time__point__sec" kindref="compound">time_point_sec</ref>, &amp;<ref refid="classgraphene_1_1chain_1_1worker__object_1a7adef03c9c161025de19148e1a1c2938" kindref="member">worker_object::work_end_date</ref> &gt; &gt; &gt;&gt;</type>
+        <type>multi_index_container&lt; <ref refid="classgraphene_1_1chain_1_1worker__object" kindref="compound">worker_object</ref>, indexed_by&lt; ordered_unique&lt; tag&lt; by_id &gt;, member&lt; <ref refid="classgraphene_1_1db_1_1object" kindref="compound">object</ref>, <ref refid="structgraphene_1_1db_1_1object__id__type" kindref="compound">object_id_type</ref>, &amp;<ref refid="classgraphene_1_1db_1_1object_1a2ce812569d565a45dda1420cfbdf79ad" kindref="member">object::id</ref> &gt; &gt;, ordered_non_unique&lt; tag&lt; by_account &gt;, member&lt; <ref refid="classgraphene_1_1chain_1_1worker__object" kindref="compound">worker_object</ref>, account_id_type, &amp;<ref refid="classgraphene_1_1chain_1_1worker__object_1a8f85a7277840f8966a8f93b634b7d08d" kindref="member">worker_object::worker_account</ref> &gt; &gt;, ordered_unique&lt; tag&lt; by_vote_for &gt;, member&lt; <ref refid="classgraphene_1_1chain_1_1worker__object" kindref="compound">worker_object</ref>, <ref refid="structgraphene_1_1protocol_1_1vote__id__type" kindref="compound">vote_id_type</ref>, &amp;<ref refid="classgraphene_1_1chain_1_1worker__object_1a59fe30f86eb264a837de20f7060139fe" kindref="member">worker_object::vote_for</ref> &gt; &gt;, ordered_unique&lt; tag&lt; by_vote_against &gt;, member&lt; <ref refid="classgraphene_1_1chain_1_1worker__object" kindref="compound">worker_object</ref>, <ref refid="structgraphene_1_1protocol_1_1vote__id__type" kindref="compound">vote_id_type</ref>, &amp;<ref refid="classgraphene_1_1chain_1_1worker__object_1a04502ac21107ce051c9d4eac2417061a" kindref="member">worker_object::vote_against</ref> &gt; &gt;, ordered_non_unique&lt; tag&lt; by_end_date &gt;, member&lt; <ref refid="classgraphene_1_1chain_1_1worker__object" kindref="compound">worker_object</ref>, <ref refid="classfc_1_1time__point__sec" kindref="compound">time_point_sec</ref>, &amp;<ref refid="classgraphene_1_1chain_1_1worker__object_1a7adef03c9c161025de19148e1a1c2938" kindref="member">worker_object::work_end_date</ref> &gt; &gt; &gt; &gt;</type>
         <definition>typedef multi_index_container&lt; worker_object, indexed_by&lt; ordered_unique&lt; tag&lt;by_id&gt;, member&lt; object, object_id_type, &amp;object::id &gt; &gt;, ordered_non_unique&lt; tag&lt;by_account&gt;, member&lt; worker_object, account_id_type, &amp;worker_object::worker_account &gt; &gt;, ordered_unique&lt; tag&lt;by_vote_for&gt;, member&lt; worker_object, vote_id_type, &amp;worker_object::vote_for &gt; &gt;, ordered_unique&lt; tag&lt;by_vote_against&gt;, member&lt; worker_object, vote_id_type, &amp;worker_object::vote_against &gt; &gt;, ordered_non_unique&lt; tag&lt;by_end_date&gt;, member&lt; worker_object, time_point_sec, &amp;worker_object::work_end_date&gt; &gt; &gt;&gt; graphene::chain::worker_object_multi_index_type</definition>
         <argsstring></argsstring>
         <name>worker_object_multi_index_type</name>
+        <qualifiedname>graphene::chain::worker_object_multi_index_type</qualifiedname>
         <briefdescription>
         </briefdescription>
         <detaileddescription>
         </detaileddescription>
         <inbodydescription>
         </inbodydescription>
-        <location file="libraries/chain/include/graphene/chain/worker_object.hpp" line="155" column="2" bodyfile="libraries/chain/include/graphene/chain/worker_object.hpp" bodystart="145" bodyend="-1"/>
+        <location file="libraries/chain/include/graphene/chain/worker_object.hpp" line="155" column="2" bodyfile="libraries/chain/include/graphene/chain/worker_object.hpp" bodystart="155" bodyend="-1"/>
       </memberdef>
       <memberdef kind="typedef" id="namespacegraphene_1_1chain_1ad0445f69e4dc63af75eb5a699a04ec8b" prot="public" static="no">
         <type><ref refid="classgraphene_1_1db_1_1generic__index" kindref="compound">generic_index</ref>&lt; <ref refid="classgraphene_1_1chain_1_1worker__object" kindref="compound">worker_object</ref>, <ref refid="namespacegraphene_1_1chain_1ae36014b154bdde599b81ee6af8b52633" kindref="member">worker_object_multi_index_type</ref> &gt;</type>
         <definition>using graphene::chain::worker_index = typedef generic_index&lt;worker_object, worker_object_multi_index_type&gt;</definition>
         <argsstring></argsstring>
         <name>worker_index</name>
+        <qualifiedname>graphene::chain::worker_index</qualifiedname>
         <briefdescription>
         </briefdescription>
         <detaileddescription>
@@ -1127,13 +1194,14 @@
         </inbodydescription>
         <location file="libraries/chain/include/graphene/chain/worker_object.hpp" line="157" column="1" bodyfile="libraries/chain/include/graphene/chain/worker_object.hpp" bodystart="157" bodyend="-1"/>
       </memberdef>
-      </sectiondef>
-      <sectiondef kind="var">
+    </sectiondef>
+    <sectiondef kind="var">
       <memberdef kind="variable" id="namespacegraphene_1_1chain_1adad2d2e1b4020dd6880eac7fbf4a7821" prot="public" static="yes" mutable="no">
         <type>const uint32_t</type>
         <definition>const uint32_t graphene::chain::skip_expensive</definition>
         <argsstring></argsstring>
         <name>skip_expensive</name>
+        <qualifiedname>graphene::chain::skip_expensive</qualifiedname>
         <initializer>= <ref refid="classgraphene_1_1chain_1_1database_1a6de6add85d012876641f2a50ad707726ada088aa976bc3f5a1813dc7645b591ad" kindref="member">database::skip_transaction_signatures</ref> | <ref refid="classgraphene_1_1chain_1_1database_1a6de6add85d012876641f2a50ad707726a7cd765f84f450cfdd68e3adcf87c02d2" kindref="member">database::skip_witness_signature</ref>
                                        | <ref refid="classgraphene_1_1chain_1_1database_1a6de6add85d012876641f2a50ad707726a67c110807cc8ac1b8096a8d7888804c4" kindref="member">database::skip_merkle_check</ref> | <ref refid="classgraphene_1_1chain_1_1database_1a6de6add85d012876641f2a50ad707726aa4b454d723548a14369e9d54ebff309c" kindref="member">database::skip_transaction_dupe_check</ref></initializer>
         <briefdescription>
@@ -1149,6 +1217,7 @@
         <definition>block validation exception operation validation exception graphene::chain::chain_exception</definition>
         <argsstring></argsstring>
         <name>chain_exception</name>
+        <qualifiedname>graphene::chain::chain_exception</qualifiedname>
         <briefdescription>
         </briefdescription>
         <detaileddescription>
@@ -1162,6 +1231,7 @@
         <definition>block validation exception operation validation exception utility method exception graphene::chain::transaction_process_exception</definition>
         <argsstring></argsstring>
         <name>transaction_process_exception</name>
+        <qualifiedname>graphene::chain::transaction_process_exception</qualifiedname>
         <briefdescription>
         </briefdescription>
         <detaileddescription>
@@ -1175,6 +1245,7 @@
         <definition>The market has not been whitelisted by the selling asset The account is not allowed to transact the selling asset graphene::chain::limit_order_create</definition>
         <argsstring></argsstring>
         <name>limit_order_create</name>
+        <qualifiedname>graphene::chain::limit_order_create</qualifiedname>
         <briefdescription>
         </briefdescription>
         <detaileddescription>
@@ -1188,6 +1259,7 @@
         <definition>graphene::chain::account_create</definition>
         <argsstring></argsstring>
         <name>account_create</name>
+        <qualifiedname>graphene::chain::account_create</qualifiedname>
         <briefdescription>
         </briefdescription>
         <detaileddescription>
@@ -1196,13 +1268,14 @@
         </inbodydescription>
         <location file="libraries/chain/exceptions.cpp" line="104" column="6" bodyfile="libraries/chain/exceptions.cpp" bodystart="104" bodyend="-1"/>
       </memberdef>
-      </sectiondef>
-      <sectiondef kind="func">
+    </sectiondef>
+    <sectiondef kind="func">
       <memberdef kind="function" id="namespacegraphene_1_1chain_1a23da19530067c8f079d293b5b5f948ba" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
         <type>void</type>
         <definition>void graphene::chain::verify_authority_accounts</definition>
         <argsstring>(const database &amp;db, const authority &amp;a)</argsstring>
         <name>verify_authority_accounts</name>
+        <qualifiedname>graphene::chain::verify_authority_accounts</qualifiedname>
         <param>
           <type>const <ref refid="classgraphene_1_1chain_1_1database" kindref="compound">database</ref> &amp;</type>
           <declname>db</declname>
@@ -1224,6 +1297,7 @@
         <definition>void graphene::chain::verify_account_votes</definition>
         <argsstring>(const database &amp;db, const account_options &amp;options)</argsstring>
         <name>verify_account_votes</name>
+        <qualifiedname>graphene::chain::verify_account_votes</qualifiedname>
         <param>
           <type>const <ref refid="classgraphene_1_1chain_1_1database" kindref="compound">database</ref> &amp;</type>
           <declname>db</declname>
@@ -1245,6 +1319,7 @@
         <definition>share_type graphene::chain::cut_fee</definition>
         <argsstring>(share_type a, uint16_t p)</argsstring>
         <name>cut_fee</name>
+        <qualifiedname>graphene::chain::cut_fee</qualifiedname>
         <param>
           <type><ref refid="namespacegraphene_1_1protocol_1a69b2104c1c11eed2d17bd29b86713347" kindref="member">share_type</ref></type>
           <declname>a</declname>
@@ -1266,6 +1341,7 @@
         <definition>static void graphene::chain::validate_new_issuer</definition>
         <argsstring>(const database &amp;d, const asset_object &amp;a, account_id_type new_issuer)</argsstring>
         <name>validate_new_issuer</name>
+        <qualifiedname>graphene::chain::validate_new_issuer</qualifiedname>
         <param>
           <type>const <ref refid="classgraphene_1_1chain_1_1database" kindref="compound">database</ref> &amp;</type>
           <declname>d</declname>
@@ -1291,6 +1367,7 @@
         <definition>void graphene::chain::check_children_of_bitasset</definition>
         <argsstring>(const database &amp;d, const asset_update_bitasset_operation &amp;op, const asset_object &amp;new_backing_asset)</argsstring>
         <name>check_children_of_bitasset</name>
+        <qualifiedname>graphene::chain::check_children_of_bitasset</qualifiedname>
         <param>
           <type>const <ref refid="classgraphene_1_1chain_1_1database" kindref="compound">database</ref> &amp;</type>
           <declname>d</declname>
@@ -1316,6 +1393,7 @@
         <definition>static bool graphene::chain::update_bitasset_object_options</definition>
         <argsstring>(const asset_update_bitasset_operation &amp;op, database &amp;db, asset_bitasset_data_object &amp;bdo, const asset_object &amp;asset_to_update, bool update_feeds_due_to_bsrm_change)</argsstring>
         <name>update_bitasset_object_options</name>
+        <qualifiedname>graphene::chain::update_bitasset_object_options</qualifiedname>
         <param>
           <type>const <ref refid="structgraphene_1_1protocol_1_1asset__update__bitasset__operation" kindref="compound">asset_update_bitasset_operation</ref> &amp;</type>
           <declname>op</declname>
@@ -1344,11 +1422,12 @@
         </inbodydescription>
         <location file="libraries/chain/asset_evaluator.cpp" line="908" column="13" bodyfile="libraries/chain/asset_evaluator.cpp" bodystart="908" bodyend="1023"/>
       </memberdef>
-      <memberdef kind="function" id="namespacegraphene_1_1chain_1a2c8809a3150ab4f5208a7936abd3c72a" prot="public" static="yes" const="no" explicit="no" inline="no" virt="non-virtual">
+      <memberdef kind="function" id="namespacegraphene_1_1chain_1a9f788f9c41a386d77bb21f9b58148ac8" prot="public" static="yes" const="no" explicit="no" inline="no" virt="non-virtual">
         <type><ref refid="classfc_1_1optional" kindref="compound">optional</ref>&lt; <ref refid="structgraphene_1_1protocol_1_1asset" kindref="compound">asset</ref> &gt;</type>
-        <definition>static optional&lt;asset&gt; graphene::chain::pay_collateral_fees</definition>
+        <definition>static optional&lt; asset &gt; graphene::chain::pay_collateral_fees</definition>
         <argsstring>(database &amp;d, const asset &amp;pays, const asset &amp;settled_amount, const asset_object &amp;asset_to_settle, const asset_bitasset_data_object &amp;bitasset)</argsstring>
         <name>pay_collateral_fees</name>
+        <qualifiedname>graphene::chain::pay_collateral_fees</qualifiedname>
         <param>
           <type><ref refid="classgraphene_1_1chain_1_1database" kindref="compound">database</ref> &amp;</type>
           <declname>d</declname>
@@ -1382,6 +1461,7 @@
         <definition>static extendable_operation_result graphene::chain::pay_settle_from_gs_fund</definition>
         <argsstring>(database &amp;d, const asset_settle_evaluator::operation_type &amp;op, const account_object *fee_paying_account, const asset_object &amp;asset_to_settle, const asset_bitasset_data_object &amp;bitasset)</argsstring>
         <name>pay_settle_from_gs_fund</name>
+        <qualifiedname>graphene::chain::pay_settle_from_gs_fund</qualifiedname>
         <param>
           <type><ref refid="classgraphene_1_1chain_1_1database" kindref="compound">database</ref> &amp;</type>
           <declname>d</declname>
@@ -1415,6 +1495,7 @@
         <definition>static extendable_operation_result graphene::chain::pay_settle_from_individual_pool</definition>
         <argsstring>(database &amp;d, const asset_settle_evaluator::operation_type &amp;op, const account_object *fee_paying_account, const asset_object &amp;asset_to_settle, const asset_bitasset_data_object &amp;bitasset)</argsstring>
         <name>pay_settle_from_individual_pool</name>
+        <qualifiedname>graphene::chain::pay_settle_from_individual_pool</qualifiedname>
         <param>
           <type><ref refid="classgraphene_1_1chain_1_1database" kindref="compound">database</ref> &amp;</type>
           <declname>d</declname>
@@ -1448,6 +1529,7 @@
         <definition>void graphene::chain::evaluate_buyback_account_options</definition>
         <argsstring>(const database &amp;db, const buyback_account_options &amp;bbo)</argsstring>
         <name>evaluate_buyback_account_options</name>
+        <qualifiedname>graphene::chain::evaluate_buyback_account_options</qualifiedname>
         <param>
           <type>const <ref refid="classgraphene_1_1chain_1_1database" kindref="compound">database</ref> &amp;</type>
           <declname>db</declname>
@@ -1469,6 +1551,7 @@
         <definition>void graphene::chain::debug_apply_update</definition>
         <argsstring>(database &amp;db, const fc::variant_object &amp;vo)</argsstring>
         <name>debug_apply_update</name>
+        <qualifiedname>graphene::chain::debug_apply_update</qualifiedname>
         <param>
           <type><ref refid="classgraphene_1_1chain_1_1database" kindref="compound">database</ref> &amp;</type>
           <declname>db</declname>
@@ -1495,6 +1578,7 @@
         <definition>void graphene::chain::visit_special_authorities</definition>
         <argsstring>(const database &amp;db, Visitor visit)</argsstring>
         <name>visit_special_authorities</name>
+        <qualifiedname>graphene::chain::visit_special_authorities</qualifiedname>
         <param>
           <type>const <ref refid="classgraphene_1_1chain_1_1database" kindref="compound">database</ref> &amp;</type>
           <declname>db</declname>
@@ -1509,13 +1593,14 @@
         </detaileddescription>
         <inbodydescription>
         </inbodydescription>
-        <location file="libraries/chain/db_maint.cpp" line="571" column="6" bodyfile="libraries/chain/db_maint.cpp" bodystart="571" bodyend="587"/>
+        <location file="libraries/chain/db_maint.cpp" line="577" column="6" bodyfile="libraries/chain/db_maint.cpp" bodystart="577" bodyend="593"/>
       </memberdef>
       <memberdef kind="function" id="namespacegraphene_1_1chain_1aafe078504bd9675a005078b468843223" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
         <type>void</type>
         <definition>void graphene::chain::update_top_n_authorities</definition>
         <argsstring>(database &amp;db)</argsstring>
         <name>update_top_n_authorities</name>
+        <qualifiedname>graphene::chain::update_top_n_authorities</qualifiedname>
         <param>
           <type><ref refid="classgraphene_1_1chain_1_1database" kindref="compound">database</ref> &amp;</type>
           <declname>db</declname>
@@ -1526,13 +1611,14 @@
         </detaileddescription>
         <inbodydescription>
         </inbodydescription>
-        <location file="libraries/chain/db_maint.cpp" line="589" column="6" bodyfile="libraries/chain/db_maint.cpp" bodystart="589" bodyend="626"/>
+        <location file="libraries/chain/db_maint.cpp" line="595" column="6" bodyfile="libraries/chain/db_maint.cpp" bodystart="595" bodyend="632"/>
       </memberdef>
       <memberdef kind="function" id="namespacegraphene_1_1chain_1a1c463857736685f0a10fd056d2b4b85a" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
         <type>void</type>
         <definition>void graphene::chain::split_fba_balance</definition>
         <argsstring>(database &amp;db, uint64_t fba_id, uint16_t network_pct, uint16_t designated_asset_buyback_pct, uint16_t designated_asset_issuer_pct)</argsstring>
         <name>split_fba_balance</name>
+        <qualifiedname>graphene::chain::split_fba_balance</qualifiedname>
         <param>
           <type><ref refid="classgraphene_1_1chain_1_1database" kindref="compound">database</ref> &amp;</type>
           <declname>db</declname>
@@ -1559,13 +1645,14 @@
         </detaileddescription>
         <inbodydescription>
         </inbodydescription>
-        <location file="libraries/chain/db_maint.cpp" line="628" column="6" bodyfile="libraries/chain/db_maint.cpp" bodystart="628" bodyend="707"/>
+        <location file="libraries/chain/db_maint.cpp" line="634" column="6" bodyfile="libraries/chain/db_maint.cpp" bodystart="634" bodyend="713"/>
       </memberdef>
       <memberdef kind="function" id="namespacegraphene_1_1chain_1a86127c6c883fd8cee0b6c9bc9911da82" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
         <type>void</type>
         <definition>void graphene::chain::distribute_fba_balances</definition>
         <argsstring>(database &amp;db)</argsstring>
         <name>distribute_fba_balances</name>
+        <qualifiedname>graphene::chain::distribute_fba_balances</qualifiedname>
         <param>
           <type><ref refid="classgraphene_1_1chain_1_1database" kindref="compound">database</ref> &amp;</type>
           <declname>db</declname>
@@ -1576,13 +1663,14 @@
         </detaileddescription>
         <inbodydescription>
         </inbodydescription>
-        <location file="libraries/chain/db_maint.cpp" line="709" column="6" bodyfile="libraries/chain/db_maint.cpp" bodystart="709" bodyend="718"/>
+        <location file="libraries/chain/db_maint.cpp" line="715" column="6" bodyfile="libraries/chain/db_maint.cpp" bodystart="715" bodyend="724"/>
       </memberdef>
       <memberdef kind="function" id="namespacegraphene_1_1chain_1a8708850467d84b28bded18bba06d2bca" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
         <type>void</type>
         <definition>void graphene::chain::create_buyback_orders</definition>
         <argsstring>(database &amp;db)</argsstring>
         <name>create_buyback_orders</name>
+        <qualifiedname>graphene::chain::create_buyback_orders</qualifiedname>
         <param>
           <type><ref refid="classgraphene_1_1chain_1_1database" kindref="compound">database</ref> &amp;</type>
           <declname>db</declname>
@@ -1593,13 +1681,14 @@
         </detaileddescription>
         <inbodydescription>
         </inbodydescription>
-        <location file="libraries/chain/db_maint.cpp" line="720" column="6" bodyfile="libraries/chain/db_maint.cpp" bodystart="720" bodyend="794"/>
+        <location file="libraries/chain/db_maint.cpp" line="726" column="6" bodyfile="libraries/chain/db_maint.cpp" bodystart="726" bodyend="800"/>
       </memberdef>
       <memberdef kind="function" id="namespacegraphene_1_1chain_1a519e1c11323acf5f5e2feb9b6b5f85eb" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
         <type>void</type>
         <definition>void graphene::chain::deprecate_annual_members</definition>
         <argsstring>(database &amp;db)</argsstring>
         <name>deprecate_annual_members</name>
+        <qualifiedname>graphene::chain::deprecate_annual_members</qualifiedname>
         <param>
           <type><ref refid="classgraphene_1_1chain_1_1database" kindref="compound">database</ref> &amp;</type>
           <declname>db</declname>
@@ -1610,13 +1699,14 @@
         </detaileddescription>
         <inbodydescription>
         </inbodydescription>
-        <location file="libraries/chain/db_maint.cpp" line="796" column="6" bodyfile="libraries/chain/db_maint.cpp" bodystart="796" bodyend="825"/>
+        <location file="libraries/chain/db_maint.cpp" line="802" column="6" bodyfile="libraries/chain/db_maint.cpp" bodystart="802" bodyend="831"/>
       </memberdef>
       <memberdef kind="function" id="namespacegraphene_1_1chain_1a81d9a77c7e843ae267732844937d5cfb" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
         <type>void</type>
         <definition>void graphene::chain::update_call_orders_hf_343</definition>
         <argsstring>(database &amp;db)</argsstring>
         <name>update_call_orders_hf_343</name>
+        <qualifiedname>graphene::chain::update_call_orders_hf_343</qualifiedname>
         <param>
           <type><ref refid="classgraphene_1_1chain_1_1database" kindref="compound">database</ref> &amp;</type>
           <declname>db</declname>
@@ -1628,13 +1718,14 @@
         </detaileddescription>
         <inbodydescription>
         </inbodydescription>
-        <location file="libraries/chain/db_maint.cpp" line="897" column="6" bodyfile="libraries/chain/db_maint.cpp" bodystart="897" bodyend="919"/>
+        <location file="libraries/chain/db_maint.cpp" line="903" column="6" bodyfile="libraries/chain/db_maint.cpp" bodystart="903" bodyend="925"/>
       </memberdef>
       <memberdef kind="function" id="namespacegraphene_1_1chain_1ac6f80d49d04cbec788eeb3c55bed5d1f" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
         <type>void</type>
         <definition>void graphene::chain::update_call_orders_hf_1270</definition>
         <argsstring>(database &amp;db)</argsstring>
         <name>update_call_orders_hf_1270</name>
+        <qualifiedname>graphene::chain::update_call_orders_hf_1270</qualifiedname>
         <param>
           <type><ref refid="classgraphene_1_1chain_1_1database" kindref="compound">database</ref> &amp;</type>
           <declname>db</declname>
@@ -1646,13 +1737,14 @@
         </detaileddescription>
         <inbodydescription>
         </inbodydescription>
-        <location file="libraries/chain/db_maint.cpp" line="923" column="6" bodyfile="libraries/chain/db_maint.cpp" bodystart="923" bodyend="933"/>
+        <location file="libraries/chain/db_maint.cpp" line="929" column="6" bodyfile="libraries/chain/db_maint.cpp" bodystart="929" bodyend="939"/>
       </memberdef>
       <memberdef kind="function" id="namespacegraphene_1_1chain_1adc23be0df6f5961c6f3699a5e13345f9" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
         <type>void</type>
         <definition>void graphene::chain::match_call_orders</definition>
         <argsstring>(database &amp;db)</argsstring>
         <name>match_call_orders</name>
+        <qualifiedname>graphene::chain::match_call_orders</qualifiedname>
         <param>
           <type><ref refid="classgraphene_1_1chain_1_1database" kindref="compound">database</ref> &amp;</type>
           <declname>db</declname>
@@ -1665,13 +1757,14 @@
         <inbodydescription>
 <para>market issued</para>
         </inbodydescription>
-        <location file="libraries/chain/db_maint.cpp" line="936" column="6" bodyfile="libraries/chain/db_maint.cpp" bodystart="936" bodyend="951"/>
+        <location file="libraries/chain/db_maint.cpp" line="942" column="6" bodyfile="libraries/chain/db_maint.cpp" bodystart="942" bodyend="957"/>
       </memberdef>
       <memberdef kind="function" id="namespacegraphene_1_1chain_1ac6b6bc83d0d75a636ca349bd6cf910d5" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
         <type>void</type>
         <definition>void graphene::chain::process_hf_1465</definition>
         <argsstring>(database &amp;db)</argsstring>
         <name>process_hf_1465</name>
+        <qualifiedname>graphene::chain::process_hf_1465</qualifiedname>
         <param>
           <type><ref refid="classgraphene_1_1chain_1_1database" kindref="compound">database</ref> &amp;</type>
           <declname>db</declname>
@@ -1682,13 +1775,14 @@
         </detaileddescription>
         <inbodydescription>
         </inbodydescription>
-        <location file="libraries/chain/db_maint.cpp" line="998" column="6" bodyfile="libraries/chain/db_maint.cpp" bodystart="998" bodyend="1020"/>
+        <location file="libraries/chain/db_maint.cpp" line="1004" column="6" bodyfile="libraries/chain/db_maint.cpp" bodystart="1004" bodyend="1026"/>
       </memberdef>
       <memberdef kind="function" id="namespacegraphene_1_1chain_1a585abb536697dd411b21d9e3b7fcf638" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
         <type>void</type>
         <definition>void graphene::chain::process_hf_2103</definition>
         <argsstring>(database &amp;db)</argsstring>
         <name>process_hf_2103</name>
+        <qualifiedname>graphene::chain::process_hf_2103</qualifiedname>
         <param>
           <type><ref refid="classgraphene_1_1chain_1_1database" kindref="compound">database</ref> &amp;</type>
           <declname>db</declname>
@@ -1699,13 +1793,14 @@
         </detaileddescription>
         <inbodydescription>
         </inbodydescription>
-        <location file="libraries/chain/db_maint.cpp" line="1025" column="6" bodyfile="libraries/chain/db_maint.cpp" bodystart="1025" bodyend="1036"/>
+        <location file="libraries/chain/db_maint.cpp" line="1031" column="6" bodyfile="libraries/chain/db_maint.cpp" bodystart="1031" bodyend="1042"/>
       </memberdef>
       <memberdef kind="function" id="namespacegraphene_1_1chain_1afefdf2d2f8ce39e69d51f54e46e2498f" prot="public" static="yes" const="no" explicit="no" inline="no" virt="non-virtual">
         <type>void</type>
         <definition>static void graphene::chain::update_bitasset_current_feeds</definition>
         <argsstring>(database &amp;db)</argsstring>
         <name>update_bitasset_current_feeds</name>
+        <qualifiedname>graphene::chain::update_bitasset_current_feeds</qualifiedname>
         <param>
           <type><ref refid="classgraphene_1_1chain_1_1database" kindref="compound">database</ref> &amp;</type>
           <declname>db</declname>
@@ -1716,13 +1811,14 @@
         </detaileddescription>
         <inbodydescription>
         </inbodydescription>
-        <location file="libraries/chain/db_maint.cpp" line="1038" column="13" bodyfile="libraries/chain/db_maint.cpp" bodystart="1038" bodyend="1044"/>
+        <location file="libraries/chain/db_maint.cpp" line="1044" column="13" bodyfile="libraries/chain/db_maint.cpp" bodystart="1044" bodyend="1050"/>
       </memberdef>
       <memberdef kind="function" id="namespacegraphene_1_1chain_1a66458ced8555be2be1c1208051e9dddc" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
         <type>void</type>
         <definition>void graphene::chain::process_hf_868_890</definition>
         <argsstring>(database &amp;db)</argsstring>
         <name>process_hf_868_890</name>
+        <qualifiedname>graphene::chain::process_hf_868_890</qualifiedname>
         <param>
           <type><ref refid="classgraphene_1_1chain_1_1database" kindref="compound">database</ref> &amp;</type>
           <declname>db</declname>
@@ -1733,13 +1829,14 @@
         </detaileddescription>
         <inbodydescription>
         </inbodydescription>
-        <location file="libraries/chain/db_maint.cpp" line="1063" column="6" bodyfile="libraries/chain/db_maint.cpp" bodystart="1063" bodyend="1116"/>
+        <location file="libraries/chain/db_maint.cpp" line="1069" column="6" bodyfile="libraries/chain/db_maint.cpp" bodystart="1069" bodyend="1122"/>
       </memberdef>
       <memberdef kind="function" id="namespacegraphene_1_1chain_1a22e27ce56031046f89be2a16ab67491f" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
         <type>void</type>
         <definition>void graphene::chain::delete_expired_custom_auths</definition>
         <argsstring>(database &amp;db)</argsstring>
         <name>delete_expired_custom_auths</name>
+        <qualifiedname>graphene::chain::delete_expired_custom_auths</qualifiedname>
         <param>
           <type><ref refid="classgraphene_1_1chain_1_1database" kindref="compound">database</ref> &amp;</type>
           <declname>db</declname>
@@ -1761,13 +1858,14 @@
         </detaileddescription>
         <inbodydescription>
         </inbodydescription>
-        <location file="libraries/chain/db_maint.cpp" line="1123" column="6" bodyfile="libraries/chain/db_maint.cpp" bodystart="1123" bodyend="1128"/>
+        <location file="libraries/chain/db_maint.cpp" line="1129" column="6" bodyfile="libraries/chain/db_maint.cpp" bodystart="1129" bodyend="1134"/>
       </memberdef>
       <memberdef kind="function" id="namespacegraphene_1_1chain_1af851b1b86654e2b28e2bc1c606fa16d1" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
         <type>void</type>
         <definition>void graphene::chain::process_hf_2262</definition>
         <argsstring>(database &amp;db)</argsstring>
         <name>process_hf_2262</name>
+        <qualifiedname>graphene::chain::process_hf_2262</qualifiedname>
         <param>
           <type><ref refid="classgraphene_1_1chain_1_1database" kindref="compound">database</ref> &amp;</type>
           <declname>db</declname>
@@ -1779,13 +1877,14 @@
         </detaileddescription>
         <inbodydescription>
         </inbodydescription>
-        <location file="libraries/chain/db_maint.cpp" line="1131" column="6" bodyfile="libraries/chain/db_maint.cpp" bodystart="1131" bodyend="1144"/>
+        <location file="libraries/chain/db_maint.cpp" line="1137" column="6" bodyfile="libraries/chain/db_maint.cpp" bodystart="1137" bodyend="1150"/>
       </memberdef>
       <memberdef kind="function" id="namespacegraphene_1_1chain_1a87ed659b3a0cfe9b320351e5fe0fd476" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
         <type>void</type>
         <definition>void graphene::chain::process_hf_2281</definition>
         <argsstring>(database &amp;db)</argsstring>
         <name>process_hf_2281</name>
+        <qualifiedname>graphene::chain::process_hf_2281</qualifiedname>
         <param>
           <type><ref refid="classgraphene_1_1chain_1_1database" kindref="compound">database</ref> &amp;</type>
           <declname>db</declname>
@@ -1797,13 +1896,14 @@
         </detaileddescription>
         <inbodydescription>
         </inbodydescription>
-        <location file="libraries/chain/db_maint.cpp" line="1147" column="6" bodyfile="libraries/chain/db_maint.cpp" bodystart="1147" bodyend="1169"/>
+        <location file="libraries/chain/db_maint.cpp" line="1153" column="6" bodyfile="libraries/chain/db_maint.cpp" bodystart="1153" bodyend="1175"/>
       </memberdef>
       <memberdef kind="function" id="namespacegraphene_1_1chain_1a908cd1fa664baa7cdbf681f694342223" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
         <type>bool</type>
         <definition>bool graphene::chain::maybe_cull_small_order</definition>
         <argsstring>(database &amp;db, const limit_order_object &amp;order)</argsstring>
         <name>maybe_cull_small_order</name>
+        <qualifiedname>graphene::chain::maybe_cull_small_order</qualifiedname>
         <param>
           <type><ref refid="classgraphene_1_1chain_1_1database" kindref="compound">database</ref> &amp;</type>
           <declname>db</declname>
@@ -1827,6 +1927,7 @@
         <definition>static database::match_result_type graphene::chain::get_match_result</definition>
         <argsstring>(bool taker_filled, bool maker_filled)</argsstring>
         <name>get_match_result</name>
+        <qualifiedname>graphene::chain::get_match_result</qualifiedname>
         <param>
           <type>bool</type>
           <declname>taker_filled</declname>
@@ -1849,6 +1950,7 @@
         <definition>void graphene::chain::operation_get_impacted_accounts</definition>
         <argsstring>(const operation &amp;op, flat_set&lt; account_id_type &gt; &amp;result, bool ignore_custom_op_required_auths)</argsstring>
         <name>operation_get_impacted_accounts</name>
+        <qualifiedname>graphene::chain::operation_get_impacted_accounts</qualifiedname>
         <param>
           <type>const <ref refid="group__operations_1gad4674c1a800a9c624a13e1243dcbe967" kindref="member">operation</ref> &amp;</type>
           <declname>op</declname>
@@ -1874,6 +1976,7 @@
         <definition>void graphene::chain::transaction_get_impacted_accs</definition>
         <argsstring>(const transaction &amp;tx, flat_set&lt; account_id_type &gt; &amp;result, bool ignore_custom_op_required_auths)</argsstring>
         <name>transaction_get_impacted_accs</name>
+        <qualifiedname>graphene::chain::transaction_get_impacted_accs</qualifiedname>
         <param>
           <type>const <ref refid="classgraphene_1_1protocol_1_1transaction" kindref="compound">transaction</ref> &amp;</type>
           <declname>tx</declname>
@@ -1899,6 +2002,7 @@
         <definition>static void graphene::chain::get_relevant_accounts</definition>
         <argsstring>(const object *obj, flat_set&lt; account_id_type &gt; &amp;accounts, bool ignore_custom_op_required_auths)</argsstring>
         <name>get_relevant_accounts</name>
+        <qualifiedname>graphene::chain::get_relevant_accounts</qualifiedname>
         <param>
           <type>const <ref refid="classgraphene_1_1db_1_1object" kindref="compound">object</ref> *</type>
           <declname>obj</declname>
@@ -1920,11 +2024,12 @@
         </inbodydescription>
         <location file="libraries/chain/db_notify.cpp" line="418" column="13" bodyfile="libraries/chain/db_notify.cpp" bodystart="418" bodyend="580"/>
       </memberdef>
-      <memberdef kind="function" id="namespacegraphene_1_1chain_1aeb3f44c5ef6dcfbaeeb85262aae133b4" prot="public" static="yes" const="no" explicit="no" inline="no" virt="non-virtual">
+      <memberdef kind="function" id="namespacegraphene_1_1chain_1aca03882864d62ccc10b12ac19aaa1d29" prot="public" static="yes" const="no" explicit="no" inline="no" virt="non-virtual">
         <type><ref refid="classfc_1_1optional" kindref="compound">optional</ref>&lt; <ref refid="structgraphene_1_1protocol_1_1price" kindref="compound">price</ref> &gt;</type>
-        <definition>static optional&lt;price&gt; graphene::chain::get_derived_current_feed_price</definition>
+        <definition>static optional&lt; price &gt; graphene::chain::get_derived_current_feed_price</definition>
         <argsstring>(const database &amp;db, const asset_bitasset_data_object &amp;bitasset)</argsstring>
         <name>get_derived_current_feed_price</name>
+        <qualifiedname>graphene::chain::get_derived_current_feed_price</qualifiedname>
         <param>
           <type>const <ref refid="classgraphene_1_1chain_1_1database" kindref="compound">database</ref> &amp;</type>
           <declname>db</declname>
@@ -1939,13 +2044,14 @@
         </detaileddescription>
         <inbodydescription>
         </inbodydescription>
-        <location file="libraries/chain/db_update.cpp" line="178" column="17" bodyfile="libraries/chain/db_update.cpp" bodystart="178" bodyend="223"/>
+        <location file="libraries/chain/db_update.cpp" line="187" column="17" bodyfile="libraries/chain/db_update.cpp" bodystart="187" bodyend="232"/>
       </memberdef>
       <memberdef kind="function" id="namespacegraphene_1_1chain_1a41b147f6055a91b29034bbc97cf3d0b2" prot="public" static="yes" const="no" explicit="no" inline="no" virt="non-virtual">
         <type>void</type>
         <definition>static void graphene::chain::update_settled_debt_order</definition>
         <argsstring>(database &amp;db, const asset_bitasset_data_object &amp;bitasset)</argsstring>
         <name>update_settled_debt_order</name>
+        <qualifiedname>graphene::chain::update_settled_debt_order</qualifiedname>
         <param>
           <type><ref refid="classgraphene_1_1chain_1_1database" kindref="compound">database</ref> &amp;</type>
           <declname>db</declname>
@@ -1960,13 +2066,14 @@
         </detaileddescription>
         <inbodydescription>
         </inbodydescription>
-        <location file="libraries/chain/db_update.cpp" line="226" column="13" bodyfile="libraries/chain/db_update.cpp" bodystart="226" bodyend="268"/>
+        <location file="libraries/chain/db_update.cpp" line="235" column="13" bodyfile="libraries/chain/db_update.cpp" bodystart="235" bodyend="277"/>
       </memberdef>
       <memberdef kind="function" id="namespacegraphene_1_1chain_1a6363ae4f350e54d76a60993d343bbc7e" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
         <type></type>
         <definition>graphene::chain::FC_IMPLEMENT_DERIVED_EXCEPTION</definition>
         <argsstring>(database_query_exception, chain_exception, 3010000, &quot;database query exception&quot;) FC_IMPLEMENT_DERIVED_EXCEPTION(block_validate_exception</argsstring>
         <name>FC_IMPLEMENT_DERIVED_EXCEPTION</name>
+        <qualifiedname>graphene::chain::FC_IMPLEMENT_DERIVED_EXCEPTION</qualifiedname>
         <param>
           <type>database_query_exception</type>
         </param>
@@ -1992,6 +2099,7 @@
         <definition>block validation exception graphene::chain::FC_IMPLEMENT_DERIVED_EXCEPTION</definition>
         <argsstring>(transaction_process_exception, chain_exception, 3030000, &quot;transaction processing exception&quot;) FC_IMPLEMENT_DERIVED_EXCEPTION(operation_validate_exception</argsstring>
         <name>FC_IMPLEMENT_DERIVED_EXCEPTION</name>
+        <qualifiedname>graphene::chain::FC_IMPLEMENT_DERIVED_EXCEPTION</qualifiedname>
         <param>
           <type><ref refid="namespacegraphene_1_1chain_1a13ec502fb08134be3346f5d4db5ccfb5" kindref="member">transaction_process_exception</ref></type>
         </param>
@@ -2017,6 +2125,7 @@
         <definition>block validation exception operation validation exception graphene::chain::FC_IMPLEMENT_DERIVED_EXCEPTION</definition>
         <argsstring>(operation_evaluate_exception, chain_exception, 3050000, &quot;operation evaluation exception&quot;) FC_IMPLEMENT_DERIVED_EXCEPTION(utility_exception</argsstring>
         <name>FC_IMPLEMENT_DERIVED_EXCEPTION</name>
+        <qualifiedname>graphene::chain::FC_IMPLEMENT_DERIVED_EXCEPTION</qualifiedname>
         <param>
           <type>operation_evaluate_exception</type>
         </param>
@@ -2042,6 +2151,7 @@
         <definition>block validation exception operation validation exception utility method exception graphene::chain::FC_IMPLEMENT_DERIVED_EXCEPTION</definition>
         <argsstring>(undo_database_exception, chain_exception, 3070000, &quot;undo database exception&quot;) FC_IMPLEMENT_DERIVED_EXCEPTION(duplicate_transaction</argsstring>
         <name>FC_IMPLEMENT_DERIVED_EXCEPTION</name>
+        <qualifiedname>graphene::chain::FC_IMPLEMENT_DERIVED_EXCEPTION</qualifiedname>
         <param>
           <type>undo_database_exception</type>
         </param>
@@ -2067,6 +2177,7 @@
         <definition>block validation exception operation validation exception utility method exception duplicate transaction graphene::chain::FC_IMPLEMENT_DERIVED_EXCEPTION</definition>
         <argsstring>(pop_empty_chain, undo_database_exception, 3070001, &quot;there are no blocks to pop&quot;) GRAPHENE_IMPLEMENT_OP_BASE_EXCEPTIONS(transfer)</argsstring>
         <name>FC_IMPLEMENT_DERIVED_EXCEPTION</name>
+        <qualifiedname>graphene::chain::FC_IMPLEMENT_DERIVED_EXCEPTION</qualifiedname>
         <param>
           <type>pop_empty_chain</type>
         </param>
@@ -2092,6 +2203,7 @@
         <definition>graphene::chain::GRAPHENE_IMPLEMENT_OP_BASE_EXCEPTIONS</definition>
         <argsstring>(limit_order_create)</argsstring>
         <name>GRAPHENE_IMPLEMENT_OP_BASE_EXCEPTIONS</name>
+        <qualifiedname>graphene::chain::GRAPHENE_IMPLEMENT_OP_BASE_EXCEPTIONS</qualifiedname>
         <param>
           <type><ref refid="namespacegraphene_1_1chain_1a9afb1ca44de49a48683f8881302f832d" kindref="member">limit_order_create</ref></type>
         </param>
@@ -2108,6 +2220,7 @@
         <definition>graphene::chain::GRAPHENE_IMPLEMENT_OP_EVALUATE_EXCEPTION</definition>
         <argsstring>(kill_unfilled, limit_order_create, 1, &quot;Killing limit order due to unable to fill&quot;) GRAPHENE_IMPLEMENT_OP_EVALUATE_EXCEPTION(market_not_whitelisted</argsstring>
         <name>GRAPHENE_IMPLEMENT_OP_EVALUATE_EXCEPTION</name>
+        <qualifiedname>graphene::chain::GRAPHENE_IMPLEMENT_OP_EVALUATE_EXCEPTION</qualifiedname>
         <param>
           <type>kill_unfilled</type>
         </param>
@@ -2133,6 +2246,7 @@
         <definition>The market has not been whitelisted by the selling asset graphene::chain::GRAPHENE_IMPLEMENT_OP_EVALUATE_EXCEPTION</definition>
         <argsstring>(market_blacklisted, limit_order_create, 3, &quot;The market has been blacklisted by the selling asset&quot;) GRAPHENE_IMPLEMENT_OP_EVALUATE_EXCEPTION(selling_asset_unauthorized</argsstring>
         <name>GRAPHENE_IMPLEMENT_OP_EVALUATE_EXCEPTION</name>
+        <qualifiedname>graphene::chain::GRAPHENE_IMPLEMENT_OP_EVALUATE_EXCEPTION</qualifiedname>
         <param>
           <type>market_blacklisted</type>
         </param>
@@ -2143,7 +2257,7 @@
           <type>3</type>
         </param>
         <param>
-          <type>&quot;The market has been blacklisted by the selling <ref refid="structgraphene_1_1protocol_1_1asset" kindref="compound">asset</ref>&quot;</type>
+          <type>&quot;The market has been blacklisted by the selling asset&quot;</type>
         </param>
         <briefdescription>
         </briefdescription>
@@ -2158,6 +2272,7 @@
         <definition>The market has not been whitelisted by the selling asset The account is not allowed to transact the selling asset graphene::chain::GRAPHENE_IMPLEMENT_OP_EVALUATE_EXCEPTION</definition>
         <argsstring>(receiving_asset_unauthorized, limit_order_create, 5, &quot;The account is not allowed to transact the receiving asset&quot;) GRAPHENE_IMPLEMENT_OP_EVALUATE_EXCEPTION(insufficient_balance</argsstring>
         <name>GRAPHENE_IMPLEMENT_OP_EVALUATE_EXCEPTION</name>
+        <qualifiedname>graphene::chain::GRAPHENE_IMPLEMENT_OP_EVALUATE_EXCEPTION</qualifiedname>
         <param>
           <type>receiving_asset_unauthorized</type>
         </param>
@@ -2168,7 +2283,7 @@
           <type>5</type>
         </param>
         <param>
-          <type>&quot;The account is not allowed to transact the receiving <ref refid="structgraphene_1_1protocol_1_1asset" kindref="compound">asset</ref>&quot;</type>
+          <type>&quot;The account is not allowed to transact the receiving asset&quot;</type>
         </param>
         <briefdescription>
         </briefdescription>
@@ -2183,6 +2298,7 @@
         <definition>The market has not been whitelisted by the selling asset The account is not allowed to transact the selling asset Insufficient balance graphene::chain::GRAPHENE_IMPLEMENT_OP_BASE_EXCEPTIONS</definition>
         <argsstring>(limit_order_update)</argsstring>
         <name>GRAPHENE_IMPLEMENT_OP_BASE_EXCEPTIONS</name>
+        <qualifiedname>graphene::chain::GRAPHENE_IMPLEMENT_OP_BASE_EXCEPTIONS</qualifiedname>
         <param>
           <type>limit_order_update</type>
         </param>
@@ -2199,6 +2315,7 @@
         <definition>graphene::chain::GRAPHENE_IMPLEMENT_OP_BASE_EXCEPTIONS</definition>
         <argsstring>(limit_order_cancel)</argsstring>
         <name>GRAPHENE_IMPLEMENT_OP_BASE_EXCEPTIONS</name>
+        <qualifiedname>graphene::chain::GRAPHENE_IMPLEMENT_OP_BASE_EXCEPTIONS</qualifiedname>
         <param>
           <type>limit_order_cancel</type>
         </param>
@@ -2215,6 +2332,7 @@
         <definition>graphene::chain::GRAPHENE_IMPLEMENT_OP_BASE_EXCEPTIONS</definition>
         <argsstring>(call_order_update)</argsstring>
         <name>GRAPHENE_IMPLEMENT_OP_BASE_EXCEPTIONS</name>
+        <qualifiedname>graphene::chain::GRAPHENE_IMPLEMENT_OP_BASE_EXCEPTIONS</qualifiedname>
         <param>
           <type>call_order_update</type>
         </param>
@@ -2231,6 +2349,7 @@
         <definition>graphene::chain::GRAPHENE_IMPLEMENT_OP_EVALUATE_EXCEPTION</definition>
         <argsstring>(unfilled_margin_call, call_order_update, 1, &quot;Updating call order would trigger a margin call that cannot be fully filled&quot;) GRAPHENE_IMPLEMENT_OP_BASE_EXCEPTIONS(account_create)</argsstring>
         <name>GRAPHENE_IMPLEMENT_OP_EVALUATE_EXCEPTION</name>
+        <qualifiedname>graphene::chain::GRAPHENE_IMPLEMENT_OP_EVALUATE_EXCEPTION</qualifiedname>
         <param>
           <type>unfilled_margin_call</type>
         </param>
@@ -2256,6 +2375,7 @@
         <definition>graphene::chain::GRAPHENE_IMPLEMENT_OP_EVALUATE_EXCEPTION</definition>
         <argsstring>(buyback_incorrect_issuer, account_create, 3, &quot;Incorrect issuer specified for account&quot;) GRAPHENE_IMPLEMENT_OP_EVALUATE_EXCEPTION(buyback_already_exists</argsstring>
         <name>GRAPHENE_IMPLEMENT_OP_EVALUATE_EXCEPTION</name>
+        <qualifiedname>graphene::chain::GRAPHENE_IMPLEMENT_OP_EVALUATE_EXCEPTION</qualifiedname>
         <param>
           <type>buyback_incorrect_issuer</type>
         </param>
@@ -2281,6 +2401,7 @@
         <definition>Cannot create buyback for asset which already has buyback graphene::chain::GRAPHENE_IMPLEMENT_OP_BASE_EXCEPTIONS</definition>
         <argsstring>(account_update)</argsstring>
         <name>GRAPHENE_IMPLEMENT_OP_BASE_EXCEPTIONS</name>
+        <qualifiedname>graphene::chain::GRAPHENE_IMPLEMENT_OP_BASE_EXCEPTIONS</qualifiedname>
         <param>
           <type>account_update</type>
         </param>
@@ -2297,6 +2418,7 @@
         <definition>graphene::chain::GRAPHENE_IMPLEMENT_OP_BASE_EXCEPTIONS</definition>
         <argsstring>(asset_reserve)</argsstring>
         <name>GRAPHENE_IMPLEMENT_OP_BASE_EXCEPTIONS</name>
+        <qualifiedname>graphene::chain::GRAPHENE_IMPLEMENT_OP_BASE_EXCEPTIONS</qualifiedname>
         <param>
           <type>asset_reserve</type>
         </param>
@@ -2313,6 +2435,7 @@
         <definition>graphene::chain::GRAPHENE_IMPLEMENT_OP_BASE_EXCEPTIONS</definition>
         <argsstring>(proposal_create)</argsstring>
         <name>GRAPHENE_IMPLEMENT_OP_BASE_EXCEPTIONS</name>
+        <qualifiedname>graphene::chain::GRAPHENE_IMPLEMENT_OP_BASE_EXCEPTIONS</qualifiedname>
         <param>
           <type>proposal_create</type>
         </param>
@@ -2329,6 +2452,7 @@
         <definition>graphene::chain::GRAPHENE_IMPLEMENT_OP_EVALUATE_EXCEPTION</definition>
         <argsstring>(review_period_insufficient, proposal_create, 2, &quot;review_period insufficient&quot;) GRAPHENE_IMPLEMENT_OP_BASE_EXCEPTIONS(balance_claim)</argsstring>
         <name>GRAPHENE_IMPLEMENT_OP_EVALUATE_EXCEPTION</name>
+        <qualifiedname>graphene::chain::GRAPHENE_IMPLEMENT_OP_EVALUATE_EXCEPTION</qualifiedname>
         <param>
           <type>review_period_insufficient</type>
         </param>
@@ -2354,6 +2478,7 @@
         <definition>graphene::chain::GRAPHENE_IMPLEMENT_OP_BASE_EXCEPTIONS</definition>
         <argsstring>(override_transfer)</argsstring>
         <name>GRAPHENE_IMPLEMENT_OP_BASE_EXCEPTIONS</name>
+        <qualifiedname>graphene::chain::GRAPHENE_IMPLEMENT_OP_BASE_EXCEPTIONS</qualifiedname>
         <param>
           <type>override_transfer</type>
         </param>
@@ -2370,6 +2495,7 @@
         <definition>graphene::chain::GRAPHENE_IMPLEMENT_OP_BASE_EXCEPTIONS</definition>
         <argsstring>(blind_transfer)</argsstring>
         <name>GRAPHENE_IMPLEMENT_OP_BASE_EXCEPTIONS</name>
+        <qualifiedname>graphene::chain::GRAPHENE_IMPLEMENT_OP_BASE_EXCEPTIONS</qualifiedname>
         <param>
           <type>blind_transfer</type>
         </param>
@@ -2386,6 +2512,7 @@
         <definition>graphene::chain::GRAPHENE_IMPLEMENT_OP_EVALUATE_EXCEPTION</definition>
         <argsstring>(unknown_commitment, blind_transfer, 1, &quot;Attempting to claim an unknown prior commitment&quot;)</argsstring>
         <name>GRAPHENE_IMPLEMENT_OP_EVALUATE_EXCEPTION</name>
+        <qualifiedname>graphene::chain::GRAPHENE_IMPLEMENT_OP_EVALUATE_EXCEPTION</qualifiedname>
         <param>
           <type>unknown_commitment</type>
         </param>
@@ -2411,6 +2538,7 @@
         <definition>graphene::chain::GRAPHENE_IMPLEMENT_OP_BASE_EXCEPTIONS</definition>
         <argsstring>(liquidity_pool_exchange)</argsstring>
         <name>GRAPHENE_IMPLEMENT_OP_BASE_EXCEPTIONS</name>
+        <qualifiedname>graphene::chain::GRAPHENE_IMPLEMENT_OP_BASE_EXCEPTIONS</qualifiedname>
         <param>
           <type>liquidity_pool_exchange</type>
         </param>
@@ -2427,6 +2555,7 @@
         <definition>graphene::chain::GRAPHENE_IMPLEMENT_OP_EVALUATE_EXCEPTION</definition>
         <argsstring>(unfillable_price, liquidity_pool_exchange, 1, &quot;Unable to exchange at expected price&quot;)</argsstring>
         <name>GRAPHENE_IMPLEMENT_OP_EVALUATE_EXCEPTION</name>
+        <qualifiedname>graphene::chain::GRAPHENE_IMPLEMENT_OP_EVALUATE_EXCEPTION</qualifiedname>
         <param>
           <type>unfillable_price</type>
         </param>
@@ -2437,7 +2566,7 @@
           <type>1</type>
         </param>
         <param>
-          <type>&quot;Unable to exchange at expected <ref refid="structgraphene_1_1protocol_1_1price" kindref="compound">price</ref>&quot;</type>
+          <type>&quot;Unable to exchange at expected price&quot;</type>
         </param>
         <briefdescription>
         </briefdescription>
@@ -2452,6 +2581,7 @@
         <definition>fc::variant_object graphene::chain::get_config</definition>
         <argsstring>()</argsstring>
         <name>get_config</name>
+        <qualifiedname>graphene::chain::get_config</qualifiedname>
         <briefdescription>
         </briefdescription>
         <detaileddescription>
@@ -2460,11 +2590,12 @@
         </inbodydescription>
         <location file="libraries/chain/get_config.cpp" line="31" column="20" bodyfile="libraries/chain/get_config.cpp" bodystart="31" bodyend="99" declfile="libraries/chain/include/graphene/chain/get_config.hpp" declline="30" declcolumn="20"/>
       </memberdef>
-      <memberdef kind="function" id="namespacegraphene_1_1chain_1abb754183239aed2e49df04a3480b8e29" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+      <memberdef kind="function" id="namespacegraphene_1_1chain_1a290149ab31b2d6df7973381f4464d69f" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
         <type><ref refid="classfc_1_1optional" kindref="compound">optional</ref>&lt; <ref refid="structgraphene_1_1protocol_1_1htlc__options" kindref="compound">htlc_options</ref> &gt;</type>
-        <definition>optional&lt;htlc_options&gt; graphene::chain::get_committee_htlc_options</definition>
+        <definition>optional&lt; htlc_options &gt; graphene::chain::get_committee_htlc_options</definition>
         <argsstring>(graphene::chain::database &amp;db)</argsstring>
         <name>get_committee_htlc_options</name>
+        <qualifiedname>graphene::chain::get_committee_htlc_options</qualifiedname>
         <param>
           <type><ref refid="classgraphene_1_1chain_1_1database" kindref="compound">graphene::chain::database</ref> &amp;</type>
           <declname>db</declname>
@@ -2482,6 +2613,7 @@
         <definition>graphene::chain::GRAPHENE_DECLARE_OP_BASE_EXCEPTIONS</definition>
         <argsstring>(transfer)</argsstring>
         <name>GRAPHENE_DECLARE_OP_BASE_EXCEPTIONS</name>
+        <qualifiedname>graphene::chain::GRAPHENE_DECLARE_OP_BASE_EXCEPTIONS</qualifiedname>
         <param>
           <type>transfer</type>
         </param>
@@ -2498,6 +2630,7 @@
         <definition>graphene::chain::GRAPHENE_DECLARE_OP_BASE_EXCEPTIONS</definition>
         <argsstring>(limit_order_create)</argsstring>
         <name>GRAPHENE_DECLARE_OP_BASE_EXCEPTIONS</name>
+        <qualifiedname>graphene::chain::GRAPHENE_DECLARE_OP_BASE_EXCEPTIONS</qualifiedname>
         <param>
           <type><ref refid="namespacegraphene_1_1chain_1a9afb1ca44de49a48683f8881302f832d" kindref="member">limit_order_create</ref></type>
         </param>
@@ -2514,6 +2647,7 @@
         <definition>graphene::chain::GRAPHENE_DECLARE_OP_BASE_EXCEPTIONS</definition>
         <argsstring>(limit_order_update)</argsstring>
         <name>GRAPHENE_DECLARE_OP_BASE_EXCEPTIONS</name>
+        <qualifiedname>graphene::chain::GRAPHENE_DECLARE_OP_BASE_EXCEPTIONS</qualifiedname>
         <param>
           <type>limit_order_update</type>
         </param>
@@ -2530,6 +2664,7 @@
         <definition>graphene::chain::GRAPHENE_DECLARE_OP_BASE_EXCEPTIONS</definition>
         <argsstring>(limit_order_cancel)</argsstring>
         <name>GRAPHENE_DECLARE_OP_BASE_EXCEPTIONS</name>
+        <qualifiedname>graphene::chain::GRAPHENE_DECLARE_OP_BASE_EXCEPTIONS</qualifiedname>
         <param>
           <type>limit_order_cancel</type>
         </param>
@@ -2546,6 +2681,7 @@
         <definition>graphene::chain::GRAPHENE_DECLARE_OP_BASE_EXCEPTIONS</definition>
         <argsstring>(call_order_update)</argsstring>
         <name>GRAPHENE_DECLARE_OP_BASE_EXCEPTIONS</name>
+        <qualifiedname>graphene::chain::GRAPHENE_DECLARE_OP_BASE_EXCEPTIONS</qualifiedname>
         <param>
           <type>call_order_update</type>
         </param>
@@ -2562,6 +2698,7 @@
         <definition>graphene::chain::GRAPHENE_DECLARE_OP_BASE_EXCEPTIONS</definition>
         <argsstring>(account_create)</argsstring>
         <name>GRAPHENE_DECLARE_OP_BASE_EXCEPTIONS</name>
+        <qualifiedname>graphene::chain::GRAPHENE_DECLARE_OP_BASE_EXCEPTIONS</qualifiedname>
         <param>
           <type><ref refid="namespacegraphene_1_1chain_1a0e18b6623557196b5a6a4f8984845905" kindref="member">account_create</ref></type>
         </param>
@@ -2578,6 +2715,7 @@
         <definition>graphene::chain::GRAPHENE_DECLARE_OP_BASE_EXCEPTIONS</definition>
         <argsstring>(account_update)</argsstring>
         <name>GRAPHENE_DECLARE_OP_BASE_EXCEPTIONS</name>
+        <qualifiedname>graphene::chain::GRAPHENE_DECLARE_OP_BASE_EXCEPTIONS</qualifiedname>
         <param>
           <type>account_update</type>
         </param>
@@ -2594,6 +2732,7 @@
         <definition>graphene::chain::GRAPHENE_DECLARE_OP_BASE_EXCEPTIONS</definition>
         <argsstring>(asset_reserve)</argsstring>
         <name>GRAPHENE_DECLARE_OP_BASE_EXCEPTIONS</name>
+        <qualifiedname>graphene::chain::GRAPHENE_DECLARE_OP_BASE_EXCEPTIONS</qualifiedname>
         <param>
           <type>asset_reserve</type>
         </param>
@@ -2610,6 +2749,7 @@
         <definition>graphene::chain::GRAPHENE_DECLARE_OP_BASE_EXCEPTIONS</definition>
         <argsstring>(proposal_create)</argsstring>
         <name>GRAPHENE_DECLARE_OP_BASE_EXCEPTIONS</name>
+        <qualifiedname>graphene::chain::GRAPHENE_DECLARE_OP_BASE_EXCEPTIONS</qualifiedname>
         <param>
           <type>proposal_create</type>
         </param>
@@ -2626,6 +2766,7 @@
         <definition>graphene::chain::GRAPHENE_DECLARE_OP_BASE_EXCEPTIONS</definition>
         <argsstring>(balance_claim)</argsstring>
         <name>GRAPHENE_DECLARE_OP_BASE_EXCEPTIONS</name>
+        <qualifiedname>graphene::chain::GRAPHENE_DECLARE_OP_BASE_EXCEPTIONS</qualifiedname>
         <param>
           <type>balance_claim</type>
         </param>
@@ -2642,6 +2783,7 @@
         <definition>graphene::chain::GRAPHENE_DECLARE_OP_BASE_EXCEPTIONS</definition>
         <argsstring>(override_transfer)</argsstring>
         <name>GRAPHENE_DECLARE_OP_BASE_EXCEPTIONS</name>
+        <qualifiedname>graphene::chain::GRAPHENE_DECLARE_OP_BASE_EXCEPTIONS</qualifiedname>
         <param>
           <type>override_transfer</type>
         </param>
@@ -2658,6 +2800,7 @@
         <definition>graphene::chain::GRAPHENE_DECLARE_OP_BASE_EXCEPTIONS</definition>
         <argsstring>(blind_transfer)</argsstring>
         <name>GRAPHENE_DECLARE_OP_BASE_EXCEPTIONS</name>
+        <qualifiedname>graphene::chain::GRAPHENE_DECLARE_OP_BASE_EXCEPTIONS</qualifiedname>
         <param>
           <type>blind_transfer</type>
         </param>
@@ -2674,6 +2817,7 @@
         <definition>graphene::chain::GRAPHENE_DECLARE_OP_BASE_EXCEPTIONS</definition>
         <argsstring>(liquidity_pool_exchange)</argsstring>
         <name>GRAPHENE_DECLARE_OP_BASE_EXCEPTIONS</name>
+        <qualifiedname>graphene::chain::GRAPHENE_DECLARE_OP_BASE_EXCEPTIONS</qualifiedname>
         <param>
           <type>liquidity_pool_exchange</type>
         </param>
@@ -2690,6 +2834,7 @@
         <definition>void graphene::chain::operation_get_impacted_accounts</definition>
         <argsstring>(const graphene::chain::operation &amp;op, fc::flat_set&lt; graphene::chain::account_id_type &gt; &amp;result, bool ignore_custom_operation_required_auths)</argsstring>
         <name>operation_get_impacted_accounts</name>
+        <qualifiedname>graphene::chain::operation_get_impacted_accounts</qualifiedname>
         <param>
           <type>const <ref refid="group__operations_1gad4674c1a800a9c624a13e1243dcbe967" kindref="member">graphene::chain::operation</ref> &amp;</type>
           <declname>op</declname>
@@ -2715,6 +2860,7 @@
         <definition>void graphene::chain::transaction_get_impacted_accounts</definition>
         <argsstring>(const graphene::chain::transaction &amp;tx, fc::flat_set&lt; graphene::chain::account_id_type &gt; &amp;result, bool ignore_custom_operation_required_auths)</argsstring>
         <name>transaction_get_impacted_accounts</name>
+        <qualifiedname>graphene::chain::transaction_get_impacted_accounts</qualifiedname>
         <param>
           <type>const <ref refid="classgraphene_1_1protocol_1_1transaction" kindref="compound">graphene::chain::transaction</ref> &amp;</type>
           <declname>tx</declname>
@@ -2740,6 +2886,7 @@
         <definition>bool graphene::chain::is_authorized_asset</definition>
         <argsstring>(const database &amp;d, const account_object &amp;acct, const asset_object &amp;asset_obj)</argsstring>
         <name>is_authorized_asset</name>
+        <qualifiedname>graphene::chain::is_authorized_asset</qualifiedname>
         <param>
           <type>const <ref refid="classgraphene_1_1chain_1_1database" kindref="compound">database</ref> &amp;</type>
           <declname>d</declname>
@@ -2768,6 +2915,7 @@
         <definition>void graphene::chain::evaluate_special_authority</definition>
         <argsstring>(const database &amp;db, const special_authority &amp;auth)</argsstring>
         <name>evaluate_special_authority</name>
+        <qualifiedname>graphene::chain::evaluate_special_authority</qualifiedname>
         <param>
           <type>const <ref refid="classgraphene_1_1chain_1_1database" kindref="compound">database</ref> &amp;</type>
           <declname>db</declname>
@@ -2789,6 +2937,7 @@
         <definition>bool graphene::chain::sum_below_max_shares</definition>
         <argsstring>(const asset &amp;a, const asset &amp;b)</argsstring>
         <name>sum_below_max_shares</name>
+        <qualifiedname>graphene::chain::sum_below_max_shares</qualifiedname>
         <param>
           <type>const <ref refid="structgraphene_1_1protocol_1_1asset" kindref="compound">asset</ref> &amp;</type>
           <declname>a</declname>
@@ -2810,6 +2959,7 @@
         <definition>graphene::chain::VESTING_VISITOR</definition>
         <argsstring>(on_deposit,)</argsstring>
         <name>VESTING_VISITOR</name>
+        <qualifiedname>graphene::chain::VESTING_VISITOR</qualifiedname>
         <param>
           <type>on_deposit</type>
         </param>
@@ -2826,6 +2976,7 @@
         <definition>graphene::chain::VESTING_VISITOR</definition>
         <argsstring>(on_deposit_vested,)</argsstring>
         <name>VESTING_VISITOR</name>
+        <qualifiedname>graphene::chain::VESTING_VISITOR</qualifiedname>
         <param>
           <type>on_deposit_vested</type>
         </param>
@@ -2842,6 +2993,7 @@
         <definition>graphene::chain::VESTING_VISITOR</definition>
         <argsstring>(on_withdraw,)</argsstring>
         <name>VESTING_VISITOR</name>
+        <qualifiedname>graphene::chain::VESTING_VISITOR</qualifiedname>
         <param>
           <type>on_withdraw</type>
         </param>
@@ -2858,6 +3010,7 @@
         <definition>graphene::chain::VESTING_VISITOR</definition>
         <argsstring>(is_deposit_allowed, const)</argsstring>
         <name>VESTING_VISITOR</name>
+        <qualifiedname>graphene::chain::VESTING_VISITOR</qualifiedname>
         <param>
           <type>is_deposit_allowed</type>
         </param>
@@ -2877,6 +3030,7 @@
         <definition>graphene::chain::VESTING_VISITOR</definition>
         <argsstring>(is_deposit_vested_allowed, const)</argsstring>
         <name>VESTING_VISITOR</name>
+        <qualifiedname>graphene::chain::VESTING_VISITOR</qualifiedname>
         <param>
           <type>is_deposit_vested_allowed</type>
         </param>
@@ -2896,6 +3050,7 @@
         <definition>graphene::chain::VESTING_VISITOR</definition>
         <argsstring>(is_withdraw_allowed, const)</argsstring>
         <name>VESTING_VISITOR</name>
+        <qualifiedname>graphene::chain::VESTING_VISITOR</qualifiedname>
         <param>
           <type>is_withdraw_allowed</type>
         </param>
@@ -2915,6 +3070,7 @@
         <definition>graphene::chain::VESTING_VISITOR</definition>
         <argsstring>(get_allowed_withdraw, const)</argsstring>
         <name>VESTING_VISITOR</name>
+        <qualifiedname>graphene::chain::VESTING_VISITOR</qualifiedname>
         <param>
           <type>get_allowed_withdraw</type>
         </param>
@@ -2929,11 +3085,11 @@
         </inbodydescription>
         <location file="libraries/chain/vesting_balance_object.cpp" line="224" column="1" declfile="libraries/chain/vesting_balance_object.cpp" declline="224" declcolumn="1"/>
       </memberdef>
-      </sectiondef>
+    </sectiondef>
     <briefdescription>
     </briefdescription>
     <detaileddescription>
     </detaileddescription>
-    <location file="libraries/app/include/graphene/app/util.hpp" line="32" column="15"/>
+    <location file="libraries/app/include/graphene/app/util.hpp" line="32" column="1"/>
   </compounddef>
 </doxygen>

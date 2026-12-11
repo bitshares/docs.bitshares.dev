@@ -1,14 +1,29 @@
 <?xml version='1.0' encoding='UTF-8' standalone='no'?>
-<doxygen xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="compound.xsd" version="1.8.17">
+<doxygen xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="compound.xsd" version="1.9.8" xml:lang="en-US">
   <compounddef id="structgraphene_1_1wallet_1_1blind__receipt" kind="struct" language="C++" prot="public">
     <compoundname>graphene::wallet::blind_receipt</compoundname>
     <includes refid="wallet__structs_8hpp" local="no">wallet_structs.hpp</includes>
-      <sectiondef kind="public-attrib">
+    <sectiondef kind="public-attrib">
       <memberdef kind="variable" id="structgraphene_1_1wallet_1_1blind__receipt_1aa5e6f4e9bc582293649e92ac4d4e4102" prot="public" static="no" mutable="no">
         <type><ref refid="classfc_1_1time__point" kindref="compound">fc::time_point</ref></type>
         <definition>fc::time_point graphene::wallet::blind_receipt::date</definition>
         <argsstring></argsstring>
         <name>date</name>
+        <qualifiedname>graphene::wallet::blind_receipt::date</qualifiedname>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="libraries/wallet/include/graphene/wallet/wallet_structs.hpp" line="93" column="36" bodyfile="libraries/wallet/include/graphene/wallet/wallet_structs.hpp" bodystart="93" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="variable" id="structgraphene_1_1wallet_1_1blind__receipt_1a7caef545fc16a317a28d80535098f702" prot="public" static="no" mutable="no">
+        <type><ref refid="structgraphene_1_1protocol_1_1public__key__type" kindref="compound">public_key_type</ref></type>
+        <definition>public_key_type graphene::wallet::blind_receipt::from_key</definition>
+        <argsstring></argsstring>
+        <name>from_key</name>
+        <qualifiedname>graphene::wallet::blind_receipt::from_key</qualifiedname>
         <briefdescription>
         </briefdescription>
         <detaileddescription>
@@ -17,11 +32,12 @@
         </inbodydescription>
         <location file="libraries/wallet/include/graphene/wallet/wallet_structs.hpp" line="94" column="36" bodyfile="libraries/wallet/include/graphene/wallet/wallet_structs.hpp" bodystart="94" bodyend="-1"/>
       </memberdef>
-      <memberdef kind="variable" id="structgraphene_1_1wallet_1_1blind__receipt_1a7caef545fc16a317a28d80535098f702" prot="public" static="no" mutable="no">
-        <type>public_key_type</type>
-        <definition>public_key_type graphene::wallet::blind_receipt::from_key</definition>
+      <memberdef kind="variable" id="structgraphene_1_1wallet_1_1blind__receipt_1ae1dada16b9d59a12566eaf5cb520b58e" prot="public" static="no" mutable="no">
+        <type>string</type>
+        <definition>string graphene::wallet::blind_receipt::from_label</definition>
         <argsstring></argsstring>
-        <name>from_key</name>
+        <name>from_label</name>
+        <qualifiedname>graphene::wallet::blind_receipt::from_label</qualifiedname>
         <briefdescription>
         </briefdescription>
         <detaileddescription>
@@ -30,11 +46,12 @@
         </inbodydescription>
         <location file="libraries/wallet/include/graphene/wallet/wallet_structs.hpp" line="95" column="36" bodyfile="libraries/wallet/include/graphene/wallet/wallet_structs.hpp" bodystart="95" bodyend="-1"/>
       </memberdef>
-      <memberdef kind="variable" id="structgraphene_1_1wallet_1_1blind__receipt_1ae1dada16b9d59a12566eaf5cb520b58e" prot="public" static="no" mutable="no">
-        <type>string</type>
-        <definition>string graphene::wallet::blind_receipt::from_label</definition>
+      <memberdef kind="variable" id="structgraphene_1_1wallet_1_1blind__receipt_1af13a35ae41ca6f33749161a5287da41c" prot="public" static="no" mutable="no">
+        <type><ref refid="structgraphene_1_1protocol_1_1public__key__type" kindref="compound">public_key_type</ref></type>
+        <definition>public_key_type graphene::wallet::blind_receipt::to_key</definition>
         <argsstring></argsstring>
-        <name>from_label</name>
+        <name>to_key</name>
+        <qualifiedname>graphene::wallet::blind_receipt::to_key</qualifiedname>
         <briefdescription>
         </briefdescription>
         <detaileddescription>
@@ -43,11 +60,12 @@
         </inbodydescription>
         <location file="libraries/wallet/include/graphene/wallet/wallet_structs.hpp" line="96" column="36" bodyfile="libraries/wallet/include/graphene/wallet/wallet_structs.hpp" bodystart="96" bodyend="-1"/>
       </memberdef>
-      <memberdef kind="variable" id="structgraphene_1_1wallet_1_1blind__receipt_1af13a35ae41ca6f33749161a5287da41c" prot="public" static="no" mutable="no">
-        <type>public_key_type</type>
-        <definition>public_key_type graphene::wallet::blind_receipt::to_key</definition>
+      <memberdef kind="variable" id="structgraphene_1_1wallet_1_1blind__receipt_1ac535c73498709c0f1ac8fdb0c447502b" prot="public" static="no" mutable="no">
+        <type>string</type>
+        <definition>string graphene::wallet::blind_receipt::to_label</definition>
         <argsstring></argsstring>
-        <name>to_key</name>
+        <name>to_label</name>
+        <qualifiedname>graphene::wallet::blind_receipt::to_label</qualifiedname>
         <briefdescription>
         </briefdescription>
         <detaileddescription>
@@ -56,11 +74,12 @@
         </inbodydescription>
         <location file="libraries/wallet/include/graphene/wallet/wallet_structs.hpp" line="97" column="36" bodyfile="libraries/wallet/include/graphene/wallet/wallet_structs.hpp" bodystart="97" bodyend="-1"/>
       </memberdef>
-      <memberdef kind="variable" id="structgraphene_1_1wallet_1_1blind__receipt_1ac535c73498709c0f1ac8fdb0c447502b" prot="public" static="no" mutable="no">
-        <type>string</type>
-        <definition>string graphene::wallet::blind_receipt::to_label</definition>
+      <memberdef kind="variable" id="structgraphene_1_1wallet_1_1blind__receipt_1a5dba7cbd837ee6e87158eb38fbac304a" prot="public" static="no" mutable="no">
+        <type><ref refid="structgraphene_1_1protocol_1_1asset" kindref="compound">asset</ref></type>
+        <definition>asset graphene::wallet::blind_receipt::amount</definition>
         <argsstring></argsstring>
-        <name>to_label</name>
+        <name>amount</name>
+        <qualifiedname>graphene::wallet::blind_receipt::amount</qualifiedname>
         <briefdescription>
         </briefdescription>
         <detaileddescription>
@@ -69,11 +88,12 @@
         </inbodydescription>
         <location file="libraries/wallet/include/graphene/wallet/wallet_structs.hpp" line="98" column="36" bodyfile="libraries/wallet/include/graphene/wallet/wallet_structs.hpp" bodystart="98" bodyend="-1"/>
       </memberdef>
-      <memberdef kind="variable" id="structgraphene_1_1wallet_1_1blind__receipt_1a5dba7cbd837ee6e87158eb38fbac304a" prot="public" static="no" mutable="no">
-        <type><ref refid="structgraphene_1_1protocol_1_1asset" kindref="compound">asset</ref></type>
-        <definition>asset graphene::wallet::blind_receipt::amount</definition>
+      <memberdef kind="variable" id="structgraphene_1_1wallet_1_1blind__receipt_1a6aac3cc08afa587e2e98086507c67fb0" prot="public" static="no" mutable="no">
+        <type>string</type>
+        <definition>string graphene::wallet::blind_receipt::memo</definition>
         <argsstring></argsstring>
-        <name>amount</name>
+        <name>memo</name>
+        <qualifiedname>graphene::wallet::blind_receipt::memo</qualifiedname>
         <briefdescription>
         </briefdescription>
         <detaileddescription>
@@ -82,11 +102,12 @@
         </inbodydescription>
         <location file="libraries/wallet/include/graphene/wallet/wallet_structs.hpp" line="99" column="36" bodyfile="libraries/wallet/include/graphene/wallet/wallet_structs.hpp" bodystart="99" bodyend="-1"/>
       </memberdef>
-      <memberdef kind="variable" id="structgraphene_1_1wallet_1_1blind__receipt_1a6aac3cc08afa587e2e98086507c67fb0" prot="public" static="no" mutable="no">
-        <type>string</type>
-        <definition>string graphene::wallet::blind_receipt::memo</definition>
+      <memberdef kind="variable" id="structgraphene_1_1wallet_1_1blind__receipt_1adb4f5d36fc306f46c7aacb587eb84243" prot="public" static="no" mutable="no">
+        <type><ref refid="structgraphene_1_1protocol_1_1authority" kindref="compound">authority</ref></type>
+        <definition>authority graphene::wallet::blind_receipt::control_authority</definition>
         <argsstring></argsstring>
-        <name>memo</name>
+        <name>control_authority</name>
+        <qualifiedname>graphene::wallet::blind_receipt::control_authority</qualifiedname>
         <briefdescription>
         </briefdescription>
         <detaileddescription>
@@ -95,11 +116,12 @@
         </inbodydescription>
         <location file="libraries/wallet/include/graphene/wallet/wallet_structs.hpp" line="100" column="36" bodyfile="libraries/wallet/include/graphene/wallet/wallet_structs.hpp" bodystart="100" bodyend="-1"/>
       </memberdef>
-      <memberdef kind="variable" id="structgraphene_1_1wallet_1_1blind__receipt_1adb4f5d36fc306f46c7aacb587eb84243" prot="public" static="no" mutable="no">
-        <type><ref refid="structgraphene_1_1protocol_1_1authority" kindref="compound">authority</ref></type>
-        <definition>authority graphene::wallet::blind_receipt::control_authority</definition>
+      <memberdef kind="variable" id="structgraphene_1_1wallet_1_1blind__receipt_1a87748516c17d0b19147dc99f67b7a35b" prot="public" static="no" mutable="no">
+        <type><ref refid="structgraphene_1_1protocol_1_1stealth__confirmation_1_1memo__data" kindref="compound">stealth_confirmation::memo_data</ref></type>
+        <definition>stealth_confirmation::memo_data graphene::wallet::blind_receipt::data</definition>
         <argsstring></argsstring>
-        <name>control_authority</name>
+        <name>data</name>
+        <qualifiedname>graphene::wallet::blind_receipt::data</qualifiedname>
         <briefdescription>
         </briefdescription>
         <detaileddescription>
@@ -108,11 +130,13 @@
         </inbodydescription>
         <location file="libraries/wallet/include/graphene/wallet/wallet_structs.hpp" line="101" column="36" bodyfile="libraries/wallet/include/graphene/wallet/wallet_structs.hpp" bodystart="101" bodyend="-1"/>
       </memberdef>
-      <memberdef kind="variable" id="structgraphene_1_1wallet_1_1blind__receipt_1a87748516c17d0b19147dc99f67b7a35b" prot="public" static="no" mutable="no">
-        <type>stealth_confirmation::memo_data</type>
-        <definition>stealth_confirmation::memo_data graphene::wallet::blind_receipt::data</definition>
+      <memberdef kind="variable" id="structgraphene_1_1wallet_1_1blind__receipt_1ae1584a8182e4401f65ecd2fded094216" prot="public" static="no" mutable="no">
+        <type>bool</type>
+        <definition>bool graphene::wallet::blind_receipt::used</definition>
         <argsstring></argsstring>
-        <name>data</name>
+        <name>used</name>
+        <qualifiedname>graphene::wallet::blind_receipt::used</qualifiedname>
+        <initializer>= false</initializer>
         <briefdescription>
         </briefdescription>
         <detaileddescription>
@@ -121,12 +145,12 @@
         </inbodydescription>
         <location file="libraries/wallet/include/graphene/wallet/wallet_structs.hpp" line="102" column="36" bodyfile="libraries/wallet/include/graphene/wallet/wallet_structs.hpp" bodystart="102" bodyend="-1"/>
       </memberdef>
-      <memberdef kind="variable" id="structgraphene_1_1wallet_1_1blind__receipt_1ae1584a8182e4401f65ecd2fded094216" prot="public" static="no" mutable="no">
-        <type>bool</type>
-        <definition>bool graphene::wallet::blind_receipt::used</definition>
+      <memberdef kind="variable" id="structgraphene_1_1wallet_1_1blind__receipt_1ae647c3b4b913b7f311c34365d028906f" prot="public" static="no" mutable="no">
+        <type><ref refid="structgraphene_1_1protocol_1_1stealth__confirmation" kindref="compound">stealth_confirmation</ref></type>
+        <definition>stealth_confirmation graphene::wallet::blind_receipt::conf</definition>
         <argsstring></argsstring>
-        <name>used</name>
-        <initializer>= false</initializer>
+        <name>conf</name>
+        <qualifiedname>graphene::wallet::blind_receipt::conf</qualifiedname>
         <briefdescription>
         </briefdescription>
         <detaileddescription>
@@ -135,26 +159,28 @@
         </inbodydescription>
         <location file="libraries/wallet/include/graphene/wallet/wallet_structs.hpp" line="103" column="36" bodyfile="libraries/wallet/include/graphene/wallet/wallet_structs.hpp" bodystart="103" bodyend="-1"/>
       </memberdef>
-      <memberdef kind="variable" id="structgraphene_1_1wallet_1_1blind__receipt_1ae647c3b4b913b7f311c34365d028906f" prot="public" static="no" mutable="no">
-        <type><ref refid="structgraphene_1_1protocol_1_1stealth__confirmation" kindref="compound">stealth_confirmation</ref></type>
-        <definition>stealth_confirmation graphene::wallet::blind_receipt::conf</definition>
-        <argsstring></argsstring>
-        <name>conf</name>
+    </sectiondef>
+    <sectiondef kind="public-func">
+      <memberdef kind="function" id="structgraphene_1_1wallet_1_1blind__receipt_1ab5bfa97529977199c41203ca5e089d4c" prot="public" static="no" const="yes" explicit="no" inline="yes" virt="non-virtual">
+        <type>std::pair&lt; <ref refid="structgraphene_1_1protocol_1_1public__key__type" kindref="compound">public_key_type</ref>, <ref refid="classfc_1_1time__point" kindref="compound">fc::time_point</ref> &gt;</type>
+        <definition>std::pair&lt; public_key_type, fc::time_point &gt; graphene::wallet::blind_receipt::from_date</definition>
+        <argsstring>() const</argsstring>
+        <name>from_date</name>
+        <qualifiedname>graphene::wallet::blind_receipt::from_date</qualifiedname>
         <briefdescription>
         </briefdescription>
         <detaileddescription>
         </detaileddescription>
         <inbodydescription>
         </inbodydescription>
-        <location file="libraries/wallet/include/graphene/wallet/wallet_structs.hpp" line="104" column="36" bodyfile="libraries/wallet/include/graphene/wallet/wallet_structs.hpp" bodystart="104" bodyend="-1"/>
+        <location file="libraries/wallet/include/graphene/wallet/wallet_structs.hpp" line="86" column="21" bodyfile="libraries/wallet/include/graphene/wallet/wallet_structs.hpp" bodystart="86" bodyend="86"/>
       </memberdef>
-      </sectiondef>
-      <sectiondef kind="public-func">
-      <memberdef kind="function" id="structgraphene_1_1wallet_1_1blind__receipt_1aaacd6aa1d3b034061d4b6ed450a14203" prot="public" static="no" const="yes" explicit="no" inline="yes" virt="non-virtual">
-        <type>std::pair&lt; public_key_type, <ref refid="classfc_1_1time__point" kindref="compound">fc::time_point</ref> &gt;</type>
-        <definition>std::pair&lt;public_key_type,fc::time_point&gt; graphene::wallet::blind_receipt::from_date</definition>
+      <memberdef kind="function" id="structgraphene_1_1wallet_1_1blind__receipt_1a5cd7b27dc95b788e45dfaa063fe8f407" prot="public" static="no" const="yes" explicit="no" inline="yes" virt="non-virtual">
+        <type>std::pair&lt; <ref refid="structgraphene_1_1protocol_1_1public__key__type" kindref="compound">public_key_type</ref>, <ref refid="classfc_1_1time__point" kindref="compound">fc::time_point</ref> &gt;</type>
+        <definition>std::pair&lt; public_key_type, fc::time_point &gt; graphene::wallet::blind_receipt::to_date</definition>
         <argsstring>() const</argsstring>
-        <name>from_date</name>
+        <name>to_date</name>
+        <qualifiedname>graphene::wallet::blind_receipt::to_date</qualifiedname>
         <briefdescription>
         </briefdescription>
         <detaileddescription>
@@ -163,85 +189,180 @@
         </inbodydescription>
         <location file="libraries/wallet/include/graphene/wallet/wallet_structs.hpp" line="87" column="21" bodyfile="libraries/wallet/include/graphene/wallet/wallet_structs.hpp" bodystart="87" bodyend="87"/>
       </memberdef>
-      <memberdef kind="function" id="structgraphene_1_1wallet_1_1blind__receipt_1a0eef1f5c2f1f31af1fc7577b181640c4" prot="public" static="no" const="yes" explicit="no" inline="yes" virt="non-virtual">
-        <type>std::pair&lt; public_key_type, <ref refid="classfc_1_1time__point" kindref="compound">fc::time_point</ref> &gt;</type>
-        <definition>std::pair&lt;public_key_type,fc::time_point&gt; graphene::wallet::blind_receipt::to_date</definition>
-        <argsstring>() const</argsstring>
-        <name>to_date</name>
-        <briefdescription>
-        </briefdescription>
-        <detaileddescription>
-        </detaileddescription>
-        <inbodydescription>
-        </inbodydescription>
-        <location file="libraries/wallet/include/graphene/wallet/wallet_structs.hpp" line="88" column="21" bodyfile="libraries/wallet/include/graphene/wallet/wallet_structs.hpp" bodystart="88" bodyend="88"/>
-      </memberdef>
-      <memberdef kind="function" id="structgraphene_1_1wallet_1_1blind__receipt_1abd0d1903cf8d337eb3471321e524e3ab" prot="public" static="no" const="yes" explicit="no" inline="yes" virt="non-virtual">
-        <type>std::tuple&lt; public_key_type, asset_id_type, bool &gt;</type>
-        <definition>std::tuple&lt;public_key_type,asset_id_type,bool&gt; graphene::wallet::blind_receipt::to_asset_used</definition>
+      <memberdef kind="function" id="structgraphene_1_1wallet_1_1blind__receipt_1a1cfe18e73e562e561c4697f3f2f074a9" prot="public" static="no" const="yes" explicit="no" inline="yes" virt="non-virtual">
+        <type>std::tuple&lt; <ref refid="structgraphene_1_1protocol_1_1public__key__type" kindref="compound">public_key_type</ref>, asset_id_type, bool &gt;</type>
+        <definition>std::tuple&lt; public_key_type, asset_id_type, bool &gt; graphene::wallet::blind_receipt::to_asset_used</definition>
         <argsstring>() const</argsstring>
         <name>to_asset_used</name>
+        <qualifiedname>graphene::wallet::blind_receipt::to_asset_used</qualifiedname>
         <briefdescription>
         </briefdescription>
         <detaileddescription>
         </detaileddescription>
         <inbodydescription>
         </inbodydescription>
-        <location file="libraries/wallet/include/graphene/wallet/wallet_structs.hpp" line="89" column="17" bodyfile="libraries/wallet/include/graphene/wallet/wallet_structs.hpp" bodystart="89" bodyend="90"/>
+        <location file="libraries/wallet/include/graphene/wallet/wallet_structs.hpp" line="88" column="17" bodyfile="libraries/wallet/include/graphene/wallet/wallet_structs.hpp" bodystart="88" bodyend="89"/>
       </memberdef>
-      <memberdef kind="function" id="structgraphene_1_1wallet_1_1blind__receipt_1a2349833d23a74b290792a8b4c622f3d9" prot="public" static="no" const="yes" explicit="no" inline="yes" virt="non-virtual">
+      <memberdef kind="function" id="structgraphene_1_1wallet_1_1blind__receipt_1a6f68f4ce1635df617a6c24b015fc0ffb" prot="public" static="no" const="yes" explicit="no" inline="yes" virt="non-virtual">
         <type>const commitment_type &amp;</type>
-        <definition>const commitment_type&amp; graphene::wallet::blind_receipt::commitment</definition>
+        <definition>const commitment_type &amp; graphene::wallet::blind_receipt::commitment</definition>
         <argsstring>() const</argsstring>
         <name>commitment</name>
+        <qualifiedname>graphene::wallet::blind_receipt::commitment</qualifiedname>
         <briefdescription>
         </briefdescription>
         <detaileddescription>
         </detaileddescription>
         <inbodydescription>
         </inbodydescription>
-        <location file="libraries/wallet/include/graphene/wallet/wallet_structs.hpp" line="92" column="26" bodyfile="libraries/wallet/include/graphene/wallet/wallet_structs.hpp" bodystart="92" bodyend="92"/>
+        <location file="libraries/wallet/include/graphene/wallet/wallet_structs.hpp" line="91" column="26" bodyfile="libraries/wallet/include/graphene/wallet/wallet_structs.hpp" bodystart="91" bodyend="91"/>
       </memberdef>
-      </sectiondef>
+    </sectiondef>
     <briefdescription>
     </briefdescription>
     <detaileddescription>
     </detaileddescription>
     <collaborationgraph>
+      <node id="8">
+        <label>fc::safe_base&lt; T, &gt;</label>
+        <link refid="structfc_1_1safe__base"/>
+      </node>
+      <node id="15">
+        <label>fc::sha256</label>
+        <link refid="classfc_1_1sha256"/>
+      </node>
       <node id="2">
-        <label>string</label>
+        <label>fc::time_point</label>
+        <link refid="classfc_1_1time__point"/>
+      </node>
+      <node id="10">
+        <label>flat_map&lt; account_id_type, weight_type &gt;</label>
+      </node>
+      <node id="12">
+        <label>flat_map&lt; graphene::protocol::address, weight_type &gt;</label>
+      </node>
+      <node id="11">
+        <label>flat_map&lt; graphene::protocol::public_key_type, weight_type &gt;</label>
+      </node>
+      <node id="6">
+        <label>graphene::protocol::asset</label>
+        <link refid="structgraphene_1_1protocol_1_1asset"/>
+        <childnode refid="7" relation="usage">
+          <edgelabel>amount</edgelabel>
+        </childnode>
+      </node>
+      <node id="9">
+        <label>graphene::protocol::authority</label>
+        <link refid="structgraphene_1_1protocol_1_1authority"/>
+        <childnode refid="10" relation="usage">
+          <edgelabel>account_auths</edgelabel>
+        </childnode>
+        <childnode refid="11" relation="usage">
+          <edgelabel>key_auths</edgelabel>
+        </childnode>
+        <childnode refid="12" relation="usage">
+          <edgelabel>address_auths</edgelabel>
+        </childnode>
+      </node>
+      <node id="3">
+        <label>graphene::protocol::public_key_type</label>
+        <link refid="structgraphene_1_1protocol_1_1public__key__type"/>
+        <childnode refid="4" relation="usage">
+          <edgelabel>key_data</edgelabel>
+        </childnode>
+      </node>
+      <node id="16">
+        <label>graphene::protocol::stealth_confirmation</label>
+        <link refid="structgraphene_1_1protocol_1_1stealth__confirmation"/>
+        <childnode refid="3" relation="usage">
+          <edgelabel>one_time_key</edgelabel>
+        </childnode>
+        <childnode refid="14" relation="usage">
+          <edgelabel>to</edgelabel>
+        </childnode>
+        <childnode refid="17" relation="usage">
+          <edgelabel>encrypted_memo</edgelabel>
+        </childnode>
+      </node>
+      <node id="13">
+        <label>graphene::protocol::stealth_confirmation::memo_data</label>
+        <link refid="structgraphene_1_1protocol_1_1stealth__confirmation_1_1memo__data"/>
+        <childnode refid="14" relation="usage">
+          <edgelabel>from</edgelabel>
+        </childnode>
+        <childnode refid="6" relation="usage">
+          <edgelabel>amount</edgelabel>
+        </childnode>
+        <childnode refid="15" relation="usage">
+          <edgelabel>blinding_factor</edgelabel>
+        </childnode>
+        <childnode refid="4" relation="usage">
+          <edgelabel>commitment</edgelabel>
+        </childnode>
       </node>
       <node id="1">
         <label>graphene::wallet::blind_receipt</label>
         <link refid="structgraphene_1_1wallet_1_1blind__receipt"/>
         <childnode refid="2" relation="usage">
-          <edgelabel>to_label</edgelabel>
-          <edgelabel>from_label</edgelabel>
-          <edgelabel>memo</edgelabel>
-        </childnode>
-        <childnode refid="3" relation="usage">
           <edgelabel>date</edgelabel>
         </childnode>
+        <childnode refid="3" relation="usage">
+          <edgelabel>from_key</edgelabel>
+          <edgelabel>to_key</edgelabel>
+        </childnode>
+        <childnode refid="5" relation="usage">
+          <edgelabel>from_label</edgelabel>
+          <edgelabel>memo</edgelabel>
+          <edgelabel>to_label</edgelabel>
+        </childnode>
+        <childnode refid="6" relation="usage">
+          <edgelabel>amount</edgelabel>
+        </childnode>
+        <childnode refid="9" relation="usage">
+          <edgelabel>control_authority</edgelabel>
+        </childnode>
+        <childnode refid="13" relation="usage">
+          <edgelabel>data</edgelabel>
+        </childnode>
+        <childnode refid="16" relation="usage">
+          <edgelabel>conf</edgelabel>
+        </childnode>
       </node>
-      <node id="3">
-        <label>fc::time_point</label>
-        <link refid="classfc_1_1time__point"/>
+      <node id="14">
+        <label>fc::optional&lt; graphene::protocol::public_key_type &gt;</label>
+        <link refid="classfc_1_1optional"/>
+      </node>
+      <node id="7">
+        <label>fc::safe&lt; int64_t &gt;</label>
+        <link refid="structfc_1_1safe"/>
+        <childnode refid="8" relation="public-inheritance">
+        </childnode>
+      </node>
+      <node id="5">
+        <label>string</label>
+      </node>
+      <node id="17">
+        <label>vector&lt; char &gt;</label>
+      </node>
+      <node id="4">
+        <label>fc::zero_initialized_array&lt; unsigned char, 33 &gt;</label>
+        <link refid="classfc_1_1zero__initialized__array"/>
       </node>
     </collaborationgraph>
-    <location file="libraries/wallet/include/graphene/wallet/wallet_structs.hpp" line="86" column="1" bodyfile="libraries/wallet/include/graphene/wallet/wallet_structs.hpp" bodystart="85" bodyend="105"/>
+    <location file="libraries/wallet/include/graphene/wallet/wallet_structs.hpp" line="84" column="1" bodyfile="libraries/wallet/include/graphene/wallet/wallet_structs.hpp" bodystart="85" bodyend="104"/>
     <listofallmembers>
       <member refid="structgraphene_1_1wallet_1_1blind__receipt_1a5dba7cbd837ee6e87158eb38fbac304a" prot="public" virt="non-virtual"><scope>graphene::wallet::blind_receipt</scope><name>amount</name></member>
-      <member refid="structgraphene_1_1wallet_1_1blind__receipt_1a2349833d23a74b290792a8b4c622f3d9" prot="public" virt="non-virtual"><scope>graphene::wallet::blind_receipt</scope><name>commitment</name></member>
+      <member refid="structgraphene_1_1wallet_1_1blind__receipt_1a6f68f4ce1635df617a6c24b015fc0ffb" prot="public" virt="non-virtual"><scope>graphene::wallet::blind_receipt</scope><name>commitment</name></member>
       <member refid="structgraphene_1_1wallet_1_1blind__receipt_1ae647c3b4b913b7f311c34365d028906f" prot="public" virt="non-virtual"><scope>graphene::wallet::blind_receipt</scope><name>conf</name></member>
       <member refid="structgraphene_1_1wallet_1_1blind__receipt_1adb4f5d36fc306f46c7aacb587eb84243" prot="public" virt="non-virtual"><scope>graphene::wallet::blind_receipt</scope><name>control_authority</name></member>
       <member refid="structgraphene_1_1wallet_1_1blind__receipt_1a87748516c17d0b19147dc99f67b7a35b" prot="public" virt="non-virtual"><scope>graphene::wallet::blind_receipt</scope><name>data</name></member>
       <member refid="structgraphene_1_1wallet_1_1blind__receipt_1aa5e6f4e9bc582293649e92ac4d4e4102" prot="public" virt="non-virtual"><scope>graphene::wallet::blind_receipt</scope><name>date</name></member>
-      <member refid="structgraphene_1_1wallet_1_1blind__receipt_1aaacd6aa1d3b034061d4b6ed450a14203" prot="public" virt="non-virtual"><scope>graphene::wallet::blind_receipt</scope><name>from_date</name></member>
+      <member refid="structgraphene_1_1wallet_1_1blind__receipt_1ab5bfa97529977199c41203ca5e089d4c" prot="public" virt="non-virtual"><scope>graphene::wallet::blind_receipt</scope><name>from_date</name></member>
       <member refid="structgraphene_1_1wallet_1_1blind__receipt_1a7caef545fc16a317a28d80535098f702" prot="public" virt="non-virtual"><scope>graphene::wallet::blind_receipt</scope><name>from_key</name></member>
       <member refid="structgraphene_1_1wallet_1_1blind__receipt_1ae1dada16b9d59a12566eaf5cb520b58e" prot="public" virt="non-virtual"><scope>graphene::wallet::blind_receipt</scope><name>from_label</name></member>
       <member refid="structgraphene_1_1wallet_1_1blind__receipt_1a6aac3cc08afa587e2e98086507c67fb0" prot="public" virt="non-virtual"><scope>graphene::wallet::blind_receipt</scope><name>memo</name></member>
-      <member refid="structgraphene_1_1wallet_1_1blind__receipt_1abd0d1903cf8d337eb3471321e524e3ab" prot="public" virt="non-virtual"><scope>graphene::wallet::blind_receipt</scope><name>to_asset_used</name></member>
-      <member refid="structgraphene_1_1wallet_1_1blind__receipt_1a0eef1f5c2f1f31af1fc7577b181640c4" prot="public" virt="non-virtual"><scope>graphene::wallet::blind_receipt</scope><name>to_date</name></member>
+      <member refid="structgraphene_1_1wallet_1_1blind__receipt_1a1cfe18e73e562e561c4697f3f2f074a9" prot="public" virt="non-virtual"><scope>graphene::wallet::blind_receipt</scope><name>to_asset_used</name></member>
+      <member refid="structgraphene_1_1wallet_1_1blind__receipt_1a5cd7b27dc95b788e45dfaa063fe8f407" prot="public" virt="non-virtual"><scope>graphene::wallet::blind_receipt</scope><name>to_date</name></member>
       <member refid="structgraphene_1_1wallet_1_1blind__receipt_1af13a35ae41ca6f33749161a5287da41c" prot="public" virt="non-virtual"><scope>graphene::wallet::blind_receipt</scope><name>to_key</name></member>
       <member refid="structgraphene_1_1wallet_1_1blind__receipt_1ac535c73498709c0f1ac8fdb0c447502b" prot="public" virt="non-virtual"><scope>graphene::wallet::blind_receipt</scope><name>to_label</name></member>
       <member refid="structgraphene_1_1wallet_1_1blind__receipt_1ae1584a8182e4401f65ecd2fded094216" prot="public" virt="non-virtual"><scope>graphene::wallet::blind_receipt</scope><name>used</name></member>

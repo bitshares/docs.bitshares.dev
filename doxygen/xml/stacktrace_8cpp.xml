@@ -1,16 +1,10 @@
 <?xml version='1.0' encoding='UTF-8' standalone='no'?>
-<doxygen xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="compound.xsd" version="1.8.17">
+<doxygen xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="compound.xsd" version="1.9.8" xml:lang="en-US">
   <compounddef id="stacktrace_8cpp" kind="file" language="C++">
     <compoundname>stacktrace.cpp</compoundname>
     <includes local="no">ostream</includes>
     <includes local="no">boost/version.hpp</includes>
     <incdepgraph>
-      <node id="3">
-        <label>boost/version.hpp</label>
-      </node>
-      <node id="2">
-        <label>ostream</label>
-      </node>
       <node id="1">
         <label>libraries/fc/src/stacktrace.cpp</label>
         <link refid="stacktrace_8cpp"/>
@@ -18,6 +12,12 @@
         </childnode>
         <childnode refid="3" relation="include">
         </childnode>
+      </node>
+      <node id="3">
+        <label>boost/version.hpp</label>
+      </node>
+      <node id="2">
+        <label>ostream</label>
       </node>
     </incdepgraph>
     <innernamespace refid="namespacefc">fc</innernamespace>

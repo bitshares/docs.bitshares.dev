@@ -1,13 +1,14 @@
 <?xml version='1.0' encoding='UTF-8' standalone='no'?>
-<doxygen xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="compound.xsd" version="1.8.17">
+<doxygen xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="compound.xsd" version="1.9.8" xml:lang="en-US">
   <compounddef id="structgraphene_1_1chain_1_1hardfork__visitor__214" kind="struct" language="C++" prot="public">
     <compoundname>graphene::chain::hardfork_visitor_214</compoundname>
-      <sectiondef kind="public-type">
+    <sectiondef kind="public-type">
       <memberdef kind="typedef" id="structgraphene_1_1chain_1_1hardfork__visitor__214_1adc6f5d9c841af795bef9532aebbc0549" prot="public" static="no">
         <type>void</type>
         <definition>typedef void graphene::chain::hardfork_visitor_214::result_type</definition>
         <argsstring></argsstring>
         <name>result_type</name>
+        <qualifiedname>graphene::chain::hardfork_visitor_214::result_type</qualifiedname>
         <briefdescription>
         </briefdescription>
         <detaileddescription>
@@ -16,8 +17,8 @@
         </inbodydescription>
         <location file="libraries/chain/proposal_evaluator.cpp" line="346" column="17" bodyfile="libraries/chain/proposal_evaluator.cpp" bodystart="346" bodyend="-1"/>
       </memberdef>
-      </sectiondef>
-      <sectiondef kind="public-func">
+    </sectiondef>
+    <sectiondef kind="public-func">
       <memberdef kind="function" id="structgraphene_1_1chain_1_1hardfork__visitor__214_1a3a779434c26b44161222a0f6d7f6d6b4" prot="public" static="no" const="yes" explicit="no" inline="yes" virt="non-virtual">
         <templateparamlist>
           <param>
@@ -28,6 +29,7 @@
         <definition>void graphene::chain::hardfork_visitor_214::operator()</definition>
         <argsstring>(const T &amp;v) const</argsstring>
         <name>operator()</name>
+        <qualifiedname>graphene::chain::hardfork_visitor_214::operator()</qualifiedname>
         <param>
           <type>const T &amp;</type>
           <declname>v</declname>
@@ -45,6 +47,7 @@
         <definition>void graphene::chain::hardfork_visitor_214::operator()</definition>
         <argsstring>(const proposal_update_operation &amp;v) const</argsstring>
         <name>operator()</name>
+        <qualifiedname>graphene::chain::hardfork_visitor_214::operator()</qualifiedname>
         <param>
           <type>const <ref refid="structgraphene_1_1protocol_1_1proposal__update__operation" kindref="compound">proposal_update_operation</ref> &amp;</type>
           <declname>v</declname>
@@ -57,12 +60,12 @@
         </inbodydescription>
         <location file="libraries/chain/proposal_evaluator.cpp" line="351" column="9" bodyfile="libraries/chain/proposal_evaluator.cpp" bodystart="351" bodyend="353"/>
       </memberdef>
-      </sectiondef>
+    </sectiondef>
     <briefdescription>
     </briefdescription>
     <detaileddescription>
     </detaileddescription>
-    <location file="libraries/chain/proposal_evaluator.cpp" line="345" column="1" bodyfile="libraries/chain/proposal_evaluator.cpp" bodystart="344" bodyend="354"/>
+    <location file="libraries/chain/proposal_evaluator.cpp" line="344" column="1" bodyfile="libraries/chain/proposal_evaluator.cpp" bodystart="345" bodyend="354"/>
     <listofallmembers>
       <member refid="structgraphene_1_1chain_1_1hardfork__visitor__214_1a3a779434c26b44161222a0f6d7f6d6b4" prot="public" virt="non-virtual"><scope>graphene::chain::hardfork_visitor_214</scope><name>operator()</name></member>
       <member refid="structgraphene_1_1chain_1_1hardfork__visitor__214_1a1d8c56d79513fa40382c135c543d65a0" prot="public" virt="non-virtual"><scope>graphene::chain::hardfork_visitor_214</scope><name>operator()</name></member>

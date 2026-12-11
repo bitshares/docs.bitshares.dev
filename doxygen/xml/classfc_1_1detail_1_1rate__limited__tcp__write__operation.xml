@@ -1,14 +1,15 @@
 <?xml version='1.0' encoding='UTF-8' standalone='no'?>
-<doxygen xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="compound.xsd" version="1.8.17">
+<doxygen xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="compound.xsd" version="1.9.8" xml:lang="en-US">
   <compounddef id="classfc_1_1detail_1_1rate__limited__tcp__write__operation" kind="class" language="C++" prot="public">
     <compoundname>fc::detail::rate_limited_tcp_write_operation</compoundname>
     <basecompoundref refid="classfc_1_1detail_1_1rate__limited__operation" prot="public" virt="non-virtual">fc::detail::rate_limited_operation</basecompoundref>
-      <sectiondef kind="public-attrib">
+    <sectiondef kind="public-attrib">
       <memberdef kind="variable" id="classfc_1_1detail_1_1rate__limited__tcp__write__operation_1a1b36ac1191e9d7317cc51d57dd4c5f6f" prot="public" static="no" mutable="no">
         <type>boost::asio::ip::tcp::socket &amp;</type>
         <definition>boost::asio::ip::tcp::socket&amp; fc::detail::rate_limited_tcp_write_operation::socket</definition>
         <argsstring></argsstring>
         <name>socket</name>
+        <qualifiedname>fc::detail::rate_limited_tcp_write_operation::socket</qualifiedname>
         <briefdescription>
         </briefdescription>
         <detaileddescription>
@@ -22,6 +23,7 @@
         <definition>const char* fc::detail::rate_limited_tcp_write_operation::raw_buffer</definition>
         <argsstring></argsstring>
         <name>raw_buffer</name>
+        <qualifiedname>fc::detail::rate_limited_tcp_write_operation::raw_buffer</qualifiedname>
         <briefdescription>
         </briefdescription>
         <detaileddescription>
@@ -35,6 +37,7 @@
         <definition>std::shared_ptr&lt;const char&gt; fc::detail::rate_limited_tcp_write_operation::shared_buffer</definition>
         <argsstring></argsstring>
         <name>shared_buffer</name>
+        <qualifiedname>fc::detail::rate_limited_tcp_write_operation::shared_buffer</qualifiedname>
         <briefdescription>
         </briefdescription>
         <detaileddescription>
@@ -43,13 +46,14 @@
         </inbodydescription>
         <location file="libraries/fc/src/network/rate_limiting.cpp" line="45" column="25" bodyfile="libraries/fc/src/network/rate_limiting.cpp" bodystart="45" bodyend="-1"/>
       </memberdef>
-      </sectiondef>
-      <sectiondef kind="public-func">
+    </sectiondef>
+    <sectiondef kind="public-func">
       <memberdef kind="function" id="classfc_1_1detail_1_1rate__limited__tcp__write__operation_1a913c933e1221acc0a68bb41da8ca615b" prot="public" static="no" const="no" explicit="no" inline="yes" virt="non-virtual">
         <type></type>
         <definition>fc::detail::rate_limited_tcp_write_operation::rate_limited_tcp_write_operation</definition>
         <argsstring>(boost::asio::ip::tcp::socket &amp;socket, const char *buffer, size_t length, size_t offset, promise&lt; size_t &gt;::ptr completion_promise)</argsstring>
         <name>rate_limited_tcp_write_operation</name>
+        <qualifiedname>fc::detail::rate_limited_tcp_write_operation::rate_limited_tcp_write_operation</qualifiedname>
         <param>
           <type>boost::asio::ip::tcp::socket &amp;</type>
           <declname>socket</declname>
@@ -83,6 +87,7 @@
         <definition>fc::detail::rate_limited_tcp_write_operation::rate_limited_tcp_write_operation</definition>
         <argsstring>(boost::asio::ip::tcp::socket &amp;socket, const std::shared_ptr&lt; const char &gt; &amp;buffer, size_t length, size_t offset, promise&lt; size_t &gt;::ptr completion_promise)</argsstring>
         <name>rate_limited_tcp_write_operation</name>
+        <qualifiedname>fc::detail::rate_limited_tcp_write_operation::rate_limited_tcp_write_operation</qualifiedname>
         <param>
           <type>boost::asio::ip::tcp::socket &amp;</type>
           <declname>socket</declname>
@@ -116,6 +121,7 @@
         <definition>virtual void fc::detail::rate_limited_tcp_write_operation::perform_operation</definition>
         <argsstring>() override</argsstring>
         <name>perform_operation</name>
+        <qualifiedname>fc::detail::rate_limited_tcp_write_operation::perform_operation</qualifiedname>
         <reimplements refid="classfc_1_1detail_1_1rate__limited__operation_1a7090878b9387f70e1718021b5fc596cb">perform_operation</reimplements>
         <briefdescription>
         </briefdescription>
@@ -125,69 +131,69 @@
         </inbodydescription>
         <location file="libraries/fc/src/network/rate_limiting.cpp" line="68" column="20" bodyfile="libraries/fc/src/network/rate_limiting.cpp" bodystart="68" bodyend="78"/>
       </memberdef>
-      </sectiondef>
+    </sectiondef>
     <briefdescription>
     </briefdescription>
     <detaileddescription>
     </detaileddescription>
     <inheritancegraph>
-      <node id="1">
-        <label>fc::detail::rate_limited_tcp_write_operation</label>
-        <link refid="classfc_1_1detail_1_1rate__limited__tcp__write__operation"/>
-        <childnode refid="2" relation="public-inheritance">
-        </childnode>
-      </node>
       <node id="2">
         <label>fc::detail::rate_limited_operation</label>
         <link refid="classfc_1_1detail_1_1rate__limited__operation"/>
       </node>
-    </inheritancegraph>
-    <collaborationgraph>
-      <node id="7">
-        <label>size_t</label>
-      </node>
-      <node id="6">
-        <label>fc::optional&lt; size_t &gt;</label>
-        <link refid="classfc_1_1optional"/>
-      </node>
       <node id="1">
         <label>fc::detail::rate_limited_tcp_write_operation</label>
         <link refid="classfc_1_1detail_1_1rate__limited__tcp__write__operation"/>
         <childnode refid="2" relation="public-inheritance">
         </childnode>
       </node>
+    </inheritancegraph>
+    <collaborationgraph>
       <node id="2">
         <label>fc::detail::rate_limited_operation</label>
         <link refid="classfc_1_1detail_1_1rate__limited__operation"/>
         <childnode refid="3" relation="usage">
-          <edgelabel>completion_promise</edgelabel>
-        </childnode>
-        <childnode refid="7" relation="usage">
+          <edgelabel>length</edgelabel>
           <edgelabel>offset</edgelabel>
           <edgelabel>permitted_length</edgelabel>
-          <edgelabel>length</edgelabel>
+        </childnode>
+        <childnode refid="4" relation="usage">
+          <edgelabel>completion_promise</edgelabel>
         </childnode>
       </node>
-      <node id="3">
-        <label>fc::promise&lt; size_t &gt;</label>
-        <link refid="classfc_1_1promise"/>
-        <childnode refid="4" relation="public-inheritance">
-        </childnode>
-        <childnode refid="6" relation="usage">
-          <edgelabel>result</edgelabel>
+      <node id="1">
+        <label>fc::detail::rate_limited_tcp_write_operation</label>
+        <link refid="classfc_1_1detail_1_1rate__limited__tcp__write__operation"/>
+        <childnode refid="2" relation="public-inheritance">
         </childnode>
       </node>
       <node id="5">
-        <label>std::enable_shared_from_this&lt; promise_base &gt;</label>
-      </node>
-      <node id="4">
         <label>fc::promise_base</label>
         <link refid="classfc_1_1promise__base"/>
-        <childnode refid="5" relation="public-inheritance">
+        <childnode refid="6" relation="public-inheritance">
         </childnode>
       </node>
+      <node id="7">
+        <label>fc::optional&lt; size_t &gt;</label>
+        <link refid="classfc_1_1optional"/>
+      </node>
+      <node id="4">
+        <label>fc::promise&lt; size_t &gt;</label>
+        <link refid="classfc_1_1promise"/>
+        <childnode refid="5" relation="public-inheritance">
+        </childnode>
+        <childnode refid="7" relation="usage">
+          <edgelabel>result</edgelabel>
+        </childnode>
+      </node>
+      <node id="6">
+        <label>std::enable_shared_from_this&lt; promise_base &gt;</label>
+      </node>
+      <node id="3">
+        <label>size_t</label>
+      </node>
     </collaborationgraph>
-    <location file="libraries/fc/src/network/rate_limiting.cpp" line="41" column="1" bodyfile="libraries/fc/src/network/rate_limiting.cpp" bodystart="40" bodyend="79"/>
+    <location file="libraries/fc/src/network/rate_limiting.cpp" line="40" column="5" bodyfile="libraries/fc/src/network/rate_limiting.cpp" bodystart="41" bodyend="79"/>
     <listofallmembers>
       <member refid="classfc_1_1detail_1_1rate__limited__operation_1ac8b6e31c5908b626e58252fe8048f8b9" prot="public" virt="non-virtual"><scope>fc::detail::rate_limited_tcp_write_operation</scope><name>completion_promise</name></member>
       <member refid="classfc_1_1detail_1_1rate__limited__operation_1ae8457a63170710103e077ec951c26564" prot="public" virt="non-virtual"><scope>fc::detail::rate_limited_tcp_write_operation</scope><name>length</name></member>

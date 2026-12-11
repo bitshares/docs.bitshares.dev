@@ -1,15 +1,16 @@
 <?xml version='1.0' encoding='UTF-8' standalone='no'?>
-<doxygen xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="compound.xsd" version="1.8.17">
+<doxygen xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="compound.xsd" version="1.9.8" xml:lang="en-US">
   <compounddef id="structgraphene_1_1net_1_1trx__message" kind="struct" language="C++" prot="public">
     <compoundname>graphene::net::trx_message</compoundname>
     <includes refid="core__messages_8hpp" local="no">core_messages.hpp</includes>
-      <sectiondef kind="public-static-attrib">
+    <sectiondef kind="public-static-attrib">
       <memberdef kind="variable" id="structgraphene_1_1net_1_1trx__message_1ac48675368a83df3f61459729ba325605" prot="public" static="yes" mutable="no">
         <type>const <ref refid="namespacegraphene_1_1net_1ae369e2f6008e2c298de0e7542501a754" kindref="member">core_message_type_enum</ref></type>
         <definition>const core_message_type_enum graphene::net::trx_message::type</definition>
         <argsstring></argsstring>
         <name>type</name>
-        <initializer>= core_message_type_enum::trx_message_type</initializer>
+        <qualifiedname>graphene::net::trx_message::type</qualifiedname>
+        <initializer>= <ref refid="namespacegraphene_1_1net_1ae369e2f6008e2c298de0e7542501a754abfec473fe4b964db3d02eb9d4b9b0dff" kindref="member">core_message_type_enum::trx_message_type</ref></initializer>
         <briefdescription>
         </briefdescription>
         <detaileddescription>
@@ -18,13 +19,14 @@
         </inbodydescription>
         <location file="libraries/net/include/graphene/net/core_messages.hpp" line="95" column="43" bodyfile="libraries/net/include/graphene/net/core_messages.hpp" bodystart="95" bodyend="-1"/>
       </memberdef>
-      </sectiondef>
-      <sectiondef kind="public-attrib">
+    </sectiondef>
+    <sectiondef kind="public-attrib">
       <memberdef kind="variable" id="structgraphene_1_1net_1_1trx__message_1a25d6b496051266437d5e648956011dca" prot="public" static="no" mutable="no">
         <type><ref refid="classgraphene_1_1protocol_1_1precomputable__transaction" kindref="compound">graphene::protocol::precomputable_transaction</ref></type>
         <definition>graphene::protocol::precomputable_transaction graphene::net::trx_message::trx</definition>
         <argsstring></argsstring>
         <name>trx</name>
+        <qualifiedname>graphene::net::trx_message::trx</qualifiedname>
         <briefdescription>
         </briefdescription>
         <detaileddescription>
@@ -33,13 +35,14 @@
         </inbodydescription>
         <location file="libraries/net/include/graphene/net/core_messages.hpp" line="97" column="53" bodyfile="libraries/net/include/graphene/net/core_messages.hpp" bodystart="97" bodyend="-1"/>
       </memberdef>
-      </sectiondef>
-      <sectiondef kind="public-func">
+    </sectiondef>
+    <sectiondef kind="public-func">
       <memberdef kind="function" id="structgraphene_1_1net_1_1trx__message_1affb394e004f5274c9588ef5ee8788907" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
         <type></type>
         <definition>graphene::net::trx_message::trx_message</definition>
         <argsstring>()=default</argsstring>
         <name>trx_message</name>
+        <qualifiedname>graphene::net::trx_message::trx_message</qualifiedname>
         <briefdescription>
         </briefdescription>
         <detaileddescription>
@@ -53,6 +56,7 @@
         <definition>graphene::net::trx_message::trx_message</definition>
         <argsstring>(const graphene::protocol::signed_transaction &amp;signed_trx)</argsstring>
         <name>trx_message</name>
+        <qualifiedname>graphene::net::trx_message::trx_message</qualifiedname>
         <param>
           <type>const <ref refid="classgraphene_1_1protocol_1_1signed__transaction" kindref="compound">graphene::protocol::signed_transaction</ref> &amp;</type>
           <declname>signed_trx</declname>
@@ -65,15 +69,22 @@
         </inbodydescription>
         <location file="libraries/net/include/graphene/net/core_messages.hpp" line="99" column="16" bodyfile="libraries/net/include/graphene/net/core_messages.hpp" bodystart="99" bodyend="101"/>
       </memberdef>
-      </sectiondef>
+    </sectiondef>
     <briefdescription>
     </briefdescription>
     <detaileddescription>
     </detaileddescription>
     <collaborationgraph>
-      <node id="5">
+      <node id="7">
         <label>fc::ripemd160</label>
         <link refid="classfc_1_1ripemd160"/>
+      </node>
+      <node id="5">
+        <label>fc::time_point_sec</label>
+        <link refid="classfc_1_1time__point__sec"/>
+      </node>
+      <node id="9">
+        <label>flat_set&lt; graphene::protocol::public_key_type &gt;</label>
       </node>
       <node id="1">
         <label>graphene::net::trx_message</label>
@@ -87,19 +98,6 @@
         <link refid="classgraphene_1_1protocol_1_1precomputable__transaction"/>
         <childnode refid="3" relation="public-inheritance">
         </childnode>
-      </node>
-      <node id="9">
-        <label>flat_set&lt; graphene::protocol::public_key_type &gt;</label>
-      </node>
-      <node id="6">
-        <label>fc::time_point_sec</label>
-        <link refid="classfc_1_1time__point__sec"/>
-      </node>
-      <node id="7">
-        <label>vector&lt; fc::static_variant &gt;</label>
-      </node>
-      <node id="8">
-        <label>vector&lt; fc::zero_initialized_array &gt;</label>
       </node>
       <node id="3">
         <label>graphene::protocol::signed_transaction</label>
@@ -117,17 +115,23 @@
         <label>graphene::protocol::transaction</label>
         <link refid="classgraphene_1_1protocol_1_1transaction"/>
         <childnode refid="5" relation="usage">
-          <edgelabel>_tx_id_buffer</edgelabel>
-        </childnode>
-        <childnode refid="6" relation="usage">
           <edgelabel>expiration</edgelabel>
         </childnode>
-        <childnode refid="7" relation="usage">
+        <childnode refid="6" relation="usage">
           <edgelabel>operations</edgelabel>
         </childnode>
+        <childnode refid="7" relation="usage">
+          <edgelabel>_tx_id_buffer</edgelabel>
+        </childnode>
+      </node>
+      <node id="6">
+        <label>vector&lt; fc::static_variant &gt;</label>
+      </node>
+      <node id="8">
+        <label>vector&lt; fc::zero_initialized_array &gt;</label>
       </node>
     </collaborationgraph>
-    <location file="libraries/net/include/graphene/net/core_messages.hpp" line="94" column="1" bodyfile="libraries/net/include/graphene/net/core_messages.hpp" bodystart="93" bodyend="102"/>
+    <location file="libraries/net/include/graphene/net/core_messages.hpp" line="93" column="4" bodyfile="libraries/net/include/graphene/net/core_messages.hpp" bodystart="94" bodyend="102"/>
     <listofallmembers>
       <member refid="structgraphene_1_1net_1_1trx__message_1a25d6b496051266437d5e648956011dca" prot="public" virt="non-virtual"><scope>graphene::net::trx_message</scope><name>trx</name></member>
       <member refid="structgraphene_1_1net_1_1trx__message_1affb394e004f5274c9588ef5ee8788907" prot="public" virt="non-virtual"><scope>graphene::net::trx_message</scope><name>trx_message</name></member>

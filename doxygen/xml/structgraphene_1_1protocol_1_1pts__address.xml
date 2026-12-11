@@ -1,14 +1,15 @@
 <?xml version='1.0' encoding='UTF-8' standalone='no'?>
-<doxygen xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="compound.xsd" version="1.8.17">
+<doxygen xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="compound.xsd" version="1.9.8" xml:lang="en-US">
   <compounddef id="structgraphene_1_1protocol_1_1pts__address" kind="struct" language="C++" prot="public">
     <compoundname>graphene::protocol::pts_address</compoundname>
     <includes refid="pts__address_8hpp" local="no">pts_address.hpp</includes>
-      <sectiondef kind="public-static-attrib">
+    <sectiondef kind="public-static-attrib">
       <memberdef kind="variable" id="structgraphene_1_1protocol_1_1pts__address_1a6d7cfaac2d02783882ceb721857e290f" prot="public" static="yes" constexpr="yes" mutable="no">
         <type>constexpr uint8_t</type>
         <definition>constexpr uint8_t graphene::protocol::pts_address::default_version</definition>
         <argsstring></argsstring>
         <name>default_version</name>
+        <qualifiedname>graphene::protocol::pts_address::default_version</qualifiedname>
         <initializer>= 56</initializer>
         <briefdescription>
         </briefdescription>
@@ -18,13 +19,14 @@
         </inbodydescription>
         <location file="libraries/protocol/include/graphene/protocol/pts_address.hpp" line="43" column="33" bodyfile="libraries/protocol/include/graphene/protocol/pts_address.hpp" bodystart="43" bodyend="-1"/>
       </memberdef>
-      </sectiondef>
-      <sectiondef kind="public-attrib">
+    </sectiondef>
+    <sectiondef kind="public-attrib">
       <memberdef kind="variable" id="structgraphene_1_1protocol_1_1pts__address_1ad323ac65b6257cad103596166dd63af0" prot="public" static="no" mutable="no">
         <type>std::array&lt; char, 25 &gt;</type>
         <definition>std::array&lt;char,25&gt; graphene::protocol::pts_address::addr</definition>
         <argsstring></argsstring>
         <name>addr</name>
+        <qualifiedname>graphene::protocol::pts_address::addr</qualifiedname>
         <initializer>{}</initializer>
         <briefdescription>
 <para>binary representation of address, 0-initialized </para>
@@ -33,15 +35,16 @@
         </detaileddescription>
         <inbodydescription>
         </inbodydescription>
-        <location file="libraries/protocol/include/graphene/protocol/pts_address.hpp" line="57" column="19" bodyfile="libraries/protocol/include/graphene/protocol/pts_address.hpp" bodystart="57" bodyend="-1"/>
+        <location file="libraries/protocol/include/graphene/protocol/pts_address.hpp" line="57" column="19" bodyfile="libraries/protocol/include/graphene/protocol/pts_address.hpp" bodystart="57" bodyend="57"/>
       </memberdef>
-      </sectiondef>
-      <sectiondef kind="public-func">
+    </sectiondef>
+    <sectiondef kind="public-func">
       <memberdef kind="function" id="structgraphene_1_1protocol_1_1pts__address_1aafbe1214a62ca7f4cf809f488a615dbe" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
         <type></type>
         <definition>graphene::protocol::pts_address::pts_address</definition>
         <argsstring>()</argsstring>
         <name>pts_address</name>
+        <qualifiedname>graphene::protocol::pts_address::pts_address</qualifiedname>
         <briefdescription>
 <para>constructs empty / null address </para>
         </briefdescription>
@@ -56,6 +59,7 @@
         <definition>graphene::protocol::pts_address::pts_address</definition>
         <argsstring>(const std::string &amp;base58str)</argsstring>
         <name>pts_address</name>
+        <qualifiedname>graphene::protocol::pts_address::pts_address</qualifiedname>
         <param>
           <type>const std::string &amp;</type>
           <declname>base58str</declname>
@@ -74,6 +78,7 @@
         <definition>graphene::protocol::pts_address::pts_address</definition>
         <argsstring>(const fc::ecc::public_key &amp;pub, bool compressed=true, uint8_t version=default_version)</argsstring>
         <name>pts_address</name>
+        <qualifiedname>graphene::protocol::pts_address::pts_address</qualifiedname>
         <param>
           <type>const <ref refid="classfc_1_1ecc_1_1public__key" kindref="compound">fc::ecc::public_key</ref> &amp;</type>
           <declname>pub</declname>
@@ -102,6 +107,7 @@
         <definition>uint8_t graphene::protocol::pts_address::version</definition>
         <argsstring>() const</argsstring>
         <name>version</name>
+        <qualifiedname>graphene::protocol::pts_address::version</qualifiedname>
         <briefdescription>
         </briefdescription>
         <detaileddescription>
@@ -115,6 +121,7 @@
         <definition>bool graphene::protocol::pts_address::is_valid</definition>
         <argsstring>() const</argsstring>
         <name>is_valid</name>
+        <qualifiedname>graphene::protocol::pts_address::is_valid</qualifiedname>
         <briefdescription>
         </briefdescription>
         <detaileddescription>
@@ -129,6 +136,7 @@
         <definition>graphene::protocol::pts_address::operator std::string</definition>
         <argsstring>() const</argsstring>
         <name>operator std::string</name>
+        <qualifiedname>graphene::protocol::pts_address::string</qualifiedname>
         <briefdescription>
 <para>converts to base58 + checksum </para>
         </briefdescription>
@@ -138,13 +146,13 @@
         </inbodydescription>
         <location file="libraries/protocol/include/graphene/protocol/pts_address.hpp" line="55" column="17" bodyfile="libraries/protocol/pts_address.cpp" bodystart="80" bodyend="83"/>
       </memberdef>
-      </sectiondef>
+    </sectiondef>
     <briefdescription>
     </briefdescription>
     <detaileddescription>
 <para>Implements address stringification and validation from PTS </para>
     </detaileddescription>
-    <location file="libraries/protocol/include/graphene/protocol/pts_address.hpp" line="42" column="1" bodyfile="libraries/protocol/include/graphene/protocol/pts_address.hpp" bodystart="41" bodyend="58"/>
+    <location file="libraries/protocol/include/graphene/protocol/pts_address.hpp" line="41" column="4" bodyfile="libraries/protocol/include/graphene/protocol/pts_address.hpp" bodystart="42" bodyend="58"/>
     <listofallmembers>
       <member refid="structgraphene_1_1protocol_1_1pts__address_1ad323ac65b6257cad103596166dd63af0" prot="public" virt="non-virtual"><scope>graphene::protocol::pts_address</scope><name>addr</name></member>
       <member refid="structgraphene_1_1protocol_1_1pts__address_1a6d7cfaac2d02783882ceb721857e290f" prot="public" virt="non-virtual"><scope>graphene::protocol::pts_address</scope><name>default_version</name></member>

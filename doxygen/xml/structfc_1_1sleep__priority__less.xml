@@ -1,14 +1,15 @@
 <?xml version='1.0' encoding='UTF-8' standalone='no'?>
-<doxygen xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="compound.xsd" version="1.8.17">
+<doxygen xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="compound.xsd" version="1.9.8" xml:lang="en-US">
   <compounddef id="structfc_1_1sleep__priority__less" kind="struct" language="C++" prot="public">
     <compoundname>fc::sleep_priority_less</compoundname>
     <includes refid="thread__d_8hpp" local="no">thread_d.hpp</includes>
-      <sectiondef kind="public-func">
+    <sectiondef kind="public-func">
       <memberdef kind="function" id="structfc_1_1sleep__priority__less_1ac1cc07b446485301eb7f17d48ccac1bb" prot="public" static="no" const="no" explicit="no" inline="yes" virt="non-virtual">
         <type>bool</type>
         <definition>bool fc::sleep_priority_less::operator()</definition>
         <argsstring>(const context::ptr &amp;a, const context::ptr &amp;b)</argsstring>
         <name>operator()</name>
+        <qualifiedname>fc::sleep_priority_less::operator()</qualifiedname>
         <param>
           <type>const <ref refid="structfc_1_1context_1a1b9582ff49a0b19c0268ff0c411c33e3" kindref="member">context::ptr</ref> &amp;</type>
           <declname>a</declname>
@@ -25,12 +26,12 @@
         </inbodydescription>
         <location file="libraries/fc/src/thread/thread_d.hpp" line="15" column="14" bodyfile="libraries/fc/src/thread/thread_d.hpp" bodystart="15" bodyend="17"/>
       </memberdef>
-      </sectiondef>
+    </sectiondef>
     <briefdescription>
     </briefdescription>
     <detaileddescription>
     </detaileddescription>
-    <location file="libraries/fc/src/thread/thread_d.hpp" line="14" column="30" bodyfile="libraries/fc/src/thread/thread_d.hpp" bodystart="14" bodyend="18"/>
+    <location file="libraries/fc/src/thread/thread_d.hpp" line="14" column="5" bodyfile="libraries/fc/src/thread/thread_d.hpp" bodystart="14" bodyend="18"/>
     <listofallmembers>
       <member refid="structfc_1_1sleep__priority__less_1ac1cc07b446485301eb7f17d48ccac1bb" prot="public" virt="non-virtual"><scope>fc::sleep_priority_less</scope><name>operator()</name></member>
     </listofallmembers>

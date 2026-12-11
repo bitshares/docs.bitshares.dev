@@ -1,13 +1,14 @@
 <?xml version='1.0' encoding='UTF-8' standalone='no'?>
-<doxygen xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="compound.xsd" version="1.8.17">
+<doxygen xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="compound.xsd" version="1.9.8" xml:lang="en-US">
   <compounddef id="structgraphene_1_1protocol_1_1operation__get__required__auth" kind="struct" language="C++" prot="public">
     <compoundname>graphene::protocol::operation_get_required_auth</compoundname>
-      <sectiondef kind="public-type">
+    <sectiondef kind="public-type">
       <memberdef kind="typedef" id="structgraphene_1_1protocol_1_1operation__get__required__auth_1aebae883634c239432929e5e86dba73d6" prot="public" static="no">
         <type>void</type>
         <definition>using graphene::protocol::operation_get_required_auth::result_type =  void</definition>
         <argsstring></argsstring>
         <name>result_type</name>
+        <qualifiedname>graphene::protocol::operation_get_required_auth::result_type</qualifiedname>
         <briefdescription>
         </briefdescription>
         <detaileddescription>
@@ -16,13 +17,14 @@
         </inbodydescription>
         <location file="libraries/protocol/operations.cpp" line="64" column="4" bodyfile="libraries/protocol/operations.cpp" bodystart="64" bodyend="-1"/>
       </memberdef>
-      </sectiondef>
-      <sectiondef kind="public-attrib">
+    </sectiondef>
+    <sectiondef kind="public-attrib">
       <memberdef kind="variable" id="structgraphene_1_1protocol_1_1operation__get__required__auth_1ad8c4d61369123e94cb56c7e1ac8db5c1" prot="public" static="no" mutable="no">
         <type>flat_set&lt; account_id_type &gt; &amp;</type>
         <definition>flat_set&lt;account_id_type&gt;&amp; graphene::protocol::operation_get_required_auth::active</definition>
         <argsstring></argsstring>
         <name>active</name>
+        <qualifiedname>graphene::protocol::operation_get_required_auth::active</qualifiedname>
         <briefdescription>
         </briefdescription>
         <detaileddescription>
@@ -36,6 +38,7 @@
         <definition>flat_set&lt;account_id_type&gt;&amp; graphene::protocol::operation_get_required_auth::owner</definition>
         <argsstring></argsstring>
         <name>owner</name>
+        <qualifiedname>graphene::protocol::operation_get_required_auth::owner</qualifiedname>
         <briefdescription>
         </briefdescription>
         <detaileddescription>
@@ -49,6 +52,7 @@
         <definition>vector&lt;authority&gt;&amp; graphene::protocol::operation_get_required_auth::other</definition>
         <argsstring></argsstring>
         <name>other</name>
+        <qualifiedname>graphene::protocol::operation_get_required_auth::other</qualifiedname>
         <briefdescription>
         </briefdescription>
         <detaileddescription>
@@ -62,6 +66,7 @@
         <definition>bool graphene::protocol::operation_get_required_auth::ignore_custom_op_reqd_auths</definition>
         <argsstring></argsstring>
         <name>ignore_custom_op_reqd_auths</name>
+        <qualifiedname>graphene::protocol::operation_get_required_auth::ignore_custom_op_reqd_auths</qualifiedname>
         <briefdescription>
         </briefdescription>
         <detaileddescription>
@@ -70,13 +75,14 @@
         </inbodydescription>
         <location file="libraries/protocol/operations.cpp" line="69" column="31" bodyfile="libraries/protocol/operations.cpp" bodystart="69" bodyend="-1"/>
       </memberdef>
-      </sectiondef>
-      <sectiondef kind="public-func">
+    </sectiondef>
+    <sectiondef kind="public-func">
       <memberdef kind="function" id="structgraphene_1_1protocol_1_1operation__get__required__auth_1a8553b6d01f7d2f012ef1a302ec8abb81" prot="public" static="no" const="no" explicit="no" inline="yes" virt="non-virtual">
         <type></type>
         <definition>graphene::protocol::operation_get_required_auth::operation_get_required_auth</definition>
         <argsstring>(flat_set&lt; account_id_type &gt; &amp;a, flat_set&lt; account_id_type &gt; &amp;own, vector&lt; authority &gt; &amp;oth, bool ignore_custom_operation_required_auths)</argsstring>
         <name>operation_get_required_auth</name>
+        <qualifiedname>graphene::protocol::operation_get_required_auth::operation_get_required_auth</qualifiedname>
         <param>
           <type>flat_set&lt; account_id_type &gt; &amp;</type>
           <declname>a</declname>
@@ -111,6 +117,7 @@
         <definition>void graphene::protocol::operation_get_required_auth::operator()</definition>
         <argsstring>(const T &amp;v) const</argsstring>
         <name>operator()</name>
+        <qualifiedname>graphene::protocol::operation_get_required_auth::operator()</qualifiedname>
         <param>
           <type>const T &amp;</type>
           <declname>v</declname>
@@ -128,6 +135,7 @@
         <definition>void graphene::protocol::operation_get_required_auth::operator()</definition>
         <argsstring>(const custom_operation &amp;op) const</argsstring>
         <name>operator()</name>
+        <qualifiedname>graphene::protocol::operation_get_required_auth::operator()</qualifiedname>
         <param>
           <type>const <ref refid="structgraphene_1_1protocol_1_1custom__operation" kindref="compound">custom_operation</ref> &amp;</type>
           <declname>op</declname>
@@ -140,31 +148,31 @@
         </inbodydescription>
         <location file="libraries/protocol/operations.cpp" line="88" column="9" bodyfile="libraries/protocol/operations.cpp" bodystart="88" bodyend="95"/>
       </memberdef>
-      </sectiondef>
+    </sectiondef>
     <briefdescription>
     </briefdescription>
     <detaileddescription>
     </detaileddescription>
     <collaborationgraph>
+      <node id="2">
+        <label>flat_set&lt; account_id_type &gt;</label>
+      </node>
       <node id="1">
         <label>graphene::protocol::operation_get_required_auth</label>
         <link refid="structgraphene_1_1protocol_1_1operation__get__required__auth"/>
         <childnode refid="2" relation="usage">
-          <edgelabel>other</edgelabel>
-        </childnode>
-        <childnode refid="3" relation="usage">
           <edgelabel>active</edgelabel>
           <edgelabel>owner</edgelabel>
         </childnode>
-      </node>
-      <node id="2">
-        <label>vector&lt; graphene::protocol::authority &gt;</label>
+        <childnode refid="3" relation="usage">
+          <edgelabel>other</edgelabel>
+        </childnode>
       </node>
       <node id="3">
-        <label>flat_set&lt; account_id_type &gt;</label>
+        <label>vector&lt; graphene::protocol::authority &gt;</label>
       </node>
     </collaborationgraph>
-    <location file="libraries/protocol/operations.cpp" line="63" column="1" bodyfile="libraries/protocol/operations.cpp" bodystart="62" bodyend="96"/>
+    <location file="libraries/protocol/operations.cpp" line="62" column="1" bodyfile="libraries/protocol/operations.cpp" bodystart="63" bodyend="96"/>
     <listofallmembers>
       <member refid="structgraphene_1_1protocol_1_1operation__get__required__auth_1ad8c4d61369123e94cb56c7e1ac8db5c1" prot="public" virt="non-virtual"><scope>graphene::protocol::operation_get_required_auth</scope><name>active</name></member>
       <member refid="structgraphene_1_1protocol_1_1operation__get__required__auth_1a81a509a209d7f4b53864be04cf011a49" prot="public" virt="non-virtual"><scope>graphene::protocol::operation_get_required_auth</scope><name>ignore_custom_op_reqd_auths</name></member>

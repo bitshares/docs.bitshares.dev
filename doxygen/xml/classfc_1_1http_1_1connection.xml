@@ -1,30 +1,32 @@
 <?xml version='1.0' encoding='UTF-8' standalone='no'?>
-<doxygen xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="compound.xsd" version="1.8.17">
+<doxygen xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="compound.xsd" version="1.9.8" xml:lang="en-US">
   <compounddef id="classfc_1_1http_1_1connection" kind="class" language="C++" prot="public">
     <compoundname>fc::http::connection</compoundname>
     <includes refid="connection_8hpp" local="no">connection.hpp</includes>
     <innerclass refid="classfc_1_1http_1_1connection_1_1impl" prot="public">fc::http::connection::impl</innerclass>
-      <sectiondef kind="private-attrib">
+    <sectiondef kind="private-attrib">
       <memberdef kind="variable" id="classfc_1_1http_1_1connection_1a616f5303c3888ebcda4306937fc2608e" prot="private" static="no" mutable="no">
         <type>std::unique_ptr&lt; <ref refid="classfc_1_1http_1_1connection_1_1impl" kindref="compound">impl</ref> &gt;</type>
         <definition>std::unique_ptr&lt;impl&gt; fc::http::connection::my</definition>
         <argsstring></argsstring>
         <name>my</name>
+        <qualifiedname>fc::http::connection::my</qualifiedname>
         <briefdescription>
         </briefdescription>
         <detaileddescription>
         </detaileddescription>
         <inbodydescription>
         </inbodydescription>
-        <location file="libraries/fc/include/fc/network/http/connection.hpp" line="75" column="26" bodyfile="libraries/fc/include/fc/network/http/connection.hpp" bodystart="73" bodyend="-1"/>
+        <location file="libraries/fc/include/fc/network/http/connection.hpp" line="75" column="26" bodyfile="libraries/fc/include/fc/network/http/connection.hpp" bodystart="75" bodyend="-1"/>
       </memberdef>
-      </sectiondef>
-      <sectiondef kind="public-func">
+    </sectiondef>
+    <sectiondef kind="public-func">
       <memberdef kind="function" id="classfc_1_1http_1_1connection_1a167b658d1eda2b1e42478a166d42b702" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
         <type></type>
         <definition>fc::http::connection::connection</definition>
         <argsstring>()</argsstring>
         <name>connection</name>
+        <qualifiedname>fc::http::connection::connection</qualifiedname>
         <briefdescription>
         </briefdescription>
         <detaileddescription>
@@ -38,6 +40,7 @@
         <definition>fc::http::connection::~connection</definition>
         <argsstring>()</argsstring>
         <name>~connection</name>
+        <qualifiedname>fc::http::connection::~connection</qualifiedname>
         <briefdescription>
         </briefdescription>
         <detaileddescription>
@@ -51,6 +54,7 @@
         <definition>void fc::http::connection::connect_to</definition>
         <argsstring>(const fc::ip::endpoint &amp;ep)</argsstring>
         <name>connect_to</name>
+        <qualifiedname>fc::http::connection::connect_to</qualifiedname>
         <param>
           <type>const <ref refid="classfc_1_1ip_1_1endpoint" kindref="compound">fc::ip::endpoint</ref> &amp;</type>
           <declname>ep</declname>
@@ -68,6 +72,7 @@
         <definition>http::reply fc::http::connection::request</definition>
         <argsstring>(const std::string &amp;method, const std::string &amp;url, const std::string &amp;body=std::string(), const headers &amp;=headers())</argsstring>
         <name>request</name>
+        <qualifiedname>fc::http::connection::request</qualifiedname>
         <param>
           <type>const std::string &amp;</type>
           <declname>method</declname>
@@ -99,6 +104,7 @@
         <definition>fc::tcp_socket &amp; fc::http::connection::get_socket</definition>
         <argsstring>() const</argsstring>
         <name>get_socket</name>
+        <qualifiedname>fc::http::connection::get_socket</qualifiedname>
         <briefdescription>
         </briefdescription>
         <detaileddescription>
@@ -112,6 +118,7 @@
         <definition>http::request fc::http::connection::read_request</definition>
         <argsstring>() const</argsstring>
         <name>read_request</name>
+        <qualifiedname>fc::http::connection::read_request</qualifiedname>
         <briefdescription>
         </briefdescription>
         <detaileddescription>
@@ -120,14 +127,14 @@
         </inbodydescription>
         <location file="libraries/fc/include/fc/network/http/connection.hpp" line="71" column="27" bodyfile="libraries/fc/src/network/http/http_connection.cpp" bodystart="135" bodyend="172"/>
       </memberdef>
-      </sectiondef>
+    </sectiondef>
     <briefdescription>
     </briefdescription>
     <detaileddescription>
 <para>Connections have reference semantics, all copies refer to the same underlying socket. <linebreak/>
  </para>
     </detaileddescription>
-    <location file="libraries/fc/include/fc/network/http/connection.hpp" line="60" column="1" bodyfile="libraries/fc/include/fc/network/http/connection.hpp" bodystart="59" bodyend="76"/>
+    <location file="libraries/fc/include/fc/network/http/connection.hpp" line="59" column="6" bodyfile="libraries/fc/include/fc/network/http/connection.hpp" bodystart="60" bodyend="76"/>
     <listofallmembers>
       <member refid="classfc_1_1http_1_1connection_1a52047dc0256ab1a079ef5adcc82cde41" prot="public" virt="non-virtual"><scope>fc::http::connection</scope><name>connect_to</name></member>
       <member refid="classfc_1_1http_1_1connection_1a167b658d1eda2b1e42478a166d42b702" prot="public" virt="non-virtual"><scope>fc::http::connection</scope><name>connection</name></member>

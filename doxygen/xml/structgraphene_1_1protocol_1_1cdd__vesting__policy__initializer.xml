@@ -1,14 +1,15 @@
 <?xml version='1.0' encoding='UTF-8' standalone='no'?>
-<doxygen xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="compound.xsd" version="1.8.17">
+<doxygen xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="compound.xsd" version="1.9.8" xml:lang="en-US">
   <compounddef id="structgraphene_1_1protocol_1_1cdd__vesting__policy__initializer" kind="struct" language="C++" prot="public">
     <compoundname>graphene::protocol::cdd_vesting_policy_initializer</compoundname>
     <includes refid="vesting_8hpp" local="no">vesting.hpp</includes>
-      <sectiondef kind="public-attrib">
+    <sectiondef kind="public-attrib">
       <memberdef kind="variable" id="structgraphene_1_1protocol_1_1cdd__vesting__policy__initializer_1aacfc89ff34bafa9811da6ac33f41c32d" prot="public" static="no" mutable="no">
         <type><ref refid="classfc_1_1time__point__sec" kindref="compound">fc::time_point_sec</ref></type>
         <definition>fc::time_point_sec graphene::protocol::cdd_vesting_policy_initializer::start_claim</definition>
         <argsstring></argsstring>
         <name>start_claim</name>
+        <qualifiedname>graphene::protocol::cdd_vesting_policy_initializer::start_claim</qualifiedname>
         <briefdescription>
         </briefdescription>
         <detaileddescription>
@@ -23,6 +24,7 @@
         <definition>uint32_t graphene::protocol::cdd_vesting_policy_initializer::vesting_seconds</definition>
         <argsstring></argsstring>
         <name>vesting_seconds</name>
+        <qualifiedname>graphene::protocol::cdd_vesting_policy_initializer::vesting_seconds</qualifiedname>
         <initializer>= 0</initializer>
         <briefdescription>
         </briefdescription>
@@ -32,13 +34,14 @@
         </inbodydescription>
         <location file="libraries/protocol/include/graphene/protocol/vesting.hpp" line="42" column="26" bodyfile="libraries/protocol/include/graphene/protocol/vesting.hpp" bodystart="42" bodyend="-1"/>
       </memberdef>
-      </sectiondef>
-      <sectiondef kind="public-func">
+    </sectiondef>
+    <sectiondef kind="public-func">
       <memberdef kind="function" id="structgraphene_1_1protocol_1_1cdd__vesting__policy__initializer_1a33514db1234da04562a9648e50264da7" prot="public" static="no" const="no" explicit="no" inline="yes" virt="non-virtual">
         <type></type>
         <definition>graphene::protocol::cdd_vesting_policy_initializer::cdd_vesting_policy_initializer</definition>
         <argsstring>(uint32_t vest_sec=0, fc::time_point_sec sc=fc::time_point_sec())</argsstring>
         <name>cdd_vesting_policy_initializer</name>
+        <qualifiedname>graphene::protocol::cdd_vesting_policy_initializer::cdd_vesting_policy_initializer</qualifiedname>
         <param>
           <type>uint32_t</type>
           <declname>vest_sec</declname>
@@ -57,7 +60,7 @@
         </inbodydescription>
         <location file="libraries/protocol/include/graphene/protocol/vesting.hpp" line="43" column="7" bodyfile="libraries/protocol/include/graphene/protocol/vesting.hpp" bodystart="43" bodyend="43"/>
       </memberdef>
-      </sectiondef>
+    </sectiondef>
     <briefdescription>
     </briefdescription>
     <detaileddescription>
@@ -75,7 +78,7 @@
         </childnode>
       </node>
     </collaborationgraph>
-    <location file="libraries/protocol/include/graphene/protocol/vesting.hpp" line="39" column="1" bodyfile="libraries/protocol/include/graphene/protocol/vesting.hpp" bodystart="38" bodyend="44"/>
+    <location file="libraries/protocol/include/graphene/protocol/vesting.hpp" line="38" column="4" bodyfile="libraries/protocol/include/graphene/protocol/vesting.hpp" bodystart="39" bodyend="44"/>
     <listofallmembers>
       <member refid="structgraphene_1_1protocol_1_1cdd__vesting__policy__initializer_1a33514db1234da04562a9648e50264da7" prot="public" virt="non-virtual"><scope>graphene::protocol::cdd_vesting_policy_initializer</scope><name>cdd_vesting_policy_initializer</name></member>
       <member refid="structgraphene_1_1protocol_1_1cdd__vesting__policy__initializer_1aacfc89ff34bafa9811da6ac33f41c32d" prot="public" virt="non-virtual"><scope>graphene::protocol::cdd_vesting_policy_initializer</scope><name>start_claim</name></member>

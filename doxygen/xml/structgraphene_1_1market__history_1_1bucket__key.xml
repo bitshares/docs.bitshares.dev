@@ -1,14 +1,15 @@
 <?xml version='1.0' encoding='UTF-8' standalone='no'?>
-<doxygen xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="compound.xsd" version="1.8.17">
+<doxygen xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="compound.xsd" version="1.9.8" xml:lang="en-US">
   <compounddef id="structgraphene_1_1market__history_1_1bucket__key" kind="struct" language="C++" prot="public">
     <compoundname>graphene::market_history::bucket_key</compoundname>
     <includes refid="market__history__plugin_8hpp" local="no">market_history_plugin.hpp</includes>
-      <sectiondef kind="public-attrib">
+    <sectiondef kind="public-attrib">
       <memberdef kind="variable" id="structgraphene_1_1market__history_1_1bucket__key_1aa7ba541744cec480750b8ffe3041e96e" prot="public" static="no" mutable="no">
         <type>asset_id_type</type>
         <definition>asset_id_type graphene::market_history::bucket_key::base</definition>
         <argsstring></argsstring>
         <name>base</name>
+        <qualifiedname>graphene::market_history::bucket_key::base</qualifiedname>
         <briefdescription>
         </briefdescription>
         <detaileddescription>
@@ -22,6 +23,7 @@
         <definition>asset_id_type graphene::market_history::bucket_key::quote</definition>
         <argsstring></argsstring>
         <name>quote</name>
+        <qualifiedname>graphene::market_history::bucket_key::quote</qualifiedname>
         <briefdescription>
         </briefdescription>
         <detaileddescription>
@@ -35,6 +37,7 @@
         <definition>uint32_t graphene::market_history::bucket_key::seconds</definition>
         <argsstring></argsstring>
         <name>seconds</name>
+        <qualifiedname>graphene::market_history::bucket_key::seconds</qualifiedname>
         <initializer>= 0</initializer>
         <briefdescription>
         </briefdescription>
@@ -49,6 +52,7 @@
         <definition>fc::time_point_sec graphene::market_history::bucket_key::open</definition>
         <argsstring></argsstring>
         <name>open</name>
+        <qualifiedname>graphene::market_history::bucket_key::open</qualifiedname>
         <briefdescription>
         </briefdescription>
         <detaileddescription>
@@ -57,13 +61,14 @@
         </inbodydescription>
         <location file="libraries/plugins/market_history/include/graphene/market_history/market_history_plugin.hpp" line="73" column="23" bodyfile="libraries/plugins/market_history/include/graphene/market_history/market_history_plugin.hpp" bodystart="73" bodyend="-1"/>
       </memberdef>
-      </sectiondef>
-      <sectiondef kind="public-func">
+    </sectiondef>
+    <sectiondef kind="public-func">
       <memberdef kind="function" id="structgraphene_1_1market__history_1_1bucket__key_1aa0dc0aa0ec5fcb898be7257f9781ef66" prot="public" static="no" const="no" explicit="no" inline="yes" virt="non-virtual">
         <type></type>
         <definition>graphene::market_history::bucket_key::bucket_key</definition>
         <argsstring>(asset_id_type a, asset_id_type b, uint32_t s, fc::time_point_sec o)</argsstring>
         <name>bucket_key</name>
+        <qualifiedname>graphene::market_history::bucket_key::bucket_key</qualifiedname>
         <param>
           <type>asset_id_type</type>
           <declname>a</declname>
@@ -93,6 +98,7 @@
         <definition>graphene::market_history::bucket_key::bucket_key</definition>
         <argsstring>()</argsstring>
         <name>bucket_key</name>
+        <qualifiedname>graphene::market_history::bucket_key::bucket_key</qualifiedname>
         <briefdescription>
         </briefdescription>
         <detaileddescription>
@@ -101,13 +107,14 @@
         </inbodydescription>
         <location file="libraries/plugins/market_history/include/graphene/market_history/market_history_plugin.hpp" line="68" column="4" bodyfile="libraries/plugins/market_history/include/graphene/market_history/market_history_plugin.hpp" bodystart="68" bodyend="68"/>
       </memberdef>
-      </sectiondef>
-      <sectiondef kind="friend">
+    </sectiondef>
+    <sectiondef kind="friend">
       <memberdef kind="friend" id="structgraphene_1_1market__history_1_1bucket__key_1acc0efe5a0078c2982575b606d3c70f4b" prot="public" static="no" const="no" explicit="no" inline="yes" virt="non-virtual">
-        <type>friend bool</type>
+        <type>bool</type>
         <definition>bool operator&lt;</definition>
         <argsstring>(const bucket_key &amp;a, const bucket_key &amp;b)</argsstring>
         <name>operator&lt;</name>
+        <qualifiedname>graphene::market_history::bucket_key::operator&lt;</qualifiedname>
         <param>
           <type>const <ref refid="structgraphene_1_1market__history_1_1bucket__key" kindref="compound">bucket_key</ref> &amp;</type>
           <declname>a</declname>
@@ -125,10 +132,11 @@
         <location file="libraries/plugins/market_history/include/graphene/market_history/market_history_plugin.hpp" line="75" column="11" bodyfile="libraries/plugins/market_history/include/graphene/market_history/market_history_plugin.hpp" bodystart="75" bodyend="78"/>
       </memberdef>
       <memberdef kind="friend" id="structgraphene_1_1market__history_1_1bucket__key_1ab74f221f47ce940e8168b0828261671c" prot="public" static="no" const="no" explicit="no" inline="yes" virt="non-virtual">
-        <type>friend bool</type>
+        <type>bool</type>
         <definition>bool operator==</definition>
         <argsstring>(const bucket_key &amp;a, const bucket_key &amp;b)</argsstring>
         <name>operator==</name>
+        <qualifiedname>graphene::market_history::bucket_key::operator==</qualifiedname>
         <param>
           <type>const <ref refid="structgraphene_1_1market__history_1_1bucket__key" kindref="compound">bucket_key</ref> &amp;</type>
           <declname>a</declname>
@@ -145,12 +153,16 @@
         </inbodydescription>
         <location file="libraries/plugins/market_history/include/graphene/market_history/market_history_plugin.hpp" line="79" column="16" bodyfile="libraries/plugins/market_history/include/graphene/market_history/market_history_plugin.hpp" bodystart="79" bodyend="82"/>
       </memberdef>
-      </sectiondef>
+    </sectiondef>
     <briefdescription>
     </briefdescription>
     <detaileddescription>
     </detaileddescription>
     <collaborationgraph>
+      <node id="2">
+        <label>fc::time_point_sec</label>
+        <link refid="classfc_1_1time__point__sec"/>
+      </node>
       <node id="1">
         <label>graphene::market_history::bucket_key</label>
         <link refid="structgraphene_1_1market__history_1_1bucket__key"/>
@@ -158,12 +170,8 @@
           <edgelabel>open</edgelabel>
         </childnode>
       </node>
-      <node id="2">
-        <label>fc::time_point_sec</label>
-        <link refid="classfc_1_1time__point__sec"/>
-      </node>
     </collaborationgraph>
-    <location file="libraries/plugins/market_history/include/graphene/market_history/market_history_plugin.hpp" line="65" column="1" bodyfile="libraries/plugins/market_history/include/graphene/market_history/market_history_plugin.hpp" bodystart="64" bodyend="83"/>
+    <location file="libraries/plugins/market_history/include/graphene/market_history/market_history_plugin.hpp" line="64" column="1" bodyfile="libraries/plugins/market_history/include/graphene/market_history/market_history_plugin.hpp" bodystart="65" bodyend="83"/>
     <listofallmembers>
       <member refid="structgraphene_1_1market__history_1_1bucket__key_1aa7ba541744cec480750b8ffe3041e96e" prot="public" virt="non-virtual"><scope>graphene::market_history::bucket_key</scope><name>base</name></member>
       <member refid="structgraphene_1_1market__history_1_1bucket__key_1aa0dc0aa0ec5fcb898be7257f9781ef66" prot="public" virt="non-virtual"><scope>graphene::market_history::bucket_key</scope><name>bucket_key</name></member>

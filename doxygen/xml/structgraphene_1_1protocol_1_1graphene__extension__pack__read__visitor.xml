@@ -1,5 +1,5 @@
 <?xml version='1.0' encoding='UTF-8' standalone='no'?>
-<doxygen xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="compound.xsd" version="1.8.17">
+<doxygen xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="compound.xsd" version="1.9.8" xml:lang="en-US">
   <compounddef id="structgraphene_1_1protocol_1_1graphene__extension__pack__read__visitor" kind="struct" language="C++" prot="public">
     <compoundname>graphene::protocol::graphene_extension_pack_read_visitor</compoundname>
     <includes refid="ext_8hpp" local="no">ext.hpp</includes>
@@ -11,12 +11,13 @@
         <type>typename T</type>
       </param>
     </templateparamlist>
-      <sectiondef kind="public-attrib">
+    <sectiondef kind="public-attrib">
       <memberdef kind="variable" id="structgraphene_1_1protocol_1_1graphene__extension__pack__read__visitor_1a4c0a8ed4a9684381c51e38462d3122c5" prot="public" static="no" mutable="no">
         <type>Stream &amp;</type>
         <definition>Stream&amp; graphene::protocol::graphene_extension_pack_read_visitor&lt; Stream, T &gt;::stream</definition>
         <argsstring></argsstring>
         <name>stream</name>
+        <qualifiedname>graphene::protocol::graphene_extension_pack_read_visitor::stream</qualifiedname>
         <briefdescription>
         </briefdescription>
         <detaileddescription>
@@ -30,6 +31,7 @@
         <definition>const T&amp; graphene::protocol::graphene_extension_pack_read_visitor&lt; Stream, T &gt;::value</definition>
         <argsstring></argsstring>
         <name>value</name>
+        <qualifiedname>graphene::protocol::graphene_extension_pack_read_visitor::value</qualifiedname>
         <briefdescription>
         </briefdescription>
         <detaileddescription>
@@ -43,6 +45,7 @@
         <definition>uint32_t graphene::protocol::graphene_extension_pack_read_visitor&lt; Stream, T &gt;::which</definition>
         <argsstring></argsstring>
         <name>which</name>
+        <qualifiedname>graphene::protocol::graphene_extension_pack_read_visitor::which</qualifiedname>
         <initializer>= 0</initializer>
         <briefdescription>
         </briefdescription>
@@ -57,6 +60,7 @@
         <definition>const uint32_t graphene::protocol::graphene_extension_pack_read_visitor&lt; Stream, T &gt;::max_depth</definition>
         <argsstring></argsstring>
         <name>max_depth</name>
+        <qualifiedname>graphene::protocol::graphene_extension_pack_read_visitor::max_depth</qualifiedname>
         <briefdescription>
         </briefdescription>
         <detaileddescription>
@@ -65,13 +69,14 @@
         </inbodydescription>
         <location file="libraries/protocol/include/graphene/protocol/ext.hpp" line="81" column="19" bodyfile="libraries/protocol/include/graphene/protocol/ext.hpp" bodystart="81" bodyend="-1"/>
       </memberdef>
-      </sectiondef>
-      <sectiondef kind="public-func">
+    </sectiondef>
+    <sectiondef kind="public-func">
       <memberdef kind="function" id="structgraphene_1_1protocol_1_1graphene__extension__pack__read__visitor_1aff9e527c7ad8d667e92f27e8d272e49c" prot="public" static="no" const="no" explicit="no" inline="yes" virt="non-virtual">
         <type></type>
         <definition>graphene::protocol::graphene_extension_pack_read_visitor&lt; Stream, T &gt;::graphene_extension_pack_read_visitor</definition>
         <argsstring>(Stream &amp;s, const T &amp;v, uint32_t _max_depth)</argsstring>
         <name>graphene_extension_pack_read_visitor</name>
+        <qualifiedname>graphene::protocol::graphene_extension_pack_read_visitor::graphene_extension_pack_read_visitor</qualifiedname>
         <param>
           <type>Stream &amp;</type>
           <declname>s</declname>
@@ -110,6 +115,7 @@
         <definition>void graphene::protocol::graphene_extension_pack_read_visitor&lt; Stream, T &gt;::operator()</definition>
         <argsstring>(const char *name) const</argsstring>
         <name>operator()</name>
+        <qualifiedname>graphene::protocol::graphene_extension_pack_read_visitor::operator()</qualifiedname>
         <param>
           <type>const char *</type>
           <declname>name</declname>
@@ -122,12 +128,12 @@
         </inbodydescription>
         <location file="libraries/protocol/include/graphene/protocol/ext.hpp" line="68" column="9" bodyfile="libraries/protocol/include/graphene/protocol/ext.hpp" bodystart="68" bodyend="76"/>
       </memberdef>
-      </sectiondef>
+    </sectiondef>
     <briefdescription>
     </briefdescription>
     <detaileddescription>
     </detaileddescription>
-    <location file="libraries/protocol/include/graphene/protocol/ext.hpp" line="60" column="1" bodyfile="libraries/protocol/include/graphene/protocol/ext.hpp" bodystart="59" bodyend="82"/>
+    <location file="libraries/protocol/include/graphene/protocol/ext.hpp" line="59" column="1" bodyfile="libraries/protocol/include/graphene/protocol/ext.hpp" bodystart="60" bodyend="82"/>
     <listofallmembers>
       <member refid="structgraphene_1_1protocol_1_1graphene__extension__pack__read__visitor_1aff9e527c7ad8d667e92f27e8d272e49c" prot="public" virt="non-virtual"><scope>graphene::protocol::graphene_extension_pack_read_visitor</scope><name>graphene_extension_pack_read_visitor</name></member>
       <member refid="structgraphene_1_1protocol_1_1graphene__extension__pack__read__visitor_1a2140fe7d26e477a6133fa7535b5645cf" prot="public" virt="non-virtual"><scope>graphene::protocol::graphene_extension_pack_read_visitor</scope><name>max_depth</name></member>

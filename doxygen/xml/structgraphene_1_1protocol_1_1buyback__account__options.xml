@@ -1,14 +1,15 @@
 <?xml version='1.0' encoding='UTF-8' standalone='no'?>
-<doxygen xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="compound.xsd" version="1.8.17">
+<doxygen xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="compound.xsd" version="1.9.8" xml:lang="en-US">
   <compounddef id="structgraphene_1_1protocol_1_1buyback__account__options" kind="struct" language="C++" prot="public">
     <compoundname>graphene::protocol::buyback_account_options</compoundname>
     <includes refid="protocol_2include_2graphene_2protocol_2buyback_8hpp" local="no">buyback.hpp</includes>
-      <sectiondef kind="public-attrib">
+    <sectiondef kind="public-attrib">
       <memberdef kind="variable" id="structgraphene_1_1protocol_1_1buyback__account__options_1a67742b177d0393200a323a8df992b82d" prot="public" static="no" mutable="no">
         <type>asset_id_type</type>
         <definition>asset_id_type graphene::protocol::buyback_account_options::asset_to_buy</definition>
         <argsstring></argsstring>
         <name>asset_to_buy</name>
+        <qualifiedname>graphene::protocol::buyback_account_options::asset_to_buy</qualifiedname>
         <briefdescription>
         </briefdescription>
         <detaileddescription>
@@ -23,6 +24,7 @@
         <definition>account_id_type graphene::protocol::buyback_account_options::asset_to_buy_issuer</definition>
         <argsstring></argsstring>
         <name>asset_to_buy_issuer</name>
+        <qualifiedname>graphene::protocol::buyback_account_options::asset_to_buy_issuer</qualifiedname>
         <briefdescription>
         </briefdescription>
         <detaileddescription>
@@ -37,6 +39,7 @@
         <definition>flat_set&lt; asset_id_type &gt; graphene::protocol::buyback_account_options::markets</definition>
         <argsstring></argsstring>
         <name>markets</name>
+        <qualifiedname>graphene::protocol::buyback_account_options::markets</qualifiedname>
         <briefdescription>
         </briefdescription>
         <detaileddescription>
@@ -46,30 +49,30 @@
         </inbodydescription>
         <location file="libraries/protocol/include/graphene/protocol/buyback.hpp" line="47" column="13" bodyfile="libraries/protocol/include/graphene/protocol/buyback.hpp" bodystart="47" bodyend="-1"/>
       </memberdef>
-      </sectiondef>
+    </sectiondef>
     <briefdescription>
     </briefdescription>
     <detaileddescription>
     </detaileddescription>
     <collaborationgraph>
-      <node id="2">
+      <node id="3">
         <label>flat_set&lt; asset_id_type &gt;</label>
+      </node>
+      <node id="2">
+        <label>account_id_type</label>
       </node>
       <node id="1">
         <label>graphene::protocol::buyback_account_options</label>
         <link refid="structgraphene_1_1protocol_1_1buyback__account__options"/>
         <childnode refid="2" relation="usage">
-          <edgelabel>markets</edgelabel>
-        </childnode>
-        <childnode refid="3" relation="usage">
           <edgelabel>asset_to_buy_issuer</edgelabel>
         </childnode>
-      </node>
-      <node id="3">
-        <label>account_id_type</label>
+        <childnode refid="3" relation="usage">
+          <edgelabel>markets</edgelabel>
+        </childnode>
       </node>
     </collaborationgraph>
-    <location file="libraries/protocol/include/graphene/protocol/buyback.hpp" line="31" column="1" bodyfile="libraries/protocol/include/graphene/protocol/buyback.hpp" bodystart="30" bodyend="48"/>
+    <location file="libraries/protocol/include/graphene/protocol/buyback.hpp" line="30" column="1" bodyfile="libraries/protocol/include/graphene/protocol/buyback.hpp" bodystart="31" bodyend="48"/>
     <listofallmembers>
       <member refid="structgraphene_1_1protocol_1_1buyback__account__options_1a67742b177d0393200a323a8df992b82d" prot="public" virt="non-virtual"><scope>graphene::protocol::buyback_account_options</scope><name>asset_to_buy</name></member>
       <member refid="structgraphene_1_1protocol_1_1buyback__account__options_1ad7260ea4ba8516a8e8d4ef300ad20ca4" prot="public" virt="non-virtual"><scope>graphene::protocol::buyback_account_options</scope><name>asset_to_buy_issuer</name></member>

@@ -1,29 +1,31 @@
 <?xml version='1.0' encoding='UTF-8' standalone='no'?>
-<doxygen xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="compound.xsd" version="1.8.17">
+<doxygen xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="compound.xsd" version="1.9.8" xml:lang="en-US">
   <compounddef id="classgraphene_1_1app_1_1network__node__api" kind="class" language="C++" prot="public">
     <compoundname>graphene::app::network_node_api</compoundname>
     <includes refid="app_2include_2graphene_2app_2api_8hpp" local="no">api.hpp</includes>
-      <sectiondef kind="private-attrib">
+    <sectiondef kind="private-attrib">
       <memberdef kind="variable" id="classgraphene_1_1app_1_1network__node__api_1aad4d3f8120878e826275d7e80ea84958" prot="private" static="no" mutable="no">
         <type><ref refid="classgraphene_1_1app_1_1application" kindref="compound">application</ref> &amp;</type>
         <definition>application&amp; graphene::app::network_node_api::_app</definition>
         <argsstring></argsstring>
         <name>_app</name>
+        <qualifiedname>graphene::app::network_node_api::_app</qualifiedname>
         <briefdescription>
         </briefdescription>
         <detaileddescription>
         </detaileddescription>
         <inbodydescription>
         </inbodydescription>
-        <location file="libraries/app/include/graphene/app/api.hpp" line="433" column="22" bodyfile="libraries/app/include/graphene/app/api.hpp" bodystart="433" bodyend="-1"/>
+        <location file="libraries/app/include/graphene/app/api.hpp" line="486" column="22" bodyfile="libraries/app/include/graphene/app/api.hpp" bodystart="486" bodyend="-1"/>
       </memberdef>
-      </sectiondef>
-      <sectiondef kind="public-func">
+    </sectiondef>
+    <sectiondef kind="public-func">
       <memberdef kind="function" id="classgraphene_1_1app_1_1network__node__api_1a18a99d65a8cde46d13c1efd24c229c9f" prot="public" static="no" const="no" explicit="yes" inline="no" virt="non-virtual">
         <type></type>
         <definition>graphene::app::network_node_api::network_node_api</definition>
         <argsstring>(application &amp;a)</argsstring>
         <name>network_node_api</name>
+        <qualifiedname>graphene::app::network_node_api::network_node_api</qualifiedname>
         <param>
           <type><ref refid="classgraphene_1_1app_1_1application" kindref="compound">application</ref> &amp;</type>
           <declname>a</declname>
@@ -34,13 +36,14 @@
         </detaileddescription>
         <inbodydescription>
         </inbodydescription>
-        <location file="libraries/app/include/graphene/app/api.hpp" line="396" column="19" bodyfile="libraries/app/api.cpp" bodystart="198" bodyend="201"/>
+        <location file="libraries/app/include/graphene/app/api.hpp" line="449" column="19" bodyfile="libraries/app/api.cpp" bodystart="367" bodyend="370"/>
       </memberdef>
       <memberdef kind="function" id="classgraphene_1_1app_1_1network__node__api_1af09c45f0da303b1761815e9b78d96cdd" prot="public" static="no" const="yes" explicit="no" inline="no" virt="non-virtual">
         <type><ref refid="classfc_1_1variant__object" kindref="compound">fc::variant_object</ref></type>
         <definition>fc::variant_object graphene::app::network_node_api::get_info</definition>
         <argsstring>() const</argsstring>
         <name>get_info</name>
+        <qualifiedname>graphene::app::network_node_api::get_info</qualifiedname>
         <briefdescription>
 <para>Return general network information, such as p2p port. </para>
         </briefdescription>
@@ -48,13 +51,14 @@
         </detaileddescription>
         <inbodydescription>
         </inbodydescription>
-        <location file="libraries/app/include/graphene/app/api.hpp" line="401" column="29" bodyfile="libraries/app/api.cpp" bodystart="203" bodyend="209"/>
+        <location file="libraries/app/include/graphene/app/api.hpp" line="454" column="29" bodyfile="libraries/app/api.cpp" bodystart="372" bodyend="378"/>
       </memberdef>
       <memberdef kind="function" id="classgraphene_1_1app_1_1network__node__api_1acb792c2b97e1775236b5001a94ddbaa0" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
         <type>void</type>
         <definition>void graphene::app::network_node_api::add_node</definition>
         <argsstring>(const fc::ip::endpoint &amp;ep)</argsstring>
         <name>add_node</name>
+        <qualifiedname>graphene::app::network_node_api::add_node</qualifiedname>
         <param>
           <type>const <ref refid="classfc_1_1ip_1_1endpoint" kindref="compound">fc::ip::endpoint</ref> &amp;</type>
           <declname>ep</declname>
@@ -76,13 +80,14 @@
         </detaileddescription>
         <inbodydescription>
         </inbodydescription>
-        <location file="libraries/app/include/graphene/app/api.hpp" line="407" column="15" bodyfile="libraries/app/api.cpp" bodystart="211" bodyend="215"/>
+        <location file="libraries/app/include/graphene/app/api.hpp" line="460" column="15" bodyfile="libraries/app/api.cpp" bodystart="380" bodyend="384"/>
       </memberdef>
       <memberdef kind="function" id="classgraphene_1_1app_1_1network__node__api_1a51d790218d644c98e1d4814f47355f73" prot="public" static="no" const="yes" explicit="no" inline="no" virt="non-virtual">
         <type>std::vector&lt; <ref refid="structgraphene_1_1net_1_1peer__status" kindref="compound">net::peer_status</ref> &gt;</type>
         <definition>std::vector&lt; net::peer_status &gt; graphene::app::network_node_api::get_connected_peers</definition>
         <argsstring>() const</argsstring>
         <name>get_connected_peers</name>
+        <qualifiedname>graphene::app::network_node_api::get_connected_peers</qualifiedname>
         <briefdescription>
 <para>Get status of all current connections to peers. </para>
         </briefdescription>
@@ -90,13 +95,14 @@
         </detaileddescription>
         <inbodydescription>
         </inbodydescription>
-        <location file="libraries/app/include/graphene/app/api.hpp" line="412" column="22" bodyfile="libraries/app/api.cpp" bodystart="217" bodyend="222"/>
+        <location file="libraries/app/include/graphene/app/api.hpp" line="465" column="22" bodyfile="libraries/app/api.cpp" bodystart="386" bodyend="391"/>
       </memberdef>
       <memberdef kind="function" id="classgraphene_1_1app_1_1network__node__api_1aaedf38f658a7672bec04dcc0910f7220" prot="public" static="no" const="yes" explicit="no" inline="no" virt="non-virtual">
         <type><ref refid="classfc_1_1variant__object" kindref="compound">fc::variant_object</ref></type>
         <definition>fc::variant_object graphene::app::network_node_api::get_advanced_node_parameters</definition>
         <argsstring>() const</argsstring>
         <name>get_advanced_node_parameters</name>
+        <qualifiedname>graphene::app::network_node_api::get_advanced_node_parameters</qualifiedname>
         <briefdescription>
 <para>Get advanced node parameters, such as desired and max number of connections. </para>
         </briefdescription>
@@ -104,13 +110,14 @@
         </detaileddescription>
         <inbodydescription>
         </inbodydescription>
-        <location file="libraries/app/include/graphene/app/api.hpp" line="418" column="29" bodyfile="libraries/app/api.cpp" bodystart="231" bodyend="235"/>
+        <location file="libraries/app/include/graphene/app/api.hpp" line="471" column="29" bodyfile="libraries/app/api.cpp" bodystart="400" bodyend="404"/>
       </memberdef>
       <memberdef kind="function" id="classgraphene_1_1app_1_1network__node__api_1a59eb5a747b02c2b7c7f08462338a6805" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
         <type>void</type>
         <definition>void graphene::app::network_node_api::set_advanced_node_parameters</definition>
         <argsstring>(const fc::variant_object &amp;params)</argsstring>
         <name>set_advanced_node_parameters</name>
+        <qualifiedname>graphene::app::network_node_api::set_advanced_node_parameters</qualifiedname>
         <param>
           <type>const <ref refid="classfc_1_1variant__object" kindref="compound">fc::variant_object</ref> &amp;</type>
           <declname>params</declname>
@@ -132,13 +139,14 @@
         </detaileddescription>
         <inbodydescription>
         </inbodydescription>
-        <location file="libraries/app/include/graphene/app/api.hpp" line="425" column="15" bodyfile="libraries/app/api.cpp" bodystart="237" bodyend="241"/>
+        <location file="libraries/app/include/graphene/app/api.hpp" line="478" column="15" bodyfile="libraries/app/api.cpp" bodystart="406" bodyend="410"/>
       </memberdef>
       <memberdef kind="function" id="classgraphene_1_1app_1_1network__node__api_1a88cab8ab6baa332bf60648457cf32466" prot="public" static="no" const="yes" explicit="no" inline="no" virt="non-virtual">
         <type>std::vector&lt; <ref refid="structgraphene_1_1net_1_1potential__peer__record" kindref="compound">net::potential_peer_record</ref> &gt;</type>
         <definition>std::vector&lt; net::potential_peer_record &gt; graphene::app::network_node_api::get_potential_peers</definition>
         <argsstring>() const</argsstring>
         <name>get_potential_peers</name>
+        <qualifiedname>graphene::app::network_node_api::get_potential_peers</qualifiedname>
         <briefdescription>
 <para>Return list of potential peers. </para>
         </briefdescription>
@@ -146,15 +154,15 @@
         </detaileddescription>
         <inbodydescription>
         </inbodydescription>
-        <location file="libraries/app/include/graphene/app/api.hpp" line="430" column="22" bodyfile="libraries/app/api.cpp" bodystart="224" bodyend="229"/>
+        <location file="libraries/app/include/graphene/app/api.hpp" line="483" column="22" bodyfile="libraries/app/api.cpp" bodystart="393" bodyend="398"/>
       </memberdef>
-      </sectiondef>
+    </sectiondef>
     <briefdescription>
 <para>The <ref refid="classgraphene_1_1app_1_1network__node__api" kindref="compound">network_node_api</ref> class allows maintenance of p2p connections. </para>
     </briefdescription>
     <detaileddescription>
     </detaileddescription>
-    <location file="libraries/app/include/graphene/app/api.hpp" line="394" column="1" bodyfile="libraries/app/include/graphene/app/api.hpp" bodystart="393" bodyend="434"/>
+    <location file="libraries/app/include/graphene/app/api.hpp" line="446" column="4" bodyfile="libraries/app/include/graphene/app/api.hpp" bodystart="447" bodyend="487"/>
     <listofallmembers>
       <member refid="classgraphene_1_1app_1_1network__node__api_1aad4d3f8120878e826275d7e80ea84958" prot="private" virt="non-virtual"><scope>graphene::app::network_node_api</scope><name>_app</name></member>
       <member refid="classgraphene_1_1app_1_1network__node__api_1acb792c2b97e1775236b5001a94ddbaa0" prot="public" virt="non-virtual"><scope>graphene::app::network_node_api</scope><name>add_node</name></member>

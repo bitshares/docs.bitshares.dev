@@ -1,5 +1,5 @@
 <?xml version='1.0' encoding='UTF-8' standalone='no'?>
-<doxygen xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="compound.xsd" version="1.8.17">
+<doxygen xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="compound.xsd" version="1.9.8" xml:lang="en-US">
   <compounddef id="structfc_1_1raw_1_1unpack__static__variant" kind="struct" language="C++" prot="public">
     <compoundname>fc::raw::unpack_static_variant</compoundname>
     <includes refid="raw_8hpp" local="no">raw.hpp</includes>
@@ -8,12 +8,13 @@
         <type>typename Stream</type>
       </param>
     </templateparamlist>
-      <sectiondef kind="public-type">
+    <sectiondef kind="public-type">
       <memberdef kind="typedef" id="structfc_1_1raw_1_1unpack__static__variant_1a16b708cb0a3955f157c8926c28b029f8" prot="public" static="no">
         <type>void</type>
         <definition>typedef void fc::raw::unpack_static_variant&lt; Stream &gt;::result_type</definition>
         <argsstring></argsstring>
         <name>result_type</name>
+        <qualifiedname>fc::raw::unpack_static_variant::result_type</qualifiedname>
         <briefdescription>
         </briefdescription>
         <detaileddescription>
@@ -22,13 +23,14 @@
         </inbodydescription>
         <location file="libraries/fc/include/fc/io/raw.hpp" line="869" column="20" bodyfile="libraries/fc/include/fc/io/raw.hpp" bodystart="869" bodyend="-1"/>
       </memberdef>
-      </sectiondef>
-      <sectiondef kind="public-attrib">
+    </sectiondef>
+    <sectiondef kind="public-attrib">
       <memberdef kind="variable" id="structfc_1_1raw_1_1unpack__static__variant_1a59df3b65e251bb7d4913d68d76170886" prot="public" static="no" mutable="no">
         <type>Stream &amp;</type>
         <definition>Stream&amp; fc::raw::unpack_static_variant&lt; Stream &gt;::stream</definition>
         <argsstring></argsstring>
         <name>stream</name>
+        <qualifiedname>fc::raw::unpack_static_variant::stream</qualifiedname>
         <briefdescription>
         </briefdescription>
         <detaileddescription>
@@ -42,6 +44,7 @@
         <definition>const uint32_t fc::raw::unpack_static_variant&lt; Stream &gt;::max_depth</definition>
         <argsstring></argsstring>
         <name>max_depth</name>
+        <qualifiedname>fc::raw::unpack_static_variant::max_depth</qualifiedname>
         <briefdescription>
         </briefdescription>
         <detaileddescription>
@@ -50,13 +53,14 @@
         </inbodydescription>
         <location file="libraries/fc/include/fc/io/raw.hpp" line="863" column="22" bodyfile="libraries/fc/include/fc/io/raw.hpp" bodystart="863" bodyend="-1"/>
       </memberdef>
-      </sectiondef>
-      <sectiondef kind="public-func">
+    </sectiondef>
+    <sectiondef kind="public-func">
       <memberdef kind="function" id="structfc_1_1raw_1_1unpack__static__variant_1ac2fd77a3399aa728075774b2c0d17487" prot="public" static="no" const="no" explicit="no" inline="yes" virt="non-virtual">
         <type></type>
         <definition>fc::raw::unpack_static_variant&lt; Stream &gt;::unpack_static_variant</definition>
         <argsstring>(Stream &amp;s, uint32_t _max_depth)</argsstring>
         <name>unpack_static_variant</name>
+        <qualifiedname>fc::raw::unpack_static_variant::unpack_static_variant</qualifiedname>
         <param>
           <type>Stream &amp;</type>
           <declname>s</declname>
@@ -83,6 +87,7 @@
         <definition>void fc::raw::unpack_static_variant&lt; Stream &gt;::operator()</definition>
         <argsstring>(T &amp;v) const</argsstring>
         <name>operator()</name>
+        <qualifiedname>fc::raw::unpack_static_variant::operator()</qualifiedname>
         <param>
           <type>T &amp;</type>
           <declname>v</declname>
@@ -95,12 +100,12 @@
         </inbodydescription>
         <location file="libraries/fc/include/fc/io/raw.hpp" line="870" column="23" bodyfile="libraries/fc/include/fc/io/raw.hpp" bodystart="870" bodyend="873"/>
       </memberdef>
-      </sectiondef>
+    </sectiondef>
     <briefdescription>
     </briefdescription>
     <detaileddescription>
     </detaileddescription>
-    <location file="libraries/fc/include/fc/io/raw.hpp" line="861" column="1" bodyfile="libraries/fc/include/fc/io/raw.hpp" bodystart="860" bodyend="874"/>
+    <location file="libraries/fc/include/fc/io/raw.hpp" line="860" column="4" bodyfile="libraries/fc/include/fc/io/raw.hpp" bodystart="861" bodyend="874"/>
     <listofallmembers>
       <member refid="structfc_1_1raw_1_1unpack__static__variant_1a5c7460bff52a6451796a88eb608221b2" prot="public" virt="non-virtual"><scope>fc::raw::unpack_static_variant</scope><name>max_depth</name></member>
       <member refid="structfc_1_1raw_1_1unpack__static__variant_1ae32fe99a9e9fb691b325a7f517fc8ca9" prot="public" virt="non-virtual"><scope>fc::raw::unpack_static_variant</scope><name>operator()</name></member>

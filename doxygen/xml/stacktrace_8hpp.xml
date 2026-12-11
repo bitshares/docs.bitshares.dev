@@ -1,5 +1,5 @@
 <?xml version='1.0' encoding='UTF-8' standalone='no'?>
-<doxygen xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="compound.xsd" version="1.8.17">
+<doxygen xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="compound.xsd" version="1.9.8" xml:lang="en-US">
   <compounddef id="stacktrace_8hpp" kind="file" language="C++">
     <compoundname>stacktrace.hpp</compoundname>
     <includes local="no">iostream</includes>
@@ -16,6 +16,24 @@
       </node>
     </incdepgraph>
     <invincdepgraph>
+      <node id="1">
+        <label>libraries/fc/include/fc/stacktrace.hpp</label>
+        <link refid="stacktrace_8hpp"/>
+        <childnode refid="2" relation="include">
+        </childnode>
+      </node>
+      <node id="3">
+        <label>libraries/fc/src/thread/mutex.cpp</label>
+        <link refid="mutex_8cpp"/>
+      </node>
+      <node id="4">
+        <label>libraries/fc/src/thread/non_preemptable_scope_check.cpp</label>
+        <link refid="non__preemptable__scope__check_8cpp"/>
+      </node>
+      <node id="5">
+        <label>libraries/fc/src/thread/thread.cpp</label>
+        <link refid="thread_8cpp"/>
+      </node>
       <node id="2">
         <label>libraries/fc/src/thread/thread_d.hpp</label>
         <link refid="thread__d_8hpp"/>
@@ -28,27 +46,9 @@
         <childnode refid="6" relation="include">
         </childnode>
       </node>
-      <node id="5">
-        <label>libraries/fc/src/thread/thread.cpp</label>
-        <link refid="thread_8cpp"/>
-      </node>
-      <node id="3">
-        <label>libraries/fc/src/thread/mutex.cpp</label>
-        <link refid="mutex_8cpp"/>
-      </node>
       <node id="6">
         <label>libraries/fc/src/thread/thread_specific.cpp</label>
         <link refid="thread__specific_8cpp"/>
-      </node>
-      <node id="1">
-        <label>libraries/fc/include/fc/stacktrace.hpp</label>
-        <link refid="stacktrace_8hpp"/>
-        <childnode refid="2" relation="include">
-        </childnode>
-      </node>
-      <node id="4">
-        <label>libraries/fc/src/thread/non_preemptable_scope_check.cpp</label>
-        <link refid="non__preemptable__scope__check_8cpp"/>
       </node>
     </invincdepgraph>
     <innernamespace refid="namespacefc">fc</innernamespace>

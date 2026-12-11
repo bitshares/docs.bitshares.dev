@@ -1,28 +1,30 @@
 <?xml version='1.0' encoding='UTF-8' standalone='no'?>
-<doxygen xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="compound.xsd" version="1.8.17">
+<doxygen xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="compound.xsd" version="1.9.8" xml:lang="en-US">
   <compounddef id="classgraphene_1_1wallet_1_1detail_1_1htlc__hash__to__string__visitor" kind="class" language="C++" prot="public">
     <compoundname>graphene::wallet::detail::htlc_hash_to_string_visitor</compoundname>
-      <sectiondef kind="public-type">
+    <sectiondef kind="public-type">
       <memberdef kind="typedef" id="classgraphene_1_1wallet_1_1detail_1_1htlc__hash__to__string__visitor_1a082d32d65679bf66f3a93b0c916de6da" prot="public" static="no">
         <type>std::string</type>
         <definition>typedef std::string graphene::wallet::detail::htlc_hash_to_string_visitor::result_type</definition>
         <argsstring></argsstring>
         <name>result_type</name>
+        <qualifiedname>graphene::wallet::detail::htlc_hash_to_string_visitor::result_type</qualifiedname>
         <briefdescription>
         </briefdescription>
         <detaileddescription>
         </detaileddescription>
         <inbodydescription>
         </inbodydescription>
-        <location file="libraries/wallet/operation_printer.cpp" line="34" column="24" bodyfile="libraries/wallet/operation_printer.cpp" bodystart="34" bodyend="-1"/>
+        <location file="libraries/wallet/operation_printer.cpp" line="36" column="24" bodyfile="libraries/wallet/operation_printer.cpp" bodystart="36" bodyend="-1"/>
       </memberdef>
-      </sectiondef>
-      <sectiondef kind="public-func">
+    </sectiondef>
+    <sectiondef kind="public-func">
       <memberdef kind="function" id="classgraphene_1_1wallet_1_1detail_1_1htlc__hash__to__string__visitor_1af91dce165da1479c113ee17537787441" prot="public" static="no" const="yes" explicit="no" inline="yes" virt="non-virtual">
         <type><ref refid="classgraphene_1_1wallet_1_1detail_1_1htlc__hash__to__string__visitor_1a082d32d65679bf66f3a93b0c916de6da" kindref="member">result_type</ref></type>
         <definition>result_type graphene::wallet::detail::htlc_hash_to_string_visitor::operator()</definition>
         <argsstring>(const fc::ripemd160 &amp;hash) const</argsstring>
         <name>operator()</name>
+        <qualifiedname>graphene::wallet::detail::htlc_hash_to_string_visitor::operator()</qualifiedname>
         <param>
           <type>const <ref refid="classfc_1_1ripemd160" kindref="compound">fc::ripemd160</ref> &amp;</type>
           <declname>hash</declname>
@@ -33,13 +35,14 @@
         </detaileddescription>
         <inbodydescription>
         </inbodydescription>
-        <location file="libraries/wallet/operation_printer.cpp" line="36" column="16" bodyfile="libraries/wallet/operation_printer.cpp" bodystart="36" bodyend="39"/>
+        <location file="libraries/wallet/operation_printer.cpp" line="38" column="16" bodyfile="libraries/wallet/operation_printer.cpp" bodystart="38" bodyend="41"/>
       </memberdef>
       <memberdef kind="function" id="classgraphene_1_1wallet_1_1detail_1_1htlc__hash__to__string__visitor_1aa9217809d03ba140fd9e88638f3d9954" prot="public" static="no" const="yes" explicit="no" inline="yes" virt="non-virtual">
         <type><ref refid="classgraphene_1_1wallet_1_1detail_1_1htlc__hash__to__string__visitor_1a082d32d65679bf66f3a93b0c916de6da" kindref="member">result_type</ref></type>
         <definition>result_type graphene::wallet::detail::htlc_hash_to_string_visitor::operator()</definition>
         <argsstring>(const fc::sha1 &amp;hash) const</argsstring>
         <name>operator()</name>
+        <qualifiedname>graphene::wallet::detail::htlc_hash_to_string_visitor::operator()</qualifiedname>
         <param>
           <type>const <ref refid="classfc_1_1sha1" kindref="compound">fc::sha1</ref> &amp;</type>
           <declname>hash</declname>
@@ -50,13 +53,14 @@
         </detaileddescription>
         <inbodydescription>
         </inbodydescription>
-        <location file="libraries/wallet/operation_printer.cpp" line="41" column="16" bodyfile="libraries/wallet/operation_printer.cpp" bodystart="41" bodyend="44"/>
+        <location file="libraries/wallet/operation_printer.cpp" line="43" column="16" bodyfile="libraries/wallet/operation_printer.cpp" bodystart="43" bodyend="46"/>
       </memberdef>
       <memberdef kind="function" id="classgraphene_1_1wallet_1_1detail_1_1htlc__hash__to__string__visitor_1a8215ba90874ca3cb7f483d062b11411b" prot="public" static="no" const="yes" explicit="no" inline="yes" virt="non-virtual">
         <type><ref refid="classgraphene_1_1wallet_1_1detail_1_1htlc__hash__to__string__visitor_1a082d32d65679bf66f3a93b0c916de6da" kindref="member">result_type</ref></type>
         <definition>result_type graphene::wallet::detail::htlc_hash_to_string_visitor::operator()</definition>
         <argsstring>(const fc::sha256 &amp;hash) const</argsstring>
         <name>operator()</name>
+        <qualifiedname>graphene::wallet::detail::htlc_hash_to_string_visitor::operator()</qualifiedname>
         <param>
           <type>const <ref refid="classfc_1_1sha256" kindref="compound">fc::sha256</ref> &amp;</type>
           <declname>hash</declname>
@@ -67,13 +71,14 @@
         </detaileddescription>
         <inbodydescription>
         </inbodydescription>
-        <location file="libraries/wallet/operation_printer.cpp" line="46" column="16" bodyfile="libraries/wallet/operation_printer.cpp" bodystart="46" bodyend="49"/>
+        <location file="libraries/wallet/operation_printer.cpp" line="48" column="16" bodyfile="libraries/wallet/operation_printer.cpp" bodystart="48" bodyend="51"/>
       </memberdef>
       <memberdef kind="function" id="classgraphene_1_1wallet_1_1detail_1_1htlc__hash__to__string__visitor_1a359bc8e6122491b135a77e187b42e033" prot="public" static="no" const="yes" explicit="no" inline="yes" virt="non-virtual">
         <type><ref refid="classgraphene_1_1wallet_1_1detail_1_1htlc__hash__to__string__visitor_1a082d32d65679bf66f3a93b0c916de6da" kindref="member">result_type</ref></type>
         <definition>result_type graphene::wallet::detail::htlc_hash_to_string_visitor::operator()</definition>
         <argsstring>(const fc::hash160 &amp;hash) const</argsstring>
         <name>operator()</name>
+        <qualifiedname>graphene::wallet::detail::htlc_hash_to_string_visitor::operator()</qualifiedname>
         <param>
           <type>const <ref refid="classfc_1_1hash160" kindref="compound">fc::hash160</ref> &amp;</type>
           <declname>hash</declname>
@@ -84,14 +89,14 @@
         </detaileddescription>
         <inbodydescription>
         </inbodydescription>
-        <location file="libraries/wallet/operation_printer.cpp" line="50" column="16" bodyfile="libraries/wallet/operation_printer.cpp" bodystart="50" bodyend="53"/>
+        <location file="libraries/wallet/operation_printer.cpp" line="52" column="16" bodyfile="libraries/wallet/operation_printer.cpp" bodystart="52" bodyend="55"/>
       </memberdef>
-      </sectiondef>
+    </sectiondef>
     <briefdescription>
     </briefdescription>
     <detaileddescription>
     </detaileddescription>
-    <location file="libraries/wallet/operation_printer.cpp" line="32" column="1" bodyfile="libraries/wallet/operation_printer.cpp" bodystart="31" bodyend="54"/>
+    <location file="libraries/wallet/operation_printer.cpp" line="33" column="1" bodyfile="libraries/wallet/operation_printer.cpp" bodystart="34" bodyend="56"/>
     <listofallmembers>
       <member refid="classgraphene_1_1wallet_1_1detail_1_1htlc__hash__to__string__visitor_1af91dce165da1479c113ee17537787441" prot="public" virt="non-virtual"><scope>graphene::wallet::detail::htlc_hash_to_string_visitor</scope><name>operator()</name></member>
       <member refid="classgraphene_1_1wallet_1_1detail_1_1htlc__hash__to__string__visitor_1aa9217809d03ba140fd9e88638f3d9954" prot="public" virt="non-virtual"><scope>graphene::wallet::detail::htlc_hash_to_string_visitor</scope><name>operator()</name></member>

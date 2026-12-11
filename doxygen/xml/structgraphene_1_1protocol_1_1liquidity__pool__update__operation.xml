@@ -1,16 +1,17 @@
 <?xml version='1.0' encoding='UTF-8' standalone='no'?>
-<doxygen xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="compound.xsd" version="1.8.17">
+<doxygen xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="compound.xsd" version="1.9.8" xml:lang="en-US">
   <compounddef id="structgraphene_1_1protocol_1_1liquidity__pool__update__operation" kind="struct" language="C++" prot="public">
     <compoundname>graphene::protocol::liquidity_pool_update_operation</compoundname>
     <basecompoundref refid="structgraphene_1_1protocol_1_1base__operation" prot="public" virt="non-virtual">graphene::protocol::base_operation</basecompoundref>
     <includes refid="liquidity__pool_8hpp" local="no">liquidity_pool.hpp</includes>
     <innerclass refid="structgraphene_1_1protocol_1_1liquidity__pool__update__operation_1_1fee__params__t" prot="public">graphene::protocol::liquidity_pool_update_operation::fee_params_t</innerclass>
-      <sectiondef kind="public-attrib">
+    <sectiondef kind="public-attrib">
       <memberdef kind="variable" id="structgraphene_1_1protocol_1_1liquidity__pool__update__operation_1aeccc7187794bd5d66c63da870af33ffe" prot="public" static="no" mutable="no">
         <type><ref refid="structgraphene_1_1protocol_1_1asset" kindref="compound">asset</ref></type>
         <definition>asset graphene::protocol::liquidity_pool_update_operation::fee</definition>
         <argsstring></argsstring>
         <name>fee</name>
+        <qualifiedname>graphene::protocol::liquidity_pool_update_operation::fee</qualifiedname>
         <briefdescription>
 <para>Operation fee. </para>
         </briefdescription>
@@ -25,6 +26,7 @@
         <definition>account_id_type graphene::protocol::liquidity_pool_update_operation::account</definition>
         <argsstring></argsstring>
         <name>account</name>
+        <qualifiedname>graphene::protocol::liquidity_pool_update_operation::account</qualifiedname>
         <briefdescription>
 <para>The account who owns the liquidity pool. </para>
         </briefdescription>
@@ -39,6 +41,7 @@
         <definition>liquidity_pool_id_type graphene::protocol::liquidity_pool_update_operation::pool</definition>
         <argsstring></argsstring>
         <name>pool</name>
+        <qualifiedname>graphene::protocol::liquidity_pool_update_operation::pool</qualifiedname>
         <briefdescription>
 <para>ID of the liquidity pool. </para>
         </briefdescription>
@@ -53,6 +56,7 @@
         <definition>optional&lt;uint16_t&gt; graphene::protocol::liquidity_pool_update_operation::taker_fee_percent</definition>
         <argsstring></argsstring>
         <name>taker_fee_percent</name>
+        <qualifiedname>graphene::protocol::liquidity_pool_update_operation::taker_fee_percent</qualifiedname>
         <briefdescription>
 <para>Taker fee percent. </para>
         </briefdescription>
@@ -67,6 +71,7 @@
         <definition>optional&lt;uint16_t&gt; graphene::protocol::liquidity_pool_update_operation::withdrawal_fee_percent</definition>
         <argsstring></argsstring>
         <name>withdrawal_fee_percent</name>
+        <qualifiedname>graphene::protocol::liquidity_pool_update_operation::withdrawal_fee_percent</qualifiedname>
         <briefdescription>
 <para>Withdrawal fee percent. </para>
         </briefdescription>
@@ -81,6 +86,7 @@
         <definition>extensions_type graphene::protocol::liquidity_pool_update_operation::extensions</definition>
         <argsstring></argsstring>
         <name>extensions</name>
+        <qualifiedname>graphene::protocol::liquidity_pool_update_operation::extensions</qualifiedname>
         <briefdescription>
 <para>Unused. Reserved for future use. </para>
         </briefdescription>
@@ -90,13 +96,14 @@
         </inbodydescription>
         <location file="libraries/protocol/include/graphene/protocol/liquidity_pool.hpp" line="84" column="23" bodyfile="libraries/protocol/include/graphene/protocol/liquidity_pool.hpp" bodystart="84" bodyend="-1"/>
       </memberdef>
-      </sectiondef>
-      <sectiondef kind="public-func">
+    </sectiondef>
+    <sectiondef kind="public-func">
       <memberdef kind="function" id="structgraphene_1_1protocol_1_1liquidity__pool__update__operation_1af7424a3bfd3956c3f2eeadffcf4322ea" prot="public" static="no" const="yes" explicit="no" inline="yes" virt="non-virtual">
         <type>account_id_type</type>
         <definition>account_id_type graphene::protocol::liquidity_pool_update_operation::fee_payer</definition>
         <argsstring>() const</argsstring>
         <name>fee_payer</name>
+        <qualifiedname>graphene::protocol::liquidity_pool_update_operation::fee_payer</qualifiedname>
         <briefdescription>
         </briefdescription>
         <detaileddescription>
@@ -110,6 +117,7 @@
         <definition>void graphene::protocol::liquidity_pool_update_operation::validate</definition>
         <argsstring>() const</argsstring>
         <name>validate</name>
+        <qualifiedname>graphene::protocol::liquidity_pool_update_operation::validate</qualifiedname>
         <reimplements refid="structgraphene_1_1protocol_1_1base__operation_1a23d617a6fa0921d3f5b51dd5167e7a29">validate</reimplements>
         <briefdescription>
         </briefdescription>
@@ -119,28 +127,42 @@
         </inbodydescription>
         <location file="libraries/protocol/include/graphene/protocol/liquidity_pool.hpp" line="87" column="23" bodyfile="libraries/protocol/liquidity_pool.cpp" bodystart="45" bodyend="53"/>
       </memberdef>
-      </sectiondef>
+    </sectiondef>
     <briefdescription>
 <para>Update a liquidity pool. </para>
     </briefdescription>
     <detaileddescription>
     </detaileddescription>
     <inheritancegraph>
+      <node id="2">
+        <label>graphene::protocol::base_operation</label>
+        <link refid="structgraphene_1_1protocol_1_1base__operation"/>
+      </node>
       <node id="1">
         <label>graphene::protocol::liquidity_pool_update_operation</label>
         <link refid="structgraphene_1_1protocol_1_1liquidity__pool__update__operation"/>
         <childnode refid="2" relation="public-inheritance">
         </childnode>
       </node>
+    </inheritancegraph>
+    <collaborationgraph>
+      <node id="5">
+        <label>fc::safe_base&lt; T, &gt;</label>
+        <link refid="structfc_1_1safe__base"/>
+      </node>
+      <node id="6">
+        <label>account_id_type</label>
+      </node>
+      <node id="3">
+        <label>graphene::protocol::asset</label>
+        <link refid="structgraphene_1_1protocol_1_1asset"/>
+        <childnode refid="4" relation="usage">
+          <edgelabel>amount</edgelabel>
+        </childnode>
+      </node>
       <node id="2">
         <label>graphene::protocol::base_operation</label>
         <link refid="structgraphene_1_1protocol_1_1base__operation"/>
-      </node>
-    </inheritancegraph>
-    <collaborationgraph>
-      <node id="6">
-        <label>fc::safe_base&lt; int64_t &gt;</label>
-        <link refid="structfc_1_1safe__base"/>
       </node>
       <node id="1">
         <label>graphene::protocol::liquidity_pool_update_operation</label>
@@ -148,42 +170,28 @@
         <childnode refid="2" relation="public-inheritance">
         </childnode>
         <childnode refid="3" relation="usage">
+          <edgelabel>fee</edgelabel>
+        </childnode>
+        <childnode refid="6" relation="usage">
+          <edgelabel>account</edgelabel>
+        </childnode>
+        <childnode refid="7" relation="usage">
           <edgelabel>taker_fee_percent</edgelabel>
           <edgelabel>withdrawal_fee_percent</edgelabel>
         </childnode>
-        <childnode refid="4" relation="usage">
-          <edgelabel>fee</edgelabel>
-        </childnode>
-        <childnode refid="7" relation="usage">
-          <edgelabel>account</edgelabel>
-        </childnode>
       </node>
       <node id="7">
-        <label>account_id_type</label>
-      </node>
-      <node id="5">
-        <label>fc::safe&lt; int64_t &gt;</label>
-        <link refid="structfc_1_1safe"/>
-        <childnode refid="6" relation="public-inheritance">
-        </childnode>
-      </node>
-      <node id="2">
-        <label>graphene::protocol::base_operation</label>
-        <link refid="structgraphene_1_1protocol_1_1base__operation"/>
-      </node>
-      <node id="4">
-        <label>graphene::protocol::asset</label>
-        <link refid="structgraphene_1_1protocol_1_1asset"/>
-        <childnode refid="5" relation="usage">
-          <edgelabel>amount</edgelabel>
-        </childnode>
-      </node>
-      <node id="3">
         <label>fc::optional&lt; uint16_t &gt;</label>
         <link refid="classfc_1_1optional"/>
       </node>
+      <node id="4">
+        <label>fc::safe&lt; int64_t &gt;</label>
+        <link refid="structfc_1_1safe"/>
+        <childnode refid="5" relation="public-inheritance">
+        </childnode>
+      </node>
     </collaborationgraph>
-    <location file="libraries/protocol/include/graphene/protocol/liquidity_pool.hpp" line="75" column="1" bodyfile="libraries/protocol/include/graphene/protocol/liquidity_pool.hpp" bodystart="74" bodyend="88"/>
+    <location file="libraries/protocol/include/graphene/protocol/liquidity_pool.hpp" line="74" column="4" bodyfile="libraries/protocol/include/graphene/protocol/liquidity_pool.hpp" bodystart="75" bodyend="88"/>
     <listofallmembers>
       <member refid="structgraphene_1_1protocol_1_1liquidity__pool__update__operation_1a5582188862f69b9d72b7f20e5f5c6238" prot="public" virt="non-virtual"><scope>graphene::protocol::liquidity_pool_update_operation</scope><name>account</name></member>
       <member refid="structgraphene_1_1protocol_1_1base__operation_1aaccb0fa71ee529cf62324baaa99988fe" prot="public" virt="non-virtual"><scope>graphene::protocol::liquidity_pool_update_operation</scope><name>calculate_data_fee</name></member>

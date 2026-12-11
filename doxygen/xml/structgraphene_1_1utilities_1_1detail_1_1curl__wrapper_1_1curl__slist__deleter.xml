@@ -1,0 +1,34 @@
+<?xml version='1.0' encoding='UTF-8' standalone='no'?>
+<doxygen xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="compound.xsd" version="1.9.8" xml:lang="en-US">
+  <compounddef id="structgraphene_1_1utilities_1_1detail_1_1curl__wrapper_1_1curl__slist__deleter" kind="struct" language="C++" prot="private">
+    <compoundname>graphene::utilities::detail::curl_wrapper::curl_slist_deleter</compoundname>
+    <sectiondef kind="public-func">
+      <memberdef kind="function" id="structgraphene_1_1utilities_1_1detail_1_1curl__wrapper_1_1curl__slist__deleter_1a70820ba47c04e71815d2a83100a9f4ed" prot="public" static="no" const="yes" explicit="no" inline="no" virt="non-virtual">
+        <type>void</type>
+        <definition>void graphene::utilities::detail::curl_wrapper::curl_slist_deleter::operator()</definition>
+        <argsstring>(curl_slist *slist) const</argsstring>
+        <name>operator()</name>
+        <qualifiedname>graphene::utilities::detail::curl_wrapper::curl_slist_deleter::operator()</qualifiedname>
+        <param>
+          <type>curl_slist *</type>
+          <declname>slist</declname>
+        </param>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="libraries/utilities/elasticsearch.cpp" line="96" column="12" bodyfile="libraries/utilities/elasticsearch.cpp" bodystart="168" bodyend="172"/>
+      </memberdef>
+    </sectiondef>
+    <briefdescription>
+    </briefdescription>
+    <detaileddescription>
+    </detaileddescription>
+    <location file="libraries/utilities/elasticsearch.cpp" line="94" column="4" bodyfile="libraries/utilities/elasticsearch.cpp" bodystart="95" bodyend="97"/>
+    <listofallmembers>
+      <member refid="structgraphene_1_1utilities_1_1detail_1_1curl__wrapper_1_1curl__slist__deleter_1a70820ba47c04e71815d2a83100a9f4ed" prot="public" virt="non-virtual"><scope>graphene::utilities::detail::curl_wrapper::curl_slist_deleter</scope><name>operator()</name></member>
+    </listofallmembers>
+  </compounddef>
+</doxygen>

@@ -1,14 +1,15 @@
 <?xml version='1.0' encoding='UTF-8' standalone='no'?>
-<doxygen xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="compound.xsd" version="1.8.17">
+<doxygen xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="compound.xsd" version="1.9.8" xml:lang="en-US">
   <compounddef id="classgraphene_1_1utilities_1_1es__client" kind="class" language="C++" prot="public">
     <compoundname>graphene::utilities::es_client</compoundname>
     <includes refid="elasticsearch_8hpp" local="no">elasticsearch.hpp</includes>
-      <sectiondef kind="public-static-attrib">
+    <sectiondef kind="public-static-attrib">
       <memberdef kind="variable" id="classgraphene_1_1utilities_1_1es__client_1a101060bdd861ab67bae57520e7b6d8c6" prot="public" static="yes" constexpr="yes" mutable="no">
         <type>constexpr size_t</type>
         <definition>constexpr size_t graphene::utilities::es_client::request_size_threshold</definition>
         <argsstring></argsstring>
         <name>request_size_threshold</name>
+        <qualifiedname>graphene::utilities::es_client::request_size_threshold</qualifiedname>
         <initializer>= 4 * 1024 * 1024</initializer>
         <briefdescription>
 <para>When doing bulk operations, call <ref refid="classgraphene_1_1utilities_1_1es__client_1a6457d8826be5ae401d49bd42bfc33d63" kindref="member">send_bulk</ref> when the approximate size of pending data reaches this value. </para>
@@ -17,56 +18,60 @@
         </detaileddescription>
         <inbodydescription>
         </inbodydescription>
-        <location file="libraries/utilities/include/graphene/utilities/elasticsearch.hpp" line="110" column="28" bodyfile="libraries/utilities/include/graphene/utilities/elasticsearch.hpp" bodystart="110" bodyend="-1"/>
+        <location file="libraries/utilities/include/graphene/utilities/elasticsearch.hpp" line="50" column="28" bodyfile="libraries/utilities/include/graphene/utilities/elasticsearch.hpp" bodystart="50" bodyend="-1"/>
       </memberdef>
-      </sectiondef>
-      <sectiondef kind="private-attrib">
+    </sectiondef>
+    <sectiondef kind="private-attrib">
       <memberdef kind="variable" id="classgraphene_1_1utilities_1_1es__client_1a75bd95d3aec5223c7e0e08a798ba8f4b" prot="private" static="no" mutable="no">
         <type>std::string</type>
         <definition>std::string graphene::utilities::es_client::base_url</definition>
         <argsstring></argsstring>
         <name>base_url</name>
+        <qualifiedname>graphene::utilities::es_client::base_url</qualifiedname>
         <briefdescription>
         </briefdescription>
         <detaileddescription>
         </detaileddescription>
         <inbodydescription>
         </inbodydescription>
-        <location file="libraries/utilities/include/graphene/utilities/elasticsearch.hpp" line="112" column="16" bodyfile="libraries/utilities/include/graphene/utilities/elasticsearch.hpp" bodystart="112" bodyend="-1"/>
+        <location file="libraries/utilities/include/graphene/utilities/elasticsearch.hpp" line="52" column="16" bodyfile="libraries/utilities/include/graphene/utilities/elasticsearch.hpp" bodystart="52" bodyend="-1"/>
       </memberdef>
       <memberdef kind="variable" id="classgraphene_1_1utilities_1_1es__client_1af665be55f5a09e7e0bfb62a220689bb2" prot="private" static="no" mutable="no">
         <type>std::string</type>
         <definition>std::string graphene::utilities::es_client::auth</definition>
         <argsstring></argsstring>
         <name>auth</name>
+        <qualifiedname>graphene::utilities::es_client::auth</qualifiedname>
         <briefdescription>
         </briefdescription>
         <detaileddescription>
         </detaileddescription>
         <inbodydescription>
         </inbodydescription>
-        <location file="libraries/utilities/include/graphene/utilities/elasticsearch.hpp" line="113" column="16" bodyfile="libraries/utilities/include/graphene/utilities/elasticsearch.hpp" bodystart="113" bodyend="-1"/>
+        <location file="libraries/utilities/include/graphene/utilities/elasticsearch.hpp" line="53" column="16" bodyfile="libraries/utilities/include/graphene/utilities/elasticsearch.hpp" bodystart="53" bodyend="-1"/>
       </memberdef>
-      <memberdef kind="variable" id="classgraphene_1_1utilities_1_1es__client_1aa15a49dfa841fcc6874d119abd5b1a81" prot="private" static="no" mutable="no">
-        <type><ref refid="classgraphene_1_1utilities_1_1curl__wrapper" kindref="compound">curl_wrapper</ref></type>
-        <definition>curl_wrapper graphene::utilities::es_client::curl</definition>
+      <memberdef kind="variable" id="classgraphene_1_1utilities_1_1es__client_1abf99d5239af26bef9d65739355c9569a" prot="private" static="no" mutable="no">
+        <type>std::shared_ptr&lt; <ref refid="classgraphene_1_1utilities_1_1detail_1_1es__client__impl" kindref="compound">detail::es_client_impl</ref> &gt;</type>
+        <definition>std::shared_ptr&lt;detail::es_client_impl&gt; graphene::utilities::es_client::my</definition>
         <argsstring></argsstring>
-        <name>curl</name>
+        <name>my</name>
+        <qualifiedname>graphene::utilities::es_client::my</qualifiedname>
         <briefdescription>
         </briefdescription>
         <detaileddescription>
         </detaileddescription>
         <inbodydescription>
         </inbodydescription>
-        <location file="libraries/utilities/include/graphene/utilities/elasticsearch.hpp" line="114" column="17" bodyfile="libraries/utilities/include/graphene/utilities/elasticsearch.hpp" bodystart="114" bodyend="-1"/>
+        <location file="libraries/utilities/include/graphene/utilities/elasticsearch.hpp" line="54" column="20" bodyfile="libraries/utilities/include/graphene/utilities/elasticsearch.hpp" bodystart="54" bodyend="-1"/>
       </memberdef>
-      </sectiondef>
-      <sectiondef kind="public-func">
-      <memberdef kind="function" id="classgraphene_1_1utilities_1_1es__client_1a339ee0512cd1dc4ec71ad0e23f8011ba" prot="public" static="no" const="no" explicit="no" inline="yes" virt="non-virtual">
+    </sectiondef>
+    <sectiondef kind="public-func">
+      <memberdef kind="function" id="classgraphene_1_1utilities_1_1es__client_1a339ee0512cd1dc4ec71ad0e23f8011ba" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
         <type></type>
         <definition>graphene::utilities::es_client::es_client</definition>
         <argsstring>(const std::string &amp;p_base_url, const std::string &amp;p_auth)</argsstring>
         <name>es_client</name>
+        <qualifiedname>graphene::utilities::es_client::es_client</qualifiedname>
         <param>
           <type>const std::string &amp;</type>
           <declname>p_base_url</declname>
@@ -81,39 +86,42 @@
         </detaileddescription>
         <inbodydescription>
         </inbodydescription>
-        <location file="libraries/utilities/include/graphene/utilities/elasticsearch.hpp" line="98" column="4" bodyfile="libraries/utilities/include/graphene/utilities/elasticsearch.hpp" bodystart="98" bodyend="98"/>
+        <location file="libraries/utilities/include/graphene/utilities/elasticsearch.hpp" line="38" column="4" bodyfile="libraries/utilities/elasticsearch.cpp" bodystart="269" bodyend="271"/>
       </memberdef>
       <memberdef kind="function" id="classgraphene_1_1utilities_1_1es__client_1ab6af53222b1d537f4032c9ea03a3d53f" prot="public" static="no" const="yes" explicit="no" inline="no" virt="non-virtual">
         <type>bool</type>
         <definition>bool graphene::utilities::es_client::check_status</definition>
         <argsstring>() const</argsstring>
         <name>check_status</name>
+        <qualifiedname>graphene::utilities::es_client::check_status</qualifiedname>
         <briefdescription>
         </briefdescription>
         <detaileddescription>
         </detaileddescription>
         <inbodydescription>
         </inbodydescription>
-        <location file="libraries/utilities/include/graphene/utilities/elasticsearch.hpp" line="100" column="9" bodyfile="libraries/utilities/elasticsearch.cpp" bodystart="197" bodyend="203"/>
+        <location file="libraries/utilities/include/graphene/utilities/elasticsearch.hpp" line="40" column="9" bodyfile="libraries/utilities/elasticsearch.cpp" bodystart="273" bodyend="279"/>
       </memberdef>
       <memberdef kind="function" id="classgraphene_1_1utilities_1_1es__client_1a7a0d05e8bf86ff5e55e9ed30fd229060" prot="public" static="no" const="yes" explicit="no" inline="no" virt="non-virtual">
         <type>std::string</type>
         <definition>std::string graphene::utilities::es_client::get_version</definition>
         <argsstring>() const</argsstring>
         <name>get_version</name>
+        <qualifiedname>graphene::utilities::es_client::get_version</qualifiedname>
         <briefdescription>
         </briefdescription>
         <detaileddescription>
         </detaileddescription>
         <inbodydescription>
         </inbodydescription>
-        <location file="libraries/utilities/include/graphene/utilities/elasticsearch.hpp" line="101" column="16" bodyfile="libraries/utilities/elasticsearch.cpp" bodystart="205" bodyend="214"/>
+        <location file="libraries/utilities/include/graphene/utilities/elasticsearch.hpp" line="41" column="16" bodyfile="libraries/utilities/elasticsearch.cpp" bodystart="281" bodyend="290"/>
       </memberdef>
       <memberdef kind="function" id="classgraphene_1_1utilities_1_1es__client_1a92d192b91a265128dd07a2e1e490aa08" prot="public" static="no" const="yes" explicit="no" inline="no" noexcept="yes" virt="non-virtual">
         <type>void</type>
         <definition>void graphene::utilities::es_client::check_version_7_or_above</definition>
         <argsstring>(bool &amp;result) const noexcept</argsstring>
         <name>check_version_7_or_above</name>
+        <qualifiedname>graphene::utilities::es_client::check_version_7_or_above</qualifiedname>
         <param>
           <type>bool &amp;</type>
           <declname>result</declname>
@@ -124,13 +132,14 @@
         </detaileddescription>
         <inbodydescription>
         </inbodydescription>
-        <location file="libraries/utilities/include/graphene/utilities/elasticsearch.hpp" line="102" column="9" bodyfile="libraries/utilities/elasticsearch.cpp" bodystart="216" bodyend="230"/>
+        <location file="libraries/utilities/include/graphene/utilities/elasticsearch.hpp" line="42" column="9" bodyfile="libraries/utilities/elasticsearch.cpp" bodystart="292" bodyend="306"/>
       </memberdef>
       <memberdef kind="function" id="classgraphene_1_1utilities_1_1es__client_1a6457d8826be5ae401d49bd42bfc33d63" prot="public" static="no" const="yes" explicit="no" inline="no" virt="non-virtual">
         <type>bool</type>
         <definition>bool graphene::utilities::es_client::send_bulk</definition>
         <argsstring>(const std::vector&lt; std::string &gt; &amp;bulk_lines) const</argsstring>
         <name>send_bulk</name>
+        <qualifiedname>graphene::utilities::es_client::send_bulk</qualifiedname>
         <param>
           <type>const std::vector&lt; std::string &gt; &amp;</type>
           <declname>bulk_lines</declname>
@@ -141,13 +150,14 @@
         </detaileddescription>
         <inbodydescription>
         </inbodydescription>
-        <location file="libraries/utilities/include/graphene/utilities/elasticsearch.hpp" line="104" column="9" bodyfile="libraries/utilities/elasticsearch.cpp" bodystart="232" bodyend="238"/>
+        <location file="libraries/utilities/include/graphene/utilities/elasticsearch.hpp" line="44" column="9" bodyfile="libraries/utilities/elasticsearch.cpp" bodystart="308" bodyend="314"/>
       </memberdef>
       <memberdef kind="function" id="classgraphene_1_1utilities_1_1es__client_1a5be72e4f87fdf1de38d5f2bb9d0c6996" prot="public" static="no" const="yes" explicit="no" inline="no" virt="non-virtual">
         <type>bool</type>
         <definition>bool graphene::utilities::es_client::del</definition>
         <argsstring>(const std::string &amp;path) const</argsstring>
         <name>del</name>
+        <qualifiedname>graphene::utilities::es_client::del</qualifiedname>
         <param>
           <type>const std::string &amp;</type>
           <declname>path</declname>
@@ -158,13 +168,14 @@
         </detaileddescription>
         <inbodydescription>
         </inbodydescription>
-        <location file="libraries/utilities/include/graphene/utilities/elasticsearch.hpp" line="105" column="9" bodyfile="libraries/utilities/elasticsearch.cpp" bodystart="240" bodyend="246"/>
+        <location file="libraries/utilities/include/graphene/utilities/elasticsearch.hpp" line="45" column="9" bodyfile="libraries/utilities/elasticsearch.cpp" bodystart="316" bodyend="322"/>
       </memberdef>
       <memberdef kind="function" id="classgraphene_1_1utilities_1_1es__client_1ac4758581a2f924a106b52cb212742a20" prot="public" static="no" const="yes" explicit="no" inline="no" virt="non-virtual">
         <type>std::string</type>
         <definition>std::string graphene::utilities::es_client::get</definition>
         <argsstring>(const std::string &amp;path) const</argsstring>
         <name>get</name>
+        <qualifiedname>graphene::utilities::es_client::get</qualifiedname>
         <param>
           <type>const std::string &amp;</type>
           <declname>path</declname>
@@ -175,13 +186,14 @@
         </detaileddescription>
         <inbodydescription>
         </inbodydescription>
-        <location file="libraries/utilities/include/graphene/utilities/elasticsearch.hpp" line="106" column="16" bodyfile="libraries/utilities/elasticsearch.cpp" bodystart="248" bodyend="254"/>
+        <location file="libraries/utilities/include/graphene/utilities/elasticsearch.hpp" line="46" column="16" bodyfile="libraries/utilities/elasticsearch.cpp" bodystart="324" bodyend="330"/>
       </memberdef>
       <memberdef kind="function" id="classgraphene_1_1utilities_1_1es__client_1a5c28295a1e0c3e7ee0a2959d1e3504ae" prot="public" static="no" const="yes" explicit="no" inline="no" virt="non-virtual">
         <type>std::string</type>
         <definition>std::string graphene::utilities::es_client::query</definition>
         <argsstring>(const std::string &amp;path, const std::string &amp;query) const</argsstring>
         <name>query</name>
+        <qualifiedname>graphene::utilities::es_client::query</qualifiedname>
         <param>
           <type>const std::string &amp;</type>
           <declname>path</declname>
@@ -196,17 +208,14 @@
         </detaileddescription>
         <inbodydescription>
         </inbodydescription>
-        <location file="libraries/utilities/include/graphene/utilities/elasticsearch.hpp" line="107" column="16" bodyfile="libraries/utilities/elasticsearch.cpp" bodystart="256" bodyend="262"/>
+        <location file="libraries/utilities/include/graphene/utilities/elasticsearch.hpp" line="47" column="16" bodyfile="libraries/utilities/elasticsearch.cpp" bodystart="332" bodyend="338"/>
       </memberdef>
-      </sectiondef>
+    </sectiondef>
     <briefdescription>
     </briefdescription>
     <detaileddescription>
     </detaileddescription>
     <collaborationgraph>
-      <node id="2">
-        <label>size_t</label>
-      </node>
       <node id="1">
         <label>graphene::utilities::es_client</label>
         <link refid="classgraphene_1_1utilities_1_1es__client"/>
@@ -214,18 +223,21 @@
           <edgelabel>request_size_threshold</edgelabel>
         </childnode>
       </node>
+      <node id="2">
+        <label>size_t</label>
+      </node>
     </collaborationgraph>
-    <location file="libraries/utilities/include/graphene/utilities/elasticsearch.hpp" line="96" column="1" bodyfile="libraries/utilities/include/graphene/utilities/elasticsearch.hpp" bodystart="95" bodyend="115"/>
+    <location file="libraries/utilities/include/graphene/utilities/elasticsearch.hpp" line="35" column="1" bodyfile="libraries/utilities/include/graphene/utilities/elasticsearch.hpp" bodystart="36" bodyend="55"/>
     <listofallmembers>
       <member refid="classgraphene_1_1utilities_1_1es__client_1af665be55f5a09e7e0bfb62a220689bb2" prot="private" virt="non-virtual"><scope>graphene::utilities::es_client</scope><name>auth</name></member>
       <member refid="classgraphene_1_1utilities_1_1es__client_1a75bd95d3aec5223c7e0e08a798ba8f4b" prot="private" virt="non-virtual"><scope>graphene::utilities::es_client</scope><name>base_url</name></member>
       <member refid="classgraphene_1_1utilities_1_1es__client_1ab6af53222b1d537f4032c9ea03a3d53f" prot="public" virt="non-virtual"><scope>graphene::utilities::es_client</scope><name>check_status</name></member>
       <member refid="classgraphene_1_1utilities_1_1es__client_1a92d192b91a265128dd07a2e1e490aa08" prot="public" virt="non-virtual"><scope>graphene::utilities::es_client</scope><name>check_version_7_or_above</name></member>
-      <member refid="classgraphene_1_1utilities_1_1es__client_1aa15a49dfa841fcc6874d119abd5b1a81" prot="private" virt="non-virtual"><scope>graphene::utilities::es_client</scope><name>curl</name></member>
       <member refid="classgraphene_1_1utilities_1_1es__client_1a5be72e4f87fdf1de38d5f2bb9d0c6996" prot="public" virt="non-virtual"><scope>graphene::utilities::es_client</scope><name>del</name></member>
       <member refid="classgraphene_1_1utilities_1_1es__client_1a339ee0512cd1dc4ec71ad0e23f8011ba" prot="public" virt="non-virtual"><scope>graphene::utilities::es_client</scope><name>es_client</name></member>
       <member refid="classgraphene_1_1utilities_1_1es__client_1ac4758581a2f924a106b52cb212742a20" prot="public" virt="non-virtual"><scope>graphene::utilities::es_client</scope><name>get</name></member>
       <member refid="classgraphene_1_1utilities_1_1es__client_1a7a0d05e8bf86ff5e55e9ed30fd229060" prot="public" virt="non-virtual"><scope>graphene::utilities::es_client</scope><name>get_version</name></member>
+      <member refid="classgraphene_1_1utilities_1_1es__client_1abf99d5239af26bef9d65739355c9569a" prot="private" virt="non-virtual"><scope>graphene::utilities::es_client</scope><name>my</name></member>
       <member refid="classgraphene_1_1utilities_1_1es__client_1a5c28295a1e0c3e7ee0a2959d1e3504ae" prot="public" virt="non-virtual"><scope>graphene::utilities::es_client</scope><name>query</name></member>
       <member refid="classgraphene_1_1utilities_1_1es__client_1a101060bdd861ab67bae57520e7b6d8c6" prot="public" virt="non-virtual"><scope>graphene::utilities::es_client</scope><name>request_size_threshold</name></member>
       <member refid="classgraphene_1_1utilities_1_1es__client_1a6457d8826be5ae401d49bd42bfc33d63" prot="public" virt="non-virtual"><scope>graphene::utilities::es_client</scope><name>send_bulk</name></member>

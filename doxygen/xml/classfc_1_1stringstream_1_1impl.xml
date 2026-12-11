@@ -1,13 +1,14 @@
 <?xml version='1.0' encoding='UTF-8' standalone='no'?>
-<doxygen xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="compound.xsd" version="1.8.17">
+<doxygen xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="compound.xsd" version="1.9.8" xml:lang="en-US">
   <compounddef id="classfc_1_1stringstream_1_1impl" kind="class" language="C++" prot="public">
     <compoundname>fc::stringstream::impl</compoundname>
-      <sectiondef kind="public-attrib">
+    <sectiondef kind="public-attrib">
       <memberdef kind="variable" id="classfc_1_1stringstream_1_1impl_1a9605518d5160cc992dd260e494c867df" prot="public" static="no" mutable="no">
         <type>std::stringstream</type>
         <definition>std::stringstream fc::stringstream::impl::ss</definition>
         <argsstring></argsstring>
         <name>ss</name>
+        <qualifiedname>fc::stringstream::impl::ss</qualifiedname>
         <briefdescription>
         </briefdescription>
         <detaileddescription>
@@ -16,13 +17,14 @@
         </inbodydescription>
         <location file="libraries/fc/src/io/sstream.cpp" line="20" column="23" bodyfile="libraries/fc/src/io/sstream.cpp" bodystart="20" bodyend="-1"/>
       </memberdef>
-      </sectiondef>
-      <sectiondef kind="public-func">
+    </sectiondef>
+    <sectiondef kind="public-func">
       <memberdef kind="function" id="classfc_1_1stringstream_1_1impl_1a3b60204f01ca7bb5161abc9be5653bca" prot="public" static="no" const="no" explicit="no" inline="yes" virt="non-virtual">
         <type></type>
         <definition>fc::stringstream::impl::impl</definition>
         <argsstring>(std::string &amp;s)</argsstring>
         <name>impl</name>
+        <qualifiedname>fc::stringstream::impl::impl</qualifiedname>
         <param>
           <type>std::string &amp;</type>
           <declname>s</declname>
@@ -40,6 +42,7 @@
         <definition>fc::stringstream::impl::impl</definition>
         <argsstring>(const std::string &amp;s)</argsstring>
         <name>impl</name>
+        <qualifiedname>fc::stringstream::impl::impl</qualifiedname>
         <param>
           <type>const std::string &amp;</type>
           <declname>s</declname>
@@ -57,6 +60,7 @@
         <definition>fc::stringstream::impl::impl</definition>
         <argsstring>()</argsstring>
         <name>impl</name>
+        <qualifiedname>fc::stringstream::impl::impl</qualifiedname>
         <briefdescription>
         </briefdescription>
         <detaileddescription>
@@ -65,12 +69,12 @@
         </inbodydescription>
         <location file="libraries/fc/src/io/sstream.cpp" line="18" column="5" bodyfile="libraries/fc/src/io/sstream.cpp" bodystart="18" bodyend="18"/>
       </memberdef>
-      </sectiondef>
+    </sectiondef>
     <briefdescription>
     </briefdescription>
     <detaileddescription>
     </detaileddescription>
-    <location file="libraries/fc/src/io/sstream.cpp" line="8" column="27" bodyfile="libraries/fc/src/io/sstream.cpp" bodystart="8" bodyend="21"/>
+    <location file="libraries/fc/src/io/sstream.cpp" line="8" column="3" bodyfile="libraries/fc/src/io/sstream.cpp" bodystart="8" bodyend="21"/>
     <listofallmembers>
       <member refid="classfc_1_1stringstream_1_1impl_1a3b60204f01ca7bb5161abc9be5653bca" prot="public" virt="non-virtual"><scope>fc::stringstream::impl</scope><name>impl</name></member>
       <member refid="classfc_1_1stringstream_1_1impl_1ac94a620ec8a1cd694470a661af595e25" prot="public" virt="non-virtual"><scope>fc::stringstream::impl</scope><name>impl</name></member>

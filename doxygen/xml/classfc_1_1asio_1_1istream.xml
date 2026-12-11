@@ -1,5 +1,5 @@
 <?xml version='1.0' encoding='UTF-8' standalone='no'?>
-<doxygen xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="compound.xsd" version="1.8.17">
+<doxygen xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="compound.xsd" version="1.9.8" xml:lang="en-US">
   <compounddef id="classfc_1_1asio_1_1istream" kind="class" language="C++" prot="public">
     <compoundname>fc::asio::istream</compoundname>
     <basecompoundref refid="classfc_1_1istream" prot="public" virt="virtual">fc::istream</basecompoundref>
@@ -9,12 +9,13 @@
         <type>typename AsyncReadStream</type>
       </param>
     </templateparamlist>
-      <sectiondef kind="private-attrib">
+    <sectiondef kind="private-attrib">
       <memberdef kind="variable" id="classfc_1_1asio_1_1istream_1ab5cf88bb341390912efe7e1ccd46ecee" prot="private" static="no" mutable="no">
         <type>std::shared_ptr&lt; AsyncReadStream &gt;</type>
         <definition>std::shared_ptr&lt;AsyncReadStream&gt; fc::asio::istream&lt; AsyncReadStream &gt;::_stream</definition>
         <argsstring></argsstring>
         <name>_stream</name>
+        <qualifiedname>fc::asio::istream::_stream</qualifiedname>
         <briefdescription>
         </briefdescription>
         <detaileddescription>
@@ -23,13 +24,14 @@
         </inbodydescription>
         <location file="libraries/fc/include/fc/asio.hpp" line="295" column="27" bodyfile="libraries/fc/include/fc/asio.hpp" bodystart="295" bodyend="-1"/>
       </memberdef>
-      </sectiondef>
-      <sectiondef kind="public-func">
+    </sectiondef>
+    <sectiondef kind="public-func">
       <memberdef kind="function" id="classfc_1_1asio_1_1istream_1a3e5d6f8b9ae9cdf3cc2e37c4a2ebe0fa" prot="public" static="no" const="no" explicit="no" inline="yes" virt="non-virtual">
         <type></type>
         <definition>fc::asio::istream&lt; AsyncReadStream &gt;::istream</definition>
         <argsstring>(std::shared_ptr&lt; AsyncReadStream &gt; str)</argsstring>
         <name>istream</name>
+        <qualifiedname>fc::asio::istream::istream</qualifiedname>
         <param>
           <type>std::shared_ptr&lt; AsyncReadStream &gt;</type>
           <declname>str</declname>
@@ -47,6 +49,7 @@
         <definition>virtual size_t fc::asio::istream&lt; AsyncReadStream &gt;::readsome</definition>
         <argsstring>(char *buf, size_t len)</argsstring>
         <name>readsome</name>
+        <qualifiedname>fc::asio::istream::readsome</qualifiedname>
         <reimplements refid="classfc_1_1istream_1a2d8500cfafdd8ee8134a6dbe30ffbc57">readsome</reimplements>
         <param>
           <type>char *</type>
@@ -80,6 +83,7 @@
         <definition>virtual size_t fc::asio::istream&lt; AsyncReadStream &gt;::readsome</definition>
         <argsstring>(const std::shared_ptr&lt; char &gt; &amp;buf, size_t len, size_t offset)</argsstring>
         <name>readsome</name>
+        <qualifiedname>fc::asio::istream::readsome</qualifiedname>
         <reimplements refid="classfc_1_1istream_1a1480e604a53bd3f92f44c217a472fed0">readsome</reimplements>
         <param>
           <type>const std::shared_ptr&lt; char &gt; &amp;</type>
@@ -101,36 +105,36 @@
         </inbodydescription>
         <location file="libraries/fc/include/fc/asio.hpp" line="289" column="26" bodyfile="libraries/fc/include/fc/asio.hpp" bodystart="289" bodyend="292"/>
       </memberdef>
-      </sectiondef>
+    </sectiondef>
     <briefdescription>
     </briefdescription>
     <detaileddescription>
     </detaileddescription>
     <inheritancegraph>
-      <node id="2">
-        <label>fc::istream</label>
-        <link refid="classfc_1_1istream"/>
-      </node>
       <node id="1">
         <label>fc::asio::istream&lt; AsyncReadStream &gt;</label>
         <link refid="classfc_1_1asio_1_1istream"/>
         <childnode refid="2" relation="public-inheritance">
         </childnode>
+      </node>
+      <node id="2">
+        <label>fc::istream</label>
+        <link refid="classfc_1_1istream"/>
       </node>
     </inheritancegraph>
     <collaborationgraph>
-      <node id="2">
-        <label>fc::istream</label>
-        <link refid="classfc_1_1istream"/>
-      </node>
       <node id="1">
         <label>fc::asio::istream&lt; AsyncReadStream &gt;</label>
         <link refid="classfc_1_1asio_1_1istream"/>
         <childnode refid="2" relation="public-inheritance">
         </childnode>
       </node>
+      <node id="2">
+        <label>fc::istream</label>
+        <link refid="classfc_1_1istream"/>
+      </node>
     </collaborationgraph>
-    <location file="libraries/fc/include/fc/asio.hpp" line="280" column="1" bodyfile="libraries/fc/include/fc/asio.hpp" bodystart="279" bodyend="296"/>
+    <location file="libraries/fc/include/fc/asio.hpp" line="279" column="5" bodyfile="libraries/fc/include/fc/asio.hpp" bodystart="280" bodyend="296"/>
     <listofallmembers>
       <member refid="classfc_1_1asio_1_1istream_1ab5cf88bb341390912efe7e1ccd46ecee" prot="private" virt="non-virtual"><scope>fc::asio::istream</scope><name>_stream</name></member>
       <member refid="classfc_1_1istream_1ac217a213d8fe2554eaba25b7daf6c9b2" prot="public" virt="virtual"><scope>fc::asio::istream</scope><name>get</name></member>

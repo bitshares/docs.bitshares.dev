@@ -1,15 +1,16 @@
 <?xml version='1.0' encoding='UTF-8' standalone='no'?>
-<doxygen xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="compound.xsd" version="1.8.17">
+<doxygen xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="compound.xsd" version="1.9.8" xml:lang="en-US">
   <compounddef id="structgraphene_1_1net_1_1check__firewall__message" kind="struct" language="C++" prot="public">
     <compoundname>graphene::net::check_firewall_message</compoundname>
     <includes refid="core__messages_8hpp" local="no">core_messages.hpp</includes>
-      <sectiondef kind="public-static-attrib">
+    <sectiondef kind="public-static-attrib">
       <memberdef kind="variable" id="structgraphene_1_1net_1_1check__firewall__message_1a1bd92d1b66edc5763b7909021ee6c60f" prot="public" static="yes" mutable="no">
         <type>const <ref refid="namespacegraphene_1_1net_1ae369e2f6008e2c298de0e7542501a754" kindref="member">core_message_type_enum</ref></type>
         <definition>const core_message_type_enum graphene::net::check_firewall_message::type</definition>
         <argsstring></argsstring>
         <name>type</name>
-        <initializer>= core_message_type_enum::check_firewall_message_type</initializer>
+        <qualifiedname>graphene::net::check_firewall_message::type</qualifiedname>
+        <initializer>= <ref refid="namespacegraphene_1_1net_1ae369e2f6008e2c298de0e7542501a754aa2f8c4598653a43445a17865967c20e4" kindref="member">core_message_type_enum::check_firewall_message_type</ref></initializer>
         <briefdescription>
         </briefdescription>
         <detaileddescription>
@@ -18,13 +19,14 @@
         </inbodydescription>
         <location file="libraries/net/include/graphene/net/core_messages.hpp" line="353" column="41" bodyfile="libraries/net/include/graphene/net/core_messages.hpp" bodystart="353" bodyend="-1"/>
       </memberdef>
-      </sectiondef>
-      <sectiondef kind="public-attrib">
+    </sectiondef>
+    <sectiondef kind="public-attrib">
       <memberdef kind="variable" id="structgraphene_1_1net_1_1check__firewall__message_1a4f54e2c2473df0edc95ded90b2692deb" prot="public" static="no" mutable="no">
         <type><ref refid="namespacegraphene_1_1net_1a557da170930e273d5a42e3541bd768e0" kindref="member">node_id_t</ref></type>
         <definition>node_id_t graphene::net::check_firewall_message::node_id</definition>
         <argsstring></argsstring>
         <name>node_id</name>
+        <qualifiedname>graphene::net::check_firewall_message::node_id</qualifiedname>
         <briefdescription>
         </briefdescription>
         <detaileddescription>
@@ -38,6 +40,7 @@
         <definition>fc::ip::endpoint graphene::net::check_firewall_message::endpoint_to_check</definition>
         <argsstring></argsstring>
         <name>endpoint_to_check</name>
+        <qualifiedname>graphene::net::check_firewall_message::endpoint_to_check</qualifiedname>
         <briefdescription>
         </briefdescription>
         <detaileddescription>
@@ -46,32 +49,32 @@
         </inbodydescription>
         <location file="libraries/net/include/graphene/net/core_messages.hpp" line="355" column="22" bodyfile="libraries/net/include/graphene/net/core_messages.hpp" bodystart="355" bodyend="-1"/>
       </memberdef>
-      </sectiondef>
+    </sectiondef>
     <briefdescription>
     </briefdescription>
     <detaileddescription>
     </detaileddescription>
     <collaborationgraph>
-      <node id="2">
+      <node id="3">
         <label>fc::ip::endpoint</label>
         <link refid="classfc_1_1ip_1_1endpoint"/>
+      </node>
+      <node id="2">
+        <label>fc::zero_initialized_array&lt; T, N &gt;</label>
+        <link refid="classfc_1_1zero__initialized__array"/>
       </node>
       <node id="1">
         <label>graphene::net::check_firewall_message</label>
         <link refid="structgraphene_1_1net_1_1check__firewall__message"/>
         <childnode refid="2" relation="usage">
-          <edgelabel>endpoint_to_check</edgelabel>
-        </childnode>
-        <childnode refid="3" relation="usage">
           <edgelabel>node_id</edgelabel>
         </childnode>
-      </node>
-      <node id="3">
-        <label>fc::zero_initialized_array&lt; T, N &gt;</label>
-        <link refid="classfc_1_1zero__initialized__array"/>
+        <childnode refid="3" relation="usage">
+          <edgelabel>endpoint_to_check</edgelabel>
+        </childnode>
       </node>
     </collaborationgraph>
-    <location file="libraries/net/include/graphene/net/core_messages.hpp" line="352" column="1" bodyfile="libraries/net/include/graphene/net/core_messages.hpp" bodystart="351" bodyend="356"/>
+    <location file="libraries/net/include/graphene/net/core_messages.hpp" line="351" column="3" bodyfile="libraries/net/include/graphene/net/core_messages.hpp" bodystart="352" bodyend="356"/>
     <listofallmembers>
       <member refid="structgraphene_1_1net_1_1check__firewall__message_1a839745487836dcec292ced42fed610a7" prot="public" virt="non-virtual"><scope>graphene::net::check_firewall_message</scope><name>endpoint_to_check</name></member>
       <member refid="structgraphene_1_1net_1_1check__firewall__message_1a4f54e2c2473df0edc95ded90b2692deb" prot="public" virt="non-virtual"><scope>graphene::net::check_firewall_message</scope><name>node_id</name></member>

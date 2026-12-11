@@ -1,5 +1,5 @@
 <?xml version='1.0' encoding='UTF-8' standalone='no'?>
-<doxygen xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="compound.xsd" version="1.8.17">
+<doxygen xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="compound.xsd" version="1.9.8" xml:lang="en-US">
   <compounddef id="file__mapping_8cpp" kind="file" language="C++">
     <compoundname>file_mapping.cpp</compoundname>
     <includes refid="file__mapping_8hpp" local="no">fc/interprocess/file_mapping.hpp</includes>
@@ -7,27 +7,9 @@
     <includes local="no">boost/interprocess/mapped_region.hpp</includes>
     <includes refid="fwd__impl_8hpp" local="no">fc/fwd_impl.hpp</includes>
     <incdepgraph>
-      <node id="1">
-        <label>libraries/fc/src/interprocess/file_mapping.cpp</label>
-        <link refid="file__mapping_8cpp"/>
-        <childnode refid="2" relation="include">
-        </childnode>
-        <childnode refid="6" relation="include">
-        </childnode>
-        <childnode refid="7" relation="include">
-        </childnode>
-        <childnode refid="8" relation="include">
-        </childnode>
-      </node>
-      <node id="4">
-        <label>cstdint</label>
-      </node>
       <node id="3">
         <label>fc/fwd.hpp</label>
         <link refid="fwd_8hpp"/>
-      </node>
-      <node id="6">
-        <label>boost/interprocess/file_mapping.hpp</label>
       </node>
       <node id="8">
         <label>fc/fwd_impl.hpp</label>
@@ -53,20 +35,38 @@
         <childnode refid="5" relation="include">
         </childnode>
       </node>
+      <node id="1">
+        <label>libraries/fc/src/interprocess/file_mapping.cpp</label>
+        <link refid="file__mapping_8cpp"/>
+        <childnode refid="2" relation="include">
+        </childnode>
+        <childnode refid="6" relation="include">
+        </childnode>
+        <childnode refid="7" relation="include">
+        </childnode>
+        <childnode refid="8" relation="include">
+        </childnode>
+      </node>
+      <node id="6">
+        <label>boost/interprocess/file_mapping.hpp</label>
+      </node>
       <node id="7">
         <label>boost/interprocess/mapped_region.hpp</label>
       </node>
-      <node id="9">
-        <label>new</label>
-      </node>
-      <node id="11">
-        <label>utility</label>
+      <node id="4">
+        <label>cstdint</label>
       </node>
       <node id="5">
         <label>cstdlib</label>
       </node>
+      <node id="9">
+        <label>new</label>
+      </node>
       <node id="10">
         <label>type_traits</label>
+      </node>
+      <node id="11">
+        <label>utility</label>
       </node>
     </incdepgraph>
     <innernamespace refid="namespacefc">fc</innernamespace>

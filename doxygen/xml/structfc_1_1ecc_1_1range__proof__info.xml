@@ -1,14 +1,15 @@
 <?xml version='1.0' encoding='UTF-8' standalone='no'?>
-<doxygen xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="compound.xsd" version="1.8.17">
+<doxygen xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="compound.xsd" version="1.9.8" xml:lang="en-US">
   <compounddef id="structfc_1_1ecc_1_1range__proof__info" kind="struct" language="C++" prot="public">
     <compoundname>fc::ecc::range_proof_info</compoundname>
     <includes refid="elliptic_8hpp" local="no">elliptic.hpp</includes>
-      <sectiondef kind="public-attrib">
+    <sectiondef kind="public-attrib">
       <memberdef kind="variable" id="structfc_1_1ecc_1_1range__proof__info_1aabb08c8c85dbd8e0d3da6b80ea2c1ffe" prot="public" static="no" mutable="no">
         <type>int64_t</type>
         <definition>int64_t fc::ecc::range_proof_info::exp</definition>
         <argsstring></argsstring>
         <name>exp</name>
+        <qualifiedname>fc::ecc::range_proof_info::exp</qualifiedname>
         <briefdescription>
         </briefdescription>
         <detaileddescription>
@@ -22,6 +23,7 @@
         <definition>int64_t fc::ecc::range_proof_info::mantissa</definition>
         <argsstring></argsstring>
         <name>mantissa</name>
+        <qualifiedname>fc::ecc::range_proof_info::mantissa</qualifiedname>
         <briefdescription>
         </briefdescription>
         <detaileddescription>
@@ -35,6 +37,7 @@
         <definition>uint64_t fc::ecc::range_proof_info::min_value</definition>
         <argsstring></argsstring>
         <name>min_value</name>
+        <qualifiedname>fc::ecc::range_proof_info::min_value</qualifiedname>
         <briefdescription>
         </briefdescription>
         <detaileddescription>
@@ -48,6 +51,7 @@
         <definition>uint64_t fc::ecc::range_proof_info::max_value</definition>
         <argsstring></argsstring>
         <name>max_value</name>
+        <qualifiedname>fc::ecc::range_proof_info::max_value</qualifiedname>
         <briefdescription>
         </briefdescription>
         <detaileddescription>
@@ -56,12 +60,12 @@
         </inbodydescription>
         <location file="libraries/fc/include/fc/crypto/elliptic.hpp" line="201" column="23" bodyfile="libraries/fc/include/fc/crypto/elliptic.hpp" bodystart="201" bodyend="-1"/>
       </memberdef>
-      </sectiondef>
+    </sectiondef>
     <briefdescription>
     </briefdescription>
     <detaileddescription>
     </detaileddescription>
-    <location file="libraries/fc/include/fc/crypto/elliptic.hpp" line="197" column="1" bodyfile="libraries/fc/include/fc/crypto/elliptic.hpp" bodystart="196" bodyend="202"/>
+    <location file="libraries/fc/include/fc/crypto/elliptic.hpp" line="196" column="6" bodyfile="libraries/fc/include/fc/crypto/elliptic.hpp" bodystart="197" bodyend="202"/>
     <listofallmembers>
       <member refid="structfc_1_1ecc_1_1range__proof__info_1aabb08c8c85dbd8e0d3da6b80ea2c1ffe" prot="public" virt="non-virtual"><scope>fc::ecc::range_proof_info</scope><name>exp</name></member>
       <member refid="structfc_1_1ecc_1_1range__proof__info_1ae745c192c40d7eeaefb639be8b98522a" prot="public" virt="non-virtual"><scope>fc::ecc::range_proof_info</scope><name>mantissa</name></member>

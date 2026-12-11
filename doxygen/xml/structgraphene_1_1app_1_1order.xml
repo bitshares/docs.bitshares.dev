@@ -1,14 +1,15 @@
 <?xml version='1.0' encoding='UTF-8' standalone='no'?>
-<doxygen xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="compound.xsd" version="1.8.17">
+<doxygen xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="compound.xsd" version="1.9.8" xml:lang="en-US">
   <compounddef id="structgraphene_1_1app_1_1order" kind="struct" language="C++" prot="public">
     <compoundname>graphene::app::order</compoundname>
     <includes refid="api__objects_8hpp" local="no">api_objects.hpp</includes>
-      <sectiondef kind="public-attrib">
+    <sectiondef kind="public-attrib">
       <memberdef kind="variable" id="structgraphene_1_1app_1_1order_1a8bcfd5ff29a5473b8a7c7345a7ea6d3d" prot="public" static="no" mutable="no">
         <type>string</type>
         <definition>string graphene::app::order::price</definition>
         <argsstring></argsstring>
         <name>price</name>
+        <qualifiedname>graphene::app::order::price</qualifiedname>
         <briefdescription>
         </briefdescription>
         <detaileddescription>
@@ -22,6 +23,7 @@
         <definition>string graphene::app::order::quote</definition>
         <argsstring></argsstring>
         <name>quote</name>
+        <qualifiedname>graphene::app::order::quote</qualifiedname>
         <briefdescription>
         </briefdescription>
         <detaileddescription>
@@ -35,6 +37,7 @@
         <definition>string graphene::app::order::base</definition>
         <argsstring></argsstring>
         <name>base</name>
+        <qualifiedname>graphene::app::order::base</qualifiedname>
         <briefdescription>
         </briefdescription>
         <detaileddescription>
@@ -48,6 +51,7 @@
         <definition>limit_order_id_type graphene::app::order::id</definition>
         <argsstring></argsstring>
         <name>id</name>
+        <qualifiedname>graphene::app::order::id</qualifiedname>
         <briefdescription>
         </briefdescription>
         <detaileddescription>
@@ -61,6 +65,7 @@
         <definition>account_id_type graphene::app::order::owner_id</definition>
         <argsstring></argsstring>
         <name>owner_id</name>
+        <qualifiedname>graphene::app::order::owner_id</qualifiedname>
         <briefdescription>
         </briefdescription>
         <detaileddescription>
@@ -74,6 +79,7 @@
         <definition>string graphene::app::order::owner_name</definition>
         <argsstring></argsstring>
         <name>owner_name</name>
+        <qualifiedname>graphene::app::order::owner_name</qualifiedname>
         <briefdescription>
         </briefdescription>
         <detaileddescription>
@@ -83,10 +89,11 @@
         <location file="libraries/app/include/graphene/app/api_objects.hpp" line="89" column="34" bodyfile="libraries/app/include/graphene/app/api_objects.hpp" bodystart="89" bodyend="-1"/>
       </memberdef>
       <memberdef kind="variable" id="structgraphene_1_1app_1_1order_1a91bf247ab5c3cffce0904c74f68e51b4" prot="public" static="no" mutable="no">
-        <type>time_point_sec</type>
+        <type><ref refid="classfc_1_1time__point__sec" kindref="compound">time_point_sec</ref></type>
         <definition>time_point_sec graphene::app::order::expiration</definition>
         <argsstring></argsstring>
         <name>expiration</name>
+        <qualifiedname>graphene::app::order::expiration</qualifiedname>
         <briefdescription>
         </briefdescription>
         <detaileddescription>
@@ -95,13 +102,14 @@
         </inbodydescription>
         <location file="libraries/app/include/graphene/app/api_objects.hpp" line="90" column="34" bodyfile="libraries/app/include/graphene/app/api_objects.hpp" bodystart="90" bodyend="-1"/>
       </memberdef>
-      </sectiondef>
-      <sectiondef kind="public-func">
+    </sectiondef>
+    <sectiondef kind="public-func">
       <memberdef kind="function" id="structgraphene_1_1app_1_1order_1a9910d11fdd3a028d5371e5a055cd3bde" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
         <type></type>
         <definition>graphene::app::order::order</definition>
         <argsstring>()=default</argsstring>
         <name>order</name>
+        <qualifiedname>graphene::app::order::order</qualifiedname>
         <briefdescription>
         </briefdescription>
         <detaileddescription>
@@ -115,6 +123,7 @@
         <definition>graphene::app::order::order</definition>
         <argsstring>(const string &amp;_price, const string &amp;_quote, const string &amp;_base, const limit_order_id_type &amp;_id, const account_id_type &amp;_oid, const string &amp;_oname, const time_point_sec &amp;_exp)</argsstring>
         <name>order</name>
+        <qualifiedname>graphene::app::order::order</qualifiedname>
         <param>
           <type>const string &amp;</type>
           <declname>_price</declname>
@@ -140,7 +149,7 @@
           <declname>_oname</declname>
         </param>
         <param>
-          <type>const time_point_sec &amp;</type>
+          <type>const <ref refid="classfc_1_1time__point__sec" kindref="compound">time_point_sec</ref> &amp;</type>
           <declname>_exp</declname>
         </param>
         <briefdescription>
@@ -151,7 +160,7 @@
         </inbodydescription>
         <location file="libraries/app/include/graphene/app/api_objects.hpp" line="93" column="7" bodyfile="libraries/app/api_objects.cpp" bodystart="30" bodyend="46"/>
       </memberdef>
-      </sectiondef>
+    </sectiondef>
     <briefdescription>
     </briefdescription>
     <detaileddescription>
@@ -161,23 +170,23 @@
         <label>graphene::app::order</label>
         <link refid="structgraphene_1_1app_1_1order"/>
         <childnode refid="2" relation="usage">
-          <edgelabel>owner_id</edgelabel>
-        </childnode>
-        <childnode refid="3" relation="usage">
           <edgelabel>base</edgelabel>
+          <edgelabel>owner_name</edgelabel>
           <edgelabel>price</edgelabel>
           <edgelabel>quote</edgelabel>
-          <edgelabel>owner_name</edgelabel>
+        </childnode>
+        <childnode refid="3" relation="usage">
+          <edgelabel>owner_id</edgelabel>
         </childnode>
       </node>
       <node id="3">
-        <label>string</label>
-      </node>
-      <node id="2">
         <label>account_id_type</label>
       </node>
+      <node id="2">
+        <label>string</label>
+      </node>
     </collaborationgraph>
-    <location file="libraries/app/include/graphene/app/api_objects.hpp" line="83" column="1" bodyfile="libraries/app/include/graphene/app/api_objects.hpp" bodystart="82" bodyend="100"/>
+    <location file="libraries/app/include/graphene/app/api_objects.hpp" line="82" column="4" bodyfile="libraries/app/include/graphene/app/api_objects.hpp" bodystart="83" bodyend="100"/>
     <listofallmembers>
       <member refid="structgraphene_1_1app_1_1order_1aabf2e6d0eb0ae07d9d2200ad010a86e5" prot="public" virt="non-virtual"><scope>graphene::app::order</scope><name>base</name></member>
       <member refid="structgraphene_1_1app_1_1order_1a91bf247ab5c3cffce0904c74f68e51b4" prot="public" virt="non-virtual"><scope>graphene::app::order</scope><name>expiration</name></member>

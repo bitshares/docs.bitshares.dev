@@ -1,14 +1,15 @@
 <?xml version='1.0' encoding='UTF-8' standalone='no'?>
-<doxygen xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="compound.xsd" version="1.8.17">
+<doxygen xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="compound.xsd" version="1.9.8" xml:lang="en-US">
   <compounddef id="classfc_1_1variant__object_1_1entry" kind="class" language="C++" prot="public">
     <compoundname>fc::variant_object::entry</compoundname>
     <includes refid="variant__object_8hpp" local="no">variant_object.hpp</includes>
-      <sectiondef kind="private-attrib">
+    <sectiondef kind="private-attrib">
       <memberdef kind="variable" id="classfc_1_1variant__object_1_1entry_1aa25f9953a051c89bb306ddf9719f7155" prot="private" static="no" mutable="no">
         <type>string</type>
         <definition>string fc::variant_object::entry::_key</definition>
         <argsstring></argsstring>
         <name>_key</name>
+        <qualifiedname>fc::variant_object::entry::_key</qualifiedname>
         <briefdescription>
         </briefdescription>
         <detaileddescription>
@@ -22,6 +23,7 @@
         <definition>variant fc::variant_object::entry::_value</definition>
         <argsstring></argsstring>
         <name>_value</name>
+        <qualifiedname>fc::variant_object::entry::_value</qualifiedname>
         <briefdescription>
         </briefdescription>
         <detaileddescription>
@@ -30,13 +32,14 @@
         </inbodydescription>
         <location file="libraries/fc/include/fc/variant_object.hpp" line="42" column="18" bodyfile="libraries/fc/include/fc/variant_object.hpp" bodystart="42" bodyend="-1"/>
       </memberdef>
-      </sectiondef>
-      <sectiondef kind="public-func">
+    </sectiondef>
+    <sectiondef kind="public-func">
       <memberdef kind="function" id="classfc_1_1variant__object_1_1entry_1a0e82b2060ba5f7e9e78a06dbdf690530" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
         <type></type>
         <definition>fc::variant_object::entry::entry</definition>
         <argsstring>()</argsstring>
         <name>entry</name>
+        <qualifiedname>fc::variant_object::entry::entry</qualifiedname>
         <briefdescription>
         </briefdescription>
         <detaileddescription>
@@ -50,6 +53,7 @@
         <definition>fc::variant_object::entry::entry</definition>
         <argsstring>(string k, variant v)</argsstring>
         <name>entry</name>
+        <qualifiedname>fc::variant_object::entry::entry</qualifiedname>
         <param>
           <type>string</type>
           <declname>k</declname>
@@ -71,6 +75,7 @@
         <definition>fc::variant_object::entry::entry</definition>
         <argsstring>(entry &amp;&amp;e)</argsstring>
         <name>entry</name>
+        <qualifiedname>fc::variant_object::entry::entry</qualifiedname>
         <param>
           <type><ref refid="classfc_1_1variant__object_1_1entry" kindref="compound">entry</ref> &amp;&amp;</type>
           <declname>e</declname>
@@ -88,6 +93,7 @@
         <definition>fc::variant_object::entry::entry</definition>
         <argsstring>(const entry &amp;e)</argsstring>
         <name>entry</name>
+        <qualifiedname>fc::variant_object::entry::entry</qualifiedname>
         <param>
           <type>const <ref refid="classfc_1_1variant__object_1_1entry" kindref="compound">entry</ref> &amp;</type>
           <declname>e</declname>
@@ -105,6 +111,7 @@
         <definition>variant_object::entry &amp; fc::variant_object::entry::operator=</definition>
         <argsstring>(const entry &amp;)</argsstring>
         <name>operator=</name>
+        <qualifiedname>fc::variant_object::entry::operator=</qualifiedname>
         <param>
           <type>const <ref refid="classfc_1_1variant__object_1_1entry" kindref="compound">entry</ref> &amp;</type>
           <defname>e</defname>
@@ -122,6 +129,7 @@
         <definition>variant_object::entry &amp; fc::variant_object::entry::operator=</definition>
         <argsstring>(entry &amp;&amp;)</argsstring>
         <name>operator=</name>
+        <qualifiedname>fc::variant_object::entry::operator=</qualifiedname>
         <param>
           <type><ref refid="classfc_1_1variant__object_1_1entry" kindref="compound">entry</ref> &amp;&amp;</type>
           <defname>e</defname>
@@ -139,6 +147,7 @@
         <definition>const string &amp; fc::variant_object::entry::key</definition>
         <argsstring>() const</argsstring>
         <name>key</name>
+        <qualifiedname>fc::variant_object::entry::key</qualifiedname>
         <briefdescription>
         </briefdescription>
         <detaileddescription>
@@ -147,11 +156,12 @@
         </inbodydescription>
         <location file="libraries/fc/include/fc/variant_object.hpp" line="34" column="30" bodyfile="libraries/fc/src/variant_object.cpp" bodystart="31" bodyend="34"/>
       </memberdef>
-      <memberdef kind="function" id="classfc_1_1variant__object_1_1entry_1a6fc988d1dedee23ca1ea17554e4870d6" prot="public" static="no" const="yes" explicit="no" inline="no" virt="non-virtual">
+      <memberdef kind="function" id="classfc_1_1variant__object_1_1entry_1a9e4a6a38effeda2cc26edfada07fd967" prot="public" static="no" const="yes" explicit="no" inline="no" virt="non-virtual">
         <type>const <ref refid="classfc_1_1variant" kindref="compound">variant</ref> &amp;</type>
-        <definition>variant &amp; fc::variant_object::entry::value</definition>
+        <definition>const variant &amp; fc::variant_object::entry::value</definition>
         <argsstring>() const</argsstring>
         <name>value</name>
+        <qualifiedname>fc::variant_object::entry::value</qualifiedname>
         <briefdescription>
         </briefdescription>
         <detaileddescription>
@@ -165,6 +175,7 @@
         <definition>void fc::variant_object::entry::set</definition>
         <argsstring>(variant v)</argsstring>
         <name>set</name>
+        <qualifiedname>fc::variant_object::entry::set</qualifiedname>
         <param>
           <type><ref refid="classfc_1_1variant" kindref="compound">variant</ref></type>
           <declname>v</declname>
@@ -177,26 +188,27 @@
         </inbodydescription>
         <location file="libraries/fc/include/fc/variant_object.hpp" line="36" column="16" bodyfile="libraries/fc/src/variant_object.cpp" bodystart="45" bodyend="48"/>
       </memberdef>
-      <memberdef kind="function" id="classfc_1_1variant__object_1_1entry_1a2aba89d7d003de2bc5de12179d4765f0" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+      <memberdef kind="function" id="classfc_1_1variant__object_1_1entry_1ae7a8d609c2f0f421a75aefabfe6951d7" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
         <type><ref refid="classfc_1_1variant" kindref="compound">variant</ref> &amp;</type>
-        <definition>variant&amp; fc::variant_object::entry::value</definition>
+        <definition>variant &amp; fc::variant_object::entry::value</definition>
         <argsstring>()</argsstring>
         <name>value</name>
+        <qualifiedname>fc::variant_object::entry::value</qualifiedname>
         <briefdescription>
         </briefdescription>
         <detaileddescription>
         </detaileddescription>
         <inbodydescription>
         </inbodydescription>
-        <location file="libraries/fc/include/fc/variant_object.hpp" line="38" column="24"/>
+        <location file="libraries/fc/include/fc/variant_object.hpp" line="38" column="24" bodyfile="libraries/fc/src/variant_object.cpp" bodystart="40" bodyend="43"/>
       </memberdef>
-      </sectiondef>
+    </sectiondef>
     <briefdescription>
 <para>a key/value pair </para>
     </briefdescription>
     <detaileddescription>
     </detaileddescription>
-    <location file="libraries/fc/include/fc/variant_object.hpp" line="25" column="1" bodyfile="libraries/fc/include/fc/variant_object.hpp" bodystart="24" bodyend="43"/>
+    <location file="libraries/fc/include/fc/variant_object.hpp" line="24" column="7" bodyfile="libraries/fc/include/fc/variant_object.hpp" bodystart="25" bodyend="43"/>
     <listofallmembers>
       <member refid="classfc_1_1variant__object_1_1entry_1aa25f9953a051c89bb306ddf9719f7155" prot="private" virt="non-virtual"><scope>fc::variant_object::entry</scope><name>_key</name></member>
       <member refid="classfc_1_1variant__object_1_1entry_1ab8487486c39a7c74a9a153c9922c6467" prot="private" virt="non-virtual"><scope>fc::variant_object::entry</scope><name>_value</name></member>
@@ -208,8 +220,8 @@
       <member refid="classfc_1_1variant__object_1_1entry_1ad8e8da80a39391d7c4c71dbf439cc17a" prot="public" virt="non-virtual"><scope>fc::variant_object::entry</scope><name>operator=</name></member>
       <member refid="classfc_1_1variant__object_1_1entry_1a54669b8a1ba8a9dd3fa1d4fac4cec0bd" prot="public" virt="non-virtual"><scope>fc::variant_object::entry</scope><name>operator=</name></member>
       <member refid="classfc_1_1variant__object_1_1entry_1a8f932d6b08e11f0448b82ebbcc63f2a3" prot="public" virt="non-virtual"><scope>fc::variant_object::entry</scope><name>set</name></member>
-      <member refid="classfc_1_1variant__object_1_1entry_1a6fc988d1dedee23ca1ea17554e4870d6" prot="public" virt="non-virtual"><scope>fc::variant_object::entry</scope><name>value</name></member>
-      <member refid="classfc_1_1variant__object_1_1entry_1a2aba89d7d003de2bc5de12179d4765f0" prot="public" virt="non-virtual"><scope>fc::variant_object::entry</scope><name>value</name></member>
+      <member refid="classfc_1_1variant__object_1_1entry_1a9e4a6a38effeda2cc26edfada07fd967" prot="public" virt="non-virtual"><scope>fc::variant_object::entry</scope><name>value</name></member>
+      <member refid="classfc_1_1variant__object_1_1entry_1ae7a8d609c2f0f421a75aefabfe6951d7" prot="public" virt="non-virtual"><scope>fc::variant_object::entry</scope><name>value</name></member>
     </listofallmembers>
   </compounddef>
 </doxygen>

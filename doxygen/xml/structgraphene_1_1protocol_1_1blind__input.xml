@@ -1,14 +1,15 @@
 <?xml version='1.0' encoding='UTF-8' standalone='no'?>
-<doxygen xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="compound.xsd" version="1.8.17">
+<doxygen xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="compound.xsd" version="1.9.8" xml:lang="en-US">
   <compounddef id="structgraphene_1_1protocol_1_1blind__input" kind="struct" language="C++" prot="public">
     <compoundname>graphene::protocol::blind_input</compoundname>
     <includes refid="confidential_8hpp" local="no">confidential.hpp</includes>
-      <sectiondef kind="public-attrib">
+    <sectiondef kind="public-attrib">
       <memberdef kind="variable" id="structgraphene_1_1protocol_1_1blind__input_1ab3717153c7ace026815542a267d98310" prot="public" static="no" mutable="no">
         <type><ref refid="namespacefc_1_1ecc_1a582249fe15693cc9c040286a8ef296f8" kindref="member">fc::ecc::commitment_type</ref></type>
         <definition>fc::ecc::commitment_type graphene::protocol::blind_input::commitment</definition>
         <argsstring></argsstring>
         <name>commitment</name>
+        <qualifiedname>graphene::protocol::blind_input::commitment</qualifiedname>
         <briefdescription>
         </briefdescription>
         <detaileddescription>
@@ -22,6 +23,7 @@
         <definition>authority graphene::protocol::blind_input::owner</definition>
         <argsstring></argsstring>
         <name>owner</name>
+        <qualifiedname>graphene::protocol::blind_input::owner</qualifiedname>
         <briefdescription>
         </briefdescription>
         <detaileddescription>
@@ -31,37 +33,33 @@
         </inbodydescription>
         <location file="libraries/protocol/include/graphene/protocol/confidential.hpp" line="92" column="35" bodyfile="libraries/protocol/include/graphene/protocol/confidential.hpp" bodystart="92" bodyend="-1"/>
       </memberdef>
-      </sectiondef>
+    </sectiondef>
     <briefdescription>
     </briefdescription>
     <detaileddescription>
     </detaileddescription>
     <collaborationgraph>
+      <node id="4">
+        <label>flat_map&lt; account_id_type, weight_type &gt;</label>
+      </node>
       <node id="6">
         <label>flat_map&lt; graphene::protocol::address, weight_type &gt;</label>
       </node>
-      <node id="4">
+      <node id="5">
         <label>flat_map&lt; graphene::protocol::public_key_type, weight_type &gt;</label>
-      </node>
-      <node id="2">
-        <label>fc::zero_initialized_array&lt; unsigned char, 33 &gt;</label>
-        <link refid="classfc_1_1zero__initialized__array"/>
       </node>
       <node id="3">
         <label>graphene::protocol::authority</label>
         <link refid="structgraphene_1_1protocol_1_1authority"/>
         <childnode refid="4" relation="usage">
-          <edgelabel>key_auths</edgelabel>
+          <edgelabel>account_auths</edgelabel>
         </childnode>
         <childnode refid="5" relation="usage">
-          <edgelabel>account_auths</edgelabel>
+          <edgelabel>key_auths</edgelabel>
         </childnode>
         <childnode refid="6" relation="usage">
           <edgelabel>address_auths</edgelabel>
         </childnode>
-      </node>
-      <node id="5">
-        <label>flat_map&lt; account_id_type, weight_type &gt;</label>
       </node>
       <node id="1">
         <label>graphene::protocol::blind_input</label>
@@ -73,8 +71,12 @@
           <edgelabel>owner</edgelabel>
         </childnode>
       </node>
+      <node id="2">
+        <label>fc::zero_initialized_array&lt; unsigned char, 33 &gt;</label>
+        <link refid="classfc_1_1zero__initialized__array"/>
+      </node>
     </collaborationgraph>
-    <location file="libraries/protocol/include/graphene/protocol/confidential.hpp" line="86" column="1" bodyfile="libraries/protocol/include/graphene/protocol/confidential.hpp" bodystart="85" bodyend="93"/>
+    <location file="libraries/protocol/include/graphene/protocol/confidential.hpp" line="85" column="1" bodyfile="libraries/protocol/include/graphene/protocol/confidential.hpp" bodystart="86" bodyend="93"/>
     <listofallmembers>
       <member refid="structgraphene_1_1protocol_1_1blind__input_1ab3717153c7ace026815542a267d98310" prot="public" virt="non-virtual"><scope>graphene::protocol::blind_input</scope><name>commitment</name></member>
       <member refid="structgraphene_1_1protocol_1_1blind__input_1a1f8e001a6194fb51186c8e1dcf432601" prot="public" virt="non-virtual"><scope>graphene::protocol::blind_input</scope><name>owner</name></member>

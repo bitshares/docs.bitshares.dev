@@ -1,16 +1,17 @@
 <?xml version='1.0' encoding='UTF-8' standalone='no'?>
-<doxygen xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="compound.xsd" version="1.8.17">
+<doxygen xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="compound.xsd" version="1.9.8" xml:lang="en-US">
   <compounddef id="classfc_1_1thread__d" kind="class" language="C++" prot="public">
     <compoundname>fc::thread_d</compoundname>
     <includes refid="thread__d_8hpp" local="no">thread_d.hpp</includes>
     <innerclass refid="structfc_1_1thread__d_1_1task__priority__less" prot="public">fc::thread_d::task_priority_less</innerclass>
     <innerclass refid="structfc_1_1thread__d_1_1task__when__less" prot="public">fc::thread_d::task_when_less</innerclass>
-      <sectiondef kind="public-type">
+    <sectiondef kind="public-type">
       <memberdef kind="typedef" id="classfc_1_1thread__d_1a721c6ffc4b7a2e4b4038c45cb8fc4b20" prot="public" static="no">
         <type>std::pair&lt; <ref refid="classfc_1_1thread__d" kindref="compound">thread_d</ref> *, <ref refid="structfc_1_1context" kindref="compound">fc::context</ref> * &gt;</type>
         <definition>using fc::thread_d::context_pair =  std::pair&lt;thread_d*, fc::context*&gt;</definition>
         <argsstring></argsstring>
         <name>context_pair</name>
+        <qualifiedname>fc::thread_d::context_pair</qualifiedname>
         <briefdescription>
         </briefdescription>
         <detaileddescription>
@@ -19,13 +20,14 @@
         </inbodydescription>
         <location file="libraries/fc/src/thread/thread_d.hpp" line="33" column="12" bodyfile="libraries/fc/src/thread/thread_d.hpp" bodystart="33" bodyend="-1"/>
       </memberdef>
-      </sectiondef>
-      <sectiondef kind="public-attrib">
+    </sectiondef>
+    <sectiondef kind="public-attrib">
       <memberdef kind="variable" id="classfc_1_1thread__d_1a01223d906d0e178e30a361b357ada09c" prot="public" static="no" mutable="no">
         <type><ref refid="classfc_1_1thread" kindref="compound">fc::thread</ref> &amp;</type>
         <definition>fc::thread&amp; fc::thread_d::self</definition>
         <argsstring></argsstring>
         <name>self</name>
+        <qualifiedname>fc::thread_d::self</qualifiedname>
         <briefdescription>
         </briefdescription>
         <detaileddescription>
@@ -39,6 +41,7 @@
         <definition>boost::thread* fc::thread_d::boost_thread</definition>
         <argsstring></argsstring>
         <name>boost_thread</name>
+        <qualifiedname>fc::thread_d::boost_thread</qualifiedname>
         <briefdescription>
         </briefdescription>
         <detaileddescription>
@@ -52,6 +55,7 @@
         <definition>stack_allocator fc::thread_d::stack_alloc</definition>
         <argsstring></argsstring>
         <name>stack_alloc</name>
+        <qualifiedname>fc::thread_d::stack_alloc</qualifiedname>
         <briefdescription>
         </briefdescription>
         <detaileddescription>
@@ -65,6 +69,7 @@
         <definition>boost::condition_variable fc::thread_d::task_ready</definition>
         <argsstring></argsstring>
         <name>task_ready</name>
+        <qualifiedname>fc::thread_d::task_ready</qualifiedname>
         <briefdescription>
         </briefdescription>
         <detaileddescription>
@@ -78,6 +83,7 @@
         <definition>boost::mutex fc::thread_d::task_ready_mutex</definition>
         <argsstring></argsstring>
         <name>task_ready_mutex</name>
+        <qualifiedname>fc::thread_d::task_ready_mutex</qualifiedname>
         <briefdescription>
         </briefdescription>
         <detaileddescription>
@@ -91,6 +97,7 @@
         <definition>boost::atomic&lt;task_base*&gt; fc::thread_d::task_in_queue</definition>
         <argsstring></argsstring>
         <name>task_in_queue</name>
+        <qualifiedname>fc::thread_d::task_in_queue</qualifiedname>
         <briefdescription>
         </briefdescription>
         <detaileddescription>
@@ -104,6 +111,7 @@
         <definition>std::vector&lt;task_base*&gt; fc::thread_d::task_pqueue</definition>
         <argsstring></argsstring>
         <name>task_pqueue</name>
+        <qualifiedname>fc::thread_d::task_pqueue</qualifiedname>
         <briefdescription>
         </briefdescription>
         <detaileddescription>
@@ -117,6 +125,7 @@
         <definition>uint64_t fc::thread_d::next_posted_num</definition>
         <argsstring></argsstring>
         <name>next_posted_num</name>
+        <qualifiedname>fc::thread_d::next_posted_num</qualifiedname>
         <briefdescription>
         </briefdescription>
         <detaileddescription>
@@ -130,6 +139,7 @@
         <definition>std::vector&lt;task_base*&gt; fc::thread_d::task_sch_queue</definition>
         <argsstring></argsstring>
         <name>task_sch_queue</name>
+        <qualifiedname>fc::thread_d::task_sch_queue</qualifiedname>
         <briefdescription>
         </briefdescription>
         <detaileddescription>
@@ -143,6 +153,7 @@
         <definition>std::vector&lt;fc::context*&gt; fc::thread_d::sleep_pqueue</definition>
         <argsstring></argsstring>
         <name>sleep_pqueue</name>
+        <qualifiedname>fc::thread_d::sleep_pqueue</qualifiedname>
         <briefdescription>
         </briefdescription>
         <detaileddescription>
@@ -156,6 +167,7 @@
         <definition>std::vector&lt;fc::context*&gt; fc::thread_d::free_list</definition>
         <argsstring></argsstring>
         <name>free_list</name>
+        <qualifiedname>fc::thread_d::free_list</qualifiedname>
         <briefdescription>
         </briefdescription>
         <detaileddescription>
@@ -169,6 +181,7 @@
         <definition>bool fc::thread_d::done</definition>
         <argsstring></argsstring>
         <name>done</name>
+        <qualifiedname>fc::thread_d::done</qualifiedname>
         <briefdescription>
         </briefdescription>
         <detaileddescription>
@@ -182,6 +195,7 @@
         <definition>std::string fc::thread_d::name</definition>
         <argsstring></argsstring>
         <name>name</name>
+        <qualifiedname>fc::thread_d::name</qualifiedname>
         <briefdescription>
         </briefdescription>
         <detaileddescription>
@@ -195,6 +209,7 @@
         <definition>fc::context* fc::thread_d::current</definition>
         <argsstring></argsstring>
         <name>current</name>
+        <qualifiedname>fc::thread_d::current</qualifiedname>
         <briefdescription>
         </briefdescription>
         <detaileddescription>
@@ -208,6 +223,7 @@
         <definition>fc::context* fc::thread_d::pt_head</definition>
         <argsstring></argsstring>
         <name>pt_head</name>
+        <qualifiedname>fc::thread_d::pt_head</qualifiedname>
         <briefdescription>
         </briefdescription>
         <detaileddescription>
@@ -221,6 +237,7 @@
         <definition>std::vector&lt;fc::context*&gt; fc::thread_d::ready_heap</definition>
         <argsstring></argsstring>
         <name>ready_heap</name>
+        <qualifiedname>fc::thread_d::ready_heap</qualifiedname>
         <briefdescription>
         </briefdescription>
         <detaileddescription>
@@ -234,6 +251,7 @@
         <definition>fc::context* fc::thread_d::blocked</definition>
         <argsstring></argsstring>
         <name>blocked</name>
+        <qualifiedname>fc::thread_d::blocked</qualifiedname>
         <briefdescription>
         </briefdescription>
         <detaileddescription>
@@ -247,6 +265,7 @@
         <definition>std::vector&lt;detail::specific_data_info&gt; fc::thread_d::thread_specific_data</definition>
         <argsstring></argsstring>
         <name>thread_specific_data</name>
+        <qualifiedname>fc::thread_d::thread_specific_data</qualifiedname>
         <briefdescription>
         </briefdescription>
         <detaileddescription>
@@ -260,6 +279,7 @@
         <definition>std::vector&lt;detail::specific_data_info&gt; fc::thread_d::non_task_specific_data</definition>
         <argsstring></argsstring>
         <name>non_task_specific_data</name>
+        <qualifiedname>fc::thread_d::non_task_specific_data</qualifiedname>
         <briefdescription>
         </briefdescription>
         <detaileddescription>
@@ -273,6 +293,7 @@
         <definition>unsigned fc::thread_d::next_unused_task_storage_slot</definition>
         <argsstring></argsstring>
         <name>next_unused_task_storage_slot</name>
+        <qualifiedname>fc::thread_d::next_unused_task_storage_slot</qualifiedname>
         <briefdescription>
         </briefdescription>
         <detaileddescription>
@@ -286,6 +307,7 @@
         <definition>thread_idle_notifier* fc::thread_d::notifier</definition>
         <argsstring></argsstring>
         <name>notifier</name>
+        <qualifiedname>fc::thread_d::notifier</qualifiedname>
         <briefdescription>
         </briefdescription>
         <detaileddescription>
@@ -299,6 +321,7 @@
         <definition>unsigned fc::thread_d::non_preemptable_scope_count</definition>
         <argsstring></argsstring>
         <name>non_preemptable_scope_count</name>
+        <qualifiedname>fc::thread_d::non_preemptable_scope_count</qualifiedname>
         <briefdescription>
         </briefdescription>
         <detaileddescription>
@@ -307,13 +330,14 @@
         </inbodydescription>
         <location file="libraries/fc/src/thread/thread_d.hpp" line="125" column="37" bodyfile="libraries/fc/src/thread/thread_d.hpp" bodystart="125" bodyend="-1"/>
       </memberdef>
-      </sectiondef>
-      <sectiondef kind="public-func">
+    </sectiondef>
+    <sectiondef kind="public-func">
       <memberdef kind="function" id="classfc_1_1thread__d_1aaeb6064efa35d6e24a2db919b8f47509" prot="public" static="no" const="no" explicit="no" inline="yes" virt="non-virtual">
         <type></type>
         <definition>fc::thread_d::thread_d</definition>
         <argsstring>(fc::thread &amp;s, thread_idle_notifier *n=0)</argsstring>
         <name>thread_d</name>
+        <qualifiedname>fc::thread_d::thread_d</qualifiedname>
         <param>
           <type><ref refid="classfc_1_1thread" kindref="compound">fc::thread</ref> &amp;</type>
           <declname>s</declname>
@@ -336,6 +360,7 @@
         <definition>fc::thread_d::~thread_d</definition>
         <argsstring>()</argsstring>
         <name>~thread_d</name>
+        <qualifiedname>fc::thread_d::~thread_d</qualifiedname>
         <briefdescription>
         </briefdescription>
         <detaileddescription>
@@ -349,6 +374,7 @@
         <definition>void fc::thread_d::add_to_blocked</definition>
         <argsstring>(fc::context *c)</argsstring>
         <name>add_to_blocked</name>
+        <qualifiedname>fc::thread_d::add_to_blocked</qualifiedname>
         <param>
           <type><ref refid="structfc_1_1context" kindref="compound">fc::context</ref> *</type>
           <declname>c</declname>
@@ -366,6 +392,7 @@
         <definition>void fc::thread_d::pt_push_back</definition>
         <argsstring>(fc::context *c)</argsstring>
         <name>pt_push_back</name>
+        <qualifiedname>fc::thread_d::pt_push_back</qualifiedname>
         <param>
           <type><ref refid="structfc_1_1context" kindref="compound">fc::context</ref> *</type>
           <declname>c</declname>
@@ -383,6 +410,7 @@
         <definition>fc::context::ptr fc::thread_d::ready_pop_front</definition>
         <argsstring>()</argsstring>
         <name>ready_pop_front</name>
+        <qualifiedname>fc::thread_d::ready_pop_front</qualifiedname>
         <briefdescription>
         </briefdescription>
         <detaileddescription>
@@ -396,6 +424,7 @@
         <definition>void fc::thread_d::add_context_to_ready_list</definition>
         <argsstring>(context *context_to_add, bool at_end=false)</argsstring>
         <name>add_context_to_ready_list</name>
+        <qualifiedname>fc::thread_d::add_context_to_ready_list</qualifiedname>
         <param>
           <type><ref refid="structfc_1_1context" kindref="compound">context</ref> *</type>
           <declname>context_to_add</declname>
@@ -418,6 +447,7 @@
         <definition>void fc::thread_d::enqueue</definition>
         <argsstring>(task_base *t)</argsstring>
         <name>enqueue</name>
+        <qualifiedname>fc::thread_d::enqueue</qualifiedname>
         <param>
           <type><ref refid="classfc_1_1task__base" kindref="compound">task_base</ref> *</type>
           <declname>t</declname>
@@ -435,6 +465,7 @@
         <definition>void fc::thread_d::move_newly_scheduled_tasks_to_task_pqueue</definition>
         <argsstring>()</argsstring>
         <name>move_newly_scheduled_tasks_to_task_pqueue</name>
+        <qualifiedname>fc::thread_d::move_newly_scheduled_tasks_to_task_pqueue</qualifiedname>
         <briefdescription>
         </briefdescription>
         <detaileddescription>
@@ -443,11 +474,12 @@
         </inbodydescription>
         <location file="libraries/fc/src/thread/thread_d.hpp" line="287" column="16" bodyfile="libraries/fc/src/thread/thread_d.hpp" bodystart="287" bodyend="316"/>
       </memberdef>
-      <memberdef kind="function" id="classfc_1_1thread__d_1a59e31bd7bfdc646fe9b5cba77e28d07e" prot="public" static="no" const="no" explicit="no" inline="yes" virt="non-virtual">
+      <memberdef kind="function" id="classfc_1_1thread__d_1ac42a67bb13486e422e9ef658cb1c1987" prot="public" static="no" const="no" explicit="no" inline="yes" virt="non-virtual">
         <type><ref refid="classfc_1_1task__base" kindref="compound">task_base</ref> *</type>
-        <definition>task_base* fc::thread_d::dequeue</definition>
+        <definition>task_base * fc::thread_d::dequeue</definition>
         <argsstring>()</argsstring>
         <name>dequeue</name>
+        <qualifiedname>fc::thread_d::dequeue</qualifiedname>
         <briefdescription>
         </briefdescription>
         <detaileddescription>
@@ -461,6 +493,7 @@
         <definition>bool fc::thread_d::process_canceled_tasks</definition>
         <argsstring>()</argsstring>
         <name>process_canceled_tasks</name>
+        <qualifiedname>fc::thread_d::process_canceled_tasks</qualifiedname>
         <briefdescription>
         </briefdescription>
         <detaileddescription>
@@ -474,6 +507,7 @@
         <definition>void fc::thread_d::check_fiber_exceptions</definition>
         <argsstring>()</argsstring>
         <name>check_fiber_exceptions</name>
+        <qualifiedname>fc::thread_d::check_fiber_exceptions</qualifiedname>
         <briefdescription>
         </briefdescription>
         <detaileddescription>
@@ -488,6 +522,7 @@
         <definition>bool fc::thread_d::start_next_fiber</definition>
         <argsstring>(bool reschedule=false)</argsstring>
         <name>start_next_fiber</name>
+        <qualifiedname>fc::thread_d::start_next_fiber</qualifiedname>
         <param>
           <type>bool</type>
           <declname>reschedule</declname>
@@ -507,6 +542,7 @@
         <definition>void fc::thread_d::run_next_task</definition>
         <argsstring>()</argsstring>
         <name>run_next_task</name>
+        <qualifiedname>fc::thread_d::run_next_task</qualifiedname>
         <briefdescription>
         </briefdescription>
         <detaileddescription>
@@ -520,6 +556,7 @@
         <definition>bool fc::thread_d::has_next_task</definition>
         <argsstring>()</argsstring>
         <name>has_next_task</name>
+        <qualifiedname>fc::thread_d::has_next_task</qualifiedname>
         <briefdescription>
         </briefdescription>
         <detaileddescription>
@@ -533,6 +570,7 @@
         <definition>void fc::thread_d::clear_free_list</definition>
         <argsstring>()</argsstring>
         <name>clear_free_list</name>
+        <qualifiedname>fc::thread_d::clear_free_list</qualifiedname>
         <briefdescription>
         </briefdescription>
         <detaileddescription>
@@ -546,6 +584,7 @@
         <definition>void fc::thread_d::process_tasks</definition>
         <argsstring>()</argsstring>
         <name>process_tasks</name>
+        <qualifiedname>fc::thread_d::process_tasks</qualifiedname>
         <briefdescription>
         </briefdescription>
         <detaileddescription>
@@ -559,6 +598,7 @@
         <definition>time_point fc::thread_d::check_for_timeouts</definition>
         <argsstring>()</argsstring>
         <name>check_for_timeouts</name>
+        <qualifiedname>fc::thread_d::check_for_timeouts</qualifiedname>
         <briefdescription>
         </briefdescription>
         <detaileddescription>
@@ -573,6 +613,7 @@
         <definition>void fc::thread_d::unblock</definition>
         <argsstring>(fc::context *c)</argsstring>
         <name>unblock</name>
+        <qualifiedname>fc::thread_d::unblock</qualifiedname>
         <param>
           <type><ref refid="structfc_1_1context" kindref="compound">fc::context</ref> *</type>
           <declname>c</declname>
@@ -590,6 +631,7 @@
         <definition>void fc::thread_d::yield_until</definition>
         <argsstring>(const time_point &amp;tp, bool reschedule)</argsstring>
         <name>yield_until</name>
+        <qualifiedname>fc::thread_d::yield_until</qualifiedname>
         <param>
           <type>const <ref refid="classfc_1_1time__point" kindref="compound">time_point</ref> &amp;</type>
           <declname>tp</declname>
@@ -611,6 +653,7 @@
         <definition>void fc::thread_d::wait</definition>
         <argsstring>(const promise_base::ptr &amp;p, const time_point &amp;timeout)</argsstring>
         <name>wait</name>
+        <qualifiedname>fc::thread_d::wait</qualifiedname>
         <param>
           <type>const <ref refid="classfc_1_1promise__base_1a981f5f6eb5de005018991933ca06580d" kindref="member">promise_base::ptr</ref> &amp;</type>
           <declname>p</declname>
@@ -632,6 +675,7 @@
         <definition>void fc::thread_d::cleanup_thread_specific_data</definition>
         <argsstring>()</argsstring>
         <name>cleanup_thread_specific_data</name>
+        <qualifiedname>fc::thread_d::cleanup_thread_specific_data</qualifiedname>
         <briefdescription>
         </briefdescription>
         <detaileddescription>
@@ -645,6 +689,7 @@
         <definition>void fc::thread_d::notify_task_has_been_canceled</definition>
         <argsstring>()</argsstring>
         <name>notify_task_has_been_canceled</name>
+        <qualifiedname>fc::thread_d::notify_task_has_been_canceled</qualifiedname>
         <briefdescription>
         </briefdescription>
         <detaileddescription>
@@ -653,13 +698,14 @@
         </inbodydescription>
         <location file="libraries/fc/src/thread/thread_d.hpp" line="793" column="14" bodyfile="libraries/fc/src/thread/thread_d.hpp" bodystart="793" bodyend="825"/>
       </memberdef>
-      </sectiondef>
-      <sectiondef kind="public-static-func">
+    </sectiondef>
+    <sectiondef kind="public-static-func">
       <memberdef kind="function" id="classfc_1_1thread__d_1a9bbc3af29a5772171d3e7bdbe1f985ef" prot="public" static="yes" const="no" explicit="no" inline="yes" virt="non-virtual">
         <type>void</type>
         <definition>static void fc::thread_d::start_process_tasks</definition>
         <argsstring>(intptr_t my)</argsstring>
         <name>start_process_tasks</name>
+        <qualifiedname>fc::thread_d::start_process_tasks</qualifiedname>
         <param>
           <type>intptr_t</type>
           <declname>my</declname>
@@ -672,26 +718,68 @@
         </inbodydescription>
         <location file="libraries/fc/src/thread/thread_d.hpp" line="509" column="24" bodyfile="libraries/fc/src/thread/thread_d.hpp" bodystart="509" bodyend="527"/>
       </memberdef>
-      </sectiondef>
+    </sectiondef>
     <briefdescription>
     </briefdescription>
     <detaileddescription>
     </detaileddescription>
     <collaborationgraph>
+      <node id="4">
+        <label>fc::context</label>
+        <link refid="structfc_1_1context"/>
+        <childnode refid="4" relation="usage">
+          <edgelabel>caller_context</edgelabel>
+          <edgelabel>next</edgelabel>
+          <edgelabel>next_blocked</edgelabel>
+          <edgelabel>next_blocked_mutex</edgelabel>
+        </childnode>
+        <childnode refid="5" relation="usage">
+          <edgelabel>prio</edgelabel>
+        </childnode>
+        <childnode refid="6" relation="usage">
+          <edgelabel>resume_time</edgelabel>
+        </childnode>
+        <childnode refid="2" relation="usage">
+          <edgelabel>ctx_thread</edgelabel>
+        </childnode>
+        <childnode refid="7" relation="usage">
+          <edgelabel>cur_task</edgelabel>
+        </childnode>
+      </node>
+      <node id="5">
+        <label>fc::priority</label>
+        <link refid="classfc_1_1priority"/>
+      </node>
+      <node id="8">
+        <label>fc::promise_base</label>
+        <link refid="classfc_1_1promise__base"/>
+        <childnode refid="9" relation="public-inheritance">
+        </childnode>
+      </node>
+      <node id="7">
+        <label>fc::task_base</label>
+        <link refid="classfc_1_1task__base"/>
+        <childnode refid="8" relation="public-inheritance">
+        </childnode>
+        <childnode refid="5" relation="usage">
+          <edgelabel>_prio</edgelabel>
+        </childnode>
+        <childnode refid="6" relation="usage">
+          <edgelabel>_when</edgelabel>
+        </childnode>
+        <childnode refid="4" relation="usage">
+          <edgelabel>_active_context</edgelabel>
+        </childnode>
+        <childnode refid="7" relation="usage">
+          <edgelabel>_next</edgelabel>
+        </childnode>
+        <childnode refid="10" relation="usage">
+          <edgelabel>_spinlock</edgelabel>
+        </childnode>
+      </node>
       <node id="2">
         <label>fc::thread</label>
         <link refid="classfc_1_1thread"/>
-      </node>
-      <node id="3">
-        <label>fc::thread_idle_notifier</label>
-        <link refid="classfc_1_1thread__idle__notifier"/>
-      </node>
-      <node id="4">
-        <label>string</label>
-      </node>
-      <node id="11">
-        <label>fc::time_point</label>
-        <link refid="classfc_1_1time__point"/>
       </node>
       <node id="1">
         <label>fc::thread_d</label>
@@ -700,79 +788,37 @@
           <edgelabel>self</edgelabel>
         </childnode>
         <childnode refid="3" relation="usage">
-          <edgelabel>notifier</edgelabel>
-        </childnode>
-        <childnode refid="4" relation="usage">
           <edgelabel>name</edgelabel>
         </childnode>
-        <childnode refid="5" relation="usage">
-          <edgelabel>pt_head</edgelabel>
+        <childnode refid="4" relation="usage">
           <edgelabel>blocked</edgelabel>
           <edgelabel>current</edgelabel>
+          <edgelabel>pt_head</edgelabel>
         </childnode>
+        <childnode refid="11" relation="usage">
+          <edgelabel>notifier</edgelabel>
+        </childnode>
+      </node>
+      <node id="11">
+        <label>fc::thread_idle_notifier</label>
+        <link refid="classfc_1_1thread__idle__notifier"/>
+      </node>
+      <node id="6">
+        <label>fc::time_point</label>
+        <link refid="classfc_1_1time__point"/>
       </node>
       <node id="10">
         <label>fc::fwd&lt; fc::spin_lock, 8 &gt;</label>
         <link refid="classfc_1_1fwd"/>
       </node>
-      <node id="6">
-        <label>fc::task_base</label>
-        <link refid="classfc_1_1task__base"/>
-        <childnode refid="7" relation="public-inheritance">
-        </childnode>
-        <childnode refid="6" relation="usage">
-          <edgelabel>_next</edgelabel>
-        </childnode>
-        <childnode refid="9" relation="usage">
-          <edgelabel>_prio</edgelabel>
-        </childnode>
-        <childnode refid="10" relation="usage">
-          <edgelabel>_spinlock</edgelabel>
-        </childnode>
-        <childnode refid="5" relation="usage">
-          <edgelabel>_active_context</edgelabel>
-        </childnode>
-        <childnode refid="11" relation="usage">
-          <edgelabel>_when</edgelabel>
-        </childnode>
-      </node>
-      <node id="5">
-        <label>fc::context</label>
-        <link refid="structfc_1_1context"/>
-        <childnode refid="6" relation="usage">
-          <edgelabel>cur_task</edgelabel>
-        </childnode>
-        <childnode refid="9" relation="usage">
-          <edgelabel>prio</edgelabel>
-        </childnode>
-        <childnode refid="2" relation="usage">
-          <edgelabel>ctx_thread</edgelabel>
-        </childnode>
-        <childnode refid="5" relation="usage">
-          <edgelabel>next_blocked_mutex</edgelabel>
-          <edgelabel>next</edgelabel>
-          <edgelabel>caller_context</edgelabel>
-          <edgelabel>next_blocked</edgelabel>
-        </childnode>
-        <childnode refid="11" relation="usage">
-          <edgelabel>resume_time</edgelabel>
-        </childnode>
-      </node>
       <node id="9">
-        <label>fc::priority</label>
-        <link refid="classfc_1_1priority"/>
-      </node>
-      <node id="8">
         <label>std::enable_shared_from_this&lt; promise_base &gt;</label>
       </node>
-      <node id="7">
-        <label>fc::promise_base</label>
-        <link refid="classfc_1_1promise__base"/>
-        <childnode refid="8" relation="public-inheritance">
-        </childnode>
+      <node id="3">
+        <label>string</label>
       </node>
     </collaborationgraph>
-    <location file="libraries/fc/src/thread/thread_d.hpp" line="30" column="19" bodyfile="libraries/fc/src/thread/thread_d.hpp" bodystart="30" bodyend="826"/>
+    <location file="libraries/fc/src/thread/thread_d.hpp" line="30" column="5" bodyfile="libraries/fc/src/thread/thread_d.hpp" bodystart="30" bodyend="826"/>
     <listofallmembers>
       <member refid="classfc_1_1thread__d_1a23a205f29c4b7b41b6686da1303866e2" prot="public" virt="non-virtual"><scope>fc::thread_d</scope><name>add_context_to_ready_list</name></member>
       <member refid="classfc_1_1thread__d_1ada8050487bff8f64c66640692d10ab60" prot="public" virt="non-virtual"><scope>fc::thread_d</scope><name>add_to_blocked</name></member>
@@ -784,7 +830,7 @@
       <member refid="classfc_1_1thread__d_1aa264f4e2fd56836fe7d059805939b463" prot="public" virt="non-virtual"><scope>fc::thread_d</scope><name>clear_free_list</name></member>
       <member refid="classfc_1_1thread__d_1a721c6ffc4b7a2e4b4038c45cb8fc4b20" prot="public" virt="non-virtual"><scope>fc::thread_d</scope><name>context_pair</name></member>
       <member refid="classfc_1_1thread__d_1a013bd26c54ea829374218b11bb1eff39" prot="public" virt="non-virtual"><scope>fc::thread_d</scope><name>current</name></member>
-      <member refid="classfc_1_1thread__d_1a59e31bd7bfdc646fe9b5cba77e28d07e" prot="public" virt="non-virtual"><scope>fc::thread_d</scope><name>dequeue</name></member>
+      <member refid="classfc_1_1thread__d_1ac42a67bb13486e422e9ef658cb1c1987" prot="public" virt="non-virtual"><scope>fc::thread_d</scope><name>dequeue</name></member>
       <member refid="classfc_1_1thread__d_1a77febc340e08da98b0b9c50844179c97" prot="public" virt="non-virtual"><scope>fc::thread_d</scope><name>done</name></member>
       <member refid="classfc_1_1thread__d_1a87178d6f98440fe84f898832ebf58bde" prot="public" virt="non-virtual"><scope>fc::thread_d</scope><name>enqueue</name></member>
       <member refid="classfc_1_1thread__d_1ad21124b01614fe31e70917567cc865e3" prot="public" virt="non-virtual"><scope>fc::thread_d</scope><name>free_list</name></member>

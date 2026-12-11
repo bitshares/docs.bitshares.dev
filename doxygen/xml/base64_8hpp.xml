@@ -1,5 +1,5 @@
 <?xml version='1.0' encoding='UTF-8' standalone='no'?>
-<doxygen xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="compound.xsd" version="1.8.17">
+<doxygen xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="compound.xsd" version="1.9.8" xml:lang="en-US">
   <compounddef id="base64_8hpp" kind="file" language="C++">
     <compoundname>base64.hpp</compoundname>
     <includes local="no">string</includes>
@@ -9,24 +9,24 @@
     <includedby refid="bigint_8cpp" local="no">libraries/fc/src/crypto/bigint.cpp</includedby>
     <includedby refid="variant_8cpp" local="no">libraries/fc/src/variant.cpp</includedby>
     <incdepgraph>
-      <node id="2">
-        <label>string</label>
-      </node>
       <node id="1">
         <label>libraries/fc/include/fc/crypto/base64.hpp</label>
         <link refid="base64_8hpp"/>
         <childnode refid="2" relation="include">
         </childnode>
       </node>
+      <node id="2">
+        <label>string</label>
+      </node>
     </incdepgraph>
     <invincdepgraph>
+      <node id="2">
+        <label>libraries/app/api.cpp</label>
+        <link refid="api_8cpp"/>
+      </node>
       <node id="3">
         <label>libraries/app/application.cpp</label>
         <link refid="application_8cpp"/>
-      </node>
-      <node id="6">
-        <label>libraries/fc/src/variant.cpp</label>
-        <link refid="variant_8cpp"/>
       </node>
       <node id="1">
         <label>libraries/fc/include/fc/crypto/base64.hpp</label>
@@ -42,17 +42,17 @@
         <childnode refid="6" relation="include">
         </childnode>
       </node>
+      <node id="4">
+        <label>libraries/fc/src/crypto/base64.cpp</label>
+        <link refid="base64_8cpp"/>
+      </node>
       <node id="5">
         <label>libraries/fc/src/crypto/bigint.cpp</label>
         <link refid="bigint_8cpp"/>
       </node>
-      <node id="2">
-        <label>libraries/app/api.cpp</label>
-        <link refid="api_8cpp"/>
-      </node>
-      <node id="4">
-        <label>libraries/fc/src/crypto/base64.cpp</label>
-        <link refid="base64_8cpp"/>
+      <node id="6">
+        <label>libraries/fc/src/variant.cpp</label>
+        <link refid="variant_8cpp"/>
       </node>
     </invincdepgraph>
     <innernamespace refid="namespacefc">fc</innernamespace>

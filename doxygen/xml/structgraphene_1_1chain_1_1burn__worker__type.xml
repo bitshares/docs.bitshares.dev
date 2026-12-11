@@ -1,14 +1,15 @@
 <?xml version='1.0' encoding='UTF-8' standalone='no'?>
-<doxygen xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="compound.xsd" version="1.8.17">
+<doxygen xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="compound.xsd" version="1.9.8" xml:lang="en-US">
   <compounddef id="structgraphene_1_1chain_1_1burn__worker__type" kind="struct" language="C++" prot="public">
     <compoundname>graphene::chain::burn_worker_type</compoundname>
     <includes refid="worker__object_8hpp" local="no">worker_object.hpp</includes>
-      <sectiondef kind="public-attrib">
+    <sectiondef kind="public-attrib">
       <memberdef kind="variable" id="structgraphene_1_1chain_1_1burn__worker__type_1ae9847f16c1fdb9c33fcf31f5d428890c" prot="public" static="no" mutable="no">
         <type><ref refid="namespacegraphene_1_1protocol_1a69b2104c1c11eed2d17bd29b86713347" kindref="member">share_type</ref></type>
         <definition>share_type graphene::chain::burn_worker_type::total_burned</definition>
         <argsstring></argsstring>
         <name>total_burned</name>
+        <qualifiedname>graphene::chain::burn_worker_type::total_burned</qualifiedname>
         <briefdescription>
 <para>Record of how much this worker has burned in his lifetime. </para>
         </briefdescription>
@@ -18,13 +19,14 @@
         </inbodydescription>
         <location file="libraries/chain/include/graphene/chain/worker_object.hpp" line="90" column="15" bodyfile="libraries/chain/include/graphene/chain/worker_object.hpp" bodystart="90" bodyend="-1"/>
       </memberdef>
-      </sectiondef>
-      <sectiondef kind="public-func">
+    </sectiondef>
+    <sectiondef kind="public-func">
       <memberdef kind="function" id="structgraphene_1_1chain_1_1burn__worker__type_1ac04003f5d6f5bf77717ad1278c572d12" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
         <type>void</type>
         <definition>void graphene::chain::burn_worker_type::pay_worker</definition>
         <argsstring>(share_type pay, database &amp;)</argsstring>
         <name>pay_worker</name>
+        <qualifiedname>graphene::chain::burn_worker_type::pay_worker</qualifiedname>
         <param>
           <type><ref refid="namespacegraphene_1_1protocol_1a69b2104c1c11eed2d17bd29b86713347" kindref="member">share_type</ref></type>
           <declname>pay</declname>
@@ -41,7 +43,7 @@
         </inbodydescription>
         <location file="libraries/chain/include/graphene/chain/worker_object.hpp" line="92" column="9" bodyfile="libraries/chain/worker_evaluator.cpp" bodystart="123" bodyend="127"/>
       </memberdef>
-      </sectiondef>
+    </sectiondef>
     <briefdescription>
 <para>A worker who permanently destroys all of his pay. </para>
     </briefdescription>
@@ -50,14 +52,8 @@
     </detaileddescription>
     <collaborationgraph>
       <node id="3">
-        <label>fc::safe_base&lt; int64_t &gt;</label>
+        <label>fc::safe_base&lt; T, &gt;</label>
         <link refid="structfc_1_1safe__base"/>
-      </node>
-      <node id="2">
-        <label>fc::safe&lt; int64_t &gt;</label>
-        <link refid="structfc_1_1safe"/>
-        <childnode refid="3" relation="public-inheritance">
-        </childnode>
       </node>
       <node id="1">
         <label>graphene::chain::burn_worker_type</label>
@@ -66,8 +62,14 @@
           <edgelabel>total_burned</edgelabel>
         </childnode>
       </node>
+      <node id="2">
+        <label>fc::safe&lt; int64_t &gt;</label>
+        <link refid="structfc_1_1safe"/>
+        <childnode refid="3" relation="public-inheritance">
+        </childnode>
+      </node>
     </collaborationgraph>
-    <location file="libraries/chain/include/graphene/chain/worker_object.hpp" line="88" column="1" bodyfile="libraries/chain/include/graphene/chain/worker_object.hpp" bodystart="87" bodyend="93"/>
+    <location file="libraries/chain/include/graphene/chain/worker_object.hpp" line="87" column="1" bodyfile="libraries/chain/include/graphene/chain/worker_object.hpp" bodystart="88" bodyend="93"/>
     <listofallmembers>
       <member refid="structgraphene_1_1chain_1_1burn__worker__type_1ac04003f5d6f5bf77717ad1278c572d12" prot="public" virt="non-virtual"><scope>graphene::chain::burn_worker_type</scope><name>pay_worker</name></member>
       <member refid="structgraphene_1_1chain_1_1burn__worker__type_1ae9847f16c1fdb9c33fcf31f5d428890c" prot="public" virt="non-virtual"><scope>graphene::chain::burn_worker_type</scope><name>total_burned</name></member>

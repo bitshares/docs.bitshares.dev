@@ -1,5 +1,5 @@
 <?xml version='1.0' encoding='UTF-8' standalone='no'?>
-<doxygen xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="compound.xsd" version="1.8.17">
+<doxygen xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="compound.xsd" version="1.9.8" xml:lang="en-US">
   <compounddef id="classfc_1_1detail_1_1completion__handler__impl" kind="class" language="C++" prot="public">
     <compoundname>fc::detail::completion_handler_impl</compoundname>
     <basecompoundref refid="classfc_1_1detail_1_1completion__handler" prot="public" virt="non-virtual">fc::detail::completion_handler</basecompoundref>
@@ -12,12 +12,13 @@
         <type>typename T</type>
       </param>
     </templateparamlist>
-      <sectiondef kind="private-attrib">
+    <sectiondef kind="private-attrib">
       <memberdef kind="variable" id="classfc_1_1detail_1_1completion__handler__impl_1a45b5e168ea6c8e38bdbed39ab2ae0d09" prot="private" static="no" mutable="no">
         <type>Functor</type>
         <definition>Functor fc::detail::completion_handler_impl&lt; Functor, T &gt;::_func</definition>
         <argsstring></argsstring>
         <name>_func</name>
+        <qualifiedname>fc::detail::completion_handler_impl::_func</qualifiedname>
         <briefdescription>
         </briefdescription>
         <detaileddescription>
@@ -26,13 +27,14 @@
         </inbodydescription>
         <location file="libraries/fc/include/fc/thread/future.hpp" line="46" column="18" bodyfile="libraries/fc/include/fc/thread/future.hpp" bodystart="46" bodyend="-1"/>
       </memberdef>
-      </sectiondef>
-      <sectiondef kind="public-func">
+    </sectiondef>
+    <sectiondef kind="public-func">
       <memberdef kind="function" id="classfc_1_1detail_1_1completion__handler__impl_1a88af2a495dfc834391617e2b2e6f3b22" prot="public" static="no" const="no" explicit="no" inline="yes" virt="non-virtual">
         <type></type>
         <definition>fc::detail::completion_handler_impl&lt; Functor, T &gt;::completion_handler_impl</definition>
         <argsstring>(Functor &amp;&amp;f)</argsstring>
         <name>completion_handler_impl</name>
+        <qualifiedname>fc::detail::completion_handler_impl::completion_handler_impl</qualifiedname>
         <param>
           <type>Functor &amp;&amp;</type>
           <declname>f</declname>
@@ -50,6 +52,7 @@
         <definition>fc::detail::completion_handler_impl&lt; Functor, T &gt;::completion_handler_impl</definition>
         <argsstring>(const Functor &amp;f)</argsstring>
         <name>completion_handler_impl</name>
+        <qualifiedname>fc::detail::completion_handler_impl::completion_handler_impl</qualifiedname>
         <param>
           <type>const Functor &amp;</type>
           <declname>f</declname>
@@ -67,6 +70,7 @@
         <definition>virtual void fc::detail::completion_handler_impl&lt; Functor, T &gt;::on_complete</definition>
         <argsstring>(const void *v, const fc::exception_ptr &amp;e)</argsstring>
         <name>on_complete</name>
+        <qualifiedname>fc::detail::completion_handler_impl::on_complete</qualifiedname>
         <reimplements refid="classfc_1_1detail_1_1completion__handler_1ae808afa47432aea0cdc99363f02287c4">on_complete</reimplements>
         <param>
           <type>const void *</type>
@@ -84,7 +88,7 @@
         </inbodydescription>
         <location file="libraries/fc/include/fc/thread/future.hpp" line="42" column="23" bodyfile="libraries/fc/include/fc/thread/future.hpp" bodystart="42" bodyend="44"/>
       </memberdef>
-      </sectiondef>
+    </sectiondef>
     <briefdescription>
     </briefdescription>
     <detaileddescription>
@@ -113,7 +117,7 @@
         </childnode>
       </node>
     </collaborationgraph>
-    <location file="libraries/fc/include/fc/thread/future.hpp" line="37" column="61" bodyfile="libraries/fc/include/fc/thread/future.hpp" bodystart="37" bodyend="47"/>
+    <location file="libraries/fc/include/fc/thread/future.hpp" line="37" column="6" bodyfile="libraries/fc/include/fc/thread/future.hpp" bodystart="37" bodyend="47"/>
     <listofallmembers>
       <member refid="classfc_1_1detail_1_1completion__handler__impl_1a45b5e168ea6c8e38bdbed39ab2ae0d09" prot="private" virt="non-virtual"><scope>fc::detail::completion_handler_impl</scope><name>_func</name></member>
       <member refid="classfc_1_1detail_1_1completion__handler__impl_1a88af2a495dfc834391617e2b2e6f3b22" prot="public" virt="non-virtual"><scope>fc::detail::completion_handler_impl</scope><name>completion_handler_impl</name></member>

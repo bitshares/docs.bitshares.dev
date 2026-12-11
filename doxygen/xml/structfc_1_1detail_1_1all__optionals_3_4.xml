@@ -1,8 +1,8 @@
 <?xml version='1.0' encoding='UTF-8' standalone='no'?>
-<doxygen xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="compound.xsd" version="1.8.17">
+<doxygen xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="compound.xsd" version="1.9.8" xml:lang="en-US">
   <compounddef id="structfc_1_1detail_1_1all__optionals_3_4" kind="struct" language="C++" prot="public">
     <compoundname>fc::detail::all_optionals&lt;&gt;</compoundname>
-    <basecompoundref prot="public" virt="non-virtual">true_type</basecompoundref>
+    <basecompoundref prot="public" virt="non-virtual">std::true_type</basecompoundref>
     <includes refid="fc_2include_2fc_2api_8hpp" local="no">api.hpp</includes>
     <templateparamlist>
     </templateparamlist>
@@ -18,7 +18,7 @@
         </childnode>
       </node>
       <node id="2">
-        <label>true_type</label>
+        <label>std::true_type</label>
       </node>
     </inheritancegraph>
     <collaborationgraph>
@@ -29,10 +29,10 @@
         </childnode>
       </node>
       <node id="2">
-        <label>true_type</label>
+        <label>std::true_type</label>
       </node>
     </collaborationgraph>
-    <location file="libraries/fc/include/fc/api.hpp" line="22" column="57" bodyfile="libraries/fc/include/fc/api.hpp" bodystart="22" bodyend="22"/>
+    <location file="libraries/fc/include/fc/api.hpp" line="22" column="14" bodyfile="libraries/fc/include/fc/api.hpp" bodystart="22" bodyend="22"/>
     <listofallmembers>
     </listofallmembers>
   </compounddef>

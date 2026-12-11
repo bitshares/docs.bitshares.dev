@@ -1,15 +1,16 @@
 <?xml version='1.0' encoding='UTF-8' standalone='no'?>
-<doxygen xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="compound.xsd" version="1.8.17">
+<doxygen xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="compound.xsd" version="1.9.8" xml:lang="en-US">
   <compounddef id="structgraphene_1_1net_1_1address__message" kind="struct" language="C++" prot="public">
     <compoundname>graphene::net::address_message</compoundname>
     <includes refid="core__messages_8hpp" local="no">core_messages.hpp</includes>
-      <sectiondef kind="public-static-attrib">
+    <sectiondef kind="public-static-attrib">
       <memberdef kind="variable" id="structgraphene_1_1net_1_1address__message_1a4588166392b408499021244e4abfdf1e" prot="public" static="yes" mutable="no">
         <type>const <ref refid="namespacegraphene_1_1net_1ae369e2f6008e2c298de0e7542501a754" kindref="member">core_message_type_enum</ref></type>
         <definition>const core_message_type_enum graphene::net::address_message::type</definition>
         <argsstring></argsstring>
         <name>type</name>
-        <initializer>= core_message_type_enum::address_message_type</initializer>
+        <qualifiedname>graphene::net::address_message::type</qualifiedname>
+        <initializer>= <ref refid="namespacegraphene_1_1net_1ae369e2f6008e2c298de0e7542501a754a8ee07a8f94f4e3de1e59c0eb1427efca" kindref="member">core_message_type_enum::address_message_type</ref></initializer>
         <briefdescription>
         </briefdescription>
         <detaileddescription>
@@ -18,13 +19,14 @@
         </inbodydescription>
         <location file="libraries/net/include/graphene/net/core_messages.hpp" line="300" column="41" bodyfile="libraries/net/include/graphene/net/core_messages.hpp" bodystart="300" bodyend="-1"/>
       </memberdef>
-      </sectiondef>
-      <sectiondef kind="public-attrib">
+    </sectiondef>
+    <sectiondef kind="public-attrib">
       <memberdef kind="variable" id="structgraphene_1_1net_1_1address__message_1a72f6fce41c514915be05e9cdc4e067f7" prot="public" static="no" mutable="no">
         <type>std::vector&lt; <ref refid="structgraphene_1_1net_1_1address__info" kindref="compound">address_info</ref> &gt;</type>
         <definition>std::vector&lt;address_info&gt; graphene::net::address_message::addresses</definition>
         <argsstring></argsstring>
         <name>addresses</name>
+        <qualifiedname>graphene::net::address_message::addresses</qualifiedname>
         <briefdescription>
         </briefdescription>
         <detaileddescription>
@@ -33,12 +35,12 @@
         </inbodydescription>
         <location file="libraries/net/include/graphene/net/core_messages.hpp" line="302" column="17" bodyfile="libraries/net/include/graphene/net/core_messages.hpp" bodystart="302" bodyend="-1"/>
       </memberdef>
-      </sectiondef>
+    </sectiondef>
     <briefdescription>
     </briefdescription>
     <detaileddescription>
     </detaileddescription>
-    <location file="libraries/net/include/graphene/net/core_messages.hpp" line="299" column="1" bodyfile="libraries/net/include/graphene/net/core_messages.hpp" bodystart="298" bodyend="303"/>
+    <location file="libraries/net/include/graphene/net/core_messages.hpp" line="298" column="3" bodyfile="libraries/net/include/graphene/net/core_messages.hpp" bodystart="299" bodyend="303"/>
     <listofallmembers>
       <member refid="structgraphene_1_1net_1_1address__message_1a72f6fce41c514915be05e9cdc4e067f7" prot="public" virt="non-virtual"><scope>graphene::net::address_message</scope><name>addresses</name></member>
       <member refid="structgraphene_1_1net_1_1address__message_1a4588166392b408499021244e4abfdf1e" prot="public" virt="non-virtual"><scope>graphene::net::address_message</scope><name>type</name></member>

@@ -1,15 +1,16 @@
 <?xml version='1.0' encoding='UTF-8' standalone='no'?>
-<doxygen xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="compound.xsd" version="1.8.17">
+<doxygen xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="compound.xsd" version="1.9.8" xml:lang="en-US">
   <compounddef id="namespacefc_1_1ip" kind="namespace" language="C++">
     <compoundname>fc::ip</compoundname>
     <innerclass refid="classfc_1_1ip_1_1address" prot="public">fc::ip::address</innerclass>
     <innerclass refid="classfc_1_1ip_1_1endpoint" prot="public">fc::ip::endpoint</innerclass>
-      <sectiondef kind="func">
+    <sectiondef kind="func">
       <memberdef kind="function" id="namespacefc_1_1ip_1abb2c9cbc965c39c391c42959a2edf172" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
         <type>bool</type>
         <definition>bool fc::ip::operator==</definition>
         <argsstring>(const address &amp;a, const address &amp;b)</argsstring>
         <name>operator==</name>
+        <qualifiedname>fc::ip::operator==</qualifiedname>
         <param>
           <type>const <ref refid="classfc_1_1ip_1_1address" kindref="compound">address</ref> &amp;</type>
           <declname>a</declname>
@@ -31,6 +32,7 @@
         <definition>bool fc::ip::operator!=</definition>
         <argsstring>(const address &amp;a, const address &amp;b)</argsstring>
         <name>operator!=</name>
+        <qualifiedname>fc::ip::operator!=</qualifiedname>
         <param>
           <type>const <ref refid="classfc_1_1ip_1_1address" kindref="compound">address</ref> &amp;</type>
           <declname>a</declname>
@@ -52,6 +54,7 @@
         <definition>bool fc::ip::operator==</definition>
         <argsstring>(const endpoint &amp;a, const endpoint &amp;b)</argsstring>
         <name>operator==</name>
+        <qualifiedname>fc::ip::operator==</qualifiedname>
         <param>
           <type>const <ref refid="classfc_1_1ip_1_1endpoint" kindref="compound">endpoint</ref> &amp;</type>
           <declname>a</declname>
@@ -73,6 +76,7 @@
         <definition>bool fc::ip::operator!=</definition>
         <argsstring>(const endpoint &amp;a, const endpoint &amp;b)</argsstring>
         <name>operator!=</name>
+        <qualifiedname>fc::ip::operator!=</qualifiedname>
         <param>
           <type>const <ref refid="classfc_1_1ip_1_1endpoint" kindref="compound">endpoint</ref> &amp;</type>
           <declname>a</declname>
@@ -94,6 +98,7 @@
         <definition>bool fc::ip::operator&lt;</definition>
         <argsstring>(const endpoint &amp;a, const endpoint &amp;b)</argsstring>
         <name>operator&lt;</name>
+        <qualifiedname>fc::ip::operator&lt;</qualifiedname>
         <param>
           <type>const <ref refid="classfc_1_1ip_1_1endpoint" kindref="compound">endpoint</ref> &amp;</type>
           <declname>a</declname>
@@ -110,11 +115,11 @@
         </inbodydescription>
         <location file="libraries/fc/src/network/ip.cpp" line="71" column="3" bodyfile="libraries/fc/src/network/ip.cpp" bodystart="71" bodyend="76"/>
       </memberdef>
-      </sectiondef>
+    </sectiondef>
     <briefdescription>
     </briefdescription>
     <detaileddescription>
     </detaileddescription>
-    <location file="libraries/fc/include/fc/io/raw_fwd.hpp" line="35" column="15"/>
+    <location file="libraries/fc/include/fc/io/raw_fwd.hpp" line="35" column="4"/>
   </compounddef>
 </doxygen>

@@ -1,15 +1,16 @@
 <?xml version='1.0' encoding='UTF-8' standalone='no'?>
-<doxygen xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="compound.xsd" version="1.8.17">
+<doxygen xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="compound.xsd" version="1.9.8" xml:lang="en-US">
   <compounddef id="classgraphene_1_1chain_1_1proposal__object" kind="class" language="C++" prot="public">
     <compoundname>graphene::chain::proposal_object</compoundname>
     <basecompoundref refid="classgraphene_1_1db_1_1abstract__object" prot="public" virt="non-virtual">graphene::db::abstract_object&lt; proposal_object, protocol_ids, proposal_object_type &gt;</basecompoundref>
     <includes refid="proposal__object_8hpp" local="no">proposal_object.hpp</includes>
-      <sectiondef kind="public-attrib">
+    <sectiondef kind="public-attrib">
       <memberdef kind="variable" id="classgraphene_1_1chain_1_1proposal__object_1aaa68f7f84d178e7141e6a66b2217bc7d" prot="public" static="no" mutable="no">
-        <type>time_point_sec</type>
+        <type><ref refid="classfc_1_1time__point__sec" kindref="compound">time_point_sec</ref></type>
         <definition>time_point_sec graphene::chain::proposal_object::expiration_time</definition>
         <argsstring></argsstring>
         <name>expiration_time</name>
+        <qualifiedname>graphene::chain::proposal_object::expiration_time</qualifiedname>
         <briefdescription>
         </briefdescription>
         <detaileddescription>
@@ -19,10 +20,11 @@
         <location file="libraries/chain/include/graphene/chain/proposal_object.hpp" line="43" column="37" bodyfile="libraries/chain/include/graphene/chain/proposal_object.hpp" bodystart="43" bodyend="-1"/>
       </memberdef>
       <memberdef kind="variable" id="classgraphene_1_1chain_1_1proposal__object_1a51a2a94347b83a82b042465d2db19949" prot="public" static="no" mutable="no">
-        <type><ref refid="classfc_1_1optional" kindref="compound">optional</ref>&lt; time_point_sec &gt;</type>
+        <type><ref refid="classfc_1_1optional" kindref="compound">optional</ref>&lt; <ref refid="classfc_1_1time__point__sec" kindref="compound">time_point_sec</ref> &gt;</type>
         <definition>optional&lt;time_point_sec&gt; graphene::chain::proposal_object::review_period_time</definition>
         <argsstring></argsstring>
         <name>review_period_time</name>
+        <qualifiedname>graphene::chain::proposal_object::review_period_time</qualifiedname>
         <briefdescription>
         </briefdescription>
         <detaileddescription>
@@ -36,6 +38,7 @@
         <definition>transaction graphene::chain::proposal_object::proposed_transaction</definition>
         <argsstring></argsstring>
         <name>proposed_transaction</name>
+        <qualifiedname>graphene::chain::proposal_object::proposed_transaction</qualifiedname>
         <briefdescription>
         </briefdescription>
         <detaileddescription>
@@ -49,6 +52,7 @@
         <definition>flat_set&lt;account_id_type&gt; graphene::chain::proposal_object::required_active_approvals</definition>
         <argsstring></argsstring>
         <name>required_active_approvals</name>
+        <qualifiedname>graphene::chain::proposal_object::required_active_approvals</qualifiedname>
         <briefdescription>
         </briefdescription>
         <detaileddescription>
@@ -62,6 +66,7 @@
         <definition>flat_set&lt;account_id_type&gt; graphene::chain::proposal_object::available_active_approvals</definition>
         <argsstring></argsstring>
         <name>available_active_approvals</name>
+        <qualifiedname>graphene::chain::proposal_object::available_active_approvals</qualifiedname>
         <briefdescription>
         </briefdescription>
         <detaileddescription>
@@ -75,6 +80,7 @@
         <definition>flat_set&lt;account_id_type&gt; graphene::chain::proposal_object::required_owner_approvals</definition>
         <argsstring></argsstring>
         <name>required_owner_approvals</name>
+        <qualifiedname>graphene::chain::proposal_object::required_owner_approvals</qualifiedname>
         <briefdescription>
         </briefdescription>
         <detaileddescription>
@@ -88,6 +94,7 @@
         <definition>flat_set&lt;account_id_type&gt; graphene::chain::proposal_object::available_owner_approvals</definition>
         <argsstring></argsstring>
         <name>available_owner_approvals</name>
+        <qualifiedname>graphene::chain::proposal_object::available_owner_approvals</qualifiedname>
         <briefdescription>
         </briefdescription>
         <detaileddescription>
@@ -101,6 +108,7 @@
         <definition>flat_set&lt;public_key_type&gt; graphene::chain::proposal_object::available_key_approvals</definition>
         <argsstring></argsstring>
         <name>available_key_approvals</name>
+        <qualifiedname>graphene::chain::proposal_object::available_key_approvals</qualifiedname>
         <briefdescription>
         </briefdescription>
         <detaileddescription>
@@ -114,6 +122,7 @@
         <definition>account_id_type graphene::chain::proposal_object::proposer</definition>
         <argsstring></argsstring>
         <name>proposer</name>
+        <qualifiedname>graphene::chain::proposal_object::proposer</qualifiedname>
         <briefdescription>
         </briefdescription>
         <detaileddescription>
@@ -127,6 +136,7 @@
         <definition>std::string graphene::chain::proposal_object::fail_reason</definition>
         <argsstring></argsstring>
         <name>fail_reason</name>
+        <qualifiedname>graphene::chain::proposal_object::fail_reason</qualifiedname>
         <briefdescription>
         </briefdescription>
         <detaileddescription>
@@ -135,13 +145,14 @@
         </inbodydescription>
         <location file="libraries/chain/include/graphene/chain/proposal_object.hpp" line="52" column="37" bodyfile="libraries/chain/include/graphene/chain/proposal_object.hpp" bodystart="52" bodyend="-1"/>
       </memberdef>
-      </sectiondef>
-      <sectiondef kind="public-func">
+    </sectiondef>
+    <sectiondef kind="public-func">
       <memberdef kind="function" id="classgraphene_1_1chain_1_1proposal__object_1abf831c04e5464e80091559ad4184258f" prot="public" static="no" const="yes" explicit="no" inline="no" virt="non-virtual">
         <type>bool</type>
         <definition>bool graphene::chain::proposal_object::is_authorized_to_execute</definition>
         <argsstring>(database &amp;db) const</argsstring>
         <name>is_authorized_to_execute</name>
+        <qualifiedname>graphene::chain::proposal_object::is_authorized_to_execute</qualifiedname>
         <param>
           <type><ref refid="classgraphene_1_1chain_1_1database" kindref="compound">database</ref> &amp;</type>
           <declname>db</declname>
@@ -154,13 +165,19 @@
         </inbodydescription>
         <location file="libraries/chain/include/graphene/chain/proposal_object.hpp" line="54" column="12" bodyfile="libraries/chain/proposal_object.cpp" bodystart="34" bodyend="58"/>
       </memberdef>
-      </sectiondef>
+    </sectiondef>
     <briefdescription>
 <para>tracks the approval of a partially approved transaction </para>
     </briefdescription>
     <detaileddescription>
     </detaileddescription>
     <inheritancegraph>
+      <node id="2">
+        <label>graphene::db::abstract_object&lt; proposal_object, protocol_ids, proposal_object_type &gt;</label>
+        <link refid="classgraphene_1_1db_1_1abstract__object"/>
+        <childnode refid="3" relation="public-inheritance">
+        </childnode>
+      </node>
       <node id="1">
         <label>graphene::chain::proposal_object</label>
         <link refid="classgraphene_1_1chain_1_1proposal__object"/>
@@ -168,7 +185,7 @@
         </childnode>
       </node>
       <node id="3">
-        <label>graphene::db::base_abstract_object&lt; proposal_object &gt;</label>
+        <label>graphene::db::base_abstract_object&lt; DerivedClass &gt;</label>
         <link refid="classgraphene_1_1db_1_1base__abstract__object"/>
         <childnode refid="4" relation="public-inheritance">
         </childnode>
@@ -177,20 +194,21 @@
         <label>graphene::db::object</label>
         <link refid="classgraphene_1_1db_1_1object"/>
       </node>
+    </inheritancegraph>
+    <collaborationgraph>
       <node id="2">
         <label>graphene::db::abstract_object&lt; proposal_object, protocol_ids, proposal_object_type &gt;</label>
         <link refid="classgraphene_1_1db_1_1abstract__object"/>
         <childnode refid="3" relation="public-inheritance">
         </childnode>
       </node>
-    </inheritancegraph>
-    <collaborationgraph>
-      <node id="9">
+      <node id="10">
         <label>fc::ripemd160</label>
         <link refid="classfc_1_1ripemd160"/>
       </node>
-      <node id="7">
-        <label>string</label>
+      <node id="8">
+        <label>fc::time_point_sec</label>
+        <link refid="classfc_1_1time__point__sec"/>
       </node>
       <node id="1">
         <label>graphene::chain::proposal_object</label>
@@ -198,38 +216,20 @@
         <childnode refid="2" relation="public-inheritance">
         </childnode>
         <childnode refid="6" relation="usage">
-          <edgelabel>proposer</edgelabel>
-        </childnode>
-        <childnode refid="7" relation="usage">
-          <edgelabel>fail_reason</edgelabel>
-        </childnode>
-        <childnode refid="8" relation="usage">
-          <edgelabel>proposed_transaction</edgelabel>
-        </childnode>
-        <childnode refid="12" relation="usage">
           <edgelabel>review_period_time</edgelabel>
         </childnode>
-      </node>
-      <node id="6">
-        <label>account_id_type</label>
-      </node>
-      <node id="12">
-        <label>fc::optional&lt; time_point_sec &gt;</label>
-        <link refid="classfc_1_1optional"/>
-      </node>
-      <node id="10">
-        <label>fc::time_point_sec</label>
-        <link refid="classfc_1_1time__point__sec"/>
-      </node>
-      <node id="11">
-        <label>vector&lt; fc::static_variant &gt;</label>
-      </node>
-      <node id="5">
-        <label>graphene::db::object_id_type</label>
-        <link refid="structgraphene_1_1db_1_1object__id__type"/>
+        <childnode refid="7" relation="usage">
+          <edgelabel>proposed_transaction</edgelabel>
+        </childnode>
+        <childnode refid="11" relation="usage">
+          <edgelabel>proposer</edgelabel>
+        </childnode>
+        <childnode refid="12" relation="usage">
+          <edgelabel>fail_reason</edgelabel>
+        </childnode>
       </node>
       <node id="3">
-        <label>graphene::db::base_abstract_object&lt; proposal_object &gt;</label>
+        <label>graphene::db::base_abstract_object&lt; DerivedClass &gt;</label>
         <link refid="classgraphene_1_1db_1_1base__abstract__object"/>
         <childnode refid="4" relation="public-inheritance">
         </childnode>
@@ -241,53 +241,60 @@
           <edgelabel>id</edgelabel>
         </childnode>
       </node>
-      <node id="8">
+      <node id="5">
+        <label>graphene::db::object_id_type</label>
+        <link refid="structgraphene_1_1db_1_1object__id__type"/>
+      </node>
+      <node id="11">
+        <label>account_id_type</label>
+      </node>
+      <node id="7">
         <label>graphene::protocol::transaction</label>
         <link refid="classgraphene_1_1protocol_1_1transaction"/>
-        <childnode refid="9" relation="usage">
-          <edgelabel>_tx_id_buffer</edgelabel>
-        </childnode>
-        <childnode refid="10" relation="usage">
+        <childnode refid="8" relation="usage">
           <edgelabel>expiration</edgelabel>
         </childnode>
-        <childnode refid="11" relation="usage">
+        <childnode refid="9" relation="usage">
           <edgelabel>operations</edgelabel>
         </childnode>
-      </node>
-      <node id="2">
-        <label>graphene::db::abstract_object&lt; proposal_object, protocol_ids, proposal_object_type &gt;</label>
-        <link refid="classgraphene_1_1db_1_1abstract__object"/>
-        <childnode refid="3" relation="public-inheritance">
+        <childnode refid="10" relation="usage">
+          <edgelabel>_tx_id_buffer</edgelabel>
         </childnode>
       </node>
+      <node id="6">
+        <label>fc::optional&lt; time_point_sec &gt;</label>
+        <link refid="classfc_1_1optional"/>
+      </node>
+      <node id="12">
+        <label>string</label>
+      </node>
+      <node id="9">
+        <label>vector&lt; fc::static_variant &gt;</label>
+      </node>
     </collaborationgraph>
-    <location file="libraries/chain/include/graphene/chain/proposal_object.hpp" line="41" column="1" bodyfile="libraries/chain/include/graphene/chain/proposal_object.hpp" bodystart="40" bodyend="55"/>
+    <location file="libraries/chain/include/graphene/chain/proposal_object.hpp" line="40" column="1" bodyfile="libraries/chain/include/graphene/chain/proposal_object.hpp" bodystart="41" bodyend="55"/>
     <listofallmembers>
       <member refid="classgraphene_1_1db_1_1abstract__object_1a62b6a9a9290a38dc05763d920186872c" prot="public" virt="non-virtual"><scope>graphene::chain::proposal_object</scope><name>abstract_object</name></member>
       <member refid="classgraphene_1_1chain_1_1proposal__object_1ae109f072dacb60e7fdfebca0e5c560a3" prot="public" virt="non-virtual"><scope>graphene::chain::proposal_object</scope><name>available_active_approvals</name></member>
       <member refid="classgraphene_1_1chain_1_1proposal__object_1ad82cd826ac213f74375932aa485964dd" prot="public" virt="non-virtual"><scope>graphene::chain::proposal_object</scope><name>available_key_approvals</name></member>
       <member refid="classgraphene_1_1chain_1_1proposal__object_1a33710200550c2677447db15ffb66eec4" prot="public" virt="non-virtual"><scope>graphene::chain::proposal_object</scope><name>available_owner_approvals</name></member>
-      <member refid="classgraphene_1_1db_1_1base__abstract__object_1af3a4c0e78138f72a0e5fd120f4105488" prot="public" virt="non-virtual"><scope>graphene::chain::proposal_object</scope><name>clone</name></member>
-      <member refid="classgraphene_1_1db_1_1object_1a338c362d7ad8dec65847ed1621b0364a" prot="public" virt="pure-virtual" ambiguityscope="graphene::db::object::"><scope>graphene::chain::proposal_object</scope><name>clone</name></member>
+      <member refid="classgraphene_1_1db_1_1base__abstract__object_1a32b25226081a4f28a1f0a45d78d037e9" prot="public" virt="virtual"><scope>graphene::chain::proposal_object</scope><name>clone</name></member>
       <member refid="classgraphene_1_1chain_1_1proposal__object_1aaa68f7f84d178e7141e6a66b2217bc7d" prot="public" virt="non-virtual"><scope>graphene::chain::proposal_object</scope><name>expiration_time</name></member>
       <member refid="classgraphene_1_1chain_1_1proposal__object_1a72ad95da585f4ab59e0b91260694f5d9" prot="public" virt="non-virtual"><scope>graphene::chain::proposal_object</scope><name>fail_reason</name></member>
-      <member refid="classgraphene_1_1db_1_1abstract__object_1abdd95dc811d3bf7dbdc9aa0251129f81" prot="public" virt="non-virtual"><scope>graphene::chain::proposal_object</scope><name>get_id</name></member>
+      <member refid="classgraphene_1_1db_1_1abstract__object_1a2b7b4acd9b0a2166b51e89eca89910f8" prot="public" virt="non-virtual"><scope>graphene::chain::proposal_object</scope><name>get_id</name></member>
       <member refid="classgraphene_1_1db_1_1object_1a2ce812569d565a45dda1420cfbdf79ad" prot="public" virt="non-virtual"><scope>graphene::chain::proposal_object</scope><name>id</name></member>
       <member refid="classgraphene_1_1chain_1_1proposal__object_1abf831c04e5464e80091559ad4184258f" prot="public" virt="non-virtual"><scope>graphene::chain::proposal_object</scope><name>is_authorized_to_execute</name></member>
       <member refid="classgraphene_1_1db_1_1base__abstract__object_1ae411f8719b1a5d32781c71a06c2b9386" prot="public" virt="virtual"><scope>graphene::chain::proposal_object</scope><name>move_from</name></member>
       <member refid="classgraphene_1_1db_1_1base__abstract__object_1ae57a6f64a9444b2f0fa0c937be480f54" prot="public" virt="non-virtual"><scope>graphene::chain::proposal_object</scope><name>object</name></member>
       <member refid="classgraphene_1_1db_1_1base__abstract__object_1abc6d16d10de6c2e780d62918a458276f" prot="public" virt="non-virtual"><scope>graphene::chain::proposal_object</scope><name>object</name></member>
-      <member refid="classgraphene_1_1db_1_1object_1abc6d16d10de6c2e780d62918a458276f" prot="public" virt="non-virtual" ambiguityscope="graphene::db::object::"><scope>graphene::chain::proposal_object</scope><name>object</name></member>
-      <member refid="classgraphene_1_1db_1_1base__abstract__object_1a9ba1e81bf5d130ad4f61cc95c8c9861f" prot="public" virt="non-virtual"><scope>graphene::chain::proposal_object</scope><name>pack</name></member>
-      <member refid="classgraphene_1_1db_1_1object_1ae0ac940716e76ee0876fbfc3023b26eb" prot="public" virt="pure-virtual" ambiguityscope="graphene::db::object::"><scope>graphene::chain::proposal_object</scope><name>pack</name></member>
+      <member refid="classgraphene_1_1db_1_1base__abstract__object_1aaf29b584b66304ef97e11eb45cc39b31" prot="public" virt="virtual"><scope>graphene::chain::proposal_object</scope><name>pack</name></member>
       <member refid="classgraphene_1_1chain_1_1proposal__object_1a119d1007b9df990295ddf36b3854053e" prot="public" virt="non-virtual"><scope>graphene::chain::proposal_object</scope><name>proposed_transaction</name></member>
       <member refid="classgraphene_1_1chain_1_1proposal__object_1adb8e871945a22d633f91576c8e94d714" prot="public" virt="non-virtual"><scope>graphene::chain::proposal_object</scope><name>proposer</name></member>
       <member refid="classgraphene_1_1chain_1_1proposal__object_1abb764a31f14a6f02d27cbb759b663c42" prot="public" virt="non-virtual"><scope>graphene::chain::proposal_object</scope><name>required_active_approvals</name></member>
       <member refid="classgraphene_1_1chain_1_1proposal__object_1a720ae65a9704e4813116565c6affc733" prot="public" virt="non-virtual"><scope>graphene::chain::proposal_object</scope><name>required_owner_approvals</name></member>
       <member refid="classgraphene_1_1chain_1_1proposal__object_1a51a2a94347b83a82b042465d2db19949" prot="public" virt="non-virtual"><scope>graphene::chain::proposal_object</scope><name>review_period_time</name></member>
       <member refid="classgraphene_1_1db_1_1abstract__object_1afb1fe30941a4e9e6d3ca3f4a55c9e59b" prot="public" virt="non-virtual"><scope>graphene::chain::proposal_object</scope><name>space_id</name></member>
-      <member refid="classgraphene_1_1db_1_1base__abstract__object_1a7dd7f3ea796b0f3ec9b4899b3e33e4b2" prot="public" virt="non-virtual"><scope>graphene::chain::proposal_object</scope><name>to_variant</name></member>
-      <member refid="classgraphene_1_1db_1_1object_1aca896a32d67ffbcddd2a831c87c24644" prot="public" virt="pure-virtual" ambiguityscope="graphene::db::object::"><scope>graphene::chain::proposal_object</scope><name>to_variant</name></member>
+      <member refid="classgraphene_1_1db_1_1base__abstract__object_1a7dd7f3ea796b0f3ec9b4899b3e33e4b2" prot="public" virt="virtual"><scope>graphene::chain::proposal_object</scope><name>to_variant</name></member>
       <member refid="classgraphene_1_1db_1_1abstract__object_1ab3d8c613dd39c1b04abfb7ac758246e6" prot="public" virt="non-virtual"><scope>graphene::chain::proposal_object</scope><name>type_id</name></member>
       <member refid="classgraphene_1_1db_1_1object_1ae8f3fa315d81c80cd93cf5ea2853e65f" prot="public" virt="virtual"><scope>graphene::chain::proposal_object</scope><name>~object</name></member>
     </listofallmembers>

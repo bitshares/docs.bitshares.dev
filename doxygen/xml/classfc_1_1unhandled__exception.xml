@@ -1,13 +1,14 @@
 <?xml version='1.0' encoding='UTF-8' standalone='no'?>
-<doxygen xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="compound.xsd" version="1.8.17">
+<doxygen xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="compound.xsd" version="1.9.8" xml:lang="en-US">
   <compounddef id="classfc_1_1unhandled__exception" kind="class" language="C++" prot="public">
     <compoundname>fc::unhandled_exception</compoundname>
     <basecompoundref refid="classfc_1_1exception" prot="public" virt="non-virtual">fc::exception</basecompoundref>
     <includes refid="exception_8hpp" local="no">exception.hpp</includes>
-      <sectiondef kind="public-type">
+    <sectiondef kind="public-type">
       <memberdef kind="enum" id="classfc_1_1unhandled__exception_1a9b059031419041311998822df4d27ac1" prot="public" static="no" strong="no">
         <type></type>
         <name>code_enum</name>
+        <qualifiedname>fc::unhandled_exception::code_enum</qualifiedname>
         <enumvalue id="classfc_1_1unhandled__exception_1a9b059031419041311998822df4d27ac1aed517d376c8981388093f67452ce3091" prot="public">
           <name>code_value</name>
           <initializer>= unhandled_exception_code</initializer>
@@ -22,15 +23,16 @@
         </detaileddescription>
         <inbodydescription>
         </inbodydescription>
-        <location file="libraries/fc/include/fc/exception/exception.hpp" line="149" column="22" bodyfile="libraries/fc/include/fc/exception/exception.hpp" bodystart="149" bodyend="151"/>
+        <location file="libraries/fc/include/fc/exception/exception.hpp" line="149" column="8" bodyfile="libraries/fc/include/fc/exception/exception.hpp" bodystart="149" bodyend="151"/>
       </memberdef>
-      </sectiondef>
-      <sectiondef kind="private-attrib">
+    </sectiondef>
+    <sectiondef kind="private-attrib">
       <memberdef kind="variable" id="classfc_1_1unhandled__exception_1a4c89f7806e0116a4af8ef5d2bd1d6ee7" prot="private" static="no" mutable="no">
         <type>std::exception_ptr</type>
         <definition>std::exception_ptr fc::unhandled_exception::_inner</definition>
         <argsstring></argsstring>
         <name>_inner</name>
+        <qualifiedname>fc::unhandled_exception::_inner</qualifiedname>
         <briefdescription>
         </briefdescription>
         <detaileddescription>
@@ -39,13 +41,14 @@
         </inbodydescription>
         <location file="libraries/fc/include/fc/exception/exception.hpp" line="161" column="27" bodyfile="libraries/fc/include/fc/exception/exception.hpp" bodystart="161" bodyend="-1"/>
       </memberdef>
-      </sectiondef>
-      <sectiondef kind="public-func">
+    </sectiondef>
+    <sectiondef kind="public-func">
       <memberdef kind="function" id="classfc_1_1unhandled__exception_1a1f9c263f19732a3cbe153e98c5b8a9d3" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
         <type></type>
         <definition>fc::unhandled_exception::unhandled_exception</definition>
         <argsstring>(log_message &amp;&amp;m, std::exception_ptr e=std::current_exception())</argsstring>
         <name>unhandled_exception</name>
+        <qualifiedname>fc::unhandled_exception::unhandled_exception</qualifiedname>
         <param>
           <type><ref refid="classfc_1_1log__message" kindref="compound">log_message</ref> &amp;&amp;</type>
           <declname>m</declname>
@@ -68,6 +71,7 @@
         <definition>fc::unhandled_exception::unhandled_exception</definition>
         <argsstring>(log_messages)</argsstring>
         <name>unhandled_exception</name>
+        <qualifiedname>fc::unhandled_exception::unhandled_exception</qualifiedname>
         <param>
           <type><ref refid="namespacefc_1a54370140f7c964a12e90393d525605d1" kindref="member">log_messages</ref></type>
           <defname>m</defname>
@@ -85,6 +89,7 @@
         <definition>fc::unhandled_exception::unhandled_exception</definition>
         <argsstring>(const exception &amp;)</argsstring>
         <name>unhandled_exception</name>
+        <qualifiedname>fc::unhandled_exception::unhandled_exception</qualifiedname>
         <param>
           <type>const <ref refid="classfc_1_1exception" kindref="compound">exception</ref> &amp;</type>
           <defname>r</defname>
@@ -102,6 +107,7 @@
         <definition>std::exception_ptr fc::unhandled_exception::get_inner_exception</definition>
         <argsstring>() const</argsstring>
         <name>get_inner_exception</name>
+        <qualifiedname>fc::unhandled_exception::get_inner_exception</qualifiedname>
         <briefdescription>
         </briefdescription>
         <detaileddescription>
@@ -115,6 +121,7 @@
         <definition>void fc::unhandled_exception::dynamic_rethrow_exception</definition>
         <argsstring>() const</argsstring>
         <name>dynamic_rethrow_exception</name>
+        <qualifiedname>fc::unhandled_exception::dynamic_rethrow_exception</qualifiedname>
         <reimplements refid="classfc_1_1exception_1a342741d526bd167e204140278ac0ed73">dynamic_rethrow_exception</reimplements>
         <briefdescription>
         </briefdescription>
@@ -133,24 +140,25 @@ Rethrows the exception restoring the proper type based upon the error code. This
         <definition>std::shared_ptr&lt; exception &gt; fc::unhandled_exception::dynamic_copy_exception</definition>
         <argsstring>() const</argsstring>
         <name>dynamic_copy_exception</name>
+        <qualifiedname>fc::unhandled_exception::dynamic_copy_exception</qualifiedname>
         <reimplements refid="classfc_1_1exception_1a38ac38d910ba13a339ce5855a51c9127">dynamic_copy_exception</reimplements>
         <briefdescription>
         </briefdescription>
         <detaileddescription>
-<para>This is equivalent to: <programlisting><codeline><highlight class="normal">try<sp/>{<sp/>throwAsDynamic_exception();<sp/>}</highlight></codeline>
-<codeline><highlight class="normal">catch(<sp/>...<sp/>)<sp/>{<sp/>return<sp/>std::current_exception();<sp/>}</highlight></codeline>
+<para>This is equivalent to: <programlisting><codeline><highlight class="keywordflow">try</highlight><highlight class="normal"><sp/>{<sp/>throwAsDynamic_exception();<sp/>}</highlight></codeline>
+<codeline><highlight class="normal"></highlight><highlight class="keywordflow">catch</highlight><highlight class="normal">(<sp/>...<sp/>)<sp/>{<sp/></highlight><highlight class="keywordflow">return</highlight><highlight class="normal"><sp/>std::current_exception();<sp/>}</highlight></codeline>
 </programlisting> </para>
         </detaileddescription>
         <inbodydescription>
         </inbodydescription>
         <location file="libraries/fc/include/fc/exception/exception.hpp" line="159" column="34" bodyfile="libraries/fc/src/exception.cpp" bodystart="105" bodyend="110"/>
       </memberdef>
-      </sectiondef>
+    </sectiondef>
     <briefdescription>
-<para>re-thrown whenever an unhandled exception is caught. </para>
+<para>re-thrown whenever an unhandled exception is caught.</para>
+<para>Any exceptions thrown by 3rd party libraries that are not caught get wrapped in an <ref refid="classfc_1_1unhandled__exception" kindref="compound">unhandled_exception</ref> exception. </para>
     </briefdescription>
     <detaileddescription>
-<para>Any exceptions thrown by 3rd party libraries that are not caught get wrapped in an <ref refid="classfc_1_1unhandled__exception" kindref="compound">unhandled_exception</ref> exception.</para>
 <para>The original exception is captured as a std::exception_ptr which may be rethrown. The std::exception_ptr does not propgate across process boundaries. </para>
     </detaileddescription>
     <inheritancegraph>
@@ -177,7 +185,7 @@ Rethrows the exception restoring the proper type based upon the error code. This
         </childnode>
       </node>
     </collaborationgraph>
-    <location file="libraries/fc/include/fc/exception/exception.hpp" line="147" column="1" bodyfile="libraries/fc/include/fc/exception/exception.hpp" bodystart="146" bodyend="162"/>
+    <location file="libraries/fc/include/fc/exception/exception.hpp" line="146" column="4" bodyfile="libraries/fc/include/fc/exception/exception.hpp" bodystart="147" bodyend="162"/>
     <listofallmembers>
       <member refid="classfc_1_1unhandled__exception_1a4c89f7806e0116a4af8ef5d2bd1d6ee7" prot="private" virt="non-virtual"><scope>fc::unhandled_exception</scope><name>_inner</name></member>
       <member refid="classfc_1_1exception_1a685fab238fa9b86dcf64b35417eb63b2" prot="public" virt="non-virtual"><scope>fc::unhandled_exception</scope><name>append_log</name></member>

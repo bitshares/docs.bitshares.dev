@@ -1,14 +1,43 @@
 <?xml version='1.0' encoding='UTF-8' standalone='no'?>
-<doxygen xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="compound.xsd" version="1.8.17">
+<doxygen xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="compound.xsd" version="1.9.8" xml:lang="en-US">
   <compounddef id="structgraphene_1_1elasticsearch_1_1operation__history__struct" kind="struct" language="C++" prot="public">
     <compoundname>graphene::elasticsearch::operation_history_struct</compoundname>
     <includes refid="elasticsearch__plugin_8hpp" local="no">elasticsearch_plugin.hpp</includes>
-      <sectiondef kind="public-attrib">
+    <sectiondef kind="public-attrib">
       <memberdef kind="variable" id="structgraphene_1_1elasticsearch_1_1operation__history__struct_1a3b36a22b894a486f70bc8fb68f2b76a5" prot="public" static="no" mutable="no">
         <type>uint16_t</type>
         <definition>uint16_t graphene::elasticsearch::operation_history_struct::trx_in_block</definition>
         <argsstring></argsstring>
         <name>trx_in_block</name>
+        <qualifiedname>graphene::elasticsearch::operation_history_struct::trx_in_block</qualifiedname>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="libraries/plugins/elasticsearch/include/graphene/elasticsearch/elasticsearch_plugin.hpp" line="81" column="13" bodyfile="libraries/plugins/elasticsearch/include/graphene/elasticsearch/elasticsearch_plugin.hpp" bodystart="81" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="variable" id="structgraphene_1_1elasticsearch_1_1operation__history__struct_1a9f884eec6adc32e84533ff91ac9ecb3d" prot="public" static="no" mutable="no">
+        <type>uint16_t</type>
+        <definition>uint16_t graphene::elasticsearch::operation_history_struct::op_in_trx</definition>
+        <argsstring></argsstring>
+        <name>op_in_trx</name>
+        <qualifiedname>graphene::elasticsearch::operation_history_struct::op_in_trx</qualifiedname>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="libraries/plugins/elasticsearch/include/graphene/elasticsearch/elasticsearch_plugin.hpp" line="82" column="13" bodyfile="libraries/plugins/elasticsearch/include/graphene/elasticsearch/elasticsearch_plugin.hpp" bodystart="82" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="variable" id="structgraphene_1_1elasticsearch_1_1operation__history__struct_1a5b6a1147b7fec44be4589f571ae34d2c" prot="public" static="no" mutable="no">
+        <type>uint32_t</type>
+        <definition>uint32_t graphene::elasticsearch::operation_history_struct::virtual_op</definition>
+        <argsstring></argsstring>
+        <name>virtual_op</name>
+        <qualifiedname>graphene::elasticsearch::operation_history_struct::virtual_op</qualifiedname>
         <briefdescription>
         </briefdescription>
         <detaileddescription>
@@ -17,122 +46,96 @@
         </inbodydescription>
         <location file="libraries/plugins/elasticsearch/include/graphene/elasticsearch/elasticsearch_plugin.hpp" line="83" column="13" bodyfile="libraries/plugins/elasticsearch/include/graphene/elasticsearch/elasticsearch_plugin.hpp" bodystart="83" bodyend="-1"/>
       </memberdef>
-      <memberdef kind="variable" id="structgraphene_1_1elasticsearch_1_1operation__history__struct_1a9f884eec6adc32e84533ff91ac9ecb3d" prot="public" static="no" mutable="no">
-        <type>uint16_t</type>
-        <definition>uint16_t graphene::elasticsearch::operation_history_struct::op_in_trx</definition>
-        <argsstring></argsstring>
-        <name>op_in_trx</name>
-        <briefdescription>
-        </briefdescription>
-        <detaileddescription>
-        </detaileddescription>
-        <inbodydescription>
-        </inbodydescription>
-        <location file="libraries/plugins/elasticsearch/include/graphene/elasticsearch/elasticsearch_plugin.hpp" line="84" column="13" bodyfile="libraries/plugins/elasticsearch/include/graphene/elasticsearch/elasticsearch_plugin.hpp" bodystart="84" bodyend="-1"/>
-      </memberdef>
-      <memberdef kind="variable" id="structgraphene_1_1elasticsearch_1_1operation__history__struct_1a5b6a1147b7fec44be4589f571ae34d2c" prot="public" static="no" mutable="no">
-        <type>uint32_t</type>
-        <definition>uint32_t graphene::elasticsearch::operation_history_struct::virtual_op</definition>
-        <argsstring></argsstring>
-        <name>virtual_op</name>
-        <briefdescription>
-        </briefdescription>
-        <detaileddescription>
-        </detaileddescription>
-        <inbodydescription>
-        </inbodydescription>
-        <location file="libraries/plugins/elasticsearch/include/graphene/elasticsearch/elasticsearch_plugin.hpp" line="85" column="13" bodyfile="libraries/plugins/elasticsearch/include/graphene/elasticsearch/elasticsearch_plugin.hpp" bodystart="85" bodyend="-1"/>
-      </memberdef>
       <memberdef kind="variable" id="structgraphene_1_1elasticsearch_1_1operation__history__struct_1a71e6943179812abc17d5c79f73ddb418" prot="public" static="no" mutable="no">
         <type>bool</type>
         <definition>bool graphene::elasticsearch::operation_history_struct::is_virtual</definition>
         <argsstring></argsstring>
         <name>is_virtual</name>
+        <qualifiedname>graphene::elasticsearch::operation_history_struct::is_virtual</qualifiedname>
         <briefdescription>
         </briefdescription>
         <detaileddescription>
         </detaileddescription>
         <inbodydescription>
         </inbodydescription>
-        <location file="libraries/plugins/elasticsearch/include/graphene/elasticsearch/elasticsearch_plugin.hpp" line="86" column="9" bodyfile="libraries/plugins/elasticsearch/include/graphene/elasticsearch/elasticsearch_plugin.hpp" bodystart="86" bodyend="-1"/>
+        <location file="libraries/plugins/elasticsearch/include/graphene/elasticsearch/elasticsearch_plugin.hpp" line="84" column="9" bodyfile="libraries/plugins/elasticsearch/include/graphene/elasticsearch/elasticsearch_plugin.hpp" bodystart="84" bodyend="-1"/>
       </memberdef>
       <memberdef kind="variable" id="structgraphene_1_1elasticsearch_1_1operation__history__struct_1a98d52fae0faeecd44c9b5432ca05d933" prot="public" static="no" mutable="no">
         <type>account_id_type</type>
         <definition>account_id_type graphene::elasticsearch::operation_history_struct::fee_payer</definition>
         <argsstring></argsstring>
         <name>fee_payer</name>
+        <qualifiedname>graphene::elasticsearch::operation_history_struct::fee_payer</qualifiedname>
         <briefdescription>
         </briefdescription>
         <detaileddescription>
         </detaileddescription>
         <inbodydescription>
         </inbodydescription>
-        <location file="libraries/plugins/elasticsearch/include/graphene/elasticsearch/elasticsearch_plugin.hpp" line="87" column="20" bodyfile="libraries/plugins/elasticsearch/include/graphene/elasticsearch/elasticsearch_plugin.hpp" bodystart="87" bodyend="-1"/>
+        <location file="libraries/plugins/elasticsearch/include/graphene/elasticsearch/elasticsearch_plugin.hpp" line="85" column="20" bodyfile="libraries/plugins/elasticsearch/include/graphene/elasticsearch/elasticsearch_plugin.hpp" bodystart="85" bodyend="-1"/>
       </memberdef>
       <memberdef kind="variable" id="structgraphene_1_1elasticsearch_1_1operation__history__struct_1aaa954ac9bd7edb71b85b190eae83a7fc" prot="public" static="no" mutable="no">
         <type>std::string</type>
         <definition>std::string graphene::elasticsearch::operation_history_struct::op</definition>
         <argsstring></argsstring>
         <name>op</name>
+        <qualifiedname>graphene::elasticsearch::operation_history_struct::op</qualifiedname>
         <briefdescription>
         </briefdescription>
         <detaileddescription>
         </detaileddescription>
         <inbodydescription>
         </inbodydescription>
-        <location file="libraries/plugins/elasticsearch/include/graphene/elasticsearch/elasticsearch_plugin.hpp" line="88" column="16" bodyfile="libraries/plugins/elasticsearch/include/graphene/elasticsearch/elasticsearch_plugin.hpp" bodystart="88" bodyend="-1"/>
+        <location file="libraries/plugins/elasticsearch/include/graphene/elasticsearch/elasticsearch_plugin.hpp" line="86" column="16" bodyfile="libraries/plugins/elasticsearch/include/graphene/elasticsearch/elasticsearch_plugin.hpp" bodystart="86" bodyend="-1"/>
       </memberdef>
       <memberdef kind="variable" id="structgraphene_1_1elasticsearch_1_1operation__history__struct_1a4ba907d84fa442de08c357749e72d527" prot="public" static="no" mutable="no">
         <type>std::string</type>
         <definition>std::string graphene::elasticsearch::operation_history_struct::operation_result</definition>
         <argsstring></argsstring>
         <name>operation_result</name>
+        <qualifiedname>graphene::elasticsearch::operation_history_struct::operation_result</qualifiedname>
         <briefdescription>
         </briefdescription>
         <detaileddescription>
         </detaileddescription>
         <inbodydescription>
         </inbodydescription>
-        <location file="libraries/plugins/elasticsearch/include/graphene/elasticsearch/elasticsearch_plugin.hpp" line="89" column="16" bodyfile="libraries/plugins/elasticsearch/include/graphene/elasticsearch/elasticsearch_plugin.hpp" bodystart="89" bodyend="-1"/>
+        <location file="libraries/plugins/elasticsearch/include/graphene/elasticsearch/elasticsearch_plugin.hpp" line="87" column="16" bodyfile="libraries/plugins/elasticsearch/include/graphene/elasticsearch/elasticsearch_plugin.hpp" bodystart="87" bodyend="-1"/>
       </memberdef>
       <memberdef kind="variable" id="structgraphene_1_1elasticsearch_1_1operation__history__struct_1a7bfa5cbf6c9f0e0e98fa021a77508829" prot="public" static="no" mutable="no">
         <type><ref refid="classfc_1_1variant" kindref="compound">variant</ref></type>
         <definition>variant graphene::elasticsearch::operation_history_struct::op_object</definition>
         <argsstring></argsstring>
         <name>op_object</name>
+        <qualifiedname>graphene::elasticsearch::operation_history_struct::op_object</qualifiedname>
         <briefdescription>
         </briefdescription>
         <detaileddescription>
         </detaileddescription>
         <inbodydescription>
         </inbodydescription>
-        <location file="libraries/plugins/elasticsearch/include/graphene/elasticsearch/elasticsearch_plugin.hpp" line="90" column="12" bodyfile="libraries/plugins/elasticsearch/include/graphene/elasticsearch/elasticsearch_plugin.hpp" bodystart="90" bodyend="-1"/>
+        <location file="libraries/plugins/elasticsearch/include/graphene/elasticsearch/elasticsearch_plugin.hpp" line="88" column="12" bodyfile="libraries/plugins/elasticsearch/include/graphene/elasticsearch/elasticsearch_plugin.hpp" bodystart="88" bodyend="-1"/>
       </memberdef>
       <memberdef kind="variable" id="structgraphene_1_1elasticsearch_1_1operation__history__struct_1a08abc22f7e414c9783239c4bff678ea2" prot="public" static="no" mutable="no">
         <type><ref refid="classfc_1_1variant" kindref="compound">variant</ref></type>
         <definition>variant graphene::elasticsearch::operation_history_struct::operation_result_object</definition>
         <argsstring></argsstring>
         <name>operation_result_object</name>
+        <qualifiedname>graphene::elasticsearch::operation_history_struct::operation_result_object</qualifiedname>
         <briefdescription>
         </briefdescription>
         <detaileddescription>
         </detaileddescription>
         <inbodydescription>
         </inbodydescription>
-        <location file="libraries/plugins/elasticsearch/include/graphene/elasticsearch/elasticsearch_plugin.hpp" line="91" column="12" bodyfile="libraries/plugins/elasticsearch/include/graphene/elasticsearch/elasticsearch_plugin.hpp" bodystart="91" bodyend="-1"/>
+        <location file="libraries/plugins/elasticsearch/include/graphene/elasticsearch/elasticsearch_plugin.hpp" line="89" column="12" bodyfile="libraries/plugins/elasticsearch/include/graphene/elasticsearch/elasticsearch_plugin.hpp" bodystart="89" bodyend="-1"/>
       </memberdef>
-      </sectiondef>
+    </sectiondef>
     <briefdescription>
     </briefdescription>
     <detaileddescription>
     </detaileddescription>
     <collaborationgraph>
-      <node id="3">
-        <label>string</label>
-      </node>
-      <node id="2">
-        <label>account_id_type</label>
-      </node>
       <node id="1">
         <label>graphene::elasticsearch::operation_history_struct</label>
         <link refid="structgraphene_1_1elasticsearch_1_1operation__history__struct"/>
@@ -144,8 +147,14 @@
           <edgelabel>operation_result</edgelabel>
         </childnode>
       </node>
+      <node id="2">
+        <label>account_id_type</label>
+      </node>
+      <node id="3">
+        <label>string</label>
+      </node>
     </collaborationgraph>
-    <location file="libraries/plugins/elasticsearch/include/graphene/elasticsearch/elasticsearch_plugin.hpp" line="82" column="31" bodyfile="libraries/plugins/elasticsearch/include/graphene/elasticsearch/elasticsearch_plugin.hpp" bodystart="82" bodyend="92"/>
+    <location file="libraries/plugins/elasticsearch/include/graphene/elasticsearch/elasticsearch_plugin.hpp" line="80" column="1" bodyfile="libraries/plugins/elasticsearch/include/graphene/elasticsearch/elasticsearch_plugin.hpp" bodystart="80" bodyend="90"/>
     <listofallmembers>
       <member refid="structgraphene_1_1elasticsearch_1_1operation__history__struct_1a98d52fae0faeecd44c9b5432ca05d933" prot="public" virt="non-virtual"><scope>graphene::elasticsearch::operation_history_struct</scope><name>fee_payer</name></member>
       <member refid="structgraphene_1_1elasticsearch_1_1operation__history__struct_1a71e6943179812abc17d5c79f73ddb418" prot="public" virt="non-virtual"><scope>graphene::elasticsearch::operation_history_struct</scope><name>is_virtual</name></member>

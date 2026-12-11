@@ -1,15 +1,16 @@
 <?xml version='1.0' encoding='UTF-8' standalone='no'?>
-<doxygen xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="compound.xsd" version="1.8.17">
+<doxygen xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="compound.xsd" version="1.9.8" xml:lang="en-US">
   <compounddef id="structfc_1_1ssl__bignum" kind="struct" language="C++" prot="public">
     <compoundname>fc::ssl_bignum</compoundname>
     <basecompoundref refid="structfc_1_1ssl__wrapper" prot="public" virt="non-virtual">fc::ssl_wrapper&lt; BIGNUM &gt;</basecompoundref>
     <includes refid="openssl_8hpp" local="no">openssl.hpp</includes>
-      <sectiondef kind="public-func">
+    <sectiondef kind="public-func">
       <memberdef kind="function" id="structfc_1_1ssl__bignum_1a776b62e0ae1d0d0392ec6090847f416c" prot="public" static="no" const="no" explicit="no" inline="yes" virt="non-virtual">
         <type></type>
         <definition>fc::ssl_bignum::ssl_bignum</definition>
         <argsstring>()</argsstring>
         <name>ssl_bignum</name>
+        <qualifiedname>fc::ssl_bignum::ssl_bignum</qualifiedname>
         <briefdescription>
         </briefdescription>
         <detaileddescription>
@@ -23,6 +24,7 @@
         <definition>fc::ssl_bignum::~ssl_bignum</definition>
         <argsstring>()</argsstring>
         <name>~ssl_bignum</name>
+        <qualifiedname>fc::ssl_bignum::~ssl_bignum</qualifiedname>
         <briefdescription>
         </briefdescription>
         <detaileddescription>
@@ -31,7 +33,7 @@
         </inbodydescription>
         <location file="libraries/fc/include/fc/crypto/openssl.hpp" line="56" column="9" bodyfile="libraries/fc/include/fc/crypto/openssl.hpp" bodystart="56" bodyend="56"/>
       </memberdef>
-      </sectiondef>
+    </sectiondef>
     <briefdescription>
     </briefdescription>
     <detaileddescription>
@@ -61,14 +63,14 @@
         <link refid="structfc_1_1ssl__wrapper"/>
       </node>
     </collaborationgraph>
-    <location file="libraries/fc/include/fc/crypto/openssl.hpp" line="54" column="1" bodyfile="libraries/fc/include/fc/crypto/openssl.hpp" bodystart="53" bodyend="57"/>
+    <location file="libraries/fc/include/fc/crypto/openssl.hpp" line="53" column="5" bodyfile="libraries/fc/include/fc/crypto/openssl.hpp" bodystart="54" bodyend="57"/>
     <listofallmembers>
       <member refid="structfc_1_1ssl__wrapper_1af517281239c6c54085bc526c8a2b425c" prot="public" virt="non-virtual"><scope>fc::ssl_bignum</scope><name>obj</name></member>
       <member refid="structfc_1_1ssl__wrapper_1acdf3448c036a48686cd098d52be8b982" prot="public" virt="non-virtual"><scope>fc::ssl_bignum</scope><name>operator BIGNUM *</name></member>
       <member refid="structfc_1_1ssl__wrapper_1a5fbccf113824c9904bb1cb86e57eac2a" prot="public" virt="non-virtual"><scope>fc::ssl_bignum</scope><name>operator const BIGNUM *</name></member>
-      <member refid="structfc_1_1ssl__wrapper_1ac4a546f41e95361042ddf0ca87cb38e1" prot="public" virt="non-virtual"><scope>fc::ssl_bignum</scope><name>operator-&gt;</name></member>
-      <member refid="structfc_1_1ssl__wrapper_1a443ccf97d9ca7365c2638295a41e9d44" prot="public" virt="non-virtual"><scope>fc::ssl_bignum</scope><name>operator-&gt;</name></member>
-      <member refid="structfc_1_1ssl__wrapper_1ac5cac2bbcbe01bfae7a23cec13812c5c" prot="public" virt="non-virtual"><scope>fc::ssl_bignum</scope><name>operator=</name></member>
+      <member refid="structfc_1_1ssl__wrapper_1a9418e18dac19c2984b371ce86f36a118" prot="public" virt="non-virtual"><scope>fc::ssl_bignum</scope><name>operator-&gt;</name></member>
+      <member refid="structfc_1_1ssl__wrapper_1a165367c9f7f384a88c2259ac63ed5c87" prot="public" virt="non-virtual"><scope>fc::ssl_bignum</scope><name>operator-&gt;</name></member>
+      <member refid="structfc_1_1ssl__wrapper_1a666e614f4e6eea9b24249aaa4af3f5f8" prot="public" virt="non-virtual"><scope>fc::ssl_bignum</scope><name>operator=</name></member>
       <member refid="structfc_1_1ssl__bignum_1a776b62e0ae1d0d0392ec6090847f416c" prot="public" virt="non-virtual"><scope>fc::ssl_bignum</scope><name>ssl_bignum</name></member>
       <member refid="structfc_1_1ssl__wrapper_1aa4d9c90bf8249d05161c0970985ac932" prot="public" virt="non-virtual"><scope>fc::ssl_bignum</scope><name>ssl_wrapper</name></member>
       <member refid="structfc_1_1ssl__wrapper_1a83b7d5b492eea12e53cb0925fd3e4115" prot="public" virt="non-virtual"><scope>fc::ssl_bignum</scope><name>ssl_wrapper</name></member>

@@ -1,14 +1,15 @@
 <?xml version='1.0' encoding='UTF-8' standalone='no'?>
-<doxygen xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="compound.xsd" version="1.8.17">
+<doxygen xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="compound.xsd" version="1.9.8" xml:lang="en-US">
   <compounddef id="classfc_1_1rpc_1_1state" kind="class" language="C++" prot="public">
     <compoundname>fc::rpc::state</compoundname>
     <includes refid="state_8hpp" local="no">state.hpp</includes>
-      <sectiondef kind="public-type">
+    <sectiondef kind="public-type">
       <memberdef kind="typedef" id="classfc_1_1rpc_1_1state_1a73a24388f26727ae077e380b97a7ddda" prot="public" static="no">
         <type>std::function&lt; <ref refid="classfc_1_1variant" kindref="compound">variant</ref>(const <ref refid="namespacefc_1a2e5e6bdb302dfb79e684336f3fbbd8bc" kindref="member">variants</ref> &amp;)&gt;</type>
         <definition>typedef std::function&lt;variant(const variants&amp;)&gt; fc::rpc::state::method</definition>
         <argsstring></argsstring>
         <name>method</name>
+        <qualifiedname>fc::rpc::state::method</qualifiedname>
         <briefdescription>
         </briefdescription>
         <detaileddescription>
@@ -17,13 +18,14 @@
         </inbodydescription>
         <location file="libraries/fc/include/fc/rpc/state.hpp" line="40" column="38" bodyfile="libraries/fc/include/fc/rpc/state.hpp" bodystart="40" bodyend="-1"/>
       </memberdef>
-      </sectiondef>
-      <sectiondef kind="private-attrib">
+    </sectiondef>
+    <sectiondef kind="private-attrib">
       <memberdef kind="variable" id="classfc_1_1rpc_1_1state_1a68c75e97c23e5828d65c782dc90abd12" prot="private" static="no" mutable="no">
         <type>uint64_t</type>
         <definition>uint64_t fc::rpc::state::_next_id</definition>
         <argsstring></argsstring>
         <name>_next_id</name>
+        <qualifiedname>fc::rpc::state::_next_id</qualifiedname>
         <initializer>= 1</initializer>
         <briefdescription>
         </briefdescription>
@@ -38,6 +40,7 @@
         <definition>std::map&lt;variant, fc::promise&lt;variant&gt;::ptr&gt; fc::rpc::state::_awaiting</definition>
         <argsstring></argsstring>
         <name>_awaiting</name>
+        <qualifiedname>fc::rpc::state::_awaiting</qualifiedname>
         <briefdescription>
         </briefdescription>
         <detaileddescription>
@@ -51,6 +54,7 @@
         <definition>std::unordered_map&lt;std::string, method&gt; fc::rpc::state::_methods</definition>
         <argsstring></argsstring>
         <name>_methods</name>
+        <qualifiedname>fc::rpc::state::_methods</qualifiedname>
         <briefdescription>
         </briefdescription>
         <detaileddescription>
@@ -64,6 +68,7 @@
         <definition>std::function&lt;variant(const string&amp;,const variants&amp;)&gt; fc::rpc::state::_unhandled</definition>
         <argsstring></argsstring>
         <name>_unhandled</name>
+        <qualifiedname>fc::rpc::state::_unhandled</qualifiedname>
         <briefdescription>
         </briefdescription>
         <detaileddescription>
@@ -72,13 +77,14 @@
         </inbodydescription>
         <location file="libraries/fc/include/fc/rpc/state.hpp" line="60" column="29" bodyfile="libraries/fc/include/fc/rpc/state.hpp" bodystart="60" bodyend="-1"/>
       </memberdef>
-      </sectiondef>
-      <sectiondef kind="public-func">
+    </sectiondef>
+    <sectiondef kind="public-func">
       <memberdef kind="function" id="classfc_1_1rpc_1_1state_1aabd20b172a99aa5aa58a3ee269f6fe82" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
         <type></type>
         <definition>fc::rpc::state::~state</definition>
         <argsstring>()</argsstring>
         <name>~state</name>
+        <qualifiedname>fc::rpc::state::~state</qualifiedname>
         <briefdescription>
         </briefdescription>
         <detaileddescription>
@@ -92,6 +98,7 @@
         <definition>void fc::rpc::state::add_method</definition>
         <argsstring>(const std::string &amp;name, method m)</argsstring>
         <name>add_method</name>
+        <qualifiedname>fc::rpc::state::add_method</qualifiedname>
         <param>
           <type>const std::string &amp;</type>
           <declname>name</declname>
@@ -113,6 +120,7 @@
         <definition>void fc::rpc::state::remove_method</definition>
         <argsstring>(const std::string &amp;name)</argsstring>
         <name>remove_method</name>
+        <qualifiedname>fc::rpc::state::remove_method</qualifiedname>
         <param>
           <type>const std::string &amp;</type>
           <declname>name</declname>
@@ -130,6 +138,7 @@
         <definition>variant fc::rpc::state::local_call</definition>
         <argsstring>(const string &amp;method_name, const variants &amp;args)</argsstring>
         <name>local_call</name>
+        <qualifiedname>fc::rpc::state::local_call</qualifiedname>
         <param>
           <type>const string &amp;</type>
           <declname>method_name</declname>
@@ -151,6 +160,7 @@
         <definition>void fc::rpc::state::handle_reply</definition>
         <argsstring>(const response &amp;response)</argsstring>
         <name>handle_reply</name>
+        <qualifiedname>fc::rpc::state::handle_reply</qualifiedname>
         <param>
           <type>const <ref refid="structfc_1_1rpc_1_1response" kindref="compound">response</ref> &amp;</type>
           <declname>response</declname>
@@ -168,6 +178,7 @@
         <definition>request fc::rpc::state::start_remote_call</definition>
         <argsstring>(const string &amp;method_name, variants args)</argsstring>
         <name>start_remote_call</name>
+        <qualifiedname>fc::rpc::state::start_remote_call</qualifiedname>
         <param>
           <type>const string &amp;</type>
           <declname>method_name</declname>
@@ -189,6 +200,7 @@
         <definition>variant fc::rpc::state::wait_for_response</definition>
         <argsstring>(const variant &amp;request_id)</argsstring>
         <name>wait_for_response</name>
+        <qualifiedname>fc::rpc::state::wait_for_response</qualifiedname>
         <param>
           <type>const <ref refid="classfc_1_1variant" kindref="compound">variant</ref> &amp;</type>
           <declname>request_id</declname>
@@ -206,6 +218,7 @@
         <definition>void fc::rpc::state::close</definition>
         <argsstring>()</argsstring>
         <name>close</name>
+        <qualifiedname>fc::rpc::state::close</qualifiedname>
         <briefdescription>
         </briefdescription>
         <detaileddescription>
@@ -219,6 +232,7 @@
         <definition>void fc::rpc::state::on_unhandled</definition>
         <argsstring>(const std::function&lt; variant(const string &amp;, const variants &amp;)&gt; &amp;unhandled)</argsstring>
         <name>on_unhandled</name>
+        <qualifiedname>fc::rpc::state::on_unhandled</qualifiedname>
         <param>
           <type>const std::function&lt; <ref refid="classfc_1_1variant" kindref="compound">variant</ref>(const string &amp;, const <ref refid="namespacefc_1a2e5e6bdb302dfb79e684336f3fbbd8bc" kindref="member">variants</ref> &amp;)&gt; &amp;</type>
           <declname>unhandled</declname>
@@ -231,12 +245,12 @@
         </inbodydescription>
         <location file="libraries/fc/include/fc/rpc/state.hpp" line="54" column="15" bodyfile="libraries/fc/src/rpc/state.cpp" bodystart="64" bodyend="67"/>
       </memberdef>
-      </sectiondef>
+    </sectiondef>
     <briefdescription>
     </briefdescription>
     <detaileddescription>
     </detaileddescription>
-    <location file="libraries/fc/include/fc/rpc/state.hpp" line="38" column="1" bodyfile="libraries/fc/include/fc/rpc/state.hpp" bodystart="37" bodyend="61"/>
+    <location file="libraries/fc/include/fc/rpc/state.hpp" line="37" column="4" bodyfile="libraries/fc/include/fc/rpc/state.hpp" bodystart="38" bodyend="61"/>
     <listofallmembers>
       <member refid="classfc_1_1rpc_1_1state_1aa1faf15eb1fe57d308cc993053c199f4" prot="private" virt="non-virtual"><scope>fc::rpc::state</scope><name>_awaiting</name></member>
       <member refid="classfc_1_1rpc_1_1state_1ab2cc5d9460c869b3e8cc9ac2372b6539" prot="private" virt="non-virtual"><scope>fc::rpc::state</scope><name>_methods</name></member>

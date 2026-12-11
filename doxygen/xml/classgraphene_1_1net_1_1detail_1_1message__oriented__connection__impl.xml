@@ -1,13 +1,14 @@
 <?xml version='1.0' encoding='UTF-8' standalone='no'?>
-<doxygen xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="compound.xsd" version="1.8.17">
+<doxygen xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="compound.xsd" version="1.9.8" xml:lang="en-US">
   <compounddef id="classgraphene_1_1net_1_1detail_1_1message__oriented__connection__impl" kind="class" language="C++" prot="public">
     <compoundname>graphene::net::detail::message_oriented_connection_impl</compoundname>
-      <sectiondef kind="private-attrib">
+    <sectiondef kind="private-attrib">
       <memberdef kind="variable" id="classgraphene_1_1net_1_1detail_1_1message__oriented__connection__impl_1a4c1fa1ea2a764829c6bf0eb13f0c784e" prot="private" static="no" mutable="no">
         <type><ref refid="classgraphene_1_1net_1_1message__oriented__connection" kindref="compound">message_oriented_connection</ref> *</type>
         <definition>message_oriented_connection* graphene::net::detail::message_oriented_connection_impl::_self</definition>
         <argsstring></argsstring>
         <name>_self</name>
+        <qualifiedname>graphene::net::detail::message_oriented_connection_impl::_self</qualifiedname>
         <briefdescription>
         </briefdescription>
         <detaileddescription>
@@ -21,6 +22,7 @@
         <definition>message_oriented_connection_delegate* graphene::net::detail::message_oriented_connection_impl::_delegate</definition>
         <argsstring></argsstring>
         <name>_delegate</name>
+        <qualifiedname>graphene::net::detail::message_oriented_connection_impl::_delegate</qualifiedname>
         <briefdescription>
         </briefdescription>
         <detaileddescription>
@@ -34,6 +36,7 @@
         <definition>stcp_socket graphene::net::detail::message_oriented_connection_impl::_sock</definition>
         <argsstring></argsstring>
         <name>_sock</name>
+        <qualifiedname>graphene::net::detail::message_oriented_connection_impl::_sock</qualifiedname>
         <briefdescription>
         </briefdescription>
         <detaileddescription>
@@ -47,6 +50,7 @@
         <definition>fc::promise&lt;void&gt;::ptr graphene::net::detail::message_oriented_connection_impl::_ready_for_sending</definition>
         <argsstring></argsstring>
         <name>_ready_for_sending</name>
+        <qualifiedname>graphene::net::detail::message_oriented_connection_impl::_ready_for_sending</qualifiedname>
         <briefdescription>
         </briefdescription>
         <detaileddescription>
@@ -60,6 +64,7 @@
         <definition>fc::future&lt;void&gt; graphene::net::detail::message_oriented_connection_impl::_read_loop_done</definition>
         <argsstring></argsstring>
         <name>_read_loop_done</name>
+        <qualifiedname>graphene::net::detail::message_oriented_connection_impl::_read_loop_done</qualifiedname>
         <briefdescription>
         </briefdescription>
         <detaileddescription>
@@ -73,6 +78,7 @@
         <definition>uint64_t graphene::net::detail::message_oriented_connection_impl::_bytes_received</definition>
         <argsstring></argsstring>
         <name>_bytes_received</name>
+        <qualifiedname>graphene::net::detail::message_oriented_connection_impl::_bytes_received</qualifiedname>
         <briefdescription>
         </briefdescription>
         <detaileddescription>
@@ -86,6 +92,7 @@
         <definition>uint64_t graphene::net::detail::message_oriented_connection_impl::_bytes_sent</definition>
         <argsstring></argsstring>
         <name>_bytes_sent</name>
+        <qualifiedname>graphene::net::detail::message_oriented_connection_impl::_bytes_sent</qualifiedname>
         <briefdescription>
         </briefdescription>
         <detaileddescription>
@@ -99,6 +106,7 @@
         <definition>fc::time_point graphene::net::detail::message_oriented_connection_impl::_connected_time</definition>
         <argsstring></argsstring>
         <name>_connected_time</name>
+        <qualifiedname>graphene::net::detail::message_oriented_connection_impl::_connected_time</qualifiedname>
         <briefdescription>
         </briefdescription>
         <detaileddescription>
@@ -112,6 +120,7 @@
         <definition>fc::time_point graphene::net::detail::message_oriented_connection_impl::_last_message_received_time</definition>
         <argsstring></argsstring>
         <name>_last_message_received_time</name>
+        <qualifiedname>graphene::net::detail::message_oriented_connection_impl::_last_message_received_time</qualifiedname>
         <briefdescription>
         </briefdescription>
         <detaileddescription>
@@ -125,6 +134,7 @@
         <definition>fc::time_point graphene::net::detail::message_oriented_connection_impl::_last_message_sent_time</definition>
         <argsstring></argsstring>
         <name>_last_message_sent_time</name>
+        <qualifiedname>graphene::net::detail::message_oriented_connection_impl::_last_message_sent_time</qualifiedname>
         <briefdescription>
         </briefdescription>
         <detaileddescription>
@@ -138,6 +148,7 @@
         <definition>std::atomic_bool graphene::net::detail::message_oriented_connection_impl::_send_message_in_progress</definition>
         <argsstring></argsstring>
         <name>_send_message_in_progress</name>
+        <qualifiedname>graphene::net::detail::message_oriented_connection_impl::_send_message_in_progress</qualifiedname>
         <briefdescription>
         </briefdescription>
         <detaileddescription>
@@ -151,6 +162,7 @@
         <definition>std::atomic_bool graphene::net::detail::message_oriented_connection_impl::_read_loop_in_progress</definition>
         <argsstring></argsstring>
         <name>_read_loop_in_progress</name>
+        <qualifiedname>graphene::net::detail::message_oriented_connection_impl::_read_loop_in_progress</qualifiedname>
         <briefdescription>
         </briefdescription>
         <detaileddescription>
@@ -164,6 +176,7 @@
         <definition>fc::thread* graphene::net::detail::message_oriented_connection_impl::_thread</definition>
         <argsstring></argsstring>
         <name>_thread</name>
+        <qualifiedname>graphene::net::detail::message_oriented_connection_impl::_thread</qualifiedname>
         <briefdescription>
         </briefdescription>
         <detaileddescription>
@@ -172,13 +185,14 @@
         </inbodydescription>
         <location file="libraries/net/message_oriented_connection.cpp" line="69" column="18" bodyfile="libraries/net/message_oriented_connection.cpp" bodystart="69" bodyend="-1"/>
       </memberdef>
-      </sectiondef>
-      <sectiondef kind="private-func">
+    </sectiondef>
+    <sectiondef kind="private-func">
       <memberdef kind="function" id="classgraphene_1_1net_1_1detail_1_1message__oriented__connection__impl_1afbd977de3ceee5d31d0d8d33fc03d8f1" prot="private" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
         <type>void</type>
         <definition>void graphene::net::detail::message_oriented_connection_impl::read_loop</definition>
         <argsstring>()</argsstring>
         <name>read_loop</name>
+        <qualifiedname>graphene::net::detail::message_oriented_connection_impl::read_loop</qualifiedname>
         <briefdescription>
         </briefdescription>
         <detaileddescription>
@@ -194,6 +208,7 @@
         <definition>void graphene::net::detail::message_oriented_connection_impl::start_read_loop</definition>
         <argsstring>()</argsstring>
         <name>start_read_loop</name>
+        <qualifiedname>graphene::net::detail::message_oriented_connection_impl::start_read_loop</qualifiedname>
         <briefdescription>
         </briefdescription>
         <detaileddescription>
@@ -202,13 +217,14 @@
         </inbodydescription>
         <location file="libraries/net/message_oriented_connection.cpp" line="73" column="12"/>
       </memberdef>
-      </sectiondef>
-      <sectiondef kind="public-func">
+    </sectiondef>
+    <sectiondef kind="public-func">
       <memberdef kind="function" id="classgraphene_1_1net_1_1detail_1_1message__oriented__connection__impl_1a0331eae188993b9163147daa9cd7d986" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
         <type><ref refid="classfc_1_1tcp__socket" kindref="compound">fc::tcp_socket</ref> &amp;</type>
         <definition>fc::tcp_socket &amp; graphene::net::detail::message_oriented_connection_impl::get_socket</definition>
         <argsstring>()</argsstring>
         <name>get_socket</name>
+        <qualifiedname>graphene::net::detail::message_oriented_connection_impl::get_socket</qualifiedname>
         <briefdescription>
         </briefdescription>
         <detaileddescription>
@@ -222,6 +238,7 @@
         <definition>void graphene::net::detail::message_oriented_connection_impl::accept</definition>
         <argsstring>()</argsstring>
         <name>accept</name>
+        <qualifiedname>graphene::net::detail::message_oriented_connection_impl::accept</qualifiedname>
         <briefdescription>
         </briefdescription>
         <detaileddescription>
@@ -235,6 +252,7 @@
         <definition>void graphene::net::detail::message_oriented_connection_impl::connect_to</definition>
         <argsstring>(const fc::ip::endpoint &amp;remote_endpoint)</argsstring>
         <name>connect_to</name>
+        <qualifiedname>graphene::net::detail::message_oriented_connection_impl::connect_to</qualifiedname>
         <param>
           <type>const <ref refid="classfc_1_1ip_1_1endpoint" kindref="compound">fc::ip::endpoint</ref> &amp;</type>
           <declname>remote_endpoint</declname>
@@ -252,6 +270,7 @@
         <definition>void graphene::net::detail::message_oriented_connection_impl::bind</definition>
         <argsstring>(const fc::ip::endpoint &amp;local_endpoint)</argsstring>
         <name>bind</name>
+        <qualifiedname>graphene::net::detail::message_oriented_connection_impl::bind</qualifiedname>
         <param>
           <type>const <ref refid="classfc_1_1ip_1_1endpoint" kindref="compound">fc::ip::endpoint</ref> &amp;</type>
           <declname>local_endpoint</declname>
@@ -269,6 +288,7 @@
         <definition>graphene::net::detail::message_oriented_connection_impl::message_oriented_connection_impl</definition>
         <argsstring>(message_oriented_connection *self, message_oriented_connection_delegate *delegate=nullptr)</argsstring>
         <name>message_oriented_connection_impl</name>
+        <qualifiedname>graphene::net::detail::message_oriented_connection_impl::message_oriented_connection_impl</qualifiedname>
         <param>
           <type><ref refid="classgraphene_1_1net_1_1message__oriented__connection" kindref="compound">message_oriented_connection</ref> *</type>
           <declname>self</declname>
@@ -291,6 +311,7 @@
         <definition>graphene::net::detail::message_oriented_connection_impl::~message_oriented_connection_impl</definition>
         <argsstring>()</argsstring>
         <name>~message_oriented_connection_impl</name>
+        <qualifiedname>graphene::net::detail::message_oriented_connection_impl::~message_oriented_connection_impl</qualifiedname>
         <briefdescription>
         </briefdescription>
         <detaileddescription>
@@ -304,6 +325,7 @@
         <definition>void graphene::net::detail::message_oriented_connection_impl::send_message</definition>
         <argsstring>(const message &amp;message_to_send)</argsstring>
         <name>send_message</name>
+        <qualifiedname>graphene::net::detail::message_oriented_connection_impl::send_message</qualifiedname>
         <param>
           <type>const <ref refid="structgraphene_1_1net_1_1message" kindref="compound">message</ref> &amp;</type>
           <declname>message_to_send</declname>
@@ -321,6 +343,7 @@
         <definition>void graphene::net::detail::message_oriented_connection_impl::close_connection</definition>
         <argsstring>()</argsstring>
         <name>close_connection</name>
+        <qualifiedname>graphene::net::detail::message_oriented_connection_impl::close_connection</qualifiedname>
         <briefdescription>
         </briefdescription>
         <detaileddescription>
@@ -334,6 +357,7 @@
         <definition>void graphene::net::detail::message_oriented_connection_impl::destroy_connection</definition>
         <argsstring>()</argsstring>
         <name>destroy_connection</name>
+        <qualifiedname>graphene::net::detail::message_oriented_connection_impl::destroy_connection</qualifiedname>
         <briefdescription>
         </briefdescription>
         <detaileddescription>
@@ -347,6 +371,7 @@
         <definition>uint64_t graphene::net::detail::message_oriented_connection_impl::get_total_bytes_sent</definition>
         <argsstring>() const</argsstring>
         <name>get_total_bytes_sent</name>
+        <qualifiedname>graphene::net::detail::message_oriented_connection_impl::get_total_bytes_sent</qualifiedname>
         <briefdescription>
         </briefdescription>
         <detaileddescription>
@@ -360,6 +385,7 @@
         <definition>uint64_t graphene::net::detail::message_oriented_connection_impl::get_total_bytes_received</definition>
         <argsstring>() const</argsstring>
         <name>get_total_bytes_received</name>
+        <qualifiedname>graphene::net::detail::message_oriented_connection_impl::get_total_bytes_received</qualifiedname>
         <briefdescription>
         </briefdescription>
         <detaileddescription>
@@ -373,6 +399,7 @@
         <definition>fc::time_point graphene::net::detail::message_oriented_connection_impl::get_last_message_sent_time</definition>
         <argsstring>() const</argsstring>
         <name>get_last_message_sent_time</name>
+        <qualifiedname>graphene::net::detail::message_oriented_connection_impl::get_last_message_sent_time</qualifiedname>
         <briefdescription>
         </briefdescription>
         <detaileddescription>
@@ -386,6 +413,7 @@
         <definition>fc::time_point graphene::net::detail::message_oriented_connection_impl::get_last_message_received_time</definition>
         <argsstring>() const</argsstring>
         <name>get_last_message_received_time</name>
+        <qualifiedname>graphene::net::detail::message_oriented_connection_impl::get_last_message_received_time</qualifiedname>
         <briefdescription>
         </briefdescription>
         <detaileddescription>
@@ -399,6 +427,7 @@
         <definition>fc::time_point graphene::net::detail::message_oriented_connection_impl::get_connection_time</definition>
         <argsstring>() const</argsstring>
         <name>get_connection_time</name>
+        <qualifiedname>graphene::net::detail::message_oriented_connection_impl::get_connection_time</qualifiedname>
         <briefdescription>
         </briefdescription>
         <detaileddescription>
@@ -412,6 +441,7 @@
         <definition>fc::sha512 graphene::net::detail::message_oriented_connection_impl::get_shared_secret</definition>
         <argsstring>() const</argsstring>
         <name>get_shared_secret</name>
+        <qualifiedname>graphene::net::detail::message_oriented_connection_impl::get_shared_secret</qualifiedname>
         <briefdescription>
         </briefdescription>
         <detaileddescription>
@@ -420,12 +450,12 @@
         </inbodydescription>
         <location file="libraries/net/message_oriented_connection.cpp" line="94" column="18" bodyfile="libraries/net/message_oriented_connection.cpp" bodystart="372" bodyend="376"/>
       </memberdef>
-      </sectiondef>
+    </sectiondef>
     <briefdescription>
     </briefdescription>
     <detaileddescription>
     </detaileddescription>
-    <location file="libraries/net/message_oriented_connection.cpp" line="52" column="1" bodyfile="libraries/net/message_oriented_connection.cpp" bodystart="51" bodyend="95"/>
+    <location file="libraries/net/message_oriented_connection.cpp" line="51" column="5" bodyfile="libraries/net/message_oriented_connection.cpp" bodystart="52" bodyend="95"/>
     <listofallmembers>
       <member refid="classgraphene_1_1net_1_1detail_1_1message__oriented__connection__impl_1adadf9f5f596b3efec29c7fc1866e8dcc" prot="private" virt="non-virtual"><scope>graphene::net::detail::message_oriented_connection_impl</scope><name>_bytes_received</name></member>
       <member refid="classgraphene_1_1net_1_1detail_1_1message__oriented__connection__impl_1a8f9555c4d586e704a4617e280809fcff" prot="private" virt="non-virtual"><scope>graphene::net::detail::message_oriented_connection_impl</scope><name>_bytes_sent</name></member>

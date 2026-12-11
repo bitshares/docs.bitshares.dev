@@ -1,15 +1,16 @@
 <?xml version='1.0' encoding='UTF-8' standalone='no'?>
-<doxygen xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="compound.xsd" version="1.8.17">
+<doxygen xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="compound.xsd" version="1.9.8" xml:lang="en-US">
   <compounddef id="structgraphene_1_1net_1_1message" kind="struct" language="C++" prot="public">
     <compoundname>graphene::net::message</compoundname>
     <basecompoundref refid="structgraphene_1_1net_1_1message__header" prot="public" virt="non-virtual">graphene::net::message_header</basecompoundref>
     <includes refid="message_8hpp" local="no">message.hpp</includes>
-      <sectiondef kind="public-attrib">
+    <sectiondef kind="public-attrib">
       <memberdef kind="variable" id="structgraphene_1_1net_1_1message_1a27694a44fdc0d76393bfb3a630df8145" prot="public" static="no" mutable="no">
         <type>std::vector&lt; char &gt;</type>
         <definition>std::vector&lt;char&gt; graphene::net::message::data</definition>
         <argsstring></argsstring>
         <name>data</name>
+        <qualifiedname>graphene::net::message::data</qualifiedname>
         <briefdescription>
         </briefdescription>
         <detaileddescription>
@@ -18,13 +19,14 @@
         </inbodydescription>
         <location file="libraries/net/include/graphene/net/message.hpp" line="60" column="18" bodyfile="libraries/net/include/graphene/net/message.hpp" bodystart="60" bodyend="-1"/>
       </memberdef>
-      </sectiondef>
-      <sectiondef kind="public-func">
+    </sectiondef>
+    <sectiondef kind="public-func">
       <memberdef kind="function" id="structgraphene_1_1net_1_1message_1ac1cc564a8b42c2b5eee35102c60fb146" prot="public" static="no" const="no" explicit="no" inline="yes" virt="non-virtual">
         <type></type>
         <definition>graphene::net::message::message</definition>
         <argsstring>()</argsstring>
         <name>message</name>
+        <qualifiedname>graphene::net::message::message</qualifiedname>
         <briefdescription>
         </briefdescription>
         <detaileddescription>
@@ -38,6 +40,7 @@
         <definition>graphene::net::message::message</definition>
         <argsstring>(message &amp;&amp;m)</argsstring>
         <name>message</name>
+        <qualifiedname>graphene::net::message::message</qualifiedname>
         <param>
           <type><ref refid="structgraphene_1_1net_1_1message" kindref="compound">message</ref> &amp;&amp;</type>
           <declname>m</declname>
@@ -55,6 +58,7 @@
         <definition>graphene::net::message::message</definition>
         <argsstring>(const message &amp;m)</argsstring>
         <name>message</name>
+        <qualifiedname>graphene::net::message::message</qualifiedname>
         <param>
           <type>const <ref refid="structgraphene_1_1net_1_1message" kindref="compound">message</ref> &amp;</type>
           <declname>m</declname>
@@ -77,6 +81,7 @@
         <definition>graphene::net::message::message</definition>
         <argsstring>(const T &amp;m)</argsstring>
         <name>message</name>
+        <qualifiedname>graphene::net::message::message</qualifiedname>
         <param>
           <type>const T &amp;</type>
           <declname>m</declname>
@@ -95,6 +100,7 @@
         <definition>message_hash_type graphene::net::message::id</definition>
         <argsstring>() const</argsstring>
         <name>id</name>
+        <qualifiedname>graphene::net::message::id</qualifiedname>
         <briefdescription>
         </briefdescription>
         <detaileddescription>
@@ -113,6 +119,7 @@
         <definition>T graphene::net::message::as</definition>
         <argsstring>() const</argsstring>
         <name>as</name>
+        <qualifiedname>graphene::net::message::as</qualifiedname>
         <briefdescription>
         </briefdescription>
         <detaileddescription>
@@ -122,37 +129,37 @@
         </inbodydescription>
         <location file="libraries/net/include/graphene/net/message.hpp" line="91" column="8" bodyfile="libraries/net/include/graphene/net/message.hpp" bodystart="91" bodyend="114"/>
       </memberdef>
-      </sectiondef>
+    </sectiondef>
     <briefdescription>
     </briefdescription>
     <detaileddescription>
 <para>Abstracts the process of packing/unpacking a message for a particular channel. </para>
     </detaileddescription>
     <inheritancegraph>
-      <node id="2">
-        <label>graphene::net::message_header</label>
-        <link refid="structgraphene_1_1net_1_1message__header"/>
-      </node>
       <node id="1">
         <label>graphene::net::message</label>
         <link refid="structgraphene_1_1net_1_1message"/>
         <childnode refid="2" relation="public-inheritance">
         </childnode>
+      </node>
+      <node id="2">
+        <label>graphene::net::message_header</label>
+        <link refid="structgraphene_1_1net_1_1message__header"/>
       </node>
     </inheritancegraph>
     <collaborationgraph>
-      <node id="2">
-        <label>graphene::net::message_header</label>
-        <link refid="structgraphene_1_1net_1_1message__header"/>
-      </node>
       <node id="1">
         <label>graphene::net::message</label>
         <link refid="structgraphene_1_1net_1_1message"/>
         <childnode refid="2" relation="public-inheritance">
         </childnode>
       </node>
+      <node id="2">
+        <label>graphene::net::message_header</label>
+        <link refid="structgraphene_1_1net_1_1message__header"/>
+      </node>
     </collaborationgraph>
-    <location file="libraries/net/include/graphene/net/message.hpp" line="59" column="1" bodyfile="libraries/net/include/graphene/net/message.hpp" bodystart="58" bodyend="115"/>
+    <location file="libraries/net/include/graphene/net/message.hpp" line="58" column="3" bodyfile="libraries/net/include/graphene/net/message.hpp" bodystart="59" bodyend="115"/>
     <listofallmembers>
       <member refid="structgraphene_1_1net_1_1message_1a62bc9f9f250e679f8dce4824fa25ebb7" prot="public" virt="non-virtual"><scope>graphene::net::message</scope><name>as</name></member>
       <member refid="structgraphene_1_1net_1_1message_1a27694a44fdc0d76393bfb3a630df8145" prot="public" virt="non-virtual"><scope>graphene::net::message</scope><name>data</name></member>

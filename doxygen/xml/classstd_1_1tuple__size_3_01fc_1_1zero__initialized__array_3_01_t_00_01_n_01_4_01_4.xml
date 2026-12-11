@@ -1,5 +1,5 @@
 <?xml version='1.0' encoding='UTF-8' standalone='no'?>
-<doxygen xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="compound.xsd" version="1.8.17">
+<doxygen xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="compound.xsd" version="1.9.8" xml:lang="en-US">
   <compounddef id="classstd_1_1tuple__size_3_01fc_1_1zero__initialized__array_3_01_t_00_01_n_01_4_01_4" kind="class" language="C++" prot="public">
     <compoundname>std::tuple_size&lt; fc::zero_initialized_array&lt; T, N &gt; &gt;</compoundname>
     <basecompoundref prot="public" virt="non-virtual">tuple_size&lt; array&lt; T, N &gt; &gt;</basecompoundref>
@@ -40,7 +40,7 @@
         <label>tuple_size&lt; array&lt; T, N &gt; &gt;</label>
       </node>
     </collaborationgraph>
-    <location file="libraries/fc/include/fc/container/zeroed_array.hpp" line="83" column="46" bodyfile="libraries/fc/include/fc/container/zeroed_array.hpp" bodystart="83" bodyend="83"/>
+    <location file="libraries/fc/include/fc/container/zeroed_array.hpp" line="83" column="4" bodyfile="libraries/fc/include/fc/container/zeroed_array.hpp" bodystart="83" bodyend="83"/>
     <listofallmembers>
     </listofallmembers>
   </compounddef>

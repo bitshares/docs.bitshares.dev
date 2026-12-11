@@ -1,44 +1,47 @@
 <?xml version='1.0' encoding='UTF-8' standalone='no'?>
-<doxygen xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="compound.xsd" version="1.8.17">
+<doxygen xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="compound.xsd" version="1.9.8" xml:lang="en-US">
   <compounddef id="classfc_1_1mutable__variant__object" kind="class" language="C++" prot="public">
     <compoundname>fc::mutable_variant_object</compoundname>
     <derivedcompoundref refid="classfc_1_1limited__mutable__variant__object" prot="public" virt="non-virtual">fc::limited_mutable_variant_object</derivedcompoundref>
     <includes refid="variant__object_8hpp" local="no">variant_object.hpp</includes>
-      <sectiondef kind="user-defined">
+    <sectiondef kind="user-defined">
       <header>Immutable Interface</header>
       <description><para>Calling these methods will not result in copies of the underlying type. </para>
 </description>
       <memberdef kind="function" id="classfc_1_1mutable__variant__object_1a8c3f205309967abdb7fc54a6e87c2c76" prot="public" static="no" const="yes" explicit="no" inline="no" virt="non-virtual">
-        <type><ref refid="classfc_1_1mutable__variant__object_1aa1ee6b6af5b666fced4261b3fd808be0" kindref="member">iterator</ref></type>
+        <type><ref refid="classfc_1_1mutable__variant__object_1ab957d7fbe45d19b9b37332f799322aa7" kindref="member">iterator</ref></type>
         <definition>mutable_variant_object::iterator fc::mutable_variant_object::begin</definition>
         <argsstring>() const</argsstring>
         <name>begin</name>
+        <qualifiedname>fc::mutable_variant_object::begin</qualifiedname>
         <briefdescription>
         </briefdescription>
         <detaileddescription>
         </detaileddescription>
         <inbodydescription>
         </inbodydescription>
-        <location file="libraries/fc/include/fc/variant_object.hpp" line="124" column="16" bodyfile="libraries/fc/src/variant_object.cpp" bodystart="178" bodyend="181"/>
+        <location file="libraries/fc/include/fc/variant_object.hpp" line="124" column="16" bodyfile="libraries/fc/src/variant_object.cpp" bodystart="188" bodyend="191"/>
       </memberdef>
       <memberdef kind="function" id="classfc_1_1mutable__variant__object_1a4d3913ee42df2e7d83a1a2f39f14b1fd" prot="public" static="no" const="yes" explicit="no" inline="no" virt="non-virtual">
-        <type><ref refid="classfc_1_1mutable__variant__object_1aa1ee6b6af5b666fced4261b3fd808be0" kindref="member">iterator</ref></type>
+        <type><ref refid="classfc_1_1mutable__variant__object_1ab957d7fbe45d19b9b37332f799322aa7" kindref="member">iterator</ref></type>
         <definition>mutable_variant_object::iterator fc::mutable_variant_object::end</definition>
         <argsstring>() const</argsstring>
         <name>end</name>
+        <qualifiedname>fc::mutable_variant_object::end</qualifiedname>
         <briefdescription>
         </briefdescription>
         <detaileddescription>
         </detaileddescription>
         <inbodydescription>
         </inbodydescription>
-        <location file="libraries/fc/include/fc/variant_object.hpp" line="125" column="16" bodyfile="libraries/fc/src/variant_object.cpp" bodystart="183" bodyend="186"/>
+        <location file="libraries/fc/include/fc/variant_object.hpp" line="125" column="16" bodyfile="libraries/fc/src/variant_object.cpp" bodystart="193" bodyend="196"/>
       </memberdef>
       <memberdef kind="function" id="classfc_1_1mutable__variant__object_1adc3ed86b72879f95ffc2b9398a7995c8" prot="public" static="no" const="yes" explicit="no" inline="no" virt="non-virtual">
-        <type><ref refid="classfc_1_1mutable__variant__object_1aa1ee6b6af5b666fced4261b3fd808be0" kindref="member">iterator</ref></type>
+        <type><ref refid="classfc_1_1mutable__variant__object_1ab957d7fbe45d19b9b37332f799322aa7" kindref="member">iterator</ref></type>
         <definition>mutable_variant_object::iterator fc::mutable_variant_object::find</definition>
         <argsstring>(const string &amp;key) const</argsstring>
         <name>find</name>
+        <qualifiedname>fc::mutable_variant_object::find</qualifiedname>
         <param>
           <type>const string &amp;</type>
           <declname>key</declname>
@@ -52,10 +55,11 @@
         <location file="libraries/fc/include/fc/variant_object.hpp" line="126" column="16" bodyfile="libraries/fc/src/variant_object.cpp" bodystart="198" bodyend="201"/>
       </memberdef>
       <memberdef kind="function" id="classfc_1_1mutable__variant__object_1affd5b9ab3085b88e1f314da0affaabfb" prot="public" static="no" const="yes" explicit="no" inline="no" virt="non-virtual">
-        <type><ref refid="classfc_1_1mutable__variant__object_1aa1ee6b6af5b666fced4261b3fd808be0" kindref="member">iterator</ref></type>
+        <type><ref refid="classfc_1_1mutable__variant__object_1ab957d7fbe45d19b9b37332f799322aa7" kindref="member">iterator</ref></type>
         <definition>mutable_variant_object::iterator fc::mutable_variant_object::find</definition>
         <argsstring>(const char *key) const</argsstring>
         <name>find</name>
+        <qualifiedname>fc::mutable_variant_object::find</qualifiedname>
         <param>
           <type>const char *</type>
           <declname>key</declname>
@@ -73,6 +77,7 @@
         <definition>const variant &amp; fc::mutable_variant_object::operator[]</definition>
         <argsstring>(const string &amp;key) const</argsstring>
         <name>operator[]</name>
+        <qualifiedname>fc::mutable_variant_object::operator[]</qualifiedname>
         <param>
           <type>const string &amp;</type>
           <declname>key</declname>
@@ -90,6 +95,7 @@
         <definition>const variant &amp; fc::mutable_variant_object::operator[]</definition>
         <argsstring>(const char *key) const</argsstring>
         <name>operator[]</name>
+        <qualifiedname>fc::mutable_variant_object::operator[]</qualifiedname>
         <param>
           <type>const char *</type>
           <declname>key</declname>
@@ -107,6 +113,7 @@
         <definition>size_t fc::mutable_variant_object::size</definition>
         <argsstring>() const</argsstring>
         <name>size</name>
+        <qualifiedname>fc::mutable_variant_object::size</qualifiedname>
         <briefdescription>
         </briefdescription>
         <detaileddescription>
@@ -115,8 +122,8 @@
         </inbodydescription>
         <location file="libraries/fc/include/fc/variant_object.hpp" line="130" column="14" bodyfile="libraries/fc/src/variant_object.cpp" bodystart="256" bodyend="259"/>
       </memberdef>
-      </sectiondef>
-      <sectiondef kind="user-defined">
+    </sectiondef>
+    <sectiondef kind="user-defined">
       <header>mutable Interface</header>
       <description><para>Calling these methods will result in a copy of the underlying type being created if there is more than one reference to this object. </para>
 </description>
@@ -125,6 +132,7 @@
         <definition>void fc::mutable_variant_object::reserve</definition>
         <argsstring>(size_t s)</argsstring>
         <name>reserve</name>
+        <qualifiedname>fc::mutable_variant_object::reserve</qualifiedname>
         <param>
           <type>size_t</type>
           <declname>s</declname>
@@ -137,37 +145,40 @@
         </inbodydescription>
         <location file="libraries/fc/include/fc/variant_object.hpp" line="142" column="28" bodyfile="libraries/fc/src/variant_object.cpp" bodystart="311" bodyend="314"/>
       </memberdef>
-      <memberdef kind="function" id="classfc_1_1mutable__variant__object_1a8726f8a8109d2173f1f3dc0eeb538b40" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
-        <type><ref refid="classfc_1_1mutable__variant__object_1aa1ee6b6af5b666fced4261b3fd808be0" kindref="member">iterator</ref></type>
-        <definition>iterator fc::mutable_variant_object::begin</definition>
+      <memberdef kind="function" id="classfc_1_1mutable__variant__object_1a009f002bdff54a6bd6ac507f04052e53" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+        <type><ref refid="classfc_1_1mutable__variant__object_1ab957d7fbe45d19b9b37332f799322aa7" kindref="member">iterator</ref></type>
+        <definition>mutable_variant_object::iterator fc::mutable_variant_object::begin</definition>
         <argsstring>()</argsstring>
         <name>begin</name>
+        <qualifiedname>fc::mutable_variant_object::begin</qualifiedname>
         <briefdescription>
         </briefdescription>
         <detaileddescription>
         </detaileddescription>
         <inbodydescription>
         </inbodydescription>
-        <location file="libraries/fc/include/fc/variant_object.hpp" line="143" column="28"/>
+        <location file="libraries/fc/include/fc/variant_object.hpp" line="143" column="28" bodyfile="libraries/fc/src/variant_object.cpp" bodystart="178" bodyend="181"/>
       </memberdef>
-      <memberdef kind="function" id="classfc_1_1mutable__variant__object_1a60535beec8673ca0e8a774b2f32eaf42" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
-        <type><ref refid="classfc_1_1mutable__variant__object_1aa1ee6b6af5b666fced4261b3fd808be0" kindref="member">iterator</ref></type>
-        <definition>iterator fc::mutable_variant_object::end</definition>
+      <memberdef kind="function" id="classfc_1_1mutable__variant__object_1aba444f933d42d3c21facfbad1ecd45e0" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+        <type><ref refid="classfc_1_1mutable__variant__object_1ab957d7fbe45d19b9b37332f799322aa7" kindref="member">iterator</ref></type>
+        <definition>mutable_variant_object::iterator fc::mutable_variant_object::end</definition>
         <argsstring>()</argsstring>
         <name>end</name>
+        <qualifiedname>fc::mutable_variant_object::end</qualifiedname>
         <briefdescription>
         </briefdescription>
         <detaileddescription>
         </detaileddescription>
         <inbodydescription>
         </inbodydescription>
-        <location file="libraries/fc/include/fc/variant_object.hpp" line="144" column="28"/>
+        <location file="libraries/fc/include/fc/variant_object.hpp" line="144" column="28" bodyfile="libraries/fc/src/variant_object.cpp" bodystart="183" bodyend="186"/>
       </memberdef>
       <memberdef kind="function" id="classfc_1_1mutable__variant__object_1ada38caab5cc7624046cc61fcd033c4db" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
         <type>void</type>
         <definition>void fc::mutable_variant_object::erase</definition>
         <argsstring>(const string &amp;key)</argsstring>
         <name>erase</name>
+        <qualifiedname>fc::mutable_variant_object::erase</qualifiedname>
         <param>
           <type>const string &amp;</type>
           <declname>key</declname>
@@ -181,10 +192,11 @@
         <location file="libraries/fc/include/fc/variant_object.hpp" line="145" column="28" bodyfile="libraries/fc/src/variant_object.cpp" bodystart="316" bodyend="326"/>
       </memberdef>
       <memberdef kind="function" id="classfc_1_1mutable__variant__object_1ae3b38166303f37671545d2a35ba23dc6" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
-        <type><ref refid="classfc_1_1mutable__variant__object_1aa1ee6b6af5b666fced4261b3fd808be0" kindref="member">iterator</ref></type>
+        <type><ref refid="classfc_1_1mutable__variant__object_1ab957d7fbe45d19b9b37332f799322aa7" kindref="member">iterator</ref></type>
         <definition>mutable_variant_object::iterator fc::mutable_variant_object::find</definition>
         <argsstring>(const string &amp;key)</argsstring>
         <name>find</name>
+        <qualifiedname>fc::mutable_variant_object::find</qualifiedname>
         <param>
           <type>const string &amp;</type>
           <declname>key</declname>
@@ -192,7 +204,7 @@
         <briefdescription>
         </briefdescription>
         <detaileddescription>
-<para><simplesect kind="return"><para><ref refid="classfc_1_1mutable__variant__object_1a60535beec8673ca0e8a774b2f32eaf42" kindref="member">end()</ref> if key is not found </para>
+<para><simplesect kind="return"><para><ref refid="classfc_1_1mutable__variant__object_1a4d3913ee42df2e7d83a1a2f39f14b1fd" kindref="member">end()</ref> if key is not found </para>
 </simplesect>
 </para>
         </detaileddescription>
@@ -201,10 +213,11 @@
         <location file="libraries/fc/include/fc/variant_object.hpp" line="150" column="28" bodyfile="libraries/fc/src/variant_object.cpp" bodystart="215" bodyend="218"/>
       </memberdef>
       <memberdef kind="function" id="classfc_1_1mutable__variant__object_1a1236a6f2ce7aa5f42245bd7ee7335ac5" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
-        <type><ref refid="classfc_1_1mutable__variant__object_1aa1ee6b6af5b666fced4261b3fd808be0" kindref="member">iterator</ref></type>
+        <type><ref refid="classfc_1_1mutable__variant__object_1ab957d7fbe45d19b9b37332f799322aa7" kindref="member">iterator</ref></type>
         <definition>mutable_variant_object::iterator fc::mutable_variant_object::find</definition>
         <argsstring>(const char *key)</argsstring>
         <name>find</name>
+        <qualifiedname>fc::mutable_variant_object::find</qualifiedname>
         <param>
           <type>const char *</type>
           <declname>key</declname>
@@ -222,6 +235,7 @@
         <definition>mutable_variant_object &amp; fc::mutable_variant_object::set</definition>
         <argsstring>(string key, variant var)</argsstring>
         <name>set</name>
+        <qualifiedname>fc::mutable_variant_object::set</qualifiedname>
         <param>
           <type>string</type>
           <declname>key</declname>
@@ -244,6 +258,7 @@
         <definition>mutable_variant_object &amp; fc::mutable_variant_object::operator()</definition>
         <argsstring>(string key, variant var, uint32_t max_depth=1)</argsstring>
         <name>operator()</name>
+        <qualifiedname>fc::mutable_variant_object::operator()</qualifiedname>
         <param>
           <type>string</type>
           <declname>key</declname>
@@ -271,16 +286,17 @@ Appends <emphasis>key</emphasis> and <emphasis>var</emphasis> without checking f
         </inbodydescription>
         <location file="libraries/fc/include/fc/variant_object.hpp" line="171" column="30" bodyfile="libraries/fc/src/variant_object.cpp" bodystart="346" bodyend="350"/>
       </memberdef>
-      <memberdef kind="function" id="classfc_1_1mutable__variant__object_1a63d3e94812dffbe66e2413f6c7d74a7a" prot="public" static="no" const="no" explicit="no" inline="yes" virt="non-virtual">
+      <memberdef kind="function" id="classfc_1_1mutable__variant__object_1ae1c345e621df00683724e72ec9232e8a" prot="public" static="no" const="no" explicit="no" inline="yes" virt="non-virtual">
         <templateparamlist>
           <param>
             <type>typename T</type>
           </param>
         </templateparamlist>
         <type><ref refid="classfc_1_1mutable__variant__object" kindref="compound">mutable_variant_object</ref> &amp;</type>
-        <definition>mutable_variant_object&amp; fc::mutable_variant_object::operator()</definition>
+        <definition>mutable_variant_object &amp; fc::mutable_variant_object::operator()</definition>
         <argsstring>(string key, T &amp;&amp;var, uint32_t max_depth)</argsstring>
         <name>operator()</name>
+        <qualifiedname>fc::mutable_variant_object::operator()</qualifiedname>
         <param>
           <type>string</type>
           <declname>key</declname>
@@ -306,6 +322,7 @@ Appends <emphasis>key</emphasis> and <emphasis>var</emphasis> without checking f
         <definition>mutable_variant_object &amp; fc::mutable_variant_object::operator()</definition>
         <argsstring>(const variant_object &amp;vo)</argsstring>
         <name>operator()</name>
+        <qualifiedname>fc::mutable_variant_object::operator()</qualifiedname>
         <param>
           <type>const <ref refid="classfc_1_1variant__object" kindref="compound">variant_object</ref> &amp;</type>
           <declname>vo</declname>
@@ -324,6 +341,7 @@ Appends <emphasis>key</emphasis> and <emphasis>var</emphasis> without checking f
         <definition>mutable_variant_object &amp; fc::mutable_variant_object::operator()</definition>
         <argsstring>(const mutable_variant_object &amp;mvo)</argsstring>
         <name>operator()</name>
+        <qualifiedname>fc::mutable_variant_object::operator()</qualifiedname>
         <param>
           <type>const <ref refid="classfc_1_1mutable__variant__object" kindref="compound">mutable_variant_object</ref> &amp;</type>
           <declname>mvo</declname>
@@ -337,13 +355,14 @@ Appends <emphasis>key</emphasis> and <emphasis>var</emphasis> without checking f
         </inbodydescription>
         <location file="libraries/fc/include/fc/variant_object.hpp" line="186" column="30" bodyfile="libraries/fc/src/variant_object.cpp" bodystart="359" bodyend="366"/>
       </memberdef>
-      </sectiondef>
-      <sectiondef kind="public-type">
+    </sectiondef>
+    <sectiondef kind="public-type">
       <memberdef kind="typedef" id="classfc_1_1mutable__variant__object_1af1bee50fbfdee30defa012c06dbe8107" prot="public" static="no">
         <type><ref refid="classfc_1_1variant__object_1_1entry" kindref="compound">variant_object::entry</ref></type>
         <definition>typedef variant_object::entry fc::mutable_variant_object::entry</definition>
         <argsstring></argsstring>
         <name>entry</name>
+        <qualifiedname>fc::mutable_variant_object::entry</qualifiedname>
         <briefdescription>
 <para>a key/value pair </para>
         </briefdescription>
@@ -353,11 +372,12 @@ Appends <emphasis>key</emphasis> and <emphasis>var</emphasis> without checking f
         </inbodydescription>
         <location file="libraries/fc/include/fc/variant_object.hpp" line="112" column="38" bodyfile="libraries/fc/include/fc/variant_object.hpp" bodystart="112" bodyend="-1"/>
       </memberdef>
-      <memberdef kind="typedef" id="classfc_1_1mutable__variant__object_1aa1ee6b6af5b666fced4261b3fd808be0" prot="public" static="no">
-        <type>std::vector&lt; <ref refid="classfc_1_1mutable__variant__object_1af1bee50fbfdee30defa012c06dbe8107" kindref="member">entry</ref> &gt;::<ref refid="classfc_1_1mutable__variant__object_1aa1ee6b6af5b666fced4261b3fd808be0" kindref="member">iterator</ref></type>
-        <definition>typedef std::vector&lt; entry &gt;::iterator fc::mutable_variant_object::iterator</definition>
+      <memberdef kind="typedef" id="classfc_1_1mutable__variant__object_1ab957d7fbe45d19b9b37332f799322aa7" prot="public" static="no">
+        <type>std::vector&lt; <ref refid="classfc_1_1mutable__variant__object_1af1bee50fbfdee30defa012c06dbe8107" kindref="member">entry</ref> &gt;::iterator</type>
+        <definition>typedef std::vector&lt;entry&gt;::iterator fc::mutable_variant_object::iterator</definition>
         <argsstring></argsstring>
         <name>iterator</name>
+        <qualifiedname>fc::mutable_variant_object::iterator</qualifiedname>
         <briefdescription>
         </briefdescription>
         <detaileddescription>
@@ -366,11 +386,12 @@ Appends <emphasis>key</emphasis> and <emphasis>var</emphasis> without checking f
         </inbodydescription>
         <location file="libraries/fc/include/fc/variant_object.hpp" line="114" column="44" bodyfile="libraries/fc/include/fc/variant_object.hpp" bodystart="114" bodyend="-1"/>
       </memberdef>
-      <memberdef kind="typedef" id="classfc_1_1mutable__variant__object_1aaf119e677f1969d7b12699591f9bce34" prot="public" static="no">
-        <type>std::vector&lt; <ref refid="classfc_1_1mutable__variant__object_1af1bee50fbfdee30defa012c06dbe8107" kindref="member">entry</ref> &gt;::<ref refid="classfc_1_1mutable__variant__object_1aaf119e677f1969d7b12699591f9bce34" kindref="member">const_iterator</ref></type>
-        <definition>typedef std::vector&lt; entry &gt;::const_iterator fc::mutable_variant_object::const_iterator</definition>
+      <memberdef kind="typedef" id="classfc_1_1mutable__variant__object_1a834ad891a3548fe5fec6d0d601cdddc4" prot="public" static="no">
+        <type>std::vector&lt; <ref refid="classfc_1_1mutable__variant__object_1af1bee50fbfdee30defa012c06dbe8107" kindref="member">entry</ref> &gt;::const_iterator</type>
+        <definition>typedef std::vector&lt;entry&gt;::const_iterator fc::mutable_variant_object::const_iterator</definition>
         <argsstring></argsstring>
         <name>const_iterator</name>
+        <qualifiedname>fc::mutable_variant_object::const_iterator</qualifiedname>
         <briefdescription>
         </briefdescription>
         <detaileddescription>
@@ -379,13 +400,14 @@ Appends <emphasis>key</emphasis> and <emphasis>var</emphasis> without checking f
         </inbodydescription>
         <location file="libraries/fc/include/fc/variant_object.hpp" line="115" column="44" bodyfile="libraries/fc/include/fc/variant_object.hpp" bodystart="115" bodyend="-1"/>
       </memberdef>
-      </sectiondef>
-      <sectiondef kind="private-attrib">
+    </sectiondef>
+    <sectiondef kind="private-attrib">
       <memberdef kind="variable" id="classfc_1_1mutable__variant__object_1adbf8e143e76ccc77094c2e5978edc2de" prot="private" static="no" mutable="no">
         <type>std::unique_ptr&lt; std::vector&lt; <ref refid="classfc_1_1mutable__variant__object_1af1bee50fbfdee30defa012c06dbe8107" kindref="member">entry</ref> &gt; &gt;</type>
         <definition>std::unique_ptr&lt; std::vector&lt; entry &gt; &gt; fc::mutable_variant_object::_key_value</definition>
         <argsstring></argsstring>
         <name>_key_value</name>
+        <qualifiedname>fc::mutable_variant_object::_key_value</qualifiedname>
         <briefdescription>
         </briefdescription>
         <detaileddescription>
@@ -394,28 +416,33 @@ Appends <emphasis>key</emphasis> and <emphasis>var</emphasis> without checking f
         </inbodydescription>
         <location file="libraries/fc/include/fc/variant_object.hpp" line="216" column="23" bodyfile="libraries/fc/include/fc/variant_object.hpp" bodystart="216" bodyend="-1"/>
       </memberdef>
-      </sectiondef>
-      <sectiondef kind="friend">
+    </sectiondef>
+    <sectiondef kind="friend">
       <memberdef kind="friend" id="classfc_1_1mutable__variant__object_1a5176d6f7f43fdd9dbd614ce9b8f4b1fe" prot="private" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
-        <type>friend class</type>
+        <type>class</type>
         <definition>friend class variant_object</definition>
         <argsstring></argsstring>
         <name>variant_object</name>
+        <qualifiedname>fc::mutable_variant_object::variant_object</qualifiedname>
+        <param>
+          <type><ref refid="classfc_1_1variant__object" kindref="compound">variant_object</ref></type>
+        </param>
         <briefdescription>
         </briefdescription>
         <detaileddescription>
         </detaileddescription>
         <inbodydescription>
         </inbodydescription>
-        <location file="libraries/fc/include/fc/variant_object.hpp" line="217" column="7" bodyfile="libraries/fc/include/fc/variant_object.hpp" bodystart="217" bodyend="-1"/>
+        <location file="libraries/fc/include/fc/variant_object.hpp" line="217" column="20" bodyfile="libraries/fc/include/fc/variant_object.hpp" bodystart="217" bodyend="-1"/>
       </memberdef>
-      </sectiondef>
-      <sectiondef kind="public-func">
+    </sectiondef>
+    <sectiondef kind="public-func">
       <memberdef kind="function" id="classfc_1_1mutable__variant__object_1a686fa5ef8b868de88e082ac901b1bb63" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
         <type><ref refid="classfc_1_1variant" kindref="compound">variant</ref> &amp;</type>
         <definition>variant &amp; fc::mutable_variant_object::operator[]</definition>
         <argsstring>(const string &amp;key)</argsstring>
         <name>operator[]</name>
+        <qualifiedname>fc::mutable_variant_object::operator[]</qualifiedname>
         <param>
           <type>const string &amp;</type>
           <declname>key</declname>
@@ -433,6 +460,7 @@ Appends <emphasis>key</emphasis> and <emphasis>var</emphasis> without checking f
         <definition>variant &amp; fc::mutable_variant_object::operator[]</definition>
         <argsstring>(const char *key)</argsstring>
         <name>operator[]</name>
+        <qualifiedname>fc::mutable_variant_object::operator[]</qualifiedname>
         <param>
           <type>const char *</type>
           <declname>key</declname>
@@ -455,6 +483,7 @@ Appends <emphasis>key</emphasis> and <emphasis>var</emphasis> without checking f
         <definition>fc::mutable_variant_object::mutable_variant_object</definition>
         <argsstring>(T &amp;&amp;v)</argsstring>
         <name>mutable_variant_object</name>
+        <qualifiedname>fc::mutable_variant_object::mutable_variant_object</qualifiedname>
         <param>
           <type>T &amp;&amp;</type>
           <declname>v</declname>
@@ -472,6 +501,7 @@ Appends <emphasis>key</emphasis> and <emphasis>var</emphasis> without checking f
         <definition>fc::mutable_variant_object::mutable_variant_object</definition>
         <argsstring>()</argsstring>
         <name>mutable_variant_object</name>
+        <qualifiedname>fc::mutable_variant_object::mutable_variant_object</qualifiedname>
         <briefdescription>
         </briefdescription>
         <detaileddescription>
@@ -485,6 +515,7 @@ Appends <emphasis>key</emphasis> and <emphasis>var</emphasis> without checking f
         <definition>fc::mutable_variant_object::mutable_variant_object</definition>
         <argsstring>(string key, variant val)</argsstring>
         <name>mutable_variant_object</name>
+        <qualifiedname>fc::mutable_variant_object::mutable_variant_object</qualifiedname>
         <param>
           <type>string</type>
           <declname>key</declname>
@@ -512,6 +543,7 @@ Appends <emphasis>key</emphasis> and <emphasis>var</emphasis> without checking f
         <definition>fc::mutable_variant_object::mutable_variant_object</definition>
         <argsstring>(string key, T &amp;&amp;val)</argsstring>
         <name>mutable_variant_object</name>
+        <qualifiedname>fc::mutable_variant_object::mutable_variant_object</qualifiedname>
         <param>
           <type>string</type>
           <declname>key</declname>
@@ -533,6 +565,7 @@ Appends <emphasis>key</emphasis> and <emphasis>var</emphasis> without checking f
         <definition>fc::mutable_variant_object::mutable_variant_object</definition>
         <argsstring>(mutable_variant_object &amp;&amp;)</argsstring>
         <name>mutable_variant_object</name>
+        <qualifiedname>fc::mutable_variant_object::mutable_variant_object</qualifiedname>
         <param>
           <type><ref refid="classfc_1_1mutable__variant__object" kindref="compound">mutable_variant_object</ref> &amp;&amp;</type>
           <defname>obj</defname>
@@ -550,6 +583,7 @@ Appends <emphasis>key</emphasis> and <emphasis>var</emphasis> without checking f
         <definition>fc::mutable_variant_object::mutable_variant_object</definition>
         <argsstring>(const mutable_variant_object &amp;)</argsstring>
         <name>mutable_variant_object</name>
+        <qualifiedname>fc::mutable_variant_object::mutable_variant_object</qualifiedname>
         <param>
           <type>const <ref refid="classfc_1_1mutable__variant__object" kindref="compound">mutable_variant_object</ref> &amp;</type>
           <defname>obj</defname>
@@ -567,6 +601,7 @@ Appends <emphasis>key</emphasis> and <emphasis>var</emphasis> without checking f
         <definition>fc::mutable_variant_object::mutable_variant_object</definition>
         <argsstring>(const variant_object &amp;)</argsstring>
         <name>mutable_variant_object</name>
+        <qualifiedname>fc::mutable_variant_object::mutable_variant_object</qualifiedname>
         <param>
           <type>const <ref refid="classfc_1_1variant__object" kindref="compound">variant_object</ref> &amp;</type>
           <defname>obj</defname>
@@ -584,6 +619,7 @@ Appends <emphasis>key</emphasis> and <emphasis>var</emphasis> without checking f
         <definition>mutable_variant_object &amp; fc::mutable_variant_object::operator=</definition>
         <argsstring>(mutable_variant_object &amp;&amp;)</argsstring>
         <name>operator=</name>
+        <qualifiedname>fc::mutable_variant_object::operator=</qualifiedname>
         <param>
           <type><ref refid="classfc_1_1mutable__variant__object" kindref="compound">mutable_variant_object</ref> &amp;&amp;</type>
           <defname>obj</defname>
@@ -601,6 +637,7 @@ Appends <emphasis>key</emphasis> and <emphasis>var</emphasis> without checking f
         <definition>mutable_variant_object &amp; fc::mutable_variant_object::operator=</definition>
         <argsstring>(const mutable_variant_object &amp;)</argsstring>
         <name>operator=</name>
+        <qualifiedname>fc::mutable_variant_object::operator=</qualifiedname>
         <param>
           <type>const <ref refid="classfc_1_1mutable__variant__object" kindref="compound">mutable_variant_object</ref> &amp;</type>
           <defname>obj</defname>
@@ -618,6 +655,7 @@ Appends <emphasis>key</emphasis> and <emphasis>var</emphasis> without checking f
         <definition>mutable_variant_object &amp; fc::mutable_variant_object::operator=</definition>
         <argsstring>(const variant_object &amp;)</argsstring>
         <name>operator=</name>
+        <qualifiedname>fc::mutable_variant_object::operator=</qualifiedname>
         <param>
           <type>const <ref refid="classfc_1_1variant__object" kindref="compound">variant_object</ref> &amp;</type>
           <defname>obj</defname>
@@ -630,7 +668,7 @@ Appends <emphasis>key</emphasis> and <emphasis>var</emphasis> without checking f
         </inbodydescription>
         <location file="libraries/fc/include/fc/variant_object.hpp" line="214" column="30" bodyfile="libraries/fc/src/variant_object.cpp" bodystart="287" bodyend="291"/>
       </memberdef>
-      </sectiondef>
+    </sectiondef>
     <briefdescription>
 <para>An order-perserving dictionary of variant&apos;s. <linebreak/>
  </para>
@@ -642,32 +680,32 @@ Appends <emphasis>key</emphasis> and <emphasis>var</emphasis> without checking f
 </para>
     </detaileddescription>
     <inheritancegraph>
-      <node id="1">
-        <label>fc::mutable_variant_object</label>
-        <link refid="classfc_1_1mutable__variant__object"/>
-      </node>
       <node id="2">
         <label>fc::limited_mutable_variant_object</label>
         <link refid="classfc_1_1limited__mutable__variant__object"/>
         <childnode refid="1" relation="public-inheritance">
         </childnode>
       </node>
+      <node id="1">
+        <label>fc::mutable_variant_object</label>
+        <link refid="classfc_1_1mutable__variant__object"/>
+      </node>
     </inheritancegraph>
-    <location file="libraries/fc/include/fc/variant_object.hpp" line="109" column="1" bodyfile="libraries/fc/include/fc/variant_object.hpp" bodystart="108" bodyend="218"/>
+    <location file="libraries/fc/include/fc/variant_object.hpp" line="108" column="4" bodyfile="libraries/fc/include/fc/variant_object.hpp" bodystart="109" bodyend="218"/>
     <listofallmembers>
       <member refid="classfc_1_1mutable__variant__object_1adbf8e143e76ccc77094c2e5978edc2de" prot="private" virt="non-virtual"><scope>fc::mutable_variant_object</scope><name>_key_value</name></member>
       <member refid="classfc_1_1mutable__variant__object_1a8c3f205309967abdb7fc54a6e87c2c76" prot="public" virt="non-virtual"><scope>fc::mutable_variant_object</scope><name>begin</name></member>
-      <member refid="classfc_1_1mutable__variant__object_1a8726f8a8109d2173f1f3dc0eeb538b40" prot="public" virt="non-virtual"><scope>fc::mutable_variant_object</scope><name>begin</name></member>
-      <member refid="classfc_1_1mutable__variant__object_1aaf119e677f1969d7b12699591f9bce34" prot="public" virt="non-virtual"><scope>fc::mutable_variant_object</scope><name>const_iterator</name></member>
+      <member refid="classfc_1_1mutable__variant__object_1a009f002bdff54a6bd6ac507f04052e53" prot="public" virt="non-virtual"><scope>fc::mutable_variant_object</scope><name>begin</name></member>
+      <member refid="classfc_1_1mutable__variant__object_1a834ad891a3548fe5fec6d0d601cdddc4" prot="public" virt="non-virtual"><scope>fc::mutable_variant_object</scope><name>const_iterator</name></member>
       <member refid="classfc_1_1mutable__variant__object_1a4d3913ee42df2e7d83a1a2f39f14b1fd" prot="public" virt="non-virtual"><scope>fc::mutable_variant_object</scope><name>end</name></member>
-      <member refid="classfc_1_1mutable__variant__object_1a60535beec8673ca0e8a774b2f32eaf42" prot="public" virt="non-virtual"><scope>fc::mutable_variant_object</scope><name>end</name></member>
+      <member refid="classfc_1_1mutable__variant__object_1aba444f933d42d3c21facfbad1ecd45e0" prot="public" virt="non-virtual"><scope>fc::mutable_variant_object</scope><name>end</name></member>
       <member refid="classfc_1_1mutable__variant__object_1af1bee50fbfdee30defa012c06dbe8107" prot="public" virt="non-virtual"><scope>fc::mutable_variant_object</scope><name>entry</name></member>
       <member refid="classfc_1_1mutable__variant__object_1ada38caab5cc7624046cc61fcd033c4db" prot="public" virt="non-virtual"><scope>fc::mutable_variant_object</scope><name>erase</name></member>
       <member refid="classfc_1_1mutable__variant__object_1adc3ed86b72879f95ffc2b9398a7995c8" prot="public" virt="non-virtual"><scope>fc::mutable_variant_object</scope><name>find</name></member>
       <member refid="classfc_1_1mutable__variant__object_1affd5b9ab3085b88e1f314da0affaabfb" prot="public" virt="non-virtual"><scope>fc::mutable_variant_object</scope><name>find</name></member>
       <member refid="classfc_1_1mutable__variant__object_1ae3b38166303f37671545d2a35ba23dc6" prot="public" virt="non-virtual"><scope>fc::mutable_variant_object</scope><name>find</name></member>
       <member refid="classfc_1_1mutable__variant__object_1a1236a6f2ce7aa5f42245bd7ee7335ac5" prot="public" virt="non-virtual"><scope>fc::mutable_variant_object</scope><name>find</name></member>
-      <member refid="classfc_1_1mutable__variant__object_1aa1ee6b6af5b666fced4261b3fd808be0" prot="public" virt="non-virtual"><scope>fc::mutable_variant_object</scope><name>iterator</name></member>
+      <member refid="classfc_1_1mutable__variant__object_1ab957d7fbe45d19b9b37332f799322aa7" prot="public" virt="non-virtual"><scope>fc::mutable_variant_object</scope><name>iterator</name></member>
       <member refid="classfc_1_1mutable__variant__object_1a9174ede4cf12018a50539611ee60b327" prot="public" virt="non-virtual"><scope>fc::mutable_variant_object</scope><name>mutable_variant_object</name></member>
       <member refid="classfc_1_1mutable__variant__object_1adc24cccf7326c637e3f3e5c294744ba5" prot="public" virt="non-virtual"><scope>fc::mutable_variant_object</scope><name>mutable_variant_object</name></member>
       <member refid="classfc_1_1mutable__variant__object_1aad0bfd86a84c14612685df931e43a67a" prot="public" virt="non-virtual"><scope>fc::mutable_variant_object</scope><name>mutable_variant_object</name></member>
@@ -676,7 +714,7 @@ Appends <emphasis>key</emphasis> and <emphasis>var</emphasis> without checking f
       <member refid="classfc_1_1mutable__variant__object_1ac73e3697d6dcf342320c88f393df2448" prot="public" virt="non-virtual"><scope>fc::mutable_variant_object</scope><name>mutable_variant_object</name></member>
       <member refid="classfc_1_1mutable__variant__object_1a4b88482826637d229a717451aced2464" prot="public" virt="non-virtual"><scope>fc::mutable_variant_object</scope><name>mutable_variant_object</name></member>
       <member refid="classfc_1_1mutable__variant__object_1abf0e2fbf4cc0976c5e780a0094c299d2" prot="public" virt="non-virtual"><scope>fc::mutable_variant_object</scope><name>operator()</name></member>
-      <member refid="classfc_1_1mutable__variant__object_1a63d3e94812dffbe66e2413f6c7d74a7a" prot="public" virt="non-virtual"><scope>fc::mutable_variant_object</scope><name>operator()</name></member>
+      <member refid="classfc_1_1mutable__variant__object_1ae1c345e621df00683724e72ec9232e8a" prot="public" virt="non-virtual"><scope>fc::mutable_variant_object</scope><name>operator()</name></member>
       <member refid="classfc_1_1mutable__variant__object_1a4a6abfc7da25a302390f940f58154ff3" prot="public" virt="non-virtual"><scope>fc::mutable_variant_object</scope><name>operator()</name></member>
       <member refid="classfc_1_1mutable__variant__object_1a030da450c7e13f703aec3fd9b32a9ea0" prot="public" virt="non-virtual"><scope>fc::mutable_variant_object</scope><name>operator()</name></member>
       <member refid="classfc_1_1mutable__variant__object_1a13c8383bf1636f5a8810cba585e571b9" prot="public" virt="non-virtual"><scope>fc::mutable_variant_object</scope><name>operator=</name></member>

@@ -1,15 +1,16 @@
 <?xml version='1.0' encoding='UTF-8' standalone='no'?>
-<doxygen xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="compound.xsd" version="1.8.17">
+<doxygen xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="compound.xsd" version="1.9.8" xml:lang="en-US">
   <compounddef id="classfc_1_1temp__directory" kind="class" language="C++" prot="public">
     <compoundname>fc::temp_directory</compoundname>
     <basecompoundref refid="classfc_1_1temp__file__base" prot="public" virt="non-virtual">fc::temp_file_base</basecompoundref>
     <includes refid="filesystem_8hpp" local="no">filesystem.hpp</includes>
-      <sectiondef kind="public-func">
+    <sectiondef kind="public-func">
       <memberdef kind="function" id="classfc_1_1temp__directory_1acba404aa7b5eaa97376d006abe3b06c5" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
         <type></type>
         <definition>fc::temp_directory::temp_directory</definition>
         <argsstring>(temp_directory &amp;&amp;other)</argsstring>
         <name>temp_directory</name>
+        <qualifiedname>fc::temp_directory::temp_directory</qualifiedname>
         <param>
           <type><ref refid="classfc_1_1temp__directory" kindref="compound">temp_directory</ref> &amp;&amp;</type>
           <declname>other</declname>
@@ -27,6 +28,7 @@
         <definition>temp_directory &amp; fc::temp_directory::operator=</definition>
         <argsstring>(temp_directory &amp;&amp;other)</argsstring>
         <name>operator=</name>
+        <qualifiedname>fc::temp_directory::operator=</qualifiedname>
         <param>
           <type><ref refid="classfc_1_1temp__directory" kindref="compound">temp_directory</ref> &amp;&amp;</type>
           <declname>other</declname>
@@ -44,6 +46,7 @@
         <definition>fc::temp_directory::temp_directory</definition>
         <argsstring>(const fc::path &amp;tempFolder=fc::temp_directory_path())</argsstring>
         <name>temp_directory</name>
+        <qualifiedname>fc::temp_directory::temp_directory</qualifiedname>
         <param>
           <type>const <ref refid="classfc_1_1path" kindref="compound">fc::path</ref> &amp;</type>
           <declname>tempFolder</declname>
@@ -57,7 +60,7 @@
         </inbodydescription>
         <location file="libraries/fc/include/fc/filesystem.hpp" line="227" column="6" bodyfile="libraries/fc/src/filesystem.cpp" bodystart="393" bodyend="401"/>
       </memberdef>
-      </sectiondef>
+    </sectiondef>
     <briefdescription>
     </briefdescription>
     <detaileddescription>
@@ -94,7 +97,7 @@
         <link refid="classfc_1_1optional"/>
       </node>
     </collaborationgraph>
-    <location file="libraries/fc/include/fc/filesystem.hpp" line="223" column="1" bodyfile="libraries/fc/include/fc/filesystem.hpp" bodystart="222" bodyend="228"/>
+    <location file="libraries/fc/include/fc/filesystem.hpp" line="222" column="3" bodyfile="libraries/fc/include/fc/filesystem.hpp" bodystart="223" bodyend="228"/>
     <listofallmembers>
       <member refid="classfc_1_1temp__file__base_1a69e1eb6507b6d0a7fef8280235cbe0bd" prot="protected" virt="non-virtual"><scope>fc::temp_directory</scope><name>_path</name></member>
       <member refid="classfc_1_1temp__file__base_1acaeded53c182bd84c6f76ebbf38f76ce" prot="public" virt="non-virtual"><scope>fc::temp_directory</scope><name>operator bool</name></member>

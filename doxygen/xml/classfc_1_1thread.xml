@@ -1,92 +1,117 @@
 <?xml version='1.0' encoding='UTF-8' standalone='no'?>
-<doxygen xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="compound.xsd" version="1.8.17">
+<doxygen xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="compound.xsd" version="1.9.8" xml:lang="en-US">
   <compounddef id="classfc_1_1thread" kind="class" language="C++" prot="public">
     <compoundname>fc::thread</compoundname>
     <includes refid="thread_8hpp" local="no">thread.hpp</includes>
-      <sectiondef kind="friend">
+    <sectiondef kind="friend">
       <memberdef kind="friend" id="classfc_1_1thread_1a8dbbde064e87d4f173c888a978c5673d" prot="private" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
-        <type>friend class</type>
+        <type>class</type>
         <definition>friend class promise_base</definition>
         <argsstring></argsstring>
         <name>promise_base</name>
+        <qualifiedname>fc::thread::promise_base</qualifiedname>
+        <param>
+          <type><ref refid="classfc_1_1promise__base" kindref="compound">promise_base</ref></type>
+        </param>
         <briefdescription>
         </briefdescription>
         <detaileddescription>
         </detaileddescription>
         <inbodydescription>
         </inbodydescription>
-        <location file="libraries/fc/include/fc/thread/thread.hpp" line="158" column="7" bodyfile="libraries/fc/include/fc/thread/thread.hpp" bodystart="158" bodyend="-1"/>
+        <location file="libraries/fc/include/fc/thread/thread.hpp" line="158" column="20" bodyfile="libraries/fc/include/fc/thread/thread.hpp" bodystart="158" bodyend="-1"/>
       </memberdef>
       <memberdef kind="friend" id="classfc_1_1thread_1abbec2410b52ff3b0ae383de5cbe7bd99" prot="private" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
-        <type>friend class</type>
+        <type>class</type>
         <definition>friend class task_base</definition>
         <argsstring></argsstring>
         <name>task_base</name>
+        <qualifiedname>fc::thread::task_base</qualifiedname>
+        <param>
+          <type><ref refid="classfc_1_1task__base" kindref="compound">task_base</ref></type>
+        </param>
         <briefdescription>
         </briefdescription>
         <detaileddescription>
         </detaileddescription>
         <inbodydescription>
         </inbodydescription>
-        <location file="libraries/fc/include/fc/thread/thread.hpp" line="159" column="7" bodyfile="libraries/fc/include/fc/thread/thread.hpp" bodystart="159" bodyend="-1"/>
+        <location file="libraries/fc/include/fc/thread/thread.hpp" line="159" column="20" bodyfile="libraries/fc/include/fc/thread/thread.hpp" bodystart="159" bodyend="-1"/>
       </memberdef>
       <memberdef kind="friend" id="classfc_1_1thread_1adf6b3bf455e0a61e7d995a5fdd4b70fb" prot="private" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
-        <type>friend class</type>
+        <type>class</type>
         <definition>friend class thread_d</definition>
         <argsstring></argsstring>
         <name>thread_d</name>
+        <qualifiedname>fc::thread::thread_d</qualifiedname>
+        <param>
+          <type><ref refid="classfc_1_1thread__d" kindref="compound">thread_d</ref></type>
+        </param>
         <briefdescription>
         </briefdescription>
         <detaileddescription>
         </detaileddescription>
         <inbodydescription>
         </inbodydescription>
-        <location file="libraries/fc/include/fc/thread/thread.hpp" line="160" column="7" bodyfile="libraries/fc/include/fc/thread/thread.hpp" bodystart="160" bodyend="-1"/>
+        <location file="libraries/fc/include/fc/thread/thread.hpp" line="160" column="20" bodyfile="libraries/fc/include/fc/thread/thread.hpp" bodystart="160" bodyend="-1"/>
       </memberdef>
       <memberdef kind="friend" id="classfc_1_1thread_1a6f4535025b9df015e1a7d35f4e2bbee7" prot="private" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
-        <type>friend class</type>
+        <type>class</type>
         <definition>friend class mutex</definition>
         <argsstring></argsstring>
         <name>mutex</name>
+        <qualifiedname>fc::thread::mutex</qualifiedname>
+        <param>
+          <type><ref refid="classfc_1_1mutex" kindref="compound">mutex</ref></type>
+        </param>
         <briefdescription>
         </briefdescription>
         <detaileddescription>
         </detaileddescription>
         <inbodydescription>
         </inbodydescription>
-        <location file="libraries/fc/include/fc/thread/thread.hpp" line="161" column="7" bodyfile="libraries/fc/include/fc/thread/thread.hpp" bodystart="161" bodyend="-1"/>
+        <location file="libraries/fc/include/fc/thread/thread.hpp" line="161" column="20" bodyfile="libraries/fc/include/fc/thread/thread.hpp" bodystart="161" bodyend="-1"/>
       </memberdef>
       <memberdef kind="friend" id="classfc_1_1thread_1afd70f2f42de863b7d962c77e36055968" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
-        <type>friend class</type>
+        <type>class</type>
         <definition>friend class detail::worker_pool</definition>
         <argsstring></argsstring>
         <name>detail::worker_pool</name>
+        <qualifiedname>fc::thread::worker_pool</qualifiedname>
+        <param>
+          <type><ref refid="classfc_1_1detail_1_1worker__pool" kindref="compound">detail::worker_pool</ref></type>
+        </param>
         <briefdescription>
         </briefdescription>
         <detaileddescription>
         </detaileddescription>
         <inbodydescription>
         </inbodydescription>
-        <location file="libraries/fc/include/fc/thread/thread.hpp" line="162" column="7" bodyfile="libraries/fc/include/fc/thread/thread.hpp" bodystart="162" bodyend="-1"/>
+        <location file="libraries/fc/include/fc/thread/thread.hpp" line="162" column="20" bodyfile="libraries/fc/include/fc/thread/thread.hpp" bodystart="162" bodyend="-1"/>
       </memberdef>
       <memberdef kind="friend" id="classfc_1_1thread_1ada3298fdbc9d7da3c04887e131062bfb" prot="private" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
-        <type>friend class</type>
+        <type>class</type>
         <definition>friend class non_preemptable_scope_check</definition>
         <argsstring></argsstring>
         <name>non_preemptable_scope_check</name>
+        <qualifiedname>fc::thread::non_preemptable_scope_check</qualifiedname>
+        <param>
+          <type><ref refid="classfc_1_1non__preemptable__scope__check" kindref="compound">non_preemptable_scope_check</ref></type>
+        </param>
         <briefdescription>
         </briefdescription>
         <detaileddescription>
         </detaileddescription>
         <inbodydescription>
         </inbodydescription>
-        <location file="libraries/fc/include/fc/thread/thread.hpp" line="169" column="7" bodyfile="libraries/fc/include/fc/thread/thread.hpp" bodystart="169" bodyend="-1"/>
+        <location file="libraries/fc/include/fc/thread/thread.hpp" line="169" column="20" bodyfile="libraries/fc/include/fc/thread/thread.hpp" bodystart="169" bodyend="-1"/>
       </memberdef>
-      <memberdef kind="friend" id="classfc_1_1thread_1a54075f83465583f175fea1384673e910" prot="private" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
-        <type>friend void *</type>
-        <definition>void* detail::get_thread_specific_data</definition>
+      <memberdef kind="friend" id="classfc_1_1thread_1a90e95c9543250f8916b91dda64a09a89" prot="private" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+        <type>void *</type>
+        <definition>void * detail::get_thread_specific_data</definition>
         <argsstring>(unsigned slot)</argsstring>
         <name>detail::get_thread_specific_data</name>
+        <qualifiedname>fc::thread::get_thread_specific_data</qualifiedname>
         <param>
           <type>unsigned</type>
           <declname>slot</declname>
@@ -100,10 +125,11 @@
         <location file="libraries/fc/include/fc/thread/thread.hpp" line="163" column="19"/>
       </memberdef>
       <memberdef kind="friend" id="classfc_1_1thread_1a737283c321c71d9dbc8e18bdc2bffb21" prot="private" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
-        <type>friend void</type>
+        <type>void</type>
         <definition>void detail::set_thread_specific_data</definition>
         <argsstring>(unsigned slot, void *new_value, void(*cleanup)(void *))</argsstring>
         <name>detail::set_thread_specific_data</name>
+        <qualifiedname>fc::thread::set_thread_specific_data</qualifiedname>
         <param>
           <type>unsigned</type>
           <declname>slot</declname>
@@ -125,10 +151,11 @@
         <location file="libraries/fc/include/fc/thread/thread.hpp" line="164" column="19"/>
       </memberdef>
       <memberdef kind="friend" id="classfc_1_1thread_1a3df4541cfddbd2d06a2880dbd9d2a0d7" prot="private" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
-        <type>friend unsigned</type>
+        <type>unsigned</type>
         <definition>unsigned detail::get_next_unused_task_storage_slot</definition>
         <argsstring>()</argsstring>
         <name>detail::get_next_unused_task_storage_slot</name>
+        <qualifiedname>fc::thread::get_next_unused_task_storage_slot</qualifiedname>
         <briefdescription>
         </briefdescription>
         <detaileddescription>
@@ -137,11 +164,12 @@
         </inbodydescription>
         <location file="libraries/fc/include/fc/thread/thread.hpp" line="165" column="23"/>
       </memberdef>
-      <memberdef kind="friend" id="classfc_1_1thread_1a0af797fb528d666a56eff3dc50950e14" prot="private" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
-        <type>friend void *</type>
-        <definition>void* detail::get_task_specific_data</definition>
+      <memberdef kind="friend" id="classfc_1_1thread_1ac48fdc3394ecf56a9cd129ba29e074a6" prot="private" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+        <type>void *</type>
+        <definition>void * detail::get_task_specific_data</definition>
         <argsstring>(unsigned slot)</argsstring>
         <name>detail::get_task_specific_data</name>
+        <qualifiedname>fc::thread::get_task_specific_data</qualifiedname>
         <param>
           <type>unsigned</type>
           <declname>slot</declname>
@@ -155,10 +183,11 @@
         <location file="libraries/fc/include/fc/thread/thread.hpp" line="166" column="19"/>
       </memberdef>
       <memberdef kind="friend" id="classfc_1_1thread_1a3e7af3eff286dea559576b55f54e48cf" prot="private" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
-        <type>friend void</type>
+        <type>void</type>
         <definition>void detail::set_task_specific_data</definition>
         <argsstring>(unsigned slot, void *new_value, void(*cleanup)(void *))</argsstring>
         <name>detail::set_task_specific_data</name>
+        <qualifiedname>fc::thread::set_task_specific_data</qualifiedname>
         <param>
           <type>unsigned</type>
           <declname>slot</declname>
@@ -180,10 +209,11 @@
         <location file="libraries/fc/include/fc/thread/thread.hpp" line="167" column="19"/>
       </memberdef>
       <memberdef kind="friend" id="classfc_1_1thread_1a58c8b2ad0ea491a6642e5e1cbd358c89" prot="private" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
-        <type>friend void</type>
+        <type>void</type>
         <definition>void yield</definition>
         <argsstring>()</argsstring>
         <name>yield</name>
+        <qualifiedname>fc::thread::yield</qualifiedname>
         <briefdescription>
         </briefdescription>
         <detaileddescription>
@@ -194,10 +224,11 @@
         <location file="libraries/fc/include/fc/thread/thread.hpp" line="171" column="19" bodyfile="libraries/fc/src/thread/thread.cpp" bodystart="365" bodyend="367"/>
       </memberdef>
       <memberdef kind="friend" id="classfc_1_1thread_1a373416824c0ce69109a66cab75ed8b58" prot="private" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
-        <type>friend void</type>
+        <type>void</type>
         <definition>void usleep</definition>
         <argsstring>(const microseconds &amp;)</argsstring>
         <name>usleep</name>
+        <qualifiedname>fc::thread::usleep</qualifiedname>
         <param>
           <type>const <ref refid="classfc_1_1microseconds" kindref="compound">microseconds</ref> &amp;</type>
           <defname>u</defname>
@@ -212,10 +243,11 @@
         <location file="libraries/fc/include/fc/thread/thread.hpp" line="172" column="19" bodyfile="libraries/fc/src/thread/thread.cpp" bodystart="368" bodyend="370"/>
       </memberdef>
       <memberdef kind="friend" id="classfc_1_1thread_1aabc626280163bf361476b53a3c52fae8" prot="private" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
-        <type>friend void</type>
+        <type>void</type>
         <definition>void fc::thread::sleep_until</definition>
         <argsstring>(const time_point &amp;)</argsstring>
         <name>sleep_until</name>
+        <qualifiedname>fc::thread::sleep_until</qualifiedname>
         <param>
           <type>const <ref refid="classfc_1_1time__point" kindref="compound">time_point</ref> &amp;</type>
           <defname>tp</defname>
@@ -230,10 +262,11 @@
         <location file="libraries/fc/include/fc/thread/thread.hpp" line="173" column="19" bodyfile="libraries/fc/src/thread/thread.cpp" bodystart="371" bodyend="373"/>
       </memberdef>
       <memberdef kind="friend" id="classfc_1_1thread_1a1c1697e990eb784da313e6efac363d0f" prot="private" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
-        <type>friend void</type>
+        <type>void</type>
         <definition>void fc::thread::exec</definition>
         <argsstring>()</argsstring>
         <name>exec</name>
+        <qualifiedname>fc::thread::exec</qualifiedname>
         <briefdescription>
         </briefdescription>
         <detaileddescription>
@@ -244,10 +277,11 @@
         <location file="libraries/fc/include/fc/thread/thread.hpp" line="174" column="19" bodyfile="libraries/fc/src/thread/thread.cpp" bodystart="375" bodyend="378"/>
       </memberdef>
       <memberdef kind="friend" id="classfc_1_1thread_1ae70e5eef71c6b5c481841735c3f38e3e" prot="private" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
-        <type>friend int</type>
+        <type>int</type>
         <definition>int wait_any</definition>
         <argsstring>(std::vector&lt; promise_base::ptr &gt; &amp;&amp;v, const microseconds &amp;)</argsstring>
         <name>wait_any</name>
+        <qualifiedname>fc::thread::wait_any</qualifiedname>
         <param>
           <type>std::vector&lt; <ref refid="classfc_1_1promise__base_1a981f5f6eb5de005018991933ca06580d" kindref="member">promise_base::ptr</ref> &gt; &amp;&amp;</type>
           <declname>v</declname>
@@ -265,10 +299,11 @@
         <location file="libraries/fc/include/fc/thread/thread.hpp" line="175" column="18" bodyfile="libraries/fc/src/thread/thread.cpp" bodystart="380" bodyend="383"/>
       </memberdef>
       <memberdef kind="friend" id="classfc_1_1thread_1a99af97d17539f4d461e53f55fe659f0a" prot="private" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
-        <type>friend int</type>
+        <type>int</type>
         <definition>int fc::thread::wait_any_until</definition>
         <argsstring>(std::vector&lt; promise_base::ptr &gt; &amp;&amp;v, const time_point &amp;tp)</argsstring>
         <name>wait_any_until</name>
+        <qualifiedname>fc::thread::wait_any_until</qualifiedname>
         <param>
           <type>std::vector&lt; <ref refid="classfc_1_1promise__base_1a981f5f6eb5de005018991933ca06580d" kindref="member">promise_base::ptr</ref> &gt; &amp;&amp;</type>
           <declname>v</declname>
@@ -285,13 +320,14 @@
         </inbodydescription>
         <location file="libraries/fc/include/fc/thread/thread.hpp" line="176" column="18" bodyfile="libraries/fc/src/thread/thread.cpp" bodystart="385" bodyend="388"/>
       </memberdef>
-      </sectiondef>
-      <sectiondef kind="private-attrib">
+    </sectiondef>
+    <sectiondef kind="private-attrib">
       <memberdef kind="variable" id="classfc_1_1thread_1afd478698d7da5a7da8f1f3e2db000d80" prot="private" static="no" mutable="no">
         <type>class <ref refid="classfc_1_1thread__d" kindref="compound">thread_d</ref> *</type>
         <definition>class thread_d* fc::thread::my</definition>
         <argsstring></argsstring>
         <name>my</name>
+        <qualifiedname>fc::thread::my</qualifiedname>
         <briefdescription>
         </briefdescription>
         <detaileddescription>
@@ -300,13 +336,14 @@
         </inbodydescription>
         <location file="libraries/fc/include/fc/thread/thread.hpp" line="191" column="22" bodyfile="libraries/fc/include/fc/thread/thread.hpp" bodystart="191" bodyend="-1"/>
       </memberdef>
-      </sectiondef>
-      <sectiondef kind="public-func">
+    </sectiondef>
+    <sectiondef kind="public-func">
       <memberdef kind="function" id="classfc_1_1thread_1a1c833219c9a76553f5e13c915da736b9" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
         <type></type>
         <definition>fc::thread::thread</definition>
         <argsstring>(const std::string &amp;name=&quot;&quot;, thread_idle_notifier *notifier=0)</argsstring>
         <name>thread</name>
+        <qualifiedname>fc::thread::thread</qualifiedname>
         <param>
           <type>const std::string &amp;</type>
           <declname>name</declname>
@@ -330,6 +367,7 @@
         <definition>fc::thread::thread</definition>
         <argsstring>(thread &amp;&amp;m)=delete</argsstring>
         <name>thread</name>
+        <qualifiedname>fc::thread::thread</qualifiedname>
         <param>
           <type><ref refid="classfc_1_1thread" kindref="compound">thread</ref> &amp;&amp;</type>
           <declname>m</declname>
@@ -342,11 +380,12 @@
         </inbodydescription>
         <location file="libraries/fc/include/fc/thread/thread.hpp" line="42" column="7"/>
       </memberdef>
-      <memberdef kind="function" id="classfc_1_1thread_1ac1cda1aeac47261bc10fa47227b0db6b" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+      <memberdef kind="function" id="classfc_1_1thread_1a4b392dbb0e8f29114482b689eceb2391" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
         <type><ref refid="classfc_1_1thread" kindref="compound">thread</ref> &amp;</type>
-        <definition>thread&amp; fc::thread::operator=</definition>
+        <definition>thread &amp; fc::thread::operator=</definition>
         <argsstring>(thread &amp;&amp;t)=delete</argsstring>
         <name>operator=</name>
+        <qualifiedname>fc::thread::operator=</qualifiedname>
         <param>
           <type><ref refid="classfc_1_1thread" kindref="compound">thread</ref> &amp;&amp;</type>
           <declname>t</declname>
@@ -364,6 +403,7 @@
         <definition>const string &amp; fc::thread::name</definition>
         <argsstring>() const</argsstring>
         <name>name</name>
+        <qualifiedname>fc::thread::name</qualifiedname>
         <briefdescription>
 <para>returns the name given by <ref refid="classfc_1_1thread_1a508504e749a3d0321bd4ea502b694507" kindref="member">set_name()</ref> for this thread </para>
         </briefdescription>
@@ -378,6 +418,7 @@
         <definition>void fc::thread::set_name</definition>
         <argsstring>(const string &amp;n)</argsstring>
         <name>set_name</name>
+        <qualifiedname>fc::thread::set_name</qualifiedname>
         <param>
           <type>const string &amp;</type>
           <declname>n</declname>
@@ -396,6 +437,7 @@
         <definition>const char * fc::thread::current_task_desc</definition>
         <argsstring>() const</argsstring>
         <name>current_task_desc</name>
+        <qualifiedname>fc::thread::current_task_desc</qualifiedname>
         <briefdescription>
         </briefdescription>
         <detaileddescription>
@@ -409,6 +451,7 @@
         <definition>void fc::thread::debug</definition>
         <argsstring>(const std::string &amp;d)</argsstring>
         <name>debug</name>
+        <qualifiedname>fc::thread::debug</qualifiedname>
         <param>
           <type>const std::string &amp;</type>
           <declname>d</declname>
@@ -437,6 +480,7 @@
         <definition>auto fc::thread::async</definition>
         <argsstring>(Functor &amp;&amp;f, const char *desc FC_TASK_NAME_DEFAULT_ARG, priority prio=priority()) -&gt; fc::future&lt; decltype(f())&gt;</argsstring>
         <name>async</name>
+        <qualifiedname>fc::thread::async</qualifiedname>
         <param>
           <type>Functor &amp;&amp;</type>
           <declname>f</declname>
@@ -483,6 +527,7 @@
         <definition>void fc::thread::poke</definition>
         <argsstring>()</argsstring>
         <name>poke</name>
+        <qualifiedname>fc::thread::poke</qualifiedname>
         <briefdescription>
         </briefdescription>
         <detaileddescription>
@@ -501,6 +546,7 @@
         <definition>auto fc::thread::schedule</definition>
         <argsstring>(Functor &amp;&amp;f, const fc::time_point &amp;when, const char *desc FC_TASK_NAME_DEFAULT_ARG, priority prio=priority()) -&gt; fc::future&lt; decltype(f())&gt;</argsstring>
         <name>schedule</name>
+        <qualifiedname>fc::thread::schedule</qualifiedname>
         <param>
           <type>Functor &amp;&amp;</type>
           <declname>f</declname>
@@ -558,6 +604,7 @@
         <definition>void fc::thread::quit</definition>
         <argsstring>()</argsstring>
         <name>quit</name>
+        <qualifiedname>fc::thread::quit</qualifiedname>
         <briefdescription>
         </briefdescription>
         <detaileddescription>
@@ -576,6 +623,7 @@
         <definition>void fc::thread::signal</definition>
         <argsstring>(int)</argsstring>
         <name>signal</name>
+        <qualifiedname>fc::thread::signal</qualifiedname>
         <param>
           <type>int</type>
           <defname>sig</defname>
@@ -594,6 +642,7 @@
         <definition>bool fc::thread::is_running</definition>
         <argsstring>() const</argsstring>
         <name>is_running</name>
+        <qualifiedname>fc::thread::is_running</qualifiedname>
         <briefdescription>
         </briefdescription>
         <detaileddescription>
@@ -610,6 +659,7 @@
         <definition>bool fc::thread::is_current</definition>
         <argsstring>() const</argsstring>
         <name>is_current</name>
+        <qualifiedname>fc::thread::is_current</qualifiedname>
         <briefdescription>
         </briefdescription>
         <detaileddescription>
@@ -623,6 +673,7 @@
         <definition>priority fc::thread::current_priority</definition>
         <argsstring>() const</argsstring>
         <name>current_priority</name>
+        <qualifiedname>fc::thread::current_priority</qualifiedname>
         <briefdescription>
         </briefdescription>
         <detaileddescription>
@@ -636,6 +687,7 @@
         <definition>fc::thread::~thread</definition>
         <argsstring>()</argsstring>
         <name>~thread</name>
+        <qualifiedname>fc::thread::~thread</qualifiedname>
         <briefdescription>
         </briefdescription>
         <detaileddescription>
@@ -657,6 +709,7 @@
         <definition>int fc::thread::wait_any</definition>
         <argsstring>(const fc::future&lt; T1 &gt; &amp;f1, const fc::future&lt; T2 &gt; &amp;f2, const microseconds &amp;timeout_us=microseconds::maximum())</argsstring>
         <name>wait_any</name>
+        <qualifiedname>fc::thread::wait_any</qualifiedname>
         <param>
           <type>const <ref refid="classfc_1_1future" kindref="compound">fc::future</ref>&lt; T1 &gt; &amp;</type>
           <declname>f1</declname>
@@ -678,13 +731,14 @@
         </inbodydescription>
         <location file="libraries/fc/include/fc/thread/thread.hpp" line="150" column="12" bodyfile="libraries/fc/include/fc/thread/thread.hpp" bodystart="150" bodyend="155"/>
       </memberdef>
-      </sectiondef>
-      <sectiondef kind="public-static-func">
+    </sectiondef>
+    <sectiondef kind="public-static-func">
       <memberdef kind="function" id="classfc_1_1thread_1a21e963c53c2219f519bcf378f4def1a4" prot="public" static="yes" const="no" explicit="no" inline="no" virt="non-virtual">
         <type><ref refid="classfc_1_1thread" kindref="compound">thread</ref> &amp;</type>
         <definition>thread &amp; fc::thread::current</definition>
         <argsstring>()</argsstring>
         <name>current</name>
+        <qualifiedname>fc::thread::current</qualifiedname>
         <briefdescription>
         </briefdescription>
         <detaileddescription>
@@ -699,6 +753,7 @@
         <definition>void fc::thread::cleanup</definition>
         <argsstring>()</argsstring>
         <name>cleanup</name>
+        <qualifiedname>fc::thread::cleanup</qualifiedname>
         <briefdescription>
         </briefdescription>
         <detaileddescription>
@@ -707,13 +762,14 @@
         </inbodydescription>
         <location file="libraries/fc/include/fc/thread/thread.hpp" line="52" column="22" bodyfile="libraries/fc/src/thread/thread.cpp" bodystart="131" bodyend="136"/>
       </memberdef>
-      </sectiondef>
-      <sectiondef kind="private-func">
+    </sectiondef>
+    <sectiondef kind="private-func">
       <memberdef kind="function" id="classfc_1_1thread_1a364cf7894d1220cb0a149704dd6ad010" prot="private" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
         <type></type>
         <definition>fc::thread::thread</definition>
         <argsstring>(class thread_d *)</argsstring>
         <name>thread</name>
+        <qualifiedname>fc::thread::thread</qualifiedname>
         <param>
           <type>class <ref refid="classfc_1_1thread__d" kindref="compound">thread_d</ref> *</type>
         </param>
@@ -730,6 +786,7 @@
         <definition>void fc::thread::wait_until</definition>
         <argsstring>(promise_base::ptr &amp;&amp;v, const time_point &amp;tp)</argsstring>
         <name>wait_until</name>
+        <qualifiedname>fc::thread::wait_until</qualifiedname>
         <param>
           <type><ref refid="classfc_1_1promise__base_1a981f5f6eb5de005018991933ca06580d" kindref="member">promise_base::ptr</ref> &amp;&amp;</type>
           <declname>v</declname>
@@ -751,6 +808,7 @@
         <definition>void fc::thread::notify</definition>
         <argsstring>(const promise_base::ptr &amp;v)</argsstring>
         <name>notify</name>
+        <qualifiedname>fc::thread::notify</qualifiedname>
         <param>
           <type>const <ref refid="classfc_1_1promise__base_1a981f5f6eb5de005018991933ca06580d" kindref="member">promise_base::ptr</ref> &amp;</type>
           <declname>v</declname>
@@ -768,6 +826,7 @@
         <definition>void fc::thread::yield</definition>
         <argsstring>(bool reschedule=true)</argsstring>
         <name>yield</name>
+        <qualifiedname>fc::thread::yield</qualifiedname>
         <param>
           <type>bool</type>
           <declname>reschedule</declname>
@@ -786,6 +845,7 @@
         <definition>void fc::thread::sleep_until</definition>
         <argsstring>(const time_point &amp;t)</argsstring>
         <name>sleep_until</name>
+        <qualifiedname>fc::thread::sleep_until</qualifiedname>
         <param>
           <type>const <ref refid="classfc_1_1time__point" kindref="compound">time_point</ref> &amp;</type>
           <declname>t</declname>
@@ -803,6 +863,7 @@
         <definition>void fc::thread::exec</definition>
         <argsstring>()</argsstring>
         <name>exec</name>
+        <qualifiedname>fc::thread::exec</qualifiedname>
         <briefdescription>
         </briefdescription>
         <detaileddescription>
@@ -816,6 +877,7 @@
         <definition>int fc::thread::wait_any_until</definition>
         <argsstring>(std::vector&lt; promise_base::ptr &gt; &amp;&amp;v, const time_point &amp;)</argsstring>
         <name>wait_any_until</name>
+        <qualifiedname>fc::thread::wait_any_until</qualifiedname>
         <param>
           <type>std::vector&lt; <ref refid="classfc_1_1promise__base_1a981f5f6eb5de005018991933ca06580d" kindref="member">promise_base::ptr</ref> &gt; &amp;&amp;</type>
           <declname>v</declname>
@@ -836,6 +898,7 @@
         <definition>void fc::thread::async_task</definition>
         <argsstring>(task_base *t, const priority &amp;p)</argsstring>
         <name>async_task</name>
+        <qualifiedname>fc::thread::async_task</qualifiedname>
         <param>
           <type><ref refid="classfc_1_1task__base" kindref="compound">task_base</ref> *</type>
           <declname>t</declname>
@@ -857,6 +920,7 @@
         <definition>void fc::thread::async_task</definition>
         <argsstring>(task_base *t, const priority &amp;p, const time_point &amp;tp)</argsstring>
         <name>async_task</name>
+        <qualifiedname>fc::thread::async_task</qualifiedname>
         <param>
           <type><ref refid="classfc_1_1task__base" kindref="compound">task_base</ref> *</type>
           <declname>t</declname>
@@ -882,6 +946,7 @@
         <definition>void fc::thread::notify_task_has_been_canceled</definition>
         <argsstring>()</argsstring>
         <name>notify_task_has_been_canceled</name>
+        <qualifiedname>fc::thread::notify_task_has_been_canceled</qualifiedname>
         <briefdescription>
         </briefdescription>
         <detaileddescription>
@@ -895,6 +960,7 @@
         <definition>void fc::thread::unblock</definition>
         <argsstring>(fc::context *c)</argsstring>
         <name>unblock</name>
+        <qualifiedname>fc::thread::unblock</qualifiedname>
         <param>
           <type><ref refid="structfc_1_1context" kindref="compound">fc::context</ref> *</type>
           <declname>c</declname>
@@ -907,12 +973,12 @@
         </inbodydescription>
         <location file="libraries/fc/include/fc/thread/thread.hpp" line="189" column="12" bodyfile="libraries/fc/src/thread/thread.cpp" bodystart="489" bodyend="492"/>
       </memberdef>
-      </sectiondef>
+    </sectiondef>
     <briefdescription>
     </briefdescription>
     <detaileddescription>
     </detaileddescription>
-    <location file="libraries/fc/include/fc/thread/thread.hpp" line="39" column="15" bodyfile="libraries/fc/include/fc/thread/thread.hpp" bodystart="39" bodyend="192"/>
+    <location file="libraries/fc/include/fc/thread/thread.hpp" line="39" column="3" bodyfile="libraries/fc/include/fc/thread/thread.hpp" bodystart="39" bodyend="192"/>
     <listofallmembers>
       <member refid="classfc_1_1thread_1a68713143fa7331450ac0ff22798c0280" prot="public" virt="non-virtual"><scope>fc::thread</scope><name>async</name></member>
       <member refid="classfc_1_1thread_1a273d84587a74e79bc0b586324eaa79c0" prot="private" virt="non-virtual"><scope>fc::thread</scope><name>async_task</name></member>
@@ -923,8 +989,8 @@
       <member refid="classfc_1_1thread_1a69b2d5329243ae2085cb45caf16708de" prot="public" virt="non-virtual"><scope>fc::thread</scope><name>current_task_desc</name></member>
       <member refid="classfc_1_1thread_1a18b90284b19d01d9216dc2eed7d857af" prot="public" virt="non-virtual"><scope>fc::thread</scope><name>debug</name></member>
       <member refid="classfc_1_1thread_1a3df4541cfddbd2d06a2880dbd9d2a0d7" prot="private" virt="non-virtual"><scope>fc::thread</scope><name>detail::get_next_unused_task_storage_slot</name></member>
-      <member refid="classfc_1_1thread_1a0af797fb528d666a56eff3dc50950e14" prot="private" virt="non-virtual"><scope>fc::thread</scope><name>detail::get_task_specific_data</name></member>
-      <member refid="classfc_1_1thread_1a54075f83465583f175fea1384673e910" prot="private" virt="non-virtual"><scope>fc::thread</scope><name>detail::get_thread_specific_data</name></member>
+      <member refid="classfc_1_1thread_1ac48fdc3394ecf56a9cd129ba29e074a6" prot="private" virt="non-virtual"><scope>fc::thread</scope><name>detail::get_task_specific_data</name></member>
+      <member refid="classfc_1_1thread_1a90e95c9543250f8916b91dda64a09a89" prot="private" virt="non-virtual"><scope>fc::thread</scope><name>detail::get_thread_specific_data</name></member>
       <member refid="classfc_1_1thread_1a3e7af3eff286dea559576b55f54e48cf" prot="private" virt="non-virtual"><scope>fc::thread</scope><name>detail::set_task_specific_data</name></member>
       <member refid="classfc_1_1thread_1a737283c321c71d9dbc8e18bdc2bffb21" prot="private" virt="non-virtual"><scope>fc::thread</scope><name>detail::set_thread_specific_data</name></member>
       <member refid="classfc_1_1thread_1afd70f2f42de863b7d962c77e36055968" prot="public" virt="non-virtual"><scope>fc::thread</scope><name>detail::worker_pool</name></member>
@@ -938,7 +1004,7 @@
       <member refid="classfc_1_1thread_1ada3298fdbc9d7da3c04887e131062bfb" prot="private" virt="non-virtual"><scope>fc::thread</scope><name>non_preemptable_scope_check</name></member>
       <member refid="classfc_1_1thread_1a3cb29251b75caec24328e14bcd4fc0a4" prot="private" virt="non-virtual"><scope>fc::thread</scope><name>notify</name></member>
       <member refid="classfc_1_1thread_1a2c8d4de183cc21699a70afda0f95cc28" prot="private" virt="non-virtual"><scope>fc::thread</scope><name>notify_task_has_been_canceled</name></member>
-      <member refid="classfc_1_1thread_1ac1cda1aeac47261bc10fa47227b0db6b" prot="public" virt="non-virtual"><scope>fc::thread</scope><name>operator=</name></member>
+      <member refid="classfc_1_1thread_1a4b392dbb0e8f29114482b689eceb2391" prot="public" virt="non-virtual"><scope>fc::thread</scope><name>operator=</name></member>
       <member refid="classfc_1_1thread_1a078342ffb2e8eeaaaf3279d70bb5dc88" prot="public" virt="non-virtual"><scope>fc::thread</scope><name>poke</name></member>
       <member refid="classfc_1_1thread_1a8dbbde064e87d4f173c888a978c5673d" prot="private" virt="non-virtual"><scope>fc::thread</scope><name>promise_base</name></member>
       <member refid="classfc_1_1thread_1a8448974169e17982207bf701e25d3c6b" prot="public" virt="non-virtual"><scope>fc::thread</scope><name>quit</name></member>

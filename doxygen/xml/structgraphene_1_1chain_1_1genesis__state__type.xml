@@ -1,5 +1,5 @@
 <?xml version='1.0' encoding='UTF-8' standalone='no'?>
-<doxygen xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="compound.xsd" version="1.8.17">
+<doxygen xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="compound.xsd" version="1.9.8" xml:lang="en-US">
   <compounddef id="structgraphene_1_1chain_1_1genesis__state__type" kind="struct" language="C++" prot="public">
     <compoundname>graphene::chain::genesis_state_type</compoundname>
     <includes refid="genesis__state_8hpp" local="no">genesis_state.hpp</includes>
@@ -10,12 +10,13 @@
     <innerclass refid="structgraphene_1_1chain_1_1genesis__state__type_1_1initial__vesting__balance__type" prot="public">graphene::chain::genesis_state_type::initial_vesting_balance_type</innerclass>
     <innerclass refid="structgraphene_1_1chain_1_1genesis__state__type_1_1initial__witness__type" prot="public">graphene::chain::genesis_state_type::initial_witness_type</innerclass>
     <innerclass refid="structgraphene_1_1chain_1_1genesis__state__type_1_1initial__worker__type" prot="public">graphene::chain::genesis_state_type::initial_worker_type</innerclass>
-      <sectiondef kind="public-attrib">
+    <sectiondef kind="public-attrib">
       <memberdef kind="variable" id="structgraphene_1_1chain_1_1genesis__state__type_1a243a257637355260944f5289720393dd" prot="public" static="no" mutable="no">
-        <type>time_point_sec</type>
+        <type><ref refid="classfc_1_1time__point__sec" kindref="compound">time_point_sec</ref></type>
         <definition>time_point_sec graphene::chain::genesis_state_type::initial_timestamp</definition>
         <argsstring></argsstring>
         <name>initial_timestamp</name>
+        <qualifiedname>graphene::chain::genesis_state_type::initial_timestamp</qualifiedname>
         <briefdescription>
         </briefdescription>
         <detaileddescription>
@@ -29,6 +30,7 @@
         <definition>share_type graphene::chain::genesis_state_type::max_core_supply</definition>
         <argsstring></argsstring>
         <name>max_core_supply</name>
+        <qualifiedname>graphene::chain::genesis_state_type::max_core_supply</qualifiedname>
         <initializer>= <ref refid="protocol_2include_2graphene_2protocol_2config_8hpp_1a7d4d451243112ac14dc916ddba5fe156" kindref="member">GRAPHENE_MAX_SHARE_SUPPLY</ref></initializer>
         <briefdescription>
         </briefdescription>
@@ -43,6 +45,7 @@
         <definition>chain_parameters graphene::chain::genesis_state_type::initial_parameters</definition>
         <argsstring></argsstring>
         <name>initial_parameters</name>
+        <qualifiedname>graphene::chain::genesis_state_type::initial_parameters</qualifiedname>
         <briefdescription>
         </briefdescription>
         <detaileddescription>
@@ -56,6 +59,7 @@
         <definition>immutable_chain_parameters graphene::chain::genesis_state_type::immutable_parameters</definition>
         <argsstring></argsstring>
         <name>immutable_parameters</name>
+        <qualifiedname>graphene::chain::genesis_state_type::immutable_parameters</qualifiedname>
         <briefdescription>
         </briefdescription>
         <detaileddescription>
@@ -69,6 +73,7 @@
         <definition>vector&lt;initial_account_type&gt; graphene::chain::genesis_state_type::initial_accounts</definition>
         <argsstring></argsstring>
         <name>initial_accounts</name>
+        <qualifiedname>graphene::chain::genesis_state_type::initial_accounts</qualifiedname>
         <briefdescription>
         </briefdescription>
         <detaileddescription>
@@ -82,6 +87,7 @@
         <definition>vector&lt;initial_asset_type&gt; graphene::chain::genesis_state_type::initial_assets</definition>
         <argsstring></argsstring>
         <name>initial_assets</name>
+        <qualifiedname>graphene::chain::genesis_state_type::initial_assets</qualifiedname>
         <briefdescription>
         </briefdescription>
         <detaileddescription>
@@ -95,6 +101,7 @@
         <definition>vector&lt;initial_balance_type&gt; graphene::chain::genesis_state_type::initial_balances</definition>
         <argsstring></argsstring>
         <name>initial_balances</name>
+        <qualifiedname>graphene::chain::genesis_state_type::initial_balances</qualifiedname>
         <briefdescription>
         </briefdescription>
         <detaileddescription>
@@ -108,6 +115,7 @@
         <definition>vector&lt;initial_vesting_balance_type&gt; graphene::chain::genesis_state_type::initial_vesting_balances</definition>
         <argsstring></argsstring>
         <name>initial_vesting_balances</name>
+        <qualifiedname>graphene::chain::genesis_state_type::initial_vesting_balances</qualifiedname>
         <briefdescription>
         </briefdescription>
         <detaileddescription>
@@ -121,6 +129,7 @@
         <definition>uint64_t graphene::chain::genesis_state_type::initial_active_witnesses</definition>
         <argsstring></argsstring>
         <name>initial_active_witnesses</name>
+        <qualifiedname>graphene::chain::genesis_state_type::initial_active_witnesses</qualifiedname>
         <initializer>= <ref refid="protocol_2include_2graphene_2protocol_2config_8hpp_1a5c3f129952ba0c8c9679a54a0075f7db" kindref="member">GRAPHENE_DEFAULT_MIN_WITNESS_COUNT</ref></initializer>
         <briefdescription>
         </briefdescription>
@@ -135,6 +144,7 @@
         <definition>vector&lt;initial_witness_type&gt; graphene::chain::genesis_state_type::initial_witness_candidates</definition>
         <argsstring></argsstring>
         <name>initial_witness_candidates</name>
+        <qualifiedname>graphene::chain::genesis_state_type::initial_witness_candidates</qualifiedname>
         <briefdescription>
         </briefdescription>
         <detaileddescription>
@@ -148,6 +158,7 @@
         <definition>vector&lt;initial_committee_member_type&gt; graphene::chain::genesis_state_type::initial_committee_candidates</definition>
         <argsstring></argsstring>
         <name>initial_committee_candidates</name>
+        <qualifiedname>graphene::chain::genesis_state_type::initial_committee_candidates</qualifiedname>
         <briefdescription>
         </briefdescription>
         <detaileddescription>
@@ -161,6 +172,7 @@
         <definition>vector&lt;initial_worker_type&gt; graphene::chain::genesis_state_type::initial_worker_candidates</definition>
         <argsstring></argsstring>
         <name>initial_worker_candidates</name>
+        <qualifiedname>graphene::chain::genesis_state_type::initial_worker_candidates</qualifiedname>
         <briefdescription>
         </briefdescription>
         <detaileddescription>
@@ -174,6 +186,7 @@
         <definition>chain_id_type graphene::chain::genesis_state_type::initial_chain_id</definition>
         <argsstring></argsstring>
         <name>initial_chain_id</name>
+        <qualifiedname>graphene::chain::genesis_state_type::initial_chain_id</qualifiedname>
         <briefdescription>
         </briefdescription>
         <detaileddescription>
@@ -183,13 +196,14 @@
         </inbodydescription>
         <location file="libraries/chain/include/graphene/chain/genesis_state.hpp" line="119" column="45" bodyfile="libraries/chain/include/graphene/chain/genesis_state.hpp" bodystart="119" bodyend="-1"/>
       </memberdef>
-      </sectiondef>
-      <sectiondef kind="public-func">
+    </sectiondef>
+    <sectiondef kind="public-func">
       <memberdef kind="function" id="structgraphene_1_1chain_1_1genesis__state__type_1a1212f7780e4dd0f749e59bcdf9149a96" prot="public" static="no" const="yes" explicit="no" inline="no" virt="non-virtual">
         <type><ref refid="namespacegraphene_1_1protocol_1a56354f39ed89f6a0a13fe90ba8228809" kindref="member">chain_id_type</ref></type>
         <definition>chain_id_type graphene::chain::genesis_state_type::compute_chain_id</definition>
         <argsstring>() const</argsstring>
         <name>compute_chain_id</name>
+        <qualifiedname>graphene::chain::genesis_state_type::compute_chain_id</qualifiedname>
         <briefdescription>
         </briefdescription>
         <detaileddescription>
@@ -205,6 +219,7 @@
         <definition>void graphene::chain::genesis_state_type::override_witness_signing_keys</definition>
         <argsstring>(const std::string &amp;new_key)</argsstring>
         <name>override_witness_signing_keys</name>
+        <qualifiedname>graphene::chain::genesis_state_type::override_witness_signing_keys</qualifiedname>
         <param>
           <type>const std::string &amp;</type>
           <declname>new_key</declname>
@@ -218,136 +233,136 @@
         </inbodydescription>
         <location file="libraries/chain/include/graphene/chain/genesis_state.hpp" line="129" column="9" bodyfile="libraries/chain/genesis_state.cpp" bodystart="37" bodyend="44"/>
       </memberdef>
-      </sectiondef>
+    </sectiondef>
     <briefdescription>
     </briefdescription>
     <detaileddescription>
     </detaileddescription>
     <collaborationgraph>
-      <node id="7">
-        <label>graphene::protocol::chain_parameters</label>
-        <link refid="structgraphene_1_1protocol_1_1chain__parameters"/>
-        <childnode refid="8" relation="usage">
-          <edgelabel>cashback_vesting_threshold</edgelabel>
-          <edgelabel>worker_budget_per_day</edgelabel>
-          <edgelabel>fee_liquidation_threshold</edgelabel>
-          <edgelabel>witness_pay_per_block</edgelabel>
-        </childnode>
-        <childnode refid="10" relation="usage">
-          <edgelabel>extensions</edgelabel>
-        </childnode>
-      </node>
-      <node id="14">
-        <label>fc::optional&lt; graphene::protocol::custom_authority_options_type &gt;</label>
-        <link refid="classfc_1_1optional"/>
-      </node>
-      <node id="15">
-        <label>vector&lt; graphene::chain::genesis_state_type::initial_account_type &gt;</label>
-      </node>
-      <node id="13">
-        <label>fc::optional&lt; graphene::protocol::htlc_options &gt;</label>
-        <link refid="classfc_1_1optional"/>
-      </node>
       <node id="5">
-        <label>vector&lt; graphene::chain::genesis_state_type::initial_witness_type &gt;</label>
-      </node>
-      <node id="9">
-        <label>fc::safe_base&lt; int64_t &gt;</label>
-        <link refid="structfc_1_1safe__base"/>
-      </node>
-      <node id="10">
         <label>graphene::protocol::extension&lt; graphene::protocol::chain_parameters::ext &gt;</label>
         <link refid="structgraphene_1_1protocol_1_1extension"/>
-        <childnode refid="11" relation="usage">
+        <childnode refid="6" relation="usage">
           <edgelabel>value</edgelabel>
         </childnode>
       </node>
-      <node id="8">
-        <label>fc::safe&lt; int64_t &gt;</label>
-        <link refid="structfc_1_1safe"/>
-        <childnode refid="9" relation="public-inheritance">
-        </childnode>
-      </node>
-      <node id="4">
-        <label>vector&lt; graphene::chain::genesis_state_type::initial_committee_member_type &gt;</label>
-      </node>
-      <node id="16">
-        <label>fc::sha256</label>
-        <link refid="classfc_1_1sha256"/>
+      <node id="3">
+        <label>fc::safe_base&lt; T, &gt;</label>
+        <link refid="structfc_1_1safe__base"/>
       </node>
       <node id="18">
-        <label>vector&lt; graphene::chain::genesis_state_type::initial_asset_type &gt;</label>
-      </node>
-      <node id="3">
-        <label>vector&lt; graphene::chain::genesis_state_type::initial_balance_type &gt;</label>
+        <label>fc::sha256</label>
+        <link refid="classfc_1_1sha256"/>
       </node>
       <node id="1">
         <label>graphene::chain::genesis_state_type</label>
         <link refid="structgraphene_1_1chain_1_1genesis__state__type"/>
         <childnode refid="2" relation="usage">
-          <edgelabel>immutable_parameters</edgelabel>
-        </childnode>
-        <childnode refid="3" relation="usage">
-          <edgelabel>initial_balances</edgelabel>
-        </childnode>
-        <childnode refid="4" relation="usage">
-          <edgelabel>initial_committee_candidates</edgelabel>
-        </childnode>
-        <childnode refid="5" relation="usage">
-          <edgelabel>initial_witness_candidates</edgelabel>
-        </childnode>
-        <childnode refid="6" relation="usage">
-          <edgelabel>initial_vesting_balances</edgelabel>
-        </childnode>
-        <childnode refid="7" relation="usage">
-          <edgelabel>initial_parameters</edgelabel>
-        </childnode>
-        <childnode refid="15" relation="usage">
-          <edgelabel>initial_accounts</edgelabel>
-        </childnode>
-        <childnode refid="8" relation="usage">
           <edgelabel>max_core_supply</edgelabel>
         </childnode>
+        <childnode refid="4" relation="usage">
+          <edgelabel>initial_parameters</edgelabel>
+        </childnode>
+        <childnode refid="10" relation="usage">
+          <edgelabel>immutable_parameters</edgelabel>
+        </childnode>
+        <childnode refid="11" relation="usage">
+          <edgelabel>initial_accounts</edgelabel>
+        </childnode>
+        <childnode refid="12" relation="usage">
+          <edgelabel>initial_assets</edgelabel>
+        </childnode>
+        <childnode refid="13" relation="usage">
+          <edgelabel>initial_balances</edgelabel>
+        </childnode>
+        <childnode refid="14" relation="usage">
+          <edgelabel>initial_vesting_balances</edgelabel>
+        </childnode>
+        <childnode refid="15" relation="usage">
+          <edgelabel>initial_witness_candidates</edgelabel>
+        </childnode>
         <childnode refid="16" relation="usage">
-          <edgelabel>initial_chain_id</edgelabel>
+          <edgelabel>initial_committee_candidates</edgelabel>
         </childnode>
         <childnode refid="17" relation="usage">
           <edgelabel>initial_worker_candidates</edgelabel>
         </childnode>
         <childnode refid="18" relation="usage">
-          <edgelabel>initial_assets</edgelabel>
+          <edgelabel>initial_chain_id</edgelabel>
         </childnode>
       </node>
-      <node id="11">
-        <label>graphene::protocol::chain_parameters::ext</label>
-        <link refid="structgraphene_1_1protocol_1_1chain__parameters_1_1ext"/>
-        <childnode refid="12" relation="usage">
-          <edgelabel>market_fee_network_percent</edgelabel>
-          <edgelabel>maker_fee_discount_percent</edgelabel>
-        </childnode>
-        <childnode refid="13" relation="usage">
-          <edgelabel>updatable_htlc_options</edgelabel>
-        </childnode>
-        <childnode refid="14" relation="usage">
-          <edgelabel>custom_authority_options</edgelabel>
-        </childnode>
-      </node>
-      <node id="2">
+      <node id="10">
         <label>graphene::chain::immutable_chain_parameters</label>
         <link refid="structgraphene_1_1chain_1_1immutable__chain__parameters"/>
       </node>
-      <node id="12">
+      <node id="4">
+        <label>graphene::protocol::chain_parameters</label>
+        <link refid="structgraphene_1_1protocol_1_1chain__parameters"/>
+        <childnode refid="2" relation="usage">
+          <edgelabel>cashback_vesting_threshold</edgelabel>
+          <edgelabel>fee_liquidation_threshold</edgelabel>
+          <edgelabel>witness_pay_per_block</edgelabel>
+          <edgelabel>worker_budget_per_day</edgelabel>
+        </childnode>
+        <childnode refid="5" relation="usage">
+          <edgelabel>extensions</edgelabel>
+        </childnode>
+      </node>
+      <node id="6">
+        <label>graphene::protocol::chain_parameters::ext</label>
+        <link refid="structgraphene_1_1protocol_1_1chain__parameters_1_1ext"/>
+        <childnode refid="7" relation="usage">
+          <edgelabel>updatable_htlc_options</edgelabel>
+        </childnode>
+        <childnode refid="8" relation="usage">
+          <edgelabel>custom_authority_options</edgelabel>
+        </childnode>
+        <childnode refid="9" relation="usage">
+          <edgelabel>maker_fee_discount_percent</edgelabel>
+          <edgelabel>market_fee_network_percent</edgelabel>
+        </childnode>
+      </node>
+      <node id="8">
+        <label>fc::optional&lt; graphene::protocol::custom_authority_options_type &gt;</label>
+        <link refid="classfc_1_1optional"/>
+      </node>
+      <node id="7">
+        <label>fc::optional&lt; graphene::protocol::htlc_options &gt;</label>
+        <link refid="classfc_1_1optional"/>
+      </node>
+      <node id="9">
         <label>fc::optional&lt; uint16_t &gt;</label>
         <link refid="classfc_1_1optional"/>
+      </node>
+      <node id="2">
+        <label>fc::safe&lt; int64_t &gt;</label>
+        <link refid="structfc_1_1safe"/>
+        <childnode refid="3" relation="public-inheritance">
+        </childnode>
+      </node>
+      <node id="11">
+        <label>vector&lt; graphene::chain::genesis_state_type::initial_account_type &gt;</label>
+      </node>
+      <node id="12">
+        <label>vector&lt; graphene::chain::genesis_state_type::initial_asset_type &gt;</label>
+      </node>
+      <node id="13">
+        <label>vector&lt; graphene::chain::genesis_state_type::initial_balance_type &gt;</label>
+      </node>
+      <node id="16">
+        <label>vector&lt; graphene::chain::genesis_state_type::initial_committee_member_type &gt;</label>
+      </node>
+      <node id="14">
+        <label>vector&lt; graphene::chain::genesis_state_type::initial_vesting_balance_type &gt;</label>
+      </node>
+      <node id="15">
+        <label>vector&lt; graphene::chain::genesis_state_type::initial_witness_type &gt;</label>
       </node>
       <node id="17">
         <label>vector&lt; graphene::chain::genesis_state_type::initial_worker_type &gt;</label>
       </node>
-      <node id="6">
-        <label>vector&lt; graphene::chain::genesis_state_type::initial_vesting_balance_type &gt;</label>
-      </node>
     </collaborationgraph>
-    <location file="libraries/chain/include/graphene/chain/genesis_state.hpp" line="40" column="25" bodyfile="libraries/chain/include/graphene/chain/genesis_state.hpp" bodystart="40" bodyend="131"/>
+    <location file="libraries/chain/include/graphene/chain/genesis_state.hpp" line="40" column="1" bodyfile="libraries/chain/include/graphene/chain/genesis_state.hpp" bodystart="40" bodyend="131"/>
     <listofallmembers>
       <member refid="structgraphene_1_1chain_1_1genesis__state__type_1a1212f7780e4dd0f749e59bcdf9149a96" prot="public" virt="non-virtual"><scope>graphene::chain::genesis_state_type</scope><name>compute_chain_id</name></member>
       <member refid="structgraphene_1_1chain_1_1genesis__state__type_1aabe55e6545f84f58db331d10c4825b1f" prot="public" virt="non-virtual"><scope>graphene::chain::genesis_state_type</scope><name>immutable_parameters</name></member>

@@ -1,15 +1,16 @@
 <?xml version='1.0' encoding='UTF-8' standalone='no'?>
-<doxygen xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="compound.xsd" version="1.8.17">
+<doxygen xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="compound.xsd" version="1.9.8" xml:lang="en-US">
   <compounddef id="structgraphene_1_1net_1_1hello__message" kind="struct" language="C++" prot="public">
     <compoundname>graphene::net::hello_message</compoundname>
     <includes refid="core__messages_8hpp" local="no">core_messages.hpp</includes>
-      <sectiondef kind="public-static-attrib">
+    <sectiondef kind="public-static-attrib">
       <memberdef kind="variable" id="structgraphene_1_1net_1_1hello__message_1a6ab9235eac915dab466114e9a22baa63" prot="public" static="yes" mutable="no">
         <type>const <ref refid="namespacegraphene_1_1net_1ae369e2f6008e2c298de0e7542501a754" kindref="member">core_message_type_enum</ref></type>
         <definition>const core_message_type_enum graphene::net::hello_message::type</definition>
         <argsstring></argsstring>
         <name>type</name>
-        <initializer>= core_message_type_enum::hello_message_type</initializer>
+        <qualifiedname>graphene::net::hello_message::type</qualifiedname>
+        <initializer>= <ref refid="namespacegraphene_1_1net_1ae369e2f6008e2c298de0e7542501a754a3e27747cc75861493774ff1680ea48f4" kindref="member">core_message_type_enum::hello_message_type</ref></initializer>
         <briefdescription>
         </briefdescription>
         <detaileddescription>
@@ -18,13 +19,14 @@
         </inbodydescription>
         <location file="libraries/net/include/graphene/net/core_messages.hpp" line="191" column="41" bodyfile="libraries/net/include/graphene/net/core_messages.hpp" bodystart="191" bodyend="-1"/>
       </memberdef>
-      </sectiondef>
-      <sectiondef kind="public-attrib">
+    </sectiondef>
+    <sectiondef kind="public-attrib">
       <memberdef kind="variable" id="structgraphene_1_1net_1_1hello__message_1a67dc9a33751032f7052f5d28a35516df" prot="public" static="no" mutable="no">
         <type>std::string</type>
         <definition>std::string graphene::net::hello_message::user_agent</definition>
         <argsstring></argsstring>
         <name>user_agent</name>
+        <qualifiedname>graphene::net::hello_message::user_agent</qualifiedname>
         <briefdescription>
         </briefdescription>
         <detaileddescription>
@@ -38,6 +40,7 @@
         <definition>uint32_t graphene::net::hello_message::core_protocol_version</definition>
         <argsstring></argsstring>
         <name>core_protocol_version</name>
+        <qualifiedname>graphene::net::hello_message::core_protocol_version</qualifiedname>
         <briefdescription>
         </briefdescription>
         <detaileddescription>
@@ -51,6 +54,7 @@
         <definition>fc::ip::address graphene::net::hello_message::inbound_address</definition>
         <argsstring></argsstring>
         <name>inbound_address</name>
+        <qualifiedname>graphene::net::hello_message::inbound_address</qualifiedname>
         <briefdescription>
         </briefdescription>
         <detaileddescription>
@@ -64,6 +68,7 @@
         <definition>uint16_t graphene::net::hello_message::inbound_port</definition>
         <argsstring></argsstring>
         <name>inbound_port</name>
+        <qualifiedname>graphene::net::hello_message::inbound_port</qualifiedname>
         <briefdescription>
         </briefdescription>
         <detaileddescription>
@@ -77,6 +82,7 @@
         <definition>uint16_t graphene::net::hello_message::outbound_port</definition>
         <argsstring></argsstring>
         <name>outbound_port</name>
+        <qualifiedname>graphene::net::hello_message::outbound_port</qualifiedname>
         <briefdescription>
         </briefdescription>
         <detaileddescription>
@@ -90,6 +96,7 @@
         <definition>node_id_t graphene::net::hello_message::node_public_key</definition>
         <argsstring></argsstring>
         <name>node_public_key</name>
+        <qualifiedname>graphene::net::hello_message::node_public_key</qualifiedname>
         <briefdescription>
         </briefdescription>
         <detaileddescription>
@@ -103,6 +110,7 @@
         <definition>fc::ecc::compact_signature graphene::net::hello_message::signed_shared_secret</definition>
         <argsstring></argsstring>
         <name>signed_shared_secret</name>
+        <qualifiedname>graphene::net::hello_message::signed_shared_secret</qualifiedname>
         <briefdescription>
         </briefdescription>
         <detaileddescription>
@@ -116,6 +124,7 @@
         <definition>fc::sha256 graphene::net::hello_message::chain_id</definition>
         <argsstring></argsstring>
         <name>chain_id</name>
+        <qualifiedname>graphene::net::hello_message::chain_id</qualifiedname>
         <briefdescription>
         </briefdescription>
         <detaileddescription>
@@ -129,6 +138,7 @@
         <definition>fc::variant_object graphene::net::hello_message::user_data</definition>
         <argsstring></argsstring>
         <name>user_data</name>
+        <qualifiedname>graphene::net::hello_message::user_data</qualifiedname>
         <briefdescription>
         </briefdescription>
         <detaileddescription>
@@ -137,13 +147,14 @@
         </inbodydescription>
         <location file="libraries/net/include/graphene/net/core_messages.hpp" line="201" column="32" bodyfile="libraries/net/include/graphene/net/core_messages.hpp" bodystart="201" bodyend="-1"/>
       </memberdef>
-      </sectiondef>
-      <sectiondef kind="public-func">
+    </sectiondef>
+    <sectiondef kind="public-func">
       <memberdef kind="function" id="structgraphene_1_1net_1_1hello__message_1a6ba54c70252a2b68830dd074ce243ebf" prot="public" static="no" const="no" explicit="no" inline="yes" virt="non-virtual">
         <type></type>
         <definition>graphene::net::hello_message::hello_message</definition>
         <argsstring>()</argsstring>
         <name>hello_message</name>
+        <qualifiedname>graphene::net::hello_message::hello_message</qualifiedname>
         <briefdescription>
         </briefdescription>
         <detaileddescription>
@@ -157,6 +168,7 @@
         <definition>graphene::net::hello_message::hello_message</definition>
         <argsstring>(const std::string &amp;user_agent, uint32_t core_protocol_version, const fc::ip::address &amp;inbound_address, uint16_t inbound_port, uint16_t outbound_port, const node_id_t &amp;node_public_key, const fc::ecc::compact_signature &amp;signed_shared_secret, const fc::sha256 &amp;chain_id_arg, const fc::variant_object &amp;user_data)</argsstring>
         <name>hello_message</name>
+        <qualifiedname>graphene::net::hello_message::hello_message</qualifiedname>
         <param>
           <type>const std::string &amp;</type>
           <declname>user_agent</declname>
@@ -201,52 +213,52 @@
         </inbodydescription>
         <location file="libraries/net/include/graphene/net/core_messages.hpp" line="204" column="5" bodyfile="libraries/net/include/graphene/net/core_messages.hpp" bodystart="204" bodyend="222"/>
       </memberdef>
-      </sectiondef>
+    </sectiondef>
     <briefdescription>
     </briefdescription>
     <detaileddescription>
     </detaileddescription>
     <collaborationgraph>
+      <node id="3">
+        <label>fc::ip::address</label>
+        <link refid="classfc_1_1ip_1_1address"/>
+      </node>
+      <node id="5">
+        <label>fc::sha256</label>
+        <link refid="classfc_1_1sha256"/>
+      </node>
+      <node id="6">
+        <label>fc::variant_object</label>
+        <link refid="classfc_1_1variant__object"/>
+      </node>
+      <node id="4">
+        <label>fc::zero_initialized_array&lt; T, N &gt;</label>
+        <link refid="classfc_1_1zero__initialized__array"/>
+      </node>
       <node id="1">
         <label>graphene::net::hello_message</label>
         <link refid="structgraphene_1_1net_1_1hello__message"/>
         <childnode refid="2" relation="usage">
-          <edgelabel>inbound_address</edgelabel>
-        </childnode>
-        <childnode refid="3" relation="usage">
-          <edgelabel>node_public_key</edgelabel>
-        </childnode>
-        <childnode refid="4" relation="usage">
-          <edgelabel>user_data</edgelabel>
-        </childnode>
-        <childnode refid="5" relation="usage">
           <edgelabel>user_agent</edgelabel>
         </childnode>
-        <childnode refid="6" relation="usage">
+        <childnode refid="3" relation="usage">
+          <edgelabel>inbound_address</edgelabel>
+        </childnode>
+        <childnode refid="4" relation="usage">
+          <edgelabel>node_public_key</edgelabel>
+        </childnode>
+        <childnode refid="5" relation="usage">
           <edgelabel>chain_id</edgelabel>
         </childnode>
-      </node>
-      <node id="5">
-        <label>string</label>
-      </node>
-      <node id="6">
-        <label>fc::sha256</label>
-        <link refid="classfc_1_1sha256"/>
-      </node>
-      <node id="4">
-        <label>fc::variant_object</label>
-        <link refid="classfc_1_1variant__object"/>
+        <childnode refid="6" relation="usage">
+          <edgelabel>user_data</edgelabel>
+        </childnode>
       </node>
       <node id="2">
-        <label>fc::ip::address</label>
-        <link refid="classfc_1_1ip_1_1address"/>
-      </node>
-      <node id="3">
-        <label>fc::zero_initialized_array&lt; T, N &gt;</label>
-        <link refid="classfc_1_1zero__initialized__array"/>
+        <label>string</label>
       </node>
     </collaborationgraph>
-    <location file="libraries/net/include/graphene/net/core_messages.hpp" line="190" column="1" bodyfile="libraries/net/include/graphene/net/core_messages.hpp" bodystart="189" bodyend="223"/>
+    <location file="libraries/net/include/graphene/net/core_messages.hpp" line="189" column="3" bodyfile="libraries/net/include/graphene/net/core_messages.hpp" bodystart="190" bodyend="223"/>
     <listofallmembers>
       <member refid="structgraphene_1_1net_1_1hello__message_1a4e830de3c379a07838abf4ecf93dcc28" prot="public" virt="non-virtual"><scope>graphene::net::hello_message</scope><name>chain_id</name></member>
       <member refid="structgraphene_1_1net_1_1hello__message_1add7c05cd0a48e891c542e275109f92c5" prot="public" virt="non-virtual"><scope>graphene::net::hello_message</scope><name>core_protocol_version</name></member>

@@ -1,16 +1,17 @@
 <?xml version='1.0' encoding='UTF-8' standalone='no'?>
-<doxygen xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="compound.xsd" version="1.8.17">
+<doxygen xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="compound.xsd" version="1.9.8" xml:lang="en-US">
   <compounddef id="structgraphene_1_1protocol_1_1samet__fund__delete__operation" kind="struct" language="C++" prot="public">
     <compoundname>graphene::protocol::samet_fund_delete_operation</compoundname>
     <basecompoundref refid="structgraphene_1_1protocol_1_1base__operation" prot="public" virt="non-virtual">graphene::protocol::base_operation</basecompoundref>
     <includes refid="samet__fund_8hpp" local="no">samet_fund.hpp</includes>
     <innerclass refid="structgraphene_1_1protocol_1_1samet__fund__delete__operation_1_1fee__params__t" prot="public">graphene::protocol::samet_fund_delete_operation::fee_params_t</innerclass>
-      <sectiondef kind="public-attrib">
+    <sectiondef kind="public-attrib">
       <memberdef kind="variable" id="structgraphene_1_1protocol_1_1samet__fund__delete__operation_1a0e8d526a84ddc996a67fe519ac931ccf" prot="public" static="no" mutable="no">
         <type><ref refid="structgraphene_1_1protocol_1_1asset" kindref="compound">asset</ref></type>
         <definition>asset graphene::protocol::samet_fund_delete_operation::fee</definition>
         <argsstring></argsstring>
         <name>fee</name>
+        <qualifiedname>graphene::protocol::samet_fund_delete_operation::fee</qualifiedname>
         <briefdescription>
 <para>Operation fee. </para>
         </briefdescription>
@@ -25,6 +26,7 @@
         <definition>account_id_type graphene::protocol::samet_fund_delete_operation::owner_account</definition>
         <argsstring></argsstring>
         <name>owner_account</name>
+        <qualifiedname>graphene::protocol::samet_fund_delete_operation::owner_account</qualifiedname>
         <briefdescription>
 <para>The account who owns the SameT Fund object. </para>
         </briefdescription>
@@ -39,6 +41,7 @@
         <definition>samet_fund_id_type graphene::protocol::samet_fund_delete_operation::fund_id</definition>
         <argsstring></argsstring>
         <name>fund_id</name>
+        <qualifiedname>graphene::protocol::samet_fund_delete_operation::fund_id</qualifiedname>
         <briefdescription>
 <para>ID of the SameT Fund object. </para>
         </briefdescription>
@@ -53,6 +56,7 @@
         <definition>extensions_type graphene::protocol::samet_fund_delete_operation::extensions</definition>
         <argsstring></argsstring>
         <name>extensions</name>
+        <qualifiedname>graphene::protocol::samet_fund_delete_operation::extensions</qualifiedname>
         <briefdescription>
 <para>Unused. Reserved for future use. </para>
         </briefdescription>
@@ -62,13 +66,14 @@
         </inbodydescription>
         <location file="libraries/protocol/include/graphene/protocol/samet_fund.hpp" line="64" column="23" bodyfile="libraries/protocol/include/graphene/protocol/samet_fund.hpp" bodystart="64" bodyend="-1"/>
       </memberdef>
-      </sectiondef>
-      <sectiondef kind="public-func">
+    </sectiondef>
+    <sectiondef kind="public-func">
       <memberdef kind="function" id="structgraphene_1_1protocol_1_1samet__fund__delete__operation_1ad0236206db5f439d4a4d8d0fcb0d9230" prot="public" static="no" const="yes" explicit="no" inline="yes" virt="non-virtual">
         <type>account_id_type</type>
         <definition>account_id_type graphene::protocol::samet_fund_delete_operation::fee_payer</definition>
         <argsstring>() const</argsstring>
         <name>fee_payer</name>
+        <qualifiedname>graphene::protocol::samet_fund_delete_operation::fee_payer</qualifiedname>
         <briefdescription>
         </briefdescription>
         <detaileddescription>
@@ -82,6 +87,7 @@
         <definition>void graphene::protocol::samet_fund_delete_operation::validate</definition>
         <argsstring>() const override</argsstring>
         <name>validate</name>
+        <qualifiedname>graphene::protocol::samet_fund_delete_operation::validate</qualifiedname>
         <reimplements refid="structgraphene_1_1protocol_1_1base__operation_1a23d617a6fa0921d3f5b51dd5167e7a29">validate</reimplements>
         <briefdescription>
         </briefdescription>
@@ -91,28 +97,42 @@
         </inbodydescription>
         <location file="libraries/protocol/include/graphene/protocol/samet_fund.hpp" line="67" column="23" bodyfile="libraries/protocol/samet_fund.cpp" bodystart="36" bodyend="39"/>
       </memberdef>
-      </sectiondef>
+    </sectiondef>
     <briefdescription>
 <para>Delete a SameT Fund object. </para>
     </briefdescription>
     <detaileddescription>
     </detaileddescription>
     <inheritancegraph>
+      <node id="2">
+        <label>graphene::protocol::base_operation</label>
+        <link refid="structgraphene_1_1protocol_1_1base__operation"/>
+      </node>
       <node id="1">
         <label>graphene::protocol::samet_fund_delete_operation</label>
         <link refid="structgraphene_1_1protocol_1_1samet__fund__delete__operation"/>
         <childnode refid="2" relation="public-inheritance">
         </childnode>
       </node>
-      <node id="2">
-        <label>graphene::protocol::base_operation</label>
-        <link refid="structgraphene_1_1protocol_1_1base__operation"/>
-      </node>
     </inheritancegraph>
     <collaborationgraph>
       <node id="5">
-        <label>fc::safe_base&lt; int64_t &gt;</label>
+        <label>fc::safe_base&lt; T, &gt;</label>
         <link refid="structfc_1_1safe__base"/>
+      </node>
+      <node id="6">
+        <label>account_id_type</label>
+      </node>
+      <node id="3">
+        <label>graphene::protocol::asset</label>
+        <link refid="structgraphene_1_1protocol_1_1asset"/>
+        <childnode refid="4" relation="usage">
+          <edgelabel>amount</edgelabel>
+        </childnode>
+      </node>
+      <node id="2">
+        <label>graphene::protocol::base_operation</label>
+        <link refid="structgraphene_1_1protocol_1_1base__operation"/>
       </node>
       <node id="1">
         <label>graphene::protocol::samet_fund_delete_operation</label>
@@ -126,28 +146,14 @@
           <edgelabel>owner_account</edgelabel>
         </childnode>
       </node>
-      <node id="6">
-        <label>account_id_type</label>
-      </node>
       <node id="4">
         <label>fc::safe&lt; int64_t &gt;</label>
         <link refid="structfc_1_1safe"/>
         <childnode refid="5" relation="public-inheritance">
         </childnode>
       </node>
-      <node id="2">
-        <label>graphene::protocol::base_operation</label>
-        <link refid="structgraphene_1_1protocol_1_1base__operation"/>
-      </node>
-      <node id="3">
-        <label>graphene::protocol::asset</label>
-        <link refid="structgraphene_1_1protocol_1_1asset"/>
-        <childnode refid="4" relation="usage">
-          <edgelabel>amount</edgelabel>
-        </childnode>
-      </node>
     </collaborationgraph>
-    <location file="libraries/protocol/include/graphene/protocol/samet_fund.hpp" line="57" column="1" bodyfile="libraries/protocol/include/graphene/protocol/samet_fund.hpp" bodystart="56" bodyend="68"/>
+    <location file="libraries/protocol/include/graphene/protocol/samet_fund.hpp" line="56" column="4" bodyfile="libraries/protocol/include/graphene/protocol/samet_fund.hpp" bodystart="57" bodyend="68"/>
     <listofallmembers>
       <member refid="structgraphene_1_1protocol_1_1base__operation_1aaccb0fa71ee529cf62324baaa99988fe" prot="public" virt="non-virtual"><scope>graphene::protocol::samet_fund_delete_operation</scope><name>calculate_data_fee</name></member>
       <member refid="structgraphene_1_1protocol_1_1base__operation_1a0be44badcee9a648413eb906dac1d3b3" prot="public" virt="non-virtual"><scope>graphene::protocol::samet_fund_delete_operation</scope><name>calculate_fee</name></member>

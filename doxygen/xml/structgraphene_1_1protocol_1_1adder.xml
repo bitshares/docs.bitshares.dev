@@ -1,13 +1,14 @@
 <?xml version='1.0' encoding='UTF-8' standalone='no'?>
-<doxygen xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="compound.xsd" version="1.8.17">
+<doxygen xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="compound.xsd" version="1.9.8" xml:lang="en-US">
   <compounddef id="structgraphene_1_1protocol_1_1adder" kind="struct" language="C++" prot="public">
     <compoundname>graphene::protocol::adder</compoundname>
-      <sectiondef kind="public-attrib">
+    <sectiondef kind="public-attrib">
       <memberdef kind="variable" id="structgraphene_1_1protocol_1_1adder_1aab6883486c50423c00329c9400862e1a" prot="public" static="no" mutable="no">
         <type>size_t</type>
         <definition>size_t graphene::protocol::adder::sum</definition>
         <argsstring></argsstring>
         <name>sum</name>
+        <qualifiedname>graphene::protocol::adder::sum</qualifiedname>
         <initializer>= 0</initializer>
         <briefdescription>
         </briefdescription>
@@ -17,13 +18,14 @@
         </inbodydescription>
         <location file="libraries/protocol/restriction.cpp" line="30" column="11" bodyfile="libraries/protocol/restriction.cpp" bodystart="30" bodyend="-1"/>
       </memberdef>
-      </sectiondef>
-      <sectiondef kind="public-func">
+    </sectiondef>
+    <sectiondef kind="public-func">
       <memberdef kind="function" id="structgraphene_1_1protocol_1_1adder_1af45ab26204fb312ec98c58b207b677e7" prot="public" static="no" const="no" explicit="no" inline="yes" virt="non-virtual">
         <type>void</type>
         <definition>void graphene::protocol::adder::operator()</definition>
         <argsstring>(const restriction &amp;r)</argsstring>
         <name>operator()</name>
+        <qualifiedname>graphene::protocol::adder::operator()</qualifiedname>
         <param>
           <type>const <ref refid="structgraphene_1_1protocol_1_1restriction" kindref="compound">restriction</ref> &amp;</type>
           <declname>r</declname>
@@ -41,6 +43,7 @@
         <definition>void graphene::protocol::adder::operator()</definition>
         <argsstring>(const vector&lt; restriction &gt; &amp;r)</argsstring>
         <name>operator()</name>
+        <qualifiedname>graphene::protocol::adder::operator()</qualifiedname>
         <param>
           <type>const vector&lt; <ref refid="structgraphene_1_1protocol_1_1restriction" kindref="compound">restriction</ref> &gt; &amp;</type>
           <declname>r</declname>
@@ -53,15 +56,12 @@
         </inbodydescription>
         <location file="libraries/protocol/restriction.cpp" line="32" column="9" bodyfile="libraries/protocol/restriction.cpp" bodystart="32" bodyend="32"/>
       </memberdef>
-      </sectiondef>
+    </sectiondef>
     <briefdescription>
     </briefdescription>
     <detaileddescription>
     </detaileddescription>
     <collaborationgraph>
-      <node id="2">
-        <label>size_t</label>
-      </node>
       <node id="1">
         <label>graphene::protocol::adder</label>
         <link refid="structgraphene_1_1protocol_1_1adder"/>
@@ -69,8 +69,11 @@
           <edgelabel>sum</edgelabel>
         </childnode>
       </node>
+      <node id="2">
+        <label>size_t</label>
+      </node>
     </collaborationgraph>
-    <location file="libraries/protocol/restriction.cpp" line="29" column="12" bodyfile="libraries/protocol/restriction.cpp" bodystart="29" bodyend="33"/>
+    <location file="libraries/protocol/restriction.cpp" line="29" column="1" bodyfile="libraries/protocol/restriction.cpp" bodystart="29" bodyend="33"/>
     <listofallmembers>
       <member refid="structgraphene_1_1protocol_1_1adder_1af45ab26204fb312ec98c58b207b677e7" prot="public" virt="non-virtual"><scope>graphene::protocol::adder</scope><name>operator()</name></member>
       <member refid="structgraphene_1_1protocol_1_1adder_1a5512e3314cf0cc264ffee9359cecb307" prot="public" virt="non-virtual"><scope>graphene::protocol::adder</scope><name>operator()</name></member>

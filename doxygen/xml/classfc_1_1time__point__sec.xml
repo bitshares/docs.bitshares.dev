@@ -1,14 +1,15 @@
 <?xml version='1.0' encoding='UTF-8' standalone='no'?>
-<doxygen xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="compound.xsd" version="1.8.17">
+<doxygen xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="compound.xsd" version="1.9.8" xml:lang="en-US">
   <compounddef id="classfc_1_1time__point__sec" kind="class" language="C++" prot="public">
     <compoundname>fc::time_point_sec</compoundname>
     <includes refid="time_8hpp" local="no">time.hpp</includes>
-      <sectiondef kind="private-attrib">
+    <sectiondef kind="private-attrib">
       <memberdef kind="variable" id="classfc_1_1time__point__sec_1a427c180f974aef671d4347b0ac20f423" prot="private" static="no" mutable="no">
         <type>uint32_t</type>
         <definition>uint32_t fc::time_point_sec::utc_seconds</definition>
         <argsstring></argsstring>
         <name>utc_seconds</name>
+        <qualifiedname>fc::time_point_sec::utc_seconds</qualifiedname>
         <briefdescription>
         </briefdescription>
         <detaileddescription>
@@ -17,13 +18,14 @@
         </inbodydescription>
         <location file="libraries/fc/include/fc/time.hpp" line="122" column="18" bodyfile="libraries/fc/include/fc/time.hpp" bodystart="122" bodyend="-1"/>
       </memberdef>
-      </sectiondef>
-      <sectiondef kind="public-func">
+    </sectiondef>
+    <sectiondef kind="public-func">
       <memberdef kind="function" id="classfc_1_1time__point__sec_1a9a17a734d82a4475f5d238d07241dd8f" prot="public" static="no" const="no" explicit="no" inline="yes" virt="non-virtual">
         <type></type>
         <definition>fc::time_point_sec::time_point_sec</definition>
         <argsstring>()</argsstring>
         <name>time_point_sec</name>
+        <qualifiedname>fc::time_point_sec::time_point_sec</qualifiedname>
         <briefdescription>
         </briefdescription>
         <detaileddescription>
@@ -37,6 +39,7 @@
         <definition>fc::time_point_sec::time_point_sec</definition>
         <argsstring>(uint32_t seconds)</argsstring>
         <name>time_point_sec</name>
+        <qualifiedname>fc::time_point_sec::time_point_sec</qualifiedname>
         <param>
           <type>uint32_t</type>
           <declname>seconds</declname>
@@ -54,6 +57,7 @@
         <definition>fc::time_point_sec::time_point_sec</definition>
         <argsstring>(const time_point &amp;t)</argsstring>
         <name>time_point_sec</name>
+        <qualifiedname>fc::time_point_sec::time_point_sec</qualifiedname>
         <param>
           <type>const <ref refid="classfc_1_1time__point" kindref="compound">time_point</ref> &amp;</type>
           <declname>t</declname>
@@ -71,6 +75,7 @@
         <definition>fc::time_point_sec::operator time_point</definition>
         <argsstring>() const</argsstring>
         <name>operator time_point</name>
+        <qualifiedname>fc::time_point_sec::operator time_point</qualifiedname>
         <briefdescription>
         </briefdescription>
         <detaileddescription>
@@ -84,6 +89,7 @@
         <definition>uint32_t fc::time_point_sec::sec_since_epoch</definition>
         <argsstring>() const</argsstring>
         <name>sec_since_epoch</name>
+        <qualifiedname>fc::time_point_sec::sec_since_epoch</qualifiedname>
         <briefdescription>
         </briefdescription>
         <detaileddescription>
@@ -97,6 +103,7 @@
         <definition>time_point_sec fc::time_point_sec::operator=</definition>
         <argsstring>(const fc::time_point &amp;t)</argsstring>
         <name>operator=</name>
+        <qualifiedname>fc::time_point_sec::operator=</qualifiedname>
         <param>
           <type>const <ref refid="classfc_1_1time__point" kindref="compound">fc::time_point</ref> &amp;</type>
           <declname>t</declname>
@@ -109,11 +116,12 @@
         </inbodydescription>
         <location file="libraries/fc/include/fc/time.hpp" line="92" column="24" bodyfile="libraries/fc/include/fc/time.hpp" bodystart="92" bodyend="96"/>
       </memberdef>
-      <memberdef kind="function" id="classfc_1_1time__point__sec_1a3bfad5ac28831576796cb103a3554abe" prot="public" static="no" const="no" explicit="no" inline="yes" virt="non-virtual">
+      <memberdef kind="function" id="classfc_1_1time__point__sec_1afd674587bd0c7b9642e9facdadf08218" prot="public" static="no" const="no" explicit="no" inline="yes" virt="non-virtual">
         <type><ref refid="classfc_1_1time__point__sec" kindref="compound">time_point_sec</ref> &amp;</type>
-        <definition>time_point_sec&amp; fc::time_point_sec::operator+=</definition>
+        <definition>time_point_sec &amp; fc::time_point_sec::operator+=</definition>
         <argsstring>(uint32_t m)</argsstring>
         <name>operator+=</name>
+        <qualifiedname>fc::time_point_sec::operator+=</qualifiedname>
         <param>
           <type>uint32_t</type>
           <declname>m</declname>
@@ -126,11 +134,12 @@
         </inbodydescription>
         <location file="libraries/fc/include/fc/time.hpp" line="103" column="25" bodyfile="libraries/fc/include/fc/time.hpp" bodystart="103" bodyend="103"/>
       </memberdef>
-      <memberdef kind="function" id="classfc_1_1time__point__sec_1a2d1a748a9204795fb65ddf505fb81338" prot="public" static="no" const="no" explicit="no" inline="yes" virt="non-virtual">
+      <memberdef kind="function" id="classfc_1_1time__point__sec_1a6ae401d9b1ef80a6e5c2685afd610286" prot="public" static="no" const="no" explicit="no" inline="yes" virt="non-virtual">
         <type><ref refid="classfc_1_1time__point__sec" kindref="compound">time_point_sec</ref> &amp;</type>
-        <definition>time_point_sec&amp; fc::time_point_sec::operator+=</definition>
+        <definition>time_point_sec &amp; fc::time_point_sec::operator+=</definition>
         <argsstring>(microseconds m)</argsstring>
         <name>operator+=</name>
+        <qualifiedname>fc::time_point_sec::operator+=</qualifiedname>
         <param>
           <type><ref refid="classfc_1_1microseconds" kindref="compound">microseconds</ref></type>
           <declname>m</declname>
@@ -143,11 +152,12 @@
         </inbodydescription>
         <location file="libraries/fc/include/fc/time.hpp" line="104" column="25" bodyfile="libraries/fc/include/fc/time.hpp" bodystart="104" bodyend="104"/>
       </memberdef>
-      <memberdef kind="function" id="classfc_1_1time__point__sec_1a91ec1c14f3ca1d6ff920f58aff9142ed" prot="public" static="no" const="no" explicit="no" inline="yes" virt="non-virtual">
+      <memberdef kind="function" id="classfc_1_1time__point__sec_1a5c54610a3448dd421a4d67add1c7e7a0" prot="public" static="no" const="no" explicit="no" inline="yes" virt="non-virtual">
         <type><ref refid="classfc_1_1time__point__sec" kindref="compound">time_point_sec</ref> &amp;</type>
-        <definition>time_point_sec&amp; fc::time_point_sec::operator-=</definition>
+        <definition>time_point_sec &amp; fc::time_point_sec::operator-=</definition>
         <argsstring>(uint32_t m)</argsstring>
         <name>operator-=</name>
+        <qualifiedname>fc::time_point_sec::operator-=</qualifiedname>
         <param>
           <type>uint32_t</type>
           <declname>m</declname>
@@ -160,11 +170,12 @@
         </inbodydescription>
         <location file="libraries/fc/include/fc/time.hpp" line="105" column="25" bodyfile="libraries/fc/include/fc/time.hpp" bodystart="105" bodyend="105"/>
       </memberdef>
-      <memberdef kind="function" id="classfc_1_1time__point__sec_1aedde881c34001b77d56113a122664a8c" prot="public" static="no" const="no" explicit="no" inline="yes" virt="non-virtual">
+      <memberdef kind="function" id="classfc_1_1time__point__sec_1a7cb3d244d56eac47fc26d1504d1a691c" prot="public" static="no" const="no" explicit="no" inline="yes" virt="non-virtual">
         <type><ref refid="classfc_1_1time__point__sec" kindref="compound">time_point_sec</ref> &amp;</type>
-        <definition>time_point_sec&amp; fc::time_point_sec::operator-=</definition>
+        <definition>time_point_sec &amp; fc::time_point_sec::operator-=</definition>
         <argsstring>(microseconds m)</argsstring>
         <name>operator-=</name>
+        <qualifiedname>fc::time_point_sec::operator-=</qualifiedname>
         <param>
           <type><ref refid="classfc_1_1microseconds" kindref="compound">microseconds</ref></type>
           <declname>m</declname>
@@ -182,6 +193,7 @@
         <definition>time_point_sec fc::time_point_sec::operator+</definition>
         <argsstring>(uint32_t offset) const</argsstring>
         <name>operator+</name>
+        <qualifiedname>fc::time_point_sec::operator+</qualifiedname>
         <param>
           <type>uint32_t</type>
           <declname>offset</declname>
@@ -199,6 +211,7 @@
         <definition>time_point_sec fc::time_point_sec::operator-</definition>
         <argsstring>(uint32_t offset) const</argsstring>
         <name>operator-</name>
+        <qualifiedname>fc::time_point_sec::operator-</qualifiedname>
         <param>
           <type>uint32_t</type>
           <declname>offset</declname>
@@ -216,6 +229,7 @@
         <definition>std::string fc::time_point_sec::to_non_delimited_iso_string</definition>
         <argsstring>() const</argsstring>
         <name>to_non_delimited_iso_string</name>
+        <qualifiedname>fc::time_point_sec::to_non_delimited_iso_string</qualifiedname>
         <briefdescription>
         </briefdescription>
         <detaileddescription>
@@ -229,6 +243,7 @@
         <definition>std::string fc::time_point_sec::to_iso_string</definition>
         <argsstring>() const</argsstring>
         <name>to_iso_string</name>
+        <qualifiedname>fc::time_point_sec::to_iso_string</qualifiedname>
         <briefdescription>
         </briefdescription>
         <detaileddescription>
@@ -242,6 +257,7 @@
         <definition>fc::time_point_sec::operator std::string</definition>
         <argsstring>() const</argsstring>
         <name>operator std::string</name>
+        <qualifiedname>fc::time_point_sec::string</qualifiedname>
         <briefdescription>
         </briefdescription>
         <detaileddescription>
@@ -250,13 +266,14 @@
         </inbodydescription>
         <location file="libraries/fc/include/fc/time.hpp" line="118" column="9" bodyfile="libraries/fc/src/time.cpp" bodystart="30" bodyend="33"/>
       </memberdef>
-      </sectiondef>
-      <sectiondef kind="public-static-func">
+    </sectiondef>
+    <sectiondef kind="public-static-func">
       <memberdef kind="function" id="classfc_1_1time__point__sec_1a45d3b7342e76cfb07ef1845d75b57a39" prot="public" static="yes" const="no" explicit="no" inline="yes" virt="non-virtual">
         <type><ref refid="classfc_1_1time__point__sec" kindref="compound">time_point_sec</ref></type>
         <definition>static time_point_sec fc::time_point_sec::maximum</definition>
         <argsstring>()</argsstring>
         <name>maximum</name>
+        <qualifiedname>fc::time_point_sec::maximum</qualifiedname>
         <briefdescription>
         </briefdescription>
         <detaileddescription>
@@ -270,6 +287,7 @@
         <definition>static time_point_sec fc::time_point_sec::min</definition>
         <argsstring>()</argsstring>
         <name>min</name>
+        <qualifiedname>fc::time_point_sec::min</qualifiedname>
         <briefdescription>
         </briefdescription>
         <detaileddescription>
@@ -283,6 +301,7 @@
         <definition>time_point_sec fc::time_point_sec::from_iso_string</definition>
         <argsstring>(const std::string &amp;s)</argsstring>
         <name>from_iso_string</name>
+        <qualifiedname>fc::time_point_sec::from_iso_string</qualifiedname>
         <param>
           <type>const std::string &amp;</type>
           <declname>s</declname>
@@ -295,13 +314,14 @@
         </inbodydescription>
         <location file="libraries/fc/include/fc/time.hpp" line="119" column="31" bodyfile="libraries/fc/src/time.cpp" bodystart="35" bodyend="44"/>
       </memberdef>
-      </sectiondef>
-      <sectiondef kind="friend">
+    </sectiondef>
+    <sectiondef kind="friend">
       <memberdef kind="friend" id="classfc_1_1time__point__sec_1adf55a60cc15afb538eb8d5bf3a838b35" prot="public" static="no" const="no" explicit="no" inline="yes" virt="non-virtual">
-        <type>friend bool</type>
+        <type>bool</type>
         <definition>bool operator&lt;</definition>
         <argsstring>(const time_point_sec &amp;a, const time_point_sec &amp;b)</argsstring>
         <name>operator&lt;</name>
+        <qualifiedname>fc::time_point_sec::operator&lt;</qualifiedname>
         <param>
           <type>const <ref refid="classfc_1_1time__point__sec" kindref="compound">time_point_sec</ref> &amp;</type>
           <declname>a</declname>
@@ -319,10 +339,11 @@
         <location file="libraries/fc/include/fc/time.hpp" line="97" column="16" bodyfile="libraries/fc/include/fc/time.hpp" bodystart="97" bodyend="97"/>
       </memberdef>
       <memberdef kind="friend" id="classfc_1_1time__point__sec_1aaaeb236eab5e19e5657e60b73c92e6c1" prot="public" static="no" const="no" explicit="no" inline="yes" virt="non-virtual">
-        <type>friend bool</type>
+        <type>bool</type>
         <definition>bool operator&gt;</definition>
         <argsstring>(const time_point_sec &amp;a, const time_point_sec &amp;b)</argsstring>
         <name>operator&gt;</name>
+        <qualifiedname>fc::time_point_sec::operator&gt;</qualifiedname>
         <param>
           <type>const <ref refid="classfc_1_1time__point__sec" kindref="compound">time_point_sec</ref> &amp;</type>
           <declname>a</declname>
@@ -340,10 +361,11 @@
         <location file="libraries/fc/include/fc/time.hpp" line="98" column="26" bodyfile="libraries/fc/include/fc/time.hpp" bodystart="98" bodyend="98"/>
       </memberdef>
       <memberdef kind="friend" id="classfc_1_1time__point__sec_1a2ad8fce220805a5529f16e6ac1698728" prot="public" static="no" const="no" explicit="no" inline="yes" virt="non-virtual">
-        <type>friend bool</type>
+        <type>bool</type>
         <definition>bool operator&lt;=</definition>
         <argsstring>(const time_point_sec &amp;a, const time_point_sec &amp;b)</argsstring>
         <name>operator&lt;=</name>
+        <qualifiedname>fc::time_point_sec::operator&lt;=</qualifiedname>
         <param>
           <type>const <ref refid="classfc_1_1time__point__sec" kindref="compound">time_point_sec</ref> &amp;</type>
           <declname>a</declname>
@@ -361,10 +383,11 @@
         <location file="libraries/fc/include/fc/time.hpp" line="99" column="16" bodyfile="libraries/fc/include/fc/time.hpp" bodystart="99" bodyend="99"/>
       </memberdef>
       <memberdef kind="friend" id="classfc_1_1time__point__sec_1a3e7839d4f7e9cc5a49d580b398b6ee5e" prot="public" static="no" const="no" explicit="no" inline="yes" virt="non-virtual">
-        <type>friend bool</type>
+        <type>bool</type>
         <definition>bool operator&gt;=</definition>
         <argsstring>(const time_point_sec &amp;a, const time_point_sec &amp;b)</argsstring>
         <name>operator&gt;=</name>
+        <qualifiedname>fc::time_point_sec::operator&gt;=</qualifiedname>
         <param>
           <type>const <ref refid="classfc_1_1time__point__sec" kindref="compound">time_point_sec</ref> &amp;</type>
           <declname>a</declname>
@@ -382,10 +405,11 @@
         <location file="libraries/fc/include/fc/time.hpp" line="100" column="26" bodyfile="libraries/fc/include/fc/time.hpp" bodystart="100" bodyend="100"/>
       </memberdef>
       <memberdef kind="friend" id="classfc_1_1time__point__sec_1ad97eba5244d2729349e69939e68fc939" prot="public" static="no" const="no" explicit="no" inline="yes" virt="non-virtual">
-        <type>friend bool</type>
+        <type>bool</type>
         <definition>bool operator==</definition>
         <argsstring>(const time_point_sec &amp;a, const time_point_sec &amp;b)</argsstring>
         <name>operator==</name>
+        <qualifiedname>fc::time_point_sec::operator==</qualifiedname>
         <param>
           <type>const <ref refid="classfc_1_1time__point__sec" kindref="compound">time_point_sec</ref> &amp;</type>
           <declname>a</declname>
@@ -403,10 +427,11 @@
         <location file="libraries/fc/include/fc/time.hpp" line="101" column="26" bodyfile="libraries/fc/include/fc/time.hpp" bodystart="101" bodyend="101"/>
       </memberdef>
       <memberdef kind="friend" id="classfc_1_1time__point__sec_1a9bbbbf540848bdf3829b810d542e8b4f" prot="public" static="no" const="no" explicit="no" inline="yes" virt="non-virtual">
-        <type>friend bool</type>
+        <type>bool</type>
         <definition>bool operator!=</definition>
         <argsstring>(const time_point_sec &amp;a, const time_point_sec &amp;b)</argsstring>
         <name>operator!=</name>
+        <qualifiedname>fc::time_point_sec::operator!=</qualifiedname>
         <param>
           <type>const <ref refid="classfc_1_1time__point__sec" kindref="compound">time_point_sec</ref> &amp;</type>
           <declname>a</declname>
@@ -424,10 +449,11 @@
         <location file="libraries/fc/include/fc/time.hpp" line="102" column="26" bodyfile="libraries/fc/include/fc/time.hpp" bodystart="102" bodyend="102"/>
       </memberdef>
       <memberdef kind="friend" id="classfc_1_1time__point__sec_1a33d1bd167b2e7986485b0979250b4b55" prot="public" static="no" const="no" explicit="no" inline="yes" virt="non-virtual">
-        <type>friend <ref refid="classfc_1_1time__point" kindref="compound">time_point</ref></type>
+        <type><ref refid="classfc_1_1time__point" kindref="compound">time_point</ref></type>
         <definition>time_point operator+</definition>
         <argsstring>(const time_point_sec &amp;t, const microseconds &amp;m)</argsstring>
         <name>operator+</name>
+        <qualifiedname>fc::time_point_sec::operator+</qualifiedname>
         <param>
           <type>const <ref refid="classfc_1_1time__point__sec" kindref="compound">time_point_sec</ref> &amp;</type>
           <declname>t</declname>
@@ -445,10 +471,11 @@
         <location file="libraries/fc/include/fc/time.hpp" line="110" column="29" bodyfile="libraries/fc/include/fc/time.hpp" bodystart="110" bodyend="110"/>
       </memberdef>
       <memberdef kind="friend" id="classfc_1_1time__point__sec_1ab0485dce4d4b0fc5813b33818ff03692" prot="public" static="no" const="no" explicit="no" inline="yes" virt="non-virtual">
-        <type>friend <ref refid="classfc_1_1time__point" kindref="compound">time_point</ref></type>
+        <type><ref refid="classfc_1_1time__point" kindref="compound">time_point</ref></type>
         <definition>time_point operator-</definition>
         <argsstring>(const time_point_sec &amp;t, const microseconds &amp;m)</argsstring>
         <name>operator-</name>
+        <qualifiedname>fc::time_point_sec::operator-</qualifiedname>
         <param>
           <type>const <ref refid="classfc_1_1time__point__sec" kindref="compound">time_point_sec</ref> &amp;</type>
           <declname>t</declname>
@@ -466,10 +493,11 @@
         <location file="libraries/fc/include/fc/time.hpp" line="111" column="29" bodyfile="libraries/fc/include/fc/time.hpp" bodystart="111" bodyend="111"/>
       </memberdef>
       <memberdef kind="friend" id="classfc_1_1time__point__sec_1a40c52d6b3551ec223d707d9ba128dc9b" prot="public" static="no" const="no" explicit="no" inline="yes" virt="non-virtual">
-        <type>friend <ref refid="classfc_1_1microseconds" kindref="compound">microseconds</ref></type>
+        <type><ref refid="classfc_1_1microseconds" kindref="compound">microseconds</ref></type>
         <definition>microseconds operator-</definition>
         <argsstring>(const time_point_sec &amp;t, const time_point_sec &amp;m)</argsstring>
         <name>operator-</name>
+        <qualifiedname>fc::time_point_sec::operator-</qualifiedname>
         <param>
           <type>const <ref refid="classfc_1_1time__point__sec" kindref="compound">time_point_sec</ref> &amp;</type>
           <declname>t</declname>
@@ -487,10 +515,11 @@
         <location file="libraries/fc/include/fc/time.hpp" line="112" column="29" bodyfile="libraries/fc/include/fc/time.hpp" bodystart="112" bodyend="112"/>
       </memberdef>
       <memberdef kind="friend" id="classfc_1_1time__point__sec_1a1a8ae19b63eb263fc2435ef5ac9bf4f1" prot="public" static="no" const="no" explicit="no" inline="yes" virt="non-virtual">
-        <type>friend <ref refid="classfc_1_1microseconds" kindref="compound">microseconds</ref></type>
+        <type><ref refid="classfc_1_1microseconds" kindref="compound">microseconds</ref></type>
         <definition>microseconds operator-</definition>
         <argsstring>(const time_point &amp;t, const time_point_sec &amp;m)</argsstring>
         <name>operator-</name>
+        <qualifiedname>fc::time_point_sec::operator-</qualifiedname>
         <param>
           <type>const <ref refid="classfc_1_1time__point" kindref="compound">time_point</ref> &amp;</type>
           <declname>t</declname>
@@ -507,13 +536,13 @@
         </inbodydescription>
         <location file="libraries/fc/include/fc/time.hpp" line="113" column="29" bodyfile="libraries/fc/include/fc/time.hpp" bodystart="113" bodyend="113"/>
       </memberdef>
-      </sectiondef>
+    </sectiondef>
     <briefdescription>
     </briefdescription>
     <detaileddescription>
 <para>A lower resolution <ref refid="classfc_1_1time__point" kindref="compound">time_point</ref> accurate only to seconds from 1970 </para>
     </detaileddescription>
-    <location file="libraries/fc/include/fc/time.hpp" line="75" column="1" bodyfile="libraries/fc/include/fc/time.hpp" bodystart="74" bodyend="123"/>
+    <location file="libraries/fc/include/fc/time.hpp" line="74" column="3" bodyfile="libraries/fc/include/fc/time.hpp" bodystart="75" bodyend="123"/>
     <listofallmembers>
       <member refid="classfc_1_1time__point__sec_1a022c1937dfc8fd289b6799ce115f8ff4" prot="public" virt="non-virtual"><scope>fc::time_point_sec</scope><name>from_iso_string</name></member>
       <member refid="classfc_1_1time__point__sec_1a45d3b7342e76cfb07ef1845d75b57a39" prot="public" virt="non-virtual"><scope>fc::time_point_sec</scope><name>maximum</name></member>
@@ -523,14 +552,14 @@
       <member refid="classfc_1_1time__point__sec_1a9bbbbf540848bdf3829b810d542e8b4f" prot="public" virt="non-virtual"><scope>fc::time_point_sec</scope><name>operator!=</name></member>
       <member refid="classfc_1_1time__point__sec_1a164110f5cea5ec455243a061e4267fa3" prot="public" virt="non-virtual"><scope>fc::time_point_sec</scope><name>operator+</name></member>
       <member refid="classfc_1_1time__point__sec_1a33d1bd167b2e7986485b0979250b4b55" prot="public" virt="non-virtual"><scope>fc::time_point_sec</scope><name>operator+</name></member>
-      <member refid="classfc_1_1time__point__sec_1a3bfad5ac28831576796cb103a3554abe" prot="public" virt="non-virtual"><scope>fc::time_point_sec</scope><name>operator+=</name></member>
-      <member refid="classfc_1_1time__point__sec_1a2d1a748a9204795fb65ddf505fb81338" prot="public" virt="non-virtual"><scope>fc::time_point_sec</scope><name>operator+=</name></member>
+      <member refid="classfc_1_1time__point__sec_1afd674587bd0c7b9642e9facdadf08218" prot="public" virt="non-virtual"><scope>fc::time_point_sec</scope><name>operator+=</name></member>
+      <member refid="classfc_1_1time__point__sec_1a6ae401d9b1ef80a6e5c2685afd610286" prot="public" virt="non-virtual"><scope>fc::time_point_sec</scope><name>operator+=</name></member>
       <member refid="classfc_1_1time__point__sec_1a9249354e81b17de7e676316145a1b2e6" prot="public" virt="non-virtual"><scope>fc::time_point_sec</scope><name>operator-</name></member>
       <member refid="classfc_1_1time__point__sec_1ab0485dce4d4b0fc5813b33818ff03692" prot="public" virt="non-virtual"><scope>fc::time_point_sec</scope><name>operator-</name></member>
       <member refid="classfc_1_1time__point__sec_1a40c52d6b3551ec223d707d9ba128dc9b" prot="public" virt="non-virtual"><scope>fc::time_point_sec</scope><name>operator-</name></member>
       <member refid="classfc_1_1time__point__sec_1a1a8ae19b63eb263fc2435ef5ac9bf4f1" prot="public" virt="non-virtual"><scope>fc::time_point_sec</scope><name>operator-</name></member>
-      <member refid="classfc_1_1time__point__sec_1a91ec1c14f3ca1d6ff920f58aff9142ed" prot="public" virt="non-virtual"><scope>fc::time_point_sec</scope><name>operator-=</name></member>
-      <member refid="classfc_1_1time__point__sec_1aedde881c34001b77d56113a122664a8c" prot="public" virt="non-virtual"><scope>fc::time_point_sec</scope><name>operator-=</name></member>
+      <member refid="classfc_1_1time__point__sec_1a5c54610a3448dd421a4d67add1c7e7a0" prot="public" virt="non-virtual"><scope>fc::time_point_sec</scope><name>operator-=</name></member>
+      <member refid="classfc_1_1time__point__sec_1a7cb3d244d56eac47fc26d1504d1a691c" prot="public" virt="non-virtual"><scope>fc::time_point_sec</scope><name>operator-=</name></member>
       <member refid="classfc_1_1time__point__sec_1adf55a60cc15afb538eb8d5bf3a838b35" prot="public" virt="non-virtual"><scope>fc::time_point_sec</scope><name>operator&lt;</name></member>
       <member refid="classfc_1_1time__point__sec_1a2ad8fce220805a5529f16e6ac1698728" prot="public" virt="non-virtual"><scope>fc::time_point_sec</scope><name>operator&lt;=</name></member>
       <member refid="classfc_1_1time__point__sec_1adf354265ae353527155c2cd9086f5d50" prot="public" virt="non-virtual"><scope>fc::time_point_sec</scope><name>operator=</name></member>

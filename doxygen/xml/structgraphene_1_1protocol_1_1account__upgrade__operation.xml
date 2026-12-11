@@ -1,16 +1,17 @@
 <?xml version='1.0' encoding='UTF-8' standalone='no'?>
-<doxygen xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="compound.xsd" version="1.8.17">
+<doxygen xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="compound.xsd" version="1.9.8" xml:lang="en-US">
   <compounddef id="structgraphene_1_1protocol_1_1account__upgrade__operation" kind="struct" language="C++" prot="public">
     <compoundname>graphene::protocol::account_upgrade_operation</compoundname>
     <basecompoundref refid="structgraphene_1_1protocol_1_1base__operation" prot="public" virt="non-virtual">graphene::protocol::base_operation</basecompoundref>
     <includes refid="account_8hpp" local="no">account.hpp</includes>
     <innerclass refid="structgraphene_1_1protocol_1_1account__upgrade__operation_1_1fee__params__t" prot="public">graphene::protocol::account_upgrade_operation::fee_params_t</innerclass>
-      <sectiondef kind="public-attrib">
+    <sectiondef kind="public-attrib">
       <memberdef kind="variable" id="structgraphene_1_1protocol_1_1account__upgrade__operation_1adf16cd82b228a5d16c06897c60240ca6" prot="public" static="no" mutable="no">
         <type><ref refid="structgraphene_1_1protocol_1_1asset" kindref="compound">asset</ref></type>
         <definition>asset graphene::protocol::account_upgrade_operation::fee</definition>
         <argsstring></argsstring>
         <name>fee</name>
+        <qualifiedname>graphene::protocol::account_upgrade_operation::fee</qualifiedname>
         <briefdescription>
         </briefdescription>
         <detaileddescription>
@@ -24,6 +25,7 @@
         <definition>account_id_type graphene::protocol::account_upgrade_operation::account_to_upgrade</definition>
         <argsstring></argsstring>
         <name>account_to_upgrade</name>
+        <qualifiedname>graphene::protocol::account_upgrade_operation::account_to_upgrade</qualifiedname>
         <briefdescription>
 <para>The account to upgrade; must not already be a lifetime member. </para>
         </briefdescription>
@@ -38,6 +40,7 @@
         <definition>bool graphene::protocol::account_upgrade_operation::upgrade_to_lifetime_member</definition>
         <argsstring></argsstring>
         <name>upgrade_to_lifetime_member</name>
+        <qualifiedname>graphene::protocol::account_upgrade_operation::upgrade_to_lifetime_member</qualifiedname>
         <initializer>= false</initializer>
         <briefdescription>
 <para>If true, the account will be upgraded to a lifetime member; otherwise, it will add a year to the subscription. </para>
@@ -53,6 +56,7 @@
         <definition>extensions_type graphene::protocol::account_upgrade_operation::extensions</definition>
         <argsstring></argsstring>
         <name>extensions</name>
+        <qualifiedname>graphene::protocol::account_upgrade_operation::extensions</qualifiedname>
         <briefdescription>
         </briefdescription>
         <detaileddescription>
@@ -61,13 +65,14 @@
         </inbodydescription>
         <location file="libraries/protocol/include/graphene/protocol/account.hpp" line="247" column="25" bodyfile="libraries/protocol/include/graphene/protocol/account.hpp" bodystart="247" bodyend="-1"/>
       </memberdef>
-      </sectiondef>
-      <sectiondef kind="public-func">
+    </sectiondef>
+    <sectiondef kind="public-func">
       <memberdef kind="function" id="structgraphene_1_1protocol_1_1account__upgrade__operation_1a8d4795daaf077ad29b1fdb38f95d8b27" prot="public" static="no" const="yes" explicit="no" inline="yes" virt="non-virtual">
         <type>account_id_type</type>
         <definition>account_id_type graphene::protocol::account_upgrade_operation::fee_payer</definition>
         <argsstring>() const</argsstring>
         <name>fee_payer</name>
+        <qualifiedname>graphene::protocol::account_upgrade_operation::fee_payer</qualifiedname>
         <briefdescription>
         </briefdescription>
         <detaileddescription>
@@ -81,6 +86,7 @@
         <definition>void graphene::protocol::account_upgrade_operation::validate</definition>
         <argsstring>() const</argsstring>
         <name>validate</name>
+        <qualifiedname>graphene::protocol::account_upgrade_operation::validate</qualifiedname>
         <reimplements refid="structgraphene_1_1protocol_1_1base__operation_1a23d617a6fa0921d3f5b51dd5167e7a29">validate</reimplements>
         <briefdescription>
         </briefdescription>
@@ -95,6 +101,7 @@
         <definition>share_type graphene::protocol::account_upgrade_operation::calculate_fee</definition>
         <argsstring>(const fee_params_t &amp;k) const</argsstring>
         <name>calculate_fee</name>
+        <qualifiedname>graphene::protocol::account_upgrade_operation::calculate_fee</qualifiedname>
         <param>
           <type>const <ref refid="structgraphene_1_1protocol_1_1account__upgrade__operation_1_1fee__params__t" kindref="compound">fee_params_t</ref> &amp;</type>
           <declname>k</declname>
@@ -107,7 +114,7 @@
         </inbodydescription>
         <location file="libraries/protocol/include/graphene/protocol/account.hpp" line="251" column="18" bodyfile="libraries/protocol/account.cpp" bodystart="263" bodyend="268"/>
       </memberdef>
-      </sectiondef>
+    </sectiondef>
     <briefdescription>
 <para>Manage an account&apos;s membership status. </para>
     </briefdescription>
@@ -116,41 +123,24 @@
 <para>Any account may use this operation to become a lifetime member by setting <ref refid="structgraphene_1_1protocol_1_1account__upgrade__operation_1a8d90dc4eb2f134cdef0346d496d15ca4" kindref="member">upgrade_to_lifetime_member</ref> to true. Once an account has become a lifetime member, it may not use this operation anymore. </para>
     </detaileddescription>
     <inheritancegraph>
-      <node id="2">
-        <label>graphene::protocol::base_operation</label>
-        <link refid="structgraphene_1_1protocol_1_1base__operation"/>
-      </node>
       <node id="1">
         <label>graphene::protocol::account_upgrade_operation</label>
         <link refid="structgraphene_1_1protocol_1_1account__upgrade__operation"/>
         <childnode refid="2" relation="public-inheritance">
         </childnode>
       </node>
-    </inheritancegraph>
-    <collaborationgraph>
-      <node id="5">
-        <label>fc::safe_base&lt; int64_t &gt;</label>
-        <link refid="structfc_1_1safe__base"/>
-      </node>
-      <node id="6">
-        <label>account_id_type</label>
-      </node>
-      <node id="4">
-        <label>fc::safe&lt; int64_t &gt;</label>
-        <link refid="structfc_1_1safe"/>
-        <childnode refid="5" relation="public-inheritance">
-        </childnode>
-      </node>
       <node id="2">
         <label>graphene::protocol::base_operation</label>
         <link refid="structgraphene_1_1protocol_1_1base__operation"/>
       </node>
-      <node id="3">
-        <label>graphene::protocol::asset</label>
-        <link refid="structgraphene_1_1protocol_1_1asset"/>
-        <childnode refid="4" relation="usage">
-          <edgelabel>amount</edgelabel>
-        </childnode>
+    </inheritancegraph>
+    <collaborationgraph>
+      <node id="5">
+        <label>fc::safe_base&lt; T, &gt;</label>
+        <link refid="structfc_1_1safe__base"/>
+      </node>
+      <node id="6">
+        <label>account_id_type</label>
       </node>
       <node id="1">
         <label>graphene::protocol::account_upgrade_operation</label>
@@ -164,8 +154,25 @@
           <edgelabel>account_to_upgrade</edgelabel>
         </childnode>
       </node>
+      <node id="3">
+        <label>graphene::protocol::asset</label>
+        <link refid="structgraphene_1_1protocol_1_1asset"/>
+        <childnode refid="4" relation="usage">
+          <edgelabel>amount</edgelabel>
+        </childnode>
+      </node>
+      <node id="2">
+        <label>graphene::protocol::base_operation</label>
+        <link refid="structgraphene_1_1protocol_1_1base__operation"/>
+      </node>
+      <node id="4">
+        <label>fc::safe&lt; int64_t &gt;</label>
+        <link refid="structfc_1_1safe"/>
+        <childnode refid="5" relation="public-inheritance">
+        </childnode>
+      </node>
     </collaborationgraph>
-    <location file="libraries/protocol/include/graphene/protocol/account.hpp" line="236" column="1" bodyfile="libraries/protocol/include/graphene/protocol/account.hpp" bodystart="235" bodyend="252"/>
+    <location file="libraries/protocol/include/graphene/protocol/account.hpp" line="235" column="4" bodyfile="libraries/protocol/include/graphene/protocol/account.hpp" bodystart="236" bodyend="252"/>
     <listofallmembers>
       <member refid="structgraphene_1_1protocol_1_1account__upgrade__operation_1a16d8fb7571c0d517e4c74b8b0237f825" prot="public" virt="non-virtual"><scope>graphene::protocol::account_upgrade_operation</scope><name>account_to_upgrade</name></member>
       <member refid="structgraphene_1_1protocol_1_1base__operation_1aaccb0fa71ee529cf62324baaa99988fe" prot="public" virt="non-virtual"><scope>graphene::protocol::account_upgrade_operation</scope><name>calculate_data_fee</name></member>

@@ -1,5 +1,5 @@
 <?xml version='1.0' encoding='UTF-8' standalone='no'?>
-<doxygen xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="compound.xsd" version="1.8.17">
+<doxygen xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="compound.xsd" version="1.9.8" xml:lang="en-US">
   <compounddef id="structfc_1_1inherited__field__reflection" kind="struct" language="C++" prot="public">
     <compoundname>fc::inherited_field_reflection</compoundname>
     <includes refid="reflect_8hpp" local="no">reflect.hpp</includes>
@@ -24,12 +24,13 @@
         <defname>field</defname>
       </param>
     </templateparamlist>
-      <sectiondef kind="public-type">
+    <sectiondef kind="public-type">
       <memberdef kind="typedef" id="structfc_1_1inherited__field__reflection_1a97a0869f14b2a06a03c75189ce4eee15" prot="public" static="no">
         <type>Derived</type>
         <definition>using fc::inherited_field_reflection&lt; IndexInBase, Base, Derived, Member, field &gt;::container =  Derived</definition>
         <argsstring></argsstring>
         <name>container</name>
+        <qualifiedname>fc::inherited_field_reflection::container</qualifiedname>
         <briefdescription>
         </briefdescription>
         <detaileddescription>
@@ -43,6 +44,7 @@
         <definition>using fc::inherited_field_reflection&lt; IndexInBase, Base, Derived, Member, field &gt;::field_container =  Base</definition>
         <argsstring></argsstring>
         <name>field_container</name>
+        <qualifiedname>fc::inherited_field_reflection::field_container</qualifiedname>
         <briefdescription>
         </briefdescription>
         <detaileddescription>
@@ -56,6 +58,7 @@
         <definition>using fc::inherited_field_reflection&lt; IndexInBase, Base, Derived, Member, field &gt;::type =  Member</definition>
         <argsstring></argsstring>
         <name>type</name>
+        <qualifiedname>fc::inherited_field_reflection::type</qualifiedname>
         <briefdescription>
         </briefdescription>
         <detaileddescription>
@@ -69,6 +72,7 @@
         <definition>using fc::inherited_field_reflection&lt; IndexInBase, Base, Derived, Member, field &gt;::reflector =  fc::reflector&lt;type&gt;</definition>
         <argsstring></argsstring>
         <name>reflector</name>
+        <qualifiedname>fc::inherited_field_reflection::reflector</qualifiedname>
         <briefdescription>
         </briefdescription>
         <detaileddescription>
@@ -77,13 +81,14 @@
         </inbodydescription>
         <location file="libraries/fc/include/fc/reflect/reflect.hpp" line="62" column="4" bodyfile="libraries/fc/include/fc/reflect/reflect.hpp" bodystart="62" bodyend="-1"/>
       </memberdef>
-      </sectiondef>
-      <sectiondef kind="public-static-attrib">
-      <memberdef kind="variable" id="structfc_1_1inherited__field__reflection_1abafbe9a1649333fef18d9b6bf6362d82" prot="public" static="yes" constexpr="yes" mutable="no">
-        <type>constexpr static std::size_t</type>
-        <definition>constexpr static std::size_t fc::inherited_field_reflection&lt; IndexInBase, Base, Derived, Member, field &gt;::index_in_base</definition>
+    </sectiondef>
+    <sectiondef kind="public-static-attrib">
+      <memberdef kind="variable" id="structfc_1_1inherited__field__reflection_1a253b1341b6b2548368d61641bc10d6c8" prot="public" static="yes" constexpr="yes" mutable="no">
+        <type>constexpr std::size_t</type>
+        <definition>constexpr std::size_t fc::inherited_field_reflection&lt; IndexInBase, Base, Derived, Member, field &gt;::index_in_base</definition>
         <argsstring></argsstring>
         <name>index_in_base</name>
+        <qualifiedname>fc::inherited_field_reflection::index_in_base</qualifiedname>
         <initializer>= IndexInBase</initializer>
         <briefdescription>
         </briefdescription>
@@ -93,11 +98,12 @@
         </inbodydescription>
         <location file="libraries/fc/include/fc/reflect/reflect.hpp" line="63" column="33" bodyfile="libraries/fc/include/fc/reflect/reflect.hpp" bodystart="63" bodyend="-1"/>
       </memberdef>
-      <memberdef kind="variable" id="structfc_1_1inherited__field__reflection_1a481a05a452dff5fb04d0459ef363f861" prot="public" static="yes" constexpr="yes" mutable="no">
-        <type>constexpr static bool</type>
-        <definition>constexpr static bool fc::inherited_field_reflection&lt; IndexInBase, Base, Derived, Member, field &gt;::is_derived</definition>
+      <memberdef kind="variable" id="structfc_1_1inherited__field__reflection_1a5ee041654d5c9e64b192f1281337ab98" prot="public" static="yes" constexpr="yes" mutable="no">
+        <type>constexpr bool</type>
+        <definition>constexpr bool fc::inherited_field_reflection&lt; IndexInBase, Base, Derived, Member, field &gt;::is_derived</definition>
         <argsstring></argsstring>
         <name>is_derived</name>
+        <qualifiedname>fc::inherited_field_reflection::is_derived</qualifiedname>
         <initializer>= true</initializer>
         <briefdescription>
         </briefdescription>
@@ -107,11 +113,12 @@
         </inbodydescription>
         <location file="libraries/fc/include/fc/reflect/reflect.hpp" line="64" column="26" bodyfile="libraries/fc/include/fc/reflect/reflect.hpp" bodystart="64" bodyend="-1"/>
       </memberdef>
-      <memberdef kind="variable" id="structfc_1_1inherited__field__reflection_1a730ec3a90636ccc7b64153e4febed055" prot="public" static="yes" constexpr="yes" mutable="no">
-        <type>constexpr static <ref refid="structfc_1_1inherited__field__reflection_1a500143f9c274aa634dadd68508bae16c" kindref="member">type</ref> field_container::*</type>
-        <definition>constexpr static type field_container::* fc::inherited_field_reflection&lt; IndexInBase, Base, Derived, Member, field &gt;::pointer</definition>
+      <memberdef kind="variable" id="structfc_1_1inherited__field__reflection_1a145c517ac106e35bd6e2074545c61c01" prot="public" static="yes" constexpr="yes" mutable="no">
+        <type>constexpr <ref refid="structfc_1_1inherited__field__reflection_1a500143f9c274aa634dadd68508bae16c" kindref="member">type</ref> field_container::*</type>
+        <definition>constexpr type field_container::* fc::inherited_field_reflection&lt; IndexInBase, Base, Derived, Member, field &gt;::pointer</definition>
         <argsstring></argsstring>
         <name>pointer</name>
+        <qualifiedname>fc::inherited_field_reflection::pointer</qualifiedname>
         <initializer>= field</initializer>
         <briefdescription>
         </briefdescription>
@@ -121,13 +128,14 @@
         </inbodydescription>
         <location file="libraries/fc/include/fc/reflect/reflect.hpp" line="65" column="41" bodyfile="libraries/fc/include/fc/reflect/reflect.hpp" bodystart="65" bodyend="-1"/>
       </memberdef>
-      </sectiondef>
-      <sectiondef kind="public-static-func">
-      <memberdef kind="function" id="structfc_1_1inherited__field__reflection_1a06717b323a840e428a9f062c4fd513dc" prot="public" static="yes" const="no" explicit="no" inline="yes" virt="non-virtual">
+    </sectiondef>
+    <sectiondef kind="public-static-func">
+      <memberdef kind="function" id="structfc_1_1inherited__field__reflection_1aa06f107642d0c55bf000ca233744f32f" prot="public" static="yes" const="no" explicit="no" inline="yes" virt="non-virtual">
         <type><ref refid="structfc_1_1inherited__field__reflection_1a500143f9c274aa634dadd68508bae16c" kindref="member">type</ref> &amp;</type>
-        <definition>static type&amp; fc::inherited_field_reflection&lt; IndexInBase, Base, Derived, Member, field &gt;::get</definition>
+        <definition>static type &amp; fc::inherited_field_reflection&lt; IndexInBase, Base, Derived, Member, field &gt;::get</definition>
         <argsstring>(container &amp;c)</argsstring>
         <name>get</name>
+        <qualifiedname>fc::inherited_field_reflection::get</qualifiedname>
         <param>
           <type><ref refid="structfc_1_1inherited__field__reflection_1a97a0869f14b2a06a03c75189ce4eee15" kindref="member">container</ref> &amp;</type>
           <declname>c</declname>
@@ -140,11 +148,12 @@
         </inbodydescription>
         <location file="libraries/fc/include/fc/reflect/reflect.hpp" line="67" column="16" bodyfile="libraries/fc/include/fc/reflect/reflect.hpp" bodystart="67" bodyend="71"/>
       </memberdef>
-      <memberdef kind="function" id="structfc_1_1inherited__field__reflection_1ac0f1032c30884f95955508e9bac119a1" prot="public" static="yes" const="no" explicit="no" inline="yes" virt="non-virtual">
+      <memberdef kind="function" id="structfc_1_1inherited__field__reflection_1a400c7908fa0bc70d823721a53b292fb1" prot="public" static="yes" const="no" explicit="no" inline="yes" virt="non-virtual">
         <type>const <ref refid="structfc_1_1inherited__field__reflection_1a500143f9c274aa634dadd68508bae16c" kindref="member">type</ref> &amp;</type>
-        <definition>static const type&amp; fc::inherited_field_reflection&lt; IndexInBase, Base, Derived, Member, field &gt;::get</definition>
+        <definition>static const type &amp; fc::inherited_field_reflection&lt; IndexInBase, Base, Derived, Member, field &gt;::get</definition>
         <argsstring>(const container &amp;c)</argsstring>
         <name>get</name>
+        <qualifiedname>fc::inherited_field_reflection::get</qualifiedname>
         <param>
           <type>const <ref refid="structfc_1_1inherited__field__reflection_1a97a0869f14b2a06a03c75189ce4eee15" kindref="member">container</ref> &amp;</type>
           <declname>c</declname>
@@ -157,11 +166,12 @@
         </inbodydescription>
         <location file="libraries/fc/include/fc/reflect/reflect.hpp" line="72" column="22" bodyfile="libraries/fc/include/fc/reflect/reflect.hpp" bodystart="72" bodyend="75"/>
       </memberdef>
-      <memberdef kind="function" id="structfc_1_1inherited__field__reflection_1ace6b4504930227804b46a23ca73098cf" prot="public" static="yes" const="no" explicit="no" inline="yes" virt="non-virtual">
+      <memberdef kind="function" id="structfc_1_1inherited__field__reflection_1a0280a72774341e64f202de739169d6bc" prot="public" static="yes" const="no" explicit="no" inline="yes" virt="non-virtual">
         <type>const char *</type>
-        <definition>static const char* fc::inherited_field_reflection&lt; IndexInBase, Base, Derived, Member, field &gt;::get_name</definition>
+        <definition>static const char * fc::inherited_field_reflection&lt; IndexInBase, Base, Derived, Member, field &gt;::get_name</definition>
         <argsstring>()</argsstring>
         <name>get_name</name>
+        <qualifiedname>fc::inherited_field_reflection::get_name</qualifiedname>
         <briefdescription>
         </briefdescription>
         <detaileddescription>
@@ -170,22 +180,22 @@
         </inbodydescription>
         <location file="libraries/fc/include/fc/reflect/reflect.hpp" line="76" column="22" bodyfile="libraries/fc/include/fc/reflect/reflect.hpp" bodystart="76" bodyend="79"/>
       </memberdef>
-      </sectiondef>
+    </sectiondef>
     <briefdescription>
     </briefdescription>
     <detaileddescription>
 <para>Basically the same as <ref refid="structfc_1_1field__reflection" kindref="compound">field_reflection</ref>, but for inherited fields Note that inherited field reflections do not have an index field; indexes are for native fields only </para>
     </detaileddescription>
-    <location file="libraries/fc/include/fc/reflect/reflect.hpp" line="58" column="33" bodyfile="libraries/fc/include/fc/reflect/reflect.hpp" bodystart="58" bodyend="80"/>
+    <location file="libraries/fc/include/fc/reflect/reflect.hpp" line="58" column="1" bodyfile="libraries/fc/include/fc/reflect/reflect.hpp" bodystart="58" bodyend="80"/>
     <listofallmembers>
       <member refid="structfc_1_1inherited__field__reflection_1a97a0869f14b2a06a03c75189ce4eee15" prot="public" virt="non-virtual"><scope>fc::inherited_field_reflection</scope><name>container</name></member>
       <member refid="structfc_1_1inherited__field__reflection_1abf952383d07c831e18803f716ec95303" prot="public" virt="non-virtual"><scope>fc::inherited_field_reflection</scope><name>field_container</name></member>
-      <member refid="structfc_1_1inherited__field__reflection_1a06717b323a840e428a9f062c4fd513dc" prot="public" virt="non-virtual"><scope>fc::inherited_field_reflection</scope><name>get</name></member>
-      <member refid="structfc_1_1inherited__field__reflection_1ac0f1032c30884f95955508e9bac119a1" prot="public" virt="non-virtual"><scope>fc::inherited_field_reflection</scope><name>get</name></member>
-      <member refid="structfc_1_1inherited__field__reflection_1ace6b4504930227804b46a23ca73098cf" prot="public" virt="non-virtual"><scope>fc::inherited_field_reflection</scope><name>get_name</name></member>
-      <member refid="structfc_1_1inherited__field__reflection_1abafbe9a1649333fef18d9b6bf6362d82" prot="public" virt="non-virtual"><scope>fc::inherited_field_reflection</scope><name>index_in_base</name></member>
-      <member refid="structfc_1_1inherited__field__reflection_1a481a05a452dff5fb04d0459ef363f861" prot="public" virt="non-virtual"><scope>fc::inherited_field_reflection</scope><name>is_derived</name></member>
-      <member refid="structfc_1_1inherited__field__reflection_1a730ec3a90636ccc7b64153e4febed055" prot="public" virt="non-virtual"><scope>fc::inherited_field_reflection</scope><name>pointer</name></member>
+      <member refid="structfc_1_1inherited__field__reflection_1aa06f107642d0c55bf000ca233744f32f" prot="public" virt="non-virtual"><scope>fc::inherited_field_reflection</scope><name>get</name></member>
+      <member refid="structfc_1_1inherited__field__reflection_1a400c7908fa0bc70d823721a53b292fb1" prot="public" virt="non-virtual"><scope>fc::inherited_field_reflection</scope><name>get</name></member>
+      <member refid="structfc_1_1inherited__field__reflection_1a0280a72774341e64f202de739169d6bc" prot="public" virt="non-virtual"><scope>fc::inherited_field_reflection</scope><name>get_name</name></member>
+      <member refid="structfc_1_1inherited__field__reflection_1a253b1341b6b2548368d61641bc10d6c8" prot="public" virt="non-virtual"><scope>fc::inherited_field_reflection</scope><name>index_in_base</name></member>
+      <member refid="structfc_1_1inherited__field__reflection_1a5ee041654d5c9e64b192f1281337ab98" prot="public" virt="non-virtual"><scope>fc::inherited_field_reflection</scope><name>is_derived</name></member>
+      <member refid="structfc_1_1inherited__field__reflection_1a145c517ac106e35bd6e2074545c61c01" prot="public" virt="non-virtual"><scope>fc::inherited_field_reflection</scope><name>pointer</name></member>
       <member refid="structfc_1_1inherited__field__reflection_1a3597ef007af108299a8a27ae426fc2ed" prot="public" virt="non-virtual"><scope>fc::inherited_field_reflection</scope><name>reflector</name></member>
       <member refid="structfc_1_1inherited__field__reflection_1a500143f9c274aa634dadd68508bae16c" prot="public" virt="non-virtual"><scope>fc::inherited_field_reflection</scope><name>type</name></member>
     </listofallmembers>

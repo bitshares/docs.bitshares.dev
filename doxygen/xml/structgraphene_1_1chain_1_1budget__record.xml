@@ -1,14 +1,15 @@
 <?xml version='1.0' encoding='UTF-8' standalone='no'?>
-<doxygen xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="compound.xsd" version="1.8.17">
+<doxygen xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="compound.xsd" version="1.9.8" xml:lang="en-US">
   <compounddef id="structgraphene_1_1chain_1_1budget__record" kind="struct" language="C++" prot="public">
     <compoundname>graphene::chain::budget_record</compoundname>
     <includes refid="budget__record__object_8hpp" local="no">budget_record_object.hpp</includes>
-      <sectiondef kind="user-defined">
+    <sectiondef kind="user-defined">
       <memberdef kind="variable" id="structgraphene_1_1chain_1_1budget__record_1ae42b70cdbe2b48eb140a820dcccc94cb" prot="public" static="no" mutable="no">
         <type><ref refid="namespacegraphene_1_1protocol_1a69b2104c1c11eed2d17bd29b86713347" kindref="member">share_type</ref></type>
         <definition>share_type graphene::chain::budget_record::from_initial_reserve</definition>
         <argsstring></argsstring>
         <name>from_initial_reserve</name>
+        <qualifiedname>graphene::chain::budget_record::from_initial_reserve</qualifiedname>
         <initializer>= 0</initializer>
         <briefdescription>
         </briefdescription>
@@ -24,6 +25,7 @@
         <definition>share_type graphene::chain::budget_record::from_accumulated_fees</definition>
         <argsstring></argsstring>
         <name>from_accumulated_fees</name>
+        <qualifiedname>graphene::chain::budget_record::from_accumulated_fees</qualifiedname>
         <initializer>= 0</initializer>
         <briefdescription>
         </briefdescription>
@@ -38,6 +40,7 @@
         <definition>share_type graphene::chain::budget_record::from_unused_witness_budget</definition>
         <argsstring></argsstring>
         <name>from_unused_witness_budget</name>
+        <qualifiedname>graphene::chain::budget_record::from_unused_witness_budget</qualifiedname>
         <initializer>= 0</initializer>
         <briefdescription>
         </briefdescription>
@@ -47,13 +50,14 @@
         </inbodydescription>
         <location file="libraries/chain/include/graphene/chain/budget_record_object.hpp" line="38" column="15" bodyfile="libraries/chain/include/graphene/chain/budget_record_object.hpp" bodystart="38" bodyend="-1"/>
       </memberdef>
-      </sectiondef>
-      <sectiondef kind="user-defined">
+    </sectiondef>
+    <sectiondef kind="user-defined">
       <memberdef kind="variable" id="structgraphene_1_1chain_1_1budget__record_1ac6f306529f5107da4ae0a7c49b1d7ea7" prot="public" static="no" mutable="no">
         <type><ref refid="namespacegraphene_1_1protocol_1a69b2104c1c11eed2d17bd29b86713347" kindref="member">share_type</ref></type>
         <definition>share_type graphene::chain::budget_record::witness_budget</definition>
         <argsstring></argsstring>
         <name>witness_budget</name>
+        <qualifiedname>graphene::chain::budget_record::witness_budget</qualifiedname>
         <initializer>= 0</initializer>
         <briefdescription>
         </briefdescription>
@@ -69,6 +73,7 @@
         <definition>share_type graphene::chain::budget_record::worker_budget</definition>
         <argsstring></argsstring>
         <name>worker_budget</name>
+        <qualifiedname>graphene::chain::budget_record::worker_budget</qualifiedname>
         <initializer>= 0</initializer>
         <briefdescription>
         </briefdescription>
@@ -78,13 +83,14 @@
         </inbodydescription>
         <location file="libraries/chain/include/graphene/chain/budget_record_object.hpp" line="50" column="15" bodyfile="libraries/chain/include/graphene/chain/budget_record_object.hpp" bodystart="50" bodyend="-1"/>
       </memberdef>
-      </sectiondef>
-      <sectiondef kind="public-attrib">
+    </sectiondef>
+    <sectiondef kind="public-attrib">
       <memberdef kind="variable" id="structgraphene_1_1chain_1_1budget__record_1a0056f479434279bee44c151260af0dd0" prot="public" static="no" mutable="no">
         <type>uint64_t</type>
         <definition>uint64_t graphene::chain::budget_record::time_since_last_budget</definition>
         <argsstring></argsstring>
         <name>time_since_last_budget</name>
+        <qualifiedname>graphene::chain::budget_record::time_since_last_budget</qualifiedname>
         <initializer>= 0</initializer>
         <briefdescription>
         </briefdescription>
@@ -99,6 +105,7 @@
         <definition>share_type graphene::chain::budget_record::requested_witness_budget</definition>
         <argsstring></argsstring>
         <name>requested_witness_budget</name>
+        <qualifiedname>graphene::chain::budget_record::requested_witness_budget</qualifiedname>
         <initializer>= 0</initializer>
         <briefdescription>
 <para>Witness budget requested by the committee. </para>
@@ -114,6 +121,7 @@
         <definition>share_type graphene::chain::budget_record::total_budget</definition>
         <argsstring></argsstring>
         <name>total_budget</name>
+        <qualifiedname>graphene::chain::budget_record::total_budget</qualifiedname>
         <initializer>= 0</initializer>
         <briefdescription>
 <para>Funds that can be released from reserve at maximum rate. </para>
@@ -129,6 +137,7 @@
         <definition>share_type graphene::chain::budget_record::leftover_worker_funds</definition>
         <argsstring></argsstring>
         <name>leftover_worker_funds</name>
+        <qualifiedname>graphene::chain::budget_record::leftover_worker_funds</qualifiedname>
         <initializer>= 0</initializer>
         <briefdescription>
 <para>Unused budget. </para>
@@ -144,6 +153,7 @@
         <definition>share_type graphene::chain::budget_record::supply_delta</definition>
         <argsstring></argsstring>
         <name>supply_delta</name>
+        <qualifiedname>graphene::chain::budget_record::supply_delta</qualifiedname>
         <initializer>= 0</initializer>
         <briefdescription>
 <para>Change in supply due to budget operations. </para>
@@ -159,6 +169,7 @@
         <definition>share_type graphene::chain::budget_record::max_supply</definition>
         <argsstring></argsstring>
         <name>max_supply</name>
+        <qualifiedname>graphene::chain::budget_record::max_supply</qualifiedname>
         <briefdescription>
 <para>Maximum supply. </para>
         </briefdescription>
@@ -173,6 +184,7 @@
         <definition>share_type graphene::chain::budget_record::current_supply</definition>
         <argsstring></argsstring>
         <name>current_supply</name>
+        <qualifiedname>graphene::chain::budget_record::current_supply</qualifiedname>
         <briefdescription>
 <para>Current supply. </para>
         </briefdescription>
@@ -182,30 +194,30 @@
         </inbodydescription>
         <location file="libraries/chain/include/graphene/chain/budget_record_object.hpp" line="63" column="15" bodyfile="libraries/chain/include/graphene/chain/budget_record_object.hpp" bodystart="63" bodyend="-1"/>
       </memberdef>
-      </sectiondef>
+    </sectiondef>
     <briefdescription>
     </briefdescription>
     <detaileddescription>
     </detaileddescription>
     <collaborationgraph>
       <node id="3">
-        <label>fc::safe_base&lt; int64_t &gt;</label>
+        <label>fc::safe_base&lt; T, &gt;</label>
         <link refid="structfc_1_1safe__base"/>
       </node>
       <node id="1">
         <label>graphene::chain::budget_record</label>
         <link refid="structgraphene_1_1chain_1_1budget__record"/>
         <childnode refid="2" relation="usage">
-          <edgelabel>supply_delta</edgelabel>
-          <edgelabel>from_unused_witness_budget</edgelabel>
-          <edgelabel>from_initial_reserve</edgelabel>
-          <edgelabel>requested_witness_budget</edgelabel>
-          <edgelabel>witness_budget</edgelabel>
-          <edgelabel>from_accumulated_fees</edgelabel>
           <edgelabel>current_supply</edgelabel>
-          <edgelabel>total_budget</edgelabel>
+          <edgelabel>from_accumulated_fees</edgelabel>
+          <edgelabel>from_initial_reserve</edgelabel>
+          <edgelabel>from_unused_witness_budget</edgelabel>
           <edgelabel>leftover_worker_funds</edgelabel>
-          <edgelabel>worker_budget</edgelabel>
+          <edgelabel>max_supply</edgelabel>
+          <edgelabel>requested_witness_budget</edgelabel>
+          <edgelabel>supply_delta</edgelabel>
+          <edgelabel>total_budget</edgelabel>
+          <edgelabel>witness_budget</edgelabel>
           <edgelabel>...</edgelabel>
         </childnode>
       </node>
@@ -216,7 +228,7 @@
         </childnode>
       </node>
     </collaborationgraph>
-    <location file="libraries/chain/include/graphene/chain/budget_record_object.hpp" line="31" column="1" bodyfile="libraries/chain/include/graphene/chain/budget_record_object.hpp" bodystart="30" bodyend="64"/>
+    <location file="libraries/chain/include/graphene/chain/budget_record_object.hpp" line="30" column="1" bodyfile="libraries/chain/include/graphene/chain/budget_record_object.hpp" bodystart="31" bodyend="64"/>
     <listofallmembers>
       <member refid="structgraphene_1_1chain_1_1budget__record_1ad2b8fafae590ba7e65d8f8ba9f3399f8" prot="public" virt="non-virtual"><scope>graphene::chain::budget_record</scope><name>current_supply</name></member>
       <member refid="structgraphene_1_1chain_1_1budget__record_1aeb3c69d93e4381a8a32c11cca094d197" prot="public" virt="non-virtual"><scope>graphene::chain::budget_record</scope><name>from_accumulated_fees</name></member>

@@ -1,16 +1,17 @@
 <?xml version='1.0' encoding='UTF-8' standalone='no'?>
-<doxygen xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="compound.xsd" version="1.8.17">
+<doxygen xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="compound.xsd" version="1.9.8" xml:lang="en-US">
   <compounddef id="structgraphene_1_1protocol_1_1vesting__balance__create__operation" kind="struct" language="C++" prot="public">
     <compoundname>graphene::protocol::vesting_balance_create_operation</compoundname>
     <basecompoundref refid="structgraphene_1_1protocol_1_1base__operation" prot="public" virt="non-virtual">graphene::protocol::base_operation</basecompoundref>
     <includes refid="vesting_8hpp" local="no">vesting.hpp</includes>
     <innerclass refid="structgraphene_1_1protocol_1_1vesting__balance__create__operation_1_1fee__params__t" prot="public">graphene::protocol::vesting_balance_create_operation::fee_params_t</innerclass>
-      <sectiondef kind="public-attrib">
+    <sectiondef kind="public-attrib">
       <memberdef kind="variable" id="structgraphene_1_1protocol_1_1vesting__balance__create__operation_1a0ddb41dfdca67b79aa350cc03d80fca5" prot="public" static="no" mutable="no">
         <type><ref refid="structgraphene_1_1protocol_1_1asset" kindref="compound">asset</ref></type>
         <definition>asset graphene::protocol::vesting_balance_create_operation::fee</definition>
         <argsstring></argsstring>
         <name>fee</name>
+        <qualifiedname>graphene::protocol::vesting_balance_create_operation::fee</qualifiedname>
         <briefdescription>
         </briefdescription>
         <detaileddescription>
@@ -24,6 +25,7 @@
         <definition>account_id_type graphene::protocol::vesting_balance_create_operation::creator</definition>
         <argsstring></argsstring>
         <name>creator</name>
+        <qualifiedname>graphene::protocol::vesting_balance_create_operation::creator</qualifiedname>
         <briefdescription>
 <para>Who provides funds initially. </para>
         </briefdescription>
@@ -38,6 +40,7 @@
         <definition>account_id_type graphene::protocol::vesting_balance_create_operation::owner</definition>
         <argsstring></argsstring>
         <name>owner</name>
+        <qualifiedname>graphene::protocol::vesting_balance_create_operation::owner</qualifiedname>
         <briefdescription>
 <para>Who is able to withdraw the balance. </para>
         </briefdescription>
@@ -52,6 +55,7 @@
         <definition>asset graphene::protocol::vesting_balance_create_operation::amount</definition>
         <argsstring></argsstring>
         <name>amount</name>
+        <qualifiedname>graphene::protocol::vesting_balance_create_operation::amount</qualifiedname>
         <briefdescription>
         </briefdescription>
         <detaileddescription>
@@ -65,6 +69,7 @@
         <definition>vesting_policy_initializer graphene::protocol::vesting_balance_create_operation::policy</definition>
         <argsstring></argsstring>
         <name>policy</name>
+        <qualifiedname>graphene::protocol::vesting_balance_create_operation::policy</qualifiedname>
         <briefdescription>
         </briefdescription>
         <detaileddescription>
@@ -73,13 +78,14 @@
         </inbodydescription>
         <location file="libraries/protocol/include/graphene/protocol/vesting.hpp" line="82" column="35" bodyfile="libraries/protocol/include/graphene/protocol/vesting.hpp" bodystart="82" bodyend="-1"/>
       </memberdef>
-      </sectiondef>
-      <sectiondef kind="public-func">
+    </sectiondef>
+    <sectiondef kind="public-func">
       <memberdef kind="function" id="structgraphene_1_1protocol_1_1vesting__balance__create__operation_1a33a76523e4211240abf07ce411266123" prot="public" static="no" const="yes" explicit="no" inline="yes" virt="non-virtual">
         <type>account_id_type</type>
         <definition>account_id_type graphene::protocol::vesting_balance_create_operation::fee_payer</definition>
         <argsstring>() const</argsstring>
         <name>fee_payer</name>
+        <qualifiedname>graphene::protocol::vesting_balance_create_operation::fee_payer</qualifiedname>
         <briefdescription>
         </briefdescription>
         <detaileddescription>
@@ -93,6 +99,7 @@
         <definition>void graphene::protocol::vesting_balance_create_operation::validate</definition>
         <argsstring>() const</argsstring>
         <name>validate</name>
+        <qualifiedname>graphene::protocol::vesting_balance_create_operation::validate</qualifiedname>
         <reimplements refid="structgraphene_1_1protocol_1_1base__operation_1a23d617a6fa0921d3f5b51dd5167e7a29">validate</reimplements>
         <briefdescription>
         </briefdescription>
@@ -102,7 +109,7 @@
         </inbodydescription>
         <location file="libraries/protocol/include/graphene/protocol/vesting.hpp" line="85" column="25" bodyfile="libraries/protocol/include/graphene/protocol/vesting.hpp" bodystart="85" bodyend="89"/>
       </memberdef>
-      </sectiondef>
+    </sectiondef>
     <briefdescription>
 <para>Create a vesting balance. </para>
     </briefdescription>
@@ -126,29 +133,16 @@
       </node>
     </inheritancegraph>
     <collaborationgraph>
+      <node id="8">
+        <label>fc::impl::dynamic_storage</label>
+        <link refid="classfc_1_1impl_1_1dynamic__storage"/>
+      </node>
       <node id="5">
-        <label>fc::safe_base&lt; int64_t &gt;</label>
+        <label>fc::safe_base&lt; T, &gt;</label>
         <link refid="structfc_1_1safe__base"/>
       </node>
       <node id="6">
         <label>account_id_type</label>
-      </node>
-      <node id="4">
-        <label>fc::safe&lt; int64_t &gt;</label>
-        <link refid="structfc_1_1safe"/>
-        <childnode refid="5" relation="public-inheritance">
-        </childnode>
-      </node>
-      <node id="2">
-        <label>graphene::protocol::base_operation</label>
-        <link refid="structgraphene_1_1protocol_1_1base__operation"/>
-      </node>
-      <node id="7">
-        <label>fc::static_variant&lt; linear_vesting_policy_initializer, cdd_vesting_policy_initializer, instant_vesting_policy_initializer &gt;</label>
-        <link refid="classfc_1_1static__variant"/>
-        <childnode refid="8" relation="usage">
-          <edgelabel>storage</edgelabel>
-        </childnode>
       </node>
       <node id="3">
         <label>graphene::protocol::asset</label>
@@ -157,14 +151,18 @@
           <edgelabel>amount</edgelabel>
         </childnode>
       </node>
+      <node id="2">
+        <label>graphene::protocol::base_operation</label>
+        <link refid="structgraphene_1_1protocol_1_1base__operation"/>
+      </node>
       <node id="1">
         <label>graphene::protocol::vesting_balance_create_operation</label>
         <link refid="structgraphene_1_1protocol_1_1vesting__balance__create__operation"/>
         <childnode refid="2" relation="public-inheritance">
         </childnode>
         <childnode refid="3" relation="usage">
-          <edgelabel>fee</edgelabel>
           <edgelabel>amount</edgelabel>
+          <edgelabel>fee</edgelabel>
         </childnode>
         <childnode refid="6" relation="usage">
           <edgelabel>creator</edgelabel>
@@ -174,12 +172,21 @@
           <edgelabel>policy</edgelabel>
         </childnode>
       </node>
-      <node id="8">
-        <label>fc::impl::dynamic_storage</label>
-        <link refid="classfc_1_1impl_1_1dynamic__storage"/>
+      <node id="4">
+        <label>fc::safe&lt; int64_t &gt;</label>
+        <link refid="structfc_1_1safe"/>
+        <childnode refid="5" relation="public-inheritance">
+        </childnode>
+      </node>
+      <node id="7">
+        <label>fc::static_variant&lt; linear_vesting_policy_initializer, cdd_vesting_policy_initializer, instant_vesting_policy_initializer &gt;</label>
+        <link refid="classfc_1_1static__variant"/>
+        <childnode refid="8" relation="usage">
+          <edgelabel>storage</edgelabel>
+        </childnode>
       </node>
     </collaborationgraph>
-    <location file="libraries/protocol/include/graphene/protocol/vesting.hpp" line="75" column="1" bodyfile="libraries/protocol/include/graphene/protocol/vesting.hpp" bodystart="74" bodyend="90"/>
+    <location file="libraries/protocol/include/graphene/protocol/vesting.hpp" line="74" column="4" bodyfile="libraries/protocol/include/graphene/protocol/vesting.hpp" bodystart="75" bodyend="90"/>
     <listofallmembers>
       <member refid="structgraphene_1_1protocol_1_1vesting__balance__create__operation_1a9484481b26585d1a853c63dbc025f5a6" prot="public" virt="non-virtual"><scope>graphene::protocol::vesting_balance_create_operation</scope><name>amount</name></member>
       <member refid="structgraphene_1_1protocol_1_1base__operation_1aaccb0fa71ee529cf62324baaa99988fe" prot="public" virt="non-virtual"><scope>graphene::protocol::vesting_balance_create_operation</scope><name>calculate_data_fee</name></member>

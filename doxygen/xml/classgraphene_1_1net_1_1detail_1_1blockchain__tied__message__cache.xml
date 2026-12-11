@@ -1,5 +1,5 @@
 <?xml version='1.0' encoding='UTF-8' standalone='no'?>
-<doxygen xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="compound.xsd" version="1.8.17">
+<doxygen xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="compound.xsd" version="1.9.8" xml:lang="en-US">
   <compounddef id="classgraphene_1_1net_1_1detail_1_1blockchain__tied__message__cache" kind="class" language="C++" prot="public">
     <compoundname>graphene::net::detail::blockchain_tied_message_cache</compoundname>
     <includes refid="node__impl_8hxx" local="no">node_impl.hxx</includes>
@@ -7,12 +7,13 @@
     <innerclass refid="structgraphene_1_1net_1_1detail_1_1blockchain__tied__message__cache_1_1message__contents__hash__index" prot="private">graphene::net::detail::blockchain_tied_message_cache::message_contents_hash_index</innerclass>
     <innerclass refid="structgraphene_1_1net_1_1detail_1_1blockchain__tied__message__cache_1_1message__hash__index" prot="private">graphene::net::detail::blockchain_tied_message_cache::message_hash_index</innerclass>
     <innerclass refid="structgraphene_1_1net_1_1detail_1_1blockchain__tied__message__cache_1_1message__info" prot="private">graphene::net::detail::blockchain_tied_message_cache::message_info</innerclass>
-      <sectiondef kind="private-type">
+    <sectiondef kind="private-type">
       <memberdef kind="typedef" id="classgraphene_1_1net_1_1detail_1_1blockchain__tied__message__cache_1a5ebb6bbd78dfe1e57e30fb631241876c" prot="private" static="no">
         <type>boost::multi_index_container&lt; message_info, bmi::indexed_by&lt; bmi::ordered_unique&lt; bmi::tag&lt; message_hash_index &gt;, bmi::member&lt; message_info, <ref refid="namespacegraphene_1_1net_1a117e4c633fce23eaae7824c20c947fd4" kindref="member">message_hash_type</ref>, &amp;message_info::message_hash &gt; &gt;, bmi::ordered_non_unique&lt; bmi::tag&lt; message_contents_hash_index &gt;, bmi::member&lt; message_info, <ref refid="namespacegraphene_1_1net_1a117e4c633fce23eaae7824c20c947fd4" kindref="member">message_hash_type</ref>, &amp;message_info::message_contents_hash &gt; &gt;, bmi::ordered_non_unique&lt; bmi::tag&lt; block_clock_index &gt;, bmi::member&lt; message_info, uint32_t, &amp;message_info::block_clock_when_received &gt; &gt; &gt; &gt;</type>
         <definition>using graphene::net::detail::blockchain_tied_message_cache::message_cache_container =  boost::multi_index_container &lt; message_info, bmi::indexed_by&lt; bmi::ordered_unique&lt; bmi::tag&lt;message_hash_index&gt;, bmi::member&lt;message_info, message_hash_type, &amp;message_info::message_hash&gt; &gt;, bmi::ordered_non_unique&lt; bmi::tag&lt;message_contents_hash_index&gt;, bmi::member&lt;message_info, message_hash_type, &amp;message_info::message_contents_hash&gt; &gt;, bmi::ordered_non_unique&lt; bmi::tag&lt;block_clock_index&gt;, bmi::member&lt;message_info, uint32_t, &amp;message_info::block_clock_when_received&gt; &gt; &gt; &gt;</definition>
         <argsstring></argsstring>
         <name>message_cache_container</name>
+        <qualifiedname>graphene::net::detail::blockchain_tied_message_cache::message_cache_container</qualifiedname>
         <briefdescription>
         </briefdescription>
         <detaileddescription>
@@ -21,13 +22,14 @@
         </inbodydescription>
         <location file="libraries/net/node_impl.hxx" line="212" column="4" bodyfile="libraries/net/node_impl.hxx" bodystart="219" bodyend="-1"/>
       </memberdef>
-      </sectiondef>
-      <sectiondef kind="private-static-attrib">
+    </sectiondef>
+    <sectiondef kind="private-static-attrib">
       <memberdef kind="variable" id="classgraphene_1_1net_1_1detail_1_1blockchain__tied__message__cache_1a4fb0394d62577b701ea52aed8b5117aa" prot="private" static="yes" mutable="no">
         <type>const uint32_t</type>
         <definition>const uint32_t graphene::net::detail::blockchain_tied_message_cache::cache_duration_in_blocks</definition>
         <argsstring></argsstring>
         <name>cache_duration_in_blocks</name>
+        <qualifiedname>graphene::net::detail::blockchain_tied_message_cache::cache_duration_in_blocks</qualifiedname>
         <initializer>= <ref refid="net_2include_2graphene_2net_2config_8hpp_1a71db3bb2e7076180876b67233ace2303" kindref="member">GRAPHENE_NET_MESSAGE_CACHE_DURATION_IN_BLOCKS</ref></initializer>
         <briefdescription>
         </briefdescription>
@@ -37,13 +39,14 @@
         </inbodydescription>
         <location file="libraries/net/node_impl.hxx" line="182" column="26" bodyfile="libraries/net/node_impl.hxx" bodystart="182" bodyend="-1"/>
       </memberdef>
-      </sectiondef>
-      <sectiondef kind="private-attrib">
+    </sectiondef>
+    <sectiondef kind="private-attrib">
       <memberdef kind="variable" id="classgraphene_1_1net_1_1detail_1_1blockchain__tied__message__cache_1a149627284dccbd374e20db021ac7f5ce" prot="private" static="no" mutable="no">
         <type>message_cache_container</type>
         <definition>message_cache_container graphene::net::detail::blockchain_tied_message_cache::_message_cache</definition>
         <argsstring></argsstring>
         <name>_message_cache</name>
+        <qualifiedname>graphene::net::detail::blockchain_tied_message_cache::_message_cache</qualifiedname>
         <briefdescription>
         </briefdescription>
         <detaileddescription>
@@ -57,6 +60,7 @@
         <definition>uint32_t graphene::net::detail::blockchain_tied_message_cache::block_clock</definition>
         <argsstring></argsstring>
         <name>block_clock</name>
+        <qualifiedname>graphene::net::detail::blockchain_tied_message_cache::block_clock</qualifiedname>
         <initializer>= 0</initializer>
         <briefdescription>
         </briefdescription>
@@ -66,13 +70,14 @@
         </inbodydescription>
         <location file="libraries/net/node_impl.hxx" line="223" column="13" bodyfile="libraries/net/node_impl.hxx" bodystart="223" bodyend="-1"/>
       </memberdef>
-      </sectiondef>
-      <sectiondef kind="public-func">
+    </sectiondef>
+    <sectiondef kind="public-func">
       <memberdef kind="function" id="classgraphene_1_1net_1_1detail_1_1blockchain__tied__message__cache_1a44c2af34b71307d0b732c3b45ec951eb" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
         <type>void</type>
         <definition>void graphene::net::detail::blockchain_tied_message_cache::block_accepted</definition>
         <argsstring>()</argsstring>
         <name>block_accepted</name>
+        <qualifiedname>graphene::net::detail::blockchain_tied_message_cache::block_accepted</qualifiedname>
         <briefdescription>
         </briefdescription>
         <detaileddescription>
@@ -86,6 +91,7 @@
         <definition>void graphene::net::detail::blockchain_tied_message_cache::cache_message</definition>
         <argsstring>(const message &amp;message_to_cache, const message_hash_type &amp;hash_of_message_to_cache, const message_propagation_data &amp;propagation_data, const message_hash_type &amp;message_content_hash)</argsstring>
         <name>cache_message</name>
+        <qualifiedname>graphene::net::detail::blockchain_tied_message_cache::cache_message</qualifiedname>
         <param>
           <type>const <ref refid="structgraphene_1_1net_1_1message" kindref="compound">message</ref> &amp;</type>
           <declname>message_to_cache</declname>
@@ -115,6 +121,7 @@
         <definition>message graphene::net::detail::blockchain_tied_message_cache::get_message</definition>
         <argsstring>(const message_hash_type &amp;hash_of_message_to_lookup) const</argsstring>
         <name>get_message</name>
+        <qualifiedname>graphene::net::detail::blockchain_tied_message_cache::get_message</qualifiedname>
         <param>
           <type>const <ref refid="namespacegraphene_1_1net_1a117e4c633fce23eaae7824c20c947fd4" kindref="member">message_hash_type</ref> &amp;</type>
           <declname>hash_of_message_to_lookup</declname>
@@ -132,6 +139,7 @@
         <definition>message_propagation_data graphene::net::detail::blockchain_tied_message_cache::get_message_propagation_data</definition>
         <argsstring>(const message_hash_type &amp;hash_of_msg_contents_to_lookup) const</argsstring>
         <name>get_message_propagation_data</name>
+        <qualifiedname>graphene::net::detail::blockchain_tied_message_cache::get_message_propagation_data</qualifiedname>
         <param>
           <type>const <ref refid="namespacegraphene_1_1net_1a117e4c633fce23eaae7824c20c947fd4" kindref="member">message_hash_type</ref> &amp;</type>
           <declname>hash_of_msg_contents_to_lookup</declname>
@@ -149,6 +157,7 @@
         <definition>size_t graphene::net::detail::blockchain_tied_message_cache::size</definition>
         <argsstring>() const</argsstring>
         <name>size</name>
+        <qualifiedname>graphene::net::detail::blockchain_tied_message_cache::size</qualifiedname>
         <briefdescription>
         </briefdescription>
         <detaileddescription>
@@ -157,12 +166,12 @@
         </inbodydescription>
         <location file="libraries/net/node_impl.hxx" line="234" column="11" bodyfile="libraries/net/node_impl.hxx" bodystart="234" bodyend="234"/>
       </memberdef>
-      </sectiondef>
+    </sectiondef>
     <briefdescription>
     </briefdescription>
     <detaileddescription>
     </detaileddescription>
-    <location file="libraries/net/node_impl.hxx" line="180" column="1" bodyfile="libraries/net/node_impl.hxx" bodystart="179" bodyend="235"/>
+    <location file="libraries/net/node_impl.hxx" line="179" column="1" bodyfile="libraries/net/node_impl.hxx" bodystart="180" bodyend="235"/>
     <listofallmembers>
       <member refid="classgraphene_1_1net_1_1detail_1_1blockchain__tied__message__cache_1a149627284dccbd374e20db021ac7f5ce" prot="private" virt="non-virtual"><scope>graphene::net::detail::blockchain_tied_message_cache</scope><name>_message_cache</name></member>
       <member refid="classgraphene_1_1net_1_1detail_1_1blockchain__tied__message__cache_1a44c2af34b71307d0b732c3b45ec951eb" prot="public" virt="non-virtual"><scope>graphene::net::detail::blockchain_tied_message_cache</scope><name>block_accepted</name></member>

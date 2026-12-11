@@ -1,5 +1,5 @@
 <?xml version='1.0' encoding='UTF-8' standalone='no'?>
-<doxygen xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="compound.xsd" version="1.8.17">
+<doxygen xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="compound.xsd" version="1.9.8" xml:lang="en-US">
   <compounddef id="structgraphene_1_1protocol_1_1p10" kind="struct" language="C++" prot="public">
     <compoundname>graphene::protocol::p10</compoundname>
     <templateparamlist>
@@ -9,12 +9,13 @@
         <defname>N</defname>
       </param>
     </templateparamlist>
-      <sectiondef kind="public-static-attrib">
+    <sectiondef kind="public-static-attrib">
       <memberdef kind="variable" id="structgraphene_1_1protocol_1_1p10_1a7ad63b92be5868d52e549bb67eea9c60" prot="public" static="yes" constexpr="yes" mutable="no">
         <type>constexpr int64_t</type>
         <definition>constexpr int64_t graphene::protocol::p10&lt; N &gt;::v</definition>
         <argsstring></argsstring>
         <name>v</name>
+        <qualifiedname>graphene::protocol::p10::v</qualifiedname>
         <initializer>= 10 * <ref refid="structgraphene_1_1protocol_1_1p10" kindref="compound">p10</ref>&lt;N-1&gt;::v</initializer>
         <briefdescription>
         </briefdescription>
@@ -24,12 +25,12 @@
         </inbodydescription>
         <location file="libraries/protocol/asset.cpp" line="354" column="29" bodyfile="libraries/protocol/asset.cpp" bodystart="354" bodyend="-1"/>
       </memberdef>
-      </sectiondef>
+    </sectiondef>
     <briefdescription>
     </briefdescription>
     <detaileddescription>
     </detaileddescription>
-    <location file="libraries/protocol/asset.cpp" line="353" column="1" bodyfile="libraries/protocol/asset.cpp" bodystart="352" bodyend="355"/>
+    <location file="libraries/protocol/asset.cpp" line="352" column="1" bodyfile="libraries/protocol/asset.cpp" bodystart="353" bodyend="355"/>
     <listofallmembers>
       <member refid="structgraphene_1_1protocol_1_1p10_1a7ad63b92be5868d52e549bb67eea9c60" prot="public" virt="non-virtual"><scope>graphene::protocol::p10</scope><name>v</name></member>
     </listofallmembers>

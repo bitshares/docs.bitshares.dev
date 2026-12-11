@@ -1,29 +1,16 @@
 <?xml version='1.0' encoding='UTF-8' standalone='no'?>
-<doxygen xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="compound.xsd" version="1.8.17">
+<doxygen xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="compound.xsd" version="1.9.8" xml:lang="en-US">
   <compounddef id="structgraphene_1_1es__objects_1_1detail_1_1es__objects__plugin__impl_1_1plugin__options" kind="struct" language="C++" prot="private">
     <compoundname>graphene::es_objects::detail::es_objects_plugin_impl::plugin_options</compoundname>
     <innerclass refid="structgraphene_1_1es__objects_1_1detail_1_1es__objects__plugin__impl_1_1plugin__options_1_1object__options" prot="public">graphene::es_objects::detail::es_objects_plugin_impl::plugin_options::object_options</innerclass>
-      <sectiondef kind="public-attrib">
+    <sectiondef kind="public-attrib">
       <memberdef kind="variable" id="structgraphene_1_1es__objects_1_1detail_1_1es__objects__plugin__impl_1_1plugin__options_1a65bf5e149260481882dad036d4d9ca71" prot="public" static="no" mutable="no">
         <type>std::string</type>
         <definition>std::string graphene::es_objects::detail::es_objects_plugin_impl::plugin_options::elasticsearch_url</definition>
         <argsstring></argsstring>
         <name>elasticsearch_url</name>
+        <qualifiedname>graphene::es_objects::detail::es_objects_plugin_impl::plugin_options::elasticsearch_url</qualifiedname>
         <initializer>= &quot;http://localhost:9200/&quot;</initializer>
-        <briefdescription>
-        </briefdescription>
-        <detaileddescription>
-        </detaileddescription>
-        <inbodydescription>
-        </inbodydescription>
-        <location file="libraries/plugins/es_objects/es_objects.cpp" line="71" column="22" bodyfile="libraries/plugins/es_objects/es_objects.cpp" bodystart="71" bodyend="-1"/>
-      </memberdef>
-      <memberdef kind="variable" id="structgraphene_1_1es__objects_1_1detail_1_1es__objects__plugin__impl_1_1plugin__options_1a91eeca7fc78c1895220426f2a105b936" prot="public" static="no" mutable="no">
-        <type>std::string</type>
-        <definition>std::string graphene::es_objects::detail::es_objects_plugin_impl::plugin_options::auth</definition>
-        <argsstring></argsstring>
-        <name>auth</name>
-        <initializer>= &quot;&quot;</initializer>
         <briefdescription>
         </briefdescription>
         <detaileddescription>
@@ -32,26 +19,28 @@
         </inbodydescription>
         <location file="libraries/plugins/es_objects/es_objects.cpp" line="72" column="22" bodyfile="libraries/plugins/es_objects/es_objects.cpp" bodystart="72" bodyend="-1"/>
       </memberdef>
-      <memberdef kind="variable" id="structgraphene_1_1es__objects_1_1detail_1_1es__objects__plugin__impl_1_1plugin__options_1abc785271d435935c0d4f2e2fcda87eed" prot="public" static="no" mutable="no">
-        <type>uint32_t</type>
-        <definition>uint32_t graphene::es_objects::detail::es_objects_plugin_impl::plugin_options::bulk_replay</definition>
+      <memberdef kind="variable" id="structgraphene_1_1es__objects_1_1detail_1_1es__objects__plugin__impl_1_1plugin__options_1a91eeca7fc78c1895220426f2a105b936" prot="public" static="no" mutable="no">
+        <type>std::string</type>
+        <definition>std::string graphene::es_objects::detail::es_objects_plugin_impl::plugin_options::auth</definition>
         <argsstring></argsstring>
-        <name>bulk_replay</name>
-        <initializer>= 10000</initializer>
+        <name>auth</name>
+        <qualifiedname>graphene::es_objects::detail::es_objects_plugin_impl::plugin_options::auth</qualifiedname>
+        <initializer>= &quot;&quot;</initializer>
         <briefdescription>
         </briefdescription>
         <detaileddescription>
         </detaileddescription>
         <inbodydescription>
         </inbodydescription>
-        <location file="libraries/plugins/es_objects/es_objects.cpp" line="73" column="19" bodyfile="libraries/plugins/es_objects/es_objects.cpp" bodystart="73" bodyend="-1"/>
+        <location file="libraries/plugins/es_objects/es_objects.cpp" line="73" column="22" bodyfile="libraries/plugins/es_objects/es_objects.cpp" bodystart="73" bodyend="-1"/>
       </memberdef>
-      <memberdef kind="variable" id="structgraphene_1_1es__objects_1_1detail_1_1es__objects__plugin__impl_1_1plugin__options_1ae87119a5e8611feeca11e227087da102" prot="public" static="no" mutable="no">
+      <memberdef kind="variable" id="structgraphene_1_1es__objects_1_1detail_1_1es__objects__plugin__impl_1_1plugin__options_1abc785271d435935c0d4f2e2fcda87eed" prot="public" static="no" mutable="no">
         <type>uint32_t</type>
-        <definition>uint32_t graphene::es_objects::detail::es_objects_plugin_impl::plugin_options::bulk_sync</definition>
+        <definition>uint32_t graphene::es_objects::detail::es_objects_plugin_impl::plugin_options::bulk_replay</definition>
         <argsstring></argsstring>
-        <name>bulk_sync</name>
-        <initializer>= 100</initializer>
+        <name>bulk_replay</name>
+        <qualifiedname>graphene::es_objects::detail::es_objects_plugin_impl::plugin_options::bulk_replay</qualifiedname>
+        <initializer>= 10000</initializer>
         <briefdescription>
         </briefdescription>
         <detaileddescription>
@@ -60,11 +49,27 @@
         </inbodydescription>
         <location file="libraries/plugins/es_objects/es_objects.cpp" line="74" column="19" bodyfile="libraries/plugins/es_objects/es_objects.cpp" bodystart="74" bodyend="-1"/>
       </memberdef>
+      <memberdef kind="variable" id="structgraphene_1_1es__objects_1_1detail_1_1es__objects__plugin__impl_1_1plugin__options_1ae87119a5e8611feeca11e227087da102" prot="public" static="no" mutable="no">
+        <type>uint32_t</type>
+        <definition>uint32_t graphene::es_objects::detail::es_objects_plugin_impl::plugin_options::bulk_sync</definition>
+        <argsstring></argsstring>
+        <name>bulk_sync</name>
+        <qualifiedname>graphene::es_objects::detail::es_objects_plugin_impl::plugin_options::bulk_sync</qualifiedname>
+        <initializer>= 100</initializer>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="libraries/plugins/es_objects/es_objects.cpp" line="75" column="19" bodyfile="libraries/plugins/es_objects/es_objects.cpp" bodystart="75" bodyend="-1"/>
+      </memberdef>
       <memberdef kind="variable" id="structgraphene_1_1es__objects_1_1detail_1_1es__objects__plugin__impl_1_1plugin__options_1adf0de3d68876c1708d666381b2df27ab" prot="public" static="no" mutable="no">
         <type><ref refid="structgraphene_1_1es__objects_1_1detail_1_1es__objects__plugin__impl_1_1plugin__options_1_1object__options" kindref="compound">object_options</ref></type>
         <definition>object_options graphene::es_objects::detail::es_objects_plugin_impl::plugin_options::proposals</definition>
         <argsstring></argsstring>
         <name>proposals</name>
+        <qualifiedname>graphene::es_objects::detail::es_objects_plugin_impl::plugin_options::proposals</qualifiedname>
         <initializer>{ true, false, true,  &quot;proposal&quot;   }</initializer>
         <briefdescription>
         </briefdescription>
@@ -72,13 +77,14 @@
         </detaileddescription>
         <inbodydescription>
         </inbodydescription>
-        <location file="libraries/plugins/es_objects/es_objects.cpp" line="76" column="25" bodyfile="libraries/plugins/es_objects/es_objects.cpp" bodystart="76" bodyend="-1"/>
+        <location file="libraries/plugins/es_objects/es_objects.cpp" line="77" column="25" bodyfile="libraries/plugins/es_objects/es_objects.cpp" bodystart="77" bodyend="77"/>
       </memberdef>
       <memberdef kind="variable" id="structgraphene_1_1es__objects_1_1detail_1_1es__objects__plugin__impl_1_1plugin__options_1a87678fa7d6a459a0fc884254cecf8db6" prot="public" static="no" mutable="no">
         <type><ref refid="structgraphene_1_1es__objects_1_1detail_1_1es__objects__plugin__impl_1_1plugin__options_1_1object__options" kindref="compound">object_options</ref></type>
         <definition>object_options graphene::es_objects::detail::es_objects_plugin_impl::plugin_options::accounts</definition>
         <argsstring></argsstring>
         <name>accounts</name>
+        <qualifiedname>graphene::es_objects::detail::es_objects_plugin_impl::plugin_options::accounts</qualifiedname>
         <initializer>{ true, false, true,  &quot;account&quot;    }</initializer>
         <briefdescription>
         </briefdescription>
@@ -86,13 +92,14 @@
         </detaileddescription>
         <inbodydescription>
         </inbodydescription>
-        <location file="libraries/plugins/es_objects/es_objects.cpp" line="77" column="25" bodyfile="libraries/plugins/es_objects/es_objects.cpp" bodystart="77" bodyend="-1"/>
+        <location file="libraries/plugins/es_objects/es_objects.cpp" line="78" column="25" bodyfile="libraries/plugins/es_objects/es_objects.cpp" bodystart="78" bodyend="78"/>
       </memberdef>
       <memberdef kind="variable" id="structgraphene_1_1es__objects_1_1detail_1_1es__objects__plugin__impl_1_1plugin__options_1af8cc704b47ff632b0710b7ec78d544c5" prot="public" static="no" mutable="no">
         <type><ref refid="structgraphene_1_1es__objects_1_1detail_1_1es__objects__plugin__impl_1_1plugin__options_1_1object__options" kindref="compound">object_options</ref></type>
         <definition>object_options graphene::es_objects::detail::es_objects_plugin_impl::plugin_options::assets</definition>
         <argsstring></argsstring>
         <name>assets</name>
+        <qualifiedname>graphene::es_objects::detail::es_objects_plugin_impl::plugin_options::assets</qualifiedname>
         <initializer>{ true, false, true,  &quot;asset&quot;      }</initializer>
         <briefdescription>
         </briefdescription>
@@ -100,13 +107,14 @@
         </detaileddescription>
         <inbodydescription>
         </inbodydescription>
-        <location file="libraries/plugins/es_objects/es_objects.cpp" line="78" column="25" bodyfile="libraries/plugins/es_objects/es_objects.cpp" bodystart="78" bodyend="-1"/>
+        <location file="libraries/plugins/es_objects/es_objects.cpp" line="79" column="25" bodyfile="libraries/plugins/es_objects/es_objects.cpp" bodystart="79" bodyend="79"/>
       </memberdef>
       <memberdef kind="variable" id="structgraphene_1_1es__objects_1_1detail_1_1es__objects__plugin__impl_1_1plugin__options_1a9399de8c683bf86d429a4963d8eca2bd" prot="public" static="no" mutable="no">
         <type><ref refid="structgraphene_1_1es__objects_1_1detail_1_1es__objects__plugin__impl_1_1plugin__options_1_1object__options" kindref="compound">object_options</ref></type>
         <definition>object_options graphene::es_objects::detail::es_objects_plugin_impl::plugin_options::balances</definition>
         <argsstring></argsstring>
         <name>balances</name>
+        <qualifiedname>graphene::es_objects::detail::es_objects_plugin_impl::plugin_options::balances</qualifiedname>
         <initializer>{ true, false, true,  &quot;balance&quot;    }</initializer>
         <briefdescription>
         </briefdescription>
@@ -114,13 +122,14 @@
         </detaileddescription>
         <inbodydescription>
         </inbodydescription>
-        <location file="libraries/plugins/es_objects/es_objects.cpp" line="79" column="25" bodyfile="libraries/plugins/es_objects/es_objects.cpp" bodystart="79" bodyend="-1"/>
+        <location file="libraries/plugins/es_objects/es_objects.cpp" line="80" column="25" bodyfile="libraries/plugins/es_objects/es_objects.cpp" bodystart="80" bodyend="80"/>
       </memberdef>
       <memberdef kind="variable" id="structgraphene_1_1es__objects_1_1detail_1_1es__objects__plugin__impl_1_1plugin__options_1ac79fbce94a3e60942dc1f4fc49b98c52" prot="public" static="no" mutable="no">
         <type><ref refid="structgraphene_1_1es__objects_1_1detail_1_1es__objects__plugin__impl_1_1plugin__options_1_1object__options" kindref="compound">object_options</ref></type>
         <definition>object_options graphene::es_objects::detail::es_objects_plugin_impl::plugin_options::limit_orders</definition>
         <argsstring></argsstring>
         <name>limit_orders</name>
+        <qualifiedname>graphene::es_objects::detail::es_objects_plugin_impl::plugin_options::limit_orders</qualifiedname>
         <initializer>{ true, false, false, &quot;limitorder&quot; }</initializer>
         <briefdescription>
         </briefdescription>
@@ -128,13 +137,14 @@
         </detaileddescription>
         <inbodydescription>
         </inbodydescription>
-        <location file="libraries/plugins/es_objects/es_objects.cpp" line="80" column="25" bodyfile="libraries/plugins/es_objects/es_objects.cpp" bodystart="80" bodyend="-1"/>
+        <location file="libraries/plugins/es_objects/es_objects.cpp" line="81" column="25" bodyfile="libraries/plugins/es_objects/es_objects.cpp" bodystart="81" bodyend="81"/>
       </memberdef>
       <memberdef kind="variable" id="structgraphene_1_1es__objects_1_1detail_1_1es__objects__plugin__impl_1_1plugin__options_1ad259078b0a8eb93ebd66b786123e57db" prot="public" static="no" mutable="no">
         <type><ref refid="structgraphene_1_1es__objects_1_1detail_1_1es__objects__plugin__impl_1_1plugin__options_1_1object__options" kindref="compound">object_options</ref></type>
         <definition>object_options graphene::es_objects::detail::es_objects_plugin_impl::plugin_options::asset_bitasset</definition>
         <argsstring></argsstring>
         <name>asset_bitasset</name>
+        <qualifiedname>graphene::es_objects::detail::es_objects_plugin_impl::plugin_options::asset_bitasset</qualifiedname>
         <initializer>{ true, false, true,  &quot;bitasset&quot;   }</initializer>
         <briefdescription>
         </briefdescription>
@@ -142,13 +152,14 @@
         </detaileddescription>
         <inbodydescription>
         </inbodydescription>
-        <location file="libraries/plugins/es_objects/es_objects.cpp" line="81" column="25" bodyfile="libraries/plugins/es_objects/es_objects.cpp" bodystart="81" bodyend="-1"/>
+        <location file="libraries/plugins/es_objects/es_objects.cpp" line="82" column="25" bodyfile="libraries/plugins/es_objects/es_objects.cpp" bodystart="82" bodyend="82"/>
       </memberdef>
       <memberdef kind="variable" id="structgraphene_1_1es__objects_1_1detail_1_1es__objects__plugin__impl_1_1plugin__options_1ac60869515cbab6c644a40f21ade1c542" prot="public" static="no" mutable="no">
         <type><ref refid="structgraphene_1_1es__objects_1_1detail_1_1es__objects__plugin__impl_1_1plugin__options_1_1object__options" kindref="compound">object_options</ref></type>
         <definition>object_options graphene::es_objects::detail::es_objects_plugin_impl::plugin_options::budget</definition>
         <argsstring></argsstring>
         <name>budget</name>
+        <qualifiedname>graphene::es_objects::detail::es_objects_plugin_impl::plugin_options::budget</qualifiedname>
         <initializer>{ true, false, true,  &quot;budget&quot;     }</initializer>
         <briefdescription>
         </briefdescription>
@@ -156,13 +167,14 @@
         </detaileddescription>
         <inbodydescription>
         </inbodydescription>
-        <location file="libraries/plugins/es_objects/es_objects.cpp" line="82" column="25" bodyfile="libraries/plugins/es_objects/es_objects.cpp" bodystart="82" bodyend="-1"/>
+        <location file="libraries/plugins/es_objects/es_objects.cpp" line="83" column="25" bodyfile="libraries/plugins/es_objects/es_objects.cpp" bodystart="83" bodyend="83"/>
       </memberdef>
       <memberdef kind="variable" id="structgraphene_1_1es__objects_1_1detail_1_1es__objects__plugin__impl_1_1plugin__options_1afaee1b7190054728eeb2562cb29b336d" prot="public" static="no" mutable="no">
         <type>std::string</type>
         <definition>std::string graphene::es_objects::detail::es_objects_plugin_impl::plugin_options::index_prefix</definition>
         <argsstring></argsstring>
         <name>index_prefix</name>
+        <qualifiedname>graphene::es_objects::detail::es_objects_plugin_impl::plugin_options::index_prefix</qualifiedname>
         <initializer>= &quot;objects-&quot;</initializer>
         <briefdescription>
         </briefdescription>
@@ -170,13 +182,14 @@
         </detaileddescription>
         <inbodydescription>
         </inbodydescription>
-        <location file="libraries/plugins/es_objects/es_objects.cpp" line="84" column="22" bodyfile="libraries/plugins/es_objects/es_objects.cpp" bodystart="84" bodyend="-1"/>
+        <location file="libraries/plugins/es_objects/es_objects.cpp" line="85" column="22" bodyfile="libraries/plugins/es_objects/es_objects.cpp" bodystart="85" bodyend="-1"/>
       </memberdef>
       <memberdef kind="variable" id="structgraphene_1_1es__objects_1_1detail_1_1es__objects__plugin__impl_1_1plugin__options_1a6729b861f502fdb7cfdbc4caca37b41f" prot="public" static="no" mutable="no">
         <type>uint16_t</type>
         <definition>uint16_t graphene::es_objects::detail::es_objects_plugin_impl::plugin_options::max_mapping_depth</definition>
         <argsstring></argsstring>
         <name>max_mapping_depth</name>
+        <qualifiedname>graphene::es_objects::detail::es_objects_plugin_impl::plugin_options::max_mapping_depth</qualifiedname>
         <initializer>= 10</initializer>
         <briefdescription>
         </briefdescription>
@@ -185,13 +198,14 @@
         </detaileddescription>
         <inbodydescription>
         </inbodydescription>
-        <location file="libraries/plugins/es_objects/es_objects.cpp" line="88" column="19" bodyfile="libraries/plugins/es_objects/es_objects.cpp" bodystart="88" bodyend="-1"/>
+        <location file="libraries/plugins/es_objects/es_objects.cpp" line="89" column="19" bodyfile="libraries/plugins/es_objects/es_objects.cpp" bodystart="89" bodyend="-1"/>
       </memberdef>
       <memberdef kind="variable" id="structgraphene_1_1es__objects_1_1detail_1_1es__objects__plugin__impl_1_1plugin__options_1abb79584036b730273ac2040370fa6402" prot="public" static="no" mutable="no">
         <type>uint32_t</type>
         <definition>uint32_t graphene::es_objects::detail::es_objects_plugin_impl::plugin_options::start_es_after_block</definition>
         <argsstring></argsstring>
         <name>start_es_after_block</name>
+        <qualifiedname>graphene::es_objects::detail::es_objects_plugin_impl::plugin_options::start_es_after_block</qualifiedname>
         <initializer>= 0</initializer>
         <briefdescription>
         </briefdescription>
@@ -199,13 +213,14 @@
         </detaileddescription>
         <inbodydescription>
         </inbodydescription>
-        <location file="libraries/plugins/es_objects/es_objects.cpp" line="90" column="19" bodyfile="libraries/plugins/es_objects/es_objects.cpp" bodystart="90" bodyend="-1"/>
+        <location file="libraries/plugins/es_objects/es_objects.cpp" line="91" column="19" bodyfile="libraries/plugins/es_objects/es_objects.cpp" bodystart="91" bodyend="-1"/>
       </memberdef>
       <memberdef kind="variable" id="structgraphene_1_1es__objects_1_1detail_1_1es__objects__plugin__impl_1_1plugin__options_1a3ba86837485bfcaae9d88734072433f6" prot="public" static="no" mutable="no">
         <type>bool</type>
         <definition>bool graphene::es_objects::detail::es_objects_plugin_impl::plugin_options::sync_db_on_startup</definition>
         <argsstring></argsstring>
         <name>sync_db_on_startup</name>
+        <qualifiedname>graphene::es_objects::detail::es_objects_plugin_impl::plugin_options::sync_db_on_startup</qualifiedname>
         <initializer>= false</initializer>
         <briefdescription>
         </briefdescription>
@@ -213,15 +228,16 @@
         </detaileddescription>
         <inbodydescription>
         </inbodydescription>
-        <location file="libraries/plugins/es_objects/es_objects.cpp" line="91" column="15" bodyfile="libraries/plugins/es_objects/es_objects.cpp" bodystart="91" bodyend="-1"/>
+        <location file="libraries/plugins/es_objects/es_objects.cpp" line="92" column="15" bodyfile="libraries/plugins/es_objects/es_objects.cpp" bodystart="92" bodyend="-1"/>
       </memberdef>
-      </sectiondef>
-      <sectiondef kind="public-func">
+    </sectiondef>
+    <sectiondef kind="public-func">
       <memberdef kind="function" id="structgraphene_1_1es__objects_1_1detail_1_1es__objects__plugin__impl_1_1plugin__options_1a77b80571f882fd8c0fbd54afe082ad11" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
         <type>void</type>
         <definition>void graphene::es_objects::detail::es_objects_plugin_impl::plugin_options::init</definition>
         <argsstring>(const boost::program_options::variables_map &amp;options)</argsstring>
         <name>init</name>
+        <qualifiedname>graphene::es_objects::detail::es_objects_plugin_impl::plugin_options::init</qualifiedname>
         <param>
           <type>const boost::program_options::variables_map &amp;</type>
           <declname>options</declname>
@@ -232,43 +248,43 @@
         </detaileddescription>
         <inbodydescription>
         </inbodydescription>
-        <location file="libraries/plugins/es_objects/es_objects.cpp" line="93" column="15" bodyfile="libraries/plugins/es_objects/es_objects.cpp" bodystart="472" bodyend="497"/>
+        <location file="libraries/plugins/es_objects/es_objects.cpp" line="94" column="15" bodyfile="libraries/plugins/es_objects/es_objects.cpp" bodystart="473" bodyend="498"/>
       </memberdef>
-      </sectiondef>
+    </sectiondef>
     <briefdescription>
     </briefdescription>
     <detaileddescription>
     </detaileddescription>
     <collaborationgraph>
-      <node id="3">
-        <label>string</label>
-      </node>
-      <node id="2">
-        <label>graphene::es_objects::detail::es_objects_plugin_impl::plugin_options::object_options</label>
-        <link refid="structgraphene_1_1es__objects_1_1detail_1_1es__objects__plugin__impl_1_1plugin__options_1_1object__options"/>
-        <childnode refid="3" relation="usage">
-          <edgelabel>index_name</edgelabel>
-        </childnode>
-      </node>
       <node id="1">
         <label>graphene::es_objects::detail::es_objects_plugin_impl::plugin_options</label>
         <childnode refid="2" relation="usage">
-          <edgelabel>proposals</edgelabel>
-          <edgelabel>budget</edgelabel>
-          <edgelabel>assets</edgelabel>
-          <edgelabel>limit_orders</edgelabel>
-          <edgelabel>accounts</edgelabel>
-          <edgelabel>balances</edgelabel>
-          <edgelabel>asset_bitasset</edgelabel>
+          <edgelabel>auth</edgelabel>
+          <edgelabel>elasticsearch_url</edgelabel>
+          <edgelabel>index_prefix</edgelabel>
         </childnode>
         <childnode refid="3" relation="usage">
-          <edgelabel>index_prefix</edgelabel>
-          <edgelabel>elasticsearch_url</edgelabel>
-          <edgelabel>auth</edgelabel>
+          <edgelabel>accounts</edgelabel>
+          <edgelabel>asset_bitasset</edgelabel>
+          <edgelabel>assets</edgelabel>
+          <edgelabel>balances</edgelabel>
+          <edgelabel>budget</edgelabel>
+          <edgelabel>limit_orders</edgelabel>
+          <edgelabel>proposals</edgelabel>
         </childnode>
       </node>
+      <node id="3">
+        <label>graphene::es_objects::detail::es_objects_plugin_impl::plugin_options::object_options</label>
+        <link refid="structgraphene_1_1es__objects_1_1detail_1_1es__objects__plugin__impl_1_1plugin__options_1_1object__options"/>
+        <childnode refid="2" relation="usage">
+          <edgelabel>index_name</edgelabel>
+        </childnode>
+      </node>
+      <node id="2">
+        <label>string</label>
+      </node>
     </collaborationgraph>
-    <location file="libraries/plugins/es_objects/es_objects.cpp" line="59" column="1" bodyfile="libraries/plugins/es_objects/es_objects.cpp" bodystart="58" bodyend="94"/>
+    <location file="libraries/plugins/es_objects/es_objects.cpp" line="59" column="7" bodyfile="libraries/plugins/es_objects/es_objects.cpp" bodystart="60" bodyend="95"/>
     <listofallmembers>
       <member refid="structgraphene_1_1es__objects_1_1detail_1_1es__objects__plugin__impl_1_1plugin__options_1a87678fa7d6a459a0fc884254cecf8db6" prot="public" virt="non-virtual"><scope>graphene::es_objects::detail::es_objects_plugin_impl::plugin_options</scope><name>accounts</name></member>
       <member refid="structgraphene_1_1es__objects_1_1detail_1_1es__objects__plugin__impl_1_1plugin__options_1ad259078b0a8eb93ebd66b786123e57db" prot="public" virt="non-virtual"><scope>graphene::es_objects::detail::es_objects_plugin_impl::plugin_options</scope><name>asset_bitasset</name></member>

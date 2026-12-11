@@ -1,5 +1,5 @@
 <?xml version='1.0' encoding='UTF-8' standalone='no'?>
-<doxygen xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="compound.xsd" version="1.8.17">
+<doxygen xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="compound.xsd" version="1.9.8" xml:lang="en-US">
   <compounddef id="namespacefc_1_1http" kind="namespace" language="C++">
     <compoundname>fc::http</compoundname>
     <innerclass refid="classfc_1_1http_1_1connection" prot="public">fc::http::connection</innerclass>
@@ -11,12 +11,13 @@
     <innerclass refid="classfc_1_1http_1_1websocket__server" prot="public">fc::http::websocket_server</innerclass>
     <innerclass refid="classfc_1_1http_1_1websocket__tls__server" prot="public">fc::http::websocket_tls_server</innerclass>
     <innernamespace refid="namespacefc_1_1http_1_1detail">fc::http::detail</innernamespace>
-      <sectiondef kind="typedef">
+    <sectiondef kind="typedef">
       <memberdef kind="typedef" id="namespacefc_1_1http_1a4e65ca3195c247113e0bbda9063356a2" prot="public" static="no">
         <type>std::vector&lt; <ref refid="structfc_1_1http_1_1header" kindref="compound">header</ref> &gt;</type>
         <definition>typedef std::vector&lt;header&gt; fc::http::headers</definition>
         <argsstring></argsstring>
         <name>headers</name>
+        <qualifiedname>fc::http::headers</qualifiedname>
         <briefdescription>
         </briefdescription>
         <detaileddescription>
@@ -30,6 +31,7 @@
         <definition>typedef std::shared_ptr&lt;connection&gt; fc::http::connection_ptr</definition>
         <argsstring></argsstring>
         <name>connection_ptr</name>
+        <qualifiedname>fc::http::connection_ptr</qualifiedname>
         <briefdescription>
         </briefdescription>
         <detaileddescription>
@@ -43,6 +45,7 @@
         <definition>typedef std::shared_ptr&lt;websocket_connection&gt; fc::http::websocket_connection_ptr</definition>
         <argsstring></argsstring>
         <name>websocket_connection_ptr</name>
+        <qualifiedname>fc::http::websocket_connection_ptr</qualifiedname>
         <briefdescription>
         </briefdescription>
         <detaileddescription>
@@ -56,6 +59,7 @@
         <definition>typedef std::function&lt;void(const websocket_connection_ptr&amp;)&gt; fc::http::on_connection_handler</definition>
         <argsstring></argsstring>
         <name>on_connection_handler</name>
+        <qualifiedname>fc::http::on_connection_handler</qualifiedname>
         <briefdescription>
         </briefdescription>
         <detaileddescription>
@@ -64,13 +68,14 @@
         </inbodydescription>
         <location file="libraries/fc/include/fc/network/http/websocket.hpp" line="49" column="26" bodyfile="libraries/fc/include/fc/network/http/websocket.hpp" bodystart="49" bodyend="-1"/>
       </memberdef>
-      </sectiondef>
-      <sectiondef kind="func">
+    </sectiondef>
+    <sectiondef kind="func">
       <memberdef kind="function" id="namespacefc_1_1http_1abfdaaf4b3b33fbc5171a1ee5a0082ac9" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
         <type>std::vector&lt; <ref refid="structfc_1_1http_1_1header" kindref="compound">header</ref> &gt;</type>
         <definition>std::vector&lt; header &gt; fc::http::parse_urlencoded_params</definition>
         <argsstring>(const std::string &amp;f)</argsstring>
         <name>parse_urlencoded_params</name>
+        <qualifiedname>fc::http::parse_urlencoded_params</qualifiedname>
         <param>
           <type>const std::string &amp;</type>
           <declname>f</declname>
@@ -83,11 +88,11 @@
         </inbodydescription>
         <location file="libraries/fc/src/network/http/http_connection.cpp" line="180" column="13" bodyfile="libraries/fc/src/network/http/http_connection.cpp" bodystart="180" bodyend="210" declfile="libraries/fc/include/fc/network/http/connection.hpp" declline="53" declcolumn="18"/>
       </memberdef>
-      </sectiondef>
+    </sectiondef>
     <briefdescription>
     </briefdescription>
     <detaileddescription>
     </detaileddescription>
-    <location file="libraries/fc/include/fc/network/http/connection.hpp" line="10" column="16"/>
+    <location file="libraries/fc/include/fc/network/http/connection.hpp" line="10" column="3"/>
   </compounddef>
 </doxygen>

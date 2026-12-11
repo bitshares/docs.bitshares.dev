@@ -1,16 +1,17 @@
 <?xml version='1.0' encoding='UTF-8' standalone='no'?>
-<doxygen xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="compound.xsd" version="1.8.17">
+<doxygen xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="compound.xsd" version="1.9.8" xml:lang="en-US">
   <compounddef id="structgraphene_1_1protocol_1_1balance__claim__operation" kind="struct" language="C++" prot="public">
     <compoundname>graphene::protocol::balance_claim_operation</compoundname>
     <basecompoundref refid="structgraphene_1_1protocol_1_1base__operation" prot="public" virt="non-virtual">graphene::protocol::base_operation</basecompoundref>
     <includes refid="balance_8hpp" local="no">balance.hpp</includes>
     <innerclass refid="structgraphene_1_1protocol_1_1balance__claim__operation_1_1fee__params__t" prot="public">graphene::protocol::balance_claim_operation::fee_params_t</innerclass>
-      <sectiondef kind="public-attrib">
+    <sectiondef kind="public-attrib">
       <memberdef kind="variable" id="structgraphene_1_1protocol_1_1balance__claim__operation_1a799e5f1ea5232c3d9d2bde3e2d8032ef" prot="public" static="no" mutable="no">
         <type><ref refid="structgraphene_1_1protocol_1_1asset" kindref="compound">asset</ref></type>
         <definition>asset graphene::protocol::balance_claim_operation::fee</definition>
         <argsstring></argsstring>
         <name>fee</name>
+        <qualifiedname>graphene::protocol::balance_claim_operation::fee</qualifiedname>
         <briefdescription>
         </briefdescription>
         <detaileddescription>
@@ -24,6 +25,7 @@
         <definition>account_id_type graphene::protocol::balance_claim_operation::deposit_to_account</definition>
         <argsstring></argsstring>
         <name>deposit_to_account</name>
+        <qualifiedname>graphene::protocol::balance_claim_operation::deposit_to_account</qualifiedname>
         <briefdescription>
         </briefdescription>
         <detaileddescription>
@@ -37,6 +39,7 @@
         <definition>balance_id_type graphene::protocol::balance_claim_operation::balance_to_claim</definition>
         <argsstring></argsstring>
         <name>balance_to_claim</name>
+        <qualifiedname>graphene::protocol::balance_claim_operation::balance_to_claim</qualifiedname>
         <briefdescription>
         </briefdescription>
         <detaileddescription>
@@ -50,6 +53,7 @@
         <definition>public_key_type graphene::protocol::balance_claim_operation::balance_owner_key</definition>
         <argsstring></argsstring>
         <name>balance_owner_key</name>
+        <qualifiedname>graphene::protocol::balance_claim_operation::balance_owner_key</qualifiedname>
         <briefdescription>
         </briefdescription>
         <detaileddescription>
@@ -63,6 +67,7 @@
         <definition>asset graphene::protocol::balance_claim_operation::total_claimed</definition>
         <argsstring></argsstring>
         <name>total_claimed</name>
+        <qualifiedname>graphene::protocol::balance_claim_operation::total_claimed</qualifiedname>
         <briefdescription>
         </briefdescription>
         <detaileddescription>
@@ -71,13 +76,14 @@
         </inbodydescription>
         <location file="libraries/protocol/include/graphene/protocol/balance.hpp" line="48" column="25" bodyfile="libraries/protocol/include/graphene/protocol/balance.hpp" bodystart="48" bodyend="-1"/>
       </memberdef>
-      </sectiondef>
-      <sectiondef kind="public-func">
+    </sectiondef>
+    <sectiondef kind="public-func">
       <memberdef kind="function" id="structgraphene_1_1protocol_1_1balance__claim__operation_1a90cb7f9de6766dd03afb74b39d5c5c1a" prot="public" static="no" const="yes" explicit="no" inline="yes" virt="non-virtual">
         <type>account_id_type</type>
         <definition>account_id_type graphene::protocol::balance_claim_operation::fee_payer</definition>
         <argsstring>() const</argsstring>
         <name>fee_payer</name>
+        <qualifiedname>graphene::protocol::balance_claim_operation::fee_payer</qualifiedname>
         <briefdescription>
         </briefdescription>
         <detaileddescription>
@@ -91,6 +97,7 @@
         <definition>share_type graphene::protocol::balance_claim_operation::calculate_fee</definition>
         <argsstring>(const fee_params_t &amp;) const</argsstring>
         <name>calculate_fee</name>
+        <qualifiedname>graphene::protocol::balance_claim_operation::calculate_fee</qualifiedname>
         <param>
           <type>const <ref refid="structgraphene_1_1protocol_1_1balance__claim__operation_1_1fee__params__t" kindref="compound">fee_params_t</ref> &amp;</type>
         </param>
@@ -107,6 +114,7 @@
         <definition>void graphene::protocol::balance_claim_operation::validate</definition>
         <argsstring>() const</argsstring>
         <name>validate</name>
+        <qualifiedname>graphene::protocol::balance_claim_operation::validate</qualifiedname>
         <reimplements refid="structgraphene_1_1protocol_1_1base__operation_1a23d617a6fa0921d3f5b51dd5167e7a29">validate</reimplements>
         <briefdescription>
         </briefdescription>
@@ -121,6 +129,7 @@
         <definition>void graphene::protocol::balance_claim_operation::get_required_authorities</definition>
         <argsstring>(vector&lt; authority &gt; &amp;a) const</argsstring>
         <name>get_required_authorities</name>
+        <qualifiedname>graphene::protocol::balance_claim_operation::get_required_authorities</qualifiedname>
         <reimplements refid="structgraphene_1_1protocol_1_1base__operation_1aabc48ce97877c67ff560b94284a7c0bb">get_required_authorities</reimplements>
         <param>
           <type>vector&lt; <ref refid="structgraphene_1_1protocol_1_1authority" kindref="compound">authority</ref> &gt; &amp;</type>
@@ -134,7 +143,7 @@
         </inbodydescription>
         <location file="libraries/protocol/include/graphene/protocol/balance.hpp" line="53" column="23" bodyfile="libraries/protocol/include/graphene/protocol/balance.hpp" bodystart="53" bodyend="56"/>
       </memberdef>
-      </sectiondef>
+    </sectiondef>
     <briefdescription>
 <para>Claim a balance in a <ref refid="classgraphene_1_1chain_1_1balance__object" kindref="compound">graphene::chain::balance_object</ref>. </para>
     </briefdescription>
@@ -154,14 +163,28 @@
       </node>
     </inheritancegraph>
     <collaborationgraph>
+      <node id="5">
+        <label>fc::safe_base&lt; T, &gt;</label>
+        <link refid="structfc_1_1safe__base"/>
+      </node>
+      <node id="6">
+        <label>account_id_type</label>
+      </node>
+      <node id="3">
+        <label>graphene::protocol::asset</label>
+        <link refid="structgraphene_1_1protocol_1_1asset"/>
+        <childnode refid="4" relation="usage">
+          <edgelabel>amount</edgelabel>
+        </childnode>
+      </node>
       <node id="1">
         <label>graphene::protocol::balance_claim_operation</label>
         <link refid="structgraphene_1_1protocol_1_1balance__claim__operation"/>
         <childnode refid="2" relation="public-inheritance">
         </childnode>
         <childnode refid="3" relation="usage">
-          <edgelabel>total_claimed</edgelabel>
           <edgelabel>fee</edgelabel>
+          <edgelabel>total_claimed</edgelabel>
         </childnode>
         <childnode refid="6" relation="usage">
           <edgelabel>deposit_to_account</edgelabel>
@@ -170,12 +193,16 @@
           <edgelabel>balance_owner_key</edgelabel>
         </childnode>
       </node>
-      <node id="5">
-        <label>fc::safe_base&lt; int64_t &gt;</label>
-        <link refid="structfc_1_1safe__base"/>
+      <node id="2">
+        <label>graphene::protocol::base_operation</label>
+        <link refid="structgraphene_1_1protocol_1_1base__operation"/>
       </node>
-      <node id="6">
-        <label>account_id_type</label>
+      <node id="7">
+        <label>graphene::protocol::public_key_type</label>
+        <link refid="structgraphene_1_1protocol_1_1public__key__type"/>
+        <childnode refid="8" relation="usage">
+          <edgelabel>key_data</edgelabel>
+        </childnode>
       </node>
       <node id="4">
         <label>fc::safe&lt; int64_t &gt;</label>
@@ -187,26 +214,8 @@
         <label>fc::zero_initialized_array&lt; unsigned char, 33 &gt;</label>
         <link refid="classfc_1_1zero__initialized__array"/>
       </node>
-      <node id="2">
-        <label>graphene::protocol::base_operation</label>
-        <link refid="structgraphene_1_1protocol_1_1base__operation"/>
-      </node>
-      <node id="3">
-        <label>graphene::protocol::asset</label>
-        <link refid="structgraphene_1_1protocol_1_1asset"/>
-        <childnode refid="4" relation="usage">
-          <edgelabel>amount</edgelabel>
-        </childnode>
-      </node>
-      <node id="7">
-        <label>graphene::protocol::public_key_type</label>
-        <link refid="structgraphene_1_1protocol_1_1public__key__type"/>
-        <childnode refid="8" relation="usage">
-          <edgelabel>key_data</edgelabel>
-        </childnode>
-      </node>
     </collaborationgraph>
-    <location file="libraries/protocol/include/graphene/protocol/balance.hpp" line="41" column="1" bodyfile="libraries/protocol/include/graphene/protocol/balance.hpp" bodystart="40" bodyend="57"/>
+    <location file="libraries/protocol/include/graphene/protocol/balance.hpp" line="40" column="4" bodyfile="libraries/protocol/include/graphene/protocol/balance.hpp" bodystart="41" bodyend="57"/>
     <listofallmembers>
       <member refid="structgraphene_1_1protocol_1_1balance__claim__operation_1af398acbf11d5d567e8db94c704c43fba" prot="public" virt="non-virtual"><scope>graphene::protocol::balance_claim_operation</scope><name>balance_owner_key</name></member>
       <member refid="structgraphene_1_1protocol_1_1balance__claim__operation_1ac0eab2b3a032d2ed1d730af5bb07b6d5" prot="public" virt="non-virtual"><scope>graphene::protocol::balance_claim_operation</scope><name>balance_to_claim</name></member>

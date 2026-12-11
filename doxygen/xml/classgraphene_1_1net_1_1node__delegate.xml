@@ -1,16 +1,17 @@
 <?xml version='1.0' encoding='UTF-8' standalone='no'?>
-<doxygen xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="compound.xsd" version="1.8.17">
+<doxygen xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="compound.xsd" version="1.9.8" xml:lang="en-US">
   <compounddef id="classgraphene_1_1net_1_1node__delegate" kind="class" language="C++" prot="public" abstract="yes">
     <compoundname>graphene::net::node_delegate</compoundname>
     <derivedcompoundref refid="classgraphene_1_1app_1_1detail_1_1application__impl" prot="public" virt="non-virtual">graphene::app::detail::application_impl</derivedcompoundref>
     <derivedcompoundref refid="classgraphene_1_1net_1_1detail_1_1statistics__gathering__node__delegate__wrapper" prot="public" virt="non-virtual">graphene::net::detail::statistics_gathering_node_delegate_wrapper</derivedcompoundref>
     <includes refid="node_8hpp" local="no">node.hpp</includes>
-      <sectiondef kind="public-func">
+    <sectiondef kind="public-func">
       <memberdef kind="function" id="classgraphene_1_1net_1_1node__delegate_1a9c17b7796f2f106c161e2cf0c9c6b66b" prot="public" static="no" const="no" explicit="no" inline="no" virt="virtual">
         <type></type>
         <definition>virtual graphene::net::node_delegate::~node_delegate</definition>
         <argsstring>()=default</argsstring>
         <name>~node_delegate</name>
+        <qualifiedname>graphene::net::node_delegate::~node_delegate</qualifiedname>
         <briefdescription>
         </briefdescription>
         <detaileddescription>
@@ -24,6 +25,7 @@
         <definition>virtual bool graphene::net::node_delegate::has_item</definition>
         <argsstring>(const net::item_id &amp;id)=0</argsstring>
         <name>has_item</name>
+        <qualifiedname>graphene::net::node_delegate::has_item</qualifiedname>
         <reimplementedby refid="classgraphene_1_1net_1_1detail_1_1statistics__gathering__node__delegate__wrapper_1a2380752b08d06a0ebc904cd5311c1b53">has_item</reimplementedby>
         <reimplementedby refid="classgraphene_1_1app_1_1detail_1_1application__impl_1a46e14a1b20cb3b78e93f8267af3028de">has_item</reimplementedby>
         <param>
@@ -44,6 +46,7 @@
         <definition>virtual bool graphene::net::node_delegate::handle_block</definition>
         <argsstring>(const graphene::net::block_message &amp;blk_msg, bool sync_mode, std::vector&lt; message_hash_type &gt; &amp;contained_transaction_msg_ids)=0</argsstring>
         <name>handle_block</name>
+        <qualifiedname>graphene::net::node_delegate::handle_block</qualifiedname>
         <reimplementedby refid="classgraphene_1_1net_1_1detail_1_1statistics__gathering__node__delegate__wrapper_1ab7f843bf1cc02857465130dd34999580">handle_block</reimplementedby>
         <param>
           <type>const <ref refid="structgraphene_1_1net_1_1block__message" kindref="compound">graphene::net::block_message</ref> &amp;</type>
@@ -108,6 +111,7 @@
         <definition>virtual void graphene::net::node_delegate::handle_transaction</definition>
         <argsstring>(const graphene::net::trx_message &amp;trx_msg)=0</argsstring>
         <name>handle_transaction</name>
+        <qualifiedname>graphene::net::node_delegate::handle_transaction</qualifiedname>
         <reimplementedby refid="classgraphene_1_1app_1_1detail_1_1application__impl_1a1957c5d15b2e71ffcdc8e3d26a81ef51">handle_transaction</reimplementedby>
         <reimplementedby refid="classgraphene_1_1net_1_1detail_1_1statistics__gathering__node__delegate__wrapper_1a4f226499fd8a014448a21b8016a3cb86">handle_transaction</reimplementedby>
         <param>
@@ -138,6 +142,7 @@
         <definition>virtual void graphene::net::node_delegate::handle_message</definition>
         <argsstring>(const message &amp;message_to_process)=0</argsstring>
         <name>handle_message</name>
+        <qualifiedname>graphene::net::node_delegate::handle_message</qualifiedname>
         <reimplementedby refid="classgraphene_1_1app_1_1detail_1_1application__impl_1a8dc565859e27afcfd6f3752bd4feea00">handle_message</reimplementedby>
         <reimplementedby refid="classgraphene_1_1net_1_1detail_1_1statistics__gathering__node__delegate__wrapper_1a825a59ae61898c188270c66f91803ae0">handle_message</reimplementedby>
         <param>
@@ -163,11 +168,12 @@
         </inbodydescription>
         <location file="libraries/net/include/graphene/net/node.hpp" line="96" column="23"/>
       </memberdef>
-      <memberdef kind="function" id="classgraphene_1_1net_1_1node__delegate_1a74b20c0bd09734e2e483809f0fb1d81a" prot="public" static="no" const="no" explicit="no" inline="no" virt="pure-virtual">
+      <memberdef kind="function" id="classgraphene_1_1net_1_1node__delegate_1a4e839a508741863da365a7254c9927cd" prot="public" static="no" const="no" explicit="no" inline="no" virt="pure-virtual">
         <type>std::vector&lt; <ref refid="namespacegraphene_1_1net_1ae6a74bd458bbef0d6d21dd35c74c6235" kindref="member">item_hash_t</ref> &gt;</type>
-        <definition>virtual std::vector&lt;item_hash_t&gt; graphene::net::node_delegate::get_block_ids</definition>
+        <definition>virtual std::vector&lt; item_hash_t &gt; graphene::net::node_delegate::get_block_ids</definition>
         <argsstring>(const std::vector&lt; item_hash_t &gt; &amp;blockchain_synopsis, uint32_t &amp;remaining_item_count, uint32_t limit=2000)=0</argsstring>
         <name>get_block_ids</name>
+        <qualifiedname>graphene::net::node_delegate::get_block_ids</qualifiedname>
         <reimplementedby refid="classgraphene_1_1net_1_1detail_1_1statistics__gathering__node__delegate__wrapper_1a2929f37b4d1b3710dfced7cbcb628941">get_block_ids</reimplementedby>
         <param>
           <type>const std::vector&lt; <ref refid="namespacegraphene_1_1net_1ae6a74bd458bbef0d6d21dd35c74c6235" kindref="member">item_hash_t</ref> &gt; &amp;</type>
@@ -196,6 +202,7 @@
         <definition>virtual message graphene::net::node_delegate::get_item</definition>
         <argsstring>(const item_id &amp;id)=0</argsstring>
         <name>get_item</name>
+        <qualifiedname>graphene::net::node_delegate::get_item</qualifiedname>
         <reimplementedby refid="classgraphene_1_1app_1_1detail_1_1application__impl_1aff166590e90eec9081d50a5d63fd97a8">get_item</reimplementedby>
         <reimplementedby refid="classgraphene_1_1net_1_1detail_1_1statistics__gathering__node__delegate__wrapper_1a98c70bc00568dd0946526e73b6067d37">get_item</reimplementedby>
         <param>
@@ -216,6 +223,7 @@
         <definition>virtual chain_id_type graphene::net::node_delegate::get_chain_id</definition>
         <argsstring>() const =0</argsstring>
         <name>get_chain_id</name>
+        <qualifiedname>graphene::net::node_delegate::get_chain_id</qualifiedname>
         <reimplementedby refid="classgraphene_1_1app_1_1detail_1_1application__impl_1ae901d1ad1ef060f430822036fa152ff6">get_chain_id</reimplementedby>
         <reimplementedby refid="classgraphene_1_1net_1_1detail_1_1statistics__gathering__node__delegate__wrapper_1a84050ceda8ee5729b2f8e21b7a8448ad">get_chain_id</reimplementedby>
         <briefdescription>
@@ -226,11 +234,12 @@
         </inbodydescription>
         <location file="libraries/net/include/graphene/net/node.hpp" line="114" column="32"/>
       </memberdef>
-      <memberdef kind="function" id="classgraphene_1_1net_1_1node__delegate_1a0f144d17fc3bd79ac59ef4f3372d406a" prot="public" static="no" const="no" explicit="no" inline="no" virt="pure-virtual">
+      <memberdef kind="function" id="classgraphene_1_1net_1_1node__delegate_1a794a231fb817b6d2553c4267584a2f1a" prot="public" static="no" const="no" explicit="no" inline="no" virt="pure-virtual">
         <type>std::vector&lt; <ref refid="namespacegraphene_1_1net_1ae6a74bd458bbef0d6d21dd35c74c6235" kindref="member">item_hash_t</ref> &gt;</type>
-        <definition>virtual std::vector&lt;item_hash_t&gt; graphene::net::node_delegate::get_blockchain_synopsis</definition>
+        <definition>virtual std::vector&lt; item_hash_t &gt; graphene::net::node_delegate::get_blockchain_synopsis</definition>
         <argsstring>(const item_hash_t &amp;reference_point, uint32_t number_of_blocks_after_reference_point)=0</argsstring>
         <name>get_blockchain_synopsis</name>
+        <qualifiedname>graphene::net::node_delegate::get_blockchain_synopsis</qualifiedname>
         <reimplementedby refid="classgraphene_1_1app_1_1detail_1_1application__impl_1a2696bb9c0a104b9726f059bbd340a88d">get_blockchain_synopsis</reimplementedby>
         <reimplementedby refid="classgraphene_1_1net_1_1detail_1_1statistics__gathering__node__delegate__wrapper_1a8e3f17a7b8213696c5d034885eebcddb">get_blockchain_synopsis</reimplementedby>
         <param>
@@ -256,6 +265,7 @@
         <definition>virtual void graphene::net::node_delegate::sync_status</definition>
         <argsstring>(uint32_t item_type, uint32_t item_count)=0</argsstring>
         <name>sync_status</name>
+        <qualifiedname>graphene::net::node_delegate::sync_status</qualifiedname>
         <reimplementedby refid="classgraphene_1_1app_1_1detail_1_1application__impl_1a5eec95c126c0fd0e2e7d6cab4fa60e85">sync_status</reimplementedby>
         <reimplementedby refid="classgraphene_1_1net_1_1detail_1_1statistics__gathering__node__delegate__wrapper_1a9197651148a4e99fbca84e93217ffff8">sync_status</reimplementedby>
         <param>
@@ -298,6 +308,7 @@
         <definition>virtual void graphene::net::node_delegate::connection_count_changed</definition>
         <argsstring>(uint32_t c)=0</argsstring>
         <name>connection_count_changed</name>
+        <qualifiedname>graphene::net::node_delegate::connection_count_changed</qualifiedname>
         <reimplementedby refid="classgraphene_1_1app_1_1detail_1_1application__impl_1a01bbb97b242780b662ea626cf0636903">connection_count_changed</reimplementedby>
         <reimplementedby refid="classgraphene_1_1net_1_1detail_1_1statistics__gathering__node__delegate__wrapper_1afe1e00af0b540b4e7f943bb90484f340">connection_count_changed</reimplementedby>
         <param>
@@ -318,6 +329,7 @@
         <definition>virtual uint32_t graphene::net::node_delegate::get_block_number</definition>
         <argsstring>(const item_hash_t &amp;block_id)=0</argsstring>
         <name>get_block_number</name>
+        <qualifiedname>graphene::net::node_delegate::get_block_number</qualifiedname>
         <reimplementedby refid="classgraphene_1_1app_1_1detail_1_1application__impl_1a679ccffe63b7c317c4db783b04e8df25">get_block_number</reimplementedby>
         <reimplementedby refid="classgraphene_1_1net_1_1detail_1_1statistics__gathering__node__delegate__wrapper_1a757c799af3450172b429a9e30d8fd2a9">get_block_number</reimplementedby>
         <param>
@@ -337,6 +349,7 @@
         <definition>virtual fc::time_point_sec graphene::net::node_delegate::get_block_time</definition>
         <argsstring>(const item_hash_t &amp;block_id)=0</argsstring>
         <name>get_block_time</name>
+        <qualifiedname>graphene::net::node_delegate::get_block_time</qualifiedname>
         <reimplementedby refid="classgraphene_1_1app_1_1detail_1_1application__impl_1a6c811120f251bdf274099b988560768d">get_block_time</reimplementedby>
         <reimplementedby refid="classgraphene_1_1net_1_1detail_1_1statistics__gathering__node__delegate__wrapper_1a2a664b7a1494f7f4b8691300af01372d">get_block_time</reimplementedby>
         <param>
@@ -357,6 +370,7 @@
         <definition>virtual item_hash_t graphene::net::node_delegate::get_head_block_id</definition>
         <argsstring>() const =0</argsstring>
         <name>get_head_block_id</name>
+        <qualifiedname>graphene::net::node_delegate::get_head_block_id</qualifiedname>
         <reimplementedby refid="classgraphene_1_1app_1_1detail_1_1application__impl_1a169f751575f1c254aba4200fde31a879">get_head_block_id</reimplementedby>
         <reimplementedby refid="classgraphene_1_1net_1_1detail_1_1statistics__gathering__node__delegate__wrapper_1acbbbaf0262662158065a355113885b81">get_head_block_id</reimplementedby>
         <briefdescription>
@@ -372,6 +386,7 @@
         <definition>virtual uint32_t graphene::net::node_delegate::estimate_last_known_fork_from_git_revision_timestamp</definition>
         <argsstring>(uint32_t unix_timestamp) const =0</argsstring>
         <name>estimate_last_known_fork_from_git_revision_timestamp</name>
+        <qualifiedname>graphene::net::node_delegate::estimate_last_known_fork_from_git_revision_timestamp</qualifiedname>
         <reimplementedby refid="classgraphene_1_1app_1_1detail_1_1application__impl_1a6b0ee0db78442dc1b75de0acc634c12e">estimate_last_known_fork_from_git_revision_timestamp</reimplementedby>
         <reimplementedby refid="classgraphene_1_1net_1_1detail_1_1statistics__gathering__node__delegate__wrapper_1a1ddb874ef9e6b37f3f317ac128ab75e9">estimate_last_known_fork_from_git_revision_timestamp</reimplementedby>
         <param>
@@ -391,6 +406,7 @@
         <definition>virtual void graphene::net::node_delegate::error_encountered</definition>
         <argsstring>(const std::string &amp;message, const fc::oexception &amp;error)=0</argsstring>
         <name>error_encountered</name>
+        <qualifiedname>graphene::net::node_delegate::error_encountered</qualifiedname>
         <reimplementedby refid="classgraphene_1_1app_1_1detail_1_1application__impl_1a2a0e962fe925e8e987208e3dc6c21863">error_encountered</reimplementedby>
         <reimplementedby refid="classgraphene_1_1net_1_1detail_1_1statistics__gathering__node__delegate__wrapper_1a792629477c7ab4cbedbd7e3bdbb28665">error_encountered</reimplementedby>
         <param>
@@ -414,6 +430,7 @@
         <definition>virtual uint8_t graphene::net::node_delegate::get_current_block_interval_in_seconds</definition>
         <argsstring>() const =0</argsstring>
         <name>get_current_block_interval_in_seconds</name>
+        <qualifiedname>graphene::net::node_delegate::get_current_block_interval_in_seconds</qualifiedname>
         <reimplementedby refid="classgraphene_1_1app_1_1detail_1_1application__impl_1a5a16866ca1ed46f734043f473fad7735">get_current_block_interval_in_seconds</reimplementedby>
         <reimplementedby refid="classgraphene_1_1net_1_1detail_1_1statistics__gathering__node__delegate__wrapper_1a2f7f2231d16ecbaaad38079559a3d0a8">get_current_block_interval_in_seconds</reimplementedby>
         <briefdescription>
@@ -424,7 +441,7 @@
         </inbodydescription>
         <location file="libraries/net/include/graphene/net/node.hpp" line="164" column="26"/>
       </memberdef>
-      </sectiondef>
+    </sectiondef>
     <briefdescription>
 <para>used by node reports status to client or fetch data from client </para>
     </briefdescription>
@@ -448,15 +465,15 @@
         <link refid="classgraphene_1_1net_1_1node__delegate"/>
       </node>
     </inheritancegraph>
-    <location file="libraries/net/include/graphene/net/node.hpp" line="57" column="1" bodyfile="libraries/net/include/graphene/net/node.hpp" bodystart="56" bodyend="166"/>
+    <location file="libraries/net/include/graphene/net/node.hpp" line="56" column="4" bodyfile="libraries/net/include/graphene/net/node.hpp" bodystart="57" bodyend="166"/>
     <listofallmembers>
       <member refid="classgraphene_1_1net_1_1node__delegate_1aeb54b89d68318b06a155f5eff640f2df" prot="public" virt="pure-virtual"><scope>graphene::net::node_delegate</scope><name>connection_count_changed</name></member>
       <member refid="classgraphene_1_1net_1_1node__delegate_1a1e4d4a7ce301380c67d2908c4d8e8aeb" prot="public" virt="pure-virtual"><scope>graphene::net::node_delegate</scope><name>error_encountered</name></member>
       <member refid="classgraphene_1_1net_1_1node__delegate_1ac9075e9cdef0eb9d3757ef375efcdff1" prot="public" virt="pure-virtual"><scope>graphene::net::node_delegate</scope><name>estimate_last_known_fork_from_git_revision_timestamp</name></member>
-      <member refid="classgraphene_1_1net_1_1node__delegate_1a74b20c0bd09734e2e483809f0fb1d81a" prot="public" virt="pure-virtual"><scope>graphene::net::node_delegate</scope><name>get_block_ids</name></member>
+      <member refid="classgraphene_1_1net_1_1node__delegate_1a4e839a508741863da365a7254c9927cd" prot="public" virt="pure-virtual"><scope>graphene::net::node_delegate</scope><name>get_block_ids</name></member>
       <member refid="classgraphene_1_1net_1_1node__delegate_1a8620fff6f74e76e5583f4046f7ca3b46" prot="public" virt="pure-virtual"><scope>graphene::net::node_delegate</scope><name>get_block_number</name></member>
       <member refid="classgraphene_1_1net_1_1node__delegate_1a4795a26af1b8ac700479e7e0fd293bd0" prot="public" virt="pure-virtual"><scope>graphene::net::node_delegate</scope><name>get_block_time</name></member>
-      <member refid="classgraphene_1_1net_1_1node__delegate_1a0f144d17fc3bd79ac59ef4f3372d406a" prot="public" virt="pure-virtual"><scope>graphene::net::node_delegate</scope><name>get_blockchain_synopsis</name></member>
+      <member refid="classgraphene_1_1net_1_1node__delegate_1a794a231fb817b6d2553c4267584a2f1a" prot="public" virt="pure-virtual"><scope>graphene::net::node_delegate</scope><name>get_blockchain_synopsis</name></member>
       <member refid="classgraphene_1_1net_1_1node__delegate_1a6abb2ff8bf61ef04b31e1a3685dff950" prot="public" virt="pure-virtual"><scope>graphene::net::node_delegate</scope><name>get_chain_id</name></member>
       <member refid="classgraphene_1_1net_1_1node__delegate_1a74351fae3daf10fcb9c5ae2505eeab19" prot="public" virt="pure-virtual"><scope>graphene::net::node_delegate</scope><name>get_current_block_interval_in_seconds</name></member>
       <member refid="classgraphene_1_1net_1_1node__delegate_1ae9da839865d1ac8902096b65c7e13502" prot="public" virt="pure-virtual"><scope>graphene::net::node_delegate</scope><name>get_head_block_id</name></member>

@@ -1,16 +1,17 @@
 <?xml version='1.0' encoding='UTF-8' standalone='no'?>
-<doxygen xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="compound.xsd" version="1.8.17">
+<doxygen xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="compound.xsd" version="1.9.8" xml:lang="en-US">
   <compounddef id="structgraphene_1_1protocol_1_1asset__settle__cancel__operation" kind="struct" language="C++" prot="public">
     <compoundname>graphene::protocol::asset_settle_cancel_operation</compoundname>
     <basecompoundref refid="structgraphene_1_1protocol_1_1base__operation" prot="public" virt="non-virtual">graphene::protocol::base_operation</basecompoundref>
     <includes refid="asset__ops_8hpp" local="no">asset_ops.hpp</includes>
     <innerclass refid="structgraphene_1_1protocol_1_1asset__settle__cancel__operation_1_1fee__params__t" prot="public">graphene::protocol::asset_settle_cancel_operation::fee_params_t</innerclass>
-      <sectiondef kind="public-attrib">
+    <sectiondef kind="public-attrib">
       <memberdef kind="variable" id="structgraphene_1_1protocol_1_1asset__settle__cancel__operation_1a507276fc767bea386fd21b24e79d2398" prot="public" static="no" mutable="no">
         <type><ref refid="structgraphene_1_1protocol_1_1asset" kindref="compound">asset</ref></type>
         <definition>asset graphene::protocol::asset_settle_cancel_operation::fee</definition>
         <argsstring></argsstring>
         <name>fee</name>
+        <qualifiedname>graphene::protocol::asset_settle_cancel_operation::fee</qualifiedname>
         <briefdescription>
         </briefdescription>
         <detaileddescription>
@@ -24,6 +25,7 @@
         <definition>force_settlement_id_type graphene::protocol::asset_settle_cancel_operation::settlement</definition>
         <argsstring></argsstring>
         <name>settlement</name>
+        <qualifiedname>graphene::protocol::asset_settle_cancel_operation::settlement</qualifiedname>
         <briefdescription>
         </briefdescription>
         <detaileddescription>
@@ -37,6 +39,7 @@
         <definition>account_id_type graphene::protocol::asset_settle_cancel_operation::account</definition>
         <argsstring></argsstring>
         <name>account</name>
+        <qualifiedname>graphene::protocol::asset_settle_cancel_operation::account</qualifiedname>
         <briefdescription>
 <para>Account requesting the force settlement. This account pays the fee. </para>
         </briefdescription>
@@ -51,6 +54,7 @@
         <definition>asset graphene::protocol::asset_settle_cancel_operation::amount</definition>
         <argsstring></argsstring>
         <name>amount</name>
+        <qualifiedname>graphene::protocol::asset_settle_cancel_operation::amount</qualifiedname>
         <briefdescription>
 <para>Amount of asset to force settle. This must be a market-issued asset. </para>
         </briefdescription>
@@ -60,13 +64,14 @@
         </inbodydescription>
         <location file="libraries/protocol/include/graphene/protocol/asset_ops.hpp" line="306" column="23" bodyfile="libraries/protocol/include/graphene/protocol/asset_ops.hpp" bodystart="306" bodyend="-1"/>
       </memberdef>
-      </sectiondef>
-      <sectiondef kind="public-func">
+    </sectiondef>
+    <sectiondef kind="public-func">
       <memberdef kind="function" id="structgraphene_1_1protocol_1_1asset__settle__cancel__operation_1a365e91840bb9006e38e2391b3e3236ec" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
         <type></type>
         <definition>graphene::protocol::asset_settle_cancel_operation::asset_settle_cancel_operation</definition>
         <argsstring>()=default</argsstring>
         <name>asset_settle_cancel_operation</name>
+        <qualifiedname>graphene::protocol::asset_settle_cancel_operation::asset_settle_cancel_operation</qualifiedname>
         <briefdescription>
         </briefdescription>
         <detaileddescription>
@@ -80,6 +85,7 @@
         <definition>graphene::protocol::asset_settle_cancel_operation::asset_settle_cancel_operation</definition>
         <argsstring>(const force_settlement_id_type &amp;fsid, const account_id_type &amp;aid, const asset &amp;a)</argsstring>
         <name>asset_settle_cancel_operation</name>
+        <qualifiedname>graphene::protocol::asset_settle_cancel_operation::asset_settle_cancel_operation</qualifiedname>
         <param>
           <type>const force_settlement_id_type &amp;</type>
           <declname>fsid</declname>
@@ -105,6 +111,7 @@
         <definition>account_id_type graphene::protocol::asset_settle_cancel_operation::fee_payer</definition>
         <argsstring>() const</argsstring>
         <name>fee_payer</name>
+        <qualifiedname>graphene::protocol::asset_settle_cancel_operation::fee_payer</qualifiedname>
         <briefdescription>
         </briefdescription>
         <detaileddescription>
@@ -118,6 +125,7 @@
         <definition>void graphene::protocol::asset_settle_cancel_operation::validate</definition>
         <argsstring>() const</argsstring>
         <name>validate</name>
+        <qualifiedname>graphene::protocol::asset_settle_cancel_operation::validate</qualifiedname>
         <reimplements refid="structgraphene_1_1protocol_1_1base__operation_1a23d617a6fa0921d3f5b51dd5167e7a29">validate</reimplements>
         <briefdescription>
         </briefdescription>
@@ -132,6 +140,7 @@
         <definition>share_type graphene::protocol::asset_settle_cancel_operation::calculate_fee</definition>
         <argsstring>(const fee_params_t &amp;params) const</argsstring>
         <name>calculate_fee</name>
+        <qualifiedname>graphene::protocol::asset_settle_cancel_operation::calculate_fee</qualifiedname>
         <param>
           <type>const <ref refid="structgraphene_1_1protocol_1_1asset__settle__cancel__operation_1_1fee__params__t" kindref="compound">fee_params_t</ref> &amp;</type>
           <declname>params</declname>
@@ -144,7 +153,7 @@
         </inbodydescription>
         <location file="libraries/protocol/include/graphene/protocol/asset_ops.hpp" line="315" column="18" bodyfile="libraries/protocol/include/graphene/protocol/asset_ops.hpp" bodystart="315" bodyend="316"/>
       </memberdef>
-      </sectiondef>
+    </sectiondef>
     <briefdescription>
     </briefdescription>
     <detaileddescription>
@@ -163,35 +172,12 @@
       </node>
     </inheritancegraph>
     <collaborationgraph>
-      <node id="1">
-        <label>graphene::protocol::asset_settle_cancel_operation</label>
-        <link refid="structgraphene_1_1protocol_1_1asset__settle__cancel__operation"/>
-        <childnode refid="2" relation="public-inheritance">
-        </childnode>
-        <childnode refid="3" relation="usage">
-          <edgelabel>fee</edgelabel>
-          <edgelabel>amount</edgelabel>
-        </childnode>
-        <childnode refid="6" relation="usage">
-          <edgelabel>account</edgelabel>
-        </childnode>
-      </node>
       <node id="5">
-        <label>fc::safe_base&lt; int64_t &gt;</label>
+        <label>fc::safe_base&lt; T, &gt;</label>
         <link refid="structfc_1_1safe__base"/>
       </node>
       <node id="6">
         <label>account_id_type</label>
-      </node>
-      <node id="4">
-        <label>fc::safe&lt; int64_t &gt;</label>
-        <link refid="structfc_1_1safe"/>
-        <childnode refid="5" relation="public-inheritance">
-        </childnode>
-      </node>
-      <node id="2">
-        <label>graphene::protocol::base_operation</label>
-        <link refid="structgraphene_1_1protocol_1_1base__operation"/>
       </node>
       <node id="3">
         <label>graphene::protocol::asset</label>
@@ -200,8 +186,31 @@
           <edgelabel>amount</edgelabel>
         </childnode>
       </node>
+      <node id="1">
+        <label>graphene::protocol::asset_settle_cancel_operation</label>
+        <link refid="structgraphene_1_1protocol_1_1asset__settle__cancel__operation"/>
+        <childnode refid="2" relation="public-inheritance">
+        </childnode>
+        <childnode refid="3" relation="usage">
+          <edgelabel>amount</edgelabel>
+          <edgelabel>fee</edgelabel>
+        </childnode>
+        <childnode refid="6" relation="usage">
+          <edgelabel>account</edgelabel>
+        </childnode>
+      </node>
+      <node id="2">
+        <label>graphene::protocol::base_operation</label>
+        <link refid="structgraphene_1_1protocol_1_1base__operation"/>
+      </node>
+      <node id="4">
+        <label>fc::safe&lt; int64_t &gt;</label>
+        <link refid="structfc_1_1safe"/>
+        <childnode refid="5" relation="public-inheritance">
+        </childnode>
+      </node>
     </collaborationgraph>
-    <location file="libraries/protocol/include/graphene/protocol/asset_ops.hpp" line="294" column="1" bodyfile="libraries/protocol/include/graphene/protocol/asset_ops.hpp" bodystart="293" bodyend="317"/>
+    <location file="libraries/protocol/include/graphene/protocol/asset_ops.hpp" line="293" column="4" bodyfile="libraries/protocol/include/graphene/protocol/asset_ops.hpp" bodystart="294" bodyend="317"/>
     <listofallmembers>
       <member refid="structgraphene_1_1protocol_1_1asset__settle__cancel__operation_1a3d6ec84a779e6444fb0324bb24d31343" prot="public" virt="non-virtual"><scope>graphene::protocol::asset_settle_cancel_operation</scope><name>account</name></member>
       <member refid="structgraphene_1_1protocol_1_1asset__settle__cancel__operation_1a14a4fc760b7b58a38d2c5f43ef6fe0a7" prot="public" virt="non-virtual"><scope>graphene::protocol::asset_settle_cancel_operation</scope><name>amount</name></member>

@@ -1,12 +1,13 @@
 <?xml version='1.0' encoding='UTF-8' standalone='no'?>
-<doxygen xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="compound.xsd" version="1.8.17">
+<doxygen xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="compound.xsd" version="1.9.8" xml:lang="en-US">
   <compounddef id="classfc_1_1spin__lock" kind="class" language="C++" prot="public">
     <compoundname>fc::spin_lock</compoundname>
     <includes refid="spin__lock_8hpp" local="no">spin_lock.hpp</includes>
-      <sectiondef kind="private-type">
+    <sectiondef kind="private-type">
       <memberdef kind="enum" id="classfc_1_1spin__lock_1a73b077fa3765768e2e82c043bf34e60f" prot="private" static="no" strong="no">
         <type></type>
         <name>lock_store</name>
+        <qualifiedname>fc::spin_lock::lock_store</qualifiedname>
         <enumvalue id="classfc_1_1spin__lock_1a73b077fa3765768e2e82c043bf34e60fa2e3d236d2c69074638360ee83b4bcb7e" prot="private">
           <name>locked</name>
           <briefdescription>
@@ -27,15 +28,16 @@
         </detaileddescription>
         <inbodydescription>
         </inbodydescription>
-        <location file="libraries/fc/include/fc/thread/spin_lock.hpp" line="30" column="22" bodyfile="libraries/fc/include/fc/thread/spin_lock.hpp" bodystart="30" bodyend="30"/>
+        <location file="libraries/fc/include/fc/thread/spin_lock.hpp" line="30" column="7" bodyfile="libraries/fc/include/fc/thread/spin_lock.hpp" bodystart="30" bodyend="30"/>
       </memberdef>
-      </sectiondef>
-      <sectiondef kind="private-attrib">
+    </sectiondef>
+    <sectiondef kind="private-attrib">
       <memberdef kind="variable" id="classfc_1_1spin__lock_1a2f6e90afd87d1f167d019f4bc4966244" prot="private" static="no" mutable="no">
         <type>int</type>
         <definition>int fc::spin_lock::_lock</definition>
         <argsstring></argsstring>
         <name>_lock</name>
+        <qualifiedname>fc::spin_lock::_lock</qualifiedname>
         <briefdescription>
         </briefdescription>
         <detaileddescription>
@@ -44,13 +46,14 @@
         </inbodydescription>
         <location file="libraries/fc/include/fc/thread/spin_lock.hpp" line="31" column="11" bodyfile="libraries/fc/include/fc/thread/spin_lock.hpp" bodystart="31" bodyend="-1"/>
       </memberdef>
-      </sectiondef>
-      <sectiondef kind="public-func">
+    </sectiondef>
+    <sectiondef kind="public-func">
       <memberdef kind="function" id="classfc_1_1spin__lock_1ab53c0c6d71e5c0d1251846af6caf8c5a" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
         <type></type>
         <definition>fc::spin_lock::spin_lock</definition>
         <argsstring>()</argsstring>
         <name>spin_lock</name>
+        <qualifiedname>fc::spin_lock::spin_lock</qualifiedname>
         <briefdescription>
         </briefdescription>
         <detaileddescription>
@@ -64,6 +67,7 @@
         <definition>bool fc::spin_lock::try_lock</definition>
         <argsstring>()</argsstring>
         <name>try_lock</name>
+        <qualifiedname>fc::spin_lock::try_lock</qualifiedname>
         <briefdescription>
         </briefdescription>
         <detaileddescription>
@@ -77,6 +81,7 @@
         <definition>bool fc::spin_lock::try_lock_for</definition>
         <argsstring>(const microseconds &amp;rel_time)</argsstring>
         <name>try_lock_for</name>
+        <qualifiedname>fc::spin_lock::try_lock_for</qualifiedname>
         <param>
           <type>const <ref refid="classfc_1_1microseconds" kindref="compound">microseconds</ref> &amp;</type>
           <declname>rel_time</declname>
@@ -94,6 +99,7 @@
         <definition>bool fc::spin_lock::try_lock_until</definition>
         <argsstring>(const time_point &amp;abs_time)</argsstring>
         <name>try_lock_until</name>
+        <qualifiedname>fc::spin_lock::try_lock_until</qualifiedname>
         <param>
           <type>const <ref refid="classfc_1_1time__point" kindref="compound">time_point</ref> &amp;</type>
           <declname>abs_time</declname>
@@ -111,6 +117,7 @@
         <definition>void fc::spin_lock::lock</definition>
         <argsstring>()</argsstring>
         <name>lock</name>
+        <qualifiedname>fc::spin_lock::lock</qualifiedname>
         <briefdescription>
         </briefdescription>
         <detaileddescription>
@@ -124,6 +131,7 @@
         <definition>void fc::spin_lock::unlock</definition>
         <argsstring>()</argsstring>
         <name>unlock</name>
+        <qualifiedname>fc::spin_lock::unlock</qualifiedname>
         <briefdescription>
         </briefdescription>
         <detaileddescription>
@@ -132,7 +140,7 @@
         </inbodydescription>
         <location file="libraries/fc/include/fc/thread/spin_lock.hpp" line="27" column="12" bodyfile="libraries/fc/src/thread/spin_lock.cpp" bodystart="39" bodyend="42"/>
       </memberdef>
-      </sectiondef>
+    </sectiondef>
     <briefdescription>
 <para>modified spin-lock that yields on failure, but becomes a &apos;spin lock&apos; if there are no other tasks to yield to. </para>
     </briefdescription>
@@ -141,7 +149,7 @@
 <para>This <ref refid="classfc_1_1spin__lock" kindref="compound">spin_lock</ref> does not block the current thread, but instead attempts to use an atomic operation to aquire the lock. If unsuccessful, then it yields to other tasks before trying again. If there are no other tasks then yield is a no-op and <ref refid="classfc_1_1spin__lock" kindref="compound">spin_lock</ref> becomes a spin-lock. <linebreak/>
  </para>
     </detaileddescription>
-    <location file="libraries/fc/include/fc/thread/spin_lock.hpp" line="20" column="18" bodyfile="libraries/fc/include/fc/thread/spin_lock.hpp" bodystart="20" bodyend="32"/>
+    <location file="libraries/fc/include/fc/thread/spin_lock.hpp" line="20" column="3" bodyfile="libraries/fc/include/fc/thread/spin_lock.hpp" bodystart="20" bodyend="32"/>
     <listofallmembers>
       <member refid="classfc_1_1spin__lock_1a2f6e90afd87d1f167d019f4bc4966244" prot="private" virt="non-virtual"><scope>fc::spin_lock</scope><name>_lock</name></member>
       <member refid="classfc_1_1spin__lock_1a3ec20ec990c4f56b61468028db5b5a9e" prot="public" virt="non-virtual"><scope>fc::spin_lock</scope><name>lock</name></member>

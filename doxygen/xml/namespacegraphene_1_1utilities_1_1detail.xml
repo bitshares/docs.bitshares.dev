@@ -1,0 +1,37 @@
+<?xml version='1.0' encoding='UTF-8' standalone='no'?>
+<doxygen xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="compound.xsd" version="1.9.8" xml:lang="en-US">
+  <compounddef id="namespacegraphene_1_1utilities_1_1detail" kind="namespace" language="C++">
+    <compoundname>graphene::utilities::detail</compoundname>
+    <innerclass refid="classgraphene_1_1utilities_1_1detail_1_1curl__wrapper" prot="public">graphene::utilities::detail::curl_wrapper</innerclass>
+    <innerclass refid="classgraphene_1_1utilities_1_1detail_1_1es__client__impl" prot="public">graphene::utilities::detail::es_client_impl</innerclass>
+    <sectiondef kind="func">
+      <memberdef kind="function" id="namespacegraphene_1_1utilities_1_1detail_1a24ae71c2a18894790c0d37b2908bc19b" prot="public" static="yes" const="no" explicit="no" inline="no" virt="non-virtual">
+        <type>bool</type>
+        <definition>static bool graphene::utilities::detail::handle_bulk_response</definition>
+        <argsstring>(uint16_t http_code, const std::string &amp;curl_read_buffer)</argsstring>
+        <name>handle_bulk_response</name>
+        <qualifiedname>graphene::utilities::detail::handle_bulk_response</qualifiedname>
+        <param>
+          <type>uint16_t</type>
+          <declname>http_code</declname>
+        </param>
+        <param>
+          <type>const std::string &amp;</type>
+          <declname>curl_read_buffer</declname>
+        </param>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="libraries/utilities/elasticsearch.cpp" line="103" column="13" bodyfile="libraries/utilities/elasticsearch.cpp" bodystart="103" bodyend="131"/>
+      </memberdef>
+    </sectiondef>
+    <briefdescription>
+    </briefdescription>
+    <detaileddescription>
+    </detaileddescription>
+    <location file="libraries/utilities/elasticsearch.cpp" line="41" column="1"/>
+  </compounddef>
+</doxygen>

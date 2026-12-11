@@ -1,14 +1,15 @@
 <?xml version='1.0' encoding='UTF-8' standalone='no'?>
-<doxygen xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="compound.xsd" version="1.8.17">
+<doxygen xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="compound.xsd" version="1.9.8" xml:lang="en-US">
   <compounddef id="structgraphene_1_1net_1_1detail_1_1node__impl__deleter" kind="struct" language="C++" prot="public">
     <compoundname>graphene::net::detail::node_impl_deleter</compoundname>
     <includes refid="node__impl_8hxx" local="no">node_impl.hxx</includes>
-      <sectiondef kind="public-func">
+    <sectiondef kind="public-func">
       <memberdef kind="function" id="structgraphene_1_1net_1_1detail_1_1node__impl__deleter_1adb5310c74911c8db58c6183c26ac9bb5" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
         <type>void</type>
         <definition>void graphene::net::detail::node_impl_deleter::operator()</definition>
         <argsstring>(node_impl *)</argsstring>
         <name>operator()</name>
+        <qualifiedname>graphene::net::detail::node_impl_deleter::operator()</qualifiedname>
         <param>
           <type><ref refid="classgraphene_1_1net_1_1detail_1_1node__impl" kindref="compound">node_impl</ref> *</type>
           <defname>impl_to_delete</defname>
@@ -21,12 +22,12 @@
         </inbodydescription>
         <location file="libraries/net/node_impl.hxx" line="835" column="12" bodyfile="libraries/net/node.cpp" bodystart="129" bodyend="147"/>
       </memberdef>
-      </sectiondef>
+    </sectiondef>
     <briefdescription>
     </briefdescription>
     <detaileddescription>
     </detaileddescription>
-    <location file="libraries/net/node_impl.hxx" line="834" column="1" bodyfile="libraries/net/node_impl.hxx" bodystart="833" bodyend="836"/>
+    <location file="libraries/net/node_impl.hxx" line="833" column="5" bodyfile="libraries/net/node_impl.hxx" bodystart="834" bodyend="836"/>
     <listofallmembers>
       <member refid="structgraphene_1_1net_1_1detail_1_1node__impl__deleter_1adb5310c74911c8db58c6183c26ac9bb5" prot="public" virt="non-virtual"><scope>graphene::net::detail::node_impl_deleter</scope><name>operator()</name></member>
     </listofallmembers>

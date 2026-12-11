@@ -1,14 +1,15 @@
 <?xml version='1.0' encoding='UTF-8' standalone='no'?>
-<doxygen xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="compound.xsd" version="1.8.17">
+<doxygen xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="compound.xsd" version="1.9.8" xml:lang="en-US">
   <compounddef id="structgraphene_1_1chain_1_1genesis__state__type_1_1initial__worker__type" kind="struct" language="C++" prot="public">
     <compoundname>graphene::chain::genesis_state_type::initial_worker_type</compoundname>
     <includes refid="genesis__state_8hpp" local="no">genesis_state.hpp</includes>
-      <sectiondef kind="public-attrib">
+    <sectiondef kind="public-attrib">
       <memberdef kind="variable" id="structgraphene_1_1chain_1_1genesis__state__type_1_1initial__worker__type_1aac75d2bc5bae651b292f5a4437583f37" prot="public" static="no" mutable="no">
         <type>string</type>
         <definition>string graphene::chain::genesis_state_type::initial_worker_type::owner_name</definition>
         <argsstring></argsstring>
         <name>owner_name</name>
+        <qualifiedname>graphene::chain::genesis_state_type::initial_worker_type::owner_name</qualifiedname>
         <briefdescription>
 <para>Must correspond to one of the initial accounts. </para>
         </briefdescription>
@@ -23,6 +24,7 @@
         <definition>share_type graphene::chain::genesis_state_type::initial_worker_type::daily_pay</definition>
         <argsstring></argsstring>
         <name>daily_pay</name>
+        <qualifiedname>graphene::chain::genesis_state_type::initial_worker_type::daily_pay</qualifiedname>
         <briefdescription>
         </briefdescription>
         <detaileddescription>
@@ -31,37 +33,37 @@
         </inbodydescription>
         <location file="libraries/chain/include/graphene/chain/genesis_state.hpp" line="100" column="18" bodyfile="libraries/chain/include/graphene/chain/genesis_state.hpp" bodystart="100" bodyend="-1"/>
       </memberdef>
-      </sectiondef>
+    </sectiondef>
     <briefdescription>
     </briefdescription>
     <detaileddescription>
     </detaileddescription>
     <collaborationgraph>
-      <node id="3">
-        <label>fc::safe_base&lt; int64_t &gt;</label>
-        <link refid="structfc_1_1safe__base"/>
-      </node>
       <node id="4">
-        <label>string</label>
-      </node>
-      <node id="2">
-        <label>fc::safe&lt; int64_t &gt;</label>
-        <link refid="structfc_1_1safe"/>
-        <childnode refid="3" relation="public-inheritance">
-        </childnode>
+        <label>fc::safe_base&lt; T, &gt;</label>
+        <link refid="structfc_1_1safe__base"/>
       </node>
       <node id="1">
         <label>graphene::chain::genesis_state_type::initial_worker_type</label>
         <link refid="structgraphene_1_1chain_1_1genesis__state__type_1_1initial__worker__type"/>
         <childnode refid="2" relation="usage">
-          <edgelabel>daily_pay</edgelabel>
-        </childnode>
-        <childnode refid="4" relation="usage">
           <edgelabel>owner_name</edgelabel>
         </childnode>
+        <childnode refid="3" relation="usage">
+          <edgelabel>daily_pay</edgelabel>
+        </childnode>
+      </node>
+      <node id="3">
+        <label>fc::safe&lt; int64_t &gt;</label>
+        <link refid="structfc_1_1safe"/>
+        <childnode refid="4" relation="public-inheritance">
+        </childnode>
+      </node>
+      <node id="2">
+        <label>string</label>
       </node>
     </collaborationgraph>
-    <location file="libraries/chain/include/graphene/chain/genesis_state.hpp" line="97" column="29" bodyfile="libraries/chain/include/graphene/chain/genesis_state.hpp" bodystart="97" bodyend="101"/>
+    <location file="libraries/chain/include/graphene/chain/genesis_state.hpp" line="97" column="4" bodyfile="libraries/chain/include/graphene/chain/genesis_state.hpp" bodystart="97" bodyend="101"/>
     <listofallmembers>
       <member refid="structgraphene_1_1chain_1_1genesis__state__type_1_1initial__worker__type_1a2011ef993139f703b8ecc60cbea94e2a" prot="public" virt="non-virtual"><scope>graphene::chain::genesis_state_type::initial_worker_type</scope><name>daily_pay</name></member>
       <member refid="structgraphene_1_1chain_1_1genesis__state__type_1_1initial__worker__type_1aac75d2bc5bae651b292f5a4437583f37" prot="public" virt="non-virtual"><scope>graphene::chain::genesis_state_type::initial_worker_type</scope><name>owner_name</name></member>

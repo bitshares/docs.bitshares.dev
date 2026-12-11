@@ -1,13 +1,14 @@
 <?xml version='1.0' encoding='UTF-8' standalone='no'?>
-<doxygen xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="compound.xsd" version="1.8.17">
+<doxygen xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="compound.xsd" version="1.9.8" xml:lang="en-US">
   <compounddef id="namespacegraphene_1_1egenesis" kind="namespace" language="C++">
     <compoundname>graphene::egenesis</compoundname>
-      <sectiondef kind="func">
+    <sectiondef kind="func">
       <memberdef kind="function" id="namespacegraphene_1_1egenesis_1aee0ad66c6869a19d3a43369d49bbcd78" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
         <type><ref refid="namespacegraphene_1_1protocol_1a56354f39ed89f6a0a13fe90ba8228809" kindref="member">chain_id_type</ref></type>
         <definition>graphene::chain::chain_id_type graphene::egenesis::get_egenesis_chain_id</definition>
         <argsstring>()</argsstring>
         <name>get_egenesis_chain_id</name>
+        <qualifiedname>graphene::egenesis::get_egenesis_chain_id</qualifiedname>
         <briefdescription>
         </briefdescription>
         <detaileddescription>
@@ -22,6 +23,7 @@
         <definition>void graphene::egenesis::compute_egenesis_json</definition>
         <argsstring>(std::string &amp;result)</argsstring>
         <name>compute_egenesis_json</name>
+        <qualifiedname>graphene::egenesis::compute_egenesis_json</qualifiedname>
         <param>
           <type>std::string &amp;</type>
           <declname>result</declname>
@@ -40,6 +42,7 @@
         <definition>fc::sha256 graphene::egenesis::get_egenesis_json_hash</definition>
         <argsstring>()</argsstring>
         <name>get_egenesis_json_hash</name>
+        <qualifiedname>graphene::egenesis::get_egenesis_json_hash</qualifiedname>
         <briefdescription>
         </briefdescription>
         <detaileddescription>
@@ -49,11 +52,11 @@
         </inbodydescription>
         <location file="libraries/egenesis/egenesis_none.cpp" line="43" column="12" bodyfile="libraries/egenesis/egenesis_none.cpp" bodystart="43" bodyend="46" declfile="libraries/egenesis/include/graphene/egenesis/egenesis.hpp" declline="49" declcolumn="12"/>
       </memberdef>
-      </sectiondef>
+    </sectiondef>
     <briefdescription>
     </briefdescription>
     <detaileddescription>
     </detaileddescription>
-    <location file="libraries/egenesis/egenesis_none.cpp" line="29" column="35"/>
+    <location file="libraries/egenesis/egenesis_none.cpp" line="29" column="18"/>
   </compounddef>
 </doxygen>

@@ -1,15 +1,16 @@
 <?xml version='1.0' encoding='UTF-8' standalone='no'?>
-<doxygen xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="compound.xsd" version="1.8.17">
+<doxygen xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="compound.xsd" version="1.9.8" xml:lang="en-US">
   <compounddef id="structfc_1_1context" kind="struct" language="C++" prot="public">
     <compoundname>fc::context</compoundname>
     <includes refid="context_8hpp" local="no">context.hpp</includes>
     <innerclass refid="structfc_1_1context_1_1blocked__promise" prot="public">fc::context::blocked_promise</innerclass>
-      <sectiondef kind="public-type">
+    <sectiondef kind="public-type">
       <memberdef kind="typedef" id="structfc_1_1context_1a1b9582ff49a0b19c0268ff0c411c33e3" prot="public" static="no">
         <type><ref refid="structfc_1_1context" kindref="compound">fc::context</ref> *</type>
         <definition>typedef fc::context* fc::context::ptr</definition>
         <argsstring></argsstring>
         <name>ptr</name>
+        <qualifiedname>fc::context::ptr</qualifiedname>
         <briefdescription>
         </briefdescription>
         <detaileddescription>
@@ -23,6 +24,7 @@
         <definition>using fc::context::context_fn =  void(*)(intptr_t)</definition>
         <argsstring></argsstring>
         <name>context_fn</name>
+        <qualifiedname>fc::context::context_fn</qualifiedname>
         <briefdescription>
         </briefdescription>
         <detaileddescription>
@@ -31,13 +33,14 @@
         </inbodydescription>
         <location file="libraries/fc/src/thread/context.hpp" line="54" column="5" bodyfile="libraries/fc/src/thread/context.hpp" bodystart="54" bodyend="-1"/>
       </memberdef>
-      </sectiondef>
-      <sectiondef kind="public-attrib">
+    </sectiondef>
+    <sectiondef kind="public-attrib">
       <memberdef kind="variable" id="structfc_1_1context_1a02db41a305a05dac2dd6e66193c29ec2" prot="public" static="no" mutable="no">
         <type>bco::stack_context</type>
         <definition>bco::stack_context fc::context::stack_ctx</definition>
         <argsstring></argsstring>
         <name>stack_ctx</name>
+        <qualifiedname>fc::context::stack_ctx</qualifiedname>
         <briefdescription>
         </briefdescription>
         <detaileddescription>
@@ -51,6 +54,7 @@
         <definition>bc::fcontext_t fc::context::my_context</definition>
         <argsstring></argsstring>
         <name>my_context</name>
+        <qualifiedname>fc::context::my_context</qualifiedname>
         <briefdescription>
         </briefdescription>
         <detaileddescription>
@@ -64,6 +68,7 @@
         <definition>fc::context* fc::context::caller_context</definition>
         <argsstring></argsstring>
         <name>caller_context</name>
+        <qualifiedname>fc::context::caller_context</qualifiedname>
         <briefdescription>
         </briefdescription>
         <detaileddescription>
@@ -77,6 +82,7 @@
         <definition>stack_allocator* fc::context::stack_alloc</definition>
         <argsstring></argsstring>
         <name>stack_alloc</name>
+        <qualifiedname>fc::context::stack_alloc</qualifiedname>
         <briefdescription>
         </briefdescription>
         <detaileddescription>
@@ -90,6 +96,7 @@
         <definition>priority fc::context::prio</definition>
         <argsstring></argsstring>
         <name>prio</name>
+        <qualifiedname>fc::context::prio</qualifiedname>
         <briefdescription>
         </briefdescription>
         <detaileddescription>
@@ -103,6 +110,7 @@
         <definition>std::vector&lt;blocked_promise&gt; fc::context::blocking_prom</definition>
         <argsstring></argsstring>
         <name>blocking_prom</name>
+        <qualifiedname>fc::context::blocking_prom</qualifiedname>
         <briefdescription>
         </briefdescription>
         <detaileddescription>
@@ -116,6 +124,7 @@
         <definition>time_point fc::context::resume_time</definition>
         <argsstring></argsstring>
         <name>resume_time</name>
+        <qualifiedname>fc::context::resume_time</qualifiedname>
         <briefdescription>
         </briefdescription>
         <detaileddescription>
@@ -129,6 +138,7 @@
         <definition>fc::context* fc::context::next_blocked</definition>
         <argsstring></argsstring>
         <name>next_blocked</name>
+        <qualifiedname>fc::context::next_blocked</qualifiedname>
         <briefdescription>
         </briefdescription>
         <detaileddescription>
@@ -142,6 +152,7 @@
         <definition>fc::context* fc::context::next_blocked_mutex</definition>
         <argsstring></argsstring>
         <name>next_blocked_mutex</name>
+        <qualifiedname>fc::context::next_blocked_mutex</qualifiedname>
         <briefdescription>
         </briefdescription>
         <detaileddescription>
@@ -155,6 +166,7 @@
         <definition>fc::context* fc::context::next</definition>
         <argsstring></argsstring>
         <name>next</name>
+        <qualifiedname>fc::context::next</qualifiedname>
         <briefdescription>
         </briefdescription>
         <detaileddescription>
@@ -168,6 +180,7 @@
         <definition>fc::thread* fc::context::ctx_thread</definition>
         <argsstring></argsstring>
         <name>ctx_thread</name>
+        <qualifiedname>fc::context::ctx_thread</qualifiedname>
         <briefdescription>
         </briefdescription>
         <detaileddescription>
@@ -181,6 +194,7 @@
         <definition>bool fc::context::canceled</definition>
         <argsstring></argsstring>
         <name>canceled</name>
+        <qualifiedname>fc::context::canceled</qualifiedname>
         <briefdescription>
         </briefdescription>
         <detaileddescription>
@@ -194,6 +208,7 @@
         <definition>const char* fc::context::cancellation_reason</definition>
         <argsstring></argsstring>
         <name>cancellation_reason</name>
+        <qualifiedname>fc::context::cancellation_reason</qualifiedname>
         <briefdescription>
         </briefdescription>
         <detaileddescription>
@@ -207,6 +222,7 @@
         <definition>bool fc::context::complete</definition>
         <argsstring></argsstring>
         <name>complete</name>
+        <qualifiedname>fc::context::complete</qualifiedname>
         <briefdescription>
         </briefdescription>
         <detaileddescription>
@@ -220,6 +236,7 @@
         <definition>task_base* fc::context::cur_task</definition>
         <argsstring></argsstring>
         <name>cur_task</name>
+        <qualifiedname>fc::context::cur_task</qualifiedname>
         <briefdescription>
         </briefdescription>
         <detaileddescription>
@@ -233,6 +250,7 @@
         <definition>uint64_t fc::context::context_posted_num</definition>
         <argsstring></argsstring>
         <name>context_posted_num</name>
+        <qualifiedname>fc::context::context_posted_num</qualifiedname>
         <briefdescription>
         </briefdescription>
         <detaileddescription>
@@ -241,13 +259,14 @@
         </inbodydescription>
         <location file="libraries/fc/src/thread/context.hpp" line="201" column="34" bodyfile="libraries/fc/src/thread/context.hpp" bodystart="201" bodyend="-1"/>
       </memberdef>
-      </sectiondef>
-      <sectiondef kind="public-func">
+    </sectiondef>
+    <sectiondef kind="public-func">
       <memberdef kind="function" id="structfc_1_1context_1a8bc3e2324991654bab52fa25b257dc71" prot="public" static="no" const="no" explicit="no" inline="yes" virt="non-virtual">
         <type></type>
         <definition>fc::context::context</definition>
         <argsstring>(context_fn sf, stack_allocator &amp;alloc, fc::thread *t)</argsstring>
         <name>context</name>
+        <qualifiedname>fc::context::context</qualifiedname>
         <param>
           <type><ref refid="structfc_1_1context_1aed69e4fe73eabb90ccdb334e1863909e" kindref="member">context_fn</ref></type>
           <declname>sf</declname>
@@ -273,6 +292,7 @@
         <definition>fc::context::context</definition>
         <argsstring>(fc::thread *t)</argsstring>
         <name>context</name>
+        <qualifiedname>fc::context::context</qualifiedname>
         <param>
           <type><ref refid="classfc_1_1thread" kindref="compound">fc::thread</ref> *</type>
           <declname>t</declname>
@@ -290,6 +310,7 @@
         <definition>fc::context::~context</definition>
         <argsstring>()</argsstring>
         <name>~context</name>
+        <qualifiedname>fc::context::~context</qualifiedname>
         <briefdescription>
         </briefdescription>
         <detaileddescription>
@@ -303,6 +324,7 @@
         <definition>void fc::context::reinitialize</definition>
         <argsstring>()</argsstring>
         <name>reinitialize</name>
+        <qualifiedname>fc::context::reinitialize</qualifiedname>
         <briefdescription>
         </briefdescription>
         <detaileddescription>
@@ -316,6 +338,7 @@
         <definition>void fc::context::add_blocking_promise</definition>
         <argsstring>(promise_base *p, bool req=true)</argsstring>
         <name>add_blocking_promise</name>
+        <qualifiedname>fc::context::add_blocking_promise</qualifiedname>
         <param>
           <type><ref refid="classfc_1_1promise__base" kindref="compound">promise_base</ref> *</type>
           <declname>p</declname>
@@ -357,6 +380,7 @@
         <definition>bool fc::context::try_unblock</definition>
         <argsstring>(promise_base *p)</argsstring>
         <name>try_unblock</name>
+        <qualifiedname>fc::context::try_unblock</qualifiedname>
         <param>
           <type><ref refid="classfc_1_1promise__base" kindref="compound">promise_base</ref> *</type>
           <declname>p</declname>
@@ -376,6 +400,7 @@
         <definition>void fc::context::remove_blocking_promise</definition>
         <argsstring>(promise_base *p)</argsstring>
         <name>remove_blocking_promise</name>
+        <qualifiedname>fc::context::remove_blocking_promise</qualifiedname>
         <param>
           <type><ref refid="classfc_1_1promise__base" kindref="compound">promise_base</ref> *</type>
           <declname>p</declname>
@@ -393,6 +418,7 @@
         <definition>void fc::context::timeout_blocking_promises</definition>
         <argsstring>()</argsstring>
         <name>timeout_blocking_promises</name>
+        <qualifiedname>fc::context::timeout_blocking_promises</qualifiedname>
         <briefdescription>
         </briefdescription>
         <detaileddescription>
@@ -406,6 +432,7 @@
         <definition>void fc::context::set_exception_on_blocking_promises</definition>
         <argsstring>(const exception_ptr &amp;e)</argsstring>
         <name>set_exception_on_blocking_promises</name>
+        <qualifiedname>fc::context::set_exception_on_blocking_promises</qualifiedname>
         <param>
           <type>const <ref refid="namespacefc_1a15170d1be1e682691dfe6ae09790edce" kindref="member">exception_ptr</ref> &amp;</type>
           <declname>e</declname>
@@ -423,6 +450,7 @@
         <definition>void fc::context::clear_blocking_promises</definition>
         <argsstring>()</argsstring>
         <name>clear_blocking_promises</name>
+        <qualifiedname>fc::context::clear_blocking_promises</qualifiedname>
         <briefdescription>
         </briefdescription>
         <detaileddescription>
@@ -436,6 +464,7 @@
         <definition>bool fc::context::is_complete</definition>
         <argsstring>() const</argsstring>
         <name>is_complete</name>
+        <qualifiedname>fc::context::is_complete</qualifiedname>
         <briefdescription>
         </briefdescription>
         <detaileddescription>
@@ -444,83 +473,83 @@
         </inbodydescription>
         <location file="libraries/fc/src/thread/context.hpp" line="181" column="10" bodyfile="libraries/fc/src/thread/context.hpp" bodystart="181" bodyend="181"/>
       </memberdef>
-      </sectiondef>
+    </sectiondef>
     <briefdescription>
     </briefdescription>
     <detaileddescription>
 <para>maintains information associated with each context such as where it is blocked, what time it should resume, priority, etc. </para>
     </detaileddescription>
     <collaborationgraph>
-      <node id="8">
-        <label>fc::thread</label>
-        <link refid="classfc_1_1thread"/>
-      </node>
-      <node id="7">
-        <label>fc::time_point</label>
-        <link refid="classfc_1_1time__point"/>
-      </node>
-      <node id="6">
-        <label>fc::fwd&lt; fc::spin_lock, 8 &gt;</label>
-        <link refid="classfc_1_1fwd"/>
-      </node>
-      <node id="2">
-        <label>fc::task_base</label>
-        <link refid="classfc_1_1task__base"/>
-        <childnode refid="3" relation="public-inheritance">
+      <node id="1">
+        <label>fc::context</label>
+        <link refid="structfc_1_1context"/>
+        <childnode refid="1" relation="usage">
+          <edgelabel>caller_context</edgelabel>
+          <edgelabel>next</edgelabel>
+          <edgelabel>next_blocked</edgelabel>
+          <edgelabel>next_blocked_mutex</edgelabel>
         </childnode>
         <childnode refid="2" relation="usage">
-          <edgelabel>_next</edgelabel>
+          <edgelabel>prio</edgelabel>
+        </childnode>
+        <childnode refid="3" relation="usage">
+          <edgelabel>resume_time</edgelabel>
+        </childnode>
+        <childnode refid="4" relation="usage">
+          <edgelabel>ctx_thread</edgelabel>
         </childnode>
         <childnode refid="5" relation="usage">
+          <edgelabel>cur_task</edgelabel>
+        </childnode>
+      </node>
+      <node id="2">
+        <label>fc::priority</label>
+        <link refid="classfc_1_1priority"/>
+      </node>
+      <node id="6">
+        <label>fc::promise_base</label>
+        <link refid="classfc_1_1promise__base"/>
+        <childnode refid="7" relation="public-inheritance">
+        </childnode>
+      </node>
+      <node id="5">
+        <label>fc::task_base</label>
+        <link refid="classfc_1_1task__base"/>
+        <childnode refid="6" relation="public-inheritance">
+        </childnode>
+        <childnode refid="2" relation="usage">
           <edgelabel>_prio</edgelabel>
         </childnode>
-        <childnode refid="6" relation="usage">
-          <edgelabel>_spinlock</edgelabel>
+        <childnode refid="3" relation="usage">
+          <edgelabel>_when</edgelabel>
         </childnode>
         <childnode refid="1" relation="usage">
           <edgelabel>_active_context</edgelabel>
         </childnode>
-        <childnode refid="7" relation="usage">
-          <edgelabel>_when</edgelabel>
-        </childnode>
-      </node>
-      <node id="1">
-        <label>fc::context</label>
-        <link refid="structfc_1_1context"/>
-        <childnode refid="2" relation="usage">
-          <edgelabel>cur_task</edgelabel>
-        </childnode>
         <childnode refid="5" relation="usage">
-          <edgelabel>prio</edgelabel>
+          <edgelabel>_next</edgelabel>
         </childnode>
         <childnode refid="8" relation="usage">
-          <edgelabel>ctx_thread</edgelabel>
+          <edgelabel>_spinlock</edgelabel>
         </childnode>
-        <childnode refid="1" relation="usage">
-          <edgelabel>next_blocked_mutex</edgelabel>
-          <edgelabel>next</edgelabel>
-          <edgelabel>caller_context</edgelabel>
-          <edgelabel>next_blocked</edgelabel>
-        </childnode>
-        <childnode refid="7" relation="usage">
-          <edgelabel>resume_time</edgelabel>
-        </childnode>
-      </node>
-      <node id="5">
-        <label>fc::priority</label>
-        <link refid="classfc_1_1priority"/>
       </node>
       <node id="4">
-        <label>std::enable_shared_from_this&lt; promise_base &gt;</label>
+        <label>fc::thread</label>
+        <link refid="classfc_1_1thread"/>
       </node>
       <node id="3">
-        <label>fc::promise_base</label>
-        <link refid="classfc_1_1promise__base"/>
-        <childnode refid="4" relation="public-inheritance">
-        </childnode>
+        <label>fc::time_point</label>
+        <link refid="classfc_1_1time__point"/>
+      </node>
+      <node id="8">
+        <label>fc::fwd&lt; fc::spin_lock, 8 &gt;</label>
+        <link refid="classfc_1_1fwd"/>
+      </node>
+      <node id="7">
+        <label>std::enable_shared_from_this&lt; promise_base &gt;</label>
       </node>
     </collaborationgraph>
-    <location file="libraries/fc/src/thread/context.hpp" line="47" column="16" bodyfile="libraries/fc/src/thread/context.hpp" bodystart="47" bodyend="202"/>
+    <location file="libraries/fc/src/thread/context.hpp" line="47" column="3" bodyfile="libraries/fc/src/thread/context.hpp" bodystart="47" bodyend="202"/>
     <listofallmembers>
       <member refid="structfc_1_1context_1abe4660332a1a1a3fa79d3e9aa70e24a5" prot="public" virt="non-virtual"><scope>fc::context</scope><name>add_blocking_promise</name></member>
       <member refid="structfc_1_1context_1a91a11a3565c5c20f3c986c3a4b58916c" prot="public" virt="non-virtual"><scope>fc::context</scope><name>blocking_prom</name></member>

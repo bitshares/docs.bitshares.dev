@@ -1,13 +1,14 @@
 <?xml version='1.0' encoding='UTF-8' standalone='no'?>
-<doxygen xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="compound.xsd" version="1.8.17">
+<doxygen xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="compound.xsd" version="1.9.8" xml:lang="en-US">
   <compounddef id="namespacefc_1_1asio_1_1udp" kind="namespace" language="C++">
     <compoundname>fc::asio::udp</compoundname>
-      <sectiondef kind="typedef">
-      <memberdef kind="typedef" id="namespacefc_1_1asio_1_1udp_1a0079c4581a72fcaea245cc1ddad864e7" prot="public" static="no">
+    <sectiondef kind="typedef">
+      <memberdef kind="typedef" id="namespacefc_1_1asio_1_1udp_1a0079c4581a72fcaea245cc1ddad864e7" prot="protected" static="no">
         <type>boost::asio::ip::udp::endpoint</type>
         <definition>typedef boost::asio::ip::udp::endpoint fc::asio::udp::endpoint</definition>
         <argsstring></argsstring>
         <name>endpoint</name>
+        <qualifiedname>fc::asio::udp::endpoint</qualifiedname>
         <briefdescription>
         </briefdescription>
         <detaileddescription>
@@ -16,11 +17,12 @@
         </inbodydescription>
         <location file="libraries/fc/include/fc/asio.hpp" line="270" column="48" bodyfile="libraries/fc/include/fc/asio.hpp" bodystart="270" bodyend="-1"/>
       </memberdef>
-      <memberdef kind="typedef" id="namespacefc_1_1asio_1_1udp_1ab96a2acfd549bff75753ce33baaf5748" prot="public" static="no">
+      <memberdef kind="typedef" id="namespacefc_1_1asio_1_1udp_1ab96a2acfd549bff75753ce33baaf5748" prot="protected" static="no">
         <type>boost::asio::ip::udp::resolver::iterator</type>
         <definition>typedef boost::asio::ip::udp::resolver::iterator fc::asio::udp::resolver_iterator</definition>
         <argsstring></argsstring>
         <name>resolver_iterator</name>
+        <qualifiedname>fc::asio::udp::resolver_iterator</qualifiedname>
         <briefdescription>
         </briefdescription>
         <detaileddescription>
@@ -29,11 +31,12 @@
         </inbodydescription>
         <location file="libraries/fc/include/fc/asio.hpp" line="271" column="58" bodyfile="libraries/fc/include/fc/asio.hpp" bodystart="271" bodyend="-1"/>
       </memberdef>
-      <memberdef kind="typedef" id="namespacefc_1_1asio_1_1udp_1a30b18c8c4a99a303d92432ed1ca4cd8d" prot="public" static="no">
+      <memberdef kind="typedef" id="namespacefc_1_1asio_1_1udp_1a30b18c8c4a99a303d92432ed1ca4cd8d" prot="protected" static="no">
         <type>boost::asio::ip::udp::resolver</type>
         <definition>typedef boost::asio::ip::udp::resolver fc::asio::udp::resolver</definition>
         <argsstring></argsstring>
         <name>resolver</name>
+        <qualifiedname>fc::asio::udp::resolver</qualifiedname>
         <briefdescription>
         </briefdescription>
         <detaileddescription>
@@ -42,13 +45,14 @@
         </inbodydescription>
         <location file="libraries/fc/include/fc/asio.hpp" line="272" column="48" bodyfile="libraries/fc/include/fc/asio.hpp" bodystart="272" bodyend="-1"/>
       </memberdef>
-      </sectiondef>
-      <sectiondef kind="func">
-      <memberdef kind="function" id="namespacefc_1_1asio_1_1udp_1a5654bdc0abf3093115c1b6be3da22646" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+    </sectiondef>
+    <sectiondef kind="func">
+      <memberdef kind="function" id="namespacefc_1_1asio_1_1udp_1a5654bdc0abf3093115c1b6be3da22646" prot="protected" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
         <type>std::vector&lt; <ref refid="namespacefc_1_1asio_1_1udp_1a0079c4581a72fcaea245cc1ddad864e7" kindref="member">endpoint</ref> &gt;</type>
         <definition>std::vector&lt; udp::endpoint &gt; fc::asio::udp::resolve</definition>
         <argsstring>(resolver &amp;r, const std::string &amp;hostname, const std::string &amp;port)</argsstring>
         <name>resolve</name>
+        <qualifiedname>fc::asio::udp::resolve</qualifiedname>
         <param>
           <type><ref refid="namespacefc_1_1asio_1_1udp_1a30b18c8c4a99a303d92432ed1ca4cd8d" kindref="member">resolver</ref> &amp;</type>
           <declname>r</declname>
@@ -70,11 +74,11 @@
         </inbodydescription>
         <location file="libraries/fc/src/asio.cpp" line="239" column="19" bodyfile="libraries/fc/src/asio.cpp" bodystart="239" bodyend="250" declfile="libraries/fc/include/fc/asio.hpp" declline="274" declcolumn="21"/>
       </memberdef>
-      </sectiondef>
+    </sectiondef>
     <briefdescription>
     </briefdescription>
     <detaileddescription>
     </detaileddescription>
-    <location file="libraries/fc/include/fc/asio.hpp" line="269" column="17"/>
+    <location file="libraries/fc/include/fc/asio.hpp" line="269" column="5"/>
   </compounddef>
 </doxygen>

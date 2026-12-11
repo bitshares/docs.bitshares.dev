@@ -1,16 +1,17 @@
 <?xml version='1.0' encoding='UTF-8' standalone='no'?>
-<doxygen xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="compound.xsd" version="1.8.17">
+<doxygen xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="compound.xsd" version="1.9.8" xml:lang="en-US">
   <compounddef id="structgraphene_1_1protocol_1_1witness__create__operation" kind="struct" language="C++" prot="public">
     <compoundname>graphene::protocol::witness_create_operation</compoundname>
     <basecompoundref refid="structgraphene_1_1protocol_1_1base__operation" prot="public" virt="non-virtual">graphene::protocol::base_operation</basecompoundref>
     <includes refid="protocol_2include_2graphene_2protocol_2witness_8hpp" local="no">witness.hpp</includes>
     <innerclass refid="structgraphene_1_1protocol_1_1witness__create__operation_1_1fee__params__t" prot="public">graphene::protocol::witness_create_operation::fee_params_t</innerclass>
-      <sectiondef kind="public-attrib">
+    <sectiondef kind="public-attrib">
       <memberdef kind="variable" id="structgraphene_1_1protocol_1_1witness__create__operation_1a50302c495fc98f46d21c3958223dc70d" prot="public" static="no" mutable="no">
         <type><ref refid="structgraphene_1_1protocol_1_1asset" kindref="compound">asset</ref></type>
         <definition>asset graphene::protocol::witness_create_operation::fee</definition>
         <argsstring></argsstring>
         <name>fee</name>
+        <qualifiedname>graphene::protocol::witness_create_operation::fee</qualifiedname>
         <briefdescription>
         </briefdescription>
         <detaileddescription>
@@ -24,6 +25,7 @@
         <definition>account_id_type graphene::protocol::witness_create_operation::witness_account</definition>
         <argsstring></argsstring>
         <name>witness_account</name>
+        <qualifiedname>graphene::protocol::witness_create_operation::witness_account</qualifiedname>
         <briefdescription>
 <para>The account which owns the witness. This account pays the fee for this operation. </para>
         </briefdescription>
@@ -38,6 +40,7 @@
         <definition>string graphene::protocol::witness_create_operation::url</definition>
         <argsstring></argsstring>
         <name>url</name>
+        <qualifiedname>graphene::protocol::witness_create_operation::url</qualifiedname>
         <briefdescription>
         </briefdescription>
         <detaileddescription>
@@ -51,6 +54,7 @@
         <definition>public_key_type graphene::protocol::witness_create_operation::block_signing_key</definition>
         <argsstring></argsstring>
         <name>block_signing_key</name>
+        <qualifiedname>graphene::protocol::witness_create_operation::block_signing_key</qualifiedname>
         <briefdescription>
         </briefdescription>
         <detaileddescription>
@@ -59,13 +63,14 @@
         </inbodydescription>
         <location file="libraries/protocol/include/graphene/protocol/witness.hpp" line="45" column="25" bodyfile="libraries/protocol/include/graphene/protocol/witness.hpp" bodystart="45" bodyend="-1"/>
       </memberdef>
-      </sectiondef>
-      <sectiondef kind="public-func">
+    </sectiondef>
+    <sectiondef kind="public-func">
       <memberdef kind="function" id="structgraphene_1_1protocol_1_1witness__create__operation_1ad33f874af326af746679eadc106f2fdb" prot="public" static="no" const="yes" explicit="no" inline="yes" virt="non-virtual">
         <type>account_id_type</type>
         <definition>account_id_type graphene::protocol::witness_create_operation::fee_payer</definition>
         <argsstring>() const</argsstring>
         <name>fee_payer</name>
+        <qualifiedname>graphene::protocol::witness_create_operation::fee_payer</qualifiedname>
         <briefdescription>
         </briefdescription>
         <detaileddescription>
@@ -79,6 +84,7 @@
         <definition>void graphene::protocol::witness_create_operation::validate</definition>
         <argsstring>() const</argsstring>
         <name>validate</name>
+        <qualifiedname>graphene::protocol::witness_create_operation::validate</qualifiedname>
         <reimplements refid="structgraphene_1_1protocol_1_1base__operation_1a23d617a6fa0921d3f5b51dd5167e7a29">validate</reimplements>
         <briefdescription>
         </briefdescription>
@@ -88,7 +94,7 @@
         </inbodydescription>
         <location file="libraries/protocol/include/graphene/protocol/witness.hpp" line="48" column="23" bodyfile="libraries/protocol/witness.cpp" bodystart="30" bodyend="34"/>
       </memberdef>
-      </sectiondef>
+    </sectiondef>
     <briefdescription>
 <para>Create a witness object, as a bid to hold a witness position on the network. </para>
     </briefdescription>
@@ -109,28 +115,11 @@
     </inheritancegraph>
     <collaborationgraph>
       <node id="5">
-        <label>fc::safe_base&lt; int64_t &gt;</label>
+        <label>fc::safe_base&lt; T, &gt;</label>
         <link refid="structfc_1_1safe__base"/>
-      </node>
-      <node id="9">
-        <label>string</label>
       </node>
       <node id="6">
         <label>account_id_type</label>
-      </node>
-      <node id="4">
-        <label>fc::safe&lt; int64_t &gt;</label>
-        <link refid="structfc_1_1safe"/>
-        <childnode refid="5" relation="public-inheritance">
-        </childnode>
-      </node>
-      <node id="8">
-        <label>fc::zero_initialized_array&lt; unsigned char, 33 &gt;</label>
-        <link refid="classfc_1_1zero__initialized__array"/>
-      </node>
-      <node id="2">
-        <label>graphene::protocol::base_operation</label>
-        <link refid="structgraphene_1_1protocol_1_1base__operation"/>
       </node>
       <node id="3">
         <label>graphene::protocol::asset</label>
@@ -139,10 +128,14 @@
           <edgelabel>amount</edgelabel>
         </childnode>
       </node>
-      <node id="7">
+      <node id="2">
+        <label>graphene::protocol::base_operation</label>
+        <link refid="structgraphene_1_1protocol_1_1base__operation"/>
+      </node>
+      <node id="8">
         <label>graphene::protocol::public_key_type</label>
         <link refid="structgraphene_1_1protocol_1_1public__key__type"/>
-        <childnode refid="8" relation="usage">
+        <childnode refid="9" relation="usage">
           <edgelabel>key_data</edgelabel>
         </childnode>
       </node>
@@ -158,14 +151,27 @@
           <edgelabel>witness_account</edgelabel>
         </childnode>
         <childnode refid="7" relation="usage">
-          <edgelabel>block_signing_key</edgelabel>
-        </childnode>
-        <childnode refid="9" relation="usage">
           <edgelabel>url</edgelabel>
         </childnode>
+        <childnode refid="8" relation="usage">
+          <edgelabel>block_signing_key</edgelabel>
+        </childnode>
+      </node>
+      <node id="4">
+        <label>fc::safe&lt; int64_t &gt;</label>
+        <link refid="structfc_1_1safe"/>
+        <childnode refid="5" relation="public-inheritance">
+        </childnode>
+      </node>
+      <node id="7">
+        <label>string</label>
+      </node>
+      <node id="9">
+        <label>fc::zero_initialized_array&lt; unsigned char, 33 &gt;</label>
+        <link refid="classfc_1_1zero__initialized__array"/>
       </node>
     </collaborationgraph>
-    <location file="libraries/protocol/include/graphene/protocol/witness.hpp" line="38" column="1" bodyfile="libraries/protocol/include/graphene/protocol/witness.hpp" bodystart="37" bodyend="49"/>
+    <location file="libraries/protocol/include/graphene/protocol/witness.hpp" line="37" column="4" bodyfile="libraries/protocol/include/graphene/protocol/witness.hpp" bodystart="38" bodyend="49"/>
     <listofallmembers>
       <member refid="structgraphene_1_1protocol_1_1witness__create__operation_1ad05e309d48618796d0920aca853e2347" prot="public" virt="non-virtual"><scope>graphene::protocol::witness_create_operation</scope><name>block_signing_key</name></member>
       <member refid="structgraphene_1_1protocol_1_1base__operation_1aaccb0fa71ee529cf62324baaa99988fe" prot="public" virt="non-virtual"><scope>graphene::protocol::witness_create_operation</scope><name>calculate_data_fee</name></member>

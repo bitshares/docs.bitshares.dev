@@ -1,14 +1,15 @@
 <?xml version='1.0' encoding='UTF-8' standalone='no'?>
-<doxygen xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="compound.xsd" version="1.8.17">
+<doxygen xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="compound.xsd" version="1.9.8" xml:lang="en-US">
   <compounddef id="structgraphene_1_1protocol_1_1stealth__confirmation_1_1memo__data" kind="struct" language="C++" prot="public">
     <compoundname>graphene::protocol::stealth_confirmation::memo_data</compoundname>
     <includes refid="confidential_8hpp" local="no">confidential.hpp</includes>
-      <sectiondef kind="public-attrib">
+    <sectiondef kind="public-attrib">
       <memberdef kind="variable" id="structgraphene_1_1protocol_1_1stealth__confirmation_1_1memo__data_1a47ec6717c771e3275bb27b92b1517cc7" prot="public" static="no" mutable="no">
         <type><ref refid="classfc_1_1optional" kindref="compound">optional</ref>&lt; <ref refid="structgraphene_1_1protocol_1_1public__key__type" kindref="compound">public_key_type</ref> &gt;</type>
         <definition>optional&lt;public_key_type&gt; graphene::protocol::stealth_confirmation::memo_data::from</definition>
         <argsstring></argsstring>
         <name>from</name>
+        <qualifiedname>graphene::protocol::stealth_confirmation::memo_data::from</qualifiedname>
         <briefdescription>
         </briefdescription>
         <detaileddescription>
@@ -22,6 +23,7 @@
         <definition>asset graphene::protocol::stealth_confirmation::memo_data::amount</definition>
         <argsstring></argsstring>
         <name>amount</name>
+        <qualifiedname>graphene::protocol::stealth_confirmation::memo_data::amount</qualifiedname>
         <briefdescription>
         </briefdescription>
         <detaileddescription>
@@ -35,6 +37,7 @@
         <definition>fc::sha256 graphene::protocol::stealth_confirmation::memo_data::blinding_factor</definition>
         <argsstring></argsstring>
         <name>blinding_factor</name>
+        <qualifiedname>graphene::protocol::stealth_confirmation::memo_data::blinding_factor</qualifiedname>
         <briefdescription>
         </briefdescription>
         <detaileddescription>
@@ -48,6 +51,7 @@
         <definition>fc::ecc::commitment_type graphene::protocol::stealth_confirmation::memo_data::commitment</definition>
         <argsstring></argsstring>
         <name>commitment</name>
+        <qualifiedname>graphene::protocol::stealth_confirmation::memo_data::commitment</qualifiedname>
         <briefdescription>
         </briefdescription>
         <detaileddescription>
@@ -61,6 +65,7 @@
         <definition>uint32_t graphene::protocol::stealth_confirmation::memo_data::check</definition>
         <argsstring></argsstring>
         <name>check</name>
+        <qualifiedname>graphene::protocol::stealth_confirmation::memo_data::check</qualifiedname>
         <initializer>= 0</initializer>
         <briefdescription>
         </briefdescription>
@@ -70,59 +75,59 @@
         </inbodydescription>
         <location file="libraries/protocol/include/graphene/protocol/confidential.hpp" line="110" column="33" bodyfile="libraries/protocol/include/graphene/protocol/confidential.hpp" bodystart="110" bodyend="-1"/>
       </memberdef>
-      </sectiondef>
+    </sectiondef>
     <briefdescription>
     </briefdescription>
     <detaileddescription>
     </detaileddescription>
     <collaborationgraph>
-      <node id="4">
-        <label>fc::safe_base&lt; int64_t &gt;</label>
+      <node id="5">
+        <label>fc::safe_base&lt; T, &gt;</label>
         <link refid="structfc_1_1safe__base"/>
       </node>
-      <node id="3">
-        <label>fc::safe&lt; int64_t &gt;</label>
-        <link refid="structfc_1_1safe"/>
-        <childnode refid="4" relation="public-inheritance">
-        </childnode>
-      </node>
-      <node id="7">
+      <node id="6">
         <label>fc::sha256</label>
         <link refid="classfc_1_1sha256"/>
+      </node>
+      <node id="3">
+        <label>graphene::protocol::asset</label>
+        <link refid="structgraphene_1_1protocol_1_1asset"/>
+        <childnode refid="4" relation="usage">
+          <edgelabel>amount</edgelabel>
+        </childnode>
       </node>
       <node id="1">
         <label>graphene::protocol::stealth_confirmation::memo_data</label>
         <link refid="structgraphene_1_1protocol_1_1stealth__confirmation_1_1memo__data"/>
         <childnode refid="2" relation="usage">
-          <edgelabel>amount</edgelabel>
-        </childnode>
-        <childnode refid="5" relation="usage">
-          <edgelabel>commitment</edgelabel>
-        </childnode>
-        <childnode refid="6" relation="usage">
           <edgelabel>from</edgelabel>
         </childnode>
-        <childnode refid="7" relation="usage">
-          <edgelabel>blinding_factor</edgelabel>
-        </childnode>
-      </node>
-      <node id="5">
-        <label>fc::zero_initialized_array&lt; unsigned char, 33 &gt;</label>
-        <link refid="classfc_1_1zero__initialized__array"/>
-      </node>
-      <node id="2">
-        <label>graphene::protocol::asset</label>
-        <link refid="structgraphene_1_1protocol_1_1asset"/>
         <childnode refid="3" relation="usage">
           <edgelabel>amount</edgelabel>
         </childnode>
+        <childnode refid="6" relation="usage">
+          <edgelabel>blinding_factor</edgelabel>
+        </childnode>
+        <childnode refid="7" relation="usage">
+          <edgelabel>commitment</edgelabel>
+        </childnode>
       </node>
-      <node id="6">
+      <node id="2">
         <label>fc::optional&lt; graphene::protocol::public_key_type &gt;</label>
         <link refid="classfc_1_1optional"/>
       </node>
+      <node id="4">
+        <label>fc::safe&lt; int64_t &gt;</label>
+        <link refid="structfc_1_1safe"/>
+        <childnode refid="5" relation="public-inheritance">
+        </childnode>
+      </node>
+      <node id="7">
+        <label>fc::zero_initialized_array&lt; unsigned char, 33 &gt;</label>
+        <link refid="classfc_1_1zero__initialized__array"/>
+      </node>
     </collaborationgraph>
-    <location file="libraries/protocol/include/graphene/protocol/confidential.hpp" line="105" column="1" bodyfile="libraries/protocol/include/graphene/protocol/confidential.hpp" bodystart="104" bodyend="111"/>
+    <location file="libraries/protocol/include/graphene/protocol/confidential.hpp" line="104" column="4" bodyfile="libraries/protocol/include/graphene/protocol/confidential.hpp" bodystart="105" bodyend="111"/>
     <listofallmembers>
       <member refid="structgraphene_1_1protocol_1_1stealth__confirmation_1_1memo__data_1a0d3362c32ec093adce6dc4481c67d9b5" prot="public" virt="non-virtual"><scope>graphene::protocol::stealth_confirmation::memo_data</scope><name>amount</name></member>
       <member refid="structgraphene_1_1protocol_1_1stealth__confirmation_1_1memo__data_1a05b3a975fdae1a026bd476faf1ba1918" prot="public" virt="non-virtual"><scope>graphene::protocol::stealth_confirmation::memo_data</scope><name>blinding_factor</name></member>

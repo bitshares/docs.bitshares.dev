@@ -1,16 +1,17 @@
 <?xml version='1.0' encoding='UTF-8' standalone='no'?>
-<doxygen xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="compound.xsd" version="1.8.17">
+<doxygen xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="compound.xsd" version="1.9.8" xml:lang="en-US">
   <compounddef id="structgraphene_1_1protocol_1_1transfer__from__blind__operation" kind="struct" language="C++" prot="public">
     <compoundname>graphene::protocol::transfer_from_blind_operation</compoundname>
     <basecompoundref refid="structgraphene_1_1protocol_1_1base__operation" prot="public" virt="non-virtual">graphene::protocol::base_operation</basecompoundref>
     <includes refid="confidential_8hpp" local="no">confidential.hpp</includes>
     <innerclass refid="structgraphene_1_1protocol_1_1transfer__from__blind__operation_1_1fee__params__t" prot="public">graphene::protocol::transfer_from_blind_operation::fee_params_t</innerclass>
-      <sectiondef kind="public-attrib">
+    <sectiondef kind="public-attrib">
       <memberdef kind="variable" id="structgraphene_1_1protocol_1_1transfer__from__blind__operation_1a8edab702415eeb900c7c8915a6b2720b" prot="public" static="no" mutable="no">
         <type><ref refid="structgraphene_1_1protocol_1_1asset" kindref="compound">asset</ref></type>
         <definition>asset graphene::protocol::transfer_from_blind_operation::fee</definition>
         <argsstring></argsstring>
         <name>fee</name>
+        <qualifiedname>graphene::protocol::transfer_from_blind_operation::fee</qualifiedname>
         <briefdescription>
         </briefdescription>
         <detaileddescription>
@@ -24,6 +25,7 @@
         <definition>asset graphene::protocol::transfer_from_blind_operation::amount</definition>
         <argsstring></argsstring>
         <name>amount</name>
+        <qualifiedname>graphene::protocol::transfer_from_blind_operation::amount</qualifiedname>
         <briefdescription>
         </briefdescription>
         <detaileddescription>
@@ -37,6 +39,7 @@
         <definition>account_id_type graphene::protocol::transfer_from_blind_operation::to</definition>
         <argsstring></argsstring>
         <name>to</name>
+        <qualifiedname>graphene::protocol::transfer_from_blind_operation::to</qualifiedname>
         <briefdescription>
         </briefdescription>
         <detaileddescription>
@@ -50,6 +53,7 @@
         <definition>blind_factor_type graphene::protocol::transfer_from_blind_operation::blinding_factor</definition>
         <argsstring></argsstring>
         <name>blinding_factor</name>
+        <qualifiedname>graphene::protocol::transfer_from_blind_operation::blinding_factor</qualifiedname>
         <briefdescription>
         </briefdescription>
         <detaileddescription>
@@ -63,6 +67,7 @@
         <definition>vector&lt;blind_input&gt; graphene::protocol::transfer_from_blind_operation::inputs</definition>
         <argsstring></argsstring>
         <name>inputs</name>
+        <qualifiedname>graphene::protocol::transfer_from_blind_operation::inputs</qualifiedname>
         <briefdescription>
         </briefdescription>
         <detaileddescription>
@@ -71,13 +76,14 @@
         </inbodydescription>
         <location file="libraries/protocol/include/graphene/protocol/confidential.hpp" line="183" column="13" bodyfile="libraries/protocol/include/graphene/protocol/confidential.hpp" bodystart="183" bodyend="-1"/>
       </memberdef>
-      </sectiondef>
-      <sectiondef kind="public-func">
+    </sectiondef>
+    <sectiondef kind="public-func">
       <memberdef kind="function" id="structgraphene_1_1protocol_1_1transfer__from__blind__operation_1a583081b8ace66f955b0592f0e9b51604" prot="public" static="no" const="yes" explicit="no" inline="yes" virt="non-virtual">
         <type>account_id_type</type>
         <definition>account_id_type graphene::protocol::transfer_from_blind_operation::fee_payer</definition>
         <argsstring>() const</argsstring>
         <name>fee_payer</name>
+        <qualifiedname>graphene::protocol::transfer_from_blind_operation::fee_payer</qualifiedname>
         <briefdescription>
         </briefdescription>
         <detaileddescription>
@@ -91,6 +97,7 @@
         <definition>void graphene::protocol::transfer_from_blind_operation::validate</definition>
         <argsstring>() const</argsstring>
         <name>validate</name>
+        <qualifiedname>graphene::protocol::transfer_from_blind_operation::validate</qualifiedname>
         <reimplements refid="structgraphene_1_1protocol_1_1base__operation_1a23d617a6fa0921d3f5b51dd5167e7a29">validate</reimplements>
         <briefdescription>
         </briefdescription>
@@ -106,6 +113,7 @@
         <definition>void graphene::protocol::transfer_from_blind_operation::get_required_authorities</definition>
         <argsstring>(vector&lt; authority &gt; &amp;a) const</argsstring>
         <name>get_required_authorities</name>
+        <qualifiedname>graphene::protocol::transfer_from_blind_operation::get_required_authorities</qualifiedname>
         <reimplements refid="structgraphene_1_1protocol_1_1base__operation_1aabc48ce97877c67ff560b94284a7c0bb">get_required_authorities</reimplements>
         <param>
           <type>vector&lt; <ref refid="structgraphene_1_1protocol_1_1authority" kindref="compound">authority</ref> &gt; &amp;</type>
@@ -119,7 +127,7 @@
         </inbodydescription>
         <location file="libraries/protocol/include/graphene/protocol/confidential.hpp" line="188" column="20" bodyfile="libraries/protocol/include/graphene/protocol/confidential.hpp" bodystart="188" bodyend="192"/>
       </memberdef>
-      </sectiondef>
+    </sectiondef>
     <briefdescription>
 <para>Converts blinded/stealth balance to a public account balance. </para>
     </briefdescription>
@@ -138,25 +146,12 @@
       </node>
     </inheritancegraph>
     <collaborationgraph>
-      <node id="7">
-        <label>vector&lt; graphene::protocol::blind_input &gt;</label>
-      </node>
       <node id="5">
-        <label>fc::safe_base&lt; int64_t &gt;</label>
+        <label>fc::safe_base&lt; T, &gt;</label>
         <link refid="structfc_1_1safe__base"/>
       </node>
       <node id="6">
         <label>account_id_type</label>
-      </node>
-      <node id="4">
-        <label>fc::safe&lt; int64_t &gt;</label>
-        <link refid="structfc_1_1safe"/>
-        <childnode refid="5" relation="public-inheritance">
-        </childnode>
-      </node>
-      <node id="2">
-        <label>graphene::protocol::base_operation</label>
-        <link refid="structgraphene_1_1protocol_1_1base__operation"/>
       </node>
       <node id="3">
         <label>graphene::protocol::asset</label>
@@ -165,14 +160,18 @@
           <edgelabel>amount</edgelabel>
         </childnode>
       </node>
+      <node id="2">
+        <label>graphene::protocol::base_operation</label>
+        <link refid="structgraphene_1_1protocol_1_1base__operation"/>
+      </node>
       <node id="1">
         <label>graphene::protocol::transfer_from_blind_operation</label>
         <link refid="structgraphene_1_1protocol_1_1transfer__from__blind__operation"/>
         <childnode refid="2" relation="public-inheritance">
         </childnode>
         <childnode refid="3" relation="usage">
-          <edgelabel>fee</edgelabel>
           <edgelabel>amount</edgelabel>
+          <edgelabel>fee</edgelabel>
         </childnode>
         <childnode refid="6" relation="usage">
           <edgelabel>to</edgelabel>
@@ -181,8 +180,17 @@
           <edgelabel>inputs</edgelabel>
         </childnode>
       </node>
+      <node id="4">
+        <label>fc::safe&lt; int64_t &gt;</label>
+        <link refid="structfc_1_1safe"/>
+        <childnode refid="5" relation="public-inheritance">
+        </childnode>
+      </node>
+      <node id="7">
+        <label>vector&lt; graphene::protocol::blind_input &gt;</label>
+      </node>
     </collaborationgraph>
-    <location file="libraries/protocol/include/graphene/protocol/confidential.hpp" line="174" column="1" bodyfile="libraries/protocol/include/graphene/protocol/confidential.hpp" bodystart="173" bodyend="193"/>
+    <location file="libraries/protocol/include/graphene/protocol/confidential.hpp" line="173" column="1" bodyfile="libraries/protocol/include/graphene/protocol/confidential.hpp" bodystart="174" bodyend="193"/>
     <listofallmembers>
       <member refid="structgraphene_1_1protocol_1_1transfer__from__blind__operation_1a9f27765d39c0342175c152df03edbb91" prot="public" virt="non-virtual"><scope>graphene::protocol::transfer_from_blind_operation</scope><name>amount</name></member>
       <member refid="structgraphene_1_1protocol_1_1transfer__from__blind__operation_1a078d9ea4bb8aeb6faa830d729c60f28f" prot="public" virt="non-virtual"><scope>graphene::protocol::transfer_from_blind_operation</scope><name>blinding_factor</name></member>

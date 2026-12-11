@@ -1,5 +1,5 @@
 <?xml version='1.0' encoding='UTF-8' standalone='no'?>
-<doxygen xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="compound.xsd" version="1.8.17">
+<doxygen xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="compound.xsd" version="1.9.8" xml:lang="en-US">
   <compounddef id="namespacegraphene_1_1elasticsearch" kind="namespace" language="C++">
     <compoundname>graphene::elasticsearch</compoundname>
     <innerclass refid="structgraphene_1_1elasticsearch_1_1block__struct" prot="public">graphene::elasticsearch::block_struct</innerclass>
@@ -11,10 +11,11 @@
     <innerclass refid="structgraphene_1_1elasticsearch_1_1transfer__struct" prot="public">graphene::elasticsearch::transfer_struct</innerclass>
     <innerclass refid="structgraphene_1_1elasticsearch_1_1visitor__struct" prot="public">graphene::elasticsearch::visitor_struct</innerclass>
     <innernamespace refid="namespacegraphene_1_1elasticsearch_1_1detail">graphene::elasticsearch::detail</innernamespace>
-      <sectiondef kind="enum">
+    <sectiondef kind="enum">
       <memberdef kind="enum" id="namespacegraphene_1_1elasticsearch_1adf21cd61908e3405c92b74a61281dd83" prot="public" static="no" strong="yes">
         <type></type>
         <name>mode</name>
+        <qualifiedname>graphene::elasticsearch::mode</qualifiedname>
         <enumvalue id="namespacegraphene_1_1elasticsearch_1adf21cd61908e3405c92b74a61281dd83a108aefab652d2222e8d634830659d1b0" prot="public">
           <name>only_save</name>
           <initializer>= 0</initializer>
@@ -45,15 +46,16 @@
         </detaileddescription>
         <inbodydescription>
         </inbodydescription>
-        <location file="libraries/plugins/elasticsearch/include/graphene/elasticsearch/elasticsearch_plugin.hpp" line="53" column="16" bodyfile="libraries/plugins/elasticsearch/include/graphene/elasticsearch/elasticsearch_plugin.hpp" bodystart="53" bodyend="53"/>
+        <location file="libraries/plugins/elasticsearch/include/graphene/elasticsearch/elasticsearch_plugin.hpp" line="51" column="1" bodyfile="libraries/plugins/elasticsearch/include/graphene/elasticsearch/elasticsearch_plugin.hpp" bodystart="51" bodyend="51"/>
       </memberdef>
-      </sectiondef>
-      <sectiondef kind="func">
+    </sectiondef>
+    <sectiondef kind="func">
       <memberdef kind="function" id="namespacegraphene_1_1elasticsearch_1ac2ca458e2059e614bccc0467989baee2" prot="public" static="yes" const="no" explicit="no" inline="no" virt="non-virtual">
         <type><ref refid="classgraphene_1_1chain_1_1operation__history__object" kindref="compound">operation_history_object</ref></type>
         <definition>static operation_history_object graphene::elasticsearch::fromEStoOperation</definition>
         <argsstring>(const variant &amp;source)</argsstring>
         <name>fromEStoOperation</name>
+        <qualifiedname>graphene::elasticsearch::fromEStoOperation</qualifiedname>
         <param>
           <type>const <ref refid="classfc_1_1variant" kindref="compound">variant</ref> &amp;</type>
           <declname>source</declname>
@@ -64,13 +66,13 @@
         </detaileddescription>
         <inbodydescription>
         </inbodydescription>
-        <location file="libraries/plugins/elasticsearch/elasticsearch_plugin.cpp" line="598" column="33" bodyfile="libraries/plugins/elasticsearch/elasticsearch_plugin.cpp" bodystart="598" bodyend="620"/>
+        <location file="libraries/plugins/elasticsearch/elasticsearch_plugin.cpp" line="601" column="33" bodyfile="libraries/plugins/elasticsearch/elasticsearch_plugin.cpp" bodystart="601" bodyend="623"/>
       </memberdef>
-      </sectiondef>
+    </sectiondef>
     <briefdescription>
     </briefdescription>
     <detaileddescription>
     </detaileddescription>
-    <location file="libraries/plugins/elasticsearch/elasticsearch_plugin.cpp" line="34" column="40"/>
+    <location file="libraries/plugins/elasticsearch/elasticsearch_plugin.cpp" line="37" column="18"/>
   </compounddef>
 </doxygen>

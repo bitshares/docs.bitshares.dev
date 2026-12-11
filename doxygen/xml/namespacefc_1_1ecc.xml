@@ -1,5 +1,5 @@
 <?xml version='1.0' encoding='UTF-8' standalone='no'?>
-<doxygen xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="compound.xsd" version="1.8.17">
+<doxygen xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="compound.xsd" version="1.9.8" xml:lang="en-US">
   <compounddef id="namespacefc_1_1ecc" kind="namespace" language="C++">
     <compoundname>fc::ecc</compoundname>
     <innerclass refid="classfc_1_1ecc_1_1extended__private__key" prot="public">fc::ecc::extended_private_key</innerclass>
@@ -8,12 +8,13 @@
     <innerclass refid="classfc_1_1ecc_1_1public__key" prot="public">fc::ecc::public_key</innerclass>
     <innerclass refid="structfc_1_1ecc_1_1range__proof__info" prot="public">fc::ecc::range_proof_info</innerclass>
     <innernamespace refid="namespacefc_1_1ecc_1_1detail">fc::ecc::detail</innernamespace>
-      <sectiondef kind="typedef">
+    <sectiondef kind="typedef">
       <memberdef kind="typedef" id="namespacefc_1_1ecc_1a3e4c1ecf3ceb1fb0d3aefa24532d0766" prot="public" static="no">
         <type><ref refid="classfc_1_1sha256" kindref="compound">fc::sha256</ref></type>
         <definition>typedef fc::sha256 fc::ecc::blind_factor_type</definition>
         <argsstring></argsstring>
         <name>blind_factor_type</name>
+        <qualifiedname>fc::ecc::blind_factor_type</qualifiedname>
         <briefdescription>
         </briefdescription>
         <detaileddescription>
@@ -27,6 +28,7 @@
         <definition>typedef zero_initialized_array&lt;unsigned char,33&gt; fc::ecc::commitment_type</definition>
         <argsstring></argsstring>
         <name>commitment_type</name>
+        <qualifiedname>fc::ecc::commitment_type</qualifiedname>
         <briefdescription>
         </briefdescription>
         <detaileddescription>
@@ -40,6 +42,7 @@
         <definition>typedef zero_initialized_array&lt;unsigned char,33&gt; fc::ecc::public_key_data</definition>
         <argsstring></argsstring>
         <name>public_key_data</name>
+        <qualifiedname>fc::ecc::public_key_data</qualifiedname>
         <briefdescription>
         </briefdescription>
         <detaileddescription>
@@ -53,6 +56,7 @@
         <definition>typedef fc::sha256 fc::ecc::private_key_secret</definition>
         <argsstring></argsstring>
         <name>private_key_secret</name>
+        <qualifiedname>fc::ecc::private_key_secret</qualifiedname>
         <briefdescription>
         </briefdescription>
         <detaileddescription>
@@ -66,6 +70,7 @@
         <definition>typedef zero_initialized_array&lt;unsigned char,65&gt; fc::ecc::public_key_point_data</definition>
         <argsstring></argsstring>
         <name>public_key_point_data</name>
+        <qualifiedname>fc::ecc::public_key_point_data</qualifiedname>
         <briefdescription>
 <para>the full non-compressed version of the ECC point </para>
         </briefdescription>
@@ -80,6 +85,7 @@
         <definition>typedef zero_initialized_array&lt;unsigned char,72&gt; fc::ecc::signature</definition>
         <argsstring></argsstring>
         <name>signature</name>
+        <qualifiedname>fc::ecc::signature</qualifiedname>
         <briefdescription>
         </briefdescription>
         <detaileddescription>
@@ -93,6 +99,7 @@
         <definition>typedef zero_initialized_array&lt;unsigned char,65&gt; fc::ecc::compact_signature</definition>
         <argsstring></argsstring>
         <name>compact_signature</name>
+        <qualifiedname>fc::ecc::compact_signature</qualifiedname>
         <briefdescription>
         </briefdescription>
         <detaileddescription>
@@ -106,6 +113,7 @@
         <definition>typedef std::vector&lt;char&gt; fc::ecc::range_proof_type</definition>
         <argsstring></argsstring>
         <name>range_proof_type</name>
+        <qualifiedname>fc::ecc::range_proof_type</qualifiedname>
         <briefdescription>
         </briefdescription>
         <detaileddescription>
@@ -119,6 +127,7 @@
         <definition>typedef zero_initialized_array&lt;unsigned char,78&gt; fc::ecc::extended_key_data</definition>
         <argsstring></argsstring>
         <name>extended_key_data</name>
+        <qualifiedname>fc::ecc::extended_key_data</qualifiedname>
         <briefdescription>
         </briefdescription>
         <detaileddescription>
@@ -127,13 +136,14 @@
         </inbodydescription>
         <location file="libraries/fc/include/fc/crypto/elliptic.hpp" line="29" column="36" bodyfile="libraries/fc/include/fc/crypto/elliptic.hpp" bodystart="29" bodyend="-1"/>
       </memberdef>
-      </sectiondef>
-      <sectiondef kind="var">
+    </sectiondef>
+    <sectiondef kind="var">
       <memberdef kind="variable" id="namespacefc_1_1ecc_1a3b92726996eb655b822c7bc994adffc2" prot="public" static="yes" mutable="no">
         <type>const <ref refid="namespacefc_1_1ecc_1aac05b92a409a08d0d6b06ce2d07eb54b" kindref="member">private_key_secret</ref></type>
         <definition>const private_key_secret fc::ecc::empty_priv</definition>
         <argsstring></argsstring>
         <name>empty_priv</name>
+        <qualifiedname>fc::ecc::empty_priv</qualifiedname>
         <briefdescription>
         </briefdescription>
         <detaileddescription>
@@ -147,6 +157,7 @@
         <definition>const public_key_data fc::ecc::empty_pub</definition>
         <argsstring></argsstring>
         <name>empty_pub</name>
+        <qualifiedname>fc::ecc::empty_pub</qualifiedname>
         <initializer>= <ref refid="classfc_1_1ecc_1_1detail_1_1public__key__impl" kindref="compound">detail::public_key_impl</ref>()._key</initializer>
         <briefdescription>
         </briefdescription>
@@ -154,28 +165,30 @@
         </detaileddescription>
         <inbodydescription>
         </inbodydescription>
-        <location file="libraries/fc/src/crypto/elliptic_secp256k1.cpp" line="63" column="34" bodyfile="libraries/fc/src/crypto/elliptic_secp256k1.cpp" bodystart="63" bodyend="-1"/>
+        <location file="libraries/fc/src/crypto/elliptic_secp256k1.cpp" line="80" column="34" bodyfile="libraries/fc/src/crypto/elliptic_secp256k1.cpp" bodystart="80" bodyend="-1"/>
       </memberdef>
       <memberdef kind="variable" id="namespacefc_1_1ecc_1a3b92726996eb655b822c7bc994adffc2" prot="public" static="yes" mutable="no">
         <type>const <ref refid="namespacefc_1_1ecc_1aac05b92a409a08d0d6b06ce2d07eb54b" kindref="member">private_key_secret</ref></type>
         <definition>const private_key_secret fc::ecc::empty_priv</definition>
         <argsstring></argsstring>
         <name>empty_priv</name>
+        <qualifiedname>fc::ecc::empty_priv</qualifiedname>
         <briefdescription>
         </briefdescription>
         <detaileddescription>
         </detaileddescription>
         <inbodydescription>
         </inbodydescription>
-        <location file="libraries/fc/src/crypto/elliptic_secp256k1.cpp" line="64" column="37" bodyfile="libraries/fc/src/crypto/elliptic_secp256k1.cpp" bodystart="64" bodyend="-1"/>
+        <location file="libraries/fc/src/crypto/elliptic_secp256k1.cpp" line="81" column="37" bodyfile="libraries/fc/src/crypto/elliptic_secp256k1.cpp" bodystart="81" bodyend="-1"/>
       </memberdef>
-      </sectiondef>
-      <sectiondef kind="func">
+    </sectiondef>
+    <sectiondef kind="func">
       <memberdef kind="function" id="namespacefc_1_1ecc_1ac392a5d4ddb277706ac964a35a271086" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
         <type><ref refid="namespacefc_1_1ecc_1a582249fe15693cc9c040286a8ef296f8" kindref="member">commitment_type</ref></type>
         <definition>commitment_type fc::ecc::blind</definition>
         <argsstring>(const blind_factor_type &amp;blind, uint64_t value)</argsstring>
         <name>blind</name>
+        <qualifiedname>fc::ecc::blind</qualifiedname>
         <param>
           <type>const <ref refid="namespacefc_1_1ecc_1a3e4c1ecf3ceb1fb0d3aefa24532d0766" kindref="member">blind_factor_type</ref> &amp;</type>
           <declname>blind</declname>
@@ -190,13 +203,14 @@
         </detaileddescription>
         <inbodydescription>
         </inbodydescription>
-        <location file="libraries/fc/src/crypto/elliptic_secp256k1.cpp" line="208" column="22" bodyfile="libraries/fc/src/crypto/elliptic_secp256k1.cpp" bodystart="208" bodyend="213" declfile="libraries/fc/include/fc/crypto/elliptic.hpp" declline="204" declcolumn="24"/>
+        <location file="libraries/fc/src/crypto/elliptic_secp256k1.cpp" line="225" column="22" bodyfile="libraries/fc/src/crypto/elliptic_secp256k1.cpp" bodystart="225" bodyend="230" declfile="libraries/fc/include/fc/crypto/elliptic.hpp" declline="204" declcolumn="24"/>
       </memberdef>
       <memberdef kind="function" id="namespacefc_1_1ecc_1a6a39110d5b9f9f40431fb4b16db26000" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
         <type><ref refid="namespacefc_1_1ecc_1a3e4c1ecf3ceb1fb0d3aefa24532d0766" kindref="member">blind_factor_type</ref></type>
         <definition>blind_factor_type fc::ecc::blind_sum</definition>
         <argsstring>(const std::vector&lt; blind_factor_type &gt; &amp;blinds, uint32_t non_neg)</argsstring>
         <name>blind_sum</name>
+        <qualifiedname>fc::ecc::blind_sum</qualifiedname>
         <param>
           <type>const std::vector&lt; <ref refid="namespacefc_1_1ecc_1a3e4c1ecf3ceb1fb0d3aefa24532d0766" kindref="member">blind_factor_type</ref> &gt; &amp;</type>
           <declname>blinds</declname>
@@ -211,13 +225,14 @@
         </detaileddescription>
         <inbodydescription>
         </inbodydescription>
-        <location file="libraries/fc/src/crypto/elliptic_secp256k1.cpp" line="215" column="24" bodyfile="libraries/fc/src/crypto/elliptic_secp256k1.cpp" bodystart="215" bodyend="222" declfile="libraries/fc/include/fc/crypto/elliptic.hpp" declline="205" declcolumn="24"/>
+        <location file="libraries/fc/src/crypto/elliptic_secp256k1.cpp" line="232" column="24" bodyfile="libraries/fc/src/crypto/elliptic_secp256k1.cpp" bodystart="232" bodyend="243" declfile="libraries/fc/include/fc/crypto/elliptic.hpp" declline="205" declcolumn="24"/>
       </memberdef>
       <memberdef kind="function" id="namespacefc_1_1ecc_1acbd6b56a966d572230b4a251814fde31" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
         <type>bool</type>
         <definition>bool fc::ecc::verify_sum</definition>
         <argsstring>(const std::vector&lt; commitment_type &gt; &amp;commits, const std::vector&lt; commitment_type &gt; &amp;neg_commits, int64_t excess)</argsstring>
         <name>verify_sum</name>
+        <qualifiedname>fc::ecc::verify_sum</qualifiedname>
         <param>
           <type>const std::vector&lt; <ref refid="namespacefc_1_1ecc_1a582249fe15693cc9c040286a8ef296f8" kindref="member">commitment_type</ref> &gt; &amp;</type>
           <declname>commits</declname>
@@ -239,13 +254,14 @@
         </detaileddescription>
         <inbodydescription>
         </inbodydescription>
-        <location file="libraries/fc/src/crypto/elliptic_secp256k1.cpp" line="225" column="22" bodyfile="libraries/fc/src/crypto/elliptic_secp256k1.cpp" bodystart="225" bodyend="233" declfile="libraries/fc/include/fc/crypto/elliptic.hpp" declline="207" declcolumn="22"/>
+        <location file="libraries/fc/src/crypto/elliptic_secp256k1.cpp" line="246" column="22" bodyfile="libraries/fc/src/crypto/elliptic_secp256k1.cpp" bodystart="246" bodyend="259" declfile="libraries/fc/include/fc/crypto/elliptic.hpp" declline="207" declcolumn="22"/>
       </memberdef>
       <memberdef kind="function" id="namespacefc_1_1ecc_1a6181208f57b968f46b3e409da77e634b" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
         <type>bool</type>
         <definition>bool fc::ecc::verify_range</definition>
         <argsstring>(uint64_t &amp;min_val, uint64_t &amp;max_val, const commitment_type &amp;commit, const range_proof_type &amp;proof)</argsstring>
         <name>verify_range</name>
+        <qualifiedname>fc::ecc::verify_range</qualifiedname>
         <param>
           <type>uint64_t &amp;</type>
           <declname>min_val</declname>
@@ -268,13 +284,14 @@
         </detaileddescription>
         <inbodydescription>
         </inbodydescription>
-        <location file="libraries/fc/src/crypto/elliptic_secp256k1.cpp" line="235" column="22" bodyfile="libraries/fc/src/crypto/elliptic_secp256k1.cpp" bodystart="235" bodyend="238" declfile="libraries/fc/include/fc/crypto/elliptic.hpp" declline="208" declcolumn="22"/>
+        <location file="libraries/fc/src/crypto/elliptic_secp256k1.cpp" line="261" column="22" bodyfile="libraries/fc/src/crypto/elliptic_secp256k1.cpp" bodystart="261" bodyend="268" declfile="libraries/fc/include/fc/crypto/elliptic.hpp" declline="208" declcolumn="22"/>
       </memberdef>
       <memberdef kind="function" id="namespacefc_1_1ecc_1a767dc464df7331d0f363c50bbabe1ab3" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
         <type><ref refid="namespacefc_1_1ecc_1a152a42e2f9ae6e3bc12a9a1a8f5a04e9" kindref="member">range_proof_type</ref></type>
         <definition>std::vector&lt; char &gt; fc::ecc::range_proof_sign</definition>
         <argsstring>(uint64_t min_value, const commitment_type &amp;commit, const blind_factor_type &amp;commit_blind, const blind_factor_type &amp;nonce, int8_t base10_exp, uint8_t min_bits, uint64_t actual_value)</argsstring>
         <name>range_proof_sign</name>
+        <qualifiedname>fc::ecc::range_proof_sign</qualifiedname>
         <param>
           <type>uint64_t</type>
           <declname>min_value</declname>
@@ -309,13 +326,14 @@
         </detaileddescription>
         <inbodydescription>
         </inbodydescription>
-        <location file="libraries/fc/src/crypto/elliptic_secp256k1.cpp" line="240" column="21" bodyfile="libraries/fc/src/crypto/elliptic_secp256k1.cpp" bodystart="240" bodyend="261" declfile="libraries/fc/include/fc/crypto/elliptic.hpp" declline="210" declcolumn="23"/>
+        <location file="libraries/fc/src/crypto/elliptic_secp256k1.cpp" line="270" column="21" bodyfile="libraries/fc/src/crypto/elliptic_secp256k1.cpp" bodystart="270" bodyend="291" declfile="libraries/fc/include/fc/crypto/elliptic.hpp" declline="210" declcolumn="23"/>
       </memberdef>
       <memberdef kind="function" id="namespacefc_1_1ecc_1a327819482fe44d8b285c8886cb263f88" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
         <type>bool</type>
         <definition>bool fc::ecc::verify_range_proof_rewind</definition>
         <argsstring>(blind_factor_type &amp;blind_out, uint64_t &amp;value_out, string &amp;message_out, const blind_factor_type &amp;nonce, uint64_t &amp;min_val, uint64_t &amp;max_val, commitment_type commit, const range_proof_type &amp;proof)</argsstring>
         <name>verify_range_proof_rewind</name>
+        <qualifiedname>fc::ecc::verify_range_proof_rewind</qualifiedname>
         <param>
           <type><ref refid="namespacefc_1_1ecc_1a3e4c1ecf3ceb1fb0d3aefa24532d0766" kindref="member">blind_factor_type</ref> &amp;</type>
           <declname>blind_out</declname>
@@ -354,13 +372,14 @@
         </detaileddescription>
         <inbodydescription>
         </inbodydescription>
-        <location file="libraries/fc/src/crypto/elliptic_secp256k1.cpp" line="264" column="22" bodyfile="libraries/fc/src/crypto/elliptic_secp256k1.cpp" bodystart="264" bodyend="289" declfile="libraries/fc/include/fc/crypto/elliptic.hpp" declline="219" declcolumn="22"/>
+        <location file="libraries/fc/src/crypto/elliptic_secp256k1.cpp" line="294" column="22" bodyfile="libraries/fc/src/crypto/elliptic_secp256k1.cpp" bodystart="294" bodyend="319" declfile="libraries/fc/include/fc/crypto/elliptic.hpp" declline="219" declcolumn="22"/>
       </memberdef>
       <memberdef kind="function" id="namespacefc_1_1ecc_1a3f17a08d46c91d85db3944852782c7f4" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
         <type><ref refid="structfc_1_1ecc_1_1range__proof__info" kindref="compound">range_proof_info</ref></type>
         <definition>range_proof_info fc::ecc::range_get_info</definition>
         <argsstring>(const range_proof_type &amp;proof)</argsstring>
         <name>range_get_info</name>
+        <qualifiedname>fc::ecc::range_get_info</qualifiedname>
         <param>
           <type>const <ref refid="namespacefc_1_1ecc_1a152a42e2f9ae6e3bc12a9a1a8f5a04e9" kindref="member">range_proof_type</ref> &amp;</type>
           <declname>proof</declname>
@@ -371,13 +390,14 @@
         </detaileddescription>
         <inbodydescription>
         </inbodydescription>
-        <location file="libraries/fc/src/crypto/elliptic_secp256k1.cpp" line="291" column="23" bodyfile="libraries/fc/src/crypto/elliptic_secp256k1.cpp" bodystart="291" bodyend="303" declfile="libraries/fc/include/fc/crypto/elliptic.hpp" declline="227" declcolumn="23"/>
+        <location file="libraries/fc/src/crypto/elliptic_secp256k1.cpp" line="321" column="23" bodyfile="libraries/fc/src/crypto/elliptic_secp256k1.cpp" bodystart="321" bodyend="333" declfile="libraries/fc/include/fc/crypto/elliptic.hpp" declline="227" declcolumn="23"/>
       </memberdef>
       <memberdef kind="function" id="namespacefc_1_1ecc_1a601a9a41b41a29c212bd48096834528c" prot="public" static="yes" const="no" explicit="no" inline="no" virt="non-virtual">
         <type>std::string</type>
         <definition>static std::string fc::ecc::_to_base58</definition>
         <argsstring>(const extended_key_data &amp;key)</argsstring>
         <name>_to_base58</name>
+        <qualifiedname>fc::ecc::_to_base58</qualifiedname>
         <param>
           <type>const <ref refid="namespacefc_1_1ecc_1a0ade047116801918646abc8a1062a3cd" kindref="member">extended_key_data</ref> &amp;</type>
           <declname>key</declname>
@@ -395,6 +415,7 @@
         <definition>static void fc::ecc::_parse_extended_data</definition>
         <argsstring>(unsigned char *buffer, std::string base58)</argsstring>
         <name>_parse_extended_data</name>
+        <qualifiedname>fc::ecc::_parse_extended_data</qualifiedname>
         <param>
           <type>unsigned char *</type>
           <declname>buffer</declname>
@@ -416,6 +437,7 @@
         <definition>static int fc::ecc::extended_nonce_function</definition>
         <argsstring>(unsigned char *nonce32, const unsigned char *msg32, const unsigned char *key32, unsigned int attempt, const void *data)</argsstring>
         <name>extended_nonce_function</name>
+        <qualifiedname>fc::ecc::extended_nonce_function</qualifiedname>
         <param>
           <type>unsigned char *</type>
           <declname>nonce32</declname>
@@ -444,11 +466,11 @@
         </inbodydescription>
         <location file="libraries/fc/src/crypto/elliptic_impl_priv.cpp" line="81" column="16" bodyfile="libraries/fc/src/crypto/elliptic_impl_priv.cpp" bodystart="81" bodyend="87"/>
       </memberdef>
-      </sectiondef>
+    </sectiondef>
     <briefdescription>
     </briefdescription>
     <detaileddescription>
     </detaileddescription>
-    <location file="libraries/fc/include/fc/crypto/elliptic.hpp" line="14" column="15"/>
+    <location file="libraries/fc/include/fc/crypto/elliptic.hpp" line="14" column="3"/>
   </compounddef>
 </doxygen>

@@ -1,14 +1,29 @@
 <?xml version='1.0' encoding='UTF-8' standalone='no'?>
-<doxygen xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="compound.xsd" version="1.8.17">
+<doxygen xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="compound.xsd" version="1.9.8" xml:lang="en-US">
   <compounddef id="structgraphene_1_1wallet_1_1exported__account__keys" kind="struct" language="C++" prot="public">
     <compoundname>graphene::wallet::exported_account_keys</compoundname>
     <includes refid="wallet__structs_8hpp" local="no">wallet_structs.hpp</includes>
-      <sectiondef kind="public-attrib">
+    <sectiondef kind="public-attrib">
       <memberdef kind="variable" id="structgraphene_1_1wallet_1_1exported__account__keys_1aaed507c44215702e572341fa82d04f5e" prot="public" static="no" mutable="no">
         <type>string</type>
         <definition>string graphene::wallet::exported_account_keys::account_name</definition>
         <argsstring></argsstring>
         <name>account_name</name>
+        <qualifiedname>graphene::wallet::exported_account_keys::account_name</qualifiedname>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="libraries/wallet/include/graphene/wallet/wallet_structs.hpp" line="200" column="12" bodyfile="libraries/wallet/include/graphene/wallet/wallet_structs.hpp" bodystart="200" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="variable" id="structgraphene_1_1wallet_1_1exported__account__keys_1a67be2eee583e282acee6b78c4f445257" prot="public" static="no" mutable="no">
+        <type>vector&lt; vector&lt; char &gt; &gt;</type>
+        <definition>vector&lt;vector&lt;char&gt; &gt; graphene::wallet::exported_account_keys::encrypted_private_keys</definition>
+        <argsstring></argsstring>
+        <name>encrypted_private_keys</name>
+        <qualifiedname>graphene::wallet::exported_account_keys::encrypted_private_keys</qualifiedname>
         <briefdescription>
         </briefdescription>
         <detaileddescription>
@@ -17,11 +32,12 @@
         </inbodydescription>
         <location file="libraries/wallet/include/graphene/wallet/wallet_structs.hpp" line="201" column="12" bodyfile="libraries/wallet/include/graphene/wallet/wallet_structs.hpp" bodystart="201" bodyend="-1"/>
       </memberdef>
-      <memberdef kind="variable" id="structgraphene_1_1wallet_1_1exported__account__keys_1a67be2eee583e282acee6b78c4f445257" prot="public" static="no" mutable="no">
-        <type>vector&lt; vector&lt; char &gt; &gt;</type>
-        <definition>vector&lt;vector&lt;char&gt; &gt; graphene::wallet::exported_account_keys::encrypted_private_keys</definition>
+      <memberdef kind="variable" id="structgraphene_1_1wallet_1_1exported__account__keys_1a628b2594bc77fb12d706a482caafb3c5" prot="public" static="no" mutable="no">
+        <type>vector&lt; <ref refid="structgraphene_1_1protocol_1_1public__key__type" kindref="compound">public_key_type</ref> &gt;</type>
+        <definition>vector&lt;public_key_type&gt; graphene::wallet::exported_account_keys::public_keys</definition>
         <argsstring></argsstring>
-        <name>encrypted_private_keys</name>
+        <name>public_keys</name>
+        <qualifiedname>graphene::wallet::exported_account_keys::public_keys</qualifiedname>
         <briefdescription>
         </briefdescription>
         <detaileddescription>
@@ -30,20 +46,7 @@
         </inbodydescription>
         <location file="libraries/wallet/include/graphene/wallet/wallet_structs.hpp" line="202" column="12" bodyfile="libraries/wallet/include/graphene/wallet/wallet_structs.hpp" bodystart="202" bodyend="-1"/>
       </memberdef>
-      <memberdef kind="variable" id="structgraphene_1_1wallet_1_1exported__account__keys_1a628b2594bc77fb12d706a482caafb3c5" prot="public" static="no" mutable="no">
-        <type>vector&lt; <ref refid="structgraphene_1_1protocol_1_1public__key__type" kindref="compound">public_key_type</ref> &gt;</type>
-        <definition>vector&lt;public_key_type&gt; graphene::wallet::exported_account_keys::public_keys</definition>
-        <argsstring></argsstring>
-        <name>public_keys</name>
-        <briefdescription>
-        </briefdescription>
-        <detaileddescription>
-        </detaileddescription>
-        <inbodydescription>
-        </inbodydescription>
-        <location file="libraries/wallet/include/graphene/wallet/wallet_structs.hpp" line="203" column="12" bodyfile="libraries/wallet/include/graphene/wallet/wallet_structs.hpp" bodystart="203" bodyend="-1"/>
-      </memberdef>
-      </sectiondef>
+    </sectiondef>
     <briefdescription>
     </briefdescription>
     <detaileddescription>
@@ -53,26 +56,26 @@
         <label>graphene::wallet::exported_account_keys</label>
         <link refid="structgraphene_1_1wallet_1_1exported__account__keys"/>
         <childnode refid="2" relation="usage">
-          <edgelabel>public_keys</edgelabel>
+          <edgelabel>account_name</edgelabel>
         </childnode>
         <childnode refid="3" relation="usage">
           <edgelabel>encrypted_private_keys</edgelabel>
         </childnode>
         <childnode refid="4" relation="usage">
-          <edgelabel>account_name</edgelabel>
+          <edgelabel>public_keys</edgelabel>
         </childnode>
       </node>
-      <node id="4">
+      <node id="2">
         <label>string</label>
+      </node>
+      <node id="4">
+        <label>vector&lt; public_key_type &gt;</label>
       </node>
       <node id="3">
         <label>vector&lt; vector&lt; char &gt; &gt;</label>
       </node>
-      <node id="2">
-        <label>vector&lt; public_key_type &gt;</label>
-      </node>
     </collaborationgraph>
-    <location file="libraries/wallet/include/graphene/wallet/wallet_structs.hpp" line="200" column="1" bodyfile="libraries/wallet/include/graphene/wallet/wallet_structs.hpp" bodystart="199" bodyend="204"/>
+    <location file="libraries/wallet/include/graphene/wallet/wallet_structs.hpp" line="198" column="1" bodyfile="libraries/wallet/include/graphene/wallet/wallet_structs.hpp" bodystart="199" bodyend="203"/>
     <listofallmembers>
       <member refid="structgraphene_1_1wallet_1_1exported__account__keys_1aaed507c44215702e572341fa82d04f5e" prot="public" virt="non-virtual"><scope>graphene::wallet::exported_account_keys</scope><name>account_name</name></member>
       <member refid="structgraphene_1_1wallet_1_1exported__account__keys_1a67be2eee583e282acee6b78c4f445257" prot="public" virt="non-virtual"><scope>graphene::wallet::exported_account_keys</scope><name>encrypted_private_keys</name></member>

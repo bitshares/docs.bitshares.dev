@@ -1,69 +1,74 @@
 <?xml version='1.0' encoding='UTF-8' standalone='no'?>
-<doxygen xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="compound.xsd" version="1.8.17">
+<doxygen xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="compound.xsd" version="1.9.8" xml:lang="en-US">
   <compounddef id="structgraphene_1_1elasticsearch_1_1fee__struct" kind="struct" language="C++" prot="public">
     <compoundname>graphene::elasticsearch::fee_struct</compoundname>
     <includes refid="elasticsearch__plugin_8hpp" local="no">elasticsearch_plugin.hpp</includes>
-      <sectiondef kind="public-attrib">
+    <sectiondef kind="public-attrib">
       <memberdef kind="variable" id="structgraphene_1_1elasticsearch_1_1fee__struct_1a76207409a3accf43333855cd377ebafd" prot="public" static="no" mutable="no">
         <type>asset_id_type</type>
         <definition>asset_id_type graphene::elasticsearch::fee_struct::asset</definition>
         <argsstring></argsstring>
         <name>asset</name>
+        <qualifiedname>graphene::elasticsearch::fee_struct::asset</qualifiedname>
         <briefdescription>
         </briefdescription>
         <detaileddescription>
         </detaileddescription>
         <inbodydescription>
         </inbodydescription>
-        <location file="libraries/plugins/elasticsearch/include/graphene/elasticsearch/elasticsearch_plugin.hpp" line="101" column="18" bodyfile="libraries/plugins/elasticsearch/include/graphene/elasticsearch/elasticsearch_plugin.hpp" bodystart="101" bodyend="-1"/>
+        <location file="libraries/plugins/elasticsearch/include/graphene/elasticsearch/elasticsearch_plugin.hpp" line="99" column="18" bodyfile="libraries/plugins/elasticsearch/include/graphene/elasticsearch/elasticsearch_plugin.hpp" bodystart="99" bodyend="-1"/>
       </memberdef>
       <memberdef kind="variable" id="structgraphene_1_1elasticsearch_1_1fee__struct_1ab57804085198ad71cd8ede5d1fdc282a" prot="public" static="no" mutable="no">
         <type>std::string</type>
         <definition>std::string graphene::elasticsearch::fee_struct::asset_name</definition>
         <argsstring></argsstring>
         <name>asset_name</name>
+        <qualifiedname>graphene::elasticsearch::fee_struct::asset_name</qualifiedname>
         <briefdescription>
         </briefdescription>
         <detaileddescription>
         </detaileddescription>
         <inbodydescription>
         </inbodydescription>
-        <location file="libraries/plugins/elasticsearch/include/graphene/elasticsearch/elasticsearch_plugin.hpp" line="102" column="16" bodyfile="libraries/plugins/elasticsearch/include/graphene/elasticsearch/elasticsearch_plugin.hpp" bodystart="102" bodyend="-1"/>
+        <location file="libraries/plugins/elasticsearch/include/graphene/elasticsearch/elasticsearch_plugin.hpp" line="100" column="16" bodyfile="libraries/plugins/elasticsearch/include/graphene/elasticsearch/elasticsearch_plugin.hpp" bodystart="100" bodyend="-1"/>
       </memberdef>
       <memberdef kind="variable" id="structgraphene_1_1elasticsearch_1_1fee__struct_1a1c93fdfdded7b22a027bfdaf08b16b6c" prot="public" static="no" mutable="no">
         <type><ref refid="namespacegraphene_1_1protocol_1a69b2104c1c11eed2d17bd29b86713347" kindref="member">share_type</ref></type>
         <definition>share_type graphene::elasticsearch::fee_struct::amount</definition>
         <argsstring></argsstring>
         <name>amount</name>
+        <qualifiedname>graphene::elasticsearch::fee_struct::amount</qualifiedname>
         <briefdescription>
         </briefdescription>
         <detaileddescription>
         </detaileddescription>
         <inbodydescription>
         </inbodydescription>
-        <location file="libraries/plugins/elasticsearch/include/graphene/elasticsearch/elasticsearch_plugin.hpp" line="103" column="15" bodyfile="libraries/plugins/elasticsearch/include/graphene/elasticsearch/elasticsearch_plugin.hpp" bodystart="103" bodyend="-1"/>
+        <location file="libraries/plugins/elasticsearch/include/graphene/elasticsearch/elasticsearch_plugin.hpp" line="101" column="15" bodyfile="libraries/plugins/elasticsearch/include/graphene/elasticsearch/elasticsearch_plugin.hpp" bodystart="101" bodyend="-1"/>
       </memberdef>
       <memberdef kind="variable" id="structgraphene_1_1elasticsearch_1_1fee__struct_1a97c51d68f1742bf3a8674fa5833ab687" prot="public" static="no" mutable="no">
         <type>double</type>
         <definition>double graphene::elasticsearch::fee_struct::amount_units</definition>
         <argsstring></argsstring>
         <name>amount_units</name>
+        <qualifiedname>graphene::elasticsearch::fee_struct::amount_units</qualifiedname>
         <briefdescription>
         </briefdescription>
         <detaileddescription>
         </detaileddescription>
         <inbodydescription>
         </inbodydescription>
-        <location file="libraries/plugins/elasticsearch/include/graphene/elasticsearch/elasticsearch_plugin.hpp" line="104" column="11" bodyfile="libraries/plugins/elasticsearch/include/graphene/elasticsearch/elasticsearch_plugin.hpp" bodystart="104" bodyend="-1"/>
+        <location file="libraries/plugins/elasticsearch/include/graphene/elasticsearch/elasticsearch_plugin.hpp" line="102" column="11" bodyfile="libraries/plugins/elasticsearch/include/graphene/elasticsearch/elasticsearch_plugin.hpp" bodystart="102" bodyend="-1"/>
       </memberdef>
-      </sectiondef>
+    </sectiondef>
     <briefdescription>
     </briefdescription>
     <detaileddescription>
     </detaileddescription>
     <collaborationgraph>
-      <node id="2">
-        <label>string</label>
+      <node id="4">
+        <label>fc::safe_base&lt; T, &gt;</label>
+        <link refid="structfc_1_1safe__base"/>
       </node>
       <node id="1">
         <label>graphene::elasticsearch::fee_struct</label>
@@ -71,9 +76,21 @@
         <childnode refid="2" relation="usage">
           <edgelabel>asset_name</edgelabel>
         </childnode>
+        <childnode refid="3" relation="usage">
+          <edgelabel>amount</edgelabel>
+        </childnode>
+      </node>
+      <node id="3">
+        <label>fc::safe&lt; int64_t &gt;</label>
+        <link refid="structfc_1_1safe"/>
+        <childnode refid="4" relation="public-inheritance">
+        </childnode>
+      </node>
+      <node id="2">
+        <label>string</label>
       </node>
     </collaborationgraph>
-    <location file="libraries/plugins/elasticsearch/include/graphene/elasticsearch/elasticsearch_plugin.hpp" line="100" column="17" bodyfile="libraries/plugins/elasticsearch/include/graphene/elasticsearch/elasticsearch_plugin.hpp" bodystart="100" bodyend="105"/>
+    <location file="libraries/plugins/elasticsearch/include/graphene/elasticsearch/elasticsearch_plugin.hpp" line="98" column="1" bodyfile="libraries/plugins/elasticsearch/include/graphene/elasticsearch/elasticsearch_plugin.hpp" bodystart="98" bodyend="103"/>
     <listofallmembers>
       <member refid="structgraphene_1_1elasticsearch_1_1fee__struct_1a1c93fdfdded7b22a027bfdaf08b16b6c" prot="public" virt="non-virtual"><scope>graphene::elasticsearch::fee_struct</scope><name>amount</name></member>
       <member refid="structgraphene_1_1elasticsearch_1_1fee__struct_1a97c51d68f1742bf3a8674fa5833ab687" prot="public" virt="non-virtual"><scope>graphene::elasticsearch::fee_struct</scope><name>amount_units</name></member>

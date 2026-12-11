@@ -1,15 +1,16 @@
 <?xml version='1.0' encoding='UTF-8' standalone='no'?>
-<doxygen xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="compound.xsd" version="1.8.17">
+<doxygen xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="compound.xsd" version="1.9.8" xml:lang="en-US">
   <compounddef id="classgraphene_1_1chain_1_1credit__offer__object" kind="class" language="C++" prot="public">
     <compoundname>graphene::chain::credit_offer_object</compoundname>
     <basecompoundref refid="classgraphene_1_1db_1_1abstract__object" prot="public" virt="non-virtual">graphene::db::abstract_object&lt; credit_offer_object, protocol_ids, credit_offer_object_type &gt;</basecompoundref>
     <includes refid="credit__offer__object_8hpp" local="no">credit_offer_object.hpp</includes>
-      <sectiondef kind="public-attrib">
+    <sectiondef kind="public-attrib">
       <memberdef kind="variable" id="classgraphene_1_1chain_1_1credit__offer__object_1a7e060cd39c5d07301414610859d434c2" prot="public" static="no" mutable="no">
         <type>account_id_type</type>
         <definition>account_id_type graphene::chain::credit_offer_object::owner_account</definition>
         <argsstring></argsstring>
         <name>owner_account</name>
+        <qualifiedname>graphene::chain::credit_offer_object::owner_account</qualifiedname>
         <briefdescription>
 <para>Owner of the fund. </para>
         </briefdescription>
@@ -24,6 +25,7 @@
         <definition>asset_id_type graphene::chain::credit_offer_object::asset_type</definition>
         <argsstring></argsstring>
         <name>asset_type</name>
+        <qualifiedname>graphene::chain::credit_offer_object::asset_type</qualifiedname>
         <briefdescription>
 <para>Asset type in the fund. </para>
         </briefdescription>
@@ -38,6 +40,7 @@
         <definition>share_type graphene::chain::credit_offer_object::total_balance</definition>
         <argsstring></argsstring>
         <name>total_balance</name>
+        <qualifiedname>graphene::chain::credit_offer_object::total_balance</qualifiedname>
         <briefdescription>
 <para>Total size of the fund. </para>
         </briefdescription>
@@ -52,6 +55,7 @@
         <definition>share_type graphene::chain::credit_offer_object::current_balance</definition>
         <argsstring></argsstring>
         <name>current_balance</name>
+        <qualifiedname>graphene::chain::credit_offer_object::current_balance</qualifiedname>
         <briefdescription>
 <para>Usable amount in the fund. </para>
         </briefdescription>
@@ -66,6 +70,7 @@
         <definition>uint32_t graphene::chain::credit_offer_object::fee_rate</definition>
         <argsstring></argsstring>
         <name>fee_rate</name>
+        <qualifiedname>graphene::chain::credit_offer_object::fee_rate</qualifiedname>
         <initializer>= 0</initializer>
         <briefdescription>
 <para>Fee rate, the demominator is GRAPHENE_FEE_RATE_DENOM. </para>
@@ -81,6 +86,7 @@
         <definition>uint32_t graphene::chain::credit_offer_object::max_duration_seconds</definition>
         <argsstring></argsstring>
         <name>max_duration_seconds</name>
+        <qualifiedname>graphene::chain::credit_offer_object::max_duration_seconds</qualifiedname>
         <initializer>= 0</initializer>
         <briefdescription>
 <para>The time limit that borrowed funds should be repaid. </para>
@@ -96,6 +102,7 @@
         <definition>share_type graphene::chain::credit_offer_object::min_deal_amount</definition>
         <argsstring></argsstring>
         <name>min_deal_amount</name>
+        <qualifiedname>graphene::chain::credit_offer_object::min_deal_amount</qualifiedname>
         <briefdescription>
 <para>Minimum amount to borrow for each new deal. </para>
         </briefdescription>
@@ -110,6 +117,7 @@
         <definition>bool graphene::chain::credit_offer_object::enabled</definition>
         <argsstring></argsstring>
         <name>enabled</name>
+        <qualifiedname>graphene::chain::credit_offer_object::enabled</qualifiedname>
         <initializer>= false</initializer>
         <briefdescription>
 <para>Whether this offer is available. </para>
@@ -121,10 +129,11 @@
         <location file="libraries/chain/include/graphene/chain/credit_offer_object.hpp" line="49" column="23" bodyfile="libraries/chain/include/graphene/chain/credit_offer_object.hpp" bodystart="49" bodyend="-1"/>
       </memberdef>
       <memberdef kind="variable" id="classgraphene_1_1chain_1_1credit__offer__object_1a953aeba66cb8517b6fdb9a08a7b793c3" prot="public" static="no" mutable="no">
-        <type>time_point_sec</type>
+        <type><ref refid="classfc_1_1time__point__sec" kindref="compound">time_point_sec</ref></type>
         <definition>time_point_sec graphene::chain::credit_offer_object::auto_disable_time</definition>
         <argsstring></argsstring>
         <name>auto_disable_time</name>
+        <qualifiedname>graphene::chain::credit_offer_object::auto_disable_time</qualifiedname>
         <briefdescription>
 <para>The time when this offer will be disabled automatically. </para>
         </briefdescription>
@@ -139,6 +148,7 @@
         <definition>flat_map&lt;asset_id_type, price&gt; graphene::chain::credit_offer_object::acceptable_collateral</definition>
         <argsstring></argsstring>
         <name>acceptable_collateral</name>
+        <qualifiedname>graphene::chain::credit_offer_object::acceptable_collateral</qualifiedname>
         <briefdescription>
 <para>Types and rates of acceptable collateral. </para>
         </briefdescription>
@@ -153,6 +163,7 @@
         <definition>flat_map&lt;account_id_type, share_type&gt; graphene::chain::credit_offer_object::acceptable_borrowers</definition>
         <argsstring></argsstring>
         <name>acceptable_borrowers</name>
+        <qualifiedname>graphene::chain::credit_offer_object::acceptable_borrowers</qualifiedname>
         <briefdescription>
 <para>Allowed borrowers and their maximum amounts to borrow. No limitation if empty. </para>
         </briefdescription>
@@ -162,7 +173,7 @@
         </inbodydescription>
         <location file="libraries/chain/include/graphene/chain/credit_offer_object.hpp" line="56" column="18" bodyfile="libraries/chain/include/graphene/chain/credit_offer_object.hpp" bodystart="56" bodyend="-1"/>
       </memberdef>
-      </sectiondef>
+    </sectiondef>
     <briefdescription>
 <para>A credit offer is a fund that can be used by other accounts who provide certain collateral. </para>
     </briefdescription>
@@ -181,15 +192,15 @@
         <childnode refid="2" relation="public-inheritance">
         </childnode>
       </node>
-      <node id="4">
-        <label>graphene::db::object</label>
-        <link refid="classgraphene_1_1db_1_1object"/>
-      </node>
       <node id="3">
-        <label>graphene::db::base_abstract_object&lt; credit_offer_object &gt;</label>
+        <label>graphene::db::base_abstract_object&lt; DerivedClass &gt;</label>
         <link refid="classgraphene_1_1db_1_1base__abstract__object"/>
         <childnode refid="4" relation="public-inheritance">
         </childnode>
+      </node>
+      <node id="4">
+        <label>graphene::db::object</label>
+        <link refid="classgraphene_1_1db_1_1object"/>
       </node>
     </inheritancegraph>
     <collaborationgraph>
@@ -200,17 +211,8 @@
         </childnode>
       </node>
       <node id="8">
-        <label>fc::safe_base&lt; int64_t &gt;</label>
+        <label>fc::safe_base&lt; T, &gt;</label>
         <link refid="structfc_1_1safe__base"/>
-      </node>
-      <node id="6">
-        <label>account_id_type</label>
-      </node>
-      <node id="7">
-        <label>fc::safe&lt; int64_t &gt;</label>
-        <link refid="structfc_1_1safe"/>
-        <childnode refid="8" relation="public-inheritance">
-        </childnode>
       </node>
       <node id="1">
         <label>graphene::chain::credit_offer_object</label>
@@ -221,14 +223,16 @@
           <edgelabel>owner_account</edgelabel>
         </childnode>
         <childnode refid="7" relation="usage">
-          <edgelabel>total_balance</edgelabel>
-          <edgelabel>min_deal_amount</edgelabel>
           <edgelabel>current_balance</edgelabel>
+          <edgelabel>min_deal_amount</edgelabel>
+          <edgelabel>total_balance</edgelabel>
         </childnode>
       </node>
-      <node id="5">
-        <label>graphene::db::object_id_type</label>
-        <link refid="structgraphene_1_1db_1_1object__id__type"/>
+      <node id="3">
+        <label>graphene::db::base_abstract_object&lt; DerivedClass &gt;</label>
+        <link refid="classgraphene_1_1db_1_1base__abstract__object"/>
+        <childnode refid="4" relation="public-inheritance">
+        </childnode>
       </node>
       <node id="4">
         <label>graphene::db::object</label>
@@ -237,39 +241,42 @@
           <edgelabel>id</edgelabel>
         </childnode>
       </node>
-      <node id="3">
-        <label>graphene::db::base_abstract_object&lt; credit_offer_object &gt;</label>
-        <link refid="classgraphene_1_1db_1_1base__abstract__object"/>
-        <childnode refid="4" relation="public-inheritance">
+      <node id="5">
+        <label>graphene::db::object_id_type</label>
+        <link refid="structgraphene_1_1db_1_1object__id__type"/>
+      </node>
+      <node id="6">
+        <label>account_id_type</label>
+      </node>
+      <node id="7">
+        <label>fc::safe&lt; int64_t &gt;</label>
+        <link refid="structfc_1_1safe"/>
+        <childnode refid="8" relation="public-inheritance">
         </childnode>
       </node>
     </collaborationgraph>
-    <location file="libraries/chain/include/graphene/chain/credit_offer_object.hpp" line="40" column="1" bodyfile="libraries/chain/include/graphene/chain/credit_offer_object.hpp" bodystart="39" bodyend="57"/>
+    <location file="libraries/chain/include/graphene/chain/credit_offer_object.hpp" line="39" column="1" bodyfile="libraries/chain/include/graphene/chain/credit_offer_object.hpp" bodystart="40" bodyend="57"/>
     <listofallmembers>
       <member refid="classgraphene_1_1db_1_1abstract__object_1a62b6a9a9290a38dc05763d920186872c" prot="public" virt="non-virtual"><scope>graphene::chain::credit_offer_object</scope><name>abstract_object</name></member>
       <member refid="classgraphene_1_1chain_1_1credit__offer__object_1a28c5904c8e5b0ab3947c4b5ddfb3a2dc" prot="public" virt="non-virtual"><scope>graphene::chain::credit_offer_object</scope><name>acceptable_borrowers</name></member>
       <member refid="classgraphene_1_1chain_1_1credit__offer__object_1a3a18d98f4def3d202b04c4562c773588" prot="public" virt="non-virtual"><scope>graphene::chain::credit_offer_object</scope><name>acceptable_collateral</name></member>
       <member refid="classgraphene_1_1chain_1_1credit__offer__object_1a4525ff6435d1fa9e0ef1db6c0b7d8dc7" prot="public" virt="non-virtual"><scope>graphene::chain::credit_offer_object</scope><name>asset_type</name></member>
       <member refid="classgraphene_1_1chain_1_1credit__offer__object_1a953aeba66cb8517b6fdb9a08a7b793c3" prot="public" virt="non-virtual"><scope>graphene::chain::credit_offer_object</scope><name>auto_disable_time</name></member>
-      <member refid="classgraphene_1_1db_1_1base__abstract__object_1af3a4c0e78138f72a0e5fd120f4105488" prot="public" virt="non-virtual"><scope>graphene::chain::credit_offer_object</scope><name>clone</name></member>
-      <member refid="classgraphene_1_1db_1_1object_1a338c362d7ad8dec65847ed1621b0364a" prot="public" virt="pure-virtual" ambiguityscope="graphene::db::object::"><scope>graphene::chain::credit_offer_object</scope><name>clone</name></member>
+      <member refid="classgraphene_1_1db_1_1base__abstract__object_1a32b25226081a4f28a1f0a45d78d037e9" prot="public" virt="virtual"><scope>graphene::chain::credit_offer_object</scope><name>clone</name></member>
       <member refid="classgraphene_1_1chain_1_1credit__offer__object_1a224a4bd882a8f66a3f6757db695f5c90" prot="public" virt="non-virtual"><scope>graphene::chain::credit_offer_object</scope><name>current_balance</name></member>
       <member refid="classgraphene_1_1chain_1_1credit__offer__object_1ab57a924e4943d834a8191de39b3a4292" prot="public" virt="non-virtual"><scope>graphene::chain::credit_offer_object</scope><name>enabled</name></member>
       <member refid="classgraphene_1_1chain_1_1credit__offer__object_1abca0bb3cbb1d28a4c28975cedb7c9d33" prot="public" virt="non-virtual"><scope>graphene::chain::credit_offer_object</scope><name>fee_rate</name></member>
-      <member refid="classgraphene_1_1db_1_1abstract__object_1abdd95dc811d3bf7dbdc9aa0251129f81" prot="public" virt="non-virtual"><scope>graphene::chain::credit_offer_object</scope><name>get_id</name></member>
+      <member refid="classgraphene_1_1db_1_1abstract__object_1a2b7b4acd9b0a2166b51e89eca89910f8" prot="public" virt="non-virtual"><scope>graphene::chain::credit_offer_object</scope><name>get_id</name></member>
       <member refid="classgraphene_1_1db_1_1object_1a2ce812569d565a45dda1420cfbdf79ad" prot="public" virt="non-virtual"><scope>graphene::chain::credit_offer_object</scope><name>id</name></member>
       <member refid="classgraphene_1_1chain_1_1credit__offer__object_1ab59cf53c5c8cf3433ddb30442d094f21" prot="public" virt="non-virtual"><scope>graphene::chain::credit_offer_object</scope><name>max_duration_seconds</name></member>
       <member refid="classgraphene_1_1chain_1_1credit__offer__object_1a7dfe2bda84444e3d90390e9bdcb26476" prot="public" virt="non-virtual"><scope>graphene::chain::credit_offer_object</scope><name>min_deal_amount</name></member>
       <member refid="classgraphene_1_1db_1_1base__abstract__object_1ae411f8719b1a5d32781c71a06c2b9386" prot="public" virt="virtual"><scope>graphene::chain::credit_offer_object</scope><name>move_from</name></member>
       <member refid="classgraphene_1_1db_1_1base__abstract__object_1ae57a6f64a9444b2f0fa0c937be480f54" prot="public" virt="non-virtual"><scope>graphene::chain::credit_offer_object</scope><name>object</name></member>
       <member refid="classgraphene_1_1db_1_1base__abstract__object_1abc6d16d10de6c2e780d62918a458276f" prot="public" virt="non-virtual"><scope>graphene::chain::credit_offer_object</scope><name>object</name></member>
-      <member refid="classgraphene_1_1db_1_1object_1abc6d16d10de6c2e780d62918a458276f" prot="public" virt="non-virtual" ambiguityscope="graphene::db::object::"><scope>graphene::chain::credit_offer_object</scope><name>object</name></member>
       <member refid="classgraphene_1_1chain_1_1credit__offer__object_1a7e060cd39c5d07301414610859d434c2" prot="public" virt="non-virtual"><scope>graphene::chain::credit_offer_object</scope><name>owner_account</name></member>
-      <member refid="classgraphene_1_1db_1_1base__abstract__object_1a9ba1e81bf5d130ad4f61cc95c8c9861f" prot="public" virt="non-virtual"><scope>graphene::chain::credit_offer_object</scope><name>pack</name></member>
-      <member refid="classgraphene_1_1db_1_1object_1ae0ac940716e76ee0876fbfc3023b26eb" prot="public" virt="pure-virtual" ambiguityscope="graphene::db::object::"><scope>graphene::chain::credit_offer_object</scope><name>pack</name></member>
+      <member refid="classgraphene_1_1db_1_1base__abstract__object_1aaf29b584b66304ef97e11eb45cc39b31" prot="public" virt="virtual"><scope>graphene::chain::credit_offer_object</scope><name>pack</name></member>
       <member refid="classgraphene_1_1db_1_1abstract__object_1afb1fe30941a4e9e6d3ca3f4a55c9e59b" prot="public" virt="non-virtual"><scope>graphene::chain::credit_offer_object</scope><name>space_id</name></member>
-      <member refid="classgraphene_1_1db_1_1base__abstract__object_1a7dd7f3ea796b0f3ec9b4899b3e33e4b2" prot="public" virt="non-virtual"><scope>graphene::chain::credit_offer_object</scope><name>to_variant</name></member>
-      <member refid="classgraphene_1_1db_1_1object_1aca896a32d67ffbcddd2a831c87c24644" prot="public" virt="pure-virtual" ambiguityscope="graphene::db::object::"><scope>graphene::chain::credit_offer_object</scope><name>to_variant</name></member>
+      <member refid="classgraphene_1_1db_1_1base__abstract__object_1a7dd7f3ea796b0f3ec9b4899b3e33e4b2" prot="public" virt="virtual"><scope>graphene::chain::credit_offer_object</scope><name>to_variant</name></member>
       <member refid="classgraphene_1_1chain_1_1credit__offer__object_1a6fd9530d1044d6e6cb92c365ef5cf9fb" prot="public" virt="non-virtual"><scope>graphene::chain::credit_offer_object</scope><name>total_balance</name></member>
       <member refid="classgraphene_1_1db_1_1abstract__object_1ab3d8c613dd39c1b04abfb7ac758246e6" prot="public" virt="non-virtual"><scope>graphene::chain::credit_offer_object</scope><name>type_id</name></member>
       <member refid="classgraphene_1_1db_1_1object_1ae8f3fa315d81c80cd93cf5ea2853e65f" prot="public" virt="virtual"><scope>graphene::chain::credit_offer_object</scope><name>~object</name></member>

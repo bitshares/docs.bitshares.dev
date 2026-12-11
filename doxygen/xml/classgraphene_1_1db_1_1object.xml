@@ -1,19 +1,18 @@
 <?xml version='1.0' encoding='UTF-8' standalone='no'?>
-<doxygen xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="compound.xsd" version="1.8.17">
+<doxygen xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="compound.xsd" version="1.9.8" xml:lang="en-US">
   <compounddef id="classgraphene_1_1db_1_1object" kind="class" language="C++" prot="public" abstract="yes">
     <compoundname>graphene::db::object</compoundname>
+    <derivedcompoundref refid="classgraphene_1_1db_1_1base__abstract__object" prot="public" virt="non-virtual">graphene::db::base_abstract_object&lt; exceeded_account_object &gt;</derivedcompoundref>
     <derivedcompoundref refid="classgraphene_1_1db_1_1base__abstract__object" prot="public" virt="non-virtual">graphene::db::base_abstract_object&lt; account_balance_object &gt;</derivedcompoundref>
     <derivedcompoundref refid="classgraphene_1_1db_1_1base__abstract__object" prot="public" virt="non-virtual">graphene::db::base_abstract_object&lt; account_history_object &gt;</derivedcompoundref>
     <derivedcompoundref refid="classgraphene_1_1db_1_1base__abstract__object" prot="public" virt="non-virtual">graphene::db::base_abstract_object&lt; account_object &gt;</derivedcompoundref>
     <derivedcompoundref refid="classgraphene_1_1db_1_1base__abstract__object" prot="public" virt="non-virtual">graphene::db::base_abstract_object&lt; account_statistics_object &gt;</derivedcompoundref>
-    <derivedcompoundref refid="classgraphene_1_1db_1_1base__abstract__object" prot="public" virt="non-virtual">graphene::db::base_abstract_object&lt; account_storage_object &gt;</derivedcompoundref>
     <derivedcompoundref refid="classgraphene_1_1db_1_1base__abstract__object" prot="public" virt="non-virtual">graphene::db::base_abstract_object&lt; asset_bitasset_data_object &gt;</derivedcompoundref>
     <derivedcompoundref refid="classgraphene_1_1db_1_1base__abstract__object" prot="public" virt="non-virtual">graphene::db::base_abstract_object&lt; asset_dynamic_data_object &gt;</derivedcompoundref>
     <derivedcompoundref refid="classgraphene_1_1db_1_1base__abstract__object" prot="public" virt="non-virtual">graphene::db::base_abstract_object&lt; asset_object &gt;</derivedcompoundref>
     <derivedcompoundref refid="classgraphene_1_1db_1_1base__abstract__object" prot="public" virt="non-virtual">graphene::db::base_abstract_object&lt; balance_object &gt;</derivedcompoundref>
     <derivedcompoundref refid="classgraphene_1_1db_1_1base__abstract__object" prot="public" virt="non-virtual">graphene::db::base_abstract_object&lt; blinded_balance_object &gt;</derivedcompoundref>
     <derivedcompoundref refid="classgraphene_1_1db_1_1base__abstract__object" prot="public" virt="non-virtual">graphene::db::base_abstract_object&lt; block_summary_object &gt;</derivedcompoundref>
-    <derivedcompoundref refid="classgraphene_1_1db_1_1base__abstract__object" prot="public" virt="non-virtual">graphene::db::base_abstract_object&lt; bucket_object &gt;</derivedcompoundref>
     <derivedcompoundref refid="classgraphene_1_1db_1_1base__abstract__object" prot="public" virt="non-virtual">graphene::db::base_abstract_object&lt; budget_record_object &gt;</derivedcompoundref>
     <derivedcompoundref refid="classgraphene_1_1db_1_1base__abstract__object" prot="public" virt="non-virtual">graphene::db::base_abstract_object&lt; buyback_object &gt;</derivedcompoundref>
     <derivedcompoundref refid="classgraphene_1_1db_1_1base__abstract__object" prot="public" virt="non-virtual">graphene::db::base_abstract_object&lt; call_order_object &gt;</derivedcompoundref>
@@ -25,20 +24,13 @@
     <derivedcompoundref refid="classgraphene_1_1db_1_1base__abstract__object" prot="public" virt="non-virtual">graphene::db::base_abstract_object&lt; credit_offer_object &gt;</derivedcompoundref>
     <derivedcompoundref refid="classgraphene_1_1db_1_1base__abstract__object" prot="public" virt="non-virtual">graphene::db::base_abstract_object&lt; custom_authority_object &gt;</derivedcompoundref>
     <derivedcompoundref refid="classgraphene_1_1db_1_1base__abstract__object" prot="public" virt="non-virtual">graphene::db::base_abstract_object&lt; dynamic_global_property_object &gt;</derivedcompoundref>
-    <derivedcompoundref refid="classgraphene_1_1db_1_1base__abstract__object" prot="public" virt="non-virtual">graphene::db::base_abstract_object&lt; exceeded_account_object &gt;</derivedcompoundref>
     <derivedcompoundref refid="classgraphene_1_1db_1_1base__abstract__object" prot="public" virt="non-virtual">graphene::db::base_abstract_object&lt; fba_accumulator_object &gt;</derivedcompoundref>
     <derivedcompoundref refid="classgraphene_1_1db_1_1base__abstract__object" prot="public" virt="non-virtual">graphene::db::base_abstract_object&lt; force_settlement_object &gt;</derivedcompoundref>
     <derivedcompoundref refid="classgraphene_1_1db_1_1base__abstract__object" prot="public" virt="non-virtual">graphene::db::base_abstract_object&lt; global_property_object &gt;</derivedcompoundref>
     <derivedcompoundref refid="classgraphene_1_1db_1_1base__abstract__object" prot="public" virt="non-virtual">graphene::db::base_abstract_object&lt; htlc_object &gt;</derivedcompoundref>
     <derivedcompoundref refid="classgraphene_1_1db_1_1base__abstract__object" prot="public" virt="non-virtual">graphene::db::base_abstract_object&lt; limit_order_object &gt;</derivedcompoundref>
-    <derivedcompoundref refid="classgraphene_1_1db_1_1base__abstract__object" prot="public" virt="non-virtual">graphene::db::base_abstract_object&lt; liquidity_pool_history_object &gt;</derivedcompoundref>
     <derivedcompoundref refid="classgraphene_1_1db_1_1base__abstract__object" prot="public" virt="non-virtual">graphene::db::base_abstract_object&lt; liquidity_pool_object &gt;</derivedcompoundref>
-    <derivedcompoundref refid="classgraphene_1_1db_1_1base__abstract__object" prot="public" virt="non-virtual">graphene::db::base_abstract_object&lt; liquidity_pool_ticker_object &gt;</derivedcompoundref>
-    <derivedcompoundref refid="classgraphene_1_1db_1_1base__abstract__object" prot="public" virt="non-virtual">graphene::db::base_abstract_object&lt; lp_ticker_meta_object &gt;</derivedcompoundref>
-    <derivedcompoundref refid="classgraphene_1_1db_1_1base__abstract__object" prot="public" virt="non-virtual">graphene::db::base_abstract_object&lt; market_ticker_meta_object &gt;</derivedcompoundref>
-    <derivedcompoundref refid="classgraphene_1_1db_1_1base__abstract__object" prot="public" virt="non-virtual">graphene::db::base_abstract_object&lt; market_ticker_object &gt;</derivedcompoundref>
     <derivedcompoundref refid="classgraphene_1_1db_1_1base__abstract__object" prot="public" virt="non-virtual">graphene::db::base_abstract_object&lt; operation_history_object &gt;</derivedcompoundref>
-    <derivedcompoundref refid="classgraphene_1_1db_1_1base__abstract__object" prot="public" virt="non-virtual">graphene::db::base_abstract_object&lt; order_history_object &gt;</derivedcompoundref>
     <derivedcompoundref refid="classgraphene_1_1db_1_1base__abstract__object" prot="public" virt="non-virtual">graphene::db::base_abstract_object&lt; proposal_object &gt;</derivedcompoundref>
     <derivedcompoundref refid="classgraphene_1_1db_1_1base__abstract__object" prot="public" virt="non-virtual">graphene::db::base_abstract_object&lt; samet_fund_object &gt;</derivedcompoundref>
     <derivedcompoundref refid="classgraphene_1_1db_1_1base__abstract__object" prot="public" virt="non-virtual">graphene::db::base_abstract_object&lt; special_authority_object &gt;</derivedcompoundref>
@@ -49,15 +41,71 @@
     <derivedcompoundref refid="classgraphene_1_1db_1_1base__abstract__object" prot="public" virt="non-virtual">graphene::db::base_abstract_object&lt; witness_object &gt;</derivedcompoundref>
     <derivedcompoundref refid="classgraphene_1_1db_1_1base__abstract__object" prot="public" virt="non-virtual">graphene::db::base_abstract_object&lt; witness_schedule_object &gt;</derivedcompoundref>
     <derivedcompoundref refid="classgraphene_1_1db_1_1base__abstract__object" prot="public" virt="non-virtual">graphene::db::base_abstract_object&lt; worker_object &gt;</derivedcompoundref>
+    <derivedcompoundref refid="classgraphene_1_1db_1_1base__abstract__object" prot="public" virt="non-virtual">graphene::db::base_abstract_object&lt; account_storage_object &gt;</derivedcompoundref>
+    <derivedcompoundref refid="classgraphene_1_1db_1_1base__abstract__object" prot="public" virt="non-virtual">graphene::db::base_abstract_object&lt; bucket_object &gt;</derivedcompoundref>
+    <derivedcompoundref refid="classgraphene_1_1db_1_1base__abstract__object" prot="public" virt="non-virtual">graphene::db::base_abstract_object&lt; liquidity_pool_history_object &gt;</derivedcompoundref>
+    <derivedcompoundref refid="classgraphene_1_1db_1_1base__abstract__object" prot="public" virt="non-virtual">graphene::db::base_abstract_object&lt; liquidity_pool_ticker_object &gt;</derivedcompoundref>
+    <derivedcompoundref refid="classgraphene_1_1db_1_1base__abstract__object" prot="public" virt="non-virtual">graphene::db::base_abstract_object&lt; lp_ticker_meta_object &gt;</derivedcompoundref>
+    <derivedcompoundref refid="classgraphene_1_1db_1_1base__abstract__object" prot="public" virt="non-virtual">graphene::db::base_abstract_object&lt; market_ticker_meta_object &gt;</derivedcompoundref>
+    <derivedcompoundref refid="classgraphene_1_1db_1_1base__abstract__object" prot="public" virt="non-virtual">graphene::db::base_abstract_object&lt; market_ticker_object &gt;</derivedcompoundref>
+    <derivedcompoundref refid="classgraphene_1_1db_1_1base__abstract__object" prot="public" virt="non-virtual">graphene::db::base_abstract_object&lt; order_history_object &gt;</derivedcompoundref>
     <derivedcompoundref refid="classgraphene_1_1db_1_1base__abstract__object" prot="public" virt="non-virtual">graphene::db::base_abstract_object&lt; DerivedClass &gt;</derivedcompoundref>
     <includes refid="object_8hpp" local="no">object.hpp</includes>
-      <sectiondef kind="user-defined">
-      <memberdef kind="function" id="classgraphene_1_1db_1_1object_1a338c362d7ad8dec65847ed1621b0364a" prot="public" static="no" const="yes" explicit="no" inline="no" virt="pure-virtual">
+    <sectiondef kind="user-defined">
+      <memberdef kind="function" id="classgraphene_1_1db_1_1object_1aae757614329b8c427c3ac6d135c7f616" prot="public" static="no" const="yes" explicit="no" inline="no" virt="pure-virtual">
         <type>std::unique_ptr&lt; <ref refid="classgraphene_1_1db_1_1object" kindref="compound">object</ref> &gt;</type>
-        <definition>virtual std::unique_ptr&lt;object&gt; graphene::db::object::clone</definition>
+        <definition>virtual std::unique_ptr&lt; object &gt; graphene::db::object::clone</definition>
         <argsstring>() const =0</argsstring>
         <name>clone</name>
-        <reimplementedby refid="classgraphene_1_1db_1_1base__abstract__object_1af3a4c0e78138f72a0e5fd120f4105488">clone</reimplementedby>
+        <qualifiedname>graphene::db::object::clone</qualifiedname>
+        <reimplementedby refid="classgraphene_1_1db_1_1base__abstract__object_1a32b25226081a4f28a1f0a45d78d037e9">clone</reimplementedby>
+        <reimplementedby refid="classgraphene_1_1db_1_1base__abstract__object_1a32b25226081a4f28a1f0a45d78d037e9">clone</reimplementedby>
+        <reimplementedby refid="classgraphene_1_1db_1_1base__abstract__object_1a32b25226081a4f28a1f0a45d78d037e9">clone</reimplementedby>
+        <reimplementedby refid="classgraphene_1_1db_1_1base__abstract__object_1a32b25226081a4f28a1f0a45d78d037e9">clone</reimplementedby>
+        <reimplementedby refid="classgraphene_1_1db_1_1base__abstract__object_1a32b25226081a4f28a1f0a45d78d037e9">clone</reimplementedby>
+        <reimplementedby refid="classgraphene_1_1db_1_1base__abstract__object_1a32b25226081a4f28a1f0a45d78d037e9">clone</reimplementedby>
+        <reimplementedby refid="classgraphene_1_1db_1_1base__abstract__object_1a32b25226081a4f28a1f0a45d78d037e9">clone</reimplementedby>
+        <reimplementedby refid="classgraphene_1_1db_1_1base__abstract__object_1a32b25226081a4f28a1f0a45d78d037e9">clone</reimplementedby>
+        <reimplementedby refid="classgraphene_1_1db_1_1base__abstract__object_1a32b25226081a4f28a1f0a45d78d037e9">clone</reimplementedby>
+        <reimplementedby refid="classgraphene_1_1db_1_1base__abstract__object_1a32b25226081a4f28a1f0a45d78d037e9">clone</reimplementedby>
+        <reimplementedby refid="classgraphene_1_1db_1_1base__abstract__object_1a32b25226081a4f28a1f0a45d78d037e9">clone</reimplementedby>
+        <reimplementedby refid="classgraphene_1_1db_1_1base__abstract__object_1a32b25226081a4f28a1f0a45d78d037e9">clone</reimplementedby>
+        <reimplementedby refid="classgraphene_1_1db_1_1base__abstract__object_1a32b25226081a4f28a1f0a45d78d037e9">clone</reimplementedby>
+        <reimplementedby refid="classgraphene_1_1db_1_1base__abstract__object_1a32b25226081a4f28a1f0a45d78d037e9">clone</reimplementedby>
+        <reimplementedby refid="classgraphene_1_1db_1_1base__abstract__object_1a32b25226081a4f28a1f0a45d78d037e9">clone</reimplementedby>
+        <reimplementedby refid="classgraphene_1_1db_1_1base__abstract__object_1a32b25226081a4f28a1f0a45d78d037e9">clone</reimplementedby>
+        <reimplementedby refid="classgraphene_1_1db_1_1base__abstract__object_1a32b25226081a4f28a1f0a45d78d037e9">clone</reimplementedby>
+        <reimplementedby refid="classgraphene_1_1db_1_1base__abstract__object_1a32b25226081a4f28a1f0a45d78d037e9">clone</reimplementedby>
+        <reimplementedby refid="classgraphene_1_1db_1_1base__abstract__object_1a32b25226081a4f28a1f0a45d78d037e9">clone</reimplementedby>
+        <reimplementedby refid="classgraphene_1_1db_1_1base__abstract__object_1a32b25226081a4f28a1f0a45d78d037e9">clone</reimplementedby>
+        <reimplementedby refid="classgraphene_1_1db_1_1base__abstract__object_1a32b25226081a4f28a1f0a45d78d037e9">clone</reimplementedby>
+        <reimplementedby refid="classgraphene_1_1db_1_1base__abstract__object_1a32b25226081a4f28a1f0a45d78d037e9">clone</reimplementedby>
+        <reimplementedby refid="classgraphene_1_1db_1_1base__abstract__object_1a32b25226081a4f28a1f0a45d78d037e9">clone</reimplementedby>
+        <reimplementedby refid="classgraphene_1_1db_1_1base__abstract__object_1a32b25226081a4f28a1f0a45d78d037e9">clone</reimplementedby>
+        <reimplementedby refid="classgraphene_1_1db_1_1base__abstract__object_1a32b25226081a4f28a1f0a45d78d037e9">clone</reimplementedby>
+        <reimplementedby refid="classgraphene_1_1db_1_1base__abstract__object_1a32b25226081a4f28a1f0a45d78d037e9">clone</reimplementedby>
+        <reimplementedby refid="classgraphene_1_1db_1_1base__abstract__object_1a32b25226081a4f28a1f0a45d78d037e9">clone</reimplementedby>
+        <reimplementedby refid="classgraphene_1_1db_1_1base__abstract__object_1a32b25226081a4f28a1f0a45d78d037e9">clone</reimplementedby>
+        <reimplementedby refid="classgraphene_1_1db_1_1base__abstract__object_1a32b25226081a4f28a1f0a45d78d037e9">clone</reimplementedby>
+        <reimplementedby refid="classgraphene_1_1db_1_1base__abstract__object_1a32b25226081a4f28a1f0a45d78d037e9">clone</reimplementedby>
+        <reimplementedby refid="classgraphene_1_1db_1_1base__abstract__object_1a32b25226081a4f28a1f0a45d78d037e9">clone</reimplementedby>
+        <reimplementedby refid="classgraphene_1_1db_1_1base__abstract__object_1a32b25226081a4f28a1f0a45d78d037e9">clone</reimplementedby>
+        <reimplementedby refid="classgraphene_1_1db_1_1base__abstract__object_1a32b25226081a4f28a1f0a45d78d037e9">clone</reimplementedby>
+        <reimplementedby refid="classgraphene_1_1db_1_1base__abstract__object_1a32b25226081a4f28a1f0a45d78d037e9">clone</reimplementedby>
+        <reimplementedby refid="classgraphene_1_1db_1_1base__abstract__object_1a32b25226081a4f28a1f0a45d78d037e9">clone</reimplementedby>
+        <reimplementedby refid="classgraphene_1_1db_1_1base__abstract__object_1a32b25226081a4f28a1f0a45d78d037e9">clone</reimplementedby>
+        <reimplementedby refid="classgraphene_1_1db_1_1base__abstract__object_1a32b25226081a4f28a1f0a45d78d037e9">clone</reimplementedby>
+        <reimplementedby refid="classgraphene_1_1db_1_1base__abstract__object_1a32b25226081a4f28a1f0a45d78d037e9">clone</reimplementedby>
+        <reimplementedby refid="classgraphene_1_1db_1_1base__abstract__object_1a32b25226081a4f28a1f0a45d78d037e9">clone</reimplementedby>
+        <reimplementedby refid="classgraphene_1_1db_1_1base__abstract__object_1a32b25226081a4f28a1f0a45d78d037e9">clone</reimplementedby>
+        <reimplementedby refid="classgraphene_1_1db_1_1base__abstract__object_1a32b25226081a4f28a1f0a45d78d037e9">clone</reimplementedby>
+        <reimplementedby refid="classgraphene_1_1db_1_1base__abstract__object_1a32b25226081a4f28a1f0a45d78d037e9">clone</reimplementedby>
+        <reimplementedby refid="classgraphene_1_1db_1_1base__abstract__object_1a32b25226081a4f28a1f0a45d78d037e9">clone</reimplementedby>
+        <reimplementedby refid="classgraphene_1_1db_1_1base__abstract__object_1a32b25226081a4f28a1f0a45d78d037e9">clone</reimplementedby>
+        <reimplementedby refid="classgraphene_1_1db_1_1base__abstract__object_1a32b25226081a4f28a1f0a45d78d037e9">clone</reimplementedby>
+        <reimplementedby refid="classgraphene_1_1db_1_1base__abstract__object_1a32b25226081a4f28a1f0a45d78d037e9">clone</reimplementedby>
+        <reimplementedby refid="classgraphene_1_1db_1_1base__abstract__object_1a32b25226081a4f28a1f0a45d78d037e9">clone</reimplementedby>
+        <reimplementedby refid="classgraphene_1_1db_1_1base__abstract__object_1a32b25226081a4f28a1f0a45d78d037e9">clone</reimplementedby>
         <briefdescription>
         </briefdescription>
         <detaileddescription>
@@ -72,6 +120,7 @@
         <definition>virtual void graphene::db::object::move_from</definition>
         <argsstring>(object &amp;obj)=0</argsstring>
         <name>move_from</name>
+        <qualifiedname>graphene::db::object::move_from</qualifiedname>
         <reimplementedby refid="classgraphene_1_1db_1_1base__abstract__object_1ae411f8719b1a5d32781c71a06c2b9386">move_from</reimplementedby>
         <reimplementedby refid="classgraphene_1_1db_1_1base__abstract__object_1ae411f8719b1a5d32781c71a06c2b9386">move_from</reimplementedby>
         <reimplementedby refid="classgraphene_1_1db_1_1base__abstract__object_1ae411f8719b1a5d32781c71a06c2b9386">move_from</reimplementedby>
@@ -137,6 +186,54 @@
         <definition>virtual fc::variant graphene::db::object::to_variant</definition>
         <argsstring>() const =0</argsstring>
         <name>to_variant</name>
+        <qualifiedname>graphene::db::object::to_variant</qualifiedname>
+        <reimplementedby refid="classgraphene_1_1db_1_1base__abstract__object_1a7dd7f3ea796b0f3ec9b4899b3e33e4b2">to_variant</reimplementedby>
+        <reimplementedby refid="classgraphene_1_1db_1_1base__abstract__object_1a7dd7f3ea796b0f3ec9b4899b3e33e4b2">to_variant</reimplementedby>
+        <reimplementedby refid="classgraphene_1_1db_1_1base__abstract__object_1a7dd7f3ea796b0f3ec9b4899b3e33e4b2">to_variant</reimplementedby>
+        <reimplementedby refid="classgraphene_1_1db_1_1base__abstract__object_1a7dd7f3ea796b0f3ec9b4899b3e33e4b2">to_variant</reimplementedby>
+        <reimplementedby refid="classgraphene_1_1db_1_1base__abstract__object_1a7dd7f3ea796b0f3ec9b4899b3e33e4b2">to_variant</reimplementedby>
+        <reimplementedby refid="classgraphene_1_1db_1_1base__abstract__object_1a7dd7f3ea796b0f3ec9b4899b3e33e4b2">to_variant</reimplementedby>
+        <reimplementedby refid="classgraphene_1_1db_1_1base__abstract__object_1a7dd7f3ea796b0f3ec9b4899b3e33e4b2">to_variant</reimplementedby>
+        <reimplementedby refid="classgraphene_1_1db_1_1base__abstract__object_1a7dd7f3ea796b0f3ec9b4899b3e33e4b2">to_variant</reimplementedby>
+        <reimplementedby refid="classgraphene_1_1db_1_1base__abstract__object_1a7dd7f3ea796b0f3ec9b4899b3e33e4b2">to_variant</reimplementedby>
+        <reimplementedby refid="classgraphene_1_1db_1_1base__abstract__object_1a7dd7f3ea796b0f3ec9b4899b3e33e4b2">to_variant</reimplementedby>
+        <reimplementedby refid="classgraphene_1_1db_1_1base__abstract__object_1a7dd7f3ea796b0f3ec9b4899b3e33e4b2">to_variant</reimplementedby>
+        <reimplementedby refid="classgraphene_1_1db_1_1base__abstract__object_1a7dd7f3ea796b0f3ec9b4899b3e33e4b2">to_variant</reimplementedby>
+        <reimplementedby refid="classgraphene_1_1db_1_1base__abstract__object_1a7dd7f3ea796b0f3ec9b4899b3e33e4b2">to_variant</reimplementedby>
+        <reimplementedby refid="classgraphene_1_1db_1_1base__abstract__object_1a7dd7f3ea796b0f3ec9b4899b3e33e4b2">to_variant</reimplementedby>
+        <reimplementedby refid="classgraphene_1_1db_1_1base__abstract__object_1a7dd7f3ea796b0f3ec9b4899b3e33e4b2">to_variant</reimplementedby>
+        <reimplementedby refid="classgraphene_1_1db_1_1base__abstract__object_1a7dd7f3ea796b0f3ec9b4899b3e33e4b2">to_variant</reimplementedby>
+        <reimplementedby refid="classgraphene_1_1db_1_1base__abstract__object_1a7dd7f3ea796b0f3ec9b4899b3e33e4b2">to_variant</reimplementedby>
+        <reimplementedby refid="classgraphene_1_1db_1_1base__abstract__object_1a7dd7f3ea796b0f3ec9b4899b3e33e4b2">to_variant</reimplementedby>
+        <reimplementedby refid="classgraphene_1_1db_1_1base__abstract__object_1a7dd7f3ea796b0f3ec9b4899b3e33e4b2">to_variant</reimplementedby>
+        <reimplementedby refid="classgraphene_1_1db_1_1base__abstract__object_1a7dd7f3ea796b0f3ec9b4899b3e33e4b2">to_variant</reimplementedby>
+        <reimplementedby refid="classgraphene_1_1db_1_1base__abstract__object_1a7dd7f3ea796b0f3ec9b4899b3e33e4b2">to_variant</reimplementedby>
+        <reimplementedby refid="classgraphene_1_1db_1_1base__abstract__object_1a7dd7f3ea796b0f3ec9b4899b3e33e4b2">to_variant</reimplementedby>
+        <reimplementedby refid="classgraphene_1_1db_1_1base__abstract__object_1a7dd7f3ea796b0f3ec9b4899b3e33e4b2">to_variant</reimplementedby>
+        <reimplementedby refid="classgraphene_1_1db_1_1base__abstract__object_1a7dd7f3ea796b0f3ec9b4899b3e33e4b2">to_variant</reimplementedby>
+        <reimplementedby refid="classgraphene_1_1db_1_1base__abstract__object_1a7dd7f3ea796b0f3ec9b4899b3e33e4b2">to_variant</reimplementedby>
+        <reimplementedby refid="classgraphene_1_1db_1_1base__abstract__object_1a7dd7f3ea796b0f3ec9b4899b3e33e4b2">to_variant</reimplementedby>
+        <reimplementedby refid="classgraphene_1_1db_1_1base__abstract__object_1a7dd7f3ea796b0f3ec9b4899b3e33e4b2">to_variant</reimplementedby>
+        <reimplementedby refid="classgraphene_1_1db_1_1base__abstract__object_1a7dd7f3ea796b0f3ec9b4899b3e33e4b2">to_variant</reimplementedby>
+        <reimplementedby refid="classgraphene_1_1db_1_1base__abstract__object_1a7dd7f3ea796b0f3ec9b4899b3e33e4b2">to_variant</reimplementedby>
+        <reimplementedby refid="classgraphene_1_1db_1_1base__abstract__object_1a7dd7f3ea796b0f3ec9b4899b3e33e4b2">to_variant</reimplementedby>
+        <reimplementedby refid="classgraphene_1_1db_1_1base__abstract__object_1a7dd7f3ea796b0f3ec9b4899b3e33e4b2">to_variant</reimplementedby>
+        <reimplementedby refid="classgraphene_1_1db_1_1base__abstract__object_1a7dd7f3ea796b0f3ec9b4899b3e33e4b2">to_variant</reimplementedby>
+        <reimplementedby refid="classgraphene_1_1db_1_1base__abstract__object_1a7dd7f3ea796b0f3ec9b4899b3e33e4b2">to_variant</reimplementedby>
+        <reimplementedby refid="classgraphene_1_1db_1_1base__abstract__object_1a7dd7f3ea796b0f3ec9b4899b3e33e4b2">to_variant</reimplementedby>
+        <reimplementedby refid="classgraphene_1_1db_1_1base__abstract__object_1a7dd7f3ea796b0f3ec9b4899b3e33e4b2">to_variant</reimplementedby>
+        <reimplementedby refid="classgraphene_1_1db_1_1base__abstract__object_1a7dd7f3ea796b0f3ec9b4899b3e33e4b2">to_variant</reimplementedby>
+        <reimplementedby refid="classgraphene_1_1db_1_1base__abstract__object_1a7dd7f3ea796b0f3ec9b4899b3e33e4b2">to_variant</reimplementedby>
+        <reimplementedby refid="classgraphene_1_1db_1_1base__abstract__object_1a7dd7f3ea796b0f3ec9b4899b3e33e4b2">to_variant</reimplementedby>
+        <reimplementedby refid="classgraphene_1_1db_1_1base__abstract__object_1a7dd7f3ea796b0f3ec9b4899b3e33e4b2">to_variant</reimplementedby>
+        <reimplementedby refid="classgraphene_1_1db_1_1base__abstract__object_1a7dd7f3ea796b0f3ec9b4899b3e33e4b2">to_variant</reimplementedby>
+        <reimplementedby refid="classgraphene_1_1db_1_1base__abstract__object_1a7dd7f3ea796b0f3ec9b4899b3e33e4b2">to_variant</reimplementedby>
+        <reimplementedby refid="classgraphene_1_1db_1_1base__abstract__object_1a7dd7f3ea796b0f3ec9b4899b3e33e4b2">to_variant</reimplementedby>
+        <reimplementedby refid="classgraphene_1_1db_1_1base__abstract__object_1a7dd7f3ea796b0f3ec9b4899b3e33e4b2">to_variant</reimplementedby>
+        <reimplementedby refid="classgraphene_1_1db_1_1base__abstract__object_1a7dd7f3ea796b0f3ec9b4899b3e33e4b2">to_variant</reimplementedby>
+        <reimplementedby refid="classgraphene_1_1db_1_1base__abstract__object_1a7dd7f3ea796b0f3ec9b4899b3e33e4b2">to_variant</reimplementedby>
+        <reimplementedby refid="classgraphene_1_1db_1_1base__abstract__object_1a7dd7f3ea796b0f3ec9b4899b3e33e4b2">to_variant</reimplementedby>
+        <reimplementedby refid="classgraphene_1_1db_1_1base__abstract__object_1a7dd7f3ea796b0f3ec9b4899b3e33e4b2">to_variant</reimplementedby>
         <reimplementedby refid="classgraphene_1_1db_1_1base__abstract__object_1a7dd7f3ea796b0f3ec9b4899b3e33e4b2">to_variant</reimplementedby>
         <briefdescription>
         </briefdescription>
@@ -146,12 +243,60 @@
         </inbodydescription>
         <location file="libraries/db/include/graphene/db/object.hpp" line="75" column="42"/>
       </memberdef>
-      <memberdef kind="function" id="classgraphene_1_1db_1_1object_1ae0ac940716e76ee0876fbfc3023b26eb" prot="public" static="no" const="yes" explicit="no" inline="no" virt="pure-virtual">
+      <memberdef kind="function" id="classgraphene_1_1db_1_1object_1a1f4f92a0b98c65723f6490704784626a" prot="public" static="no" const="yes" explicit="no" inline="no" virt="pure-virtual">
         <type>std::vector&lt; char &gt;</type>
-        <definition>virtual std::vector&lt;char&gt; graphene::db::object::pack</definition>
+        <definition>virtual std::vector&lt; char &gt; graphene::db::object::pack</definition>
         <argsstring>() const =0</argsstring>
         <name>pack</name>
-        <reimplementedby refid="classgraphene_1_1db_1_1base__abstract__object_1a9ba1e81bf5d130ad4f61cc95c8c9861f">pack</reimplementedby>
+        <qualifiedname>graphene::db::object::pack</qualifiedname>
+        <reimplementedby refid="classgraphene_1_1db_1_1base__abstract__object_1aaf29b584b66304ef97e11eb45cc39b31">pack</reimplementedby>
+        <reimplementedby refid="classgraphene_1_1db_1_1base__abstract__object_1aaf29b584b66304ef97e11eb45cc39b31">pack</reimplementedby>
+        <reimplementedby refid="classgraphene_1_1db_1_1base__abstract__object_1aaf29b584b66304ef97e11eb45cc39b31">pack</reimplementedby>
+        <reimplementedby refid="classgraphene_1_1db_1_1base__abstract__object_1aaf29b584b66304ef97e11eb45cc39b31">pack</reimplementedby>
+        <reimplementedby refid="classgraphene_1_1db_1_1base__abstract__object_1aaf29b584b66304ef97e11eb45cc39b31">pack</reimplementedby>
+        <reimplementedby refid="classgraphene_1_1db_1_1base__abstract__object_1aaf29b584b66304ef97e11eb45cc39b31">pack</reimplementedby>
+        <reimplementedby refid="classgraphene_1_1db_1_1base__abstract__object_1aaf29b584b66304ef97e11eb45cc39b31">pack</reimplementedby>
+        <reimplementedby refid="classgraphene_1_1db_1_1base__abstract__object_1aaf29b584b66304ef97e11eb45cc39b31">pack</reimplementedby>
+        <reimplementedby refid="classgraphene_1_1db_1_1base__abstract__object_1aaf29b584b66304ef97e11eb45cc39b31">pack</reimplementedby>
+        <reimplementedby refid="classgraphene_1_1db_1_1base__abstract__object_1aaf29b584b66304ef97e11eb45cc39b31">pack</reimplementedby>
+        <reimplementedby refid="classgraphene_1_1db_1_1base__abstract__object_1aaf29b584b66304ef97e11eb45cc39b31">pack</reimplementedby>
+        <reimplementedby refid="classgraphene_1_1db_1_1base__abstract__object_1aaf29b584b66304ef97e11eb45cc39b31">pack</reimplementedby>
+        <reimplementedby refid="classgraphene_1_1db_1_1base__abstract__object_1aaf29b584b66304ef97e11eb45cc39b31">pack</reimplementedby>
+        <reimplementedby refid="classgraphene_1_1db_1_1base__abstract__object_1aaf29b584b66304ef97e11eb45cc39b31">pack</reimplementedby>
+        <reimplementedby refid="classgraphene_1_1db_1_1base__abstract__object_1aaf29b584b66304ef97e11eb45cc39b31">pack</reimplementedby>
+        <reimplementedby refid="classgraphene_1_1db_1_1base__abstract__object_1aaf29b584b66304ef97e11eb45cc39b31">pack</reimplementedby>
+        <reimplementedby refid="classgraphene_1_1db_1_1base__abstract__object_1aaf29b584b66304ef97e11eb45cc39b31">pack</reimplementedby>
+        <reimplementedby refid="classgraphene_1_1db_1_1base__abstract__object_1aaf29b584b66304ef97e11eb45cc39b31">pack</reimplementedby>
+        <reimplementedby refid="classgraphene_1_1db_1_1base__abstract__object_1aaf29b584b66304ef97e11eb45cc39b31">pack</reimplementedby>
+        <reimplementedby refid="classgraphene_1_1db_1_1base__abstract__object_1aaf29b584b66304ef97e11eb45cc39b31">pack</reimplementedby>
+        <reimplementedby refid="classgraphene_1_1db_1_1base__abstract__object_1aaf29b584b66304ef97e11eb45cc39b31">pack</reimplementedby>
+        <reimplementedby refid="classgraphene_1_1db_1_1base__abstract__object_1aaf29b584b66304ef97e11eb45cc39b31">pack</reimplementedby>
+        <reimplementedby refid="classgraphene_1_1db_1_1base__abstract__object_1aaf29b584b66304ef97e11eb45cc39b31">pack</reimplementedby>
+        <reimplementedby refid="classgraphene_1_1db_1_1base__abstract__object_1aaf29b584b66304ef97e11eb45cc39b31">pack</reimplementedby>
+        <reimplementedby refid="classgraphene_1_1db_1_1base__abstract__object_1aaf29b584b66304ef97e11eb45cc39b31">pack</reimplementedby>
+        <reimplementedby refid="classgraphene_1_1db_1_1base__abstract__object_1aaf29b584b66304ef97e11eb45cc39b31">pack</reimplementedby>
+        <reimplementedby refid="classgraphene_1_1db_1_1base__abstract__object_1aaf29b584b66304ef97e11eb45cc39b31">pack</reimplementedby>
+        <reimplementedby refid="classgraphene_1_1db_1_1base__abstract__object_1aaf29b584b66304ef97e11eb45cc39b31">pack</reimplementedby>
+        <reimplementedby refid="classgraphene_1_1db_1_1base__abstract__object_1aaf29b584b66304ef97e11eb45cc39b31">pack</reimplementedby>
+        <reimplementedby refid="classgraphene_1_1db_1_1base__abstract__object_1aaf29b584b66304ef97e11eb45cc39b31">pack</reimplementedby>
+        <reimplementedby refid="classgraphene_1_1db_1_1base__abstract__object_1aaf29b584b66304ef97e11eb45cc39b31">pack</reimplementedby>
+        <reimplementedby refid="classgraphene_1_1db_1_1base__abstract__object_1aaf29b584b66304ef97e11eb45cc39b31">pack</reimplementedby>
+        <reimplementedby refid="classgraphene_1_1db_1_1base__abstract__object_1aaf29b584b66304ef97e11eb45cc39b31">pack</reimplementedby>
+        <reimplementedby refid="classgraphene_1_1db_1_1base__abstract__object_1aaf29b584b66304ef97e11eb45cc39b31">pack</reimplementedby>
+        <reimplementedby refid="classgraphene_1_1db_1_1base__abstract__object_1aaf29b584b66304ef97e11eb45cc39b31">pack</reimplementedby>
+        <reimplementedby refid="classgraphene_1_1db_1_1base__abstract__object_1aaf29b584b66304ef97e11eb45cc39b31">pack</reimplementedby>
+        <reimplementedby refid="classgraphene_1_1db_1_1base__abstract__object_1aaf29b584b66304ef97e11eb45cc39b31">pack</reimplementedby>
+        <reimplementedby refid="classgraphene_1_1db_1_1base__abstract__object_1aaf29b584b66304ef97e11eb45cc39b31">pack</reimplementedby>
+        <reimplementedby refid="classgraphene_1_1db_1_1base__abstract__object_1aaf29b584b66304ef97e11eb45cc39b31">pack</reimplementedby>
+        <reimplementedby refid="classgraphene_1_1db_1_1base__abstract__object_1aaf29b584b66304ef97e11eb45cc39b31">pack</reimplementedby>
+        <reimplementedby refid="classgraphene_1_1db_1_1base__abstract__object_1aaf29b584b66304ef97e11eb45cc39b31">pack</reimplementedby>
+        <reimplementedby refid="classgraphene_1_1db_1_1base__abstract__object_1aaf29b584b66304ef97e11eb45cc39b31">pack</reimplementedby>
+        <reimplementedby refid="classgraphene_1_1db_1_1base__abstract__object_1aaf29b584b66304ef97e11eb45cc39b31">pack</reimplementedby>
+        <reimplementedby refid="classgraphene_1_1db_1_1base__abstract__object_1aaf29b584b66304ef97e11eb45cc39b31">pack</reimplementedby>
+        <reimplementedby refid="classgraphene_1_1db_1_1base__abstract__object_1aaf29b584b66304ef97e11eb45cc39b31">pack</reimplementedby>
+        <reimplementedby refid="classgraphene_1_1db_1_1base__abstract__object_1aaf29b584b66304ef97e11eb45cc39b31">pack</reimplementedby>
+        <reimplementedby refid="classgraphene_1_1db_1_1base__abstract__object_1aaf29b584b66304ef97e11eb45cc39b31">pack</reimplementedby>
+        <reimplementedby refid="classgraphene_1_1db_1_1base__abstract__object_1aaf29b584b66304ef97e11eb45cc39b31">pack</reimplementedby>
         <briefdescription>
         </briefdescription>
         <detaileddescription>
@@ -160,13 +305,14 @@
         </inbodydescription>
         <location file="libraries/db/include/graphene/db/object.hpp" line="76" column="36"/>
       </memberdef>
-      </sectiondef>
-      <sectiondef kind="public-attrib">
+    </sectiondef>
+    <sectiondef kind="public-attrib">
       <memberdef kind="variable" id="classgraphene_1_1db_1_1object_1a2ce812569d565a45dda1420cfbdf79ad" prot="public" static="no" mutable="no">
         <type><ref refid="structgraphene_1_1db_1_1object__id__type" kindref="compound">object_id_type</ref></type>
         <definition>object_id_type graphene::db::object::id</definition>
         <argsstring></argsstring>
         <name>id</name>
+        <qualifiedname>graphene::db::object::id</qualifiedname>
         <briefdescription>
         </briefdescription>
         <detaileddescription>
@@ -175,13 +321,14 @@
         </inbodydescription>
         <location file="libraries/db/include/graphene/db/object.hpp" line="69" column="34" bodyfile="libraries/db/include/graphene/db/object.hpp" bodystart="69" bodyend="-1"/>
       </memberdef>
-      </sectiondef>
-      <sectiondef kind="public-func">
+    </sectiondef>
+    <sectiondef kind="public-func">
       <memberdef kind="function" id="classgraphene_1_1db_1_1object_1ae57a6f64a9444b2f0fa0c937be480f54" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
         <type></type>
         <definition>graphene::db::object::object</definition>
         <argsstring>()=default</argsstring>
         <name>object</name>
+        <qualifiedname>graphene::db::object::object</qualifiedname>
         <briefdescription>
         </briefdescription>
         <detaileddescription>
@@ -195,6 +342,7 @@
         <definition>graphene::db::object::object</definition>
         <argsstring>(uint8_t space_id, uint8_t type_id)</argsstring>
         <name>object</name>
+        <qualifiedname>graphene::db::object::object</qualifiedname>
         <param>
           <type>uint8_t</type>
           <declname>space_id</declname>
@@ -216,6 +364,7 @@
         <definition>virtual graphene::db::object::~object</definition>
         <argsstring>()=default</argsstring>
         <name>~object</name>
+        <qualifiedname>graphene::db::object::~object</qualifiedname>
         <briefdescription>
         </briefdescription>
         <detaileddescription>
@@ -224,7 +373,7 @@
         </inbodydescription>
         <location file="libraries/db/include/graphene/db/object.hpp" line="66" column="18"/>
       </memberdef>
-      </sectiondef>
+    </sectiondef>
     <briefdescription>
 <para>base for all database objects </para>
     </briefdescription>
@@ -238,898 +387,894 @@
 </para>
     </detaileddescription>
     <inheritancegraph>
-      <node id="135">
-        <label>graphene::db::abstract_object&lt; withdraw_permission_object, protocol_ids, withdraw_permission_object_type &gt;</label>
-        <link refid="classgraphene_1_1db_1_1abstract__object"/>
-        <childnode refid="134" relation="public-inheritance">
-        </childnode>
-      </node>
-      <node id="82">
-        <label>graphene::db::abstract_object&lt; global_property_object, implementation_ids, impl_global_property_object_type &gt;</label>
-        <link refid="classgraphene_1_1db_1_1abstract__object"/>
-        <childnode refid="81" relation="public-inheritance">
-        </childnode>
-      </node>
-      <node id="51">
-        <label>graphene::db::base_abstract_object&lt; collateral_bid_object &gt;</label>
-        <link refid="classgraphene_1_1db_1_1base__abstract__object"/>
-        <childnode refid="1" relation="public-inheritance">
-        </childnode>
-      </node>
-      <node id="95">
-        <label>graphene::chain::liquidity_pool_object</label>
-        <link refid="classgraphene_1_1chain_1_1liquidity__pool__object"/>
-        <childnode refid="94" relation="public-inheritance">
-        </childnode>
-      </node>
-      <node id="114">
-        <label>graphene::market_history::order_history_object</label>
-        <link refid="structgraphene_1_1market__history_1_1order__history__object"/>
-        <childnode refid="113" relation="public-inheritance">
-        </childnode>
-      </node>
-      <node id="4">
-        <label>graphene::chain::account_balance_object</label>
-        <link refid="classgraphene_1_1chain_1_1account__balance__object"/>
-        <childnode refid="3" relation="public-inheritance">
-        </childnode>
-      </node>
-      <node id="91">
-        <label>graphene::db::abstract_object&lt; liquidity_pool_history_object, MARKET_HISTORY_SPACE_ID, lp_history_object_type &gt;</label>
-        <link refid="classgraphene_1_1db_1_1abstract__object"/>
-        <childnode refid="90" relation="public-inheritance">
-        </childnode>
-      </node>
-      <node id="35">
-        <label>graphene::chain::block_summary_object</label>
-        <link refid="classgraphene_1_1chain_1_1block__summary__object"/>
-        <childnode refid="34" relation="public-inheritance">
-        </childnode>
-      </node>
-      <node id="85">
-        <label>graphene::db::abstract_object&lt; htlc_object, protocol_ids, htlc_object_type &gt;</label>
-        <link refid="classgraphene_1_1db_1_1abstract__object"/>
-        <childnode refid="84" relation="public-inheritance">
-        </childnode>
-      </node>
-      <node id="131">
-        <label>graphene::db::abstract_object&lt; vesting_balance_object, protocol_ids, vesting_balance_object_type &gt;</label>
-        <link refid="classgraphene_1_1db_1_1abstract__object"/>
-        <childnode refid="130" relation="public-inheritance">
-        </childnode>
-      </node>
-      <node id="29">
-        <label>graphene::chain::balance_object</label>
-        <link refid="classgraphene_1_1chain_1_1balance__object"/>
-        <childnode refid="28" relation="public-inheritance">
-        </childnode>
-      </node>
-      <node id="18">
-        <label>graphene::db::abstract_object&lt; asset_bitasset_data_object, implementation_ids, impl_asset_bitasset_data_object_type &gt;</label>
-        <link refid="classgraphene_1_1db_1_1abstract__object"/>
-        <childnode refid="17" relation="public-inheritance">
-        </childnode>
-      </node>
-      <node id="128">
-        <label>graphene::db::abstract_object&lt; transaction_history_object, implementation_ids, impl_transaction_history_object_type &gt;</label>
-        <link refid="classgraphene_1_1db_1_1abstract__object"/>
-        <childnode refid="127" relation="public-inheritance">
-        </childnode>
-      </node>
-      <node id="140">
-        <label>graphene::db::base_abstract_object&lt; witness_schedule_object &gt;</label>
-        <link refid="classgraphene_1_1db_1_1base__abstract__object"/>
-        <childnode refid="1" relation="public-inheritance">
-        </childnode>
-      </node>
-      <node id="5">
-        <label>graphene::db::base_abstract_object&lt; account_history_object &gt;</label>
-        <link refid="classgraphene_1_1db_1_1base__abstract__object"/>
-        <childnode refid="1" relation="public-inheritance">
-        </childnode>
-      </node>
-      <node id="80">
-        <label>graphene::chain::force_settlement_object</label>
-        <link refid="classgraphene_1_1chain_1_1force__settlement__object"/>
-        <childnode refid="79" relation="public-inheritance">
-        </childnode>
-      </node>
-      <node id="44">
-        <label>graphene::chain::buyback_object</label>
-        <link refid="classgraphene_1_1chain_1_1buyback__object"/>
-        <childnode refid="43" relation="public-inheritance">
-        </childnode>
-      </node>
-      <node id="112">
-        <label>graphene::db::base_abstract_object&lt; order_history_object &gt;</label>
-        <link refid="classgraphene_1_1db_1_1base__abstract__object"/>
-        <childnode refid="1" relation="public-inheritance">
-        </childnode>
-      </node>
-      <node id="132">
-        <label>graphene::chain::vesting_balance_object</label>
-        <link refid="classgraphene_1_1chain_1_1vesting__balance__object"/>
-        <childnode refid="131" relation="public-inheritance">
-        </childnode>
-      </node>
-      <node id="96">
-        <label>graphene::app::extended_liquidity_pool_object</label>
-        <link refid="structgraphene_1_1app_1_1extended__liquidity__pool__object"/>
-        <childnode refid="95" relation="public-inheritance">
-        </childnode>
-      </node>
-      <node id="3">
+      <node id="52">
         <label>graphene::db::abstract_object&lt; account_balance_object, implementation_ids, impl_account_balance_object_type &gt;</label>
         <link refid="classgraphene_1_1db_1_1abstract__object"/>
-        <childnode refid="2" relation="public-inheritance">
+        <childnode refid="49" relation="public-inheritance">
         </childnode>
       </node>
-      <node id="66">
-        <label>graphene::db::base_abstract_object&lt; custom_authority_object &gt;</label>
-        <link refid="classgraphene_1_1db_1_1base__abstract__object"/>
-        <childnode refid="1" relation="public-inheritance">
-        </childnode>
-      </node>
-      <node id="43">
-        <label>graphene::db::abstract_object&lt; buyback_object, implementation_ids, impl_buyback_object_type &gt;</label>
-        <link refid="classgraphene_1_1db_1_1abstract__object"/>
-        <childnode refid="42" relation="public-inheritance">
-        </childnode>
-      </node>
-      <node id="72">
-        <label>graphene::db::base_abstract_object&lt; exceeded_account_object &gt;</label>
-        <link refid="classgraphene_1_1db_1_1base__abstract__object"/>
-        <childnode refid="1" relation="public-inheritance">
-        </childnode>
-      </node>
-      <node id="20">
-        <label>graphene::db::base_abstract_object&lt; asset_dynamic_data_object &gt;</label>
-        <link refid="classgraphene_1_1db_1_1base__abstract__object"/>
-        <childnode refid="1" relation="public-inheritance">
-        </childnode>
-      </node>
-      <node id="12">
-        <label>graphene::db::abstract_object&lt; account_statistics_object, implementation_ids, impl_account_statistics_object_type &gt;</label>
-        <link refid="classgraphene_1_1db_1_1abstract__object"/>
-        <childnode refid="11" relation="public-inheritance">
-        </childnode>
-      </node>
-      <node id="9">
-        <label>graphene::db::abstract_object&lt; account_object, protocol_ids, account_object_type &gt;</label>
-        <link refid="classgraphene_1_1db_1_1abstract__object"/>
-        <childnode refid="8" relation="public-inheritance">
-        </childnode>
-      </node>
-      <node id="23">
-        <label>graphene::db::base_abstract_object&lt; asset_object &gt;</label>
-        <link refid="classgraphene_1_1db_1_1base__abstract__object"/>
-        <childnode refid="1" relation="public-inheritance">
-        </childnode>
-      </node>
-      <node id="144">
-        <label>graphene::db::abstract_object&lt; worker_object, protocol_ids, worker_object_type &gt;</label>
-        <link refid="classgraphene_1_1db_1_1abstract__object"/>
-        <childnode refid="143" relation="public-inheritance">
-        </childnode>
-      </node>
-      <node id="141">
-        <label>graphene::db::abstract_object&lt; witness_schedule_object, implementation_ids, impl_witness_schedule_object_type &gt;</label>
-        <link refid="classgraphene_1_1db_1_1abstract__object"/>
-        <childnode refid="140" relation="public-inheritance">
-        </childnode>
-      </node>
-      <node id="70">
-        <label>graphene::db::abstract_object&lt; dynamic_global_property_object, implementation_ids, impl_dynamic_global_property_object_type &gt;</label>
-        <link refid="classgraphene_1_1db_1_1abstract__object"/>
-        <childnode refid="69" relation="public-inheritance">
-        </childnode>
-      </node>
-      <node id="81">
-        <label>graphene::db::base_abstract_object&lt; global_property_object &gt;</label>
-        <link refid="classgraphene_1_1db_1_1base__abstract__object"/>
-        <childnode refid="1" relation="public-inheritance">
-        </childnode>
-      </node>
-      <node id="99">
-        <label>graphene::market_history::liquidity_pool_ticker_object</label>
-        <link refid="structgraphene_1_1market__history_1_1liquidity__pool__ticker__object"/>
-        <childnode refid="98" relation="public-inheritance">
-        </childnode>
-      </node>
-      <node id="92">
-        <label>graphene::market_history::liquidity_pool_history_object</label>
-        <link refid="structgraphene_1_1market__history_1_1liquidity__pool__history__object"/>
-        <childnode refid="91" relation="public-inheritance">
-        </childnode>
-      </node>
-      <node id="8">
-        <label>graphene::db::base_abstract_object&lt; account_object &gt;</label>
-        <link refid="classgraphene_1_1db_1_1base__abstract__object"/>
-        <childnode refid="1" relation="public-inheritance">
-        </childnode>
-      </node>
-      <node id="64">
-        <label>graphene::db::abstract_object&lt; credit_offer_object, protocol_ids, credit_offer_object_type &gt;</label>
-        <link refid="classgraphene_1_1db_1_1abstract__object"/>
-        <childnode refid="63" relation="public-inheritance">
-        </childnode>
-      </node>
-      <node id="142">
-        <label>graphene::chain::witness_schedule_object</label>
-        <link refid="classgraphene_1_1chain_1_1witness__schedule__object"/>
-        <childnode refid="141" relation="public-inheritance">
-        </childnode>
-      </node>
-      <node id="86">
-        <label>graphene::chain::htlc_object</label>
-        <link refid="classgraphene_1_1chain_1_1htlc__object"/>
-        <childnode refid="85" relation="public-inheritance">
-        </childnode>
-      </node>
-      <node id="14">
-        <label>graphene::db::base_abstract_object&lt; account_storage_object &gt;</label>
-        <link refid="classgraphene_1_1db_1_1base__abstract__object"/>
-        <childnode refid="1" relation="public-inheritance">
-        </childnode>
-      </node>
-      <node id="30">
-        <label>graphene::db::base_abstract_object&lt; blinded_balance_object &gt;</label>
-        <link refid="classgraphene_1_1db_1_1base__abstract__object"/>
-        <childnode refid="1" relation="public-inheritance">
-        </childnode>
-      </node>
-      <node id="60">
-        <label>graphene::db::base_abstract_object&lt; credit_deal_summary_object &gt;</label>
-        <link refid="classgraphene_1_1db_1_1base__abstract__object"/>
-        <childnode refid="1" relation="public-inheritance">
-        </childnode>
-      </node>
-      <node id="27">
-        <label>graphene::db::base_abstract_object&lt; balance_object &gt;</label>
-        <link refid="classgraphene_1_1db_1_1base__abstract__object"/>
-        <childnode refid="1" relation="public-inheritance">
-        </childnode>
-      </node>
-      <node id="104">
-        <label>graphene::db::abstract_object&lt; market_ticker_meta_object, MARKET_HISTORY_SPACE_ID, market_ticker_meta_object_type &gt;</label>
-        <link refid="classgraphene_1_1db_1_1abstract__object"/>
-        <childnode refid="103" relation="public-inheritance">
-        </childnode>
-      </node>
-      <node id="19">
-        <label>graphene::chain::asset_bitasset_data_object</label>
-        <link refid="classgraphene_1_1chain_1_1asset__bitasset__data__object"/>
-        <childnode refid="18" relation="public-inheritance">
-        </childnode>
-      </node>
-      <node id="6">
+      <node id="54">
         <label>graphene::db::abstract_object&lt; account_history_object, implementation_ids, impl_account_history_object_type &gt;</label>
         <link refid="classgraphene_1_1db_1_1abstract__object"/>
-        <childnode refid="5" relation="public-inheritance">
+        <childnode refid="49" relation="public-inheritance">
+        </childnode>
+      </node>
+      <node id="56">
+        <label>graphene::db::abstract_object&lt; account_object, protocol_ids, account_object_type &gt;</label>
+        <link refid="classgraphene_1_1db_1_1abstract__object"/>
+        <childnode refid="49" relation="public-inheritance">
         </childnode>
       </node>
       <node id="58">
-        <label>graphene::db::abstract_object&lt; credit_deal_object, protocol_ids, credit_deal_object_type &gt;</label>
+        <label>graphene::db::abstract_object&lt; account_statistics_object, implementation_ids, impl_account_statistics_object_type &gt;</label>
         <link refid="classgraphene_1_1db_1_1abstract__object"/>
-        <childnode refid="57" relation="public-inheritance">
+        <childnode refid="49" relation="public-inheritance">
         </childnode>
       </node>
-      <node id="120">
-        <label>graphene::chain::samet_fund_object</label>
-        <link refid="classgraphene_1_1chain_1_1samet__fund__object"/>
-        <childnode refid="119" relation="public-inheritance">
+      <node id="131">
+        <label>graphene::db::abstract_object&lt; account_storage_object, CUSTOM_OPERATIONS_SPACE_ID, static_cast&lt; uint8_t &gt;(custom_operations_object_types::account_map)&gt;</label>
+        <link refid="classgraphene_1_1db_1_1abstract__object"/>
+        <childnode refid="49" relation="public-inheritance">
         </childnode>
       </node>
-      <node id="124">
-        <label>graphene::db::base_abstract_object&lt; ticket_object &gt;</label>
-        <link refid="classgraphene_1_1db_1_1base__abstract__object"/>
-        <childnode refid="1" relation="public-inheritance">
-        </childnode>
-      </node>
-      <node id="83">
-        <label>graphene::chain::global_property_object</label>
-        <link refid="classgraphene_1_1chain_1_1global__property__object"/>
-        <childnode refid="82" relation="public-inheritance">
-        </childnode>
-      </node>
-      <node id="118">
-        <label>graphene::db::base_abstract_object&lt; samet_fund_object &gt;</label>
-        <link refid="classgraphene_1_1db_1_1base__abstract__object"/>
-        <childnode refid="1" relation="public-inheritance">
+      <node id="60">
+        <label>graphene::db::abstract_object&lt; asset_bitasset_data_object, implementation_ids, impl_asset_bitasset_data_object_type &gt;</label>
+        <link refid="classgraphene_1_1db_1_1abstract__object"/>
+        <childnode refid="49" relation="public-inheritance">
         </childnode>
       </node>
       <node id="62">
-        <label>graphene::chain::credit_deal_summary_object</label>
-        <link refid="classgraphene_1_1chain_1_1credit__deal__summary__object"/>
-        <childnode refid="61" relation="public-inheritance">
-        </childnode>
-      </node>
-      <node id="117">
-        <label>graphene::chain::proposal_object</label>
-        <link refid="classgraphene_1_1chain_1_1proposal__object"/>
-        <childnode refid="116" relation="public-inheritance">
-        </childnode>
-      </node>
-      <node id="46">
-        <label>graphene::db::abstract_object&lt; call_order_object, protocol_ids, call_order_object_type &gt;</label>
+        <label>graphene::db::abstract_object&lt; asset_dynamic_data_object, implementation_ids, impl_asset_dynamic_data_object_type &gt;</label>
         <link refid="classgraphene_1_1db_1_1abstract__object"/>
-        <childnode refid="45" relation="public-inheritance">
+        <childnode refid="49" relation="public-inheritance">
+        </childnode>
+      </node>
+      <node id="64">
+        <label>graphene::db::abstract_object&lt; asset_object, protocol_ids, asset_object_type &gt;</label>
+        <link refid="classgraphene_1_1db_1_1abstract__object"/>
+        <childnode refid="49" relation="public-inheritance">
+        </childnode>
+      </node>
+      <node id="67">
+        <label>graphene::db::abstract_object&lt; balance_object, protocol_ids, balance_object_type &gt;</label>
+        <link refid="classgraphene_1_1db_1_1abstract__object"/>
+        <childnode refid="49" relation="public-inheritance">
         </childnode>
       </node>
       <node id="69">
-        <label>graphene::db::base_abstract_object&lt; dynamic_global_property_object &gt;</label>
-        <link refid="classgraphene_1_1db_1_1base__abstract__object"/>
-        <childnode refid="1" relation="public-inheritance">
+        <label>graphene::db::abstract_object&lt; blinded_balance_object, implementation_ids, impl_blinded_balance_object_type &gt;</label>
+        <link refid="classgraphene_1_1db_1_1abstract__object"/>
+        <childnode refid="49" relation="public-inheritance">
+        </childnode>
+      </node>
+      <node id="71">
+        <label>graphene::db::abstract_object&lt; block_summary_object, implementation_ids, impl_block_summary_object_type &gt;</label>
+        <link refid="classgraphene_1_1db_1_1abstract__object"/>
+        <childnode refid="49" relation="public-inheritance">
+        </childnode>
+      </node>
+      <node id="133">
+        <label>graphene::db::abstract_object&lt; bucket_object, MARKET_HISTORY_SPACE_ID, bucket_object_type &gt;</label>
+        <link refid="classgraphene_1_1db_1_1abstract__object"/>
+        <childnode refid="49" relation="public-inheritance">
+        </childnode>
+      </node>
+      <node id="73">
+        <label>graphene::db::abstract_object&lt; budget_record_object, implementation_ids, impl_budget_record_object_type &gt;</label>
+        <link refid="classgraphene_1_1db_1_1abstract__object"/>
+        <childnode refid="49" relation="public-inheritance">
+        </childnode>
+      </node>
+      <node id="75">
+        <label>graphene::db::abstract_object&lt; buyback_object, implementation_ids, impl_buyback_object_type &gt;</label>
+        <link refid="classgraphene_1_1db_1_1abstract__object"/>
+        <childnode refid="49" relation="public-inheritance">
+        </childnode>
+      </node>
+      <node id="77">
+        <label>graphene::db::abstract_object&lt; call_order_object, protocol_ids, call_order_object_type &gt;</label>
+        <link refid="classgraphene_1_1db_1_1abstract__object"/>
+        <childnode refid="49" relation="public-inheritance">
+        </childnode>
+      </node>
+      <node id="79">
+        <label>graphene::db::abstract_object&lt; chain_property_object, implementation_ids, impl_chain_property_object_type &gt;</label>
+        <link refid="classgraphene_1_1db_1_1abstract__object"/>
+        <childnode refid="49" relation="public-inheritance">
+        </childnode>
+      </node>
+      <node id="81">
+        <label>graphene::db::abstract_object&lt; collateral_bid_object, implementation_ids, impl_collateral_bid_object_type &gt;</label>
+        <link refid="classgraphene_1_1db_1_1abstract__object"/>
+        <childnode refid="49" relation="public-inheritance">
+        </childnode>
+      </node>
+      <node id="83">
+        <label>graphene::db::abstract_object&lt; committee_member_object, protocol_ids, committee_member_object_type &gt;</label>
+        <link refid="classgraphene_1_1db_1_1abstract__object"/>
+        <childnode refid="49" relation="public-inheritance">
+        </childnode>
+      </node>
+      <node id="85">
+        <label>graphene::db::abstract_object&lt; credit_deal_object, protocol_ids, credit_deal_object_type &gt;</label>
+        <link refid="classgraphene_1_1db_1_1abstract__object"/>
+        <childnode refid="49" relation="public-inheritance">
+        </childnode>
+      </node>
+      <node id="87">
+        <label>graphene::db::abstract_object&lt; credit_deal_summary_object, implementation_ids, impl_credit_deal_summary_object_type &gt;</label>
+        <link refid="classgraphene_1_1db_1_1abstract__object"/>
+        <childnode refid="49" relation="public-inheritance">
+        </childnode>
+      </node>
+      <node id="89">
+        <label>graphene::db::abstract_object&lt; credit_offer_object, protocol_ids, credit_offer_object_type &gt;</label>
+        <link refid="classgraphene_1_1db_1_1abstract__object"/>
+        <childnode refid="49" relation="public-inheritance">
+        </childnode>
+      </node>
+      <node id="91">
+        <label>graphene::db::abstract_object&lt; custom_authority_object, protocol_ids, custom_authority_object_type &gt;</label>
+        <link refid="classgraphene_1_1db_1_1abstract__object"/>
+        <childnode refid="49" relation="public-inheritance">
         </childnode>
       </node>
       <node id="93">
-        <label>graphene::db::base_abstract_object&lt; liquidity_pool_object &gt;</label>
-        <link refid="classgraphene_1_1db_1_1base__abstract__object"/>
-        <childnode refid="1" relation="public-inheritance">
+        <label>graphene::db::abstract_object&lt; dynamic_global_property_object, implementation_ids, impl_dynamic_global_property_object_type &gt;</label>
+        <link refid="classgraphene_1_1db_1_1abstract__object"/>
+        <childnode refid="49" relation="public-inheritance">
+        </childnode>
+      </node>
+      <node id="50">
+        <label>graphene::db::abstract_object&lt; exceeded_account_object, ACCOUNT_HISTORY_SPACE_ID, exceeded_account_object_type &gt;</label>
+        <link refid="classgraphene_1_1db_1_1abstract__object"/>
+        <childnode refid="49" relation="public-inheritance">
+        </childnode>
+      </node>
+      <node id="95">
+        <label>graphene::db::abstract_object&lt; fba_accumulator_object, implementation_ids, impl_fba_accumulator_object_type &gt;</label>
+        <link refid="classgraphene_1_1db_1_1abstract__object"/>
+        <childnode refid="49" relation="public-inheritance">
         </childnode>
       </node>
       <node id="97">
-        <label>graphene::db::base_abstract_object&lt; liquidity_pool_ticker_object &gt;</label>
-        <link refid="classgraphene_1_1db_1_1base__abstract__object"/>
-        <childnode refid="1" relation="public-inheritance">
+        <label>graphene::db::abstract_object&lt; force_settlement_object, protocol_ids, force_settlement_object_type &gt;</label>
+        <link refid="classgraphene_1_1db_1_1abstract__object"/>
+        <childnode refid="49" relation="public-inheritance">
         </childnode>
       </node>
-      <node id="76">
-        <label>graphene::db::abstract_object&lt; fba_accumulator_object, implementation_ids, impl_fba_accumulator_object_type &gt;</label>
+      <node id="99">
+        <label>graphene::db::abstract_object&lt; global_property_object, implementation_ids, impl_global_property_object_type &gt;</label>
         <link refid="classgraphene_1_1db_1_1abstract__object"/>
-        <childnode refid="75" relation="public-inheritance">
+        <childnode refid="49" relation="public-inheritance">
+        </childnode>
+      </node>
+      <node id="101">
+        <label>graphene::db::abstract_object&lt; htlc_object, protocol_ids, htlc_object_type &gt;</label>
+        <link refid="classgraphene_1_1db_1_1abstract__object"/>
+        <childnode refid="49" relation="public-inheritance">
+        </childnode>
+      </node>
+      <node id="103">
+        <label>graphene::db::abstract_object&lt; limit_order_object, protocol_ids, limit_order_object_type &gt;</label>
+        <link refid="classgraphene_1_1db_1_1abstract__object"/>
+        <childnode refid="49" relation="public-inheritance">
+        </childnode>
+      </node>
+      <node id="135">
+        <label>graphene::db::abstract_object&lt; liquidity_pool_history_object, MARKET_HISTORY_SPACE_ID, lp_history_object_type &gt;</label>
+        <link refid="classgraphene_1_1db_1_1abstract__object"/>
+        <childnode refid="49" relation="public-inheritance">
+        </childnode>
+      </node>
+      <node id="105">
+        <label>graphene::db::abstract_object&lt; liquidity_pool_object, protocol_ids, liquidity_pool_object_type &gt;</label>
+        <link refid="classgraphene_1_1db_1_1abstract__object"/>
+        <childnode refid="49" relation="public-inheritance">
+        </childnode>
+      </node>
+      <node id="137">
+        <label>graphene::db::abstract_object&lt; liquidity_pool_ticker_object, MARKET_HISTORY_SPACE_ID, lp_ticker_object_type &gt;</label>
+        <link refid="classgraphene_1_1db_1_1abstract__object"/>
+        <childnode refid="49" relation="public-inheritance">
         </childnode>
       </node>
       <node id="139">
-        <label>graphene::chain::witness_object</label>
-        <link refid="classgraphene_1_1chain_1_1witness__object"/>
-        <childnode refid="138" relation="public-inheritance">
+        <label>graphene::db::abstract_object&lt; lp_ticker_meta_object, MARKET_HISTORY_SPACE_ID, lp_ticker_meta_object_type &gt;</label>
+        <link refid="classgraphene_1_1db_1_1abstract__object"/>
+        <childnode refid="49" relation="public-inheritance">
+        </childnode>
+      </node>
+      <node id="141">
+        <label>graphene::db::abstract_object&lt; market_ticker_meta_object, MARKET_HISTORY_SPACE_ID, market_ticker_meta_object_type &gt;</label>
+        <link refid="classgraphene_1_1db_1_1abstract__object"/>
+        <childnode refid="49" relation="public-inheritance">
         </childnode>
       </node>
       <node id="143">
-        <label>graphene::db::base_abstract_object&lt; worker_object &gt;</label>
-        <link refid="classgraphene_1_1db_1_1base__abstract__object"/>
-        <childnode refid="1" relation="public-inheritance">
-        </childnode>
-      </node>
-      <node id="122">
-        <label>graphene::db::abstract_object&lt; special_authority_object, implementation_ids, impl_special_authority_object_type &gt;</label>
+        <label>graphene::db::abstract_object&lt; market_ticker_object, MARKET_HISTORY_SPACE_ID, market_ticker_object_type &gt;</label>
         <link refid="classgraphene_1_1db_1_1abstract__object"/>
-        <childnode refid="121" relation="public-inheritance">
+        <childnode refid="49" relation="public-inheritance">
         </childnode>
       </node>
-      <node id="39">
-        <label>graphene::db::base_abstract_object&lt; budget_record_object &gt;</label>
-        <link refid="classgraphene_1_1db_1_1base__abstract__object"/>
-        <childnode refid="1" relation="public-inheritance">
-        </childnode>
-      </node>
-      <node id="84">
-        <label>graphene::db::base_abstract_object&lt; htlc_object &gt;</label>
-        <link refid="classgraphene_1_1db_1_1base__abstract__object"/>
-        <childnode refid="1" relation="public-inheritance">
-        </childnode>
-      </node>
-      <node id="34">
-        <label>graphene::db::abstract_object&lt; block_summary_object, implementation_ids, impl_block_summary_object_type &gt;</label>
+      <node id="108">
+        <label>graphene::db::abstract_object&lt; operation_history_object, protocol_ids, operation_history_object_type &gt;</label>
         <link refid="classgraphene_1_1db_1_1abstract__object"/>
-        <childnode refid="33" relation="public-inheritance">
+        <childnode refid="49" relation="public-inheritance">
         </childnode>
       </node>
-      <node id="24">
-        <label>graphene::db::abstract_object&lt; asset_object, protocol_ids, asset_object_type &gt;</label>
+      <node id="145">
+        <label>graphene::db::abstract_object&lt; order_history_object, MARKET_HISTORY_SPACE_ID, order_history_object_type &gt;</label>
         <link refid="classgraphene_1_1db_1_1abstract__object"/>
-        <childnode refid="23" relation="public-inheritance">
+        <childnode refid="49" relation="public-inheritance">
         </childnode>
       </node>
       <node id="110">
-        <label>graphene::db::abstract_object&lt; operation_history_object, protocol_ids, operation_history_object_type &gt;</label>
+        <label>graphene::db::abstract_object&lt; proposal_object, protocol_ids, proposal_object_type &gt;</label>
         <link refid="classgraphene_1_1db_1_1abstract__object"/>
-        <childnode refid="109" relation="public-inheritance">
+        <childnode refid="49" relation="public-inheritance">
         </childnode>
       </node>
-      <node id="113">
-        <label>graphene::db::abstract_object&lt; order_history_object, MARKET_HISTORY_SPACE_ID, order_history_object_type &gt;</label>
+      <node id="112">
+        <label>graphene::db::abstract_object&lt; samet_fund_object, protocol_ids, samet_fund_object_type &gt;</label>
         <link refid="classgraphene_1_1db_1_1abstract__object"/>
-        <childnode refid="112" relation="public-inheritance">
+        <childnode refid="49" relation="public-inheritance">
         </childnode>
       </node>
-      <node id="10">
-        <label>graphene::chain::account_object</label>
-        <link refid="classgraphene_1_1chain_1_1account__object"/>
-        <childnode refid="9" relation="public-inheritance">
+      <node id="114">
+        <label>graphene::db::abstract_object&lt; special_authority_object, implementation_ids, impl_special_authority_object_type &gt;</label>
+        <link refid="classgraphene_1_1db_1_1abstract__object"/>
+        <childnode refid="49" relation="public-inheritance">
         </childnode>
       </node>
-      <node id="57">
-        <label>graphene::db::base_abstract_object&lt; credit_deal_object &gt;</label>
-        <link refid="classgraphene_1_1db_1_1base__abstract__object"/>
-        <childnode refid="1" relation="public-inheritance">
+      <node id="116">
+        <label>graphene::db::abstract_object&lt; ticket_object, protocol_ids, ticket_object_type &gt;</label>
+        <link refid="classgraphene_1_1db_1_1abstract__object"/>
+        <childnode refid="49" relation="public-inheritance">
         </childnode>
       </node>
-      <node id="121">
-        <label>graphene::db::base_abstract_object&lt; special_authority_object &gt;</label>
-        <link refid="classgraphene_1_1db_1_1base__abstract__object"/>
-        <childnode refid="1" relation="public-inheritance">
+      <node id="118">
+        <label>graphene::db::abstract_object&lt; transaction_history_object, implementation_ids, impl_transaction_history_object_type &gt;</label>
+        <link refid="classgraphene_1_1db_1_1abstract__object"/>
+        <childnode refid="49" relation="public-inheritance">
         </childnode>
       </node>
-      <node id="130">
-        <label>graphene::db::base_abstract_object&lt; vesting_balance_object &gt;</label>
-        <link refid="classgraphene_1_1db_1_1base__abstract__object"/>
-        <childnode refid="1" relation="public-inheritance">
-        </childnode>
-      </node>
-      <node id="136">
-        <label>graphene::chain::withdraw_permission_object</label>
-        <link refid="classgraphene_1_1chain_1_1withdraw__permission__object"/>
-        <childnode refid="135" relation="public-inheritance">
-        </childnode>
-      </node>
-      <node id="146">
-        <label>graphene::db::base_abstract_object&lt; DerivedClass &gt;</label>
-        <link refid="classgraphene_1_1db_1_1base__abstract__object"/>
-        <childnode refid="1" relation="public-inheritance">
+      <node id="120">
+        <label>graphene::db::abstract_object&lt; vesting_balance_object, protocol_ids, vesting_balance_object_type &gt;</label>
+        <link refid="classgraphene_1_1db_1_1abstract__object"/>
+        <childnode refid="49" relation="public-inheritance">
         </childnode>
       </node>
       <node id="123">
-        <label>graphene::chain::special_authority_object</label>
-        <link refid="classgraphene_1_1chain_1_1special__authority__object"/>
-        <childnode refid="122" relation="public-inheritance">
-        </childnode>
-      </node>
-      <node id="16">
-        <label>graphene::custom_operations::account_storage_object</label>
-        <link refid="structgraphene_1_1custom__operations_1_1account__storage__object"/>
-        <childnode refid="15" relation="public-inheritance">
-        </childnode>
-      </node>
-      <node id="52">
-        <label>graphene::db::abstract_object&lt; collateral_bid_object, implementation_ids, impl_collateral_bid_object_type &gt;</label>
+        <label>graphene::db::abstract_object&lt; withdraw_permission_object, protocol_ids, withdraw_permission_object_type &gt;</label>
         <link refid="classgraphene_1_1db_1_1abstract__object"/>
-        <childnode refid="51" relation="public-inheritance">
+        <childnode refid="49" relation="public-inheritance">
         </childnode>
       </node>
-      <node id="2">
+      <node id="125">
+        <label>graphene::db::abstract_object&lt; witness_object, protocol_ids, witness_object_type &gt;</label>
+        <link refid="classgraphene_1_1db_1_1abstract__object"/>
+        <childnode refid="49" relation="public-inheritance">
+        </childnode>
+      </node>
+      <node id="127">
+        <label>graphene::db::abstract_object&lt; witness_schedule_object, implementation_ids, impl_witness_schedule_object_type &gt;</label>
+        <link refid="classgraphene_1_1db_1_1abstract__object"/>
+        <childnode refid="49" relation="public-inheritance">
+        </childnode>
+      </node>
+      <node id="129">
+        <label>graphene::db::abstract_object&lt; worker_object, protocol_ids, worker_object_type &gt;</label>
+        <link refid="classgraphene_1_1db_1_1abstract__object"/>
+        <childnode refid="49" relation="public-inheritance">
+        </childnode>
+      </node>
+      <node id="3">
         <label>graphene::db::base_abstract_object&lt; account_balance_object &gt;</label>
         <link refid="classgraphene_1_1db_1_1base__abstract__object"/>
         <childnode refid="1" relation="public-inheritance">
         </childnode>
       </node>
-      <node id="111">
-        <label>graphene::chain::operation_history_object</label>
-        <link refid="classgraphene_1_1chain_1_1operation__history__object"/>
-        <childnode refid="110" relation="public-inheritance">
-        </childnode>
-      </node>
-      <node id="102">
-        <label>graphene::market_history::lp_ticker_meta_object</label>
-        <link refid="structgraphene_1_1market__history_1_1lp__ticker__meta__object"/>
-        <childnode refid="101" relation="public-inheritance">
-        </childnode>
-      </node>
-      <node id="17">
-        <label>graphene::db::base_abstract_object&lt; asset_bitasset_data_object &gt;</label>
+      <node id="4">
+        <label>graphene::db::base_abstract_object&lt; account_history_object &gt;</label>
         <link refid="classgraphene_1_1db_1_1base__abstract__object"/>
         <childnode refid="1" relation="public-inheritance">
         </childnode>
       </node>
-      <node id="103">
-        <label>graphene::db::base_abstract_object&lt; market_ticker_meta_object &gt;</label>
+      <node id="5">
+        <label>graphene::db::base_abstract_object&lt; account_object &gt;</label>
         <link refid="classgraphene_1_1db_1_1base__abstract__object"/>
         <childnode refid="1" relation="public-inheritance">
         </childnode>
       </node>
-      <node id="32">
-        <label>graphene::chain::blinded_balance_object</label>
-        <link refid="classgraphene_1_1chain_1_1blinded__balance__object"/>
-        <childnode refid="31" relation="public-inheritance">
-        </childnode>
-      </node>
-      <node id="48">
-        <label>graphene::db::base_abstract_object&lt; chain_property_object &gt;</label>
-        <link refid="classgraphene_1_1db_1_1base__abstract__object"/>
-        <childnode refid="1" relation="public-inheritance">
-        </childnode>
-      </node>
-      <node id="109">
-        <label>graphene::db::base_abstract_object&lt; operation_history_object &gt;</label>
-        <link refid="classgraphene_1_1db_1_1base__abstract__object"/>
-        <childnode refid="1" relation="public-inheritance">
-        </childnode>
-      </node>
-      <node id="47">
-        <label>graphene::chain::call_order_object</label>
-        <link refid="classgraphene_1_1chain_1_1call__order__object"/>
-        <childnode refid="46" relation="public-inheritance">
-        </childnode>
-      </node>
-      <node id="59">
-        <label>graphene::chain::credit_deal_object</label>
-        <link refid="classgraphene_1_1chain_1_1credit__deal__object"/>
-        <childnode refid="58" relation="public-inheritance">
-        </childnode>
-      </node>
-      <node id="127">
-        <label>graphene::db::base_abstract_object&lt; transaction_history_object &gt;</label>
-        <link refid="classgraphene_1_1db_1_1base__abstract__object"/>
-        <childnode refid="1" relation="public-inheritance">
-        </childnode>
-      </node>
-      <node id="129">
-        <label>graphene::chain::transaction_history_object</label>
-        <link refid="classgraphene_1_1chain_1_1transaction__history__object"/>
-        <childnode refid="128" relation="public-inheritance">
-        </childnode>
-      </node>
-      <node id="107">
-        <label>graphene::db::abstract_object&lt; market_ticker_object, MARKET_HISTORY_SPACE_ID, market_ticker_object_type &gt;</label>
-        <link refid="classgraphene_1_1db_1_1abstract__object"/>
-        <childnode refid="106" relation="public-inheritance">
-        </childnode>
-      </node>
-      <node id="49">
-        <label>graphene::db::abstract_object&lt; chain_property_object, implementation_ids, impl_chain_property_object_type &gt;</label>
-        <link refid="classgraphene_1_1db_1_1abstract__object"/>
-        <childnode refid="48" relation="public-inheritance">
-        </childnode>
-      </node>
-      <node id="74">
-        <label>graphene::account_history::exceeded_account_object</label>
-        <link refid="structgraphene_1_1account__history_1_1exceeded__account__object"/>
-        <childnode refid="73" relation="public-inheritance">
-        </childnode>
-      </node>
-      <node id="31">
-        <label>graphene::db::abstract_object&lt; blinded_balance_object, implementation_ids, impl_blinded_balance_object_type &gt;</label>
-        <link refid="classgraphene_1_1db_1_1abstract__object"/>
-        <childnode refid="30" relation="public-inheritance">
-        </childnode>
-      </node>
-      <node id="106">
-        <label>graphene::db::base_abstract_object&lt; market_ticker_object &gt;</label>
-        <link refid="classgraphene_1_1db_1_1base__abstract__object"/>
-        <childnode refid="1" relation="public-inheritance">
-        </childnode>
-      </node>
-      <node id="79">
-        <label>graphene::db::abstract_object&lt; force_settlement_object, protocol_ids, force_settlement_object_type &gt;</label>
-        <link refid="classgraphene_1_1db_1_1abstract__object"/>
-        <childnode refid="78" relation="public-inheritance">
-        </childnode>
-      </node>
-      <node id="133">
-        <label>graphene::wallet::vesting_balance_object_with_info</label>
-        <link refid="structgraphene_1_1wallet_1_1vesting__balance__object__with__info"/>
-        <childnode refid="132" relation="public-inheritance">
-        </childnode>
-      </node>
-      <node id="105">
-        <label>graphene::market_history::market_ticker_meta_object</label>
-        <link refid="structgraphene_1_1market__history_1_1market__ticker__meta__object"/>
-        <childnode refid="104" relation="public-inheritance">
-        </childnode>
-      </node>
-      <node id="119">
-        <label>graphene::db::abstract_object&lt; samet_fund_object, protocol_ids, samet_fund_object_type &gt;</label>
-        <link refid="classgraphene_1_1db_1_1abstract__object"/>
-        <childnode refid="118" relation="public-inheritance">
-        </childnode>
-      </node>
-      <node id="100">
-        <label>graphene::db::base_abstract_object&lt; lp_ticker_meta_object &gt;</label>
-        <link refid="classgraphene_1_1db_1_1base__abstract__object"/>
-        <childnode refid="1" relation="public-inheritance">
-        </childnode>
-      </node>
-      <node id="148">
-        <label>graphene::db::annotated_object&lt; DerivedClass &gt;</label>
-        <link refid="classgraphene_1_1db_1_1annotated__object"/>
-        <childnode refid="146" relation="public-inheritance">
-        </childnode>
-      </node>
-      <node id="88">
-        <label>graphene::db::abstract_object&lt; limit_order_object, protocol_ids, limit_order_object_type &gt;</label>
-        <link refid="classgraphene_1_1db_1_1abstract__object"/>
-        <childnode refid="87" relation="public-inheritance">
-        </childnode>
-      </node>
-      <node id="65">
-        <label>graphene::chain::credit_offer_object</label>
-        <link refid="classgraphene_1_1chain_1_1credit__offer__object"/>
-        <childnode refid="64" relation="public-inheritance">
-        </childnode>
-      </node>
-      <node id="50">
-        <label>graphene::chain::chain_property_object</label>
-        <link refid="classgraphene_1_1chain_1_1chain__property__object"/>
-        <childnode refid="49" relation="public-inheritance">
-        </childnode>
-      </node>
-      <node id="36">
-        <label>graphene::db::base_abstract_object&lt; bucket_object &gt;</label>
-        <link refid="classgraphene_1_1db_1_1base__abstract__object"/>
-        <childnode refid="1" relation="public-inheritance">
-        </childnode>
-      </node>
-      <node id="77">
-        <label>graphene::chain::fba_accumulator_object</label>
-        <link refid="classgraphene_1_1chain_1_1fba__accumulator__object"/>
-        <childnode refid="76" relation="public-inheritance">
-        </childnode>
-      </node>
-      <node id="21">
-        <label>graphene::db::abstract_object&lt; asset_dynamic_data_object, implementation_ids, impl_asset_dynamic_data_object_type &gt;</label>
-        <link refid="classgraphene_1_1db_1_1abstract__object"/>
-        <childnode refid="20" relation="public-inheritance">
-        </childnode>
-      </node>
-      <node id="94">
-        <label>graphene::db::abstract_object&lt; liquidity_pool_object, protocol_ids, liquidity_pool_object_type &gt;</label>
-        <link refid="classgraphene_1_1db_1_1abstract__object"/>
-        <childnode refid="93" relation="public-inheritance">
-        </childnode>
-      </node>
-      <node id="137">
-        <label>graphene::db::base_abstract_object&lt; witness_object &gt;</label>
-        <link refid="classgraphene_1_1db_1_1base__abstract__object"/>
-        <childnode refid="1" relation="public-inheritance">
-        </childnode>
-      </node>
-      <node id="56">
-        <label>graphene::chain::committee_member_object</label>
-        <link refid="classgraphene_1_1chain_1_1committee__member__object"/>
-        <childnode refid="55" relation="public-inheritance">
-        </childnode>
-      </node>
-      <node id="25">
-        <label>graphene::chain::asset_object</label>
-        <link refid="classgraphene_1_1chain_1_1asset__object"/>
-        <childnode refid="24" relation="public-inheritance">
-        </childnode>
-      </node>
-      <node id="33">
-        <label>graphene::db::base_abstract_object&lt; block_summary_object &gt;</label>
-        <link refid="classgraphene_1_1db_1_1base__abstract__object"/>
-        <childnode refid="1" relation="public-inheritance">
-        </childnode>
-      </node>
-      <node id="134">
-        <label>graphene::db::base_abstract_object&lt; withdraw_permission_object &gt;</label>
-        <link refid="classgraphene_1_1db_1_1base__abstract__object"/>
-        <childnode refid="1" relation="public-inheritance">
-        </childnode>
-      </node>
-      <node id="87">
-        <label>graphene::db::base_abstract_object&lt; limit_order_object &gt;</label>
-        <link refid="classgraphene_1_1db_1_1base__abstract__object"/>
-        <childnode refid="1" relation="public-inheritance">
-        </childnode>
-      </node>
-      <node id="98">
-        <label>graphene::db::abstract_object&lt; liquidity_pool_ticker_object, MARKET_HISTORY_SPACE_ID, lp_ticker_object_type &gt;</label>
-        <link refid="classgraphene_1_1db_1_1abstract__object"/>
-        <childnode refid="97" relation="public-inheritance">
-        </childnode>
-      </node>
-      <node id="90">
-        <label>graphene::db::base_abstract_object&lt; liquidity_pool_history_object &gt;</label>
-        <link refid="classgraphene_1_1db_1_1base__abstract__object"/>
-        <childnode refid="1" relation="public-inheritance">
-        </childnode>
-      </node>
-      <node id="45">
-        <label>graphene::db::base_abstract_object&lt; call_order_object &gt;</label>
-        <link refid="classgraphene_1_1db_1_1base__abstract__object"/>
-        <childnode refid="1" relation="public-inheritance">
-        </childnode>
-      </node>
-      <node id="71">
-        <label>graphene::chain::dynamic_global_property_object</label>
-        <link refid="classgraphene_1_1chain_1_1dynamic__global__property__object"/>
-        <childnode refid="70" relation="public-inheritance">
-        </childnode>
-      </node>
-      <node id="115">
-        <label>graphene::db::base_abstract_object&lt; proposal_object &gt;</label>
-        <link refid="classgraphene_1_1db_1_1base__abstract__object"/>
-        <childnode refid="1" relation="public-inheritance">
-        </childnode>
-      </node>
-      <node id="11">
+      <node id="6">
         <label>graphene::db::base_abstract_object&lt; account_statistics_object &gt;</label>
         <link refid="classgraphene_1_1db_1_1base__abstract__object"/>
         <childnode refid="1" relation="public-inheritance">
         </childnode>
       </node>
+      <node id="41">
+        <label>graphene::db::base_abstract_object&lt; account_storage_object &gt;</label>
+        <link refid="classgraphene_1_1db_1_1base__abstract__object"/>
+        <childnode refid="1" relation="public-inheritance">
+        </childnode>
+      </node>
+      <node id="7">
+        <label>graphene::db::base_abstract_object&lt; asset_bitasset_data_object &gt;</label>
+        <link refid="classgraphene_1_1db_1_1base__abstract__object"/>
+        <childnode refid="1" relation="public-inheritance">
+        </childnode>
+      </node>
+      <node id="8">
+        <label>graphene::db::base_abstract_object&lt; asset_dynamic_data_object &gt;</label>
+        <link refid="classgraphene_1_1db_1_1base__abstract__object"/>
+        <childnode refid="1" relation="public-inheritance">
+        </childnode>
+      </node>
+      <node id="9">
+        <label>graphene::db::base_abstract_object&lt; asset_object &gt;</label>
+        <link refid="classgraphene_1_1db_1_1base__abstract__object"/>
+        <childnode refid="1" relation="public-inheritance">
+        </childnode>
+      </node>
+      <node id="10">
+        <label>graphene::db::base_abstract_object&lt; balance_object &gt;</label>
+        <link refid="classgraphene_1_1db_1_1base__abstract__object"/>
+        <childnode refid="1" relation="public-inheritance">
+        </childnode>
+      </node>
+      <node id="11">
+        <label>graphene::db::base_abstract_object&lt; blinded_balance_object &gt;</label>
+        <link refid="classgraphene_1_1db_1_1base__abstract__object"/>
+        <childnode refid="1" relation="public-inheritance">
+        </childnode>
+      </node>
+      <node id="12">
+        <label>graphene::db::base_abstract_object&lt; block_summary_object &gt;</label>
+        <link refid="classgraphene_1_1db_1_1base__abstract__object"/>
+        <childnode refid="1" relation="public-inheritance">
+        </childnode>
+      </node>
+      <node id="42">
+        <label>graphene::db::base_abstract_object&lt; bucket_object &gt;</label>
+        <link refid="classgraphene_1_1db_1_1base__abstract__object"/>
+        <childnode refid="1" relation="public-inheritance">
+        </childnode>
+      </node>
+      <node id="13">
+        <label>graphene::db::base_abstract_object&lt; budget_record_object &gt;</label>
+        <link refid="classgraphene_1_1db_1_1base__abstract__object"/>
+        <childnode refid="1" relation="public-inheritance">
+        </childnode>
+      </node>
+      <node id="14">
+        <label>graphene::db::base_abstract_object&lt; buyback_object &gt;</label>
+        <link refid="classgraphene_1_1db_1_1base__abstract__object"/>
+        <childnode refid="1" relation="public-inheritance">
+        </childnode>
+      </node>
+      <node id="15">
+        <label>graphene::db::base_abstract_object&lt; call_order_object &gt;</label>
+        <link refid="classgraphene_1_1db_1_1base__abstract__object"/>
+        <childnode refid="1" relation="public-inheritance">
+        </childnode>
+      </node>
+      <node id="16">
+        <label>graphene::db::base_abstract_object&lt; chain_property_object &gt;</label>
+        <link refid="classgraphene_1_1db_1_1base__abstract__object"/>
+        <childnode refid="1" relation="public-inheritance">
+        </childnode>
+      </node>
+      <node id="17">
+        <label>graphene::db::base_abstract_object&lt; collateral_bid_object &gt;</label>
+        <link refid="classgraphene_1_1db_1_1base__abstract__object"/>
+        <childnode refid="1" relation="public-inheritance">
+        </childnode>
+      </node>
+      <node id="18">
+        <label>graphene::db::base_abstract_object&lt; committee_member_object &gt;</label>
+        <link refid="classgraphene_1_1db_1_1base__abstract__object"/>
+        <childnode refid="1" relation="public-inheritance">
+        </childnode>
+      </node>
+      <node id="19">
+        <label>graphene::db::base_abstract_object&lt; credit_deal_object &gt;</label>
+        <link refid="classgraphene_1_1db_1_1base__abstract__object"/>
+        <childnode refid="1" relation="public-inheritance">
+        </childnode>
+      </node>
+      <node id="20">
+        <label>graphene::db::base_abstract_object&lt; credit_deal_summary_object &gt;</label>
+        <link refid="classgraphene_1_1db_1_1base__abstract__object"/>
+        <childnode refid="1" relation="public-inheritance">
+        </childnode>
+      </node>
+      <node id="21">
+        <label>graphene::db::base_abstract_object&lt; credit_offer_object &gt;</label>
+        <link refid="classgraphene_1_1db_1_1base__abstract__object"/>
+        <childnode refid="1" relation="public-inheritance">
+        </childnode>
+      </node>
+      <node id="22">
+        <label>graphene::db::base_abstract_object&lt; custom_authority_object &gt;</label>
+        <link refid="classgraphene_1_1db_1_1base__abstract__object"/>
+        <childnode refid="1" relation="public-inheritance">
+        </childnode>
+      </node>
+      <node id="23">
+        <label>graphene::db::base_abstract_object&lt; dynamic_global_property_object &gt;</label>
+        <link refid="classgraphene_1_1db_1_1base__abstract__object"/>
+        <childnode refid="1" relation="public-inheritance">
+        </childnode>
+      </node>
+      <node id="2">
+        <label>graphene::db::base_abstract_object&lt; exceeded_account_object &gt;</label>
+        <link refid="classgraphene_1_1db_1_1base__abstract__object"/>
+        <childnode refid="1" relation="public-inheritance">
+        </childnode>
+      </node>
+      <node id="24">
+        <label>graphene::db::base_abstract_object&lt; fba_accumulator_object &gt;</label>
+        <link refid="classgraphene_1_1db_1_1base__abstract__object"/>
+        <childnode refid="1" relation="public-inheritance">
+        </childnode>
+      </node>
+      <node id="25">
+        <label>graphene::db::base_abstract_object&lt; force_settlement_object &gt;</label>
+        <link refid="classgraphene_1_1db_1_1base__abstract__object"/>
+        <childnode refid="1" relation="public-inheritance">
+        </childnode>
+      </node>
+      <node id="26">
+        <label>graphene::db::base_abstract_object&lt; global_property_object &gt;</label>
+        <link refid="classgraphene_1_1db_1_1base__abstract__object"/>
+        <childnode refid="1" relation="public-inheritance">
+        </childnode>
+      </node>
+      <node id="27">
+        <label>graphene::db::base_abstract_object&lt; htlc_object &gt;</label>
+        <link refid="classgraphene_1_1db_1_1base__abstract__object"/>
+        <childnode refid="1" relation="public-inheritance">
+        </childnode>
+      </node>
+      <node id="28">
+        <label>graphene::db::base_abstract_object&lt; limit_order_object &gt;</label>
+        <link refid="classgraphene_1_1db_1_1base__abstract__object"/>
+        <childnode refid="1" relation="public-inheritance">
+        </childnode>
+      </node>
+      <node id="43">
+        <label>graphene::db::base_abstract_object&lt; liquidity_pool_history_object &gt;</label>
+        <link refid="classgraphene_1_1db_1_1base__abstract__object"/>
+        <childnode refid="1" relation="public-inheritance">
+        </childnode>
+      </node>
+      <node id="29">
+        <label>graphene::db::base_abstract_object&lt; liquidity_pool_object &gt;</label>
+        <link refid="classgraphene_1_1db_1_1base__abstract__object"/>
+        <childnode refid="1" relation="public-inheritance">
+        </childnode>
+      </node>
+      <node id="44">
+        <label>graphene::db::base_abstract_object&lt; liquidity_pool_ticker_object &gt;</label>
+        <link refid="classgraphene_1_1db_1_1base__abstract__object"/>
+        <childnode refid="1" relation="public-inheritance">
+        </childnode>
+      </node>
+      <node id="45">
+        <label>graphene::db::base_abstract_object&lt; lp_ticker_meta_object &gt;</label>
+        <link refid="classgraphene_1_1db_1_1base__abstract__object"/>
+        <childnode refid="1" relation="public-inheritance">
+        </childnode>
+      </node>
+      <node id="46">
+        <label>graphene::db::base_abstract_object&lt; market_ticker_meta_object &gt;</label>
+        <link refid="classgraphene_1_1db_1_1base__abstract__object"/>
+        <childnode refid="1" relation="public-inheritance">
+        </childnode>
+      </node>
+      <node id="47">
+        <label>graphene::db::base_abstract_object&lt; market_ticker_object &gt;</label>
+        <link refid="classgraphene_1_1db_1_1base__abstract__object"/>
+        <childnode refid="1" relation="public-inheritance">
+        </childnode>
+      </node>
+      <node id="30">
+        <label>graphene::db::base_abstract_object&lt; operation_history_object &gt;</label>
+        <link refid="classgraphene_1_1db_1_1base__abstract__object"/>
+        <childnode refid="1" relation="public-inheritance">
+        </childnode>
+      </node>
+      <node id="48">
+        <label>graphene::db::base_abstract_object&lt; order_history_object &gt;</label>
+        <link refid="classgraphene_1_1db_1_1base__abstract__object"/>
+        <childnode refid="1" relation="public-inheritance">
+        </childnode>
+      </node>
+      <node id="31">
+        <label>graphene::db::base_abstract_object&lt; proposal_object &gt;</label>
+        <link refid="classgraphene_1_1db_1_1base__abstract__object"/>
+        <childnode refid="1" relation="public-inheritance">
+        </childnode>
+      </node>
+      <node id="32">
+        <label>graphene::db::base_abstract_object&lt; samet_fund_object &gt;</label>
+        <link refid="classgraphene_1_1db_1_1base__abstract__object"/>
+        <childnode refid="1" relation="public-inheritance">
+        </childnode>
+      </node>
+      <node id="33">
+        <label>graphene::db::base_abstract_object&lt; special_authority_object &gt;</label>
+        <link refid="classgraphene_1_1db_1_1base__abstract__object"/>
+        <childnode refid="1" relation="public-inheritance">
+        </childnode>
+      </node>
+      <node id="34">
+        <label>graphene::db::base_abstract_object&lt; ticket_object &gt;</label>
+        <link refid="classgraphene_1_1db_1_1base__abstract__object"/>
+        <childnode refid="1" relation="public-inheritance">
+        </childnode>
+      </node>
+      <node id="35">
+        <label>graphene::db::base_abstract_object&lt; transaction_history_object &gt;</label>
+        <link refid="classgraphene_1_1db_1_1base__abstract__object"/>
+        <childnode refid="1" relation="public-inheritance">
+        </childnode>
+      </node>
+      <node id="36">
+        <label>graphene::db::base_abstract_object&lt; vesting_balance_object &gt;</label>
+        <link refid="classgraphene_1_1db_1_1base__abstract__object"/>
+        <childnode refid="1" relation="public-inheritance">
+        </childnode>
+      </node>
+      <node id="37">
+        <label>graphene::db::base_abstract_object&lt; withdraw_permission_object &gt;</label>
+        <link refid="classgraphene_1_1db_1_1base__abstract__object"/>
+        <childnode refid="1" relation="public-inheritance">
+        </childnode>
+      </node>
+      <node id="38">
+        <label>graphene::db::base_abstract_object&lt; witness_object &gt;</label>
+        <link refid="classgraphene_1_1db_1_1base__abstract__object"/>
+        <childnode refid="1" relation="public-inheritance">
+        </childnode>
+      </node>
+      <node id="39">
+        <label>graphene::db::base_abstract_object&lt; witness_schedule_object &gt;</label>
+        <link refid="classgraphene_1_1db_1_1base__abstract__object"/>
+        <childnode refid="1" relation="public-inheritance">
+        </childnode>
+      </node>
+      <node id="40">
+        <label>graphene::db::base_abstract_object&lt; worker_object &gt;</label>
+        <link refid="classgraphene_1_1db_1_1base__abstract__object"/>
+        <childnode refid="1" relation="public-inheritance">
+        </childnode>
+      </node>
+      <node id="51">
+        <label>graphene::account_history::exceeded_account_object</label>
+        <link refid="structgraphene_1_1account__history_1_1exceeded__account__object"/>
+        <childnode refid="50" relation="public-inheritance">
+        </childnode>
+      </node>
+      <node id="66">
+        <label>graphene::app::extended_asset_object</label>
+        <link refid="structgraphene_1_1app_1_1extended__asset__object"/>
+        <childnode refid="65" relation="public-inheritance">
+        </childnode>
+      </node>
+      <node id="107">
+        <label>graphene::app::extended_liquidity_pool_object</label>
+        <link refid="structgraphene_1_1app_1_1extended__liquidity__pool__object"/>
+        <childnode refid="106" relation="public-inheritance">
+        </childnode>
+      </node>
+      <node id="53">
+        <label>graphene::chain::account_balance_object</label>
+        <link refid="classgraphene_1_1chain_1_1account__balance__object"/>
+        <childnode refid="52" relation="public-inheritance">
+        </childnode>
+      </node>
+      <node id="55">
+        <label>graphene::chain::account_history_object</label>
+        <link refid="classgraphene_1_1chain_1_1account__history__object"/>
+        <childnode refid="54" relation="public-inheritance">
+        </childnode>
+      </node>
+      <node id="57">
+        <label>graphene::chain::account_object</label>
+        <link refid="classgraphene_1_1chain_1_1account__object"/>
+        <childnode refid="56" relation="public-inheritance">
+        </childnode>
+      </node>
+      <node id="59">
+        <label>graphene::chain::account_statistics_object</label>
+        <link refid="classgraphene_1_1chain_1_1account__statistics__object"/>
+        <childnode refid="58" relation="public-inheritance">
+        </childnode>
+      </node>
+      <node id="61">
+        <label>graphene::chain::asset_bitasset_data_object</label>
+        <link refid="classgraphene_1_1chain_1_1asset__bitasset__data__object"/>
+        <childnode refid="60" relation="public-inheritance">
+        </childnode>
+      </node>
+      <node id="63">
+        <label>graphene::chain::asset_dynamic_data_object</label>
+        <link refid="classgraphene_1_1chain_1_1asset__dynamic__data__object"/>
+        <childnode refid="62" relation="public-inheritance">
+        </childnode>
+      </node>
+      <node id="65">
+        <label>graphene::chain::asset_object</label>
+        <link refid="classgraphene_1_1chain_1_1asset__object"/>
+        <childnode refid="64" relation="public-inheritance">
+        </childnode>
+      </node>
       <node id="68">
-        <label>graphene::chain::custom_authority_object</label>
-        <link refid="classgraphene_1_1chain_1_1custom__authority__object"/>
+        <label>graphene::chain::balance_object</label>
+        <link refid="classgraphene_1_1chain_1_1balance__object"/>
         <childnode refid="67" relation="public-inheritance">
         </childnode>
       </node>
-      <node id="108">
-        <label>graphene::market_history::market_ticker_object</label>
-        <link refid="structgraphene_1_1market__history_1_1market__ticker__object"/>
-        <childnode refid="107" relation="public-inheritance">
+      <node id="70">
+        <label>graphene::chain::blinded_balance_object</label>
+        <link refid="classgraphene_1_1chain_1_1blinded__balance__object"/>
+        <childnode refid="69" relation="public-inheritance">
+        </childnode>
+      </node>
+      <node id="72">
+        <label>graphene::chain::block_summary_object</label>
+        <link refid="classgraphene_1_1chain_1_1block__summary__object"/>
+        <childnode refid="71" relation="public-inheritance">
+        </childnode>
+      </node>
+      <node id="74">
+        <label>graphene::chain::budget_record_object</label>
+        <link refid="classgraphene_1_1chain_1_1budget__record__object"/>
+        <childnode refid="73" relation="public-inheritance">
+        </childnode>
+      </node>
+      <node id="76">
+        <label>graphene::chain::buyback_object</label>
+        <link refid="classgraphene_1_1chain_1_1buyback__object"/>
+        <childnode refid="75" relation="public-inheritance">
+        </childnode>
+      </node>
+      <node id="78">
+        <label>graphene::chain::call_order_object</label>
+        <link refid="classgraphene_1_1chain_1_1call__order__object"/>
+        <childnode refid="77" relation="public-inheritance">
+        </childnode>
+      </node>
+      <node id="80">
+        <label>graphene::chain::chain_property_object</label>
+        <link refid="classgraphene_1_1chain_1_1chain__property__object"/>
+        <childnode refid="79" relation="public-inheritance">
+        </childnode>
+      </node>
+      <node id="82">
+        <label>graphene::chain::collateral_bid_object</label>
+        <link refid="classgraphene_1_1chain_1_1collateral__bid__object"/>
+        <childnode refid="81" relation="public-inheritance">
+        </childnode>
+      </node>
+      <node id="84">
+        <label>graphene::chain::committee_member_object</label>
+        <link refid="classgraphene_1_1chain_1_1committee__member__object"/>
+        <childnode refid="83" relation="public-inheritance">
+        </childnode>
+      </node>
+      <node id="86">
+        <label>graphene::chain::credit_deal_object</label>
+        <link refid="classgraphene_1_1chain_1_1credit__deal__object"/>
+        <childnode refid="85" relation="public-inheritance">
+        </childnode>
+      </node>
+      <node id="88">
+        <label>graphene::chain::credit_deal_summary_object</label>
+        <link refid="classgraphene_1_1chain_1_1credit__deal__summary__object"/>
+        <childnode refid="87" relation="public-inheritance">
+        </childnode>
+      </node>
+      <node id="90">
+        <label>graphene::chain::credit_offer_object</label>
+        <link refid="classgraphene_1_1chain_1_1credit__offer__object"/>
+        <childnode refid="89" relation="public-inheritance">
+        </childnode>
+      </node>
+      <node id="92">
+        <label>graphene::chain::custom_authority_object</label>
+        <link refid="classgraphene_1_1chain_1_1custom__authority__object"/>
+        <childnode refid="91" relation="public-inheritance">
+        </childnode>
+      </node>
+      <node id="94">
+        <label>graphene::chain::dynamic_global_property_object</label>
+        <link refid="classgraphene_1_1chain_1_1dynamic__global__property__object"/>
+        <childnode refid="93" relation="public-inheritance">
+        </childnode>
+      </node>
+      <node id="96">
+        <label>graphene::chain::fba_accumulator_object</label>
+        <link refid="classgraphene_1_1chain_1_1fba__accumulator__object"/>
+        <childnode refid="95" relation="public-inheritance">
+        </childnode>
+      </node>
+      <node id="98">
+        <label>graphene::chain::force_settlement_object</label>
+        <link refid="classgraphene_1_1chain_1_1force__settlement__object"/>
+        <childnode refid="97" relation="public-inheritance">
+        </childnode>
+      </node>
+      <node id="100">
+        <label>graphene::chain::global_property_object</label>
+        <link refid="classgraphene_1_1chain_1_1global__property__object"/>
+        <childnode refid="99" relation="public-inheritance">
+        </childnode>
+      </node>
+      <node id="102">
+        <label>graphene::chain::htlc_object</label>
+        <link refid="classgraphene_1_1chain_1_1htlc__object"/>
+        <childnode refid="101" relation="public-inheritance">
+        </childnode>
+      </node>
+      <node id="104">
+        <label>graphene::chain::limit_order_object</label>
+        <link refid="classgraphene_1_1chain_1_1limit__order__object"/>
+        <childnode refid="103" relation="public-inheritance">
+        </childnode>
+      </node>
+      <node id="106">
+        <label>graphene::chain::liquidity_pool_object</label>
+        <link refid="classgraphene_1_1chain_1_1liquidity__pool__object"/>
+        <childnode refid="105" relation="public-inheritance">
+        </childnode>
+      </node>
+      <node id="109">
+        <label>graphene::chain::operation_history_object</label>
+        <link refid="classgraphene_1_1chain_1_1operation__history__object"/>
+        <childnode refid="108" relation="public-inheritance">
+        </childnode>
+      </node>
+      <node id="111">
+        <label>graphene::chain::proposal_object</label>
+        <link refid="classgraphene_1_1chain_1_1proposal__object"/>
+        <childnode refid="110" relation="public-inheritance">
+        </childnode>
+      </node>
+      <node id="113">
+        <label>graphene::chain::samet_fund_object</label>
+        <link refid="classgraphene_1_1chain_1_1samet__fund__object"/>
+        <childnode refid="112" relation="public-inheritance">
+        </childnode>
+      </node>
+      <node id="115">
+        <label>graphene::chain::special_authority_object</label>
+        <link refid="classgraphene_1_1chain_1_1special__authority__object"/>
+        <childnode refid="114" relation="public-inheritance">
+        </childnode>
+      </node>
+      <node id="117">
+        <label>graphene::chain::ticket_object</label>
+        <link refid="classgraphene_1_1chain_1_1ticket__object"/>
+        <childnode refid="116" relation="public-inheritance">
+        </childnode>
+      </node>
+      <node id="119">
+        <label>graphene::chain::transaction_history_object</label>
+        <link refid="classgraphene_1_1chain_1_1transaction__history__object"/>
+        <childnode refid="118" relation="public-inheritance">
+        </childnode>
+      </node>
+      <node id="121">
+        <label>graphene::chain::vesting_balance_object</label>
+        <link refid="classgraphene_1_1chain_1_1vesting__balance__object"/>
+        <childnode refid="120" relation="public-inheritance">
+        </childnode>
+      </node>
+      <node id="124">
+        <label>graphene::chain::withdraw_permission_object</label>
+        <link refid="classgraphene_1_1chain_1_1withdraw__permission__object"/>
+        <childnode refid="123" relation="public-inheritance">
+        </childnode>
+      </node>
+      <node id="126">
+        <label>graphene::chain::witness_object</label>
+        <link refid="classgraphene_1_1chain_1_1witness__object"/>
+        <childnode refid="125" relation="public-inheritance">
+        </childnode>
+      </node>
+      <node id="128">
+        <label>graphene::chain::witness_schedule_object</label>
+        <link refid="classgraphene_1_1chain_1_1witness__schedule__object"/>
+        <childnode refid="127" relation="public-inheritance">
+        </childnode>
+      </node>
+      <node id="130">
+        <label>graphene::chain::worker_object</label>
+        <link refid="classgraphene_1_1chain_1_1worker__object"/>
+        <childnode refid="129" relation="public-inheritance">
+        </childnode>
+      </node>
+      <node id="132">
+        <label>graphene::custom_operations::account_storage_object</label>
+        <link refid="structgraphene_1_1custom__operations_1_1account__storage__object"/>
+        <childnode refid="131" relation="public-inheritance">
+        </childnode>
+      </node>
+      <node id="147">
+        <label>graphene::db::abstract_object&lt; DerivedClass, SpaceID, TypeID &gt;</label>
+        <link refid="classgraphene_1_1db_1_1abstract__object"/>
+        <childnode refid="49" relation="public-inheritance">
+        </childnode>
+      </node>
+      <node id="148">
+        <label>graphene::db::annotated_object&lt; DerivedClass &gt;</label>
+        <link refid="classgraphene_1_1db_1_1annotated__object"/>
+        <childnode refid="49" relation="public-inheritance">
+        </childnode>
+      </node>
+      <node id="49">
+        <label>graphene::db::base_abstract_object&lt; DerivedClass &gt;</label>
+        <link refid="classgraphene_1_1db_1_1base__abstract__object"/>
+        <childnode refid="1" relation="public-inheritance">
         </childnode>
       </node>
       <node id="1">
         <label>graphene::db::object</label>
         <link refid="classgraphene_1_1db_1_1object"/>
       </node>
-      <node id="40">
-        <label>graphene::db::abstract_object&lt; budget_record_object, implementation_ids, impl_budget_record_object_type &gt;</label>
-        <link refid="classgraphene_1_1db_1_1abstract__object"/>
-        <childnode refid="39" relation="public-inheritance">
+      <node id="134">
+        <label>graphene::market_history::bucket_object</label>
+        <link refid="structgraphene_1_1market__history_1_1bucket__object"/>
+        <childnode refid="133" relation="public-inheritance">
         </childnode>
       </node>
-      <node id="73">
-        <label>graphene::db::abstract_object&lt; exceeded_account_object, ACCOUNT_HISTORY_SPACE_ID, exceeded_account_object_type &gt;</label>
-        <link refid="classgraphene_1_1db_1_1abstract__object"/>
-        <childnode refid="72" relation="public-inheritance">
+      <node id="136">
+        <label>graphene::market_history::liquidity_pool_history_object</label>
+        <link refid="structgraphene_1_1market__history_1_1liquidity__pool__history__object"/>
+        <childnode refid="135" relation="public-inheritance">
         </childnode>
       </node>
       <node id="138">
-        <label>graphene::db::abstract_object&lt; witness_object, protocol_ids, witness_object_type &gt;</label>
-        <link refid="classgraphene_1_1db_1_1abstract__object"/>
+        <label>graphene::market_history::liquidity_pool_ticker_object</label>
+        <link refid="structgraphene_1_1market__history_1_1liquidity__pool__ticker__object"/>
         <childnode refid="137" relation="public-inheritance">
         </childnode>
       </node>
-      <node id="63">
-        <label>graphene::db::base_abstract_object&lt; credit_offer_object &gt;</label>
-        <link refid="classgraphene_1_1db_1_1base__abstract__object"/>
-        <childnode refid="1" relation="public-inheritance">
+      <node id="140">
+        <label>graphene::market_history::lp_ticker_meta_object</label>
+        <link refid="structgraphene_1_1market__history_1_1lp__ticker__meta__object"/>
+        <childnode refid="139" relation="public-inheritance">
         </childnode>
       </node>
-      <node id="147">
-        <label>graphene::db::abstract_object&lt; DerivedClass &gt;</label>
-        <link refid="classgraphene_1_1db_1_1abstract__object"/>
-        <childnode refid="146" relation="public-inheritance">
+      <node id="142">
+        <label>graphene::market_history::market_ticker_meta_object</label>
+        <link refid="structgraphene_1_1market__history_1_1market__ticker__meta__object"/>
+        <childnode refid="141" relation="public-inheritance">
         </childnode>
       </node>
-      <node id="75">
-        <label>graphene::db::base_abstract_object&lt; fba_accumulator_object &gt;</label>
-        <link refid="classgraphene_1_1db_1_1base__abstract__object"/>
-        <childnode refid="1" relation="public-inheritance">
+      <node id="144">
+        <label>graphene::market_history::market_ticker_object</label>
+        <link refid="structgraphene_1_1market__history_1_1market__ticker__object"/>
+        <childnode refid="143" relation="public-inheritance">
         </childnode>
       </node>
-      <node id="126">
-        <label>graphene::chain::ticket_object</label>
-        <link refid="classgraphene_1_1chain_1_1ticket__object"/>
-        <childnode refid="125" relation="public-inheritance">
+      <node id="146">
+        <label>graphene::market_history::order_history_object</label>
+        <link refid="structgraphene_1_1market__history_1_1order__history__object"/>
+        <childnode refid="145" relation="public-inheritance">
         </childnode>
       </node>
-      <node id="26">
-        <label>graphene::app::extended_asset_object</label>
-        <link refid="structgraphene_1_1app_1_1extended__asset__object"/>
-        <childnode refid="25" relation="public-inheritance">
-        </childnode>
-      </node>
-      <node id="38">
-        <label>graphene::market_history::bucket_object</label>
-        <link refid="structgraphene_1_1market__history_1_1bucket__object"/>
-        <childnode refid="37" relation="public-inheritance">
-        </childnode>
-      </node>
-      <node id="78">
-        <label>graphene::db::base_abstract_object&lt; force_settlement_object &gt;</label>
-        <link refid="classgraphene_1_1db_1_1base__abstract__object"/>
-        <childnode refid="1" relation="public-inheritance">
-        </childnode>
-      </node>
-      <node id="125">
-        <label>graphene::db::abstract_object&lt; ticket_object, protocol_ids, ticket_object_type &gt;</label>
-        <link refid="classgraphene_1_1db_1_1abstract__object"/>
-        <childnode refid="124" relation="public-inheritance">
-        </childnode>
-      </node>
-      <node id="13">
-        <label>graphene::chain::account_statistics_object</label>
-        <link refid="classgraphene_1_1chain_1_1account__statistics__object"/>
-        <childnode refid="12" relation="public-inheritance">
-        </childnode>
-      </node>
-      <node id="89">
-        <label>graphene::chain::limit_order_object</label>
-        <link refid="classgraphene_1_1chain_1_1limit__order__object"/>
-        <childnode refid="88" relation="public-inheritance">
-        </childnode>
-      </node>
-      <node id="28">
-        <label>graphene::db::abstract_object&lt; balance_object, protocol_ids, balance_object_type &gt;</label>
-        <link refid="classgraphene_1_1db_1_1abstract__object"/>
-        <childnode refid="27" relation="public-inheritance">
-        </childnode>
-      </node>
-      <node id="145">
-        <label>graphene::chain::worker_object</label>
-        <link refid="classgraphene_1_1chain_1_1worker__object"/>
-        <childnode refid="144" relation="public-inheritance">
-        </childnode>
-      </node>
-      <node id="7">
-        <label>graphene::chain::account_history_object</label>
-        <link refid="classgraphene_1_1chain_1_1account__history__object"/>
-        <childnode refid="6" relation="public-inheritance">
-        </childnode>
-      </node>
-      <node id="61">
-        <label>graphene::db::abstract_object&lt; credit_deal_summary_object, implementation_ids, impl_credit_deal_summary_object_type &gt;</label>
-        <link refid="classgraphene_1_1db_1_1abstract__object"/>
-        <childnode refid="60" relation="public-inheritance">
-        </childnode>
-      </node>
-      <node id="53">
-        <label>graphene::chain::collateral_bid_object</label>
-        <link refid="classgraphene_1_1chain_1_1collateral__bid__object"/>
-        <childnode refid="52" relation="public-inheritance">
-        </childnode>
-      </node>
-      <node id="42">
-        <label>graphene::db::base_abstract_object&lt; buyback_object &gt;</label>
-        <link refid="classgraphene_1_1db_1_1base__abstract__object"/>
-        <childnode refid="1" relation="public-inheritance">
-        </childnode>
-      </node>
-      <node id="101">
-        <label>graphene::db::abstract_object&lt; lp_ticker_meta_object, MARKET_HISTORY_SPACE_ID, lp_ticker_meta_object_type &gt;</label>
-        <link refid="classgraphene_1_1db_1_1abstract__object"/>
-        <childnode refid="100" relation="public-inheritance">
-        </childnode>
-      </node>
-      <node id="54">
-        <label>graphene::db::base_abstract_object&lt; committee_member_object &gt;</label>
-        <link refid="classgraphene_1_1db_1_1base__abstract__object"/>
-        <childnode refid="1" relation="public-inheritance">
-        </childnode>
-      </node>
-      <node id="41">
-        <label>graphene::chain::budget_record_object</label>
-        <link refid="classgraphene_1_1chain_1_1budget__record__object"/>
-        <childnode refid="40" relation="public-inheritance">
-        </childnode>
-      </node>
-      <node id="37">
-        <label>graphene::db::abstract_object&lt; bucket_object, MARKET_HISTORY_SPACE_ID, bucket_object_type &gt;</label>
-        <link refid="classgraphene_1_1db_1_1abstract__object"/>
-        <childnode refid="36" relation="public-inheritance">
-        </childnode>
-      </node>
-      <node id="22">
-        <label>graphene::chain::asset_dynamic_data_object</label>
-        <link refid="classgraphene_1_1chain_1_1asset__dynamic__data__object"/>
-        <childnode refid="21" relation="public-inheritance">
-        </childnode>
-      </node>
-      <node id="116">
-        <label>graphene::db::abstract_object&lt; proposal_object, protocol_ids, proposal_object_type &gt;</label>
-        <link refid="classgraphene_1_1db_1_1abstract__object"/>
-        <childnode refid="115" relation="public-inheritance">
-        </childnode>
-      </node>
-      <node id="15">
-        <label>graphene::db::abstract_object&lt; account_storage_object, CUSTOM_OPERATIONS_SPACE_ID, static_cast&lt; uint8_t &gt;(custom_operations_object_types::account_map)&gt;</label>
-        <link refid="classgraphene_1_1db_1_1abstract__object"/>
-        <childnode refid="14" relation="public-inheritance">
-        </childnode>
-      </node>
-      <node id="55">
-        <label>graphene::db::abstract_object&lt; committee_member_object, protocol_ids, committee_member_object_type &gt;</label>
-        <link refid="classgraphene_1_1db_1_1abstract__object"/>
-        <childnode refid="54" relation="public-inheritance">
-        </childnode>
-      </node>
-      <node id="67">
-        <label>graphene::db::abstract_object&lt; custom_authority_object, protocol_ids, custom_authority_object_type &gt;</label>
-        <link refid="classgraphene_1_1db_1_1abstract__object"/>
-        <childnode refid="66" relation="public-inheritance">
+      <node id="122">
+        <label>graphene::wallet::vesting_balance_object_with_info</label>
+        <link refid="structgraphene_1_1wallet_1_1vesting__balance__object__with__info"/>
+        <childnode refid="121" relation="public-inheritance">
         </childnode>
       </node>
     </inheritancegraph>
     <collaborationgraph>
-      <node id="2">
-        <label>graphene::db::object_id_type</label>
-        <link refid="structgraphene_1_1db_1_1object__id__type"/>
-      </node>
       <node id="1">
         <label>graphene::db::object</label>
         <link refid="classgraphene_1_1db_1_1object"/>
@@ -1137,15 +1282,19 @@
           <edgelabel>id</edgelabel>
         </childnode>
       </node>
+      <node id="2">
+        <label>graphene::db::object_id_type</label>
+        <link refid="structgraphene_1_1db_1_1object__id__type"/>
+      </node>
     </collaborationgraph>
-    <location file="libraries/db/include/graphene/db/object.hpp" line="62" column="1" bodyfile="libraries/db/include/graphene/db/object.hpp" bodystart="61" bodyend="78"/>
+    <location file="libraries/db/include/graphene/db/object.hpp" line="61" column="4" bodyfile="libraries/db/include/graphene/db/object.hpp" bodystart="62" bodyend="78"/>
     <listofallmembers>
-      <member refid="classgraphene_1_1db_1_1object_1a338c362d7ad8dec65847ed1621b0364a" prot="public" virt="pure-virtual"><scope>graphene::db::object</scope><name>clone</name></member>
+      <member refid="classgraphene_1_1db_1_1object_1aae757614329b8c427c3ac6d135c7f616" prot="public" virt="pure-virtual"><scope>graphene::db::object</scope><name>clone</name></member>
       <member refid="classgraphene_1_1db_1_1object_1a2ce812569d565a45dda1420cfbdf79ad" prot="public" virt="non-virtual"><scope>graphene::db::object</scope><name>id</name></member>
       <member refid="classgraphene_1_1db_1_1object_1ac315191fdd4044fcda7133b33a2e1e8c" prot="public" virt="pure-virtual"><scope>graphene::db::object</scope><name>move_from</name></member>
       <member refid="classgraphene_1_1db_1_1object_1ae57a6f64a9444b2f0fa0c937be480f54" prot="public" virt="non-virtual"><scope>graphene::db::object</scope><name>object</name></member>
       <member refid="classgraphene_1_1db_1_1object_1abc6d16d10de6c2e780d62918a458276f" prot="public" virt="non-virtual"><scope>graphene::db::object</scope><name>object</name></member>
-      <member refid="classgraphene_1_1db_1_1object_1ae0ac940716e76ee0876fbfc3023b26eb" prot="public" virt="pure-virtual"><scope>graphene::db::object</scope><name>pack</name></member>
+      <member refid="classgraphene_1_1db_1_1object_1a1f4f92a0b98c65723f6490704784626a" prot="public" virt="pure-virtual"><scope>graphene::db::object</scope><name>pack</name></member>
       <member refid="classgraphene_1_1db_1_1object_1aca896a32d67ffbcddd2a831c87c24644" prot="public" virt="pure-virtual"><scope>graphene::db::object</scope><name>to_variant</name></member>
       <member refid="classgraphene_1_1db_1_1object_1ae8f3fa315d81c80cd93cf5ea2853e65f" prot="public" virt="virtual"><scope>graphene::db::object</scope><name>~object</name></member>
     </listofallmembers>

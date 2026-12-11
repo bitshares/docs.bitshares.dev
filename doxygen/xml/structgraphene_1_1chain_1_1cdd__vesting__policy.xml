@@ -1,14 +1,15 @@
 <?xml version='1.0' encoding='UTF-8' standalone='no'?>
-<doxygen xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="compound.xsd" version="1.8.17">
+<doxygen xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="compound.xsd" version="1.9.8" xml:lang="en-US">
   <compounddef id="structgraphene_1_1chain_1_1cdd__vesting__policy" kind="struct" language="C++" prot="public">
     <compoundname>graphene::chain::cdd_vesting_policy</compoundname>
     <includes refid="vesting__balance__object_8hpp" local="no">vesting_balance_object.hpp</includes>
-      <sectiondef kind="public-attrib">
+    <sectiondef kind="public-attrib">
       <memberdef kind="variable" id="structgraphene_1_1chain_1_1cdd__vesting__policy_1a85a6454ac34a1a0f49f02da7cc0a3620" prot="public" static="no" mutable="no">
         <type>uint32_t</type>
         <definition>uint32_t graphene::chain::cdd_vesting_policy::vesting_seconds</definition>
         <argsstring></argsstring>
         <name>vesting_seconds</name>
+        <qualifiedname>graphene::chain::cdd_vesting_policy::vesting_seconds</qualifiedname>
         <initializer>= 0</initializer>
         <briefdescription>
         </briefdescription>
@@ -23,6 +24,7 @@
         <definition>fc::uint128_t graphene::chain::cdd_vesting_policy::coin_seconds_earned</definition>
         <argsstring></argsstring>
         <name>coin_seconds_earned</name>
+        <qualifiedname>graphene::chain::cdd_vesting_policy::coin_seconds_earned</qualifiedname>
         <briefdescription>
         </briefdescription>
         <detaileddescription>
@@ -36,6 +38,7 @@
         <definition>fc::time_point_sec graphene::chain::cdd_vesting_policy::start_claim</definition>
         <argsstring></argsstring>
         <name>start_claim</name>
+        <qualifiedname>graphene::chain::cdd_vesting_policy::start_claim</qualifiedname>
         <briefdescription>
         </briefdescription>
         <detaileddescription>
@@ -50,6 +53,7 @@
         <definition>fc::time_point_sec graphene::chain::cdd_vesting_policy::coin_seconds_earned_last_update</definition>
         <argsstring></argsstring>
         <name>coin_seconds_earned_last_update</name>
+        <qualifiedname>graphene::chain::cdd_vesting_policy::coin_seconds_earned_last_update</qualifiedname>
         <briefdescription>
         </briefdescription>
         <detaileddescription>
@@ -58,13 +62,14 @@
         </inbodydescription>
         <location file="libraries/chain/include/graphene/chain/vesting_balance_object.hpp" line="95" column="40" bodyfile="libraries/chain/include/graphene/chain/vesting_balance_object.hpp" bodystart="95" bodyend="-1"/>
       </memberdef>
-      </sectiondef>
-      <sectiondef kind="public-func">
+    </sectiondef>
+    <sectiondef kind="public-func">
       <memberdef kind="function" id="structgraphene_1_1chain_1_1cdd__vesting__policy_1a7677e552a7c5da5a0c423ed5ca3c605f" prot="public" static="no" const="yes" explicit="no" inline="no" virt="non-virtual">
         <type>fc::uint128_t</type>
         <definition>fc::uint128_t graphene::chain::cdd_vesting_policy::compute_coin_seconds_earned</definition>
         <argsstring>(const vesting_policy_context &amp;ctx) const</argsstring>
         <name>compute_coin_seconds_earned</name>
+        <qualifiedname>graphene::chain::cdd_vesting_policy::compute_coin_seconds_earned</qualifiedname>
         <param>
           <type>const <ref refid="structgraphene_1_1chain_1_1vesting__policy__context" kindref="compound">vesting_policy_context</ref> &amp;</type>
           <declname>ctx</declname>
@@ -83,6 +88,7 @@
         <definition>void graphene::chain::cdd_vesting_policy::update_coin_seconds_earned</definition>
         <argsstring>(const vesting_policy_context &amp;ctx)</argsstring>
         <name>update_coin_seconds_earned</name>
+        <qualifiedname>graphene::chain::cdd_vesting_policy::update_coin_seconds_earned</qualifiedname>
         <param>
           <type>const <ref refid="structgraphene_1_1chain_1_1vesting__policy__context" kindref="compound">vesting_policy_context</ref> &amp;</type>
           <declname>ctx</declname>
@@ -101,6 +107,7 @@
         <definition>asset graphene::chain::cdd_vesting_policy::get_allowed_withdraw</definition>
         <argsstring>(const vesting_policy_context &amp;ctx) const</argsstring>
         <name>get_allowed_withdraw</name>
+        <qualifiedname>graphene::chain::cdd_vesting_policy::get_allowed_withdraw</qualifiedname>
         <param>
           <type>const <ref refid="structgraphene_1_1chain_1_1vesting__policy__context" kindref="compound">vesting_policy_context</ref> &amp;</type>
           <declname>ctx</declname>
@@ -118,6 +125,7 @@
         <definition>bool graphene::chain::cdd_vesting_policy::is_deposit_allowed</definition>
         <argsstring>(const vesting_policy_context &amp;ctx) const</argsstring>
         <name>is_deposit_allowed</name>
+        <qualifiedname>graphene::chain::cdd_vesting_policy::is_deposit_allowed</qualifiedname>
         <param>
           <type>const <ref refid="structgraphene_1_1chain_1_1vesting__policy__context" kindref="compound">vesting_policy_context</ref> &amp;</type>
           <declname>ctx</declname>
@@ -135,6 +143,7 @@
         <definition>bool graphene::chain::cdd_vesting_policy::is_deposit_vested_allowed</definition>
         <argsstring>(const vesting_policy_context &amp;ctx) const</argsstring>
         <name>is_deposit_vested_allowed</name>
+        <qualifiedname>graphene::chain::cdd_vesting_policy::is_deposit_vested_allowed</qualifiedname>
         <param>
           <type>const <ref refid="structgraphene_1_1chain_1_1vesting__policy__context" kindref="compound">vesting_policy_context</ref> &amp;</type>
           <declname>ctx</declname>
@@ -152,6 +161,7 @@
         <definition>bool graphene::chain::cdd_vesting_policy::is_withdraw_allowed</definition>
         <argsstring>(const vesting_policy_context &amp;ctx) const</argsstring>
         <name>is_withdraw_allowed</name>
+        <qualifiedname>graphene::chain::cdd_vesting_policy::is_withdraw_allowed</qualifiedname>
         <param>
           <type>const <ref refid="structgraphene_1_1chain_1_1vesting__policy__context" kindref="compound">vesting_policy_context</ref> &amp;</type>
           <declname>ctx</declname>
@@ -169,6 +179,7 @@
         <definition>void graphene::chain::cdd_vesting_policy::on_deposit</definition>
         <argsstring>(const vesting_policy_context &amp;ctx)</argsstring>
         <name>on_deposit</name>
+        <qualifiedname>graphene::chain::cdd_vesting_policy::on_deposit</qualifiedname>
         <param>
           <type>const <ref refid="structgraphene_1_1chain_1_1vesting__policy__context" kindref="compound">vesting_policy_context</ref> &amp;</type>
           <declname>ctx</declname>
@@ -186,6 +197,7 @@
         <definition>void graphene::chain::cdd_vesting_policy::on_deposit_vested</definition>
         <argsstring>(const vesting_policy_context &amp;ctx)</argsstring>
         <name>on_deposit_vested</name>
+        <qualifiedname>graphene::chain::cdd_vesting_policy::on_deposit_vested</qualifiedname>
         <param>
           <type>const <ref refid="structgraphene_1_1chain_1_1vesting__policy__context" kindref="compound">vesting_policy_context</ref> &amp;</type>
           <declname>ctx</declname>
@@ -203,6 +215,7 @@
         <definition>void graphene::chain::cdd_vesting_policy::on_withdraw</definition>
         <argsstring>(const vesting_policy_context &amp;ctx)</argsstring>
         <name>on_withdraw</name>
+        <qualifiedname>graphene::chain::cdd_vesting_policy::on_withdraw</qualifiedname>
         <param>
           <type>const <ref refid="structgraphene_1_1chain_1_1vesting__policy__context" kindref="compound">vesting_policy_context</ref> &amp;</type>
           <declname>ctx</declname>
@@ -215,7 +228,7 @@
         </inbodydescription>
         <location file="libraries/chain/include/graphene/chain/vesting_balance_object.hpp" line="117" column="12" bodyfile="libraries/chain/vesting_balance_object.cpp" bodystart="135" bodyend="145"/>
       </memberdef>
-      </sectiondef>
+    </sectiondef>
     <briefdescription>
 <para>defines vesting in terms of coin-days accrued which allows for dynamic deposit/withdraw </para>
     </briefdescription>
@@ -223,26 +236,26 @@
 <para>The economic effect of this vesting policy is to require a certain amount of &quot;interest&quot; to accrue before the full balance may be withdrawn. Interest accrues as coindays (balance * length held). If some of the balance is withdrawn, the remaining balance must be held longer. </para>
     </detaileddescription>
     <collaborationgraph>
+      <node id="3">
+        <label>fc::time_point_sec</label>
+        <link refid="classfc_1_1time__point__sec"/>
+      </node>
+      <node id="2">
+        <label>uint128_t</label>
+      </node>
       <node id="1">
         <label>graphene::chain::cdd_vesting_policy</label>
         <link refid="structgraphene_1_1chain_1_1cdd__vesting__policy"/>
         <childnode refid="2" relation="usage">
+          <edgelabel>coin_seconds_earned</edgelabel>
+        </childnode>
+        <childnode refid="3" relation="usage">
           <edgelabel>coin_seconds_earned_last_update</edgelabel>
           <edgelabel>start_claim</edgelabel>
         </childnode>
-        <childnode refid="3" relation="usage">
-          <edgelabel>coin_seconds_earned</edgelabel>
-        </childnode>
-      </node>
-      <node id="2">
-        <label>fc::time_point_sec</label>
-        <link refid="classfc_1_1time__point__sec"/>
-      </node>
-      <node id="3">
-        <label>uint128_t</label>
       </node>
     </collaborationgraph>
-    <location file="libraries/chain/include/graphene/chain/vesting_balance_object.hpp" line="90" column="1" bodyfile="libraries/chain/include/graphene/chain/vesting_balance_object.hpp" bodystart="89" bodyend="118"/>
+    <location file="libraries/chain/include/graphene/chain/vesting_balance_object.hpp" line="89" column="4" bodyfile="libraries/chain/include/graphene/chain/vesting_balance_object.hpp" bodystart="90" bodyend="118"/>
     <listofallmembers>
       <member refid="structgraphene_1_1chain_1_1cdd__vesting__policy_1afff4c320b2166bf3920745bb8367d900" prot="public" virt="non-virtual"><scope>graphene::chain::cdd_vesting_policy</scope><name>coin_seconds_earned</name></member>
       <member refid="structgraphene_1_1chain_1_1cdd__vesting__policy_1a6b3016433c6e374f9e20d5a32d9a421e" prot="public" virt="non-virtual"><scope>graphene::chain::cdd_vesting_policy</scope><name>coin_seconds_earned_last_update</name></member>

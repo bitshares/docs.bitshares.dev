@@ -1,14 +1,15 @@
 <?xml version='1.0' encoding='UTF-8' standalone='no'?>
-<doxygen xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="compound.xsd" version="1.8.17">
+<doxygen xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="compound.xsd" version="1.9.8" xml:lang="en-US">
   <compounddef id="classfc_1_1bigint" kind="class" language="C++" prot="public">
     <compoundname>fc::bigint</compoundname>
     <includes refid="bigint_8hpp" local="no">bigint.hpp</includes>
-      <sectiondef kind="private-attrib">
+    <sectiondef kind="private-attrib">
       <memberdef kind="variable" id="classfc_1_1bigint_1a5aebf90722f6b804e68dd5037bcdc7dd" prot="private" static="no" mutable="no">
         <type><ref refid="bigint_8hpp_1a62125ea4e1d748a4a9c1aed9766f451a" kindref="member">BIGNUM</ref> *</type>
         <definition>BIGNUM* fc::bigint::n</definition>
         <argsstring></argsstring>
         <name>n</name>
+        <qualifiedname>fc::bigint::n</qualifiedname>
         <briefdescription>
         </briefdescription>
         <detaileddescription>
@@ -17,13 +18,14 @@
         </inbodydescription>
         <location file="libraries/fc/include/fc/crypto/bigint.hpp" line="67" column="14" bodyfile="libraries/fc/include/fc/crypto/bigint.hpp" bodystart="67" bodyend="-1"/>
       </memberdef>
-      </sectiondef>
-      <sectiondef kind="public-func">
+    </sectiondef>
+    <sectiondef kind="public-func">
       <memberdef kind="function" id="classfc_1_1bigint_1acb4c464f1e016ccb00f0fa5a51a9873f" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
         <type></type>
         <definition>fc::bigint::bigint</definition>
         <argsstring>(const std::vector&lt; char &gt; &amp;bige)</argsstring>
         <name>bigint</name>
+        <qualifiedname>fc::bigint::bigint</qualifiedname>
         <param>
           <type>const std::vector&lt; char &gt; &amp;</type>
           <declname>bige</declname>
@@ -41,6 +43,7 @@
         <definition>fc::bigint::bigint</definition>
         <argsstring>(const char *bige, uint32_t l)</argsstring>
         <name>bigint</name>
+        <qualifiedname>fc::bigint::bigint</qualifiedname>
         <param>
           <type>const char *</type>
           <declname>bige</declname>
@@ -62,6 +65,7 @@
         <definition>fc::bigint::bigint</definition>
         <argsstring>(uint64_t value)</argsstring>
         <name>bigint</name>
+        <qualifiedname>fc::bigint::bigint</qualifiedname>
         <param>
           <type>uint64_t</type>
           <declname>value</declname>
@@ -79,6 +83,7 @@
         <definition>fc::bigint::bigint</definition>
         <argsstring>()</argsstring>
         <name>bigint</name>
+        <qualifiedname>fc::bigint::bigint</qualifiedname>
         <briefdescription>
         </briefdescription>
         <detaileddescription>
@@ -92,6 +97,7 @@
         <definition>fc::bigint::bigint</definition>
         <argsstring>(const bigint &amp;c)</argsstring>
         <name>bigint</name>
+        <qualifiedname>fc::bigint::bigint</qualifiedname>
         <param>
           <type>const <ref refid="classfc_1_1bigint" kindref="compound">bigint</ref> &amp;</type>
           <declname>c</declname>
@@ -109,6 +115,7 @@
         <definition>fc::bigint::bigint</definition>
         <argsstring>(bigint &amp;&amp;c)</argsstring>
         <name>bigint</name>
+        <qualifiedname>fc::bigint::bigint</qualifiedname>
         <param>
           <type><ref refid="classfc_1_1bigint" kindref="compound">bigint</ref> &amp;&amp;</type>
           <declname>c</declname>
@@ -126,6 +133,7 @@
         <definition>fc::bigint::bigint</definition>
         <argsstring>(BIGNUM *n)</argsstring>
         <name>bigint</name>
+        <qualifiedname>fc::bigint::bigint</qualifiedname>
         <param>
           <type><ref refid="bigint_8hpp_1a62125ea4e1d748a4a9c1aed9766f451a" kindref="member">BIGNUM</ref> *</type>
           <declname>n</declname>
@@ -143,6 +151,7 @@
         <definition>fc::bigint::~bigint</definition>
         <argsstring>()</argsstring>
         <name>~bigint</name>
+        <qualifiedname>fc::bigint::~bigint</qualifiedname>
         <briefdescription>
         </briefdescription>
         <detaileddescription>
@@ -156,6 +165,7 @@
         <definition>bigint &amp; fc::bigint::operator=</definition>
         <argsstring>(const bigint &amp;a)</argsstring>
         <name>operator=</name>
+        <qualifiedname>fc::bigint::operator=</qualifiedname>
         <param>
           <type>const <ref refid="classfc_1_1bigint" kindref="compound">bigint</ref> &amp;</type>
           <declname>a</declname>
@@ -173,6 +183,7 @@
         <definition>bigint &amp; fc::bigint::operator=</definition>
         <argsstring>(bigint &amp;&amp;a)</argsstring>
         <name>operator=</name>
+        <qualifiedname>fc::bigint::operator=</qualifiedname>
         <param>
           <type><ref refid="classfc_1_1bigint" kindref="compound">bigint</ref> &amp;&amp;</type>
           <declname>a</declname>
@@ -190,6 +201,7 @@
         <definition>fc::bigint::operator bool</definition>
         <argsstring>() const</argsstring>
         <name>operator bool</name>
+        <qualifiedname>fc::bigint::operator bool</qualifiedname>
         <briefdescription>
         </briefdescription>
         <detaileddescription>
@@ -203,6 +215,7 @@
         <definition>bool fc::bigint::is_negative</definition>
         <argsstring>() const</argsstring>
         <name>is_negative</name>
+        <qualifiedname>fc::bigint::is_negative</qualifiedname>
         <briefdescription>
         </briefdescription>
         <detaileddescription>
@@ -216,6 +229,7 @@
         <definition>int64_t fc::bigint::to_int64</definition>
         <argsstring>() const</argsstring>
         <name>to_int64</name>
+        <qualifiedname>fc::bigint::to_int64</qualifiedname>
         <briefdescription>
         </briefdescription>
         <detaileddescription>
@@ -229,6 +243,7 @@
         <definition>int64_t fc::bigint::log2</definition>
         <argsstring>() const</argsstring>
         <name>log2</name>
+        <qualifiedname>fc::bigint::log2</qualifiedname>
         <briefdescription>
         </briefdescription>
         <detaileddescription>
@@ -242,6 +257,7 @@
         <definition>bigint fc::bigint::exp</definition>
         <argsstring>(const bigint &amp;c) const</argsstring>
         <name>exp</name>
+        <qualifiedname>fc::bigint::exp</qualifiedname>
         <param>
           <type>const <ref refid="classfc_1_1bigint" kindref="compound">bigint</ref> &amp;</type>
           <declname>c</declname>
@@ -259,6 +275,7 @@
         <definition>bool fc::bigint::operator&lt;</definition>
         <argsstring>(const bigint &amp;c) const</argsstring>
         <name>operator&lt;</name>
+        <qualifiedname>fc::bigint::operator&lt;</qualifiedname>
         <param>
           <type>const <ref refid="classfc_1_1bigint" kindref="compound">bigint</ref> &amp;</type>
           <declname>c</declname>
@@ -276,6 +293,7 @@
         <definition>bool fc::bigint::operator&gt;</definition>
         <argsstring>(const bigint &amp;c) const</argsstring>
         <name>operator&gt;</name>
+        <qualifiedname>fc::bigint::operator&gt;</qualifiedname>
         <param>
           <type>const <ref refid="classfc_1_1bigint" kindref="compound">bigint</ref> &amp;</type>
           <declname>c</declname>
@@ -293,6 +311,7 @@
         <definition>bool fc::bigint::operator&gt;=</definition>
         <argsstring>(const bigint &amp;c) const</argsstring>
         <name>operator&gt;=</name>
+        <qualifiedname>fc::bigint::operator&gt;=</qualifiedname>
         <param>
           <type>const <ref refid="classfc_1_1bigint" kindref="compound">bigint</ref> &amp;</type>
           <declname>c</declname>
@@ -310,6 +329,7 @@
         <definition>bool fc::bigint::operator==</definition>
         <argsstring>(const bigint &amp;c) const</argsstring>
         <name>operator==</name>
+        <qualifiedname>fc::bigint::operator==</qualifiedname>
         <param>
           <type>const <ref refid="classfc_1_1bigint" kindref="compound">bigint</ref> &amp;</type>
           <declname>c</declname>
@@ -327,6 +347,7 @@
         <definition>bool fc::bigint::operator!=</definition>
         <argsstring>(const bigint &amp;c) const</argsstring>
         <name>operator!=</name>
+        <qualifiedname>fc::bigint::operator!=</qualifiedname>
         <param>
           <type>const <ref refid="classfc_1_1bigint" kindref="compound">bigint</ref> &amp;</type>
           <declname>c</declname>
@@ -344,6 +365,7 @@
         <definition>bigint fc::bigint::operator+</definition>
         <argsstring>(const bigint &amp;a) const</argsstring>
         <name>operator+</name>
+        <qualifiedname>fc::bigint::operator+</qualifiedname>
         <param>
           <type>const <ref refid="classfc_1_1bigint" kindref="compound">bigint</ref> &amp;</type>
           <declname>a</declname>
@@ -361,6 +383,7 @@
         <definition>bigint fc::bigint::operator*</definition>
         <argsstring>(const bigint &amp;a) const</argsstring>
         <name>operator*</name>
+        <qualifiedname>fc::bigint::operator*</qualifiedname>
         <param>
           <type>const <ref refid="classfc_1_1bigint" kindref="compound">bigint</ref> &amp;</type>
           <declname>a</declname>
@@ -378,6 +401,7 @@
         <definition>bigint fc::bigint::operator/</definition>
         <argsstring>(const bigint &amp;a) const</argsstring>
         <name>operator/</name>
+        <qualifiedname>fc::bigint::operator/</qualifiedname>
         <param>
           <type>const <ref refid="classfc_1_1bigint" kindref="compound">bigint</ref> &amp;</type>
           <declname>a</declname>
@@ -395,6 +419,7 @@
         <definition>bigint fc::bigint::operator%</definition>
         <argsstring>(const bigint &amp;a) const</argsstring>
         <name>operator%</name>
+        <qualifiedname>fc::bigint::operator%</qualifiedname>
         <param>
           <type>const <ref refid="classfc_1_1bigint" kindref="compound">bigint</ref> &amp;</type>
           <declname>a</declname>
@@ -412,6 +437,7 @@
         <definition>bigint fc::bigint::operator/=</definition>
         <argsstring>(const bigint &amp;a)</argsstring>
         <name>operator/=</name>
+        <qualifiedname>fc::bigint::operator/=</qualifiedname>
         <param>
           <type>const <ref refid="classfc_1_1bigint" kindref="compound">bigint</ref> &amp;</type>
           <declname>a</declname>
@@ -429,6 +455,7 @@
         <definition>bigint fc::bigint::operator*=</definition>
         <argsstring>(const bigint &amp;a)</argsstring>
         <name>operator*=</name>
+        <qualifiedname>fc::bigint::operator*=</qualifiedname>
         <param>
           <type>const <ref refid="classfc_1_1bigint" kindref="compound">bigint</ref> &amp;</type>
           <declname>a</declname>
@@ -446,6 +473,7 @@
         <definition>bigint &amp; fc::bigint::operator+=</definition>
         <argsstring>(const bigint &amp;a)</argsstring>
         <name>operator+=</name>
+        <qualifiedname>fc::bigint::operator+=</qualifiedname>
         <param>
           <type>const <ref refid="classfc_1_1bigint" kindref="compound">bigint</ref> &amp;</type>
           <declname>a</declname>
@@ -463,6 +491,7 @@
         <definition>bigint &amp; fc::bigint::operator-=</definition>
         <argsstring>(const bigint &amp;a)</argsstring>
         <name>operator-=</name>
+        <qualifiedname>fc::bigint::operator-=</qualifiedname>
         <param>
           <type>const <ref refid="classfc_1_1bigint" kindref="compound">bigint</ref> &amp;</type>
           <declname>a</declname>
@@ -480,6 +509,7 @@
         <definition>bigint &amp; fc::bigint::operator&lt;&lt;=</definition>
         <argsstring>(uint32_t i)</argsstring>
         <name>operator&lt;&lt;=</name>
+        <qualifiedname>fc::bigint::operator&lt;&lt;=</qualifiedname>
         <param>
           <type>uint32_t</type>
           <declname>i</declname>
@@ -497,6 +527,7 @@
         <definition>bigint &amp; fc::bigint::operator&gt;&gt;=</definition>
         <argsstring>(uint32_t i)</argsstring>
         <name>operator&gt;&gt;=</name>
+        <qualifiedname>fc::bigint::operator&gt;&gt;=</qualifiedname>
         <param>
           <type>uint32_t</type>
           <declname>i</declname>
@@ -514,6 +545,7 @@
         <definition>bigint fc::bigint::operator-</definition>
         <argsstring>(const bigint &amp;a) const</argsstring>
         <name>operator-</name>
+        <qualifiedname>fc::bigint::operator-</qualifiedname>
         <param>
           <type>const <ref refid="classfc_1_1bigint" kindref="compound">bigint</ref> &amp;</type>
           <declname>a</declname>
@@ -531,6 +563,7 @@
         <definition>bigint fc::bigint::operator++</definition>
         <argsstring>(int)</argsstring>
         <name>operator++</name>
+        <qualifiedname>fc::bigint::operator++</qualifiedname>
         <param>
           <type>int</type>
         </param>
@@ -547,6 +580,7 @@
         <definition>bigint &amp; fc::bigint::operator++</definition>
         <argsstring>()</argsstring>
         <name>operator++</name>
+        <qualifiedname>fc::bigint::operator++</qualifiedname>
         <briefdescription>
         </briefdescription>
         <detaileddescription>
@@ -560,6 +594,7 @@
         <definition>bigint fc::bigint::operator--</definition>
         <argsstring>(int)</argsstring>
         <name>operator--</name>
+        <qualifiedname>fc::bigint::operator--</qualifiedname>
         <param>
           <type>int</type>
         </param>
@@ -576,6 +611,7 @@
         <definition>bigint &amp; fc::bigint::operator--</definition>
         <argsstring>()</argsstring>
         <name>operator--</name>
+        <qualifiedname>fc::bigint::operator--</qualifiedname>
         <briefdescription>
         </briefdescription>
         <detaileddescription>
@@ -589,6 +625,7 @@
         <definition>fc::bigint::operator std::string</definition>
         <argsstring>() const</argsstring>
         <name>operator std::string</name>
+        <qualifiedname>fc::bigint::string</qualifiedname>
         <briefdescription>
         </briefdescription>
         <detaileddescription>
@@ -602,6 +639,7 @@
         <definition>fc::bigint::operator std::vector&lt; char &gt;</definition>
         <argsstring>() const</argsstring>
         <name>operator std::vector&lt; char &gt;</name>
+        <qualifiedname>fc::bigint::vector&lt; char &gt;</qualifiedname>
         <briefdescription>
         </briefdescription>
         <detaileddescription>
@@ -615,6 +653,7 @@
         <definition>BIGNUM * fc::bigint::dup</definition>
         <argsstring>() const</argsstring>
         <name>dup</name>
+        <qualifiedname>fc::bigint::dup</qualifiedname>
         <briefdescription>
         </briefdescription>
         <detaileddescription>
@@ -623,11 +662,12 @@
         </inbodydescription>
         <location file="libraries/fc/include/fc/crypto/bigint.hpp" line="63" column="14" bodyfile="libraries/fc/src/crypto/bigint.cpp" bodystart="27" bodyend="30"/>
       </memberdef>
-      <memberdef kind="function" id="classfc_1_1bigint_1ae69989f6110d91a3ee3433c7f50aef12" prot="public" static="no" const="yes" explicit="no" inline="yes" virt="non-virtual">
+      <memberdef kind="function" id="classfc_1_1bigint_1ad030cb7d1cde7c3c365a2b2f1057bb43" prot="public" static="no" const="yes" explicit="no" inline="yes" virt="non-virtual">
         <type><ref refid="bigint_8hpp_1a62125ea4e1d748a4a9c1aed9766f451a" kindref="member">BIGNUM</ref> *</type>
-        <definition>BIGNUM* fc::bigint::get</definition>
+        <definition>BIGNUM * fc::bigint::get</definition>
         <argsstring>() const</argsstring>
         <name>get</name>
+        <qualifiedname>fc::bigint::get</qualifiedname>
         <briefdescription>
         </briefdescription>
         <detaileddescription>
@@ -636,13 +676,14 @@
         </inbodydescription>
         <location file="libraries/fc/include/fc/crypto/bigint.hpp" line="65" column="14" bodyfile="libraries/fc/include/fc/crypto/bigint.hpp" bodystart="65" bodyend="65"/>
       </memberdef>
-      </sectiondef>
-      <sectiondef kind="public-static-func">
+    </sectiondef>
+    <sectiondef kind="public-static-func">
       <memberdef kind="function" id="classfc_1_1bigint_1a5c1dd3c77d67ffc96ed46717f1a25d54" prot="public" static="yes" const="no" explicit="no" inline="no" virt="non-virtual">
         <type><ref refid="classfc_1_1bigint" kindref="compound">bigint</ref></type>
         <definition>static bigint fc::bigint::random</definition>
         <argsstring>(uint32_t bits, int t, int)</argsstring>
         <name>random</name>
+        <qualifiedname>fc::bigint::random</qualifiedname>
         <param>
           <type>uint32_t</type>
           <declname>bits</declname>
@@ -662,12 +703,12 @@
         </inbodydescription>
         <location file="libraries/fc/include/fc/crypto/bigint.hpp" line="32" column="21"/>
       </memberdef>
-      </sectiondef>
+    </sectiondef>
     <briefdescription>
     </briefdescription>
     <detaileddescription>
     </detaileddescription>
-    <location file="libraries/fc/include/fc/crypto/bigint.hpp" line="10" column="15" bodyfile="libraries/fc/include/fc/crypto/bigint.hpp" bodystart="10" bodyend="68"/>
+    <location file="libraries/fc/include/fc/crypto/bigint.hpp" line="10" column="3" bodyfile="libraries/fc/include/fc/crypto/bigint.hpp" bodystart="10" bodyend="68"/>
     <listofallmembers>
       <member refid="classfc_1_1bigint_1acb4c464f1e016ccb00f0fa5a51a9873f" prot="public" virt="non-virtual"><scope>fc::bigint</scope><name>bigint</name></member>
       <member refid="classfc_1_1bigint_1af1df19a5e31f1b0620299c009d487c09" prot="public" virt="non-virtual"><scope>fc::bigint</scope><name>bigint</name></member>
@@ -678,7 +719,7 @@
       <member refid="classfc_1_1bigint_1a187e7d0c2cbad88460b3eb61697a5c01" prot="public" virt="non-virtual"><scope>fc::bigint</scope><name>bigint</name></member>
       <member refid="classfc_1_1bigint_1a4b2255410ddb1e3061f090746048c798" prot="public" virt="non-virtual"><scope>fc::bigint</scope><name>dup</name></member>
       <member refid="classfc_1_1bigint_1a8bb114eb168697d5d697f0b3452bd0aa" prot="public" virt="non-virtual"><scope>fc::bigint</scope><name>exp</name></member>
-      <member refid="classfc_1_1bigint_1ae69989f6110d91a3ee3433c7f50aef12" prot="public" virt="non-virtual"><scope>fc::bigint</scope><name>get</name></member>
+      <member refid="classfc_1_1bigint_1ad030cb7d1cde7c3c365a2b2f1057bb43" prot="public" virt="non-virtual"><scope>fc::bigint</scope><name>get</name></member>
       <member refid="classfc_1_1bigint_1a8b2d3a048ea4ff9f245eb0f34e18a660" prot="public" virt="non-virtual"><scope>fc::bigint</scope><name>is_negative</name></member>
       <member refid="classfc_1_1bigint_1af969a998e489c5f8bd81c07b738519df" prot="public" virt="non-virtual"><scope>fc::bigint</scope><name>log2</name></member>
       <member refid="classfc_1_1bigint_1a5aebf90722f6b804e68dd5037bcdc7dd" prot="private" virt="non-virtual"><scope>fc::bigint</scope><name>n</name></member>

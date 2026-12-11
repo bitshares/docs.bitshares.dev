@@ -1,13 +1,14 @@
 <?xml version='1.0' encoding='UTF-8' standalone='no'?>
-<doxygen xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="compound.xsd" version="1.8.17">
+<doxygen xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="compound.xsd" version="1.9.8" xml:lang="en-US">
   <compounddef id="classfc_1_1file__appender_1_1impl" kind="class" language="C++" prot="public">
     <compoundname>fc::file_appender::impl</compoundname>
-      <sectiondef kind="public-attrib">
+    <sectiondef kind="public-attrib">
       <memberdef kind="variable" id="classfc_1_1file__appender_1_1impl_1a4dbc2161ba39ea507e97276ce96c841b" prot="public" static="no" mutable="no">
         <type><ref refid="structfc_1_1file__appender_1_1config" kindref="compound">config</ref></type>
         <definition>config fc::file_appender::impl::cfg</definition>
         <argsstring></argsstring>
         <name>cfg</name>
+        <qualifiedname>fc::file_appender::impl::cfg</qualifiedname>
         <briefdescription>
         </briefdescription>
         <detaileddescription>
@@ -21,6 +22,7 @@
         <definition>ofstream fc::file_appender::impl::out</definition>
         <argsstring></argsstring>
         <name>out</name>
+        <qualifiedname>fc::file_appender::impl::out</qualifiedname>
         <briefdescription>
         </briefdescription>
         <detaileddescription>
@@ -34,6 +36,7 @@
         <definition>boost::mutex fc::file_appender::impl::slock</definition>
         <argsstring></argsstring>
         <name>slock</name>
+        <qualifiedname>fc::file_appender::impl::slock</qualifiedname>
         <briefdescription>
         </briefdescription>
         <detaileddescription>
@@ -42,13 +45,14 @@
         </inbodydescription>
         <location file="libraries/fc/src/log/file_appender.cpp" line="21" column="37" bodyfile="libraries/fc/src/log/file_appender.cpp" bodystart="21" bodyend="-1"/>
       </memberdef>
-      </sectiondef>
-      <sectiondef kind="private-attrib">
+    </sectiondef>
+    <sectiondef kind="private-attrib">
       <memberdef kind="variable" id="classfc_1_1file__appender_1_1impl_1a938728c3c516fbdb70fb3bcf85346cff" prot="private" static="no" mutable="no">
         <type><ref refid="classfc_1_1future" kindref="compound">future</ref>&lt; void &gt;</type>
         <definition>future&lt;void&gt; fc::file_appender::impl::_deletion_task</definition>
         <argsstring></argsstring>
         <name>_deletion_task</name>
+        <qualifiedname>fc::file_appender::impl::_deletion_task</qualifiedname>
         <briefdescription>
         </briefdescription>
         <detaileddescription>
@@ -62,6 +66,7 @@
         <definition>boost::atomic&lt;int64_t&gt; fc::file_appender::impl::_current_file_number</definition>
         <argsstring></argsstring>
         <name>_current_file_number</name>
+        <qualifiedname>fc::file_appender::impl::_current_file_number</qualifiedname>
         <briefdescription>
         </briefdescription>
         <detaileddescription>
@@ -75,6 +80,7 @@
         <definition>const int64_t fc::file_appender::impl::_interval_seconds</definition>
         <argsstring></argsstring>
         <name>_interval_seconds</name>
+        <qualifiedname>fc::file_appender::impl::_interval_seconds</qualifiedname>
         <briefdescription>
         </briefdescription>
         <detaileddescription>
@@ -88,6 +94,7 @@
         <definition>time_point fc::file_appender::impl::_next_file_time</definition>
         <argsstring></argsstring>
         <name>_next_file_time</name>
+        <qualifiedname>fc::file_appender::impl::_next_file_time</qualifiedname>
         <briefdescription>
         </briefdescription>
         <detaileddescription>
@@ -96,13 +103,14 @@
         </inbodydescription>
         <location file="libraries/fc/src/log/file_appender.cpp" line="27" column="37" bodyfile="libraries/fc/src/log/file_appender.cpp" bodystart="27" bodyend="-1"/>
       </memberdef>
-      </sectiondef>
-      <sectiondef kind="public-func">
+    </sectiondef>
+    <sectiondef kind="public-func">
       <memberdef kind="function" id="classfc_1_1file__appender_1_1impl_1a8395957b498a9256f5f22f35092b81ba" prot="public" static="no" const="no" explicit="no" inline="yes" virt="non-virtual">
         <type></type>
         <definition>fc::file_appender::impl::impl</definition>
         <argsstring>(const config &amp;c)</argsstring>
         <name>impl</name>
+        <qualifiedname>fc::file_appender::impl::impl</qualifiedname>
         <param>
           <type>const <ref refid="structfc_1_1file__appender_1_1config" kindref="compound">config</ref> &amp;</type>
           <declname>c</declname>
@@ -120,6 +128,7 @@
         <definition>fc::file_appender::impl::~impl</definition>
         <argsstring>()</argsstring>
         <name>~impl</name>
+        <qualifiedname>fc::file_appender::impl::~impl</qualifiedname>
         <briefdescription>
         </briefdescription>
         <detaileddescription>
@@ -133,6 +142,7 @@
         <definition>void fc::file_appender::impl::rotate_files</definition>
         <argsstring>(bool initializing=false)</argsstring>
         <name>rotate_files</name>
+        <qualifiedname>fc::file_appender::impl::rotate_files</qualifiedname>
         <param>
           <type>bool</type>
           <declname>initializing</declname>
@@ -151,6 +161,7 @@
         <definition>void fc::file_appender::impl::delete_files</definition>
         <argsstring>()</argsstring>
         <name>delete_files</name>
+        <qualifiedname>fc::file_appender::impl::delete_files</qualifiedname>
         <briefdescription>
         </briefdescription>
         <detaileddescription>
@@ -159,7 +170,7 @@
         </inbodydescription>
         <location file="libraries/fc/src/log/file_appender.cpp" line="100" column="15" bodyfile="libraries/fc/src/log/file_appender.cpp" bodystart="100" bodyend="140"/>
       </memberdef>
-      </sectiondef>
+    </sectiondef>
     <briefdescription>
     </briefdescription>
     <detaileddescription>
@@ -169,26 +180,15 @@
         <label>fc::file_appender::config</label>
         <link refid="structfc_1_1file__appender_1_1config"/>
         <childnode refid="3" relation="usage">
-          <edgelabel>filename</edgelabel>
-        </childnode>
-        <childnode refid="4" relation="usage">
-          <edgelabel>rotation_limit</edgelabel>
-          <edgelabel>rotation_interval</edgelabel>
-        </childnode>
-        <childnode refid="5" relation="usage">
           <edgelabel>format</edgelabel>
         </childnode>
-      </node>
-      <node id="5">
-        <label>string</label>
-      </node>
-      <node id="4">
-        <label>fc::microseconds</label>
-        <link refid="classfc_1_1microseconds"/>
-      </node>
-      <node id="3">
-        <label>fc::path</label>
-        <link refid="classfc_1_1path"/>
+        <childnode refid="4" relation="usage">
+          <edgelabel>filename</edgelabel>
+        </childnode>
+        <childnode refid="5" relation="usage">
+          <edgelabel>rotation_interval</edgelabel>
+          <edgelabel>rotation_limit</edgelabel>
+        </childnode>
       </node>
       <node id="1">
         <label>fc::file_appender::impl</label>
@@ -200,6 +200,10 @@
           <edgelabel>out</edgelabel>
         </childnode>
       </node>
+      <node id="5">
+        <label>fc::microseconds</label>
+        <link refid="classfc_1_1microseconds"/>
+      </node>
       <node id="6">
         <label>fc::ofstream</label>
         <link refid="classfc_1_1ofstream"/>
@@ -210,8 +214,15 @@
         <label>fc::ostream</label>
         <link refid="classfc_1_1ostream"/>
       </node>
+      <node id="4">
+        <label>fc::path</label>
+        <link refid="classfc_1_1path"/>
+      </node>
+      <node id="3">
+        <label>string</label>
+      </node>
     </collaborationgraph>
-    <location file="libraries/fc/src/log/file_appender.cpp" line="17" column="1" bodyfile="libraries/fc/src/log/file_appender.cpp" bodystart="16" bodyend="141"/>
+    <location file="libraries/fc/src/log/file_appender.cpp" line="16" column="4" bodyfile="libraries/fc/src/log/file_appender.cpp" bodystart="17" bodyend="141"/>
     <listofallmembers>
       <member refid="classfc_1_1file__appender_1_1impl_1af0284fe085f451f754a3d256963e7bb2" prot="private" virt="non-virtual"><scope>fc::file_appender::impl</scope><name>_current_file_number</name></member>
       <member refid="classfc_1_1file__appender_1_1impl_1a938728c3c516fbdb70fb3bcf85346cff" prot="private" virt="non-virtual"><scope>fc::file_appender::impl</scope><name>_deletion_task</name></member>

@@ -1,13 +1,14 @@
 <?xml version='1.0' encoding='UTF-8' standalone='no'?>
-<doxygen xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="compound.xsd" version="1.8.17">
+<doxygen xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="compound.xsd" version="1.9.8" xml:lang="en-US">
   <compounddef id="classfc_1_1detail_1_1_c_big_num" kind="class" language="C++" prot="public">
     <compoundname>fc::detail::CBigNum</compoundname>
-      <sectiondef kind="private-attrib">
+    <sectiondef kind="private-attrib">
       <memberdef kind="variable" id="classfc_1_1detail_1_1_c_big_num_1aee9666fd5fa4280f32746c2c45c03e9c" prot="private" static="no" mutable="no">
         <type><ref refid="bigint_8hpp_1a62125ea4e1d748a4a9c1aed9766f451a" kindref="member">BIGNUM</ref> *</type>
         <definition>BIGNUM* fc::detail::CBigNum::bn</definition>
         <argsstring></argsstring>
         <name>bn</name>
+        <qualifiedname>fc::detail::CBigNum::bn</qualifiedname>
         <briefdescription>
         </briefdescription>
         <detaileddescription>
@@ -16,13 +17,14 @@
         </inbodydescription>
         <location file="libraries/fc/src/crypto/base58.cpp" line="72" column="12" bodyfile="libraries/fc/src/crypto/base58.cpp" bodystart="72" bodyend="-1"/>
       </memberdef>
-      </sectiondef>
-      <sectiondef kind="public-func">
+    </sectiondef>
+    <sectiondef kind="public-func">
       <memberdef kind="function" id="classfc_1_1detail_1_1_c_big_num_1ac4330a63038758f356eaaad379f2e5d0" prot="public" static="no" const="no" explicit="no" inline="yes" virt="non-virtual">
         <type></type>
         <definition>fc::detail::CBigNum::CBigNum</definition>
         <argsstring>()</argsstring>
         <name>CBigNum</name>
+        <qualifiedname>fc::detail::CBigNum::CBigNum</qualifiedname>
         <briefdescription>
         </briefdescription>
         <detaileddescription>
@@ -36,6 +38,7 @@
         <definition>fc::detail::CBigNum::CBigNum</definition>
         <argsstring>(const CBigNum &amp;b)</argsstring>
         <name>CBigNum</name>
+        <qualifiedname>fc::detail::CBigNum::CBigNum</qualifiedname>
         <param>
           <type>const <ref refid="classfc_1_1detail_1_1_c_big_num" kindref="compound">CBigNum</ref> &amp;</type>
           <declname>b</declname>
@@ -48,11 +51,12 @@
         </inbodydescription>
         <location file="libraries/fc/src/crypto/base58.cpp" line="77" column="5" bodyfile="libraries/fc/src/crypto/base58.cpp" bodystart="77" bodyend="85"/>
       </memberdef>
-      <memberdef kind="function" id="classfc_1_1detail_1_1_c_big_num_1ac8f2224dfa92c5bf1750ca795943eb52" prot="public" static="no" const="no" explicit="no" inline="yes" virt="non-virtual">
+      <memberdef kind="function" id="classfc_1_1detail_1_1_c_big_num_1a891adb9bde8a5b42223a0555d482e275" prot="public" static="no" const="no" explicit="no" inline="yes" virt="non-virtual">
         <type><ref refid="classfc_1_1detail_1_1_c_big_num" kindref="compound">CBigNum</ref> &amp;</type>
-        <definition>CBigNum&amp; fc::detail::CBigNum::operator=</definition>
+        <definition>CBigNum &amp; fc::detail::CBigNum::operator=</definition>
         <argsstring>(const CBigNum &amp;b)</argsstring>
         <name>operator=</name>
+        <qualifiedname>fc::detail::CBigNum::operator=</qualifiedname>
         <param>
           <type>const <ref refid="classfc_1_1detail_1_1_c_big_num" kindref="compound">CBigNum</ref> &amp;</type>
           <declname>b</declname>
@@ -70,6 +74,7 @@
         <definition>fc::detail::CBigNum::~CBigNum</definition>
         <argsstring>()</argsstring>
         <name>~CBigNum</name>
+        <qualifiedname>fc::detail::CBigNum::~CBigNum</qualifiedname>
         <briefdescription>
         </briefdescription>
         <detaileddescription>
@@ -83,6 +88,7 @@
         <definition>fc::detail::CBigNum::CBigNum</definition>
         <argsstring>(signed char n)</argsstring>
         <name>CBigNum</name>
+        <qualifiedname>fc::detail::CBigNum::CBigNum</qualifiedname>
         <param>
           <type>signed char</type>
           <declname>n</declname>
@@ -100,6 +106,7 @@
         <definition>fc::detail::CBigNum::CBigNum</definition>
         <argsstring>(short n)</argsstring>
         <name>CBigNum</name>
+        <qualifiedname>fc::detail::CBigNum::CBigNum</qualifiedname>
         <param>
           <type>short</type>
           <declname>n</declname>
@@ -117,6 +124,7 @@
         <definition>fc::detail::CBigNum::CBigNum</definition>
         <argsstring>(int n)</argsstring>
         <name>CBigNum</name>
+        <qualifiedname>fc::detail::CBigNum::CBigNum</qualifiedname>
         <param>
           <type>int</type>
           <declname>n</declname>
@@ -134,6 +142,7 @@
         <definition>fc::detail::CBigNum::CBigNum</definition>
         <argsstring>(int64_t n)</argsstring>
         <name>CBigNum</name>
+        <qualifiedname>fc::detail::CBigNum::CBigNum</qualifiedname>
         <param>
           <type>int64_t</type>
           <declname>n</declname>
@@ -151,6 +160,7 @@
         <definition>fc::detail::CBigNum::CBigNum</definition>
         <argsstring>(unsigned char n)</argsstring>
         <name>CBigNum</name>
+        <qualifiedname>fc::detail::CBigNum::CBigNum</qualifiedname>
         <param>
           <type>unsigned char</type>
           <declname>n</declname>
@@ -168,6 +178,7 @@
         <definition>fc::detail::CBigNum::CBigNum</definition>
         <argsstring>(unsigned short n)</argsstring>
         <name>CBigNum</name>
+        <qualifiedname>fc::detail::CBigNum::CBigNum</qualifiedname>
         <param>
           <type>unsigned short</type>
           <declname>n</declname>
@@ -185,6 +196,7 @@
         <definition>fc::detail::CBigNum::CBigNum</definition>
         <argsstring>(unsigned int n)</argsstring>
         <name>CBigNum</name>
+        <qualifiedname>fc::detail::CBigNum::CBigNum</qualifiedname>
         <param>
           <type>unsigned int</type>
           <declname>n</declname>
@@ -202,6 +214,7 @@
         <definition>fc::detail::CBigNum::CBigNum</definition>
         <argsstring>(uint64_t n)</argsstring>
         <name>CBigNum</name>
+        <qualifiedname>fc::detail::CBigNum::CBigNum</qualifiedname>
         <param>
           <type>uint64_t</type>
           <declname>n</declname>
@@ -219,6 +232,7 @@
         <definition>fc::detail::CBigNum::CBigNum</definition>
         <argsstring>(const std::vector&lt; unsigned char &gt; &amp;vch)</argsstring>
         <name>CBigNum</name>
+        <qualifiedname>fc::detail::CBigNum::CBigNum</qualifiedname>
         <param>
           <type>const std::vector&lt; unsigned char &gt; &amp;</type>
           <declname>vch</declname>
@@ -236,6 +250,7 @@
         <definition>void fc::detail::CBigNum::setulong</definition>
         <argsstring>(unsigned long n)</argsstring>
         <name>setulong</name>
+        <qualifiedname>fc::detail::CBigNum::setulong</qualifiedname>
         <param>
           <type>unsigned long</type>
           <declname>n</declname>
@@ -253,6 +268,7 @@
         <definition>unsigned long fc::detail::CBigNum::getulong</definition>
         <argsstring>() const</argsstring>
         <name>getulong</name>
+        <qualifiedname>fc::detail::CBigNum::getulong</qualifiedname>
         <briefdescription>
         </briefdescription>
         <detaileddescription>
@@ -266,6 +282,7 @@
         <definition>unsigned int fc::detail::CBigNum::getuint</definition>
         <argsstring>() const</argsstring>
         <name>getuint</name>
+        <qualifiedname>fc::detail::CBigNum::getuint</qualifiedname>
         <briefdescription>
         </briefdescription>
         <detaileddescription>
@@ -279,6 +296,7 @@
         <definition>int fc::detail::CBigNum::getint</definition>
         <argsstring>() const</argsstring>
         <name>getint</name>
+        <qualifiedname>fc::detail::CBigNum::getint</qualifiedname>
         <briefdescription>
         </briefdescription>
         <detaileddescription>
@@ -292,6 +310,7 @@
         <definition>void fc::detail::CBigNum::setint64</definition>
         <argsstring>(int64_t n)</argsstring>
         <name>setint64</name>
+        <qualifiedname>fc::detail::CBigNum::setint64</qualifiedname>
         <param>
           <type>int64_t</type>
           <declname>n</declname>
@@ -309,6 +328,7 @@
         <definition>void fc::detail::CBigNum::setuint64</definition>
         <argsstring>(uint64_t n)</argsstring>
         <name>setuint64</name>
+        <qualifiedname>fc::detail::CBigNum::setuint64</qualifiedname>
         <param>
           <type>uint64_t</type>
           <declname>n</declname>
@@ -326,6 +346,7 @@
         <definition>void fc::detail::CBigNum::setvch</definition>
         <argsstring>(const std::vector&lt; unsigned char &gt; &amp;vch)</argsstring>
         <name>setvch</name>
+        <qualifiedname>fc::detail::CBigNum::setvch</qualifiedname>
         <param>
           <type>const std::vector&lt; unsigned char &gt; &amp;</type>
           <declname>vch</declname>
@@ -338,11 +359,12 @@
         </inbodydescription>
         <location file="libraries/fc/src/crypto/base58.cpp" line="203" column="10" bodyfile="libraries/fc/src/crypto/base58.cpp" bodystart="203" bodyend="216"/>
       </memberdef>
-      <memberdef kind="function" id="classfc_1_1detail_1_1_c_big_num_1a8663d08bedcddc4864fe203f2a41e81d" prot="public" static="no" const="yes" explicit="no" inline="yes" virt="non-virtual">
+      <memberdef kind="function" id="classfc_1_1detail_1_1_c_big_num_1a023f96bc5b0273e5efa8e2b3ff9cc56b" prot="public" static="no" const="yes" explicit="no" inline="yes" virt="non-virtual">
         <type>std::vector&lt; unsigned char &gt;</type>
-        <definition>std::vector&lt;unsigned char&gt; fc::detail::CBigNum::getvch</definition>
+        <definition>std::vector&lt; unsigned char &gt; fc::detail::CBigNum::getvch</definition>
         <argsstring>() const</argsstring>
         <name>getvch</name>
+        <qualifiedname>fc::detail::CBigNum::getvch</qualifiedname>
         <briefdescription>
         </briefdescription>
         <detaileddescription>
@@ -351,11 +373,12 @@
         </inbodydescription>
         <location file="libraries/fc/src/crypto/base58.cpp" line="218" column="17" bodyfile="libraries/fc/src/crypto/base58.cpp" bodystart="218" bodyend="228"/>
       </memberdef>
-      <memberdef kind="function" id="classfc_1_1detail_1_1_c_big_num_1a2e48046ee0af8bc1354f2ee2fafdbddc" prot="public" static="no" const="no" explicit="no" inline="yes" virt="non-virtual">
+      <memberdef kind="function" id="classfc_1_1detail_1_1_c_big_num_1afd4a62cd1501fefbe8f1156d81fb0e86" prot="public" static="no" const="no" explicit="no" inline="yes" virt="non-virtual">
         <type><ref refid="classfc_1_1detail_1_1_c_big_num" kindref="compound">CBigNum</ref> &amp;</type>
-        <definition>CBigNum&amp; fc::detail::CBigNum::SetCompact</definition>
+        <definition>CBigNum &amp; fc::detail::CBigNum::SetCompact</definition>
         <argsstring>(unsigned int nCompact)</argsstring>
         <name>SetCompact</name>
+        <qualifiedname>fc::detail::CBigNum::SetCompact</qualifiedname>
         <param>
           <type>unsigned int</type>
           <declname>nCompact</declname>
@@ -373,6 +396,7 @@
         <definition>unsigned int fc::detail::CBigNum::GetCompact</definition>
         <argsstring>() const</argsstring>
         <name>GetCompact</name>
+        <qualifiedname>fc::detail::CBigNum::GetCompact</qualifiedname>
         <briefdescription>
         </briefdescription>
         <detaileddescription>
@@ -386,6 +410,7 @@
         <definition>void fc::detail::CBigNum::SetHex</definition>
         <argsstring>(const std::string &amp;str)</argsstring>
         <name>SetHex</name>
+        <qualifiedname>fc::detail::CBigNum::SetHex</qualifiedname>
         <param>
           <type>const std::string &amp;</type>
           <declname>str</declname>
@@ -403,6 +428,7 @@
         <definition>std::string fc::detail::CBigNum::ToString</definition>
         <argsstring>(int nBase=10) const</argsstring>
         <name>ToString</name>
+        <qualifiedname>fc::detail::CBigNum::ToString</qualifiedname>
         <param>
           <type>int</type>
           <declname>nBase</declname>
@@ -421,6 +447,7 @@
         <definition>std::string fc::detail::CBigNum::GetHex</definition>
         <argsstring>() const</argsstring>
         <name>GetHex</name>
+        <qualifiedname>fc::detail::CBigNum::GetHex</qualifiedname>
         <briefdescription>
         </briefdescription>
         <detaileddescription>
@@ -434,6 +461,7 @@
         <definition>bool fc::detail::CBigNum::operator!</definition>
         <argsstring>() const</argsstring>
         <name>operator!</name>
+        <qualifiedname>fc::detail::CBigNum::operator!</qualifiedname>
         <briefdescription>
         </briefdescription>
         <detaileddescription>
@@ -442,11 +470,12 @@
         </inbodydescription>
         <location file="libraries/fc/src/crypto/base58.cpp" line="318" column="10" bodyfile="libraries/fc/src/crypto/base58.cpp" bodystart="318" bodyend="321"/>
       </memberdef>
-      <memberdef kind="function" id="classfc_1_1detail_1_1_c_big_num_1abdd035783227190293870985192d6fff" prot="public" static="no" const="no" explicit="no" inline="yes" virt="non-virtual">
+      <memberdef kind="function" id="classfc_1_1detail_1_1_c_big_num_1a43a4b17b465052e819a7b6008b087112" prot="public" static="no" const="no" explicit="no" inline="yes" virt="non-virtual">
         <type><ref refid="classfc_1_1detail_1_1_c_big_num" kindref="compound">CBigNum</ref> &amp;</type>
-        <definition>CBigNum&amp; fc::detail::CBigNum::operator+=</definition>
+        <definition>CBigNum &amp; fc::detail::CBigNum::operator+=</definition>
         <argsstring>(const CBigNum &amp;b)</argsstring>
         <name>operator+=</name>
+        <qualifiedname>fc::detail::CBigNum::operator+=</qualifiedname>
         <param>
           <type>const <ref refid="classfc_1_1detail_1_1_c_big_num" kindref="compound">CBigNum</ref> &amp;</type>
           <declname>b</declname>
@@ -459,11 +488,12 @@
         </inbodydescription>
         <location file="libraries/fc/src/crypto/base58.cpp" line="323" column="13" bodyfile="libraries/fc/src/crypto/base58.cpp" bodystart="323" bodyend="328"/>
       </memberdef>
-      <memberdef kind="function" id="classfc_1_1detail_1_1_c_big_num_1a8869d320aaab1ca352a48fb57dd2434b" prot="public" static="no" const="no" explicit="no" inline="yes" virt="non-virtual">
+      <memberdef kind="function" id="classfc_1_1detail_1_1_c_big_num_1abe83b925006ae5ea6d0209b1365e41d3" prot="public" static="no" const="no" explicit="no" inline="yes" virt="non-virtual">
         <type><ref refid="classfc_1_1detail_1_1_c_big_num" kindref="compound">CBigNum</ref> &amp;</type>
-        <definition>CBigNum&amp; fc::detail::CBigNum::operator-=</definition>
+        <definition>CBigNum &amp; fc::detail::CBigNum::operator-=</definition>
         <argsstring>(const CBigNum &amp;b)</argsstring>
         <name>operator-=</name>
+        <qualifiedname>fc::detail::CBigNum::operator-=</qualifiedname>
         <param>
           <type>const <ref refid="classfc_1_1detail_1_1_c_big_num" kindref="compound">CBigNum</ref> &amp;</type>
           <declname>b</declname>
@@ -476,11 +506,12 @@
         </inbodydescription>
         <location file="libraries/fc/src/crypto/base58.cpp" line="330" column="13" bodyfile="libraries/fc/src/crypto/base58.cpp" bodystart="330" bodyend="335"/>
       </memberdef>
-      <memberdef kind="function" id="classfc_1_1detail_1_1_c_big_num_1acd4ca8f9616c3dec61f510a9922179bd" prot="public" static="no" const="no" explicit="no" inline="yes" virt="non-virtual">
+      <memberdef kind="function" id="classfc_1_1detail_1_1_c_big_num_1a698cb04409222ca9ab86aa65cce9fe99" prot="public" static="no" const="no" explicit="no" inline="yes" virt="non-virtual">
         <type><ref refid="classfc_1_1detail_1_1_c_big_num" kindref="compound">CBigNum</ref> &amp;</type>
-        <definition>CBigNum&amp; fc::detail::CBigNum::operator*=</definition>
+        <definition>CBigNum &amp; fc::detail::CBigNum::operator*=</definition>
         <argsstring>(const CBigNum &amp;b)</argsstring>
         <name>operator*=</name>
+        <qualifiedname>fc::detail::CBigNum::operator*=</qualifiedname>
         <param>
           <type>const <ref refid="classfc_1_1detail_1_1_c_big_num" kindref="compound">CBigNum</ref> &amp;</type>
           <declname>b</declname>
@@ -493,11 +524,12 @@
         </inbodydescription>
         <location file="libraries/fc/src/crypto/base58.cpp" line="337" column="13" bodyfile="libraries/fc/src/crypto/base58.cpp" bodystart="337" bodyend="343"/>
       </memberdef>
-      <memberdef kind="function" id="classfc_1_1detail_1_1_c_big_num_1a27c2cb745a55d6a449aba429e7e09e40" prot="public" static="no" const="no" explicit="no" inline="yes" virt="non-virtual">
+      <memberdef kind="function" id="classfc_1_1detail_1_1_c_big_num_1a66a2b0385d888d7a0df2b2254a62c5aa" prot="public" static="no" const="no" explicit="no" inline="yes" virt="non-virtual">
         <type><ref refid="classfc_1_1detail_1_1_c_big_num" kindref="compound">CBigNum</ref> &amp;</type>
-        <definition>CBigNum&amp; fc::detail::CBigNum::operator/=</definition>
+        <definition>CBigNum &amp; fc::detail::CBigNum::operator/=</definition>
         <argsstring>(const CBigNum &amp;b)</argsstring>
         <name>operator/=</name>
+        <qualifiedname>fc::detail::CBigNum::operator/=</qualifiedname>
         <param>
           <type>const <ref refid="classfc_1_1detail_1_1_c_big_num" kindref="compound">CBigNum</ref> &amp;</type>
           <declname>b</declname>
@@ -510,11 +542,12 @@
         </inbodydescription>
         <location file="libraries/fc/src/crypto/base58.cpp" line="345" column="13" bodyfile="libraries/fc/src/crypto/base58.cpp" bodystart="345" bodyend="351"/>
       </memberdef>
-      <memberdef kind="function" id="classfc_1_1detail_1_1_c_big_num_1a15931f5c6db453aed2703eeac52cf79e" prot="public" static="no" const="no" explicit="no" inline="yes" virt="non-virtual">
+      <memberdef kind="function" id="classfc_1_1detail_1_1_c_big_num_1a6ad7a40c9ddb85046223b429f85e6f46" prot="public" static="no" const="no" explicit="no" inline="yes" virt="non-virtual">
         <type><ref refid="classfc_1_1detail_1_1_c_big_num" kindref="compound">CBigNum</ref> &amp;</type>
-        <definition>CBigNum&amp; fc::detail::CBigNum::operator%=</definition>
+        <definition>CBigNum &amp; fc::detail::CBigNum::operator%=</definition>
         <argsstring>(const CBigNum &amp;b)</argsstring>
         <name>operator%=</name>
+        <qualifiedname>fc::detail::CBigNum::operator%=</qualifiedname>
         <param>
           <type>const <ref refid="classfc_1_1detail_1_1_c_big_num" kindref="compound">CBigNum</ref> &amp;</type>
           <declname>b</declname>
@@ -527,11 +560,12 @@
         </inbodydescription>
         <location file="libraries/fc/src/crypto/base58.cpp" line="353" column="13" bodyfile="libraries/fc/src/crypto/base58.cpp" bodystart="353" bodyend="359"/>
       </memberdef>
-      <memberdef kind="function" id="classfc_1_1detail_1_1_c_big_num_1ab2557d30a9c80ff72531acf89d8ade1e" prot="public" static="no" const="no" explicit="no" inline="yes" virt="non-virtual">
+      <memberdef kind="function" id="classfc_1_1detail_1_1_c_big_num_1a243f6c4532ea8f3f5ca18919c55c64b0" prot="public" static="no" const="no" explicit="no" inline="yes" virt="non-virtual">
         <type><ref refid="classfc_1_1detail_1_1_c_big_num" kindref="compound">CBigNum</ref> &amp;</type>
-        <definition>CBigNum&amp; fc::detail::CBigNum::operator&lt;&lt;=</definition>
+        <definition>CBigNum &amp; fc::detail::CBigNum::operator&lt;&lt;=</definition>
         <argsstring>(unsigned int shift)</argsstring>
         <name>operator&lt;&lt;=</name>
+        <qualifiedname>fc::detail::CBigNum::operator&lt;&lt;=</qualifiedname>
         <param>
           <type>unsigned int</type>
           <declname>shift</declname>
@@ -544,11 +578,12 @@
         </inbodydescription>
         <location file="libraries/fc/src/crypto/base58.cpp" line="361" column="5" bodyfile="libraries/fc/src/crypto/base58.cpp" bodystart="361" bodyend="366"/>
       </memberdef>
-      <memberdef kind="function" id="classfc_1_1detail_1_1_c_big_num_1a52f51a1852e4dbc165f7df21313ebdb1" prot="public" static="no" const="no" explicit="no" inline="yes" virt="non-virtual">
+      <memberdef kind="function" id="classfc_1_1detail_1_1_c_big_num_1a76bac3e6f6d5712ffc89c9a9e0274537" prot="public" static="no" const="no" explicit="no" inline="yes" virt="non-virtual">
         <type><ref refid="classfc_1_1detail_1_1_c_big_num" kindref="compound">CBigNum</ref> &amp;</type>
-        <definition>CBigNum&amp; fc::detail::CBigNum::operator&gt;&gt;=</definition>
+        <definition>CBigNum &amp; fc::detail::CBigNum::operator&gt;&gt;=</definition>
         <argsstring>(unsigned int shift)</argsstring>
         <name>operator&gt;&gt;=</name>
+        <qualifiedname>fc::detail::CBigNum::operator&gt;&gt;=</qualifiedname>
         <param>
           <type>unsigned int</type>
           <declname>shift</declname>
@@ -561,11 +596,12 @@
         </inbodydescription>
         <location file="libraries/fc/src/crypto/base58.cpp" line="368" column="13" bodyfile="libraries/fc/src/crypto/base58.cpp" bodystart="368" bodyend="383"/>
       </memberdef>
-      <memberdef kind="function" id="classfc_1_1detail_1_1_c_big_num_1a42f967fdd2bf3ce9a23bffc399afd66f" prot="public" static="no" const="no" explicit="no" inline="yes" virt="non-virtual">
+      <memberdef kind="function" id="classfc_1_1detail_1_1_c_big_num_1a0f735c4e32aaf96c314de67a0e38144e" prot="public" static="no" const="no" explicit="no" inline="yes" virt="non-virtual">
         <type><ref refid="classfc_1_1detail_1_1_c_big_num" kindref="compound">CBigNum</ref> &amp;</type>
-        <definition>CBigNum&amp; fc::detail::CBigNum::operator++</definition>
+        <definition>CBigNum &amp; fc::detail::CBigNum::operator++</definition>
         <argsstring>()</argsstring>
         <name>operator++</name>
+        <qualifiedname>fc::detail::CBigNum::operator++</qualifiedname>
         <briefdescription>
         </briefdescription>
         <detaileddescription>
@@ -579,6 +615,7 @@
         <definition>const CBigNum fc::detail::CBigNum::operator++</definition>
         <argsstring>(int)</argsstring>
         <name>operator++</name>
+        <qualifiedname>fc::detail::CBigNum::operator++</qualifiedname>
         <param>
           <type>int</type>
         </param>
@@ -590,11 +627,12 @@
         </inbodydescription>
         <location file="libraries/fc/src/crypto/base58.cpp" line="394" column="19" bodyfile="libraries/fc/src/crypto/base58.cpp" bodystart="394" bodyend="400"/>
       </memberdef>
-      <memberdef kind="function" id="classfc_1_1detail_1_1_c_big_num_1a19664fbf7c2e024f70da1815eaeae66a" prot="public" static="no" const="no" explicit="no" inline="yes" virt="non-virtual">
+      <memberdef kind="function" id="classfc_1_1detail_1_1_c_big_num_1a7f9b52ec7685f47b2fbc19c4426cc155" prot="public" static="no" const="no" explicit="no" inline="yes" virt="non-virtual">
         <type><ref refid="classfc_1_1detail_1_1_c_big_num" kindref="compound">CBigNum</ref> &amp;</type>
-        <definition>CBigNum&amp; fc::detail::CBigNum::operator--</definition>
+        <definition>CBigNum &amp; fc::detail::CBigNum::operator--</definition>
         <argsstring>()</argsstring>
         <name>operator--</name>
+        <qualifiedname>fc::detail::CBigNum::operator--</qualifiedname>
         <briefdescription>
         </briefdescription>
         <detaileddescription>
@@ -608,6 +646,7 @@
         <definition>const CBigNum fc::detail::CBigNum::operator--</definition>
         <argsstring>(int)</argsstring>
         <name>operator--</name>
+        <qualifiedname>fc::detail::CBigNum::operator--</qualifiedname>
         <param>
           <type>int</type>
         </param>
@@ -619,11 +658,12 @@
         </inbodydescription>
         <location file="libraries/fc/src/crypto/base58.cpp" line="412" column="19" bodyfile="libraries/fc/src/crypto/base58.cpp" bodystart="412" bodyend="418"/>
       </memberdef>
-      <memberdef kind="function" id="classfc_1_1detail_1_1_c_big_num_1a153ac08c694520cbc1a6210f8fe413d9" prot="public" static="no" const="yes" explicit="no" inline="yes" virt="non-virtual">
+      <memberdef kind="function" id="classfc_1_1detail_1_1_c_big_num_1a1e3319570144d5419a87519e1e6870ae" prot="public" static="no" const="yes" explicit="no" inline="yes" virt="non-virtual">
         <type>const <ref refid="bigint_8hpp_1a62125ea4e1d748a4a9c1aed9766f451a" kindref="member">BIGNUM</ref> *</type>
-        <definition>const BIGNUM* fc::detail::CBigNum::to_bignum</definition>
+        <definition>const BIGNUM * fc::detail::CBigNum::to_bignum</definition>
         <argsstring>() const</argsstring>
         <name>to_bignum</name>
+        <qualifiedname>fc::detail::CBigNum::to_bignum</qualifiedname>
         <briefdescription>
         </briefdescription>
         <detaileddescription>
@@ -632,11 +672,12 @@
         </inbodydescription>
         <location file="libraries/fc/src/crypto/base58.cpp" line="420" column="18" bodyfile="libraries/fc/src/crypto/base58.cpp" bodystart="420" bodyend="422"/>
       </memberdef>
-      <memberdef kind="function" id="classfc_1_1detail_1_1_c_big_num_1a71d27564fa78276fee1db619f9787466" prot="public" static="no" const="no" explicit="no" inline="yes" virt="non-virtual">
+      <memberdef kind="function" id="classfc_1_1detail_1_1_c_big_num_1a5ae485cbc1435384faca4972407a6b3f" prot="public" static="no" const="no" explicit="no" inline="yes" virt="non-virtual">
         <type><ref refid="bigint_8hpp_1a62125ea4e1d748a4a9c1aed9766f451a" kindref="member">BIGNUM</ref> *</type>
-        <definition>BIGNUM* fc::detail::CBigNum::to_bignum</definition>
+        <definition>BIGNUM * fc::detail::CBigNum::to_bignum</definition>
         <argsstring>()</argsstring>
         <name>to_bignum</name>
+        <qualifiedname>fc::detail::CBigNum::to_bignum</qualifiedname>
         <briefdescription>
         </briefdescription>
         <detaileddescription>
@@ -645,13 +686,13 @@
         </inbodydescription>
         <location file="libraries/fc/src/crypto/base58.cpp" line="423" column="12" bodyfile="libraries/fc/src/crypto/base58.cpp" bodystart="423" bodyend="425"/>
       </memberdef>
-      </sectiondef>
+    </sectiondef>
     <briefdescription>
     </briefdescription>
     <detaileddescription>
 <para>C++ wrapper for BIGNUM (OpenSSL bignum) </para>
     </detaileddescription>
-    <location file="libraries/fc/src/crypto/base58.cpp" line="71" column="1" bodyfile="libraries/fc/src/crypto/base58.cpp" bodystart="70" bodyend="426"/>
+    <location file="libraries/fc/src/crypto/base58.cpp" line="70" column="1" bodyfile="libraries/fc/src/crypto/base58.cpp" bodystart="71" bodyend="426"/>
     <listofallmembers>
       <member refid="classfc_1_1detail_1_1_c_big_num_1aee9666fd5fa4280f32746c2c45c03e9c" prot="private" virt="non-virtual"><scope>fc::detail::CBigNum</scope><name>bn</name></member>
       <member refid="classfc_1_1detail_1_1_c_big_num_1ac4330a63038758f356eaaad379f2e5d0" prot="public" virt="non-virtual"><scope>fc::detail::CBigNum</scope><name>CBigNum</name></member>
@@ -670,28 +711,28 @@
       <member refid="classfc_1_1detail_1_1_c_big_num_1a66add6053181dd0e2a4f054ddabc7175" prot="public" virt="non-virtual"><scope>fc::detail::CBigNum</scope><name>getint</name></member>
       <member refid="classfc_1_1detail_1_1_c_big_num_1af24d22c5411abff51eaaf3d8be6df19d" prot="public" virt="non-virtual"><scope>fc::detail::CBigNum</scope><name>getuint</name></member>
       <member refid="classfc_1_1detail_1_1_c_big_num_1a36afd162415599036ba7c1f15d92cb97" prot="public" virt="non-virtual"><scope>fc::detail::CBigNum</scope><name>getulong</name></member>
-      <member refid="classfc_1_1detail_1_1_c_big_num_1a8663d08bedcddc4864fe203f2a41e81d" prot="public" virt="non-virtual"><scope>fc::detail::CBigNum</scope><name>getvch</name></member>
+      <member refid="classfc_1_1detail_1_1_c_big_num_1a023f96bc5b0273e5efa8e2b3ff9cc56b" prot="public" virt="non-virtual"><scope>fc::detail::CBigNum</scope><name>getvch</name></member>
       <member refid="classfc_1_1detail_1_1_c_big_num_1a46c3bbe3b43ae8afb0adbb07750ed626" prot="public" virt="non-virtual"><scope>fc::detail::CBigNum</scope><name>operator!</name></member>
-      <member refid="classfc_1_1detail_1_1_c_big_num_1a15931f5c6db453aed2703eeac52cf79e" prot="public" virt="non-virtual"><scope>fc::detail::CBigNum</scope><name>operator%=</name></member>
-      <member refid="classfc_1_1detail_1_1_c_big_num_1acd4ca8f9616c3dec61f510a9922179bd" prot="public" virt="non-virtual"><scope>fc::detail::CBigNum</scope><name>operator*=</name></member>
-      <member refid="classfc_1_1detail_1_1_c_big_num_1a42f967fdd2bf3ce9a23bffc399afd66f" prot="public" virt="non-virtual"><scope>fc::detail::CBigNum</scope><name>operator++</name></member>
+      <member refid="classfc_1_1detail_1_1_c_big_num_1a6ad7a40c9ddb85046223b429f85e6f46" prot="public" virt="non-virtual"><scope>fc::detail::CBigNum</scope><name>operator%=</name></member>
+      <member refid="classfc_1_1detail_1_1_c_big_num_1a698cb04409222ca9ab86aa65cce9fe99" prot="public" virt="non-virtual"><scope>fc::detail::CBigNum</scope><name>operator*=</name></member>
+      <member refid="classfc_1_1detail_1_1_c_big_num_1a0f735c4e32aaf96c314de67a0e38144e" prot="public" virt="non-virtual"><scope>fc::detail::CBigNum</scope><name>operator++</name></member>
       <member refid="classfc_1_1detail_1_1_c_big_num_1a43bddec0b62786005e6575dad9ef8460" prot="public" virt="non-virtual"><scope>fc::detail::CBigNum</scope><name>operator++</name></member>
-      <member refid="classfc_1_1detail_1_1_c_big_num_1abdd035783227190293870985192d6fff" prot="public" virt="non-virtual"><scope>fc::detail::CBigNum</scope><name>operator+=</name></member>
-      <member refid="classfc_1_1detail_1_1_c_big_num_1a19664fbf7c2e024f70da1815eaeae66a" prot="public" virt="non-virtual"><scope>fc::detail::CBigNum</scope><name>operator--</name></member>
+      <member refid="classfc_1_1detail_1_1_c_big_num_1a43a4b17b465052e819a7b6008b087112" prot="public" virt="non-virtual"><scope>fc::detail::CBigNum</scope><name>operator+=</name></member>
+      <member refid="classfc_1_1detail_1_1_c_big_num_1a7f9b52ec7685f47b2fbc19c4426cc155" prot="public" virt="non-virtual"><scope>fc::detail::CBigNum</scope><name>operator--</name></member>
       <member refid="classfc_1_1detail_1_1_c_big_num_1ac899b01b3deb3b231d802a58b5ad8142" prot="public" virt="non-virtual"><scope>fc::detail::CBigNum</scope><name>operator--</name></member>
-      <member refid="classfc_1_1detail_1_1_c_big_num_1a8869d320aaab1ca352a48fb57dd2434b" prot="public" virt="non-virtual"><scope>fc::detail::CBigNum</scope><name>operator-=</name></member>
-      <member refid="classfc_1_1detail_1_1_c_big_num_1a27c2cb745a55d6a449aba429e7e09e40" prot="public" virt="non-virtual"><scope>fc::detail::CBigNum</scope><name>operator/=</name></member>
-      <member refid="classfc_1_1detail_1_1_c_big_num_1ab2557d30a9c80ff72531acf89d8ade1e" prot="public" virt="non-virtual"><scope>fc::detail::CBigNum</scope><name>operator&lt;&lt;=</name></member>
-      <member refid="classfc_1_1detail_1_1_c_big_num_1ac8f2224dfa92c5bf1750ca795943eb52" prot="public" virt="non-virtual"><scope>fc::detail::CBigNum</scope><name>operator=</name></member>
-      <member refid="classfc_1_1detail_1_1_c_big_num_1a52f51a1852e4dbc165f7df21313ebdb1" prot="public" virt="non-virtual"><scope>fc::detail::CBigNum</scope><name>operator&gt;&gt;=</name></member>
-      <member refid="classfc_1_1detail_1_1_c_big_num_1a2e48046ee0af8bc1354f2ee2fafdbddc" prot="public" virt="non-virtual"><scope>fc::detail::CBigNum</scope><name>SetCompact</name></member>
+      <member refid="classfc_1_1detail_1_1_c_big_num_1abe83b925006ae5ea6d0209b1365e41d3" prot="public" virt="non-virtual"><scope>fc::detail::CBigNum</scope><name>operator-=</name></member>
+      <member refid="classfc_1_1detail_1_1_c_big_num_1a66a2b0385d888d7a0df2b2254a62c5aa" prot="public" virt="non-virtual"><scope>fc::detail::CBigNum</scope><name>operator/=</name></member>
+      <member refid="classfc_1_1detail_1_1_c_big_num_1a243f6c4532ea8f3f5ca18919c55c64b0" prot="public" virt="non-virtual"><scope>fc::detail::CBigNum</scope><name>operator&lt;&lt;=</name></member>
+      <member refid="classfc_1_1detail_1_1_c_big_num_1a891adb9bde8a5b42223a0555d482e275" prot="public" virt="non-virtual"><scope>fc::detail::CBigNum</scope><name>operator=</name></member>
+      <member refid="classfc_1_1detail_1_1_c_big_num_1a76bac3e6f6d5712ffc89c9a9e0274537" prot="public" virt="non-virtual"><scope>fc::detail::CBigNum</scope><name>operator&gt;&gt;=</name></member>
+      <member refid="classfc_1_1detail_1_1_c_big_num_1afd4a62cd1501fefbe8f1156d81fb0e86" prot="public" virt="non-virtual"><scope>fc::detail::CBigNum</scope><name>SetCompact</name></member>
       <member refid="classfc_1_1detail_1_1_c_big_num_1a7d108f276fb52aebe9ce861fdfd927fd" prot="public" virt="non-virtual"><scope>fc::detail::CBigNum</scope><name>SetHex</name></member>
       <member refid="classfc_1_1detail_1_1_c_big_num_1ac4f32f781233ec03714fd791e9ab011b" prot="public" virt="non-virtual"><scope>fc::detail::CBigNum</scope><name>setint64</name></member>
       <member refid="classfc_1_1detail_1_1_c_big_num_1ade34244203be05ad5d005233e4cd44d8" prot="public" virt="non-virtual"><scope>fc::detail::CBigNum</scope><name>setuint64</name></member>
       <member refid="classfc_1_1detail_1_1_c_big_num_1a13da803664428c66afdfa328e4bfb4c6" prot="public" virt="non-virtual"><scope>fc::detail::CBigNum</scope><name>setulong</name></member>
       <member refid="classfc_1_1detail_1_1_c_big_num_1a8bf7a0fd6632f099dc15c82080b6bfd2" prot="public" virt="non-virtual"><scope>fc::detail::CBigNum</scope><name>setvch</name></member>
-      <member refid="classfc_1_1detail_1_1_c_big_num_1a153ac08c694520cbc1a6210f8fe413d9" prot="public" virt="non-virtual"><scope>fc::detail::CBigNum</scope><name>to_bignum</name></member>
-      <member refid="classfc_1_1detail_1_1_c_big_num_1a71d27564fa78276fee1db619f9787466" prot="public" virt="non-virtual"><scope>fc::detail::CBigNum</scope><name>to_bignum</name></member>
+      <member refid="classfc_1_1detail_1_1_c_big_num_1a1e3319570144d5419a87519e1e6870ae" prot="public" virt="non-virtual"><scope>fc::detail::CBigNum</scope><name>to_bignum</name></member>
+      <member refid="classfc_1_1detail_1_1_c_big_num_1a5ae485cbc1435384faca4972407a6b3f" prot="public" virt="non-virtual"><scope>fc::detail::CBigNum</scope><name>to_bignum</name></member>
       <member refid="classfc_1_1detail_1_1_c_big_num_1a038a33252b385d22905ec81af9ecb562" prot="public" virt="non-virtual"><scope>fc::detail::CBigNum</scope><name>ToString</name></member>
       <member refid="classfc_1_1detail_1_1_c_big_num_1afafd488491c62e1c9984f4a8998e479b" prot="public" virt="non-virtual"><scope>fc::detail::CBigNum</scope><name>~CBigNum</name></member>
     </listofallmembers>

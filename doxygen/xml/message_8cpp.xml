@@ -1,230 +1,91 @@
 <?xml version='1.0' encoding='UTF-8' standalone='no'?>
-<doxygen xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="compound.xsd" version="1.8.17">
+<doxygen xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="compound.xsd" version="1.9.8" xml:lang="en-US">
   <compounddef id="message_8cpp" kind="file" language="C++">
     <compoundname>message.cpp</compoundname>
     <includes refid="raw_8hpp" local="no">fc/io/raw.hpp</includes>
     <includes refid="message_8hpp" local="no">graphene/net/message.hpp</includes>
     <incdepgraph>
-      <node id="3">
-        <label>boost/endian/buffers.hpp</label>
-      </node>
-      <node id="37">
-        <label>functional</label>
-      </node>
-      <node id="22">
-        <label>boost/preprocessor/seq/seq.hpp</label>
-      </node>
-      <node id="55">
-        <label>limits</label>
-      </node>
-      <node id="61">
-        <label>boost/preprocessor/seq/transform.hpp</label>
-      </node>
-      <node id="57">
-        <label>fc/filesystem.hpp</label>
-        <link refid="filesystem_8hpp"/>
-        <childnode refid="14" relation="include">
-        </childnode>
-        <childnode refid="39" relation="include">
-        </childnode>
-        <childnode refid="26" relation="include">
-        </childnode>
-        <childnode refid="12" relation="include">
-        </childnode>
-        <childnode refid="17" relation="include">
-        </childnode>
-      </node>
-      <node id="70">
-        <label>fc/crypto/sha256.hpp</label>
-        <link refid="sha256_8hpp"/>
-        <childnode refid="3" relation="include">
-        </childnode>
-        <childnode refid="17" relation="include">
-        </childnode>
-        <childnode refid="16" relation="include">
-        </childnode>
-        <childnode refid="52" relation="include">
-        </childnode>
-        <childnode refid="15" relation="include">
-        </childnode>
-      </node>
-      <node id="13">
-        <label>assert.h</label>
-      </node>
       <node id="8">
         <label>fc/config.hpp</label>
         <link refid="fc_2include_2fc_2config_8hpp"/>
       </node>
-      <node id="73">
+      <node id="89">
+        <label>fc/container/flat.hpp</label>
+        <link refid="flat_8hpp"/>
+        <childnode refid="43" relation="include">
+        </childnode>
+        <childnode refid="33" relation="include">
+        </childnode>
+        <childnode refid="34" relation="include">
+        </childnode>
+        <childnode refid="35" relation="include">
+        </childnode>
+        <childnode refid="53" relation="include">
+        </childnode>
+      </node>
+      <node id="33">
+        <label>fc/container/flat_fwd.hpp</label>
+        <link refid="flat__fwd_8hpp"/>
+        <childnode refid="34" relation="include">
+        </childnode>
+        <childnode refid="35" relation="include">
+        </childnode>
+        <childnode refid="36" relation="include">
+        </childnode>
+        <childnode refid="8" relation="include">
+        </childnode>
+      </node>
+      <node id="74">
         <label>fc/container/zeroed_array.hpp</label>
         <link refid="zeroed__array_8hpp"/>
-        <childnode refid="52" relation="include">
+        <childnode refid="53" relation="include">
         </childnode>
       </node>
-      <node id="18">
-        <label>boost/lexical_cast.hpp</label>
-      </node>
-      <node id="60">
-        <label>cstdint</label>
-      </node>
-      <node id="53">
-        <label>fc/io/varint.hpp</label>
-        <link refid="varint_8hpp"/>
+      <node id="75">
+        <label>fc/crypto/bigint.hpp</label>
+        <link refid="bigint_8hpp"/>
         <childnode refid="10" relation="include">
-        </childnode>
-        <childnode refid="44" relation="include">
-        </childnode>
-      </node>
-      <node id="66">
-        <label>fc/io/enum_type.hpp</label>
-        <link refid="enum__type_8hpp"/>
-        <childnode refid="15" relation="include">
-        </childnode>
-        <childnode refid="52" relation="include">
-        </childnode>
-        <childnode refid="42" relation="include">
-        </childnode>
-      </node>
-      <node id="16">
-        <label>fc/string.hpp</label>
-        <link refid="string_8hpp"/>
-        <childnode refid="17" relation="include">
-        </childnode>
-        <childnode refid="12" relation="include">
         </childnode>
         <childnode refid="11" relation="include">
         </childnode>
-      </node>
-      <node id="86">
-        <label>fc/crypto/sha512.hpp</label>
-        <link refid="sha512_8hpp"/>
-        <childnode refid="3" relation="include">
+        <childnode refid="32" relation="include">
         </childnode>
-        <childnode refid="52" relation="include">
-        </childnode>
-        <childnode refid="17" relation="include">
-        </childnode>
-        <childnode refid="15" relation="include">
-        </childnode>
-      </node>
-      <node id="83">
-        <label>openssl/ecdh.h</label>
-      </node>
-      <node id="10">
-        <label>stdint.h</label>
       </node>
       <node id="96">
-        <label>stdlib.h</label>
+        <label>fc/crypto/city.hpp</label>
+        <link refid="city_8hpp"/>
+        <childnode refid="47" relation="include">
+        </childnode>
+        <childnode refid="97" relation="include">
+        </childnode>
+        <childnode refid="10" relation="include">
+        </childnode>
+        <childnode refid="14" relation="include">
+        </childnode>
       </node>
-      <node id="72">
+      <node id="73">
         <label>fc/crypto/elliptic.hpp</label>
         <link refid="elliptic_8hpp"/>
-        <childnode refid="73" relation="include">
-        </childnode>
         <childnode refid="74" relation="include">
         </childnode>
         <childnode refid="75" relation="include">
         </childnode>
-        <childnode refid="70" relation="include">
+        <childnode refid="76" relation="include">
         </childnode>
-        <childnode refid="86" relation="include">
+        <childnode refid="71" relation="include">
+        </childnode>
+        <childnode refid="87" relation="include">
         </childnode>
         <childnode refid="17" relation="include">
         </childnode>
-        <childnode refid="52" relation="include">
+        <childnode refid="53" relation="include">
         </childnode>
-        <childnode refid="27" relation="include">
+        <childnode refid="28" relation="include">
         </childnode>
         <childnode refid="15" relation="include">
         </childnode>
       </node>
-      <node id="17">
-        <label>fc/fwd.hpp</label>
-        <link refid="fwd_8hpp"/>
-      </node>
-      <node id="77">
-        <label>openssl/crypto.h</label>
-      </node>
-      <node id="85">
-        <label>openssl/obj_mac.h</label>
-      </node>
-      <node id="84">
-        <label>openssl/sha.h</label>
-      </node>
-      <node id="1">
-        <label>libraries/net/message.cpp</label>
-        <link refid="message_8cpp"/>
-        <childnode refid="2" relation="include">
-        </childnode>
-        <childnode refid="58" relation="include">
-        </childnode>
-      </node>
-      <node id="63">
-        <label>boost/preprocessor/tuple/elem.hpp</label>
-      </node>
-      <node id="62">
-        <label>boost/preprocessor/seq/elem.hpp</label>
-      </node>
-      <node id="90">
-        <label>stdexcept</label>
-      </node>
-      <node id="7">
-        <label>fc/log/logger.hpp</label>
-        <link refid="logger_8hpp"/>
-        <childnode refid="8" relation="include">
-        </childnode>
-        <childnode refid="9" relation="include">
-        </childnode>
-        <childnode refid="38" relation="include">
-        </childnode>
-        <childnode refid="40" relation="include">
-        </childnode>
-        <childnode refid="43" relation="include">
-        </childnode>
-        <childnode refid="39" relation="include">
-        </childnode>
-        <childnode refid="19" relation="include">
-        </childnode>
-        <childnode refid="20" relation="include">
-        </childnode>
-        <childnode refid="21" relation="include">
-        </childnode>
-        <childnode refid="22" relation="include">
-        </childnode>
-        <childnode refid="23" relation="include">
-        </childnode>
-        <childnode refid="50" relation="include">
-        </childnode>
-      </node>
-      <node id="89">
-        <label>fc/static_variant.hpp</label>
-        <link refid="static__variant_8hpp"/>
-        <childnode refid="27" relation="include">
-        </childnode>
-        <childnode refid="37" relation="include">
-        </childnode>
-        <childnode refid="90" relation="include">
-        </childnode>
-        <childnode refid="91" relation="include">
-        </childnode>
-        <childnode refid="6" relation="include">
-        </childnode>
-      </node>
-      <node id="11">
-        <label>string</label>
-      </node>
-      <node id="56">
-        <label>fc/io/datastream.hpp</label>
-        <link refid="datastream_8hpp"/>
-        <childnode refid="24" relation="include">
-        </childnode>
-        <childnode refid="10" relation="include">
-        </childnode>
-      </node>
-      <node id="29">
-        <label>map</label>
-      </node>
-      <node id="71">
+      <node id="72">
         <label>fc/crypto/hash160.hpp</label>
         <link refid="hash160_8hpp"/>
         <childnode refid="3" relation="include">
@@ -233,394 +94,22 @@
         </childnode>
         <childnode refid="16" relation="include">
         </childnode>
-        <childnode refid="52" relation="include">
+        <childnode refid="53" relation="include">
         </childnode>
-      </node>
-      <node id="45">
-        <label>unordered_set</label>
-      </node>
-      <node id="54">
-        <label>fc/safe.hpp</label>
-        <link refid="safe_8hpp"/>
-        <childnode refid="6" relation="include">
-        </childnode>
-        <childnode refid="15" relation="include">
-        </childnode>
-        <childnode refid="55" relation="include">
-        </childnode>
-      </node>
-      <node id="68">
-        <label>fc/crypto/sha1.hpp</label>
-        <link refid="sha1_8hpp"/>
-        <childnode refid="3" relation="include">
-        </childnode>
-        <childnode refid="17" relation="include">
-        </childnode>
-        <childnode refid="37" relation="include">
-        </childnode>
-        <childnode refid="11" relation="include">
-        </childnode>
-        <childnode refid="15" relation="include">
-        </childnode>
-      </node>
-      <node id="38">
-        <label>fc/log/appender.hpp</label>
-        <link refid="appender_8hpp"/>
-        <childnode refid="39" relation="include">
-        </childnode>
-        <childnode refid="11" relation="include">
-        </childnode>
-      </node>
-      <node id="42">
-        <label>fc/variant.hpp</label>
-        <link refid="variant_8hpp"/>
-        <childnode refid="27" relation="include">
-        </childnode>
-        <childnode refid="43" relation="include">
-        </childnode>
-        <childnode refid="28" relation="include">
-        </childnode>
-        <childnode refid="29" relation="include">
-        </childnode>
-        <childnode refid="39" relation="include">
-        </childnode>
-        <childnode refid="30" relation="include">
-        </childnode>
-        <childnode refid="44" relation="include">
-        </childnode>
-        <childnode refid="45" relation="include">
-        </childnode>
-        <childnode refid="31" relation="include">
-        </childnode>
-        <childnode refid="24" relation="include">
-        </childnode>
-        <childnode refid="12" relation="include">
-        </childnode>
-        <childnode refid="46" relation="include">
-        </childnode>
-        <childnode refid="32" relation="include">
-        </childnode>
-        <childnode refid="48" relation="include">
-        </childnode>
-        <childnode refid="3" relation="include">
-        </childnode>
-        <childnode refid="49" relation="include">
-        </childnode>
-        <childnode refid="15" relation="include">
-        </childnode>
-      </node>
-      <node id="50">
-        <label>boost/preprocessor/punctuation/paren.hpp</label>
-      </node>
-      <node id="51">
-        <label>exception</label>
-      </node>
-      <node id="36">
-        <label>fc/reflect/typelist.hpp</label>
-        <link refid="typelist_8hpp"/>
-        <childnode refid="25" relation="include">
-        </childnode>
-        <childnode refid="37" relation="include">
-        </childnode>
-      </node>
-      <node id="65">
-        <label>boost/rational.hpp</label>
-      </node>
-      <node id="40">
-        <label>fc/log/log_message.hpp</label>
-        <link refid="log__message_8hpp"/>
-        <childnode refid="8" relation="include">
-        </childnode>
-        <childnode refid="9" relation="include">
-        </childnode>
-        <childnode refid="41" relation="include">
-        </childnode>
-        <childnode refid="39" relation="include">
-        </childnode>
-        <childnode refid="11" relation="include">
-        </childnode>
-      </node>
-      <node id="93">
-        <label>graphene/protocol/config.hpp</label>
-        <link refid="protocol_2include_2graphene_2protocol_2config_8hpp"/>
       </node>
       <node id="49">
-        <label>boost/multi_index_container_fwd.hpp</label>
-      </node>
-      <node id="23">
-        <label>boost/preprocessor/stringize.hpp</label>
-      </node>
-      <node id="78">
-        <label>openssl/dh.h</label>
-      </node>
-      <node id="21">
-        <label>boost/preprocessor/seq/size.hpp</label>
-      </node>
-      <node id="81">
-        <label>openssl/err.h</label>
-      </node>
-      <node id="2">
-        <label>fc/io/raw.hpp</label>
-        <link refid="raw_8hpp"/>
-        <childnode refid="3" relation="include">
-        </childnode>
-        <childnode refid="4" relation="include">
-        </childnode>
-        <childnode refid="15" relation="include">
-        </childnode>
-        <childnode refid="56" relation="include">
-        </childnode>
-        <childnode refid="12" relation="include">
-        </childnode>
-        <childnode refid="17" relation="include">
-        </childnode>
-        <childnode refid="9" relation="include">
-        </childnode>
-        <childnode refid="57" relation="include">
-        </childnode>
-        <childnode refid="6" relation="include">
-        </childnode>
-        <childnode refid="52" relation="include">
-        </childnode>
-        <childnode refid="5" relation="include">
-        </childnode>
-        <childnode refid="29" relation="include">
-        </childnode>
-        <childnode refid="28" relation="include">
-        </childnode>
-      </node>
-      <node id="35">
-        <label>boost/interprocess/containers/vector.hpp</label>
-      </node>
-      <node id="32">
-        <label>fc/container/flat_fwd.hpp</label>
-        <link refid="flat__fwd_8hpp"/>
-        <childnode refid="33" relation="include">
-        </childnode>
-        <childnode refid="34" relation="include">
-        </childnode>
-        <childnode refid="35" relation="include">
-        </childnode>
-        <childnode refid="8" relation="include">
-        </childnode>
-      </node>
-      <node id="26">
-        <label>fc/reflect/typename.hpp</label>
-        <link refid="typename_8hpp"/>
-        <childnode refid="27" relation="include">
-        </childnode>
-        <childnode refid="28" relation="include">
-        </childnode>
-        <childnode refid="29" relation="include">
-        </childnode>
-        <childnode refid="30" relation="include">
-        </childnode>
-        <childnode refid="11" relation="include">
-        </childnode>
-        <childnode refid="31" relation="include">
-        </childnode>
-        <childnode refid="12" relation="include">
-        </childnode>
-        <childnode refid="16" relation="include">
-        </childnode>
-        <childnode refid="32" relation="include">
-        </childnode>
-      </node>
-      <node id="24">
-        <label>string.h</label>
-      </node>
-      <node id="34">
-        <label>boost/container/flat_set.hpp</label>
-      </node>
-      <node id="92">
-        <label>graphene/protocol/object_id.hpp</label>
-        <link refid="object__id_8hpp"/>
-        <childnode refid="6" relation="include">
-        </childnode>
-        <childnode refid="53" relation="include">
-        </childnode>
-      </node>
-      <node id="91">
-        <label>typeinfo</label>
-      </node>
-      <node id="15">
-        <label>fc/reflect/reflect.hpp</label>
-        <link refid="reflect_8hpp"/>
-        <childnode refid="16" relation="include">
-        </childnode>
-        <childnode refid="18" relation="include">
-        </childnode>
-        <childnode refid="19" relation="include">
-        </childnode>
-        <childnode refid="20" relation="include">
-        </childnode>
-        <childnode refid="21" relation="include">
-        </childnode>
-        <childnode refid="22" relation="include">
-        </childnode>
-        <childnode refid="23" relation="include">
-        </childnode>
-        <childnode refid="10" relation="include">
-        </childnode>
-        <childnode refid="24" relation="include">
-        </childnode>
-        <childnode refid="25" relation="include">
-        </childnode>
-        <childnode refid="26" relation="include">
-        </childnode>
-        <childnode refid="36" relation="include">
-        </childnode>
-      </node>
-      <node id="87">
-        <label>fc/reflect/variant.hpp</label>
-        <link refid="reflect_2variant_8hpp"/>
-        <childnode refid="15" relation="include">
-        </childnode>
-        <childnode refid="41" relation="include">
-        </childnode>
-      </node>
-      <node id="31">
-        <label>vector</label>
-      </node>
-      <node id="59">
-        <label>graphene/protocol/types.hpp</label>
-        <link refid="protocol_2include_2graphene_2protocol_2types_8hpp"/>
-        <childnode refid="39" relation="include">
-        </childnode>
-        <childnode refid="31" relation="include">
-        </childnode>
-        <childnode refid="28" relation="include">
-        </childnode>
-        <childnode refid="60" relation="include">
-        </childnode>
-        <childnode refid="19" relation="include">
-        </childnode>
-        <childnode refid="61" relation="include">
-        </childnode>
-        <childnode refid="62" relation="include">
-        </childnode>
-        <childnode refid="20" relation="include">
-        </childnode>
-        <childnode refid="63" relation="include">
-        </childnode>
-        <childnode refid="64" relation="include">
-        </childnode>
-        <childnode refid="65" relation="include">
-        </childnode>
-        <childnode refid="32" relation="include">
-        </childnode>
-        <childnode refid="53" relation="include">
-        </childnode>
-        <childnode refid="66" relation="include">
-        </childnode>
-        <childnode refid="67" relation="include">
-        </childnode>
-        <childnode refid="68" relation="include">
-        </childnode>
-        <childnode refid="69" relation="include">
-        </childnode>
-        <childnode refid="70" relation="include">
-        </childnode>
-        <childnode refid="71" relation="include">
-        </childnode>
-        <childnode refid="72" relation="include">
-        </childnode>
-        <childnode refid="15" relation="include">
-        </childnode>
-        <childnode refid="87" relation="include">
-        </childnode>
-        <childnode refid="12" relation="include">
-        </childnode>
-        <childnode refid="54" relation="include">
-        </childnode>
-        <childnode refid="88" relation="include">
-        </childnode>
-        <childnode refid="16" relation="include">
-        </childnode>
-        <childnode refid="56" relation="include">
-        </childnode>
-        <childnode refid="52" relation="include">
-        </childnode>
-        <childnode refid="89" relation="include">
-        </childnode>
-        <childnode refid="92" relation="include">
-        </childnode>
-        <childnode refid="93" relation="include">
-        </childnode>
-      </node>
-      <node id="67">
-        <label>fc/crypto/ripemd160.hpp</label>
-        <link refid="ripemd160_8hpp"/>
-        <childnode refid="3" relation="include">
-        </childnode>
-        <childnode refid="17" relation="include">
-        </childnode>
-        <childnode refid="52" relation="include">
-        </childnode>
-        <childnode refid="26" relation="include">
-        </childnode>
-      </node>
-      <node id="14">
-        <label>utility</label>
-      </node>
-      <node id="27">
-        <label>array</label>
-      </node>
-      <node id="46">
-        <label>fc/uint128.hpp</label>
-        <link refid="uint128_8hpp"/>
-        <childnode refid="47" relation="include">
-        </childnode>
-      </node>
-      <node id="47">
-        <label>boost/multiprecision/integer.hpp</label>
-      </node>
-      <node id="41">
-        <label>fc/variant_object.hpp</label>
-        <link refid="variant__object_8hpp"/>
-        <childnode refid="42" relation="include">
-        </childnode>
-        <childnode refid="39" relation="include">
-        </childnode>
-      </node>
-      <node id="79">
-        <label>openssl/evp.h</label>
-      </node>
-      <node id="76">
-        <label>openssl/ec.h</label>
-      </node>
-      <node id="6">
-        <label>fc/exception/exception.hpp</label>
-        <link refid="exception_8hpp"/>
-        <childnode refid="7" relation="include">
-        </childnode>
-        <childnode refid="12" relation="include">
-        </childnode>
-        <childnode refid="51" relation="include">
-        </childnode>
-        <childnode refid="37" relation="include">
-        </childnode>
-        <childnode refid="44" relation="include">
-        </childnode>
-      </node>
-      <node id="48">
         <label>fc/crypto/hex.hpp</label>
         <link refid="hex_8hpp"/>
         <childnode refid="10" relation="include">
         </childnode>
         <childnode refid="11" relation="include">
         </childnode>
-        <childnode refid="31" relation="include">
+        <childnode refid="32" relation="include">
         </childnode>
       </node>
-      <node id="43">
-        <label>cstddef</label>
-      </node>
-      <node id="75">
+      <node id="76">
         <label>fc/crypto/openssl.hpp</label>
         <link refid="openssl_8hpp"/>
-        <childnode refid="76" relation="include">
-        </childnode>
         <childnode refid="77" relation="include">
         </childnode>
         <childnode refid="78" relation="include">
@@ -639,12 +128,186 @@
         </childnode>
         <childnode refid="85" relation="include">
         </childnode>
+        <childnode refid="86" relation="include">
+        </childnode>
       </node>
-      <node id="28">
-        <label>deque</label>
+      <node id="67">
+        <label>fc/crypto/ripemd160.hpp</label>
+        <link refid="ripemd160_8hpp"/>
+        <childnode refid="68" relation="include">
+        </childnode>
+        <childnode refid="3" relation="include">
+        </childnode>
+        <childnode refid="17" relation="include">
+        </childnode>
+        <childnode refid="53" relation="include">
+        </childnode>
+        <childnode refid="27" relation="include">
+        </childnode>
       </node>
-      <node id="44">
-        <label>unordered_map</label>
+      <node id="69">
+        <label>fc/crypto/sha1.hpp</label>
+        <link refid="sha1_8hpp"/>
+        <childnode refid="3" relation="include">
+        </childnode>
+        <childnode refid="17" relation="include">
+        </childnode>
+        <childnode refid="38" relation="include">
+        </childnode>
+        <childnode refid="11" relation="include">
+        </childnode>
+        <childnode refid="15" relation="include">
+        </childnode>
+      </node>
+      <node id="70">
+        <label>fc/crypto/sha224.hpp</label>
+        <link refid="sha224_8hpp"/>
+        <childnode refid="3" relation="include">
+        </childnode>
+        <childnode refid="17" relation="include">
+        </childnode>
+        <childnode refid="53" relation="include">
+        </childnode>
+        <childnode refid="15" relation="include">
+        </childnode>
+      </node>
+      <node id="71">
+        <label>fc/crypto/sha256.hpp</label>
+        <link refid="sha256_8hpp"/>
+        <childnode refid="3" relation="include">
+        </childnode>
+        <childnode refid="17" relation="include">
+        </childnode>
+        <childnode refid="16" relation="include">
+        </childnode>
+        <childnode refid="53" relation="include">
+        </childnode>
+        <childnode refid="15" relation="include">
+        </childnode>
+      </node>
+      <node id="87">
+        <label>fc/crypto/sha512.hpp</label>
+        <link refid="sha512_8hpp"/>
+        <childnode refid="3" relation="include">
+        </childnode>
+        <childnode refid="53" relation="include">
+        </childnode>
+        <childnode refid="17" relation="include">
+        </childnode>
+        <childnode refid="15" relation="include">
+        </childnode>
+      </node>
+      <node id="6">
+        <label>fc/exception/exception.hpp</label>
+        <link refid="exception_8hpp"/>
+        <childnode refid="7" relation="include">
+        </childnode>
+        <childnode refid="12" relation="include">
+        </childnode>
+        <childnode refid="52" relation="include">
+        </childnode>
+        <childnode refid="38" relation="include">
+        </childnode>
+        <childnode refid="45" relation="include">
+        </childnode>
+      </node>
+      <node id="58">
+        <label>fc/filesystem.hpp</label>
+        <link refid="filesystem_8hpp"/>
+        <childnode refid="14" relation="include">
+        </childnode>
+        <childnode refid="40" relation="include">
+        </childnode>
+        <childnode refid="27" relation="include">
+        </childnode>
+        <childnode refid="12" relation="include">
+        </childnode>
+        <childnode refid="17" relation="include">
+        </childnode>
+      </node>
+      <node id="17">
+        <label>fc/fwd.hpp</label>
+        <link refid="fwd_8hpp"/>
+      </node>
+      <node id="57">
+        <label>fc/io/datastream.hpp</label>
+        <link refid="datastream_8hpp"/>
+        <childnode refid="25" relation="include">
+        </childnode>
+        <childnode refid="10" relation="include">
+        </childnode>
+      </node>
+      <node id="66">
+        <label>fc/io/enum_type.hpp</label>
+        <link refid="enum__type_8hpp"/>
+        <childnode refid="15" relation="include">
+        </childnode>
+        <childnode refid="53" relation="include">
+        </childnode>
+        <childnode refid="43" relation="include">
+        </childnode>
+      </node>
+      <node id="2">
+        <label>fc/io/raw.hpp</label>
+        <link refid="raw_8hpp"/>
+        <childnode refid="3" relation="include">
+        </childnode>
+        <childnode refid="4" relation="include">
+        </childnode>
+        <childnode refid="15" relation="include">
+        </childnode>
+        <childnode refid="57" relation="include">
+        </childnode>
+        <childnode refid="12" relation="include">
+        </childnode>
+        <childnode refid="17" relation="include">
+        </childnode>
+        <childnode refid="9" relation="include">
+        </childnode>
+        <childnode refid="58" relation="include">
+        </childnode>
+        <childnode refid="6" relation="include">
+        </childnode>
+        <childnode refid="53" relation="include">
+        </childnode>
+        <childnode refid="5" relation="include">
+        </childnode>
+        <childnode refid="30" relation="include">
+        </childnode>
+        <childnode refid="29" relation="include">
+        </childnode>
+      </node>
+      <node id="53">
+        <label>fc/io/raw_fwd.hpp</label>
+        <link refid="raw__fwd_8hpp"/>
+        <childnode refid="3" relation="include">
+        </childnode>
+        <childnode refid="8" relation="include">
+        </childnode>
+        <childnode refid="33" relation="include">
+        </childnode>
+        <childnode refid="54" relation="include">
+        </childnode>
+        <childnode refid="55" relation="include">
+        </childnode>
+        <childnode refid="47" relation="include">
+        </childnode>
+        <childnode refid="28" relation="include">
+        </childnode>
+        <childnode refid="29" relation="include">
+        </childnode>
+        <childnode refid="40" relation="include">
+        </childnode>
+        <childnode refid="32" relation="include">
+        </childnode>
+        <childnode refid="11" relation="include">
+        </childnode>
+        <childnode refid="46" relation="include">
+        </childnode>
+        <childnode refid="45" relation="include">
+        </childnode>
+        <childnode refid="31" relation="include">
+        </childnode>
       </node>
       <node id="4">
         <label>fc/io/raw_variant.hpp</label>
@@ -653,25 +316,81 @@
         </childnode>
         <childnode refid="6" relation="include">
         </childnode>
-        <childnode refid="52" relation="include">
+        <childnode refid="53" relation="include">
+        </childnode>
+        <childnode refid="42" relation="include">
+        </childnode>
+        <childnode refid="43" relation="include">
+        </childnode>
+      </node>
+      <node id="54">
+        <label>fc/io/varint.hpp</label>
+        <link refid="varint_8hpp"/>
+        <childnode refid="10" relation="include">
+        </childnode>
+        <childnode refid="45" relation="include">
+        </childnode>
+      </node>
+      <node id="39">
+        <label>fc/log/appender.hpp</label>
+        <link refid="appender_8hpp"/>
+        <childnode refid="40" relation="include">
+        </childnode>
+        <childnode refid="11" relation="include">
+        </childnode>
+      </node>
+      <node id="41">
+        <label>fc/log/log_message.hpp</label>
+        <link refid="log__message_8hpp"/>
+        <childnode refid="8" relation="include">
+        </childnode>
+        <childnode refid="9" relation="include">
+        </childnode>
+        <childnode refid="42" relation="include">
+        </childnode>
+        <childnode refid="40" relation="include">
+        </childnode>
+        <childnode refid="11" relation="include">
+        </childnode>
+      </node>
+      <node id="7">
+        <label>fc/log/logger.hpp</label>
+        <link refid="logger_8hpp"/>
+        <childnode refid="8" relation="include">
+        </childnode>
+        <childnode refid="9" relation="include">
+        </childnode>
+        <childnode refid="39" relation="include">
         </childnode>
         <childnode refid="41" relation="include">
         </childnode>
-        <childnode refid="42" relation="include">
+        <childnode refid="44" relation="include">
+        </childnode>
+        <childnode refid="40" relation="include">
+        </childnode>
+        <childnode refid="20" relation="include">
+        </childnode>
+        <childnode refid="21" relation="include">
+        </childnode>
+        <childnode refid="22" relation="include">
+        </childnode>
+        <childnode refid="23" relation="include">
+        </childnode>
+        <childnode refid="24" relation="include">
+        </childnode>
+        <childnode refid="51" relation="include">
         </childnode>
       </node>
-      <node id="88">
-        <label>fc/container/flat.hpp</label>
-        <link refid="flat_8hpp"/>
-        <childnode refid="42" relation="include">
+      <node id="95">
+        <label>fc/network/ip.hpp</label>
+        <link refid="ip_8hpp"/>
+        <childnode refid="69" relation="include">
         </childnode>
-        <childnode refid="32" relation="include">
+        <childnode refid="53" relation="include">
         </childnode>
-        <childnode refid="33" relation="include">
+        <childnode refid="96" relation="include">
         </childnode>
-        <childnode refid="34" relation="include">
-        </childnode>
-        <childnode refid="52" relation="include">
+        <childnode refid="15" relation="include">
         </childnode>
       </node>
       <node id="12">
@@ -682,99 +401,107 @@
         <childnode refid="14" relation="include">
         </childnode>
       </node>
-      <node id="64">
-        <label>boost/preprocessor/cat.hpp</label>
-      </node>
-      <node id="20">
-        <label>boost/preprocessor/seq/enum.hpp</label>
-      </node>
-      <node id="80">
-        <label>openssl/conf.h</label>
-      </node>
-      <node id="33">
-        <label>boost/container/flat_map.hpp</label>
-      </node>
-      <node id="94">
-        <label>fc/network/ip.hpp</label>
-        <link refid="ip_8hpp"/>
-        <childnode refid="68" relation="include">
+      <node id="15">
+        <label>fc/reflect/reflect.hpp</label>
+        <link refid="reflect_8hpp"/>
+        <childnode refid="16" relation="include">
         </childnode>
-        <childnode refid="52" relation="include">
+        <childnode refid="19" relation="include">
         </childnode>
-        <childnode refid="95" relation="include">
+        <childnode refid="20" relation="include">
         </childnode>
-        <childnode refid="15" relation="include">
+        <childnode refid="21" relation="include">
         </childnode>
-      </node>
-      <node id="52">
-        <label>fc/io/raw_fwd.hpp</label>
-        <link refid="raw__fwd_8hpp"/>
-        <childnode refid="3" relation="include">
+        <childnode refid="22" relation="include">
         </childnode>
-        <childnode refid="8" relation="include">
+        <childnode refid="23" relation="include">
         </childnode>
-        <childnode refid="32" relation="include">
+        <childnode refid="24" relation="include">
         </childnode>
-        <childnode refid="53" relation="include">
+        <childnode refid="10" relation="include">
         </childnode>
-        <childnode refid="54" relation="include">
+        <childnode refid="25" relation="include">
         </childnode>
-        <childnode refid="46" relation="include">
+        <childnode refid="26" relation="include">
         </childnode>
         <childnode refid="27" relation="include">
         </childnode>
+        <childnode refid="37" relation="include">
+        </childnode>
+      </node>
+      <node id="37">
+        <label>fc/reflect/typelist.hpp</label>
+        <link refid="typelist_8hpp"/>
+        <childnode refid="26" relation="include">
+        </childnode>
+        <childnode refid="38" relation="include">
+        </childnode>
+      </node>
+      <node id="27">
+        <label>fc/reflect/typename.hpp</label>
+        <link refid="typename_8hpp"/>
         <childnode refid="28" relation="include">
         </childnode>
-        <childnode refid="39" relation="include">
+        <childnode refid="29" relation="include">
+        </childnode>
+        <childnode refid="30" relation="include">
         </childnode>
         <childnode refid="31" relation="include">
         </childnode>
         <childnode refid="11" relation="include">
         </childnode>
-        <childnode refid="45" relation="include">
+        <childnode refid="32" relation="include">
         </childnode>
-        <childnode refid="44" relation="include">
+        <childnode refid="12" relation="include">
         </childnode>
-        <childnode refid="30" relation="include">
+        <childnode refid="16" relation="include">
+        </childnode>
+        <childnode refid="33" relation="include">
         </childnode>
       </node>
-      <node id="25">
-        <label>type_traits</label>
-      </node>
-      <node id="30">
-        <label>set</label>
-      </node>
-      <node id="69">
-        <label>fc/crypto/sha224.hpp</label>
-        <link refid="sha224_8hpp"/>
-        <childnode refid="3" relation="include">
+      <node id="88">
+        <label>fc/reflect/variant.hpp</label>
+        <link refid="reflect_2variant_8hpp"/>
+        <childnode refid="15" relation="include">
         </childnode>
-        <childnode refid="17" relation="include">
+        <childnode refid="42" relation="include">
         </childnode>
-        <childnode refid="52" relation="include">
+      </node>
+      <node id="55">
+        <label>fc/safe.hpp</label>
+        <link refid="safe_8hpp"/>
+        <childnode refid="6" relation="include">
         </childnode>
         <childnode refid="15" relation="include">
         </childnode>
-      </node>
-      <node id="5">
-        <label>algorithm</label>
-      </node>
-      <node id="58">
-        <label>graphene/net/message.hpp</label>
-        <link refid="message_8hpp"/>
-        <childnode refid="3" relation="include">
-        </childnode>
-        <childnode refid="59" relation="include">
-        </childnode>
-        <childnode refid="53" relation="include">
-        </childnode>
-        <childnode refid="94" relation="include">
-        </childnode>
-        <childnode refid="67" relation="include">
+        <childnode refid="56" relation="include">
         </childnode>
       </node>
-      <node id="82">
-        <label>openssl/ecdsa.h</label>
+      <node id="90">
+        <label>fc/static_variant.hpp</label>
+        <link refid="static__variant_8hpp"/>
+        <childnode refid="28" relation="include">
+        </childnode>
+        <childnode refid="38" relation="include">
+        </childnode>
+        <childnode refid="91" relation="include">
+        </childnode>
+        <childnode refid="92" relation="include">
+        </childnode>
+        <childnode refid="6" relation="include">
+        </childnode>
+      </node>
+      <node id="16">
+        <label>fc/string.hpp</label>
+        <link refid="string_8hpp"/>
+        <childnode refid="17" relation="include">
+        </childnode>
+        <childnode refid="12" relation="include">
+        </childnode>
+        <childnode refid="11" relation="include">
+        </childnode>
+        <childnode refid="18" relation="include">
+        </childnode>
       </node>
       <node id="9">
         <label>fc/time.hpp</label>
@@ -788,33 +515,313 @@
         <childnode refid="15" relation="include">
         </childnode>
       </node>
-      <node id="39">
-        <label>memory</label>
-      </node>
-      <node id="74">
-        <label>fc/crypto/bigint.hpp</label>
-        <link refid="bigint_8hpp"/>
-        <childnode refid="10" relation="include">
+      <node id="47">
+        <label>fc/uint128.hpp</label>
+        <link refid="uint128_8hpp"/>
+        <childnode refid="48" relation="include">
         </childnode>
-        <childnode refid="11" relation="include">
+      </node>
+      <node id="43">
+        <label>fc/variant.hpp</label>
+        <link refid="variant_8hpp"/>
+        <childnode refid="28" relation="include">
+        </childnode>
+        <childnode refid="44" relation="include">
+        </childnode>
+        <childnode refid="29" relation="include">
+        </childnode>
+        <childnode refid="30" relation="include">
+        </childnode>
+        <childnode refid="40" relation="include">
         </childnode>
         <childnode refid="31" relation="include">
         </childnode>
-      </node>
-      <node id="19">
-        <label>boost/preprocessor/seq/for_each.hpp</label>
-      </node>
-      <node id="95">
-        <label>fc/crypto/city.hpp</label>
-        <link refid="city_8hpp"/>
+        <childnode refid="45" relation="include">
+        </childnode>
         <childnode refid="46" relation="include">
         </childnode>
-        <childnode refid="96" relation="include">
+        <childnode refid="32" relation="include">
         </childnode>
-        <childnode refid="10" relation="include">
+        <childnode refid="25" relation="include">
         </childnode>
-        <childnode refid="14" relation="include">
+        <childnode refid="12" relation="include">
         </childnode>
+        <childnode refid="47" relation="include">
+        </childnode>
+        <childnode refid="33" relation="include">
+        </childnode>
+        <childnode refid="49" relation="include">
+        </childnode>
+        <childnode refid="3" relation="include">
+        </childnode>
+        <childnode refid="50" relation="include">
+        </childnode>
+        <childnode refid="15" relation="include">
+        </childnode>
+      </node>
+      <node id="42">
+        <label>fc/variant_object.hpp</label>
+        <link refid="variant__object_8hpp"/>
+        <childnode refid="43" relation="include">
+        </childnode>
+        <childnode refid="40" relation="include">
+        </childnode>
+      </node>
+      <node id="59">
+        <label>graphene/net/message.hpp</label>
+        <link refid="message_8hpp"/>
+        <childnode refid="3" relation="include">
+        </childnode>
+        <childnode refid="60" relation="include">
+        </childnode>
+        <childnode refid="54" relation="include">
+        </childnode>
+        <childnode refid="95" relation="include">
+        </childnode>
+        <childnode refid="67" relation="include">
+        </childnode>
+      </node>
+      <node id="1">
+        <label>libraries/net/message.cpp</label>
+        <link refid="message_8cpp"/>
+        <childnode refid="2" relation="include">
+        </childnode>
+        <childnode refid="59" relation="include">
+        </childnode>
+      </node>
+      <node id="94">
+        <label>graphene/protocol/config.hpp</label>
+        <link refid="protocol_2include_2graphene_2protocol_2config_8hpp"/>
+      </node>
+      <node id="93">
+        <label>graphene/protocol/object_id.hpp</label>
+        <link refid="object__id_8hpp"/>
+        <childnode refid="6" relation="include">
+        </childnode>
+        <childnode refid="54" relation="include">
+        </childnode>
+      </node>
+      <node id="60">
+        <label>graphene/protocol/types.hpp</label>
+        <link refid="protocol_2include_2graphene_2protocol_2types_8hpp"/>
+        <childnode refid="40" relation="include">
+        </childnode>
+        <childnode refid="32" relation="include">
+        </childnode>
+        <childnode refid="29" relation="include">
+        </childnode>
+        <childnode refid="18" relation="include">
+        </childnode>
+        <childnode refid="20" relation="include">
+        </childnode>
+        <childnode refid="61" relation="include">
+        </childnode>
+        <childnode refid="62" relation="include">
+        </childnode>
+        <childnode refid="21" relation="include">
+        </childnode>
+        <childnode refid="63" relation="include">
+        </childnode>
+        <childnode refid="64" relation="include">
+        </childnode>
+        <childnode refid="65" relation="include">
+        </childnode>
+        <childnode refid="33" relation="include">
+        </childnode>
+        <childnode refid="54" relation="include">
+        </childnode>
+        <childnode refid="66" relation="include">
+        </childnode>
+        <childnode refid="67" relation="include">
+        </childnode>
+        <childnode refid="69" relation="include">
+        </childnode>
+        <childnode refid="70" relation="include">
+        </childnode>
+        <childnode refid="71" relation="include">
+        </childnode>
+        <childnode refid="72" relation="include">
+        </childnode>
+        <childnode refid="73" relation="include">
+        </childnode>
+        <childnode refid="15" relation="include">
+        </childnode>
+        <childnode refid="88" relation="include">
+        </childnode>
+        <childnode refid="12" relation="include">
+        </childnode>
+        <childnode refid="55" relation="include">
+        </childnode>
+        <childnode refid="89" relation="include">
+        </childnode>
+        <childnode refid="16" relation="include">
+        </childnode>
+        <childnode refid="57" relation="include">
+        </childnode>
+        <childnode refid="53" relation="include">
+        </childnode>
+        <childnode refid="90" relation="include">
+        </childnode>
+        <childnode refid="93" relation="include">
+        </childnode>
+        <childnode refid="94" relation="include">
+        </childnode>
+      </node>
+      <node id="5">
+        <label>algorithm</label>
+      </node>
+      <node id="28">
+        <label>array</label>
+      </node>
+      <node id="13">
+        <label>assert.h</label>
+      </node>
+      <node id="34">
+        <label>boost/container/flat_map.hpp</label>
+      </node>
+      <node id="35">
+        <label>boost/container/flat_set.hpp</label>
+      </node>
+      <node id="3">
+        <label>boost/endian/buffers.hpp</label>
+      </node>
+      <node id="36">
+        <label>boost/interprocess/containers/vector.hpp</label>
+      </node>
+      <node id="19">
+        <label>boost/lexical_cast.hpp</label>
+      </node>
+      <node id="50">
+        <label>boost/multi_index_container_fwd.hpp</label>
+      </node>
+      <node id="48">
+        <label>boost/multiprecision/integer.hpp</label>
+      </node>
+      <node id="64">
+        <label>boost/preprocessor/cat.hpp</label>
+      </node>
+      <node id="51">
+        <label>boost/preprocessor/punctuation/paren.hpp</label>
+      </node>
+      <node id="62">
+        <label>boost/preprocessor/seq/elem.hpp</label>
+      </node>
+      <node id="21">
+        <label>boost/preprocessor/seq/enum.hpp</label>
+      </node>
+      <node id="20">
+        <label>boost/preprocessor/seq/for_each.hpp</label>
+      </node>
+      <node id="23">
+        <label>boost/preprocessor/seq/seq.hpp</label>
+      </node>
+      <node id="22">
+        <label>boost/preprocessor/seq/size.hpp</label>
+      </node>
+      <node id="61">
+        <label>boost/preprocessor/seq/transform.hpp</label>
+      </node>
+      <node id="24">
+        <label>boost/preprocessor/stringize.hpp</label>
+      </node>
+      <node id="63">
+        <label>boost/preprocessor/tuple/elem.hpp</label>
+      </node>
+      <node id="65">
+        <label>boost/rational.hpp</label>
+      </node>
+      <node id="44">
+        <label>cstddef</label>
+      </node>
+      <node id="18">
+        <label>cstdint</label>
+      </node>
+      <node id="68">
+        <label>cstring</label>
+      </node>
+      <node id="29">
+        <label>deque</label>
+      </node>
+      <node id="52">
+        <label>exception</label>
+      </node>
+      <node id="38">
+        <label>functional</label>
+      </node>
+      <node id="56">
+        <label>limits</label>
+      </node>
+      <node id="30">
+        <label>map</label>
+      </node>
+      <node id="40">
+        <label>memory</label>
+      </node>
+      <node id="81">
+        <label>openssl/conf.h</label>
+      </node>
+      <node id="78">
+        <label>openssl/crypto.h</label>
+      </node>
+      <node id="79">
+        <label>openssl/dh.h</label>
+      </node>
+      <node id="77">
+        <label>openssl/ec.h</label>
+      </node>
+      <node id="84">
+        <label>openssl/ecdh.h</label>
+      </node>
+      <node id="83">
+        <label>openssl/ecdsa.h</label>
+      </node>
+      <node id="82">
+        <label>openssl/err.h</label>
+      </node>
+      <node id="80">
+        <label>openssl/evp.h</label>
+      </node>
+      <node id="86">
+        <label>openssl/obj_mac.h</label>
+      </node>
+      <node id="85">
+        <label>openssl/sha.h</label>
+      </node>
+      <node id="31">
+        <label>set</label>
+      </node>
+      <node id="91">
+        <label>stdexcept</label>
+      </node>
+      <node id="10">
+        <label>stdint.h</label>
+      </node>
+      <node id="97">
+        <label>stdlib.h</label>
+      </node>
+      <node id="11">
+        <label>string</label>
+      </node>
+      <node id="25">
+        <label>string.h</label>
+      </node>
+      <node id="26">
+        <label>type_traits</label>
+      </node>
+      <node id="92">
+        <label>typeinfo</label>
+      </node>
+      <node id="45">
+        <label>unordered_map</label>
+      </node>
+      <node id="46">
+        <label>unordered_set</label>
+      </node>
+      <node id="14">
+        <label>utility</label>
+      </node>
+      <node id="32">
+        <label>vector</label>
       </node>
     </incdepgraph>
     <briefdescription>

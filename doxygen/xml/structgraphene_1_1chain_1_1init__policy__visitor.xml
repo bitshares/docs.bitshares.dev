@@ -1,13 +1,14 @@
 <?xml version='1.0' encoding='UTF-8' standalone='no'?>
-<doxygen xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="compound.xsd" version="1.8.17">
+<doxygen xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="compound.xsd" version="1.9.8" xml:lang="en-US">
   <compounddef id="structgraphene_1_1chain_1_1init__policy__visitor" kind="struct" language="C++" prot="public">
     <compoundname>graphene::chain::init_policy_visitor</compoundname>
-      <sectiondef kind="public-type">
+    <sectiondef kind="public-type">
       <memberdef kind="typedef" id="structgraphene_1_1chain_1_1init__policy__visitor_1a45f589224ca6b77de23278ab62b0d83e" prot="public" static="no">
         <type>void</type>
         <definition>typedef void graphene::chain::init_policy_visitor::result_type</definition>
         <argsstring></argsstring>
         <name>result_type</name>
+        <qualifiedname>graphene::chain::init_policy_visitor::result_type</qualifiedname>
         <briefdescription>
         </briefdescription>
         <detaileddescription>
@@ -16,13 +17,14 @@
         </inbodydescription>
         <location file="libraries/chain/vesting_balance_evaluator.cpp" line="59" column="17" bodyfile="libraries/chain/vesting_balance_evaluator.cpp" bodystart="59" bodyend="-1"/>
       </memberdef>
-      </sectiondef>
-      <sectiondef kind="public-attrib">
+    </sectiondef>
+    <sectiondef kind="public-attrib">
       <memberdef kind="variable" id="structgraphene_1_1chain_1_1init__policy__visitor_1a11bc927558e8ccdb76fc2595d84c08ad" prot="public" static="no" mutable="no">
         <type><ref refid="namespacegraphene_1_1chain_1ada5fee9165e8f378bf91976a523747c2" kindref="member">vesting_policy</ref> &amp;</type>
         <definition>vesting_policy&amp; graphene::chain::init_policy_visitor::p</definition>
         <argsstring></argsstring>
         <name>p</name>
+        <qualifiedname>graphene::chain::init_policy_visitor::p</qualifiedname>
         <briefdescription>
         </briefdescription>
         <detaileddescription>
@@ -36,6 +38,7 @@
         <definition>share_type graphene::chain::init_policy_visitor::init_balance</definition>
         <argsstring></argsstring>
         <name>init_balance</name>
+        <qualifiedname>graphene::chain::init_policy_visitor::init_balance</qualifiedname>
         <briefdescription>
         </briefdescription>
         <detaileddescription>
@@ -49,6 +52,7 @@
         <definition>fc::time_point_sec graphene::chain::init_policy_visitor::now</definition>
         <argsstring></argsstring>
         <name>now</name>
+        <qualifiedname>graphene::chain::init_policy_visitor::now</qualifiedname>
         <briefdescription>
         </briefdescription>
         <detaileddescription>
@@ -57,13 +61,14 @@
         </inbodydescription>
         <location file="libraries/chain/vesting_balance_evaluator.cpp" line="67" column="23" bodyfile="libraries/chain/vesting_balance_evaluator.cpp" bodystart="67" bodyend="-1"/>
       </memberdef>
-      </sectiondef>
-      <sectiondef kind="public-func">
+    </sectiondef>
+    <sectiondef kind="public-func">
       <memberdef kind="function" id="structgraphene_1_1chain_1_1init__policy__visitor_1aaafac27796b61c653366178740bf378a" prot="public" static="no" const="no" explicit="no" inline="yes" virt="non-virtual">
         <type></type>
         <definition>graphene::chain::init_policy_visitor::init_policy_visitor</definition>
         <argsstring>(vesting_policy &amp;po, const share_type &amp;begin_balance, const fc::time_point_sec &amp;n)</argsstring>
         <name>init_policy_visitor</name>
+        <qualifiedname>graphene::chain::init_policy_visitor::init_policy_visitor</qualifiedname>
         <param>
           <type><ref refid="namespacegraphene_1_1chain_1ada5fee9165e8f378bf91976a523747c2" kindref="member">vesting_policy</ref> &amp;</type>
           <declname>po</declname>
@@ -89,6 +94,7 @@
         <definition>void graphene::chain::init_policy_visitor::operator()</definition>
         <argsstring>(const linear_vesting_policy_initializer &amp;i) const</argsstring>
         <name>operator()</name>
+        <qualifiedname>graphene::chain::init_policy_visitor::operator()</qualifiedname>
         <param>
           <type>const <ref refid="structgraphene_1_1protocol_1_1linear__vesting__policy__initializer" kindref="compound">linear_vesting_policy_initializer</ref> &amp;</type>
           <declname>i</declname>
@@ -106,6 +112,7 @@
         <definition>void graphene::chain::init_policy_visitor::operator()</definition>
         <argsstring>(const cdd_vesting_policy_initializer &amp;i) const</argsstring>
         <name>operator()</name>
+        <qualifiedname>graphene::chain::init_policy_visitor::operator()</qualifiedname>
         <param>
           <type>const <ref refid="structgraphene_1_1protocol_1_1cdd__vesting__policy__initializer" kindref="compound">cdd_vesting_policy_initializer</ref> &amp;</type>
           <declname>i</declname>
@@ -123,6 +130,7 @@
         <definition>void graphene::chain::init_policy_visitor::operator()</definition>
         <argsstring>(const instant_vesting_policy_initializer &amp;i) const</argsstring>
         <name>operator()</name>
+        <qualifiedname>graphene::chain::init_policy_visitor::operator()</qualifiedname>
         <param>
           <type>const <ref refid="structgraphene_1_1protocol_1_1instant__vesting__policy__initializer" kindref="compound">instant_vesting_policy_initializer</ref> &amp;</type>
           <declname>i</declname>
@@ -135,52 +143,52 @@
         </inbodydescription>
         <location file="libraries/chain/vesting_balance_evaluator.cpp" line="89" column="9" bodyfile="libraries/chain/vesting_balance_evaluator.cpp" bodystart="89" bodyend="92"/>
       </memberdef>
-      </sectiondef>
+    </sectiondef>
     <briefdescription>
     </briefdescription>
     <detaileddescription>
     </detaileddescription>
     <collaborationgraph>
-      <node id="6">
-        <label>fc::safe_base&lt; int64_t &gt;</label>
+      <node id="3">
+        <label>fc::impl::dynamic_storage</label>
+        <link refid="classfc_1_1impl_1_1dynamic__storage"/>
+      </node>
+      <node id="5">
+        <label>fc::safe_base&lt; T, &gt;</label>
         <link refid="structfc_1_1safe__base"/>
       </node>
-      <node id="3">
+      <node id="2">
         <label>fc::static_variant&lt; Types &gt;</label>
         <link refid="classfc_1_1static__variant"/>
-        <childnode refid="4" relation="usage">
+        <childnode refid="3" relation="usage">
           <edgelabel>storage</edgelabel>
         </childnode>
       </node>
-      <node id="5">
-        <label>fc::safe&lt; int64_t &gt;</label>
-        <link refid="structfc_1_1safe"/>
-        <childnode refid="6" relation="public-inheritance">
-        </childnode>
+      <node id="6">
+        <label>fc::time_point_sec</label>
+        <link refid="classfc_1_1time__point__sec"/>
       </node>
       <node id="1">
         <label>graphene::chain::init_policy_visitor</label>
         <link refid="structgraphene_1_1chain_1_1init__policy__visitor"/>
         <childnode refid="2" relation="usage">
-          <edgelabel>now</edgelabel>
-        </childnode>
-        <childnode refid="3" relation="usage">
           <edgelabel>p</edgelabel>
         </childnode>
-        <childnode refid="5" relation="usage">
+        <childnode refid="4" relation="usage">
           <edgelabel>init_balance</edgelabel>
         </childnode>
-      </node>
-      <node id="2">
-        <label>fc::time_point_sec</label>
-        <link refid="classfc_1_1time__point__sec"/>
+        <childnode refid="6" relation="usage">
+          <edgelabel>now</edgelabel>
+        </childnode>
       </node>
       <node id="4">
-        <label>fc::impl::dynamic_storage</label>
-        <link refid="classfc_1_1impl_1_1dynamic__storage"/>
+        <label>fc::safe&lt; int64_t &gt;</label>
+        <link refid="structfc_1_1safe"/>
+        <childnode refid="5" relation="public-inheritance">
+        </childnode>
       </node>
     </collaborationgraph>
-    <location file="libraries/chain/vesting_balance_evaluator.cpp" line="58" column="1" bodyfile="libraries/chain/vesting_balance_evaluator.cpp" bodystart="57" bodyend="94"/>
+    <location file="libraries/chain/vesting_balance_evaluator.cpp" line="57" column="1" bodyfile="libraries/chain/vesting_balance_evaluator.cpp" bodystart="58" bodyend="94"/>
     <listofallmembers>
       <member refid="structgraphene_1_1chain_1_1init__policy__visitor_1ae3cffc89dc76e0c36726f96212ac0677" prot="public" virt="non-virtual"><scope>graphene::chain::init_policy_visitor</scope><name>init_balance</name></member>
       <member refid="structgraphene_1_1chain_1_1init__policy__visitor_1aaafac27796b61c653366178740bf378a" prot="public" virt="non-virtual"><scope>graphene::chain::init_policy_visitor</scope><name>init_policy_visitor</name></member>

@@ -1,0 +1,77 @@
+<?xml version='1.0' encoding='UTF-8' standalone='no'?>
+<doxygen xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="compound.xsd" version="1.9.8" xml:lang="en-US">
+  <compounddef id="structgraphene_1_1utilities_1_1detail_1_1curl__wrapper_1_1http__response" kind="struct" language="C++" prot="public">
+    <compoundname>graphene::utilities::detail::curl_wrapper::http_response</compoundname>
+    <sectiondef kind="public-attrib">
+      <memberdef kind="variable" id="structgraphene_1_1utilities_1_1detail_1_1curl__wrapper_1_1http__response_1a26a16abd7c2a725adf14d789f96f8ca8" prot="public" static="no" mutable="no">
+        <type>uint16_t</type>
+        <definition>uint16_t graphene::utilities::detail::curl_wrapper::http_response::code</definition>
+        <argsstring></argsstring>
+        <name>code</name>
+        <qualifiedname>graphene::utilities::detail::curl_wrapper::http_response::code</qualifiedname>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="libraries/utilities/elasticsearch.cpp" line="69" column="19" bodyfile="libraries/utilities/elasticsearch.cpp" bodystart="69" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="variable" id="structgraphene_1_1utilities_1_1detail_1_1curl__wrapper_1_1http__response_1ab2d96e8fb40311d86b903ed08c8999b2" prot="public" static="no" mutable="no">
+        <type>std::string</type>
+        <definition>std::string graphene::utilities::detail::curl_wrapper::http_response::content</definition>
+        <argsstring></argsstring>
+        <name>content</name>
+        <qualifiedname>graphene::utilities::detail::curl_wrapper::http_response::content</qualifiedname>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="libraries/utilities/elasticsearch.cpp" line="70" column="19" bodyfile="libraries/utilities/elasticsearch.cpp" bodystart="70" bodyend="-1"/>
+      </memberdef>
+    </sectiondef>
+    <sectiondef kind="public-func">
+      <memberdef kind="function" id="structgraphene_1_1utilities_1_1detail_1_1curl__wrapper_1_1http__response_1a6ff47ea166a990a2c3f4661b27b84a84" prot="public" static="no" const="yes" explicit="no" inline="no" virt="non-virtual">
+        <type>bool</type>
+        <definition>bool graphene::utilities::detail::curl_wrapper::http_response::is_200</definition>
+        <argsstring>() const</argsstring>
+        <name>is_200</name>
+        <qualifiedname>graphene::utilities::detail::curl_wrapper::http_response::is_200</qualifiedname>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+<para><simplesect kind="return"><para>if <ref refid="structgraphene_1_1utilities_1_1detail_1_1curl__wrapper_1_1http__response_1a26a16abd7c2a725adf14d789f96f8ca8" kindref="member">code</ref> is 200 </para>
+</simplesect>
+</para>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="libraries/utilities/elasticsearch.cpp" line="71" column="12" bodyfile="libraries/utilities/elasticsearch.cpp" bodystart="133" bodyend="136"/>
+      </memberdef>
+    </sectiondef>
+    <briefdescription>
+    </briefdescription>
+    <detaileddescription>
+    </detaileddescription>
+    <collaborationgraph>
+      <node id="1">
+        <label>graphene::utilities::detail::curl_wrapper::http_response</label>
+        <link refid="structgraphene_1_1utilities_1_1detail_1_1curl__wrapper_1_1http__response"/>
+        <childnode refid="2" relation="usage">
+          <edgelabel>content</edgelabel>
+        </childnode>
+      </node>
+      <node id="2">
+        <label>string</label>
+      </node>
+    </collaborationgraph>
+    <location file="libraries/utilities/elasticsearch.cpp" line="67" column="4" bodyfile="libraries/utilities/elasticsearch.cpp" bodystart="68" bodyend="72"/>
+    <listofallmembers>
+      <member refid="structgraphene_1_1utilities_1_1detail_1_1curl__wrapper_1_1http__response_1a26a16abd7c2a725adf14d789f96f8ca8" prot="public" virt="non-virtual"><scope>graphene::utilities::detail::curl_wrapper::http_response</scope><name>code</name></member>
+      <member refid="structgraphene_1_1utilities_1_1detail_1_1curl__wrapper_1_1http__response_1ab2d96e8fb40311d86b903ed08c8999b2" prot="public" virt="non-virtual"><scope>graphene::utilities::detail::curl_wrapper::http_response</scope><name>content</name></member>
+      <member refid="structgraphene_1_1utilities_1_1detail_1_1curl__wrapper_1_1http__response_1a6ff47ea166a990a2c3f4661b27b84a84" prot="public" virt="non-virtual"><scope>graphene::utilities::detail::curl_wrapper::http_response</scope><name>is_200</name></member>
+    </listofallmembers>
+  </compounddef>
+</doxygen>

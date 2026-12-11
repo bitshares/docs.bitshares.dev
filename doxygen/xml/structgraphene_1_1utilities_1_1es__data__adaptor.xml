@@ -1,12 +1,13 @@
 <?xml version='1.0' encoding='UTF-8' standalone='no'?>
-<doxygen xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="compound.xsd" version="1.8.17">
+<doxygen xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="compound.xsd" version="1.9.8" xml:lang="en-US">
   <compounddef id="structgraphene_1_1utilities_1_1es__data__adaptor" kind="struct" language="C++" prot="public">
     <compoundname>graphene::utilities::es_data_adaptor</compoundname>
     <includes refid="elasticsearch_8hpp" local="no">elasticsearch.hpp</includes>
-      <sectiondef kind="public-type">
+    <sectiondef kind="public-type">
       <memberdef kind="enum" id="structgraphene_1_1utilities_1_1es__data__adaptor_1a0c2ec1d57ee9e6a3ac12fd6c623ecb0c" prot="public" static="no" strong="yes">
         <type></type>
         <name>data_type</name>
+        <qualifiedname>graphene::utilities::es_data_adaptor::data_type</qualifiedname>
         <enumvalue id="structgraphene_1_1utilities_1_1es__data__adaptor_1a0c2ec1d57ee9e6a3ac12fd6c623ecb0cac98d625a99221b6d3fbd8de122a5826d" prot="public">
           <name>static_variant_type</name>
           <briefdescription>
@@ -34,15 +35,16 @@
         </detaileddescription>
         <inbodydescription>
         </inbodydescription>
-        <location file="libraries/utilities/include/graphene/utilities/elasticsearch.hpp" line="122" column="1" bodyfile="libraries/utilities/include/graphene/utilities/elasticsearch.hpp" bodystart="121" bodyend="126"/>
+        <location file="libraries/utilities/include/graphene/utilities/elasticsearch.hpp" line="61" column="4" bodyfile="libraries/utilities/include/graphene/utilities/elasticsearch.hpp" bodystart="62" bodyend="66"/>
       </memberdef>
-      </sectiondef>
-      <sectiondef kind="public-static-func">
+    </sectiondef>
+    <sectiondef kind="public-static-func">
       <memberdef kind="function" id="structgraphene_1_1utilities_1_1es__data__adaptor_1a981ba933d854b1f66a05ab941a5ded34" prot="public" static="yes" const="no" explicit="no" inline="no" virt="non-virtual">
         <type><ref refid="classfc_1_1variant" kindref="compound">fc::variant</ref></type>
         <definition>fc::variant graphene::utilities::es_data_adaptor::adapt</definition>
         <argsstring>(const fc::variant_object &amp;op, uint16_t max_depth)</argsstring>
         <name>adapt</name>
+        <qualifiedname>graphene::utilities::es_data_adaptor::adapt</qualifiedname>
         <param>
           <type>const <ref refid="classfc_1_1variant__object" kindref="compound">fc::variant_object</ref> &amp;</type>
           <declname>op</declname>
@@ -57,13 +59,14 @@
         </detaileddescription>
         <inbodydescription>
         </inbodydescription>
-        <location file="libraries/utilities/include/graphene/utilities/elasticsearch.hpp" line="128" column="23" bodyfile="libraries/utilities/elasticsearch.cpp" bodystart="264" bodyend="382"/>
+        <location file="libraries/utilities/include/graphene/utilities/elasticsearch.hpp" line="68" column="23" bodyfile="libraries/utilities/elasticsearch.cpp" bodystart="340" bodyend="458"/>
       </memberdef>
       <memberdef kind="function" id="structgraphene_1_1utilities_1_1es__data__adaptor_1a45ce023d7b537863871f0201eb1f94f0" prot="public" static="yes" const="no" explicit="no" inline="no" virt="non-virtual">
         <type><ref refid="classfc_1_1variant" kindref="compound">fc::variant</ref></type>
         <definition>fc::variant graphene::utilities::es_data_adaptor::adapt</definition>
         <argsstring>(const fc::variants &amp;v, data_type type, uint16_t max_depth)</argsstring>
         <name>adapt</name>
+        <qualifiedname>graphene::utilities::es_data_adaptor::adapt</qualifiedname>
         <param>
           <type>const <ref refid="namespacefc_1a2e5e6bdb302dfb79e684336f3fbbd8bc" kindref="member">fc::variants</ref> &amp;</type>
           <declname>v</declname>
@@ -82,13 +85,14 @@
         </detaileddescription>
         <inbodydescription>
         </inbodydescription>
-        <location file="libraries/utilities/include/graphene/utilities/elasticsearch.hpp" line="130" column="23" bodyfile="libraries/utilities/elasticsearch.cpp" bodystart="384" bodyend="410"/>
+        <location file="libraries/utilities/include/graphene/utilities/elasticsearch.hpp" line="70" column="23" bodyfile="libraries/utilities/elasticsearch.cpp" bodystart="460" bodyend="486"/>
       </memberdef>
       <memberdef kind="function" id="structgraphene_1_1utilities_1_1es__data__adaptor_1a9e1e52e589c715eb892b35dfb6736ef9" prot="public" static="yes" const="no" explicit="no" inline="no" virt="non-virtual">
         <type><ref refid="classfc_1_1variant" kindref="compound">fc::variant</ref></type>
         <definition>fc::variant graphene::utilities::es_data_adaptor::adapt_map_item</definition>
         <argsstring>(const fc::variants &amp;v, uint16_t max_depth)</argsstring>
         <name>adapt_map_item</name>
+        <qualifiedname>graphene::utilities::es_data_adaptor::adapt_map_item</qualifiedname>
         <param>
           <type>const <ref refid="namespacefc_1a2e5e6bdb302dfb79e684336f3fbbd8bc" kindref="member">fc::variants</ref> &amp;</type>
           <declname>v</declname>
@@ -103,13 +107,14 @@
         </detaileddescription>
         <inbodydescription>
         </inbodydescription>
-        <location file="libraries/utilities/include/graphene/utilities/elasticsearch.hpp" line="132" column="23" bodyfile="libraries/utilities/elasticsearch.cpp" bodystart="431" bodyend="449"/>
+        <location file="libraries/utilities/include/graphene/utilities/elasticsearch.hpp" line="72" column="23" bodyfile="libraries/utilities/elasticsearch.cpp" bodystart="507" bodyend="525"/>
       </memberdef>
       <memberdef kind="function" id="structgraphene_1_1utilities_1_1es__data__adaptor_1acdcdba89895378b4b723b84debb0efd4" prot="public" static="yes" const="no" explicit="no" inline="no" virt="non-virtual">
         <type><ref refid="classfc_1_1variant" kindref="compound">fc::variant</ref></type>
         <definition>fc::variant graphene::utilities::es_data_adaptor::adapt_static_variant</definition>
         <argsstring>(const fc::variants &amp;v, uint16_t max_depth)</argsstring>
         <name>adapt_static_variant</name>
+        <qualifiedname>graphene::utilities::es_data_adaptor::adapt_static_variant</qualifiedname>
         <param>
           <type>const <ref refid="namespacefc_1a2e5e6bdb302dfb79e684336f3fbbd8bc" kindref="member">fc::variants</ref> &amp;</type>
           <declname>v</declname>
@@ -124,13 +129,14 @@
         </detaileddescription>
         <inbodydescription>
         </inbodydescription>
-        <location file="libraries/utilities/include/graphene/utilities/elasticsearch.hpp" line="134" column="23" bodyfile="libraries/utilities/elasticsearch.cpp" bodystart="451" bodyend="469"/>
+        <location file="libraries/utilities/include/graphene/utilities/elasticsearch.hpp" line="74" column="23" bodyfile="libraries/utilities/elasticsearch.cpp" bodystart="527" bodyend="545"/>
       </memberdef>
       <memberdef kind="function" id="structgraphene_1_1utilities_1_1es__data__adaptor_1abb5ffaae181fc1b12b0002ea9e5e5509" prot="public" static="yes" const="no" explicit="no" inline="no" virt="non-virtual">
         <type>void</type>
         <definition>void graphene::utilities::es_data_adaptor::in_situ_adapt</definition>
         <argsstring>(fc::variants &amp;v, uint16_t max_depth)</argsstring>
         <name>in_situ_adapt</name>
+        <qualifiedname>graphene::utilities::es_data_adaptor::in_situ_adapt</qualifiedname>
         <param>
           <type><ref refid="namespacefc_1a2e5e6bdb302dfb79e684336f3fbbd8bc" kindref="member">fc::variants</ref> &amp;</type>
           <declname>v</declname>
@@ -146,13 +152,14 @@
         </detaileddescription>
         <inbodydescription>
         </inbodydescription>
-        <location file="libraries/utilities/include/graphene/utilities/elasticsearch.hpp" line="137" column="16" bodyfile="libraries/utilities/elasticsearch.cpp" bodystart="471" bodyend="482"/>
+        <location file="libraries/utilities/include/graphene/utilities/elasticsearch.hpp" line="77" column="16" bodyfile="libraries/utilities/elasticsearch.cpp" bodystart="547" bodyend="558"/>
       </memberdef>
       <memberdef kind="function" id="structgraphene_1_1utilities_1_1es__data__adaptor_1a711f8d711ade6171b675a838e9c8c0df" prot="public" static="yes" const="no" explicit="no" inline="no" virt="non-virtual">
         <type>void</type>
         <definition>void graphene::utilities::es_data_adaptor::extract_data_from_variant</definition>
         <argsstring>(const fc::variant &amp;v, fc::mutable_variant_object &amp;mv, const std::string &amp;prefix, uint16_t max_depth)</argsstring>
         <name>extract_data_from_variant</name>
+        <qualifiedname>graphene::utilities::es_data_adaptor::extract_data_from_variant</qualifiedname>
         <param>
           <type>const <ref refid="classfc_1_1variant" kindref="compound">fc::variant</ref> &amp;</type>
           <declname>v</declname>
@@ -176,14 +183,14 @@
         </detaileddescription>
         <inbodydescription>
         </inbodydescription>
-        <location file="libraries/utilities/include/graphene/utilities/elasticsearch.hpp" line="140" column="16" bodyfile="libraries/utilities/elasticsearch.cpp" bodystart="412" bodyend="429"/>
+        <location file="libraries/utilities/include/graphene/utilities/elasticsearch.hpp" line="80" column="16" bodyfile="libraries/utilities/elasticsearch.cpp" bodystart="488" bodyend="505"/>
       </memberdef>
-      </sectiondef>
+    </sectiondef>
     <briefdescription>
     </briefdescription>
     <detaileddescription>
     </detaileddescription>
-    <location file="libraries/utilities/include/graphene/utilities/elasticsearch.hpp" line="120" column="1" bodyfile="libraries/utilities/include/graphene/utilities/elasticsearch.hpp" bodystart="119" bodyend="145"/>
+    <location file="libraries/utilities/include/graphene/utilities/elasticsearch.hpp" line="59" column="1" bodyfile="libraries/utilities/include/graphene/utilities/elasticsearch.hpp" bodystart="60" bodyend="85"/>
     <listofallmembers>
       <member refid="structgraphene_1_1utilities_1_1es__data__adaptor_1a981ba933d854b1f66a05ab941a5ded34" prot="public" virt="non-virtual"><scope>graphene::utilities::es_data_adaptor</scope><name>adapt</name></member>
       <member refid="structgraphene_1_1utilities_1_1es__data__adaptor_1a45ce023d7b537863871f0201eb1f94f0" prot="public" virt="non-virtual"><scope>graphene::utilities::es_data_adaptor</scope><name>adapt</name></member>

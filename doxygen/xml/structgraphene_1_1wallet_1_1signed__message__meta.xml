@@ -1,80 +1,98 @@
 <?xml version='1.0' encoding='UTF-8' standalone='no'?>
-<doxygen xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="compound.xsd" version="1.8.17">
+<doxygen xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="compound.xsd" version="1.9.8" xml:lang="en-US">
   <compounddef id="structgraphene_1_1wallet_1_1signed__message__meta" kind="struct" language="C++" prot="public">
     <compoundname>graphene::wallet::signed_message_meta</compoundname>
     <includes refid="wallet__structs_8hpp" local="no">wallet_structs.hpp</includes>
-      <sectiondef kind="public-attrib">
+    <sectiondef kind="public-attrib">
       <memberdef kind="variable" id="structgraphene_1_1wallet_1_1signed__message__meta_1afa2eaf19975675ddf5ea8956feea2708" prot="public" static="no" mutable="no">
         <type>string</type>
         <definition>string graphene::wallet::signed_message_meta::account</definition>
         <argsstring></argsstring>
         <name>account</name>
+        <qualifiedname>graphene::wallet::signed_message_meta::account</qualifiedname>
         <briefdescription>
         </briefdescription>
         <detaileddescription>
         </detaileddescription>
         <inbodydescription>
         </inbodydescription>
-        <location file="libraries/wallet/include/graphene/wallet/wallet_structs.hpp" line="254" column="11" bodyfile="libraries/wallet/include/graphene/wallet/wallet_structs.hpp" bodystart="254" bodyend="-1"/>
+        <location file="libraries/wallet/include/graphene/wallet/wallet_structs.hpp" line="253" column="11" bodyfile="libraries/wallet/include/graphene/wallet/wallet_structs.hpp" bodystart="253" bodyend="-1"/>
       </memberdef>
       <memberdef kind="variable" id="structgraphene_1_1wallet_1_1signed__message__meta_1ab81cb93b9e2576ba8fe222cfcd0122b0" prot="public" static="no" mutable="no">
         <type><ref refid="structgraphene_1_1protocol_1_1public__key__type" kindref="compound">public_key_type</ref></type>
         <definition>public_key_type graphene::wallet::signed_message_meta::memo_key</definition>
         <argsstring></argsstring>
         <name>memo_key</name>
+        <qualifiedname>graphene::wallet::signed_message_meta::memo_key</qualifiedname>
         <briefdescription>
         </briefdescription>
         <detaileddescription>
         </detaileddescription>
         <inbodydescription>
         </inbodydescription>
-        <location file="libraries/wallet/include/graphene/wallet/wallet_structs.hpp" line="255" column="20" bodyfile="libraries/wallet/include/graphene/wallet/wallet_structs.hpp" bodystart="255" bodyend="-1"/>
+        <location file="libraries/wallet/include/graphene/wallet/wallet_structs.hpp" line="254" column="20" bodyfile="libraries/wallet/include/graphene/wallet/wallet_structs.hpp" bodystart="254" bodyend="-1"/>
       </memberdef>
       <memberdef kind="variable" id="structgraphene_1_1wallet_1_1signed__message__meta_1ab53220a6ce01310c3245ba7e7dc47df9" prot="public" static="no" mutable="no">
         <type>uint32_t</type>
         <definition>uint32_t graphene::wallet::signed_message_meta::block</definition>
         <argsstring></argsstring>
         <name>block</name>
+        <qualifiedname>graphene::wallet::signed_message_meta::block</qualifiedname>
         <briefdescription>
         </briefdescription>
         <detaileddescription>
         </detaileddescription>
         <inbodydescription>
         </inbodydescription>
-        <location file="libraries/wallet/include/graphene/wallet/wallet_structs.hpp" line="256" column="13" bodyfile="libraries/wallet/include/graphene/wallet/wallet_structs.hpp" bodystart="256" bodyend="-1"/>
+        <location file="libraries/wallet/include/graphene/wallet/wallet_structs.hpp" line="255" column="13" bodyfile="libraries/wallet/include/graphene/wallet/wallet_structs.hpp" bodystart="255" bodyend="-1"/>
       </memberdef>
       <memberdef kind="variable" id="structgraphene_1_1wallet_1_1signed__message__meta_1a174dcc8c93a9791b90b45f9bae72fcae" prot="public" static="no" mutable="no">
         <type>string</type>
         <definition>string graphene::wallet::signed_message_meta::time</definition>
         <argsstring></argsstring>
         <name>time</name>
+        <qualifiedname>graphene::wallet::signed_message_meta::time</qualifiedname>
         <briefdescription>
         </briefdescription>
         <detaileddescription>
         </detaileddescription>
         <inbodydescription>
         </inbodydescription>
-        <location file="libraries/wallet/include/graphene/wallet/wallet_structs.hpp" line="257" column="11" bodyfile="libraries/wallet/include/graphene/wallet/wallet_structs.hpp" bodystart="257" bodyend="-1"/>
+        <location file="libraries/wallet/include/graphene/wallet/wallet_structs.hpp" line="256" column="11" bodyfile="libraries/wallet/include/graphene/wallet/wallet_structs.hpp" bodystart="256" bodyend="-1"/>
       </memberdef>
-      </sectiondef>
+    </sectiondef>
     <briefdescription>
     </briefdescription>
     <detaileddescription>
     </detaileddescription>
     <collaborationgraph>
-      <node id="2">
-        <label>string</label>
+      <node id="3">
+        <label>graphene::protocol::public_key_type</label>
+        <link refid="structgraphene_1_1protocol_1_1public__key__type"/>
+        <childnode refid="4" relation="usage">
+          <edgelabel>key_data</edgelabel>
+        </childnode>
       </node>
       <node id="1">
         <label>graphene::wallet::signed_message_meta</label>
         <link refid="structgraphene_1_1wallet_1_1signed__message__meta"/>
         <childnode refid="2" relation="usage">
-          <edgelabel>time</edgelabel>
           <edgelabel>account</edgelabel>
+          <edgelabel>time</edgelabel>
+        </childnode>
+        <childnode refid="3" relation="usage">
+          <edgelabel>memo_key</edgelabel>
         </childnode>
       </node>
+      <node id="2">
+        <label>string</label>
+      </node>
+      <node id="4">
+        <label>fc::zero_initialized_array&lt; unsigned char, 33 &gt;</label>
+        <link refid="classfc_1_1zero__initialized__array"/>
+      </node>
     </collaborationgraph>
-    <location file="libraries/wallet/include/graphene/wallet/wallet_structs.hpp" line="253" column="26" bodyfile="libraries/wallet/include/graphene/wallet/wallet_structs.hpp" bodystart="253" bodyend="258"/>
+    <location file="libraries/wallet/include/graphene/wallet/wallet_structs.hpp" line="252" column="1" bodyfile="libraries/wallet/include/graphene/wallet/wallet_structs.hpp" bodystart="252" bodyend="257"/>
     <listofallmembers>
       <member refid="structgraphene_1_1wallet_1_1signed__message__meta_1afa2eaf19975675ddf5ea8956feea2708" prot="public" virt="non-virtual"><scope>graphene::wallet::signed_message_meta</scope><name>account</name></member>
       <member refid="structgraphene_1_1wallet_1_1signed__message__meta_1ab53220a6ce01310c3245ba7e7dc47df9" prot="public" virt="non-virtual"><scope>graphene::wallet::signed_message_meta</scope><name>block</name></member>

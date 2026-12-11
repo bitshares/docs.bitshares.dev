@@ -1,14 +1,15 @@
 <?xml version='1.0' encoding='UTF-8' standalone='no'?>
-<doxygen xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="compound.xsd" version="1.8.17">
+<doxygen xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="compound.xsd" version="1.9.8" xml:lang="en-US">
   <compounddef id="classfc_1_1ifstream" kind="class" language="C++" prot="public">
     <compoundname>fc::ifstream</compoundname>
     <basecompoundref refid="classfc_1_1istream" prot="public" virt="virtual">fc::istream</basecompoundref>
     <includes refid="fstream_8hpp" local="no">fstream.hpp</includes>
     <innerclass refid="classfc_1_1ifstream_1_1impl" prot="public">fc::ifstream::impl</innerclass>
-      <sectiondef kind="public-type">
+    <sectiondef kind="public-type">
       <memberdef kind="enum" id="classfc_1_1ifstream_1a1cd4c01627c310f9d3710f81e38bf4ea" prot="public" static="no" strong="no">
         <type></type>
         <name>mode</name>
+        <qualifiedname>fc::ifstream::mode</qualifiedname>
         <enumvalue id="classfc_1_1ifstream_1a1cd4c01627c310f9d3710f81e38bf4eaab3d7c75f091f9b1b9fb3a2e48b417e84" prot="public">
           <name>in</name>
           <briefdescription>
@@ -29,11 +30,12 @@
         </detaileddescription>
         <inbodydescription>
         </inbodydescription>
-        <location file="libraries/fc/include/fc/io/fstream.hpp" line="29" column="16" bodyfile="libraries/fc/include/fc/io/fstream.hpp" bodystart="29" bodyend="29"/>
+        <location file="libraries/fc/include/fc/io/fstream.hpp" line="29" column="7" bodyfile="libraries/fc/include/fc/io/fstream.hpp" bodystart="29" bodyend="29"/>
       </memberdef>
       <memberdef kind="enum" id="classfc_1_1ifstream_1a7e935ca8c6d5c45b2c88c446316999f8" prot="public" static="no" strong="no">
         <type></type>
         <name>seekdir</name>
+        <qualifiedname>fc::ifstream::seekdir</qualifiedname>
         <enumvalue id="classfc_1_1ifstream_1a7e935ca8c6d5c45b2c88c446316999f8a63486b64edbded5bd633973aacca0c4a" prot="public">
           <name>beg</name>
           <briefdescription>
@@ -61,30 +63,32 @@
         </detaileddescription>
         <inbodydescription>
         </inbodydescription>
-        <location file="libraries/fc/include/fc/io/fstream.hpp" line="30" column="19" bodyfile="libraries/fc/include/fc/io/fstream.hpp" bodystart="30" bodyend="30"/>
+        <location file="libraries/fc/include/fc/io/fstream.hpp" line="30" column="7" bodyfile="libraries/fc/include/fc/io/fstream.hpp" bodystart="30" bodyend="30"/>
       </memberdef>
-      </sectiondef>
-      <sectiondef kind="private-attrib">
+    </sectiondef>
+    <sectiondef kind="private-attrib">
       <memberdef kind="variable" id="classfc_1_1ifstream_1a7dcf5f69c72fcdfbfd63bde9cc1701de" prot="private" static="no" mutable="no">
         <type>std::shared_ptr&lt; <ref refid="classfc_1_1ifstream_1_1impl" kindref="compound">impl</ref> &gt;</type>
         <definition>std::shared_ptr&lt;impl&gt; fc::ifstream::my</definition>
         <argsstring></argsstring>
         <name>my</name>
+        <qualifiedname>fc::ifstream::my</qualifiedname>
         <briefdescription>
         </briefdescription>
         <detaileddescription>
         </detaileddescription>
         <inbodydescription>
         </inbodydescription>
-        <location file="libraries/fc/include/fc/io/fstream.hpp" line="47" column="23" bodyfile="libraries/fc/include/fc/io/fstream.hpp" bodystart="46" bodyend="-1"/>
+        <location file="libraries/fc/include/fc/io/fstream.hpp" line="47" column="23" bodyfile="libraries/fc/include/fc/io/fstream.hpp" bodystart="47" bodyend="-1"/>
       </memberdef>
-      </sectiondef>
-      <sectiondef kind="public-func">
+    </sectiondef>
+    <sectiondef kind="public-func">
       <memberdef kind="function" id="classfc_1_1ifstream_1a0f0d7381d13c8d4dd59f90256eda5236" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
         <type></type>
         <definition>fc::ifstream::ifstream</definition>
         <argsstring>()</argsstring>
         <name>ifstream</name>
+        <qualifiedname>fc::ifstream::ifstream</qualifiedname>
         <briefdescription>
         </briefdescription>
         <detaileddescription>
@@ -98,6 +102,7 @@
         <definition>fc::ifstream::ifstream</definition>
         <argsstring>(const fc::path &amp;file, int m=binary)</argsstring>
         <name>ifstream</name>
+        <qualifiedname>fc::ifstream::ifstream</qualifiedname>
         <param>
           <type>const <ref refid="classfc_1_1path" kindref="compound">fc::path</ref> &amp;</type>
           <declname>file</declname>
@@ -120,6 +125,7 @@
         <definition>fc::ifstream::~ifstream</definition>
         <argsstring>()</argsstring>
         <name>~ifstream</name>
+        <qualifiedname>fc::ifstream::~ifstream</qualifiedname>
         <briefdescription>
         </briefdescription>
         <detaileddescription>
@@ -133,6 +139,7 @@
         <definition>void fc::ifstream::open</definition>
         <argsstring>(const fc::path &amp;file, int m)</argsstring>
         <name>open</name>
+        <qualifiedname>fc::ifstream::open</qualifiedname>
         <param>
           <type>const <ref refid="classfc_1_1path" kindref="compound">fc::path</ref> &amp;</type>
           <declname>file</declname>
@@ -154,6 +161,7 @@
         <definition>size_t fc::ifstream::readsome</definition>
         <argsstring>(char *buf, size_t len)</argsstring>
         <name>readsome</name>
+        <qualifiedname>fc::ifstream::readsome</qualifiedname>
         <reimplements refid="classfc_1_1istream_1a2d8500cfafdd8ee8134a6dbe30ffbc57">readsome</reimplements>
         <param>
           <type>char *</type>
@@ -187,6 +195,7 @@
         <definition>size_t fc::ifstream::readsome</definition>
         <argsstring>(const std::shared_ptr&lt; char &gt; &amp;buffer, size_t max, size_t offset)</argsstring>
         <name>readsome</name>
+        <qualifiedname>fc::ifstream::readsome</qualifiedname>
         <reimplements refid="classfc_1_1istream_1a1480e604a53bd3f92f44c217a472fed0">readsome</reimplements>
         <param>
           <type>const std::shared_ptr&lt; char &gt; &amp;</type>
@@ -213,6 +222,7 @@
         <definition>ifstream &amp; fc::ifstream::read</definition>
         <argsstring>(char *buf, size_t len)</argsstring>
         <name>read</name>
+        <qualifiedname>fc::ifstream::read</qualifiedname>
         <param>
           <type>char *</type>
           <declname>buf</declname>
@@ -234,6 +244,7 @@
         <definition>ifstream &amp; fc::ifstream::seekg</definition>
         <argsstring>(size_t p, seekdir d=beg)</argsstring>
         <name>seekg</name>
+        <qualifiedname>fc::ifstream::seekg</qualifiedname>
         <param>
           <type>size_t</type>
           <declname>p</declname>
@@ -256,6 +267,7 @@
         <definition>void fc::ifstream::get</definition>
         <argsstring>(char &amp;c)</argsstring>
         <name>get</name>
+        <qualifiedname>fc::ifstream::get</qualifiedname>
         <param>
           <type>char &amp;</type>
           <declname>c</declname>
@@ -273,6 +285,7 @@
         <definition>void fc::ifstream::close</definition>
         <argsstring>()</argsstring>
         <name>close</name>
+        <qualifiedname>fc::ifstream::close</qualifiedname>
         <briefdescription>
         </briefdescription>
         <detaileddescription>
@@ -286,6 +299,7 @@
         <definition>bool fc::ifstream::eof</definition>
         <argsstring>() const</argsstring>
         <name>eof</name>
+        <qualifiedname>fc::ifstream::eof</qualifiedname>
         <briefdescription>
         </briefdescription>
         <detaileddescription>
@@ -294,11 +308,13 @@
         </inbodydescription>
         <location file="libraries/fc/include/fc/io/fstream.hpp" line="44" column="17" bodyfile="libraries/fc/src/io/fstream.cpp" bodystart="105" bodyend="105"/>
       </memberdef>
-      <memberdef kind="function" id="classfc_1_1ifstream_1ac217a213d8fe2554eaba25b7daf6c9b2" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+      <memberdef kind="function" id="classfc_1_1ifstream_1ac217a213d8fe2554eaba25b7daf6c9b2" prot="public" static="no" const="no" explicit="no" inline="no" virt="virtual">
         <type>char</type>
         <definition>char fc::istream::get</definition>
         <argsstring>()</argsstring>
         <name>get</name>
+        <qualifiedname>fc::ifstream::get</qualifiedname>
+        <reimplements refid="classfc_1_1istream_1ac217a213d8fe2554eaba25b7daf6c9b2">get</reimplements>
         <briefdescription>
         </briefdescription>
         <detaileddescription>
@@ -312,6 +328,7 @@
         <definition>void fc::istream::get</definition>
         <argsstring>(char &amp;c)</argsstring>
         <name>get</name>
+        <qualifiedname>fc::ifstream::get</qualifiedname>
         <param>
           <type>char &amp;</type>
           <declname>c</declname>
@@ -324,7 +341,7 @@
         </inbodydescription>
         <location file="libraries/fc/include/fc/io/fstream.hpp" line="41" column="7" bodyfile="libraries/fc/include/fc/io/iostream.hpp" bodystart="33" bodyend="33"/>
       </memberdef>
-      </sectiondef>
+    </sectiondef>
     <briefdescription>
     </briefdescription>
     <detaileddescription>
@@ -353,7 +370,7 @@
         <link refid="classfc_1_1istream"/>
       </node>
     </collaborationgraph>
-    <location file="libraries/fc/include/fc/io/fstream.hpp" line="27" column="40" bodyfile="libraries/fc/include/fc/io/fstream.hpp" bodystart="27" bodyend="48"/>
+    <location file="libraries/fc/include/fc/io/fstream.hpp" line="27" column="3" bodyfile="libraries/fc/include/fc/io/fstream.hpp" bodystart="27" bodyend="48"/>
     <listofallmembers>
       <member refid="classfc_1_1ifstream_1a7e935ca8c6d5c45b2c88c446316999f8a63486b64edbded5bd633973aacca0c4a" prot="public" virt="non-virtual"><scope>fc::ifstream</scope><name>beg</name></member>
       <member refid="classfc_1_1ifstream_1a1cd4c01627c310f9d3710f81e38bf4eaa0e3d16bf1b632e7f877578d8bdd0134f" prot="public" virt="non-virtual"><scope>fc::ifstream</scope><name>binary</name></member>
@@ -362,7 +379,7 @@
       <member refid="classfc_1_1ifstream_1a7e935ca8c6d5c45b2c88c446316999f8a7399e7e5c03bc19ce1279278ae2fdad0" prot="public" virt="non-virtual"><scope>fc::ifstream</scope><name>end</name></member>
       <member refid="classfc_1_1ifstream_1a35f07cafe925887ab306dc843f069549" prot="public" virt="non-virtual"><scope>fc::ifstream</scope><name>eof</name></member>
       <member refid="classfc_1_1ifstream_1ad0f57eab9ac88ce64d4005b1c55bd18a" prot="public" virt="non-virtual"><scope>fc::ifstream</scope><name>get</name></member>
-      <member refid="classfc_1_1ifstream_1ac217a213d8fe2554eaba25b7daf6c9b2" prot="public" virt="non-virtual"><scope>fc::ifstream</scope><name>get</name></member>
+      <member refid="classfc_1_1ifstream_1ac217a213d8fe2554eaba25b7daf6c9b2" prot="public" virt="virtual"><scope>fc::ifstream</scope><name>get</name></member>
       <member refid="classfc_1_1ifstream_1af20469d279f38832b5a2e13c95185e95" prot="public" virt="non-virtual"><scope>fc::ifstream</scope><name>get</name></member>
       <member refid="classfc_1_1ifstream_1a0f0d7381d13c8d4dd59f90256eda5236" prot="public" virt="non-virtual"><scope>fc::ifstream</scope><name>ifstream</name></member>
       <member refid="classfc_1_1ifstream_1aa96377386b62e50cc78643f483d6093d" prot="public" virt="non-virtual"><scope>fc::ifstream</scope><name>ifstream</name></member>

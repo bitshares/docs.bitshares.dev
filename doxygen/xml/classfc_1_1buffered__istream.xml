@@ -1,15 +1,16 @@
 <?xml version='1.0' encoding='UTF-8' standalone='no'?>
-<doxygen xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="compound.xsd" version="1.8.17">
+<doxygen xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="compound.xsd" version="1.9.8" xml:lang="en-US">
   <compounddef id="classfc_1_1buffered__istream" kind="class" language="C++" prot="public">
     <compoundname>fc::buffered_istream</compoundname>
     <basecompoundref refid="classfc_1_1istream" prot="public" virt="virtual">fc::istream</basecompoundref>
     <includes refid="buffered__iostream_8hpp" local="no">buffered_iostream.hpp</includes>
-      <sectiondef kind="private-attrib">
+    <sectiondef kind="private-attrib">
       <memberdef kind="variable" id="classfc_1_1buffered__istream_1a5539718bd22faca77e39e9a7c4b36d11" prot="private" static="no" mutable="no">
         <type>std::unique_ptr&lt; <ref refid="classfc_1_1detail_1_1buffered__istream__impl" kindref="compound">detail::buffered_istream_impl</ref> &gt;</type>
         <definition>std::unique_ptr&lt;detail::buffered_istream_impl&gt; fc::buffered_istream::my</definition>
         <argsstring></argsstring>
         <name>my</name>
+        <qualifiedname>fc::buffered_istream::my</qualifiedname>
         <briefdescription>
         </briefdescription>
         <detaileddescription>
@@ -18,13 +19,14 @@
         </inbodydescription>
         <location file="libraries/fc/include/fc/io/buffered_iostream.hpp" line="44" column="25" bodyfile="libraries/fc/include/fc/io/buffered_iostream.hpp" bodystart="44" bodyend="-1"/>
       </memberdef>
-      </sectiondef>
-      <sectiondef kind="public-func">
+    </sectiondef>
+    <sectiondef kind="public-func">
       <memberdef kind="function" id="classfc_1_1buffered__istream_1a2685f9f7e8514c848839b859d173dec6" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
         <type></type>
         <definition>fc::buffered_istream::buffered_istream</definition>
         <argsstring>(istream_ptr is)</argsstring>
         <name>buffered_istream</name>
+        <qualifiedname>fc::buffered_istream::buffered_istream</qualifiedname>
         <param>
           <type><ref refid="namespacefc_1a989db13519a666ba07e85898065f442c" kindref="member">istream_ptr</ref></type>
           <declname>is</declname>
@@ -42,6 +44,7 @@
         <definition>fc::buffered_istream::buffered_istream</definition>
         <argsstring>(buffered_istream &amp;&amp;o)</argsstring>
         <name>buffered_istream</name>
+        <qualifiedname>fc::buffered_istream::buffered_istream</qualifiedname>
         <param>
           <type><ref refid="classfc_1_1buffered__istream" kindref="compound">buffered_istream</ref> &amp;&amp;</type>
           <declname>o</declname>
@@ -59,6 +62,7 @@
         <definition>buffered_istream &amp; fc::buffered_istream::operator=</definition>
         <argsstring>(buffered_istream &amp;&amp;i)</argsstring>
         <name>operator=</name>
+        <qualifiedname>fc::buffered_istream::operator=</qualifiedname>
         <param>
           <type><ref refid="classfc_1_1buffered__istream" kindref="compound">buffered_istream</ref> &amp;&amp;</type>
           <declname>i</declname>
@@ -76,6 +80,7 @@
         <definition>fc::buffered_istream::~buffered_istream</definition>
         <argsstring>()</argsstring>
         <name>~buffered_istream</name>
+        <qualifiedname>fc::buffered_istream::~buffered_istream</qualifiedname>
         <briefdescription>
         </briefdescription>
         <detaileddescription>
@@ -89,6 +94,7 @@
         <definition>size_t fc::buffered_istream::readsome</definition>
         <argsstring>(char *buf, size_t len)</argsstring>
         <name>readsome</name>
+        <qualifiedname>fc::buffered_istream::readsome</qualifiedname>
         <reimplements refid="classfc_1_1istream_1a2d8500cfafdd8ee8134a6dbe30ffbc57">readsome</reimplements>
         <param>
           <type>char *</type>
@@ -126,6 +132,7 @@
         <definition>size_t fc::buffered_istream::readsome</definition>
         <argsstring>(const std::shared_ptr&lt; char &gt; &amp;buf, size_t len, size_t offset)</argsstring>
         <name>readsome</name>
+        <qualifiedname>fc::buffered_istream::readsome</qualifiedname>
         <reimplements refid="classfc_1_1istream_1a1480e604a53bd3f92f44c217a472fed0">readsome</reimplements>
         <param>
           <type>const std::shared_ptr&lt; char &gt; &amp;</type>
@@ -152,6 +159,7 @@
         <definition>char fc::buffered_istream::peek</definition>
         <argsstring>() const</argsstring>
         <name>peek</name>
+        <qualifiedname>fc::buffered_istream::peek</qualifiedname>
         <briefdescription>
         </briefdescription>
         <detaileddescription>
@@ -161,7 +169,7 @@
         </inbodydescription>
         <location file="libraries/fc/include/fc/io/buffered_iostream.hpp" line="41" column="33" bodyfile="libraries/fc/src/io/buffered_iostream.cpp" bodystart="112" bodyend="129"/>
       </memberdef>
-      </sectiondef>
+    </sectiondef>
     <briefdescription>
 <para>Reads data from an unbuffered stream and enables peek functionality. </para>
     </briefdescription>
@@ -191,7 +199,7 @@
         <link refid="classfc_1_1istream"/>
       </node>
     </collaborationgraph>
-    <location file="libraries/fc/include/fc/io/buffered_iostream.hpp" line="17" column="1" bodyfile="libraries/fc/include/fc/io/buffered_iostream.hpp" bodystart="16" bodyend="45"/>
+    <location file="libraries/fc/include/fc/io/buffered_iostream.hpp" line="16" column="4" bodyfile="libraries/fc/include/fc/io/buffered_iostream.hpp" bodystart="17" bodyend="45"/>
     <listofallmembers>
       <member refid="classfc_1_1buffered__istream_1a2685f9f7e8514c848839b859d173dec6" prot="public" virt="non-virtual"><scope>fc::buffered_istream</scope><name>buffered_istream</name></member>
       <member refid="classfc_1_1buffered__istream_1a6af022ec9841657f60d00089ddd2de90" prot="public" virt="non-virtual"><scope>fc::buffered_istream</scope><name>buffered_istream</name></member>

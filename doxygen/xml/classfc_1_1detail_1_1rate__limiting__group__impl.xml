@@ -1,14 +1,15 @@
 <?xml version='1.0' encoding='UTF-8' standalone='no'?>
-<doxygen xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="compound.xsd" version="1.8.17">
+<doxygen xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="compound.xsd" version="1.9.8" xml:lang="en-US">
   <compounddef id="classfc_1_1detail_1_1rate__limiting__group__impl" kind="class" language="C++" prot="public">
     <compoundname>fc::detail::rate_limiting_group_impl</compoundname>
     <basecompoundref refid="classfc_1_1tcp__socket__io__hooks" prot="public" virt="non-virtual">fc::tcp_socket_io_hooks</basecompoundref>
-      <sectiondef kind="public-type">
+    <sectiondef kind="public-type">
       <memberdef kind="typedef" id="classfc_1_1detail_1_1rate__limiting__group__impl_1a07f20311261056eb4c1f137a08d5c899" prot="public" static="no">
         <type>std::list&lt; <ref refid="classfc_1_1detail_1_1rate__limited__operation" kindref="compound">rate_limited_operation</ref> * &gt;</type>
         <definition>typedef std::list&lt;rate_limited_operation*&gt; fc::detail::rate_limiting_group_impl::rate_limited_operation_list</definition>
         <argsstring></argsstring>
         <name>rate_limited_operation_list</name>
+        <qualifiedname>fc::detail::rate_limiting_group_impl::rate_limited_operation_list</qualifiedname>
         <briefdescription>
         </briefdescription>
         <detaileddescription>
@@ -17,13 +18,14 @@
         </inbodydescription>
         <location file="libraries/fc/src/network/rate_limiting.cpp" line="200" column="25" bodyfile="libraries/fc/src/network/rate_limiting.cpp" bodystart="200" bodyend="-1"/>
       </memberdef>
-      </sectiondef>
-      <sectiondef kind="public-attrib">
+    </sectiondef>
+    <sectiondef kind="public-attrib">
       <memberdef kind="variable" id="classfc_1_1detail_1_1rate__limiting__group__impl_1aea464c799c11ea096400b885d642bba4" prot="public" static="no" mutable="no">
         <type>uint32_t</type>
         <definition>uint32_t fc::detail::rate_limiting_group_impl::_upload_bytes_per_second</definition>
         <argsstring></argsstring>
         <name>_upload_bytes_per_second</name>
+        <qualifiedname>fc::detail::rate_limiting_group_impl::_upload_bytes_per_second</qualifiedname>
         <briefdescription>
         </briefdescription>
         <detaileddescription>
@@ -37,6 +39,7 @@
         <definition>uint32_t fc::detail::rate_limiting_group_impl::_download_bytes_per_second</definition>
         <argsstring></argsstring>
         <name>_download_bytes_per_second</name>
+        <qualifiedname>fc::detail::rate_limiting_group_impl::_download_bytes_per_second</qualifiedname>
         <briefdescription>
         </briefdescription>
         <detaileddescription>
@@ -50,6 +53,7 @@
         <definition>uint32_t fc::detail::rate_limiting_group_impl::_burstiness_in_seconds</definition>
         <argsstring></argsstring>
         <name>_burstiness_in_seconds</name>
+        <qualifiedname>fc::detail::rate_limiting_group_impl::_burstiness_in_seconds</qualifiedname>
         <briefdescription>
         </briefdescription>
         <detaileddescription>
@@ -63,6 +67,7 @@
         <definition>microseconds fc::detail::rate_limiting_group_impl::_granularity</definition>
         <argsstring></argsstring>
         <name>_granularity</name>
+        <qualifiedname>fc::detail::rate_limiting_group_impl::_granularity</qualifiedname>
         <briefdescription>
         </briefdescription>
         <detaileddescription>
@@ -76,6 +81,7 @@
         <definition>uint32_t fc::detail::rate_limiting_group_impl::_read_tokens</definition>
         <argsstring></argsstring>
         <name>_read_tokens</name>
+        <qualifiedname>fc::detail::rate_limiting_group_impl::_read_tokens</qualifiedname>
         <briefdescription>
         </briefdescription>
         <detaileddescription>
@@ -89,6 +95,7 @@
         <definition>uint32_t fc::detail::rate_limiting_group_impl::_unused_read_tokens</definition>
         <argsstring></argsstring>
         <name>_unused_read_tokens</name>
+        <qualifiedname>fc::detail::rate_limiting_group_impl::_unused_read_tokens</qualifiedname>
         <briefdescription>
         </briefdescription>
         <detaileddescription>
@@ -102,6 +109,7 @@
         <definition>uint32_t fc::detail::rate_limiting_group_impl::_write_tokens</definition>
         <argsstring></argsstring>
         <name>_write_tokens</name>
+        <qualifiedname>fc::detail::rate_limiting_group_impl::_write_tokens</qualifiedname>
         <briefdescription>
         </briefdescription>
         <detaileddescription>
@@ -115,6 +123,7 @@
         <definition>uint32_t fc::detail::rate_limiting_group_impl::_unused_write_tokens</definition>
         <argsstring></argsstring>
         <name>_unused_write_tokens</name>
+        <qualifiedname>fc::detail::rate_limiting_group_impl::_unused_write_tokens</qualifiedname>
         <briefdescription>
         </briefdescription>
         <detaileddescription>
@@ -128,6 +137,7 @@
         <definition>rate_limited_operation_list fc::detail::rate_limiting_group_impl::_read_operations_in_progress</definition>
         <argsstring></argsstring>
         <name>_read_operations_in_progress</name>
+        <qualifiedname>fc::detail::rate_limiting_group_impl::_read_operations_in_progress</qualifiedname>
         <briefdescription>
         </briefdescription>
         <detaileddescription>
@@ -141,6 +151,7 @@
         <definition>rate_limited_operation_list fc::detail::rate_limiting_group_impl::_read_operations_for_next_iteration</definition>
         <argsstring></argsstring>
         <name>_read_operations_for_next_iteration</name>
+        <qualifiedname>fc::detail::rate_limiting_group_impl::_read_operations_for_next_iteration</qualifiedname>
         <briefdescription>
         </briefdescription>
         <detaileddescription>
@@ -154,6 +165,7 @@
         <definition>rate_limited_operation_list fc::detail::rate_limiting_group_impl::_write_operations_in_progress</definition>
         <argsstring></argsstring>
         <name>_write_operations_in_progress</name>
+        <qualifiedname>fc::detail::rate_limiting_group_impl::_write_operations_in_progress</qualifiedname>
         <briefdescription>
         </briefdescription>
         <detaileddescription>
@@ -167,6 +179,7 @@
         <definition>rate_limited_operation_list fc::detail::rate_limiting_group_impl::_write_operations_for_next_iteration</definition>
         <argsstring></argsstring>
         <name>_write_operations_for_next_iteration</name>
+        <qualifiedname>fc::detail::rate_limiting_group_impl::_write_operations_for_next_iteration</qualifiedname>
         <briefdescription>
         </briefdescription>
         <detaileddescription>
@@ -180,6 +193,7 @@
         <definition>time_point fc::detail::rate_limiting_group_impl::_last_read_iteration_time</definition>
         <argsstring></argsstring>
         <name>_last_read_iteration_time</name>
+        <qualifiedname>fc::detail::rate_limiting_group_impl::_last_read_iteration_time</qualifiedname>
         <briefdescription>
         </briefdescription>
         <detaileddescription>
@@ -193,6 +207,7 @@
         <definition>time_point fc::detail::rate_limiting_group_impl::_last_write_iteration_time</definition>
         <argsstring></argsstring>
         <name>_last_write_iteration_time</name>
+        <qualifiedname>fc::detail::rate_limiting_group_impl::_last_write_iteration_time</qualifiedname>
         <briefdescription>
         </briefdescription>
         <detaileddescription>
@@ -206,6 +221,7 @@
         <definition>future&lt;void&gt; fc::detail::rate_limiting_group_impl::_process_pending_reads_loop_complete</definition>
         <argsstring></argsstring>
         <name>_process_pending_reads_loop_complete</name>
+        <qualifiedname>fc::detail::rate_limiting_group_impl::_process_pending_reads_loop_complete</qualifiedname>
         <briefdescription>
         </briefdescription>
         <detaileddescription>
@@ -219,6 +235,7 @@
         <definition>promise&lt;void&gt;::ptr fc::detail::rate_limiting_group_impl::_new_read_operation_available_promise</definition>
         <argsstring></argsstring>
         <name>_new_read_operation_available_promise</name>
+        <qualifiedname>fc::detail::rate_limiting_group_impl::_new_read_operation_available_promise</qualifiedname>
         <briefdescription>
         </briefdescription>
         <detaileddescription>
@@ -232,6 +249,7 @@
         <definition>future&lt;void&gt; fc::detail::rate_limiting_group_impl::_process_pending_writes_loop_complete</definition>
         <argsstring></argsstring>
         <name>_process_pending_writes_loop_complete</name>
+        <qualifiedname>fc::detail::rate_limiting_group_impl::_process_pending_writes_loop_complete</qualifiedname>
         <briefdescription>
         </briefdescription>
         <detaileddescription>
@@ -245,6 +263,7 @@
         <definition>promise&lt;void&gt;::ptr fc::detail::rate_limiting_group_impl::_new_write_operation_available_promise</definition>
         <argsstring></argsstring>
         <name>_new_write_operation_available_promise</name>
+        <qualifiedname>fc::detail::rate_limiting_group_impl::_new_write_operation_available_promise</qualifiedname>
         <briefdescription>
         </briefdescription>
         <detaileddescription>
@@ -258,6 +277,7 @@
         <definition>average_rate_meter fc::detail::rate_limiting_group_impl::_actual_upload_rate</definition>
         <argsstring></argsstring>
         <name>_actual_upload_rate</name>
+        <qualifiedname>fc::detail::rate_limiting_group_impl::_actual_upload_rate</qualifiedname>
         <briefdescription>
         </briefdescription>
         <detaileddescription>
@@ -271,6 +291,7 @@
         <definition>average_rate_meter fc::detail::rate_limiting_group_impl::_actual_download_rate</definition>
         <argsstring></argsstring>
         <name>_actual_download_rate</name>
+        <qualifiedname>fc::detail::rate_limiting_group_impl::_actual_download_rate</qualifiedname>
         <briefdescription>
         </briefdescription>
         <detaileddescription>
@@ -279,13 +300,14 @@
         </inbodydescription>
         <location file="libraries/fc/src/network/rate_limiting.cpp" line="215" column="26" bodyfile="libraries/fc/src/network/rate_limiting.cpp" bodystart="215" bodyend="-1"/>
       </memberdef>
-      </sectiondef>
-      <sectiondef kind="public-func">
+    </sectiondef>
+    <sectiondef kind="public-func">
       <memberdef kind="function" id="classfc_1_1detail_1_1rate__limiting__group__impl_1a863869f673130316f4f8af14f83bbbf5" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
         <type></type>
         <definition>fc::detail::rate_limiting_group_impl::rate_limiting_group_impl</definition>
         <argsstring>(uint32_t upload_bytes_per_second, uint32_t download_bytes_per_second, uint32_t burstiness_in_seconds=1)</argsstring>
         <name>rate_limiting_group_impl</name>
+        <qualifiedname>fc::detail::rate_limiting_group_impl::rate_limiting_group_impl</qualifiedname>
         <param>
           <type>uint32_t</type>
           <declname>upload_bytes_per_second</declname>
@@ -312,6 +334,7 @@
         <definition>fc::detail::rate_limiting_group_impl::~rate_limiting_group_impl</definition>
         <argsstring>()</argsstring>
         <name>~rate_limiting_group_impl</name>
+        <qualifiedname>fc::detail::rate_limiting_group_impl::~rate_limiting_group_impl</qualifiedname>
         <briefdescription>
         </briefdescription>
         <detaileddescription>
@@ -325,6 +348,7 @@
         <definition>size_t fc::detail::rate_limiting_group_impl::readsome</definition>
         <argsstring>(boost::asio::ip::tcp::socket &amp;socket, char *buffer, size_t length) override</argsstring>
         <name>readsome</name>
+        <qualifiedname>fc::detail::rate_limiting_group_impl::readsome</qualifiedname>
         <reimplements refid="classfc_1_1tcp__socket__io__hooks_1a07cd41e5c1c99a482dfededde2cdc569">readsome</reimplements>
         <param>
           <type>boost::asio::ip::tcp::socket &amp;</type>
@@ -351,6 +375,7 @@
         <definition>size_t fc::detail::rate_limiting_group_impl::readsome</definition>
         <argsstring>(boost::asio::ip::tcp::socket &amp;socket, const std::shared_ptr&lt; char &gt; &amp;buffer, size_t length, size_t offset) override</argsstring>
         <name>readsome</name>
+        <qualifiedname>fc::detail::rate_limiting_group_impl::readsome</qualifiedname>
         <reimplements refid="classfc_1_1tcp__socket__io__hooks_1ab05e5d0d49b639f49636bb20ea3dfc78">readsome</reimplements>
         <param>
           <type>boost::asio::ip::tcp::socket &amp;</type>
@@ -386,6 +411,7 @@
         <definition>size_t fc::detail::rate_limiting_group_impl::readsome_impl</definition>
         <argsstring>(boost::asio::ip::tcp::socket &amp;socket, const BufferType &amp;buffer, size_t length, size_t offset)</argsstring>
         <name>readsome_impl</name>
+        <qualifiedname>fc::detail::rate_limiting_group_impl::readsome_impl</qualifiedname>
         <param>
           <type>boost::asio::ip::tcp::socket &amp;</type>
           <declname>socket</declname>
@@ -415,6 +441,7 @@
         <definition>size_t fc::detail::rate_limiting_group_impl::writesome</definition>
         <argsstring>(boost::asio::ip::tcp::socket &amp;socket, const char *buffer, size_t length) override</argsstring>
         <name>writesome</name>
+        <qualifiedname>fc::detail::rate_limiting_group_impl::writesome</qualifiedname>
         <reimplements refid="classfc_1_1tcp__socket__io__hooks_1a7ff9577650a793837c53983671644393">writesome</reimplements>
         <param>
           <type>boost::asio::ip::tcp::socket &amp;</type>
@@ -441,6 +468,7 @@
         <definition>size_t fc::detail::rate_limiting_group_impl::writesome</definition>
         <argsstring>(boost::asio::ip::tcp::socket &amp;socket, const std::shared_ptr&lt; const char &gt; &amp;buffer, size_t length, size_t offset) override</argsstring>
         <name>writesome</name>
+        <qualifiedname>fc::detail::rate_limiting_group_impl::writesome</qualifiedname>
         <reimplements refid="classfc_1_1tcp__socket__io__hooks_1a81a99bd54d3619f76e14a4f20d68beca">writesome</reimplements>
         <param>
           <type>boost::asio::ip::tcp::socket &amp;</type>
@@ -476,6 +504,7 @@
         <definition>size_t fc::detail::rate_limiting_group_impl::writesome_impl</definition>
         <argsstring>(boost::asio::ip::tcp::socket &amp;socket, const BufferType &amp;buffer, size_t length, size_t offset)</argsstring>
         <name>writesome_impl</name>
+        <qualifiedname>fc::detail::rate_limiting_group_impl::writesome_impl</qualifiedname>
         <param>
           <type>boost::asio::ip::tcp::socket &amp;</type>
           <declname>socket</declname>
@@ -505,6 +534,7 @@
         <definition>void fc::detail::rate_limiting_group_impl::process_pending_reads</definition>
         <argsstring>()</argsstring>
         <name>process_pending_reads</name>
+        <qualifiedname>fc::detail::rate_limiting_group_impl::process_pending_reads</qualifiedname>
         <briefdescription>
         </briefdescription>
         <detaileddescription>
@@ -518,6 +548,7 @@
         <definition>void fc::detail::rate_limiting_group_impl::process_pending_writes</definition>
         <argsstring>()</argsstring>
         <name>process_pending_writes</name>
+        <qualifiedname>fc::detail::rate_limiting_group_impl::process_pending_writes</qualifiedname>
         <briefdescription>
         </briefdescription>
         <detaileddescription>
@@ -531,6 +562,7 @@
         <definition>void fc::detail::rate_limiting_group_impl::process_pending_operations</definition>
         <argsstring>(time_point &amp;last_iteration_start_time, uint32_t &amp;limit_bytes_per_second, rate_limited_operation_list &amp;operations_in_progress, rate_limited_operation_list &amp;operations_for_next_iteration, uint32_t &amp;tokens, uint32_t &amp;unused_tokens)</argsstring>
         <name>process_pending_operations</name>
+        <qualifiedname>fc::detail::rate_limiting_group_impl::process_pending_operations</qualifiedname>
         <param>
           <type><ref refid="classfc_1_1time__point" kindref="compound">time_point</ref> &amp;</type>
           <declname>last_iteration_start_time</declname>
@@ -563,39 +595,27 @@
         </inbodydescription>
         <location file="libraries/fc/src/network/rate_limiting.cpp" line="232" column="12" bodyfile="libraries/fc/src/network/rate_limiting.cpp" bodystart="405" bodyend="483"/>
       </memberdef>
-      </sectiondef>
+    </sectiondef>
     <briefdescription>
     </briefdescription>
     <detaileddescription>
     </detaileddescription>
     <inheritancegraph>
-      <node id="2">
-        <label>fc::tcp_socket_io_hooks</label>
-        <link refid="classfc_1_1tcp__socket__io__hooks"/>
-      </node>
       <node id="1">
         <label>fc::detail::rate_limiting_group_impl</label>
         <link refid="classfc_1_1detail_1_1rate__limiting__group__impl"/>
         <childnode refid="2" relation="public-inheritance">
         </childnode>
       </node>
-    </inheritancegraph>
-    <collaborationgraph>
-      <node id="6">
-        <label>fc::time_point</label>
-        <link refid="classfc_1_1time__point"/>
-      </node>
-      <node id="4">
-        <label>fc::microseconds</label>
-        <link refid="classfc_1_1microseconds"/>
-      </node>
       <node id="2">
         <label>fc::tcp_socket_io_hooks</label>
         <link refid="classfc_1_1tcp__socket__io__hooks"/>
       </node>
-      <node id="3">
-        <label>fc::future&lt; void &gt;</label>
-        <link refid="classfc_1_1future_3_01void_01_4"/>
+    </inheritancegraph>
+    <collaborationgraph>
+      <node id="9">
+        <label>fc::detail::average_rate_meter</label>
+        <link refid="classfc_1_1detail_1_1average__rate__meter"/>
       </node>
       <node id="1">
         <label>fc::detail::rate_limiting_group_impl</label>
@@ -603,27 +623,58 @@
         <childnode refid="2" relation="public-inheritance">
         </childnode>
         <childnode refid="3" relation="usage">
+          <edgelabel>_granularity</edgelabel>
+        </childnode>
+        <childnode refid="4" relation="usage">
+          <edgelabel>_last_read_iteration_time</edgelabel>
+          <edgelabel>_last_write_iteration_time</edgelabel>
+        </childnode>
+        <childnode refid="5" relation="usage">
           <edgelabel>_process_pending_reads_loop_complete</edgelabel>
           <edgelabel>_process_pending_writes_loop_complete</edgelabel>
         </childnode>
-        <childnode refid="4" relation="usage">
-          <edgelabel>_granularity</edgelabel>
+        <childnode refid="6" relation="usage">
+          <edgelabel>_new_read_operation_available_promise</edgelabel>
+          <edgelabel>_new_write_operation_available_promise</edgelabel>
         </childnode>
-        <childnode refid="5" relation="usage">
+        <childnode refid="9" relation="usage">
           <edgelabel>_actual_download_rate</edgelabel>
           <edgelabel>_actual_upload_rate</edgelabel>
         </childnode>
-        <childnode refid="6" relation="usage">
-          <edgelabel>_last_write_iteration_time</edgelabel>
-          <edgelabel>_last_read_iteration_time</edgelabel>
-        </childnode>
       </node>
       <node id="5">
-        <label>fc::detail::average_rate_meter</label>
-        <link refid="classfc_1_1detail_1_1average__rate__meter"/>
+        <label>fc::future&lt; void &gt;</label>
+        <link refid="classfc_1_1future_3_01void_01_4"/>
+      </node>
+      <node id="3">
+        <label>fc::microseconds</label>
+        <link refid="classfc_1_1microseconds"/>
+      </node>
+      <node id="6">
+        <label>fc::promise&lt; void &gt;</label>
+        <link refid="classfc_1_1promise_3_01void_01_4"/>
+        <childnode refid="7" relation="public-inheritance">
+        </childnode>
+      </node>
+      <node id="7">
+        <label>fc::promise_base</label>
+        <link refid="classfc_1_1promise__base"/>
+        <childnode refid="8" relation="public-inheritance">
+        </childnode>
+      </node>
+      <node id="2">
+        <label>fc::tcp_socket_io_hooks</label>
+        <link refid="classfc_1_1tcp__socket__io__hooks"/>
+      </node>
+      <node id="4">
+        <label>fc::time_point</label>
+        <link refid="classfc_1_1time__point"/>
+      </node>
+      <node id="8">
+        <label>std::enable_shared_from_this&lt; promise_base &gt;</label>
       </node>
     </collaborationgraph>
-    <location file="libraries/fc/src/network/rate_limiting.cpp" line="188" column="1" bodyfile="libraries/fc/src/network/rate_limiting.cpp" bodystart="187" bodyend="238"/>
+    <location file="libraries/fc/src/network/rate_limiting.cpp" line="187" column="5" bodyfile="libraries/fc/src/network/rate_limiting.cpp" bodystart="188" bodyend="238"/>
     <listofallmembers>
       <member refid="classfc_1_1detail_1_1rate__limiting__group__impl_1a866c9c96a0ad6aa3c5b867b0289ac9bc" prot="public" virt="non-virtual"><scope>fc::detail::rate_limiting_group_impl</scope><name>_actual_download_rate</name></member>
       <member refid="classfc_1_1detail_1_1rate__limiting__group__impl_1aac40eb765de719da6eadf2074fbe6e17" prot="public" virt="non-virtual"><scope>fc::detail::rate_limiting_group_impl</scope><name>_actual_upload_rate</name></member>

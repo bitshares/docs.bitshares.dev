@@ -1,32 +1,34 @@
 <?xml version='1.0' encoding='UTF-8' standalone='no'?>
-<doxygen xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="compound.xsd" version="1.8.17">
+<doxygen xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="compound.xsd" version="1.9.8" xml:lang="en-US">
   <compounddef id="classfc_1_1file__appender" kind="class" language="C++" prot="public">
     <compoundname>fc::file_appender</compoundname>
     <basecompoundref refid="classfc_1_1appender" prot="public" virt="non-virtual">fc::appender</basecompoundref>
     <includes refid="file__appender_8hpp" local="no">file_appender.hpp</includes>
     <innerclass refid="structfc_1_1file__appender_1_1config" prot="public">fc::file_appender::config</innerclass>
     <innerclass refid="classfc_1_1file__appender_1_1impl" prot="public">fc::file_appender::impl</innerclass>
-      <sectiondef kind="private-attrib">
+    <sectiondef kind="private-attrib">
       <memberdef kind="variable" id="classfc_1_1file__appender_1aa5d32f82c5a9b669287c35954daaf533" prot="private" static="no" mutable="no">
         <type>std::unique_ptr&lt; <ref refid="classfc_1_1file__appender_1_1impl" kindref="compound">impl</ref> &gt;</type>
         <definition>std::unique_ptr&lt;impl&gt; fc::file_appender::my</definition>
         <argsstring></argsstring>
         <name>my</name>
+        <qualifiedname>fc::file_appender::my</qualifiedname>
         <briefdescription>
         </briefdescription>
         <detaileddescription>
         </detaileddescription>
         <inbodydescription>
         </inbodydescription>
-        <location file="libraries/fc/include/fc/log/file_appender.hpp" line="29" column="26" bodyfile="libraries/fc/include/fc/log/file_appender.hpp" bodystart="28" bodyend="-1"/>
+        <location file="libraries/fc/include/fc/log/file_appender.hpp" line="29" column="26" bodyfile="libraries/fc/include/fc/log/file_appender.hpp" bodystart="29" bodyend="-1"/>
       </memberdef>
-      </sectiondef>
-      <sectiondef kind="public-func">
+    </sectiondef>
+    <sectiondef kind="public-func">
       <memberdef kind="function" id="classfc_1_1file__appender_1a26d2226061bd77f1951489bf884fee3f" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
         <type></type>
         <definition>fc::file_appender::file_appender</definition>
         <argsstring>(const variant &amp;args)</argsstring>
         <name>file_appender</name>
+        <qualifiedname>fc::file_appender::file_appender</qualifiedname>
         <param>
           <type>const <ref refid="classfc_1_1variant" kindref="compound">variant</ref> &amp;</type>
           <declname>args</declname>
@@ -44,6 +46,7 @@
         <definition>fc::file_appender::~file_appender</definition>
         <argsstring>()</argsstring>
         <name>~file_appender</name>
+        <qualifiedname>fc::file_appender::~file_appender</qualifiedname>
         <briefdescription>
         </briefdescription>
         <detaileddescription>
@@ -57,6 +60,7 @@
         <definition>void fc::file_appender::log</definition>
         <argsstring>(const log_message &amp;m) override</argsstring>
         <name>log</name>
+        <qualifiedname>fc::file_appender::log</qualifiedname>
         <reimplements refid="classfc_1_1appender_1a2c7c23788e18c882ced73b8a6f24e3c9">log</reimplements>
         <param>
           <type>const <ref refid="classfc_1_1log__message" kindref="compound">log_message</ref> &amp;</type>
@@ -70,7 +74,7 @@
         </inbodydescription>
         <location file="libraries/fc/include/fc/log/file_appender.hpp" line="25" column="23" bodyfile="libraries/fc/src/log/file_appender.cpp" bodystart="157" bodyend="190"/>
       </memberdef>
-      </sectiondef>
+    </sectiondef>
     <briefdescription>
     </briefdescription>
     <detaileddescription>
@@ -99,7 +103,7 @@
         </childnode>
       </node>
     </collaborationgraph>
-    <location file="libraries/fc/include/fc/log/file_appender.hpp" line="10" column="36" bodyfile="libraries/fc/include/fc/log/file_appender.hpp" bodystart="10" bodyend="30"/>
+    <location file="libraries/fc/include/fc/log/file_appender.hpp" line="10" column="1" bodyfile="libraries/fc/include/fc/log/file_appender.hpp" bodystart="10" bodyend="30"/>
     <listofallmembers>
       <member refid="classfc_1_1appender_1a732132f519fa52070b43d1bda25baff0" prot="public" virt="non-virtual"><scope>fc::file_appender</scope><name>create</name></member>
       <member refid="classfc_1_1file__appender_1a26d2226061bd77f1951489bf884fee3f" prot="public" virt="non-virtual"><scope>fc::file_appender</scope><name>file_appender</name></member>

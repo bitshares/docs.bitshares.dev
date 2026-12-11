@@ -1,31 +1,33 @@
 <?xml version='1.0' encoding='UTF-8' standalone='no'?>
-<doxygen xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="compound.xsd" version="1.8.17">
+<doxygen xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="compound.xsd" version="1.9.8" xml:lang="en-US">
   <compounddef id="classfc_1_1stringstream" kind="class" language="C++" prot="public">
     <compoundname>fc::stringstream</compoundname>
     <basecompoundref refid="classfc_1_1iostream" prot="public" virt="virtual">fc::iostream</basecompoundref>
     <includes refid="sstream_8hpp" local="no">sstream.hpp</includes>
     <innerclass refid="classfc_1_1stringstream_1_1impl" prot="public">fc::stringstream::impl</innerclass>
-      <sectiondef kind="private-attrib">
+    <sectiondef kind="private-attrib">
       <memberdef kind="variable" id="classfc_1_1stringstream_1afd0f581cb1cb4bb5c75be51911970ad0" prot="private" static="no" mutable="no">
         <type><ref refid="classfc_1_1fwd" kindref="compound">fwd</ref>&lt; <ref refid="classfc_1_1stringstream_1_1impl" kindref="compound">impl</ref>, 392 &gt;</type>
         <definition>fwd&lt;impl, 392&gt; fc::stringstream::my</definition>
         <argsstring></argsstring>
         <name>my</name>
+        <qualifiedname>fc::stringstream::my</qualifiedname>
         <briefdescription>
         </briefdescription>
         <detaileddescription>
         </detaileddescription>
         <inbodydescription>
         </inbodydescription>
-        <location file="libraries/fc/include/fc/io/sstream.hpp" line="30" column="11" bodyfile="libraries/fc/include/fc/io/sstream.hpp" bodystart="29" bodyend="-1"/>
+        <location file="libraries/fc/include/fc/io/sstream.hpp" line="30" column="11" bodyfile="libraries/fc/include/fc/io/sstream.hpp" bodystart="30" bodyend="-1"/>
       </memberdef>
-      </sectiondef>
-      <sectiondef kind="public-func">
+    </sectiondef>
+    <sectiondef kind="public-func">
       <memberdef kind="function" id="classfc_1_1stringstream_1a755ea31b673e173462ff6e4c631fc937" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
         <type></type>
         <definition>fc::stringstream::stringstream</definition>
         <argsstring>()</argsstring>
         <name>stringstream</name>
+        <qualifiedname>fc::stringstream::stringstream</qualifiedname>
         <briefdescription>
         </briefdescription>
         <detaileddescription>
@@ -39,6 +41,7 @@
         <definition>fc::stringstream::stringstream</definition>
         <argsstring>(std::string &amp;s)</argsstring>
         <name>stringstream</name>
+        <qualifiedname>fc::stringstream::stringstream</qualifiedname>
         <param>
           <type>std::string &amp;</type>
           <declname>s</declname>
@@ -56,6 +59,7 @@
         <definition>fc::stringstream::stringstream</definition>
         <argsstring>(const std::string &amp;s)</argsstring>
         <name>stringstream</name>
+        <qualifiedname>fc::stringstream::stringstream</qualifiedname>
         <param>
           <type>const std::string &amp;</type>
           <declname>s</declname>
@@ -73,6 +77,7 @@
         <definition>fc::stringstream::~stringstream</definition>
         <argsstring>()</argsstring>
         <name>~stringstream</name>
+        <qualifiedname>fc::stringstream::~stringstream</qualifiedname>
         <briefdescription>
         </briefdescription>
         <detaileddescription>
@@ -86,6 +91,7 @@
         <definition>std::string fc::stringstream::str</definition>
         <argsstring>()</argsstring>
         <name>str</name>
+        <qualifiedname>fc::stringstream::str</qualifiedname>
         <briefdescription>
         </briefdescription>
         <detaileddescription>
@@ -99,6 +105,7 @@
         <definition>void fc::stringstream::str</definition>
         <argsstring>(const std::string &amp;s)</argsstring>
         <name>str</name>
+        <qualifiedname>fc::stringstream::str</qualifiedname>
         <param>
           <type>const std::string &amp;</type>
           <declname>s</declname>
@@ -116,6 +123,7 @@
         <definition>void fc::stringstream::clear</definition>
         <argsstring>()</argsstring>
         <name>clear</name>
+        <qualifiedname>fc::stringstream::clear</qualifiedname>
         <briefdescription>
         </briefdescription>
         <detaileddescription>
@@ -129,6 +137,7 @@
         <definition>bool fc::stringstream::eof</definition>
         <argsstring>() const</argsstring>
         <name>eof</name>
+        <qualifiedname>fc::stringstream::eof</qualifiedname>
         <briefdescription>
         </briefdescription>
         <detaileddescription>
@@ -142,6 +151,7 @@
         <definition>size_t fc::stringstream::writesome</definition>
         <argsstring>(const char *buf, size_t len)</argsstring>
         <name>writesome</name>
+        <qualifiedname>fc::stringstream::writesome</qualifiedname>
         <reimplements refid="classfc_1_1ostream_1aac50b472ffc544ec0b171c5df21f4505">writesome</reimplements>
         <param>
           <type>const char *</type>
@@ -164,6 +174,7 @@
         <definition>size_t fc::stringstream::writesome</definition>
         <argsstring>(const std::shared_ptr&lt; const char &gt; &amp;buf, size_t len, size_t offset)</argsstring>
         <name>writesome</name>
+        <qualifiedname>fc::stringstream::writesome</qualifiedname>
         <reimplements refid="classfc_1_1ostream_1acb234eb77ec18eef2c2aeef8f645a862">writesome</reimplements>
         <param>
           <type>const std::shared_ptr&lt; const char &gt; &amp;</type>
@@ -190,6 +201,7 @@
         <definition>size_t fc::stringstream::readsome</definition>
         <argsstring>(char *buf, size_t len)</argsstring>
         <name>readsome</name>
+        <qualifiedname>fc::stringstream::readsome</qualifiedname>
         <reimplements refid="classfc_1_1istream_1a2d8500cfafdd8ee8134a6dbe30ffbc57">readsome</reimplements>
         <param>
           <type>char *</type>
@@ -223,6 +235,7 @@
         <definition>size_t fc::stringstream::readsome</definition>
         <argsstring>(const std::shared_ptr&lt; char &gt; &amp;buf, size_t len, size_t offset)</argsstring>
         <name>readsome</name>
+        <qualifiedname>fc::stringstream::readsome</qualifiedname>
         <reimplements refid="classfc_1_1istream_1a1480e604a53bd3f92f44c217a472fed0">readsome</reimplements>
         <param>
           <type>const std::shared_ptr&lt; char &gt; &amp;</type>
@@ -249,6 +262,7 @@
         <definition>void fc::stringstream::close</definition>
         <argsstring>()</argsstring>
         <name>close</name>
+        <qualifiedname>fc::stringstream::close</qualifiedname>
         <reimplements refid="classfc_1_1ostream_1ab0055550951d519b5cf95c2f4d07379c">close</reimplements>
         <briefdescription>
         </briefdescription>
@@ -263,6 +277,7 @@
         <definition>void fc::stringstream::flush</definition>
         <argsstring>()</argsstring>
         <name>flush</name>
+        <qualifiedname>fc::stringstream::flush</qualifiedname>
         <reimplements refid="classfc_1_1ostream_1af0a9d82410120b00b036462594f05549">flush</reimplements>
         <briefdescription>
         </briefdescription>
@@ -277,6 +292,7 @@
         <definition>char fc::stringstream::peek</definition>
         <argsstring>()</argsstring>
         <name>peek</name>
+        <qualifiedname>fc::stringstream::peek</qualifiedname>
         <briefdescription>
         </briefdescription>
         <detaileddescription>
@@ -285,22 +301,12 @@
         </inbodydescription>
         <location file="libraries/fc/include/fc/io/sstream.hpp" line="26" column="24" bodyfile="libraries/fc/src/io/sstream.cpp" bodystart="79" bodyend="87"/>
       </memberdef>
-      </sectiondef>
+    </sectiondef>
     <briefdescription>
     </briefdescription>
     <detaileddescription>
     </detaileddescription>
     <inheritancegraph>
-      <node id="1">
-        <label>fc::stringstream</label>
-        <link refid="classfc_1_1stringstream"/>
-        <childnode refid="2" relation="public-inheritance">
-        </childnode>
-      </node>
-      <node id="4">
-        <label>fc::istream</label>
-        <link refid="classfc_1_1istream"/>
-      </node>
       <node id="2">
         <label>fc::iostream</label>
         <link refid="classfc_1_1iostream"/>
@@ -309,22 +315,22 @@
         <childnode refid="4" relation="public-inheritance">
         </childnode>
       </node>
+      <node id="4">
+        <label>fc::istream</label>
+        <link refid="classfc_1_1istream"/>
+      </node>
       <node id="3">
         <label>fc::ostream</label>
         <link refid="classfc_1_1ostream"/>
+      </node>
+      <node id="1">
+        <label>fc::stringstream</label>
+        <link refid="classfc_1_1stringstream"/>
+        <childnode refid="2" relation="public-inheritance">
+        </childnode>
       </node>
     </inheritancegraph>
     <collaborationgraph>
-      <node id="1">
-        <label>fc::stringstream</label>
-        <link refid="classfc_1_1stringstream"/>
-        <childnode refid="2" relation="public-inheritance">
-        </childnode>
-      </node>
-      <node id="4">
-        <label>fc::istream</label>
-        <link refid="classfc_1_1istream"/>
-      </node>
       <node id="2">
         <label>fc::iostream</label>
         <link refid="classfc_1_1iostream"/>
@@ -333,12 +339,22 @@
         <childnode refid="4" relation="public-inheritance">
         </childnode>
       </node>
+      <node id="4">
+        <label>fc::istream</label>
+        <link refid="classfc_1_1istream"/>
+      </node>
       <node id="3">
         <label>fc::ostream</label>
         <link refid="classfc_1_1ostream"/>
       </node>
+      <node id="1">
+        <label>fc::stringstream</label>
+        <link refid="classfc_1_1stringstream"/>
+        <childnode refid="2" relation="public-inheritance">
+        </childnode>
+      </node>
     </collaborationgraph>
-    <location file="libraries/fc/include/fc/io/sstream.hpp" line="7" column="45" bodyfile="libraries/fc/include/fc/io/sstream.hpp" bodystart="7" bodyend="31"/>
+    <location file="libraries/fc/include/fc/io/sstream.hpp" line="7" column="3" bodyfile="libraries/fc/include/fc/io/sstream.hpp" bodystart="7" bodyend="31"/>
     <listofallmembers>
       <member refid="classfc_1_1stringstream_1a8723d4b7fe5111e7903224a713986860" prot="public" virt="non-virtual"><scope>fc::stringstream</scope><name>clear</name></member>
       <member refid="classfc_1_1stringstream_1af3cc03210ddbd01a8da08f1d92dbe6a1" prot="public" virt="virtual"><scope>fc::stringstream</scope><name>close</name></member>

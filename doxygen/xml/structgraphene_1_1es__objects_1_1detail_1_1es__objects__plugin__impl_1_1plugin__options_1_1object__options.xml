@@ -1,28 +1,15 @@
 <?xml version='1.0' encoding='UTF-8' standalone='no'?>
-<doxygen xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="compound.xsd" version="1.8.17">
+<doxygen xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="compound.xsd" version="1.9.8" xml:lang="en-US">
   <compounddef id="structgraphene_1_1es__objects_1_1detail_1_1es__objects__plugin__impl_1_1plugin__options_1_1object__options" kind="struct" language="C++" prot="public">
     <compoundname>graphene::es_objects::detail::es_objects_plugin_impl::plugin_options::object_options</compoundname>
-      <sectiondef kind="public-attrib">
+    <sectiondef kind="public-attrib">
       <memberdef kind="variable" id="structgraphene_1_1es__objects_1_1detail_1_1es__objects__plugin__impl_1_1plugin__options_1_1object__options_1ac02ef90f7d08292425623ed34d528e89" prot="public" static="no" mutable="no">
         <type>bool</type>
         <definition>bool graphene::es_objects::detail::es_objects_plugin_impl::plugin_options::object_options::enabled</definition>
         <argsstring></argsstring>
         <name>enabled</name>
+        <qualifiedname>graphene::es_objects::detail::es_objects_plugin_impl::plugin_options::object_options::enabled</qualifiedname>
         <initializer>= true</initializer>
-        <briefdescription>
-        </briefdescription>
-        <detaileddescription>
-        </detaileddescription>
-        <inbodydescription>
-        </inbodydescription>
-        <location file="libraries/plugins/es_objects/es_objects.cpp" line="66" column="18" bodyfile="libraries/plugins/es_objects/es_objects.cpp" bodystart="66" bodyend="-1"/>
-      </memberdef>
-      <memberdef kind="variable" id="structgraphene_1_1es__objects_1_1detail_1_1es__objects__plugin__impl_1_1plugin__options_1_1object__options_1a96082cdea8ea4f9779663c6a695fd903" prot="public" static="no" mutable="no">
-        <type>bool</type>
-        <definition>bool graphene::es_objects::detail::es_objects_plugin_impl::plugin_options::object_options::store_updates</definition>
-        <argsstring></argsstring>
-        <name>store_updates</name>
-        <initializer>= false</initializer>
         <briefdescription>
         </briefdescription>
         <detaileddescription>
@@ -31,11 +18,12 @@
         </inbodydescription>
         <location file="libraries/plugins/es_objects/es_objects.cpp" line="67" column="18" bodyfile="libraries/plugins/es_objects/es_objects.cpp" bodystart="67" bodyend="-1"/>
       </memberdef>
-      <memberdef kind="variable" id="structgraphene_1_1es__objects_1_1detail_1_1es__objects__plugin__impl_1_1plugin__options_1_1object__options_1af3a43ab05c5f63bca3b296c1134dd8a0" prot="public" static="no" mutable="no">
+      <memberdef kind="variable" id="structgraphene_1_1es__objects_1_1detail_1_1es__objects__plugin__impl_1_1plugin__options_1_1object__options_1a96082cdea8ea4f9779663c6a695fd903" prot="public" static="no" mutable="no">
         <type>bool</type>
-        <definition>bool graphene::es_objects::detail::es_objects_plugin_impl::plugin_options::object_options::no_delete</definition>
+        <definition>bool graphene::es_objects::detail::es_objects_plugin_impl::plugin_options::object_options::store_updates</definition>
         <argsstring></argsstring>
-        <name>no_delete</name>
+        <name>store_updates</name>
+        <qualifiedname>graphene::es_objects::detail::es_objects_plugin_impl::plugin_options::object_options::store_updates</qualifiedname>
         <initializer>= false</initializer>
         <briefdescription>
         </briefdescription>
@@ -45,11 +33,27 @@
         </inbodydescription>
         <location file="libraries/plugins/es_objects/es_objects.cpp" line="68" column="18" bodyfile="libraries/plugins/es_objects/es_objects.cpp" bodystart="68" bodyend="-1"/>
       </memberdef>
+      <memberdef kind="variable" id="structgraphene_1_1es__objects_1_1detail_1_1es__objects__plugin__impl_1_1plugin__options_1_1object__options_1af3a43ab05c5f63bca3b296c1134dd8a0" prot="public" static="no" mutable="no">
+        <type>bool</type>
+        <definition>bool graphene::es_objects::detail::es_objects_plugin_impl::plugin_options::object_options::no_delete</definition>
+        <argsstring></argsstring>
+        <name>no_delete</name>
+        <qualifiedname>graphene::es_objects::detail::es_objects_plugin_impl::plugin_options::object_options::no_delete</qualifiedname>
+        <initializer>= false</initializer>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="libraries/plugins/es_objects/es_objects.cpp" line="69" column="18" bodyfile="libraries/plugins/es_objects/es_objects.cpp" bodystart="69" bodyend="-1"/>
+      </memberdef>
       <memberdef kind="variable" id="structgraphene_1_1es__objects_1_1detail_1_1es__objects__plugin__impl_1_1plugin__options_1_1object__options_1ab955c988926d447834fd8391e3a1d229" prot="public" static="no" mutable="no">
         <type>string</type>
         <definition>string graphene::es_objects::detail::es_objects_plugin_impl::plugin_options::object_options::index_name</definition>
         <argsstring></argsstring>
         <name>index_name</name>
+        <qualifiedname>graphene::es_objects::detail::es_objects_plugin_impl::plugin_options::object_options::index_name</qualifiedname>
         <initializer>= &quot;&quot;</initializer>
         <briefdescription>
         </briefdescription>
@@ -57,15 +61,16 @@
         </detaileddescription>
         <inbodydescription>
         </inbodydescription>
-        <location file="libraries/plugins/es_objects/es_objects.cpp" line="69" column="20" bodyfile="libraries/plugins/es_objects/es_objects.cpp" bodystart="69" bodyend="-1"/>
+        <location file="libraries/plugins/es_objects/es_objects.cpp" line="70" column="20" bodyfile="libraries/plugins/es_objects/es_objects.cpp" bodystart="70" bodyend="-1"/>
       </memberdef>
-      </sectiondef>
-      <sectiondef kind="public-func">
+    </sectiondef>
+    <sectiondef kind="public-func">
       <memberdef kind="function" id="structgraphene_1_1es__objects_1_1detail_1_1es__objects__plugin__impl_1_1plugin__options_1_1object__options_1a6c6e5d99bbc93cdd011ce7a62e3c4889" prot="public" static="no" const="no" explicit="no" inline="yes" virt="non-virtual">
         <type></type>
         <definition>graphene::es_objects::detail::es_objects_plugin_impl::plugin_options::object_options::object_options</definition>
         <argsstring>(bool e, bool su, bool nd, const string &amp;in)</argsstring>
         <name>object_options</name>
+        <qualifiedname>graphene::es_objects::detail::es_objects_plugin_impl::plugin_options::object_options::object_options</qualifiedname>
         <param>
           <type>bool</type>
           <declname>e</declname>
@@ -88,17 +93,14 @@
         </detaileddescription>
         <inbodydescription>
         </inbodydescription>
-        <location file="libraries/plugins/es_objects/es_objects.cpp" line="62" column="13" bodyfile="libraries/plugins/es_objects/es_objects.cpp" bodystart="62" bodyend="64"/>
+        <location file="libraries/plugins/es_objects/es_objects.cpp" line="63" column="13" bodyfile="libraries/plugins/es_objects/es_objects.cpp" bodystart="63" bodyend="65"/>
       </memberdef>
-      </sectiondef>
+    </sectiondef>
     <briefdescription>
     </briefdescription>
     <detaileddescription>
     </detaileddescription>
     <collaborationgraph>
-      <node id="2">
-        <label>string</label>
-      </node>
       <node id="1">
         <label>graphene::es_objects::detail::es_objects_plugin_impl::plugin_options::object_options</label>
         <link refid="structgraphene_1_1es__objects_1_1detail_1_1es__objects__plugin__impl_1_1plugin__options_1_1object__options"/>
@@ -106,8 +108,11 @@
           <edgelabel>index_name</edgelabel>
         </childnode>
       </node>
+      <node id="2">
+        <label>string</label>
+      </node>
     </collaborationgraph>
-    <location file="libraries/plugins/es_objects/es_objects.cpp" line="61" column="1" bodyfile="libraries/plugins/es_objects/es_objects.cpp" bodystart="60" bodyend="70"/>
+    <location file="libraries/plugins/es_objects/es_objects.cpp" line="61" column="10" bodyfile="libraries/plugins/es_objects/es_objects.cpp" bodystart="62" bodyend="71"/>
     <listofallmembers>
       <member refid="structgraphene_1_1es__objects_1_1detail_1_1es__objects__plugin__impl_1_1plugin__options_1_1object__options_1ac02ef90f7d08292425623ed34d528e89" prot="public" virt="non-virtual"><scope>graphene::es_objects::detail::es_objects_plugin_impl::plugin_options::object_options</scope><name>enabled</name></member>
       <member refid="structgraphene_1_1es__objects_1_1detail_1_1es__objects__plugin__impl_1_1plugin__options_1_1object__options_1ab955c988926d447834fd8391e3a1d229" prot="public" virt="non-virtual"><scope>graphene::es_objects::detail::es_objects_plugin_impl::plugin_options::object_options</scope><name>index_name</name></member>

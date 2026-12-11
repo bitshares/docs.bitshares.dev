@@ -1,16 +1,17 @@
 <?xml version='1.0' encoding='UTF-8' standalone='no'?>
-<doxygen xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="compound.xsd" version="1.8.17">
+<doxygen xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="compound.xsd" version="1.9.8" xml:lang="en-US">
   <compounddef id="structgraphene_1_1protocol_1_1credit__offer__create__operation" kind="struct" language="C++" prot="public">
     <compoundname>graphene::protocol::credit_offer_create_operation</compoundname>
     <basecompoundref refid="structgraphene_1_1protocol_1_1base__operation" prot="public" virt="non-virtual">graphene::protocol::base_operation</basecompoundref>
     <includes refid="credit__offer_8hpp" local="no">credit_offer.hpp</includes>
     <innerclass refid="structgraphene_1_1protocol_1_1credit__offer__create__operation_1_1fee__params__t" prot="public">graphene::protocol::credit_offer_create_operation::fee_params_t</innerclass>
-      <sectiondef kind="public-attrib">
+    <sectiondef kind="public-attrib">
       <memberdef kind="variable" id="structgraphene_1_1protocol_1_1credit__offer__create__operation_1abdc36fdf4618a17a883f2e6744c6d34c" prot="public" static="no" mutable="no">
         <type><ref refid="structgraphene_1_1protocol_1_1asset" kindref="compound">asset</ref></type>
         <definition>asset graphene::protocol::credit_offer_create_operation::fee</definition>
         <argsstring></argsstring>
         <name>fee</name>
+        <qualifiedname>graphene::protocol::credit_offer_create_operation::fee</qualifiedname>
         <briefdescription>
 <para>Operation fee. </para>
         </briefdescription>
@@ -25,6 +26,7 @@
         <definition>account_id_type graphene::protocol::credit_offer_create_operation::owner_account</definition>
         <argsstring></argsstring>
         <name>owner_account</name>
+        <qualifiedname>graphene::protocol::credit_offer_create_operation::owner_account</qualifiedname>
         <briefdescription>
 <para>Owner of the credit offer. </para>
         </briefdescription>
@@ -39,6 +41,7 @@
         <definition>asset_id_type graphene::protocol::credit_offer_create_operation::asset_type</definition>
         <argsstring></argsstring>
         <name>asset_type</name>
+        <qualifiedname>graphene::protocol::credit_offer_create_operation::asset_type</qualifiedname>
         <briefdescription>
 <para>Asset type in the credit offer. </para>
         </briefdescription>
@@ -53,6 +56,7 @@
         <definition>share_type graphene::protocol::credit_offer_create_operation::balance</definition>
         <argsstring></argsstring>
         <name>balance</name>
+        <qualifiedname>graphene::protocol::credit_offer_create_operation::balance</qualifiedname>
         <briefdescription>
 <para>Usable amount in the credit offer. </para>
         </briefdescription>
@@ -67,6 +71,7 @@
         <definition>uint32_t graphene::protocol::credit_offer_create_operation::fee_rate</definition>
         <argsstring></argsstring>
         <name>fee_rate</name>
+        <qualifiedname>graphene::protocol::credit_offer_create_operation::fee_rate</qualifiedname>
         <initializer>= 0</initializer>
         <briefdescription>
 <para>Fee rate, the demominator is GRAPHENE_FEE_RATE_DENOM. </para>
@@ -82,6 +87,7 @@
         <definition>uint32_t graphene::protocol::credit_offer_create_operation::max_duration_seconds</definition>
         <argsstring></argsstring>
         <name>max_duration_seconds</name>
+        <qualifiedname>graphene::protocol::credit_offer_create_operation::max_duration_seconds</qualifiedname>
         <initializer>= 0</initializer>
         <briefdescription>
 <para>The time limit that borrowed funds should be repaid. </para>
@@ -97,6 +103,7 @@
         <definition>share_type graphene::protocol::credit_offer_create_operation::min_deal_amount</definition>
         <argsstring></argsstring>
         <name>min_deal_amount</name>
+        <qualifiedname>graphene::protocol::credit_offer_create_operation::min_deal_amount</qualifiedname>
         <briefdescription>
 <para>Minimum amount to borrow for each new deal. </para>
         </briefdescription>
@@ -111,6 +118,7 @@
         <definition>bool graphene::protocol::credit_offer_create_operation::enabled</definition>
         <argsstring></argsstring>
         <name>enabled</name>
+        <qualifiedname>graphene::protocol::credit_offer_create_operation::enabled</qualifiedname>
         <initializer>= false</initializer>
         <briefdescription>
 <para>Whether this offer is available. </para>
@@ -126,6 +134,7 @@
         <definition>time_point_sec graphene::protocol::credit_offer_create_operation::auto_disable_time</definition>
         <argsstring></argsstring>
         <name>auto_disable_time</name>
+        <qualifiedname>graphene::protocol::credit_offer_create_operation::auto_disable_time</qualifiedname>
         <briefdescription>
 <para>The time when this offer will be disabled automatically. </para>
         </briefdescription>
@@ -140,6 +149,7 @@
         <definition>flat_map&lt;asset_id_type, price&gt; graphene::protocol::credit_offer_create_operation::acceptable_collateral</definition>
         <argsstring></argsstring>
         <name>acceptable_collateral</name>
+        <qualifiedname>graphene::protocol::credit_offer_create_operation::acceptable_collateral</qualifiedname>
         <briefdescription>
 <para>Types and rates of acceptable collateral. </para>
         </briefdescription>
@@ -154,6 +164,7 @@
         <definition>flat_map&lt;account_id_type, share_type&gt; graphene::protocol::credit_offer_create_operation::acceptable_borrowers</definition>
         <argsstring></argsstring>
         <name>acceptable_borrowers</name>
+        <qualifiedname>graphene::protocol::credit_offer_create_operation::acceptable_borrowers</qualifiedname>
         <briefdescription>
 <para>Allowed borrowers and their maximum amounts to borrow. No limitation if empty. </para>
         </briefdescription>
@@ -168,6 +179,7 @@
         <definition>extensions_type graphene::protocol::credit_offer_create_operation::extensions</definition>
         <argsstring></argsstring>
         <name>extensions</name>
+        <qualifiedname>graphene::protocol::credit_offer_create_operation::extensions</qualifiedname>
         <briefdescription>
 <para>Unused. Reserved for future use. </para>
         </briefdescription>
@@ -177,13 +189,14 @@
         </inbodydescription>
         <location file="libraries/protocol/include/graphene/protocol/credit_offer.hpp" line="59" column="23" bodyfile="libraries/protocol/include/graphene/protocol/credit_offer.hpp" bodystart="59" bodyend="-1"/>
       </memberdef>
-      </sectiondef>
-      <sectiondef kind="public-func">
+    </sectiondef>
+    <sectiondef kind="public-func">
       <memberdef kind="function" id="structgraphene_1_1protocol_1_1credit__offer__create__operation_1a78bca621850552828077f5742d73404d" prot="public" static="no" const="yes" explicit="no" inline="yes" virt="non-virtual">
         <type>account_id_type</type>
         <definition>account_id_type graphene::protocol::credit_offer_create_operation::fee_payer</definition>
         <argsstring>() const</argsstring>
         <name>fee_payer</name>
+        <qualifiedname>graphene::protocol::credit_offer_create_operation::fee_payer</qualifiedname>
         <briefdescription>
         </briefdescription>
         <detaileddescription>
@@ -197,6 +210,7 @@
         <definition>void graphene::protocol::credit_offer_create_operation::validate</definition>
         <argsstring>() const override</argsstring>
         <name>validate</name>
+        <qualifiedname>graphene::protocol::credit_offer_create_operation::validate</qualifiedname>
         <reimplements refid="structgraphene_1_1protocol_1_1base__operation_1a23d617a6fa0921d3f5b51dd5167e7a29">validate</reimplements>
         <briefdescription>
         </briefdescription>
@@ -211,6 +225,7 @@
         <definition>share_type graphene::protocol::credit_offer_create_operation::calculate_fee</definition>
         <argsstring>(const fee_params_t &amp;k) const</argsstring>
         <name>calculate_fee</name>
+        <qualifiedname>graphene::protocol::credit_offer_create_operation::calculate_fee</qualifiedname>
         <param>
           <type>const <ref refid="structgraphene_1_1protocol_1_1credit__offer__create__operation_1_1fee__params__t" kindref="compound">fee_params_t</ref> &amp;</type>
           <declname>k</declname>
@@ -223,7 +238,7 @@
         </inbodydescription>
         <location file="libraries/protocol/include/graphene/protocol/credit_offer.hpp" line="63" column="23" bodyfile="libraries/protocol/credit_offer.cpp" bodystart="79" bodyend="84"/>
       </memberdef>
-      </sectiondef>
+    </sectiondef>
     <briefdescription>
 <para>Create a new credit offer. </para>
     </briefdescription>
@@ -243,29 +258,22 @@
       </node>
     </inheritancegraph>
     <collaborationgraph>
-      <node id="9">
-        <label>flat_map&lt; asset_id_type, graphene::protocol::price &gt;</label>
-      </node>
       <node id="5">
-        <label>fc::safe_base&lt; int64_t &gt;</label>
+        <label>fc::safe_base&lt; T, &gt;</label>
         <link refid="structfc_1_1safe__base"/>
       </node>
       <node id="7">
-        <label>account_id_type</label>
-      </node>
-      <node id="4">
-        <label>fc::safe&lt; int64_t &gt;</label>
-        <link refid="structfc_1_1safe"/>
-        <childnode refid="5" relation="public-inheritance">
-        </childnode>
-      </node>
-      <node id="6">
         <label>fc::time_point_sec</label>
         <link refid="classfc_1_1time__point__sec"/>
       </node>
-      <node id="2">
-        <label>graphene::protocol::base_operation</label>
-        <link refid="structgraphene_1_1protocol_1_1base__operation"/>
+      <node id="9">
+        <label>flat_map&lt; account_id_type, fc::safe &gt;</label>
+      </node>
+      <node id="8">
+        <label>flat_map&lt; asset_id_type, graphene::protocol::price &gt;</label>
+      </node>
+      <node id="6">
+        <label>account_id_type</label>
       </node>
       <node id="3">
         <label>graphene::protocol::asset</label>
@@ -274,8 +282,9 @@
           <edgelabel>amount</edgelabel>
         </childnode>
       </node>
-      <node id="8">
-        <label>flat_map&lt; account_id_type, fc::safe &gt;</label>
+      <node id="2">
+        <label>graphene::protocol::base_operation</label>
+        <link refid="structgraphene_1_1protocol_1_1base__operation"/>
       </node>
       <node id="1">
         <label>graphene::protocol::credit_offer_create_operation</label>
@@ -286,24 +295,30 @@
           <edgelabel>fee</edgelabel>
         </childnode>
         <childnode refid="6" relation="usage">
-          <edgelabel>auto_disable_time</edgelabel>
-        </childnode>
-        <childnode refid="7" relation="usage">
           <edgelabel>owner_account</edgelabel>
-        </childnode>
-        <childnode refid="8" relation="usage">
-          <edgelabel>acceptable_borrowers</edgelabel>
         </childnode>
         <childnode refid="4" relation="usage">
           <edgelabel>balance</edgelabel>
           <edgelabel>min_deal_amount</edgelabel>
         </childnode>
-        <childnode refid="9" relation="usage">
+        <childnode refid="7" relation="usage">
+          <edgelabel>auto_disable_time</edgelabel>
+        </childnode>
+        <childnode refid="8" relation="usage">
           <edgelabel>acceptable_collateral</edgelabel>
+        </childnode>
+        <childnode refid="9" relation="usage">
+          <edgelabel>acceptable_borrowers</edgelabel>
+        </childnode>
+      </node>
+      <node id="4">
+        <label>fc::safe&lt; int64_t &gt;</label>
+        <link refid="structfc_1_1safe"/>
+        <childnode refid="5" relation="public-inheritance">
         </childnode>
       </node>
     </collaborationgraph>
-    <location file="libraries/protocol/include/graphene/protocol/credit_offer.hpp" line="37" column="1" bodyfile="libraries/protocol/include/graphene/protocol/credit_offer.hpp" bodystart="36" bodyend="64"/>
+    <location file="libraries/protocol/include/graphene/protocol/credit_offer.hpp" line="36" column="4" bodyfile="libraries/protocol/include/graphene/protocol/credit_offer.hpp" bodystart="37" bodyend="64"/>
     <listofallmembers>
       <member refid="structgraphene_1_1protocol_1_1credit__offer__create__operation_1a49d5bfa303c81f2348d158444a301b52" prot="public" virt="non-virtual"><scope>graphene::protocol::credit_offer_create_operation</scope><name>acceptable_borrowers</name></member>
       <member refid="structgraphene_1_1protocol_1_1credit__offer__create__operation_1a99e48178fb2250fcb7a9274afb3042bd" prot="public" virt="non-virtual"><scope>graphene::protocol::credit_offer_create_operation</scope><name>acceptable_collateral</name></member>

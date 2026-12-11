@@ -1,45 +1,44 @@
 <?xml version='1.0' encoding='UTF-8' standalone='no'?>
-<doxygen xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="compound.xsd" version="1.8.17">
+<doxygen xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="compound.xsd" version="1.9.8" xml:lang="en-US">
   <compounddef id="structgraphene_1_1wallet_1_1exported__keys" kind="struct" language="C++" prot="public">
     <compoundname>graphene::wallet::exported_keys</compoundname>
     <includes refid="wallet__structs_8hpp" local="no">wallet_structs.hpp</includes>
-      <sectiondef kind="public-attrib">
+    <sectiondef kind="public-attrib">
       <memberdef kind="variable" id="structgraphene_1_1wallet_1_1exported__keys_1a7bb480d69962bfc673411a99a67588c7" prot="public" static="no" mutable="no">
         <type><ref refid="classfc_1_1sha512" kindref="compound">fc::sha512</ref></type>
         <definition>fc::sha512 graphene::wallet::exported_keys::password_checksum</definition>
         <argsstring></argsstring>
         <name>password_checksum</name>
+        <qualifiedname>graphene::wallet::exported_keys::password_checksum</qualifiedname>
         <briefdescription>
         </briefdescription>
         <detaileddescription>
         </detaileddescription>
         <inbodydescription>
         </inbodydescription>
-        <location file="libraries/wallet/include/graphene/wallet/wallet_structs.hpp" line="208" column="16" bodyfile="libraries/wallet/include/graphene/wallet/wallet_structs.hpp" bodystart="208" bodyend="-1"/>
+        <location file="libraries/wallet/include/graphene/wallet/wallet_structs.hpp" line="207" column="16" bodyfile="libraries/wallet/include/graphene/wallet/wallet_structs.hpp" bodystart="207" bodyend="-1"/>
       </memberdef>
       <memberdef kind="variable" id="structgraphene_1_1wallet_1_1exported__keys_1a0f8c2bbf9deea3dc05a02ff0be1de8d5" prot="public" static="no" mutable="no">
         <type>vector&lt; <ref refid="structgraphene_1_1wallet_1_1exported__account__keys" kindref="compound">exported_account_keys</ref> &gt;</type>
         <definition>vector&lt;exported_account_keys&gt; graphene::wallet::exported_keys::account_keys</definition>
         <argsstring></argsstring>
         <name>account_keys</name>
+        <qualifiedname>graphene::wallet::exported_keys::account_keys</qualifiedname>
         <briefdescription>
         </briefdescription>
         <detaileddescription>
         </detaileddescription>
         <inbodydescription>
         </inbodydescription>
-        <location file="libraries/wallet/include/graphene/wallet/wallet_structs.hpp" line="209" column="12" bodyfile="libraries/wallet/include/graphene/wallet/wallet_structs.hpp" bodystart="209" bodyend="-1"/>
+        <location file="libraries/wallet/include/graphene/wallet/wallet_structs.hpp" line="208" column="12" bodyfile="libraries/wallet/include/graphene/wallet/wallet_structs.hpp" bodystart="208" bodyend="-1"/>
       </memberdef>
-      </sectiondef>
+    </sectiondef>
     <briefdescription>
     </briefdescription>
     <detaileddescription>
     </detaileddescription>
     <collaborationgraph>
       <node id="2">
-        <label>vector&lt; graphene::wallet::exported_account_keys &gt;</label>
-      </node>
-      <node id="3">
         <label>fc::sha512</label>
         <link refid="classfc_1_1sha512"/>
       </node>
@@ -47,14 +46,17 @@
         <label>graphene::wallet::exported_keys</label>
         <link refid="structgraphene_1_1wallet_1_1exported__keys"/>
         <childnode refid="2" relation="usage">
-          <edgelabel>account_keys</edgelabel>
-        </childnode>
-        <childnode refid="3" relation="usage">
           <edgelabel>password_checksum</edgelabel>
         </childnode>
+        <childnode refid="3" relation="usage">
+          <edgelabel>account_keys</edgelabel>
+        </childnode>
+      </node>
+      <node id="3">
+        <label>vector&lt; graphene::wallet::exported_account_keys &gt;</label>
       </node>
     </collaborationgraph>
-    <location file="libraries/wallet/include/graphene/wallet/wallet_structs.hpp" line="207" column="1" bodyfile="libraries/wallet/include/graphene/wallet/wallet_structs.hpp" bodystart="206" bodyend="210"/>
+    <location file="libraries/wallet/include/graphene/wallet/wallet_structs.hpp" line="205" column="1" bodyfile="libraries/wallet/include/graphene/wallet/wallet_structs.hpp" bodystart="206" bodyend="209"/>
     <listofallmembers>
       <member refid="structgraphene_1_1wallet_1_1exported__keys_1a0f8c2bbf9deea3dc05a02ff0be1de8d5" prot="public" virt="non-virtual"><scope>graphene::wallet::exported_keys</scope><name>account_keys</name></member>
       <member refid="structgraphene_1_1wallet_1_1exported__keys_1a7bb480d69962bfc673411a99a67588c7" prot="public" virt="non-virtual"><scope>graphene::wallet::exported_keys</scope><name>password_checksum</name></member>

@@ -1,16 +1,17 @@
 <?xml version='1.0' encoding='UTF-8' standalone='no'?>
-<doxygen xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="compound.xsd" version="1.8.17">
+<doxygen xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="compound.xsd" version="1.9.8" xml:lang="en-US">
   <compounddef id="classgraphene_1_1net_1_1detail_1_1statistics__gathering__node__delegate__wrapper" kind="class" language="C++" prot="public">
     <compoundname>graphene::net::detail::statistics_gathering_node_delegate_wrapper</compoundname>
     <basecompoundref refid="classgraphene_1_1net_1_1node__delegate" prot="public" virt="non-virtual">graphene::net::node_delegate</basecompoundref>
     <includes refid="node__impl_8hxx" local="no">node_impl.hxx</includes>
     <innerclass refid="classgraphene_1_1net_1_1detail_1_1statistics__gathering__node__delegate__wrapper_1_1call__statistics__collector" prot="private">graphene::net::detail::statistics_gathering_node_delegate_wrapper::call_statistics_collector</innerclass>
-      <sectiondef kind="private-type">
+    <sectiondef kind="private-type">
       <memberdef kind="typedef" id="classgraphene_1_1net_1_1detail_1_1statistics__gathering__node__delegate__wrapper_1a1624894149e76f131041cc1af9f85b7e" prot="private" static="no">
         <type>boost::accumulators::accumulator_set&lt; int64_t, boost::accumulators::stats&lt; boost::accumulators::tag::min, boost::accumulators::tag::rolling_mean, boost::accumulators::tag::max, boost::accumulators::tag::sum, boost::accumulators::tag::count &gt; &gt;</type>
         <definition>using graphene::net::detail::statistics_gathering_node_delegate_wrapper::call_stats_accumulator =  boost::accumulators::accumulator_set&lt; int64_t, boost::accumulators::stats&lt; boost::accumulators::tag::min, boost::accumulators::tag::rolling_mean, boost::accumulators::tag::max, boost::accumulators::tag::sum, boost::accumulators::tag::count&gt; &gt;</definition>
         <argsstring></argsstring>
         <name>call_stats_accumulator</name>
+        <qualifiedname>graphene::net::detail::statistics_gathering_node_delegate_wrapper::call_stats_accumulator</qualifiedname>
         <briefdescription>
         </briefdescription>
         <detaileddescription>
@@ -19,13 +20,14 @@
         </inbodydescription>
         <location file="libraries/net/node_impl.hxx" line="266" column="7" bodyfile="libraries/net/node_impl.hxx" bodystart="271" bodyend="-1"/>
       </memberdef>
-      </sectiondef>
-      <sectiondef kind="private-attrib">
+    </sectiondef>
+    <sectiondef kind="private-attrib">
       <memberdef kind="variable" id="classgraphene_1_1net_1_1detail_1_1statistics__gathering__node__delegate__wrapper_1ac181724dfb60ed0944bde838e6a0a838" prot="private" static="no" mutable="no">
         <type>std::shared_ptr&lt; <ref refid="classgraphene_1_1net_1_1node__delegate" kindref="compound">node_delegate</ref> &gt;</type>
         <definition>std::shared_ptr&lt;node_delegate&gt; graphene::net::detail::statistics_gathering_node_delegate_wrapper::_node_delegate</definition>
         <argsstring></argsstring>
         <name>_node_delegate</name>
+        <qualifiedname>graphene::net::detail::statistics_gathering_node_delegate_wrapper::_node_delegate</qualifiedname>
         <briefdescription>
         </briefdescription>
         <detaileddescription>
@@ -39,6 +41,7 @@
         <definition>fc::thread* graphene::net::detail::statistics_gathering_node_delegate_wrapper::_thread</definition>
         <argsstring></argsstring>
         <name>_thread</name>
+        <qualifiedname>graphene::net::detail::statistics_gathering_node_delegate_wrapper::_thread</qualifiedname>
         <briefdescription>
         </briefdescription>
         <detaileddescription>
@@ -47,13 +50,14 @@
         </inbodydescription>
         <location file="libraries/net/node_impl.hxx" line="264" column="18" bodyfile="libraries/net/node_impl.hxx" bodystart="264" bodyend="-1"/>
       </memberdef>
-      </sectiondef>
-      <sectiondef kind="public-func">
+    </sectiondef>
+    <sectiondef kind="public-func">
       <memberdef kind="function" id="classgraphene_1_1net_1_1detail_1_1statistics__gathering__node__delegate__wrapper_1af2063679a7be2f9f5c34fde9fe11df27" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
         <type></type>
         <definition>graphene::net::detail::statistics_gathering_node_delegate_wrapper::statistics_gathering_node_delegate_wrapper</definition>
         <argsstring>(std::shared_ptr&lt; node_delegate &gt; delegate, fc::thread *thread_for_delegate_calls)</argsstring>
         <name>statistics_gathering_node_delegate_wrapper</name>
+        <qualifiedname>graphene::net::detail::statistics_gathering_node_delegate_wrapper::statistics_gathering_node_delegate_wrapper</qualifiedname>
         <param>
           <type>std::shared_ptr&lt; <ref refid="classgraphene_1_1net_1_1node__delegate" kindref="compound">node_delegate</ref> &gt;</type>
           <declname>delegate</declname>
@@ -68,26 +72,28 @@
         </detaileddescription>
         <inbodydescription>
         </inbodydescription>
-        <location file="libraries/net/node_impl.hxx" line="365" column="7" bodyfile="libraries/net/node.cpp" bodystart="5238" bodyend="5243"/>
+        <location file="libraries/net/node_impl.hxx" line="365" column="7" bodyfile="libraries/net/node.cpp" bodystart="5243" bodyend="5248"/>
       </memberdef>
       <memberdef kind="function" id="classgraphene_1_1net_1_1detail_1_1statistics__gathering__node__delegate__wrapper_1ab987dcd9e4000a1ef5c311aac7330048" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
         <type><ref refid="classfc_1_1variant__object" kindref="compound">fc::variant_object</ref></type>
         <definition>fc::variant_object graphene::net::detail::statistics_gathering_node_delegate_wrapper::get_call_statistics</definition>
         <argsstring>()</argsstring>
         <name>get_call_statistics</name>
+        <qualifiedname>graphene::net::detail::statistics_gathering_node_delegate_wrapper::get_call_statistics</qualifiedname>
         <briefdescription>
         </briefdescription>
         <detaileddescription>
         </detaileddescription>
         <inbodydescription>
         </inbodydescription>
-        <location file="libraries/net/node_impl.hxx" line="368" column="26" bodyfile="libraries/net/node.cpp" bodystart="5246" bodyend="5274"/>
+        <location file="libraries/net/node_impl.hxx" line="368" column="26" bodyfile="libraries/net/node.cpp" bodystart="5251" bodyend="5279"/>
       </memberdef>
       <memberdef kind="function" id="classgraphene_1_1net_1_1detail_1_1statistics__gathering__node__delegate__wrapper_1a2380752b08d06a0ebc904cd5311c1b53" prot="public" static="no" const="no" explicit="no" inline="no" virt="virtual">
         <type>bool</type>
         <definition>bool graphene::net::detail::statistics_gathering_node_delegate_wrapper::has_item</definition>
         <argsstring>(const graphene::net::item_id &amp;id) override</argsstring>
         <name>has_item</name>
+        <qualifiedname>graphene::net::detail::statistics_gathering_node_delegate_wrapper::has_item</qualifiedname>
         <reimplements refid="classgraphene_1_1net_1_1node__delegate_1ae73a8679f1f836d42e5ee06ae0951201">has_item</reimplements>
         <param>
           <type>const <ref refid="structgraphene_1_1net_1_1item__id" kindref="compound">graphene::net::item_id</ref> &amp;</type>
@@ -100,13 +106,14 @@
         </detaileddescription>
         <inbodydescription>
         </inbodydescription>
-        <location file="libraries/net/node_impl.hxx" line="370" column="12" bodyfile="libraries/net/node.cpp" bodystart="5332" bodyend="5335"/>
+        <location file="libraries/net/node_impl.hxx" line="370" column="12" bodyfile="libraries/net/node.cpp" bodystart="5337" bodyend="5340"/>
       </memberdef>
       <memberdef kind="function" id="classgraphene_1_1net_1_1detail_1_1statistics__gathering__node__delegate__wrapper_1a825a59ae61898c188270c66f91803ae0" prot="public" static="no" const="no" explicit="no" inline="no" virt="virtual">
         <type>void</type>
         <definition>void graphene::net::detail::statistics_gathering_node_delegate_wrapper::handle_message</definition>
         <argsstring>(const message &amp;) override</argsstring>
         <name>handle_message</name>
+        <qualifiedname>graphene::net::detail::statistics_gathering_node_delegate_wrapper::handle_message</qualifiedname>
         <reimplements refid="classgraphene_1_1net_1_1node__delegate_1a738c6181f8e461b147934d7b79e710f8">handle_message</reimplements>
         <param>
           <type>const <ref refid="structgraphene_1_1net_1_1message" kindref="compound">message</ref> &amp;</type>
@@ -129,13 +136,14 @@
         </detaileddescription>
         <inbodydescription>
         </inbodydescription>
-        <location file="libraries/net/node_impl.hxx" line="371" column="12" bodyfile="libraries/net/node.cpp" bodystart="5337" bodyend="5340"/>
+        <location file="libraries/net/node_impl.hxx" line="371" column="12" bodyfile="libraries/net/node.cpp" bodystart="5342" bodyend="5345"/>
       </memberdef>
       <memberdef kind="function" id="classgraphene_1_1net_1_1detail_1_1statistics__gathering__node__delegate__wrapper_1ab7f843bf1cc02857465130dd34999580" prot="public" static="no" const="no" explicit="no" inline="no" virt="virtual">
         <type>bool</type>
         <definition>bool graphene::net::detail::statistics_gathering_node_delegate_wrapper::handle_block</definition>
         <argsstring>(const graphene::net::block_message &amp;block_message, bool sync_mode, std::vector&lt; message_hash_type &gt; &amp;contained_transaction_msg_ids) override</argsstring>
         <name>handle_block</name>
+        <qualifiedname>graphene::net::detail::statistics_gathering_node_delegate_wrapper::handle_block</qualifiedname>
         <reimplements refid="classgraphene_1_1net_1_1node__delegate_1a8813881e942d58cb1fa424bbf331a983">handle_block</reimplements>
         <param>
           <type>const <ref refid="structgraphene_1_1net_1_1block__message" kindref="compound">graphene::net::block_message</ref> &amp;</type>
@@ -193,13 +201,14 @@
         </detaileddescription>
         <inbodydescription>
         </inbodydescription>
-        <location file="libraries/net/node_impl.hxx" line="372" column="12" bodyfile="libraries/net/node.cpp" bodystart="5342" bodyend="5346"/>
+        <location file="libraries/net/node_impl.hxx" line="372" column="12" bodyfile="libraries/net/node.cpp" bodystart="5347" bodyend="5351"/>
       </memberdef>
       <memberdef kind="function" id="classgraphene_1_1net_1_1detail_1_1statistics__gathering__node__delegate__wrapper_1a4f226499fd8a014448a21b8016a3cb86" prot="public" static="no" const="no" explicit="no" inline="no" virt="virtual">
         <type>void</type>
         <definition>void graphene::net::detail::statistics_gathering_node_delegate_wrapper::handle_transaction</definition>
         <argsstring>(const graphene::net::trx_message &amp;transaction_message) override</argsstring>
         <name>handle_transaction</name>
+        <qualifiedname>graphene::net::detail::statistics_gathering_node_delegate_wrapper::handle_transaction</qualifiedname>
         <reimplements refid="classgraphene_1_1net_1_1node__delegate_1a012e220463b248980525219ae44ee0a3">handle_transaction</reimplements>
         <param>
           <type>const <ref refid="structgraphene_1_1net_1_1trx__message" kindref="compound">graphene::net::trx_message</ref> &amp;</type>
@@ -222,14 +231,15 @@
         </detaileddescription>
         <inbodydescription>
         </inbodydescription>
-        <location file="libraries/net/node_impl.hxx" line="374" column="12" bodyfile="libraries/net/node.cpp" bodystart="5348" bodyend="5351"/>
+        <location file="libraries/net/node_impl.hxx" line="374" column="12" bodyfile="libraries/net/node.cpp" bodystart="5353" bodyend="5356"/>
       </memberdef>
       <memberdef kind="function" id="classgraphene_1_1net_1_1detail_1_1statistics__gathering__node__delegate__wrapper_1a2929f37b4d1b3710dfced7cbcb628941" prot="public" static="no" const="no" explicit="no" inline="no" virt="virtual">
         <type>std::vector&lt; <ref refid="namespacegraphene_1_1net_1ae6a74bd458bbef0d6d21dd35c74c6235" kindref="member">item_hash_t</ref> &gt;</type>
         <definition>std::vector&lt; item_hash_t &gt; graphene::net::detail::statistics_gathering_node_delegate_wrapper::get_block_ids</definition>
         <argsstring>(const std::vector&lt; item_hash_t &gt; &amp;blockchain_synopsis, uint32_t &amp;remaining_item_count, uint32_t limit=2000) override</argsstring>
         <name>get_block_ids</name>
-        <reimplements refid="classgraphene_1_1net_1_1node__delegate_1a74b20c0bd09734e2e483809f0fb1d81a">get_block_ids</reimplements>
+        <qualifiedname>graphene::net::detail::statistics_gathering_node_delegate_wrapper::get_block_ids</qualifiedname>
+        <reimplements refid="classgraphene_1_1net_1_1node__delegate_1a4e839a508741863da365a7254c9927cd">get_block_ids</reimplements>
         <param>
           <type>const std::vector&lt; <ref refid="namespacegraphene_1_1net_1ae6a74bd458bbef0d6d21dd35c74c6235" kindref="member">item_hash_t</ref> &gt; &amp;</type>
           <declname>blockchain_synopsis</declname>
@@ -250,13 +260,14 @@
         </detaileddescription>
         <inbodydescription>
         </inbodydescription>
-        <location file="libraries/net/node_impl.hxx" line="375" column="19" bodyfile="libraries/net/node.cpp" bodystart="5353" bodyend="5358"/>
+        <location file="libraries/net/node_impl.hxx" line="375" column="19" bodyfile="libraries/net/node.cpp" bodystart="5358" bodyend="5363"/>
       </memberdef>
       <memberdef kind="function" id="classgraphene_1_1net_1_1detail_1_1statistics__gathering__node__delegate__wrapper_1a98c70bc00568dd0946526e73b6067d37" prot="public" static="no" const="no" explicit="no" inline="no" virt="virtual">
         <type><ref refid="structgraphene_1_1net_1_1message" kindref="compound">message</ref></type>
         <definition>message graphene::net::detail::statistics_gathering_node_delegate_wrapper::get_item</definition>
         <argsstring>(const item_id &amp;id) override</argsstring>
         <name>get_item</name>
+        <qualifiedname>graphene::net::detail::statistics_gathering_node_delegate_wrapper::get_item</qualifiedname>
         <reimplements refid="classgraphene_1_1net_1_1node__delegate_1ad45df7b4d849fa221356a266f408b617">get_item</reimplements>
         <param>
           <type>const <ref refid="structgraphene_1_1net_1_1item__id" kindref="compound">item_id</ref> &amp;</type>
@@ -269,13 +280,14 @@
         </detaileddescription>
         <inbodydescription>
         </inbodydescription>
-        <location file="libraries/net/node_impl.hxx" line="378" column="15" bodyfile="libraries/net/node.cpp" bodystart="5360" bodyend="5363"/>
+        <location file="libraries/net/node_impl.hxx" line="378" column="15" bodyfile="libraries/net/node.cpp" bodystart="5365" bodyend="5368"/>
       </memberdef>
       <memberdef kind="function" id="classgraphene_1_1net_1_1detail_1_1statistics__gathering__node__delegate__wrapper_1a84050ceda8ee5729b2f8e21b7a8448ad" prot="public" static="no" const="yes" explicit="no" inline="no" virt="virtual">
         <type><ref refid="namespacegraphene_1_1protocol_1a56354f39ed89f6a0a13fe90ba8228809" kindref="member">graphene::protocol::chain_id_type</ref></type>
         <definition>chain_id_type graphene::net::detail::statistics_gathering_node_delegate_wrapper::get_chain_id</definition>
         <argsstring>() const override</argsstring>
         <name>get_chain_id</name>
+        <qualifiedname>graphene::net::detail::statistics_gathering_node_delegate_wrapper::get_chain_id</qualifiedname>
         <reimplements refid="classgraphene_1_1net_1_1node__delegate_1a6abb2ff8bf61ef04b31e1a3685dff950">get_chain_id</reimplements>
         <briefdescription>
         </briefdescription>
@@ -283,14 +295,15 @@
         </detaileddescription>
         <inbodydescription>
         </inbodydescription>
-        <location file="libraries/net/node_impl.hxx" line="379" column="41" bodyfile="libraries/net/node.cpp" bodystart="5365" bodyend="5368"/>
+        <location file="libraries/net/node_impl.hxx" line="379" column="41" bodyfile="libraries/net/node.cpp" bodystart="5370" bodyend="5373"/>
       </memberdef>
       <memberdef kind="function" id="classgraphene_1_1net_1_1detail_1_1statistics__gathering__node__delegate__wrapper_1a8e3f17a7b8213696c5d034885eebcddb" prot="public" static="no" const="no" explicit="no" inline="no" virt="virtual">
         <type>std::vector&lt; <ref refid="namespacegraphene_1_1net_1ae6a74bd458bbef0d6d21dd35c74c6235" kindref="member">item_hash_t</ref> &gt;</type>
         <definition>std::vector&lt; item_hash_t &gt; graphene::net::detail::statistics_gathering_node_delegate_wrapper::get_blockchain_synopsis</definition>
         <argsstring>(const item_hash_t &amp;reference_point, uint32_t number_of_blocks_after_reference_point) override</argsstring>
         <name>get_blockchain_synopsis</name>
-        <reimplements refid="classgraphene_1_1net_1_1node__delegate_1a0f144d17fc3bd79ac59ef4f3372d406a">get_blockchain_synopsis</reimplements>
+        <qualifiedname>graphene::net::detail::statistics_gathering_node_delegate_wrapper::get_blockchain_synopsis</qualifiedname>
+        <reimplements refid="classgraphene_1_1net_1_1node__delegate_1a794a231fb817b6d2553c4267584a2f1a">get_blockchain_synopsis</reimplements>
         <param>
           <type>const <ref refid="namespacegraphene_1_1net_1ae6a74bd458bbef0d6d21dd35c74c6235" kindref="member">item_hash_t</ref> &amp;</type>
           <declname>reference_point</declname>
@@ -307,13 +320,14 @@
         </detaileddescription>
         <inbodydescription>
         </inbodydescription>
-        <location file="libraries/net/node_impl.hxx" line="380" column="19" bodyfile="libraries/net/node.cpp" bodystart="5370" bodyend="5373"/>
+        <location file="libraries/net/node_impl.hxx" line="380" column="19" bodyfile="libraries/net/node.cpp" bodystart="5375" bodyend="5378"/>
       </memberdef>
       <memberdef kind="function" id="classgraphene_1_1net_1_1detail_1_1statistics__gathering__node__delegate__wrapper_1a9197651148a4e99fbca84e93217ffff8" prot="public" static="no" const="no" explicit="no" inline="no" virt="virtual">
         <type>void</type>
         <definition>void graphene::net::detail::statistics_gathering_node_delegate_wrapper::sync_status</definition>
         <argsstring>(uint32_t item_type, uint32_t item_count) override</argsstring>
         <name>sync_status</name>
+        <qualifiedname>graphene::net::detail::statistics_gathering_node_delegate_wrapper::sync_status</qualifiedname>
         <reimplements refid="classgraphene_1_1net_1_1node__delegate_1a0f6d68640e7fca4c2f7effbcddcdd9f1">sync_status</reimplements>
         <param>
           <type>uint32_t</type>
@@ -348,13 +362,14 @@
         </detaileddescription>
         <inbodydescription>
         </inbodydescription>
-        <location file="libraries/net/node_impl.hxx" line="382" column="16" bodyfile="libraries/net/node.cpp" bodystart="5375" bodyend="5378"/>
+        <location file="libraries/net/node_impl.hxx" line="382" column="16" bodyfile="libraries/net/node.cpp" bodystart="5380" bodyend="5383"/>
       </memberdef>
       <memberdef kind="function" id="classgraphene_1_1net_1_1detail_1_1statistics__gathering__node__delegate__wrapper_1afe1e00af0b540b4e7f943bb90484f340" prot="public" static="no" const="no" explicit="no" inline="no" virt="virtual">
         <type>void</type>
         <definition>void graphene::net::detail::statistics_gathering_node_delegate_wrapper::connection_count_changed</definition>
         <argsstring>(uint32_t c) override</argsstring>
         <name>connection_count_changed</name>
+        <qualifiedname>graphene::net::detail::statistics_gathering_node_delegate_wrapper::connection_count_changed</qualifiedname>
         <reimplements refid="classgraphene_1_1net_1_1node__delegate_1aeb54b89d68318b06a155f5eff640f2df">connection_count_changed</reimplements>
         <param>
           <type>uint32_t</type>
@@ -367,13 +382,14 @@
         </detaileddescription>
         <inbodydescription>
         </inbodydescription>
-        <location file="libraries/net/node_impl.hxx" line="383" column="16" bodyfile="libraries/net/node.cpp" bodystart="5380" bodyend="5383"/>
+        <location file="libraries/net/node_impl.hxx" line="383" column="16" bodyfile="libraries/net/node.cpp" bodystart="5385" bodyend="5388"/>
       </memberdef>
       <memberdef kind="function" id="classgraphene_1_1net_1_1detail_1_1statistics__gathering__node__delegate__wrapper_1a757c799af3450172b429a9e30d8fd2a9" prot="public" static="no" const="no" explicit="no" inline="no" virt="virtual">
         <type>uint32_t</type>
         <definition>uint32_t graphene::net::detail::statistics_gathering_node_delegate_wrapper::get_block_number</definition>
         <argsstring>(const item_hash_t &amp;block_id) override</argsstring>
         <name>get_block_number</name>
+        <qualifiedname>graphene::net::detail::statistics_gathering_node_delegate_wrapper::get_block_number</qualifiedname>
         <reimplements refid="classgraphene_1_1net_1_1node__delegate_1a8620fff6f74e76e5583f4046f7ca3b46">get_block_number</reimplements>
         <param>
           <type>const <ref refid="namespacegraphene_1_1net_1ae6a74bd458bbef0d6d21dd35c74c6235" kindref="member">item_hash_t</ref> &amp;</type>
@@ -385,13 +401,14 @@
         </detaileddescription>
         <inbodydescription>
         </inbodydescription>
-        <location file="libraries/net/node_impl.hxx" line="384" column="16" bodyfile="libraries/net/node.cpp" bodystart="5385" bodyend="5390"/>
+        <location file="libraries/net/node_impl.hxx" line="384" column="16" bodyfile="libraries/net/node.cpp" bodystart="5390" bodyend="5395"/>
       </memberdef>
       <memberdef kind="function" id="classgraphene_1_1net_1_1detail_1_1statistics__gathering__node__delegate__wrapper_1a2a664b7a1494f7f4b8691300af01372d" prot="public" static="no" const="no" explicit="no" inline="no" virt="virtual">
         <type><ref refid="classfc_1_1time__point__sec" kindref="compound">fc::time_point_sec</ref></type>
         <definition>fc::time_point_sec graphene::net::detail::statistics_gathering_node_delegate_wrapper::get_block_time</definition>
         <argsstring>(const item_hash_t &amp;block_id) override</argsstring>
         <name>get_block_time</name>
+        <qualifiedname>graphene::net::detail::statistics_gathering_node_delegate_wrapper::get_block_time</qualifiedname>
         <reimplements refid="classgraphene_1_1net_1_1node__delegate_1a4795a26af1b8ac700479e7e0fd293bd0">get_block_time</reimplements>
         <param>
           <type>const <ref refid="namespacegraphene_1_1net_1ae6a74bd458bbef0d6d21dd35c74c6235" kindref="member">item_hash_t</ref> &amp;</type>
@@ -404,13 +421,14 @@
         </detaileddescription>
         <inbodydescription>
         </inbodydescription>
-        <location file="libraries/net/node_impl.hxx" line="385" column="26" bodyfile="libraries/net/node.cpp" bodystart="5392" bodyend="5395"/>
+        <location file="libraries/net/node_impl.hxx" line="385" column="26" bodyfile="libraries/net/node.cpp" bodystart="5397" bodyend="5400"/>
       </memberdef>
       <memberdef kind="function" id="classgraphene_1_1net_1_1detail_1_1statistics__gathering__node__delegate__wrapper_1acbbbaf0262662158065a355113885b81" prot="public" static="no" const="yes" explicit="no" inline="no" virt="virtual">
         <type><ref refid="namespacegraphene_1_1net_1ae6a74bd458bbef0d6d21dd35c74c6235" kindref="member">item_hash_t</ref></type>
         <definition>item_hash_t graphene::net::detail::statistics_gathering_node_delegate_wrapper::get_head_block_id</definition>
         <argsstring>() const override</argsstring>
         <name>get_head_block_id</name>
+        <qualifiedname>graphene::net::detail::statistics_gathering_node_delegate_wrapper::get_head_block_id</qualifiedname>
         <reimplements refid="classgraphene_1_1net_1_1node__delegate_1ae9da839865d1ac8902096b65c7e13502">get_head_block_id</reimplements>
         <briefdescription>
         </briefdescription>
@@ -418,13 +436,14 @@
         </detaileddescription>
         <inbodydescription>
         </inbodydescription>
-        <location file="libraries/net/node_impl.hxx" line="386" column="19" bodyfile="libraries/net/node.cpp" bodystart="5397" bodyend="5400"/>
+        <location file="libraries/net/node_impl.hxx" line="386" column="19" bodyfile="libraries/net/node.cpp" bodystart="5402" bodyend="5405"/>
       </memberdef>
       <memberdef kind="function" id="classgraphene_1_1net_1_1detail_1_1statistics__gathering__node__delegate__wrapper_1a1ddb874ef9e6b37f3f317ac128ab75e9" prot="public" static="no" const="yes" explicit="no" inline="no" virt="virtual">
         <type>uint32_t</type>
         <definition>uint32_t graphene::net::detail::statistics_gathering_node_delegate_wrapper::estimate_last_known_fork_from_git_revision_timestamp</definition>
         <argsstring>(uint32_t unix_timestamp) const override</argsstring>
         <name>estimate_last_known_fork_from_git_revision_timestamp</name>
+        <qualifiedname>graphene::net::detail::statistics_gathering_node_delegate_wrapper::estimate_last_known_fork_from_git_revision_timestamp</qualifiedname>
         <reimplements refid="classgraphene_1_1net_1_1node__delegate_1ac9075e9cdef0eb9d3757ef375efcdff1">estimate_last_known_fork_from_git_revision_timestamp</reimplements>
         <param>
           <type>uint32_t</type>
@@ -436,13 +455,14 @@
         </detaileddescription>
         <inbodydescription>
         </inbodydescription>
-        <location file="libraries/net/node_impl.hxx" line="387" column="16" bodyfile="libraries/net/node.cpp" bodystart="5402" bodyend="5405"/>
+        <location file="libraries/net/node_impl.hxx" line="387" column="16" bodyfile="libraries/net/node.cpp" bodystart="5407" bodyend="5410"/>
       </memberdef>
       <memberdef kind="function" id="classgraphene_1_1net_1_1detail_1_1statistics__gathering__node__delegate__wrapper_1a792629477c7ab4cbedbd7e3bdbb28665" prot="public" static="no" const="no" explicit="no" inline="no" virt="virtual">
         <type>void</type>
         <definition>void graphene::net::detail::statistics_gathering_node_delegate_wrapper::error_encountered</definition>
         <argsstring>(const std::string &amp;message, const fc::oexception &amp;error) override</argsstring>
         <name>error_encountered</name>
+        <qualifiedname>graphene::net::detail::statistics_gathering_node_delegate_wrapper::error_encountered</qualifiedname>
         <reimplements refid="classgraphene_1_1net_1_1node__delegate_1a1e4d4a7ce301380c67d2908c4d8e8aeb">error_encountered</reimplements>
         <param>
           <type>const std::string &amp;</type>
@@ -458,13 +478,14 @@
         </detaileddescription>
         <inbodydescription>
         </inbodydescription>
-        <location file="libraries/net/node_impl.hxx" line="388" column="12" bodyfile="libraries/net/node.cpp" bodystart="5407" bodyend="5410"/>
+        <location file="libraries/net/node_impl.hxx" line="388" column="12" bodyfile="libraries/net/node.cpp" bodystart="5412" bodyend="5415"/>
       </memberdef>
       <memberdef kind="function" id="classgraphene_1_1net_1_1detail_1_1statistics__gathering__node__delegate__wrapper_1a2f7f2231d16ecbaaad38079559a3d0a8" prot="public" static="no" const="yes" explicit="no" inline="no" virt="virtual">
         <type>uint8_t</type>
         <definition>uint8_t graphene::net::detail::statistics_gathering_node_delegate_wrapper::get_current_block_interval_in_seconds</definition>
         <argsstring>() const override</argsstring>
         <name>get_current_block_interval_in_seconds</name>
+        <qualifiedname>graphene::net::detail::statistics_gathering_node_delegate_wrapper::get_current_block_interval_in_seconds</qualifiedname>
         <reimplements refid="classgraphene_1_1net_1_1node__delegate_1a74351fae3daf10fcb9c5ae2505eeab19">get_current_block_interval_in_seconds</reimplements>
         <briefdescription>
         </briefdescription>
@@ -472,9 +493,9 @@
         </detaileddescription>
         <inbodydescription>
         </inbodydescription>
-        <location file="libraries/net/node_impl.hxx" line="389" column="15" bodyfile="libraries/net/node.cpp" bodystart="5412" bodyend="5415"/>
+        <location file="libraries/net/node_impl.hxx" line="389" column="15" bodyfile="libraries/net/node.cpp" bodystart="5417" bodyend="5420"/>
       </memberdef>
-      </sectiondef>
+    </sectiondef>
     <briefdescription>
     </briefdescription>
     <detaileddescription>
@@ -503,7 +524,7 @@
         <link refid="classgraphene_1_1net_1_1node__delegate"/>
       </node>
     </collaborationgraph>
-    <location file="libraries/net/node_impl.hxx" line="261" column="1" bodyfile="libraries/net/node_impl.hxx" bodystart="260" bodyend="390"/>
+    <location file="libraries/net/node_impl.hxx" line="260" column="1" bodyfile="libraries/net/node_impl.hxx" bodystart="261" bodyend="390"/>
     <listofallmembers>
       <member refid="classgraphene_1_1net_1_1detail_1_1statistics__gathering__node__delegate__wrapper_1ac181724dfb60ed0944bde838e6a0a838" prot="private" virt="non-virtual"><scope>graphene::net::detail::statistics_gathering_node_delegate_wrapper</scope><name>_node_delegate</name></member>
       <member refid="classgraphene_1_1net_1_1detail_1_1statistics__gathering__node__delegate__wrapper_1a8b3c25ae5b681ab943f48c8263a605d0" prot="private" virt="non-virtual"><scope>graphene::net::detail::statistics_gathering_node_delegate_wrapper</scope><name>_thread</name></member>

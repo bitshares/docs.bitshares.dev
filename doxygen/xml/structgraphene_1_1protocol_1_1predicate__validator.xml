@@ -1,13 +1,14 @@
 <?xml version='1.0' encoding='UTF-8' standalone='no'?>
-<doxygen xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="compound.xsd" version="1.8.17">
+<doxygen xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="compound.xsd" version="1.9.8" xml:lang="en-US">
   <compounddef id="structgraphene_1_1protocol_1_1predicate__validator" kind="struct" language="C++" prot="public">
     <compoundname>graphene::protocol::predicate_validator</compoundname>
-      <sectiondef kind="public-type">
+    <sectiondef kind="public-type">
       <memberdef kind="typedef" id="structgraphene_1_1protocol_1_1predicate__validator_1a1ab3358730b05a535810ee422be2c256" prot="public" static="no">
         <type>void</type>
         <definition>typedef void graphene::protocol::predicate_validator::result_type</definition>
         <argsstring></argsstring>
         <name>result_type</name>
+        <qualifiedname>graphene::protocol::predicate_validator::result_type</qualifiedname>
         <briefdescription>
         </briefdescription>
         <detaileddescription>
@@ -16,8 +17,8 @@
         </inbodydescription>
         <location file="libraries/protocol/assert.cpp" line="44" column="17" bodyfile="libraries/protocol/assert.cpp" bodystart="44" bodyend="-1"/>
       </memberdef>
-      </sectiondef>
-      <sectiondef kind="public-func">
+    </sectiondef>
+    <sectiondef kind="public-func">
       <memberdef kind="function" id="structgraphene_1_1protocol_1_1predicate__validator_1afe5aebd15e84927fa35861bad92f95a8" prot="public" static="no" const="yes" explicit="no" inline="yes" virt="non-virtual">
         <templateparamlist>
           <param>
@@ -28,6 +29,7 @@
         <definition>void graphene::protocol::predicate_validator::operator()</definition>
         <argsstring>(const T &amp;p) const</argsstring>
         <name>operator()</name>
+        <qualifiedname>graphene::protocol::predicate_validator::operator()</qualifiedname>
         <param>
           <type>const T &amp;</type>
           <declname>p</declname>
@@ -40,12 +42,12 @@
         </inbodydescription>
         <location file="libraries/protocol/assert.cpp" line="47" column="9" bodyfile="libraries/protocol/assert.cpp" bodystart="47" bodyend="50"/>
       </memberdef>
-      </sectiondef>
+    </sectiondef>
     <briefdescription>
     </briefdescription>
     <detaileddescription>
     </detaileddescription>
-    <location file="libraries/protocol/assert.cpp" line="43" column="1" bodyfile="libraries/protocol/assert.cpp" bodystart="42" bodyend="51"/>
+    <location file="libraries/protocol/assert.cpp" line="42" column="1" bodyfile="libraries/protocol/assert.cpp" bodystart="43" bodyend="51"/>
     <listofallmembers>
       <member refid="structgraphene_1_1protocol_1_1predicate__validator_1afe5aebd15e84927fa35861bad92f95a8" prot="public" virt="non-virtual"><scope>graphene::protocol::predicate_validator</scope><name>operator()</name></member>
       <member refid="structgraphene_1_1protocol_1_1predicate__validator_1a1ab3358730b05a535810ee422be2c256" prot="public" virt="non-virtual"><scope>graphene::protocol::predicate_validator</scope><name>result_type</name></member>

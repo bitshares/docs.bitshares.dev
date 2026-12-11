@@ -1,5 +1,5 @@
 <?xml version='1.0' encoding='UTF-8' standalone='no'?>
-<doxygen xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="compound.xsd" version="1.8.17">
+<doxygen xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="compound.xsd" version="1.9.8" xml:lang="en-US">
   <compounddef id="classfc_1_1from__variant__visitor" kind="class" language="C++" prot="public">
     <compoundname>fc::from_variant_visitor</compoundname>
     <includes refid="reflect_2variant_8hpp" local="no">variant.hpp</includes>
@@ -8,12 +8,13 @@
         <type>typename T</type>
       </param>
     </templateparamlist>
-      <sectiondef kind="public-attrib">
+    <sectiondef kind="public-attrib">
       <memberdef kind="variable" id="classfc_1_1from__variant__visitor_1ab05a6ea018ccc226cc4a477bf4fab022" prot="public" static="no" mutable="no">
         <type>const <ref refid="classfc_1_1variant__object" kindref="compound">variant_object</ref> &amp;</type>
         <definition>const variant_object&amp; fc::from_variant_visitor&lt; T &gt;::vo</definition>
         <argsstring></argsstring>
         <name>vo</name>
+        <qualifiedname>fc::from_variant_visitor::vo</qualifiedname>
         <briefdescription>
         </briefdescription>
         <detaileddescription>
@@ -27,6 +28,7 @@
         <definition>T&amp; fc::from_variant_visitor&lt; T &gt;::val</definition>
         <argsstring></argsstring>
         <name>val</name>
+        <qualifiedname>fc::from_variant_visitor::val</qualifiedname>
         <briefdescription>
         </briefdescription>
         <detaileddescription>
@@ -40,6 +42,7 @@
         <definition>const uint32_t fc::from_variant_visitor&lt; T &gt;::_max_depth</definition>
         <argsstring></argsstring>
         <name>_max_depth</name>
+        <qualifiedname>fc::from_variant_visitor::_max_depth</qualifiedname>
         <briefdescription>
         </briefdescription>
         <detaileddescription>
@@ -48,13 +51,14 @@
         </inbodydescription>
         <location file="libraries/fc/include/fc/reflect/variant.hpp" line="63" column="25" bodyfile="libraries/fc/include/fc/reflect/variant.hpp" bodystart="63" bodyend="-1"/>
       </memberdef>
-      </sectiondef>
-      <sectiondef kind="public-func">
+    </sectiondef>
+    <sectiondef kind="public-func">
       <memberdef kind="function" id="classfc_1_1from__variant__visitor_1a2941038a45842dc5813db5a5c92f8ac9" prot="public" static="no" const="no" explicit="no" inline="yes" virt="non-virtual">
         <type></type>
         <definition>fc::from_variant_visitor&lt; T &gt;::from_variant_visitor</definition>
         <argsstring>(const variant_object &amp;_vo, T &amp;v, uint32_t max_depth)</argsstring>
         <name>from_variant_visitor</name>
+        <qualifiedname>fc::from_variant_visitor::from_variant_visitor</qualifiedname>
         <param>
           <type>const <ref refid="classfc_1_1variant__object" kindref="compound">variant_object</ref> &amp;</type>
           <declname>_vo</declname>
@@ -93,6 +97,7 @@
         <definition>void fc::from_variant_visitor&lt; T &gt;::operator()</definition>
         <argsstring>(const char *name) const</argsstring>
         <name>operator()</name>
+        <qualifiedname>fc::from_variant_visitor::operator()</qualifiedname>
         <param>
           <type>const char *</type>
           <declname>name</declname>
@@ -105,7 +110,7 @@
         </inbodydescription>
         <location file="libraries/fc/include/fc/reflect/variant.hpp" line="54" column="15" bodyfile="libraries/fc/include/fc/reflect/variant.hpp" bodystart="54" bodyend="59"/>
       </memberdef>
-      </sectiondef>
+    </sectiondef>
     <briefdescription>
     </briefdescription>
     <detaileddescription>
@@ -123,7 +128,7 @@
         <link refid="classfc_1_1variant__object"/>
       </node>
     </collaborationgraph>
-    <location file="libraries/fc/include/fc/reflect/variant.hpp" line="46" column="1" bodyfile="libraries/fc/include/fc/reflect/variant.hpp" bodystart="45" bodyend="64"/>
+    <location file="libraries/fc/include/fc/reflect/variant.hpp" line="45" column="4" bodyfile="libraries/fc/include/fc/reflect/variant.hpp" bodystart="46" bodyend="64"/>
     <listofallmembers>
       <member refid="classfc_1_1from__variant__visitor_1ae6927ac01ecec1e03b81d2142fdfe298" prot="public" virt="non-virtual"><scope>fc::from_variant_visitor</scope><name>_max_depth</name></member>
       <member refid="classfc_1_1from__variant__visitor_1a2941038a45842dc5813db5a5c92f8ac9" prot="public" virt="non-virtual"><scope>fc::from_variant_visitor</scope><name>from_variant_visitor</name></member>

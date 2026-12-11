@@ -1,13 +1,14 @@
 <?xml version='1.0' encoding='UTF-8' standalone='no'?>
-<doxygen xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="compound.xsd" version="1.8.17">
+<doxygen xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="compound.xsd" version="1.9.8" xml:lang="en-US">
   <compounddef id="structgraphene_1_1market__history_1_1detail_1_1get__liquidity__pool__id__visitor" kind="struct" language="C++" prot="public">
     <compoundname>graphene::market_history::detail::get_liquidity_pool_id_visitor</compoundname>
-      <sectiondef kind="public-type">
+    <sectiondef kind="public-type">
       <memberdef kind="typedef" id="structgraphene_1_1market__history_1_1detail_1_1get__liquidity__pool__id__visitor_1a05f5fc24d926e0376936e9c7abf84caa" prot="public" static="no">
         <type><ref refid="classfc_1_1optional" kindref="compound">optional</ref>&lt; liquidity_pool_id_type &gt;</type>
         <definition>typedef optional&lt;liquidity_pool_id_type&gt; graphene::market_history::detail::get_liquidity_pool_id_visitor::result_type</definition>
         <argsstring></argsstring>
         <name>result_type</name>
+        <qualifiedname>graphene::market_history::detail::get_liquidity_pool_id_visitor::result_type</qualifiedname>
         <briefdescription>
         </briefdescription>
         <detaileddescription>
@@ -16,8 +17,8 @@
         </inbodydescription>
         <location file="libraries/plugins/market_history/market_history_plugin.cpp" line="500" column="21" bodyfile="libraries/plugins/market_history/market_history_plugin.cpp" bodystart="500" bodyend="-1"/>
       </memberdef>
-      </sectiondef>
-      <sectiondef kind="public-func">
+    </sectiondef>
+    <sectiondef kind="public-func">
       <memberdef kind="function" id="structgraphene_1_1market__history_1_1detail_1_1get__liquidity__pool__id__visitor_1aa59ed06185d61a2cd68bf4bcc6ecd647" prot="public" static="no" const="yes" explicit="no" inline="yes" virt="non-virtual">
         <templateparamlist>
           <param>
@@ -28,6 +29,7 @@
         <definition>result_type graphene::market_history::detail::get_liquidity_pool_id_visitor::operator()</definition>
         <argsstring>(const T &amp;) const</argsstring>
         <name>operator()</name>
+        <qualifiedname>graphene::market_history::detail::get_liquidity_pool_id_visitor::operator()</qualifiedname>
         <param>
           <type>const T &amp;</type>
         </param>
@@ -45,6 +47,7 @@
         <definition>result_type graphene::market_history::detail::get_liquidity_pool_id_visitor::operator()</definition>
         <argsstring>(const liquidity_pool_delete_operation &amp;o) const</argsstring>
         <name>operator()</name>
+        <qualifiedname>graphene::market_history::detail::get_liquidity_pool_id_visitor::operator()</qualifiedname>
         <param>
           <type>const <ref refid="structgraphene_1_1protocol_1_1liquidity__pool__delete__operation" kindref="compound">liquidity_pool_delete_operation</ref> &amp;</type>
           <declname>o</declname>
@@ -62,6 +65,7 @@
         <definition>result_type graphene::market_history::detail::get_liquidity_pool_id_visitor::operator()</definition>
         <argsstring>(const liquidity_pool_update_operation &amp;o) const</argsstring>
         <name>operator()</name>
+        <qualifiedname>graphene::market_history::detail::get_liquidity_pool_id_visitor::operator()</qualifiedname>
         <param>
           <type>const <ref refid="structgraphene_1_1protocol_1_1liquidity__pool__update__operation" kindref="compound">liquidity_pool_update_operation</ref> &amp;</type>
           <declname>o</declname>
@@ -79,6 +83,7 @@
         <definition>result_type graphene::market_history::detail::get_liquidity_pool_id_visitor::operator()</definition>
         <argsstring>(const liquidity_pool_deposit_operation &amp;o) const</argsstring>
         <name>operator()</name>
+        <qualifiedname>graphene::market_history::detail::get_liquidity_pool_id_visitor::operator()</qualifiedname>
         <param>
           <type>const <ref refid="structgraphene_1_1protocol_1_1liquidity__pool__deposit__operation" kindref="compound">liquidity_pool_deposit_operation</ref> &amp;</type>
           <declname>o</declname>
@@ -96,6 +101,7 @@
         <definition>result_type graphene::market_history::detail::get_liquidity_pool_id_visitor::operator()</definition>
         <argsstring>(const liquidity_pool_withdraw_operation &amp;o) const</argsstring>
         <name>operator()</name>
+        <qualifiedname>graphene::market_history::detail::get_liquidity_pool_id_visitor::operator()</qualifiedname>
         <param>
           <type>const <ref refid="structgraphene_1_1protocol_1_1liquidity__pool__withdraw__operation" kindref="compound">liquidity_pool_withdraw_operation</ref> &amp;</type>
           <declname>o</declname>
@@ -113,6 +119,7 @@
         <definition>result_type graphene::market_history::detail::get_liquidity_pool_id_visitor::operator()</definition>
         <argsstring>(const liquidity_pool_exchange_operation &amp;o) const</argsstring>
         <name>operator()</name>
+        <qualifiedname>graphene::market_history::detail::get_liquidity_pool_id_visitor::operator()</qualifiedname>
         <param>
           <type>const <ref refid="structgraphene_1_1protocol_1_1liquidity__pool__exchange__operation" kindref="compound">liquidity_pool_exchange_operation</ref> &amp;</type>
           <declname>o</declname>
@@ -125,12 +132,12 @@
         </inbodydescription>
         <location file="libraries/plugins/market_history/market_history_plugin.cpp" line="529" column="16" bodyfile="libraries/plugins/market_history/market_history_plugin.cpp" bodystart="529" bodyend="532"/>
       </memberdef>
-      </sectiondef>
+    </sectiondef>
     <briefdescription>
     </briefdescription>
     <detaileddescription>
     </detaileddescription>
-    <location file="libraries/plugins/market_history/market_history_plugin.cpp" line="499" column="1" bodyfile="libraries/plugins/market_history/market_history_plugin.cpp" bodystart="498" bodyend="534"/>
+    <location file="libraries/plugins/market_history/market_history_plugin.cpp" line="498" column="1" bodyfile="libraries/plugins/market_history/market_history_plugin.cpp" bodystart="499" bodyend="534"/>
     <listofallmembers>
       <member refid="structgraphene_1_1market__history_1_1detail_1_1get__liquidity__pool__id__visitor_1aa59ed06185d61a2cd68bf4bcc6ecd647" prot="public" virt="non-virtual"><scope>graphene::market_history::detail::get_liquidity_pool_id_visitor</scope><name>operator()</name></member>
       <member refid="structgraphene_1_1market__history_1_1detail_1_1get__liquidity__pool__id__visitor_1ab5c701ccc6a9b2da519ba660d6539da2" prot="public" virt="non-virtual"><scope>graphene::market_history::detail::get_liquidity_pool_id_visitor</scope><name>operator()</name></member>

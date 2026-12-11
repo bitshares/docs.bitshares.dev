@@ -1,5 +1,5 @@
 <?xml version='1.0' encoding='UTF-8' standalone='no'?>
-<doxygen xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="compound.xsd" version="1.8.17">
+<doxygen xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="compound.xsd" version="1.9.8" xml:lang="en-US">
   <compounddef id="classfc_1_1promise" kind="class" language="C++" prot="public">
     <compoundname>fc::promise</compoundname>
     <basecompoundref refid="classfc_1_1promise__base" prot="public" virt="virtual">fc::promise_base</basecompoundref>
@@ -10,12 +10,13 @@
         <defval>void</defval>
       </param>
     </templateparamlist>
-      <sectiondef kind="public-type">
+    <sectiondef kind="public-type">
       <memberdef kind="typedef" id="classfc_1_1promise_1acc7690253b934c2eacb95037f4d49e1b" prot="public" static="no">
         <type>std::shared_ptr&lt; <ref refid="classfc_1_1promise" kindref="compound">promise</ref>&lt; T &gt; &gt;</type>
         <definition>typedef std::shared_ptr&lt; promise&lt;T&gt; &gt; fc::promise&lt; T &gt;::ptr</definition>
         <argsstring></argsstring>
         <name>ptr</name>
+        <qualifiedname>fc::promise::ptr</qualifiedname>
         <briefdescription>
         </briefdescription>
         <detaileddescription>
@@ -24,13 +25,14 @@
         </inbodydescription>
         <location file="libraries/fc/include/fc/thread/future.hpp" line="111" column="31" bodyfile="libraries/fc/include/fc/thread/future.hpp" bodystart="111" bodyend="-1"/>
       </memberdef>
-      </sectiondef>
-      <sectiondef kind="protected-attrib">
+    </sectiondef>
+    <sectiondef kind="protected-attrib">
       <memberdef kind="variable" id="classfc_1_1promise_1a4f890afd6fb589d0e76359d71182166a" prot="protected" static="no" mutable="no">
         <type><ref refid="classfc_1_1optional" kindref="compound">optional</ref>&lt; T &gt;</type>
         <definition>optional&lt;T&gt; fc::promise&lt; T &gt;::result</definition>
         <argsstring></argsstring>
         <name>result</name>
+        <qualifiedname>fc::promise::result</qualifiedname>
         <briefdescription>
         </briefdescription>
         <detaileddescription>
@@ -39,13 +41,14 @@
         </inbodydescription>
         <location file="libraries/fc/include/fc/thread/future.hpp" line="155" column="16" bodyfile="libraries/fc/include/fc/thread/future.hpp" bodystart="155" bodyend="-1"/>
       </memberdef>
-      </sectiondef>
-      <sectiondef kind="public-func">
+    </sectiondef>
+    <sectiondef kind="public-func">
       <memberdef kind="function" id="classfc_1_1promise_1a521ecf999c9954b2e9d30e5d4850bf8a" prot="public" static="no" const="no" explicit="no" inline="yes" virt="virtual">
         <type></type>
         <definition>virtual fc::promise&lt; T &gt;::~promise</definition>
         <argsstring>()</argsstring>
         <name>~promise</name>
+        <qualifiedname>fc::promise::~promise</qualifiedname>
         <briefdescription>
         </briefdescription>
         <detaileddescription>
@@ -54,11 +57,12 @@
         </inbodydescription>
         <location file="libraries/fc/include/fc/thread/future.hpp" line="112" column="15" bodyfile="libraries/fc/include/fc/thread/future.hpp" bodystart="112" bodyend="112"/>
       </memberdef>
-      <memberdef kind="function" id="classfc_1_1promise_1a1a4717cfbf9cce193fe2813cb0800a29" prot="public" static="no" const="no" explicit="no" inline="yes" virt="non-virtual">
+      <memberdef kind="function" id="classfc_1_1promise_1a0a2ad5dd13c30f41939f4c80e4ac8673" prot="public" static="no" const="no" explicit="no" inline="yes" virt="non-virtual">
         <type>const T &amp;</type>
-        <definition>const T&amp; fc::promise&lt; T &gt;::wait</definition>
+        <definition>const T &amp; fc::promise&lt; T &gt;::wait</definition>
         <argsstring>(const microseconds &amp;timeout=microseconds::maximum())</argsstring>
         <name>wait</name>
+        <qualifiedname>fc::promise::wait</qualifiedname>
         <param>
           <type>const <ref refid="classfc_1_1microseconds" kindref="compound">microseconds</ref> &amp;</type>
           <declname>timeout</declname>
@@ -72,11 +76,12 @@
         </inbodydescription>
         <location file="libraries/fc/include/fc/thread/future.hpp" line="127" column="15" bodyfile="libraries/fc/include/fc/thread/future.hpp" bodystart="127" bodyend="130"/>
       </memberdef>
-      <memberdef kind="function" id="classfc_1_1promise_1a703194a66c51cf4cbd5ab06b64d9f20a" prot="public" static="no" const="no" explicit="no" inline="yes" virt="non-virtual">
+      <memberdef kind="function" id="classfc_1_1promise_1abce2d242b2ec6a305b9f27e4a5d9527d" prot="public" static="no" const="no" explicit="no" inline="yes" virt="non-virtual">
         <type>const T &amp;</type>
-        <definition>const T&amp; fc::promise&lt; T &gt;::wait_until</definition>
+        <definition>const T &amp; fc::promise&lt; T &gt;::wait_until</definition>
         <argsstring>(const time_point &amp;tp)</argsstring>
         <name>wait_until</name>
+        <qualifiedname>fc::promise::wait_until</qualifiedname>
         <param>
           <type>const <ref refid="classfc_1_1time__point" kindref="compound">time_point</ref> &amp;</type>
           <declname>tp</declname>
@@ -94,6 +99,7 @@
         <definition>void fc::promise&lt; T &gt;::set_value</definition>
         <argsstring>(const T &amp;v)</argsstring>
         <name>set_value</name>
+        <qualifiedname>fc::promise::set_value</qualifiedname>
         <param>
           <type>const T &amp;</type>
           <declname>v</declname>
@@ -111,6 +117,7 @@
         <definition>void fc::promise&lt; T &gt;::set_value</definition>
         <argsstring>(T &amp;&amp;v)</argsstring>
         <name>set_value</name>
+        <qualifiedname>fc::promise::set_value</qualifiedname>
         <param>
           <type>T &amp;&amp;</type>
           <declname>v</declname>
@@ -133,6 +140,7 @@
         <definition>void fc::promise&lt; T &gt;::on_complete</definition>
         <argsstring>(CompletionHandler &amp;&amp;c)</argsstring>
         <name>on_complete</name>
+        <qualifiedname>fc::promise::on_complete</qualifiedname>
         <param>
           <type>CompletionHandler &amp;&amp;</type>
           <declname>c</declname>
@@ -145,13 +153,14 @@
         </inbodydescription>
         <location file="libraries/fc/include/fc/thread/future.hpp" line="147" column="12" bodyfile="libraries/fc/include/fc/thread/future.hpp" bodystart="147" bodyend="149"/>
       </memberdef>
-      </sectiondef>
-      <sectiondef kind="public-static-func">
+    </sectiondef>
+    <sectiondef kind="public-static-func">
       <memberdef kind="function" id="classfc_1_1promise_1aea1eedc4d2baf928b35a69eba569cdd2" prot="public" static="yes" const="no" explicit="no" inline="yes" virt="non-virtual">
-        <type><ref refid="classfc_1_1promise__base_1a981f5f6eb5de005018991933ca06580d" kindref="member">ptr</ref></type>
+        <type><ref refid="classfc_1_1promise_1acc7690253b934c2eacb95037f4d49e1b" kindref="member">ptr</ref></type>
         <definition>static ptr fc::promise&lt; T &gt;::create</definition>
         <argsstring>(const char *desc FC_TASK_NAME_DEFAULT_ARG)</argsstring>
         <name>create</name>
+        <qualifiedname>fc::promise::create</qualifiedname>
         <param>
           <type>const char *desc</type>
           <declname>FC_TASK_NAME_DEFAULT_ARG</declname>
@@ -165,10 +174,11 @@
         <location file="libraries/fc/include/fc/thread/future.hpp" line="114" column="18" bodyfile="libraries/fc/include/fc/thread/future.hpp" bodystart="114" bodyend="117"/>
       </memberdef>
       <memberdef kind="function" id="classfc_1_1promise_1a312c47f89eaaabe5737b89efd5ee87e2" prot="public" static="yes" const="no" explicit="no" inline="yes" virt="non-virtual">
-        <type><ref refid="classfc_1_1promise__base_1a981f5f6eb5de005018991933ca06580d" kindref="member">ptr</ref></type>
+        <type><ref refid="classfc_1_1promise_1acc7690253b934c2eacb95037f4d49e1b" kindref="member">ptr</ref></type>
         <definition>static ptr fc::promise&lt; T &gt;::create</definition>
         <argsstring>(const T &amp;val)</argsstring>
         <name>create</name>
+        <qualifiedname>fc::promise::create</qualifiedname>
         <param>
           <type>const T &amp;</type>
           <declname>val</declname>
@@ -182,10 +192,11 @@
         <location file="libraries/fc/include/fc/thread/future.hpp" line="118" column="18" bodyfile="libraries/fc/include/fc/thread/future.hpp" bodystart="118" bodyend="121"/>
       </memberdef>
       <memberdef kind="function" id="classfc_1_1promise_1a45f8130cf579b72aa9236b728e6dbcb4" prot="public" static="yes" const="no" explicit="no" inline="yes" virt="non-virtual">
-        <type><ref refid="classfc_1_1promise__base_1a981f5f6eb5de005018991933ca06580d" kindref="member">ptr</ref></type>
+        <type><ref refid="classfc_1_1promise_1acc7690253b934c2eacb95037f4d49e1b" kindref="member">ptr</ref></type>
         <definition>static ptr fc::promise&lt; T &gt;::create</definition>
         <argsstring>(T &amp;&amp;val)</argsstring>
         <name>create</name>
+        <qualifiedname>fc::promise::create</qualifiedname>
         <param>
           <type>T &amp;&amp;</type>
           <declname>val</declname>
@@ -198,13 +209,14 @@
         </inbodydescription>
         <location file="libraries/fc/include/fc/thread/future.hpp" line="122" column="18" bodyfile="libraries/fc/include/fc/thread/future.hpp" bodystart="122" bodyend="125"/>
       </memberdef>
-      </sectiondef>
-      <sectiondef kind="protected-func">
+    </sectiondef>
+    <sectiondef kind="protected-func">
       <memberdef kind="function" id="classfc_1_1promise_1a86646178b0df4d22b81a8e1b326a8173" prot="protected" static="no" const="no" explicit="no" inline="yes" virt="non-virtual">
         <type></type>
         <definition>fc::promise&lt; T &gt;::promise</definition>
         <argsstring>(const char *desc)</argsstring>
         <name>promise</name>
+        <qualifiedname>fc::promise::promise</qualifiedname>
         <param>
           <type>const char *</type>
           <declname>desc</declname>
@@ -222,6 +234,7 @@
         <definition>fc::promise&lt; T &gt;::promise</definition>
         <argsstring>(const T &amp;val)</argsstring>
         <name>promise</name>
+        <qualifiedname>fc::promise::promise</qualifiedname>
         <param>
           <type>const T &amp;</type>
           <declname>val</declname>
@@ -239,6 +252,7 @@
         <definition>fc::promise&lt; T &gt;::promise</definition>
         <argsstring>(T &amp;&amp;val)</argsstring>
         <name>promise</name>
+        <qualifiedname>fc::promise::promise</qualifiedname>
         <param>
           <type>T &amp;&amp;</type>
           <declname>val</declname>
@@ -251,15 +265,12 @@
         </inbodydescription>
         <location file="libraries/fc/include/fc/thread/future.hpp" line="153" column="7" bodyfile="libraries/fc/include/fc/thread/future.hpp" bodystart="153" bodyend="153"/>
       </memberdef>
-      </sectiondef>
+    </sectiondef>
     <briefdescription>
     </briefdescription>
     <detaileddescription>
     </detaileddescription>
     <inheritancegraph>
-      <node id="3">
-        <label>std::enable_shared_from_this&lt; promise_base &gt;</label>
-      </node>
       <node id="1">
         <label>fc::promise&lt; T &gt;</label>
         <link refid="classfc_1_1promise"/>
@@ -272,15 +283,11 @@
         <childnode refid="3" relation="public-inheritance">
         </childnode>
       </node>
-    </inheritancegraph>
-    <collaborationgraph>
-      <node id="4">
-        <label>fc::optional&lt; void &gt;</label>
-        <link refid="classfc_1_1optional"/>
-      </node>
       <node id="3">
         <label>std::enable_shared_from_this&lt; promise_base &gt;</label>
       </node>
+    </inheritancegraph>
+    <collaborationgraph>
       <node id="1">
         <label>fc::promise&lt; T &gt;</label>
         <link refid="classfc_1_1promise"/>
@@ -296,8 +303,15 @@
         <childnode refid="3" relation="public-inheritance">
         </childnode>
       </node>
+      <node id="4">
+        <label>fc::optional&lt; void &gt;</label>
+        <link refid="classfc_1_1optional"/>
+      </node>
+      <node id="3">
+        <label>std::enable_shared_from_this&lt; promise_base &gt;</label>
+      </node>
     </collaborationgraph>
-    <location file="libraries/fc/include/fc/thread/future.hpp" line="109" column="44" bodyfile="libraries/fc/include/fc/thread/future.hpp" bodystart="109" bodyend="156"/>
+    <location file="libraries/fc/include/fc/thread/future.hpp" line="109" column="3" bodyfile="libraries/fc/include/fc/thread/future.hpp" bodystart="109" bodyend="156"/>
     <listofallmembers>
       <member refid="classfc_1_1promise__base_1a11f63028c05408c07cd9281171af6001" prot="protected" virt="non-virtual"><scope>fc::promise</scope><name>_cancellation_reason</name></member>
       <member refid="classfc_1_1promise__base_1a320d282323c9805b6387a7b7ea6dcd79" prot="protected" virt="non-virtual"><scope>fc::promise</scope><name>_notify</name></member>
@@ -323,8 +337,8 @@
       <member refid="classfc_1_1promise__base_1a3119bcaac019e31280151b19c3f6aa72" prot="public" virt="non-virtual"><scope>fc::promise</scope><name>set_exception</name></member>
       <member refid="classfc_1_1promise_1a49310e3ebfedef61b19309c2af3a13da" prot="public" virt="non-virtual"><scope>fc::promise</scope><name>set_value</name></member>
       <member refid="classfc_1_1promise_1a48db53880b5b7e93e41f1670f181965d" prot="public" virt="non-virtual"><scope>fc::promise</scope><name>set_value</name></member>
-      <member refid="classfc_1_1promise_1a1a4717cfbf9cce193fe2813cb0800a29" prot="public" virt="non-virtual"><scope>fc::promise</scope><name>wait</name></member>
-      <member refid="classfc_1_1promise_1a703194a66c51cf4cbd5ab06b64d9f20a" prot="public" virt="non-virtual"><scope>fc::promise</scope><name>wait_until</name></member>
+      <member refid="classfc_1_1promise_1a0a2ad5dd13c30f41939f4c80e4ac8673" prot="public" virt="non-virtual"><scope>fc::promise</scope><name>wait</name></member>
+      <member refid="classfc_1_1promise_1abce2d242b2ec6a305b9f27e4a5d9527d" prot="public" virt="non-virtual"><scope>fc::promise</scope><name>wait_until</name></member>
       <member refid="classfc_1_1promise_1a521ecf999c9954b2e9d30e5d4850bf8a" prot="public" virt="virtual"><scope>fc::promise</scope><name>~promise</name></member>
       <member refid="classfc_1_1promise__base_1ac9c941e4d650683268f8a12ec13edc86" prot="public" virt="virtual"><scope>fc::promise</scope><name>~promise_base</name></member>
     </listofallmembers>

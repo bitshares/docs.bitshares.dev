@@ -1,5 +1,5 @@
 <?xml version='1.0' encoding='UTF-8' standalone='no'?>
-<doxygen xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="compound.xsd" version="1.8.17">
+<doxygen xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="compound.xsd" version="1.9.8" xml:lang="en-US">
   <compounddef id="structfc_1_1raw_1_1detail_1_1if__reflected" kind="struct" language="C++" prot="public">
     <compoundname>fc::raw::detail::if_reflected</compoundname>
     <includes refid="raw_8hpp" local="no">raw.hpp</includes>
@@ -9,7 +9,7 @@
         <defval>std::false_type</defval>
       </param>
     </templateparamlist>
-      <sectiondef kind="public-static-func">
+    <sectiondef kind="public-static-func">
       <memberdef kind="function" id="structfc_1_1raw_1_1detail_1_1if__reflected_1acb738762dd5350d27935a86532a168f2" prot="public" static="yes" const="no" explicit="no" inline="yes" virt="non-virtual">
         <templateparamlist>
           <param>
@@ -23,6 +23,7 @@
         <definition>static void fc::raw::detail::if_reflected&lt; IsReflected &gt;::pack</definition>
         <argsstring>(Stream &amp;s, const T &amp;v, uint32_t _max_depth)</argsstring>
         <name>pack</name>
+        <qualifiedname>fc::raw::detail::if_reflected::pack</qualifiedname>
         <param>
           <type>Stream &amp;</type>
           <declname>s</declname>
@@ -56,6 +57,7 @@
         <definition>static void fc::raw::detail::if_reflected&lt; IsReflected &gt;::unpack</definition>
         <argsstring>(Stream &amp;s, T &amp;v, uint32_t _max_depth)</argsstring>
         <name>unpack</name>
+        <qualifiedname>fc::raw::detail::if_reflected::unpack</qualifiedname>
         <param>
           <type>Stream &amp;</type>
           <declname>s</declname>
@@ -76,12 +78,12 @@
         </inbodydescription>
         <location file="libraries/fc/include/fc/io/raw.hpp" line="531" column="28" bodyfile="libraries/fc/include/fc/io/raw.hpp" bodystart="531" bodyend="534"/>
       </memberdef>
-      </sectiondef>
+    </sectiondef>
     <briefdescription>
     </briefdescription>
     <detaileddescription>
     </detaileddescription>
-    <location file="libraries/fc/include/fc/io/raw.hpp" line="524" column="25" bodyfile="libraries/fc/include/fc/io/raw.hpp" bodystart="524" bodyend="535"/>
+    <location file="libraries/fc/include/fc/io/raw.hpp" line="524" column="7" bodyfile="libraries/fc/include/fc/io/raw.hpp" bodystart="524" bodyend="535"/>
     <listofallmembers>
       <member refid="structfc_1_1raw_1_1detail_1_1if__reflected_1acb738762dd5350d27935a86532a168f2" prot="public" virt="non-virtual"><scope>fc::raw::detail::if_reflected</scope><name>pack</name></member>
       <member refid="structfc_1_1raw_1_1detail_1_1if__reflected_1a4ec1e1110c855c115c701d8a6188fed4" prot="public" virt="non-virtual"><scope>fc::raw::detail::if_reflected</scope><name>unpack</name></member>

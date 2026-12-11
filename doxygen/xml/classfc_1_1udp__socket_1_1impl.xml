@@ -1,13 +1,14 @@
 <?xml version='1.0' encoding='UTF-8' standalone='no'?>
-<doxygen xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="compound.xsd" version="1.8.17">
+<doxygen xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="compound.xsd" version="1.9.8" xml:lang="en-US">
   <compounddef id="classfc_1_1udp__socket_1_1impl" kind="class" language="C++" prot="public">
     <compoundname>fc::udp_socket::impl</compoundname>
-      <sectiondef kind="public-attrib">
+    <sectiondef kind="public-attrib">
       <memberdef kind="variable" id="classfc_1_1udp__socket_1_1impl_1a4e6da32ec04fbfdfcb9b3967de1e66d0" prot="public" static="no" mutable="no">
         <type>boost::asio::ip::udp::socket</type>
         <definition>boost::asio::ip::udp::socket fc::udp_socket::impl::_sock</definition>
         <argsstring></argsstring>
         <name>_sock</name>
+        <qualifiedname>fc::udp_socket::impl::_sock</qualifiedname>
         <briefdescription>
         </briefdescription>
         <detaileddescription>
@@ -16,13 +17,14 @@
         </inbodydescription>
         <location file="libraries/fc/src/network/udp_socket.cpp" line="16" column="36" bodyfile="libraries/fc/src/network/udp_socket.cpp" bodystart="16" bodyend="-1"/>
       </memberdef>
-      </sectiondef>
-      <sectiondef kind="public-func">
+    </sectiondef>
+    <sectiondef kind="public-func">
       <memberdef kind="function" id="classfc_1_1udp__socket_1_1impl_1a0e7c97142fec0b790564cd2f69e485b8" prot="public" static="no" const="no" explicit="no" inline="yes" virt="non-virtual">
         <type></type>
         <definition>fc::udp_socket::impl::impl</definition>
         <argsstring>()</argsstring>
         <name>impl</name>
+        <qualifiedname>fc::udp_socket::impl::impl</qualifiedname>
         <briefdescription>
         </briefdescription>
         <detaileddescription>
@@ -36,6 +38,7 @@
         <definition>fc::udp_socket::impl::~impl</definition>
         <argsstring>()</argsstring>
         <name>~impl</name>
+        <qualifiedname>fc::udp_socket::impl::~impl</qualifiedname>
         <briefdescription>
         </briefdescription>
         <detaileddescription>
@@ -44,12 +47,12 @@
         </inbodydescription>
         <location file="libraries/fc/src/network/udp_socket.cpp" line="12" column="7" bodyfile="libraries/fc/src/network/udp_socket.cpp" bodystart="12" bodyend="14"/>
       </memberdef>
-      </sectiondef>
+    </sectiondef>
     <briefdescription>
     </briefdescription>
     <detaileddescription>
     </detaileddescription>
-    <location file="libraries/fc/src/network/udp_socket.cpp" line="9" column="25" bodyfile="libraries/fc/src/network/udp_socket.cpp" bodystart="9" bodyend="17"/>
+    <location file="libraries/fc/src/network/udp_socket.cpp" line="9" column="3" bodyfile="libraries/fc/src/network/udp_socket.cpp" bodystart="9" bodyend="17"/>
     <listofallmembers>
       <member refid="classfc_1_1udp__socket_1_1impl_1a4e6da32ec04fbfdfcb9b3967de1e66d0" prot="public" virt="non-virtual"><scope>fc::udp_socket::impl</scope><name>_sock</name></member>
       <member refid="classfc_1_1udp__socket_1_1impl_1a0e7c97142fec0b790564cd2f69e485b8" prot="public" virt="non-virtual"><scope>fc::udp_socket::impl</scope><name>impl</name></member>

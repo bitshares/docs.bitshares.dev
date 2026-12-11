@@ -1,72 +1,108 @@
 <?xml version='1.0' encoding='UTF-8' standalone='no'?>
-<doxygen xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="compound.xsd" version="1.8.17">
+<doxygen xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="compound.xsd" version="1.9.8" xml:lang="en-US">
   <compounddef id="classgraphene_1_1app_1_1network__broadcast__api" kind="class" language="C++" prot="public">
     <compoundname>graphene::app::network_broadcast_api</compoundname>
     <basecompoundref prot="public" virt="non-virtual">std::enable_shared_from_this&lt; network_broadcast_api &gt;</basecompoundref>
     <includes refid="app_2include_2graphene_2app_2api_8hpp" local="no">api.hpp</includes>
+    <innerclass refid="structgraphene_1_1app_1_1network__broadcast__api_1_1callback__entry" prot="private">graphene::app::network_broadcast_api::callback_entry</innerclass>
+    <innerclass refid="structgraphene_1_1app_1_1network__broadcast__api_1_1callback__subscription" prot="private">graphene::app::network_broadcast_api::callback_subscription</innerclass>
     <innerclass refid="structgraphene_1_1app_1_1network__broadcast__api_1_1transaction__confirmation" prot="public">graphene::app::network_broadcast_api::transaction_confirmation</innerclass>
-      <sectiondef kind="public-type">
+    <sectiondef kind="public-type">
       <memberdef kind="typedef" id="classgraphene_1_1app_1_1network__broadcast__api_1a75f5f3c8bc1e93b75cf3c8260be9b976" prot="public" static="no">
         <type>std::function&lt; void(<ref refid="classfc_1_1variant" kindref="compound">variant</ref>)&gt;</type>
         <definition>using graphene::app::network_broadcast_api::confirmation_callback =  std::function&lt;void(variant)&gt;</definition>
         <argsstring></argsstring>
         <name>confirmation_callback</name>
+        <qualifiedname>graphene::app::network_broadcast_api::confirmation_callback</qualifiedname>
         <briefdescription>
         </briefdescription>
         <detaileddescription>
         </detaileddescription>
         <inbodydescription>
         </inbodydescription>
-        <location file="libraries/app/include/graphene/app/api.hpp" line="343" column="10" bodyfile="libraries/app/include/graphene/app/api.hpp" bodystart="343" bodyend="-1"/>
+        <location file="libraries/app/include/graphene/app/api.hpp" line="355" column="10" bodyfile="libraries/app/include/graphene/app/api.hpp" bodystart="355" bodyend="-1"/>
       </memberdef>
-      </sectiondef>
-      <sectiondef kind="private-attrib">
+    </sectiondef>
+    <sectiondef kind="private-attrib">
       <memberdef kind="variable" id="classgraphene_1_1app_1_1network__broadcast__api_1a725105e84e9ea945aaeabcc6082be207" prot="private" static="no" mutable="no">
         <type>boost::signals2::scoped_connection</type>
         <definition>boost::signals2::scoped_connection graphene::app::network_broadcast_api::_applied_block_connection</definition>
         <argsstring></argsstring>
         <name>_applied_block_connection</name>
+        <qualifiedname>graphene::app::network_broadcast_api::_applied_block_connection</qualifiedname>
         <briefdescription>
         </briefdescription>
         <detaileddescription>
         </detaileddescription>
         <inbodydescription>
         </inbodydescription>
-        <location file="libraries/app/include/graphene/app/api.hpp" line="385" column="57" bodyfile="libraries/app/include/graphene/app/api.hpp" bodystart="385" bodyend="-1"/>
+        <location file="libraries/app/include/graphene/app/api.hpp" line="436" column="62" bodyfile="libraries/app/include/graphene/app/api.hpp" bodystart="436" bodyend="-1"/>
       </memberdef>
-      <memberdef kind="variable" id="classgraphene_1_1app_1_1network__broadcast__api_1a0a92ce1e221f3085992f27e042be85cd" prot="private" static="no" mutable="no">
-        <type>map&lt; <ref refid="namespacegraphene_1_1protocol_1a040f9f71bff896e89dc9ee3ff92bb076" kindref="member">transaction_id_type</ref>, <ref refid="classgraphene_1_1app_1_1network__broadcast__api_1a75f5f3c8bc1e93b75cf3c8260be9b976" kindref="member">confirmation_callback</ref> &gt;</type>
-        <definition>map&lt;transaction_id_type,confirmation_callback&gt; graphene::app::network_broadcast_api::_callbacks</definition>
+      <memberdef kind="variable" id="classgraphene_1_1app_1_1network__broadcast__api_1a5ea93ef8a36b48ac37c5099c7f59a260" prot="private" static="no" mutable="yes">
+        <type><ref refid="classfc_1_1mutex" kindref="compound">fc::mutex</ref></type>
+        <definition>fc::mutex graphene::app::network_broadcast_api::_callback_mutex</definition>
+        <argsstring></argsstring>
+        <name>_callback_mutex</name>
+        <qualifiedname>graphene::app::network_broadcast_api::_callback_mutex</qualifiedname>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="libraries/app/include/graphene/app/api.hpp" line="437" column="62" bodyfile="libraries/app/include/graphene/app/api.hpp" bodystart="437" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="variable" id="classgraphene_1_1app_1_1network__broadcast__api_1a82bede89d85792a18d40f688960afe98" prot="private" static="no" mutable="no">
+        <type>map&lt; <ref refid="namespacegraphene_1_1protocol_1a040f9f71bff896e89dc9ee3ff92bb076" kindref="member">transaction_id_type</ref>, callback_subscription &gt;</type>
+        <definition>map&lt;transaction_id_type, callback_subscription&gt; graphene::app::network_broadcast_api::_callbacks</definition>
         <argsstring></argsstring>
         <name>_callbacks</name>
+        <qualifiedname>graphene::app::network_broadcast_api::_callbacks</qualifiedname>
         <briefdescription>
         </briefdescription>
         <detaileddescription>
         </detaileddescription>
         <inbodydescription>
         </inbodydescription>
-        <location file="libraries/app/include/graphene/app/api.hpp" line="386" column="14" bodyfile="libraries/app/include/graphene/app/api.hpp" bodystart="386" bodyend="-1"/>
+        <location file="libraries/app/include/graphene/app/api.hpp" line="438" column="18" bodyfile="libraries/app/include/graphene/app/api.hpp" bodystart="438" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="variable" id="classgraphene_1_1app_1_1network__broadcast__api_1abac21fe28da3ce7eca280c1cb282c0f3" prot="private" static="no" mutable="no">
+        <type>uint64_t</type>
+        <definition>uint64_t graphene::app::network_broadcast_api::_next_callback_ticket</definition>
+        <argsstring></argsstring>
+        <name>_next_callback_ticket</name>
+        <qualifiedname>graphene::app::network_broadcast_api::_next_callback_ticket</qualifiedname>
+        <initializer>= 1</initializer>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="libraries/app/include/graphene/app/api.hpp" line="439" column="62" bodyfile="libraries/app/include/graphene/app/api.hpp" bodystart="439" bodyend="-1"/>
       </memberdef>
       <memberdef kind="variable" id="classgraphene_1_1app_1_1network__broadcast__api_1add88daf64b53cdaff0748922b413a244" prot="private" static="no" mutable="no">
         <type><ref refid="classgraphene_1_1app_1_1application" kindref="compound">application</ref> &amp;</type>
         <definition>application&amp; graphene::app::network_broadcast_api::_app</definition>
         <argsstring></argsstring>
         <name>_app</name>
+        <qualifiedname>graphene::app::network_broadcast_api::_app</qualifiedname>
         <briefdescription>
         </briefdescription>
         <detaileddescription>
         </detaileddescription>
         <inbodydescription>
         </inbodydescription>
-        <location file="libraries/app/include/graphene/app/api.hpp" line="387" column="56" bodyfile="libraries/app/include/graphene/app/api.hpp" bodystart="387" bodyend="-1"/>
+        <location file="libraries/app/include/graphene/app/api.hpp" line="440" column="61" bodyfile="libraries/app/include/graphene/app/api.hpp" bodystart="440" bodyend="-1"/>
       </memberdef>
-      </sectiondef>
-      <sectiondef kind="public-func">
+    </sectiondef>
+    <sectiondef kind="public-func">
       <memberdef kind="function" id="classgraphene_1_1app_1_1network__broadcast__api_1a33713868b546fe67bd32323ec1745ee7" prot="public" static="no" const="no" explicit="yes" inline="no" virt="non-virtual">
         <type></type>
         <definition>graphene::app::network_broadcast_api::network_broadcast_api</definition>
         <argsstring>(application &amp;a)</argsstring>
         <name>network_broadcast_api</name>
+        <qualifiedname>graphene::app::network_broadcast_api::network_broadcast_api</qualifiedname>
         <param>
           <type><ref refid="classgraphene_1_1app_1_1application" kindref="compound">application</ref> &amp;</type>
           <declname>a</declname>
@@ -77,15 +113,16 @@
         </detaileddescription>
         <inbodydescription>
         </inbodydescription>
-        <location file="libraries/app/include/graphene/app/api.hpp" line="333" column="19" bodyfile="libraries/app/api.cpp" bodystart="132" bodyend="136"/>
+        <location file="libraries/app/include/graphene/app/api.hpp" line="345" column="19" bodyfile="libraries/app/api.cpp" bodystart="141" bodyend="145"/>
       </memberdef>
       <memberdef kind="function" id="classgraphene_1_1app_1_1network__broadcast__api_1a42a632b599dafb0d893bd46d7dfbd0c1" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
         <type>void</type>
         <definition>void graphene::app::network_broadcast_api::broadcast_transaction</definition>
         <argsstring>(const precomputable_transaction &amp;trx)</argsstring>
         <name>broadcast_transaction</name>
+        <qualifiedname>graphene::app::network_broadcast_api::broadcast_transaction</qualifiedname>
         <param>
-          <type>const precomputable_transaction &amp;</type>
+          <type>const <ref refid="classgraphene_1_1protocol_1_1precomputable__transaction" kindref="compound">precomputable_transaction</ref> &amp;</type>
           <declname>trx</declname>
         </param>
         <briefdescription>
@@ -105,25 +142,27 @@ The transaction will be checked for validity in the local database prior to broa
         </detaileddescription>
         <inbodydescription>
         </inbodydescription>
-        <location file="libraries/app/include/graphene/app/api.hpp" line="352" column="15" bodyfile="libraries/app/api.cpp" bodystart="163" bodyend="169"/>
+        <location file="libraries/app/include/graphene/app/api.hpp" line="364" column="15" bodyfile="libraries/app/api.cpp" bodystart="296" bodyend="302"/>
       </memberdef>
       <memberdef kind="function" id="classgraphene_1_1app_1_1network__broadcast__api_1af2c4b208e2d22fd681738f5e5c832a99" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
         <type>void</type>
         <definition>void graphene::app::network_broadcast_api::broadcast_transaction_with_callback</definition>
         <argsstring>(confirmation_callback cb, const precomputable_transaction &amp;trx)</argsstring>
         <name>broadcast_transaction_with_callback</name>
+        <qualifiedname>graphene::app::network_broadcast_api::broadcast_transaction_with_callback</qualifiedname>
         <param>
           <type><ref refid="classgraphene_1_1app_1_1network__broadcast__api_1a75f5f3c8bc1e93b75cf3c8260be9b976" kindref="member">confirmation_callback</ref></type>
           <declname>cb</declname>
         </param>
         <param>
-          <type>const precomputable_transaction &amp;</type>
+          <type>const <ref refid="classgraphene_1_1protocol_1_1precomputable__transaction" kindref="compound">precomputable_transaction</ref> &amp;</type>
           <declname>trx</declname>
         </param>
         <briefdescription>
         </briefdescription>
         <detaileddescription>
-<para>This version of broadcast transaction registers a callback method that will be called when the transaction is included into a block. The callback method includes the transaction id, block number, and transaction number in the block. <parameterlist kind="param"><parameteritem>
+<para>This version of broadcast transaction registers a callback method that will be called when the transaction is included into a block. The callback method includes the transaction id, block number, and transaction number in the block.</para>
+<para>The callback is invoked at most once, and the registration is removed before it runs. If chain time passes the transaction expiration first, the registration is removed and the callback is not invoked, so a success notice is never delivered with a different payload. A later registration for the same transaction id is kept alongside any registration already waiting; it does not replace the earlier callback. <parameterlist kind="param"><parameteritem>
 <parameternamelist>
 <parametername>cb</parametername>
 </parameternamelist>
@@ -144,21 +183,23 @@ The transaction will be checked for validity in the local database prior to broa
         </detaileddescription>
         <inbodydescription>
         </inbodydescription>
-        <location file="libraries/app/include/graphene/app/api.hpp" line="360" column="15" bodyfile="libraries/app/api.cpp" bodystart="189" bodyend="196"/>
+        <location file="libraries/app/include/graphene/app/api.hpp" line="378" column="15" bodyfile="libraries/app/api.cpp" bodystart="325" bodyend="329"/>
       </memberdef>
       <memberdef kind="function" id="classgraphene_1_1app_1_1network__broadcast__api_1a9a0a971278e597cc9f4f9b1739324285" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
         <type><ref refid="classfc_1_1variant" kindref="compound">fc::variant</ref></type>
         <definition>fc::variant graphene::app::network_broadcast_api::broadcast_transaction_synchronous</definition>
         <argsstring>(const precomputable_transaction &amp;trx)</argsstring>
         <name>broadcast_transaction_synchronous</name>
+        <qualifiedname>graphene::app::network_broadcast_api::broadcast_transaction_synchronous</qualifiedname>
         <param>
-          <type>const precomputable_transaction &amp;</type>
+          <type>const <ref refid="classgraphene_1_1protocol_1_1precomputable__transaction" kindref="compound">precomputable_transaction</ref> &amp;</type>
           <declname>trx</declname>
         </param>
         <briefdescription>
         </briefdescription>
         <detaileddescription>
-<para>This version of broadcast transaction waits until the transaction is included into a block, then the transaction id, block number, and transaction number in the block will be returned. <parameterlist kind="param"><parameteritem>
+<para>This version of broadcast transaction waits until the transaction is included into a block, then the transaction id, block number, and transaction number in the block will be returned.</para>
+<para>If the transaction is not included before chain time passes its expiration, this throws tx_expired. The returned confirmation object is unchanged when the transaction is included. <parameterlist kind="param"><parameteritem>
 <parameternamelist>
 <parametername>trx</parametername>
 </parameternamelist>
@@ -173,13 +214,14 @@ The transaction will be checked for validity in the local database prior to broa
         </detaileddescription>
         <inbodydescription>
         </inbodydescription>
-        <location file="libraries/app/include/graphene/app/api.hpp" line="367" column="22" bodyfile="libraries/app/api.cpp" bodystart="171" bodyend="179"/>
+        <location file="libraries/app/include/graphene/app/api.hpp" line="388" column="22" bodyfile="libraries/app/api.cpp" bodystart="304" bodyend="315"/>
       </memberdef>
       <memberdef kind="function" id="classgraphene_1_1app_1_1network__broadcast__api_1a547818c9883ad1299b9e00cdcf635fed" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
         <type>void</type>
         <definition>void graphene::app::network_broadcast_api::broadcast_block</definition>
         <argsstring>(const signed_block &amp;block)</argsstring>
         <name>broadcast_block</name>
+        <qualifiedname>graphene::app::network_broadcast_api::broadcast_block</qualifiedname>
         <param>
           <type>const <ref refid="classgraphene_1_1protocol_1_1signed__block" kindref="compound">signed_block</ref> &amp;</type>
           <declname>block</declname>
@@ -201,13 +243,14 @@ The transaction will be checked for validity in the local database prior to broa
         </detaileddescription>
         <inbodydescription>
         </inbodydescription>
-        <location file="libraries/app/include/graphene/app/api.hpp" line="373" column="15" bodyfile="libraries/app/api.cpp" bodystart="181" bodyend="187"/>
+        <location file="libraries/app/include/graphene/app/api.hpp" line="394" column="15" bodyfile="libraries/app/api.cpp" bodystart="317" bodyend="323"/>
       </memberdef>
       <memberdef kind="function" id="classgraphene_1_1app_1_1network__broadcast__api_1acadde8137fccf6d482ce7f94bb8c0cbe" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
         <type>void</type>
         <definition>void graphene::app::network_broadcast_api::on_applied_block</definition>
         <argsstring>(const signed_block &amp;b)</argsstring>
         <name>on_applied_block</name>
+        <qualifiedname>graphene::app::network_broadcast_api::on_applied_block</qualifiedname>
         <param>
           <type>const <ref refid="classgraphene_1_1protocol_1_1signed__block" kindref="compound">signed_block</ref> &amp;</type>
           <declname>b</declname>
@@ -219,50 +262,124 @@ The transaction will be checked for validity in the local database prior to broa
 <para>This function is registered to receive the applied_block signal from the chain database when a block is received. It then dispatches callbacks to clients who have requested to be notified when a particular txid is included in a block. </para>
         </detaileddescription>
         <inbodydescription>
-<para>we need to ensure the <ref refid="classgraphene_1_1app_1_1database__api" kindref="compound">database_api</ref> is not deleted for the life of the async operation</para>
+<para>Keep this object alive until every callback has been invoked.</para>
         </inbodydescription>
-        <location file="libraries/app/include/graphene/app/api.hpp" line="383" column="15" bodyfile="libraries/app/api.cpp" bodystart="138" bodyend="161"/>
+        <location file="libraries/app/include/graphene/app/api.hpp" line="404" column="15" bodyfile="libraries/app/api.cpp" bodystart="193" bodyend="294"/>
       </memberdef>
-      </sectiondef>
+      <memberdef kind="function" id="classgraphene_1_1app_1_1network__broadcast__api_1ab9931ca3de69e50521561d5e8be5d66c" prot="public" static="no" const="yes" explicit="no" inline="no" virt="non-virtual">
+        <type>size_t</type>
+        <definition>size_t graphene::app::network_broadcast_api::pending_callback_count</definition>
+        <argsstring>() const</argsstring>
+        <name>pending_callback_count</name>
+        <qualifiedname>graphene::app::network_broadcast_api::pending_callback_count</qualifiedname>
+        <briefdescription>
+<para>Not reflected, thus not accessible to API clients. </para>
+        </briefdescription>
+        <detaileddescription>
+<para>Number of confirmation callbacks still waiting for inclusion or expiration. </para>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="libraries/app/include/graphene/app/api.hpp" line="411" column="17" bodyfile="libraries/app/api.cpp" bodystart="184" bodyend="191"/>
+      </memberdef>
+    </sectiondef>
+    <sectiondef kind="private-func">
+      <memberdef kind="function" id="classgraphene_1_1app_1_1network__broadcast__api_1aa3cf428ddfcdb9fdc185a8e7d1eb7d6b" prot="private" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+        <type>void</type>
+        <definition>void graphene::app::network_broadcast_api::remove_callback_locked</definition>
+        <argsstring>(const transaction_id_type &amp;id, uint64_t ticket)</argsstring>
+        <name>remove_callback_locked</name>
+        <qualifiedname>graphene::app::network_broadcast_api::remove_callback_locked</qualifiedname>
+        <param>
+          <type>const <ref refid="namespacegraphene_1_1protocol_1a040f9f71bff896e89dc9ee3ff92bb076" kindref="member">transaction_id_type</ref> &amp;</type>
+          <declname>id</declname>
+        </param>
+        <param>
+          <type>uint64_t</type>
+          <declname>ticket</declname>
+        </param>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+<para><simplesect kind="pre"><para>_callback_mutex is locked by the caller </para>
+</simplesect>
+</para>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="libraries/app/include/graphene/app/api.hpp" line="430" column="15" bodyfile="libraries/app/api.cpp" bodystart="171" bodyend="182"/>
+      </memberdef>
+      <memberdef kind="function" id="classgraphene_1_1app_1_1network__broadcast__api_1a222aac121c03f03a719170c36aac0e5c" prot="private" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+        <type>void</type>
+        <definition>void graphene::app::network_broadcast_api::broadcast_transaction_with_callback_impl</definition>
+        <argsstring>(confirmation_callback cb, const precomputable_transaction &amp;trx, fc::promise&lt; variant &gt;::ptr result)</argsstring>
+        <name>broadcast_transaction_with_callback_impl</name>
+        <qualifiedname>graphene::app::network_broadcast_api::broadcast_transaction_with_callback_impl</qualifiedname>
+        <param>
+          <type><ref refid="classgraphene_1_1app_1_1network__broadcast__api_1a75f5f3c8bc1e93b75cf3c8260be9b976" kindref="member">confirmation_callback</ref></type>
+          <declname>cb</declname>
+        </param>
+        <param>
+          <type>const <ref refid="classgraphene_1_1protocol_1_1precomputable__transaction" kindref="compound">precomputable_transaction</ref> &amp;</type>
+          <declname>trx</declname>
+        </param>
+        <param>
+          <type><ref refid="classfc_1_1promise" kindref="compound">fc::promise</ref>&lt; <ref refid="classfc_1_1variant" kindref="compound">variant</ref> &gt;::ptr</type>
+          <declname>result</declname>
+        </param>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="libraries/app/include/graphene/app/api.hpp" line="432" column="15" bodyfile="libraries/app/api.cpp" bodystart="331" bodyend="365"/>
+      </memberdef>
+    </sectiondef>
     <briefdescription>
 <para>The <ref refid="classgraphene_1_1app_1_1network__broadcast__api" kindref="compound">network_broadcast_api</ref> class allows broadcasting of transactions. </para>
     </briefdescription>
     <detaileddescription>
     </detaileddescription>
     <inheritancegraph>
-      <node id="2">
-        <label>std::enable_shared_from_this&lt; network_broadcast_api &gt;</label>
-      </node>
       <node id="1">
         <label>graphene::app::network_broadcast_api</label>
         <link refid="classgraphene_1_1app_1_1network__broadcast__api"/>
         <childnode refid="2" relation="public-inheritance">
         </childnode>
+      </node>
+      <node id="2">
+        <label>std::enable_shared_from_this&lt; network_broadcast_api &gt;</label>
       </node>
     </inheritancegraph>
     <collaborationgraph>
-      <node id="2">
-        <label>std::enable_shared_from_this&lt; network_broadcast_api &gt;</label>
-      </node>
       <node id="1">
         <label>graphene::app::network_broadcast_api</label>
         <link refid="classgraphene_1_1app_1_1network__broadcast__api"/>
         <childnode refid="2" relation="public-inheritance">
         </childnode>
       </node>
+      <node id="2">
+        <label>std::enable_shared_from_this&lt; network_broadcast_api &gt;</label>
+      </node>
     </collaborationgraph>
-    <location file="libraries/app/include/graphene/app/api.hpp" line="331" column="1" bodyfile="libraries/app/include/graphene/app/api.hpp" bodystart="330" bodyend="388"/>
+    <location file="libraries/app/include/graphene/app/api.hpp" line="342" column="4" bodyfile="libraries/app/include/graphene/app/api.hpp" bodystart="343" bodyend="441"/>
     <listofallmembers>
       <member refid="classgraphene_1_1app_1_1network__broadcast__api_1add88daf64b53cdaff0748922b413a244" prot="private" virt="non-virtual"><scope>graphene::app::network_broadcast_api</scope><name>_app</name></member>
       <member refid="classgraphene_1_1app_1_1network__broadcast__api_1a725105e84e9ea945aaeabcc6082be207" prot="private" virt="non-virtual"><scope>graphene::app::network_broadcast_api</scope><name>_applied_block_connection</name></member>
-      <member refid="classgraphene_1_1app_1_1network__broadcast__api_1a0a92ce1e221f3085992f27e042be85cd" prot="private" virt="non-virtual"><scope>graphene::app::network_broadcast_api</scope><name>_callbacks</name></member>
+      <member refid="classgraphene_1_1app_1_1network__broadcast__api_1a5ea93ef8a36b48ac37c5099c7f59a260" prot="private" virt="non-virtual"><scope>graphene::app::network_broadcast_api</scope><name>_callback_mutex</name></member>
+      <member refid="classgraphene_1_1app_1_1network__broadcast__api_1a82bede89d85792a18d40f688960afe98" prot="private" virt="non-virtual"><scope>graphene::app::network_broadcast_api</scope><name>_callbacks</name></member>
+      <member refid="classgraphene_1_1app_1_1network__broadcast__api_1abac21fe28da3ce7eca280c1cb282c0f3" prot="private" virt="non-virtual"><scope>graphene::app::network_broadcast_api</scope><name>_next_callback_ticket</name></member>
       <member refid="classgraphene_1_1app_1_1network__broadcast__api_1a547818c9883ad1299b9e00cdcf635fed" prot="public" virt="non-virtual"><scope>graphene::app::network_broadcast_api</scope><name>broadcast_block</name></member>
       <member refid="classgraphene_1_1app_1_1network__broadcast__api_1a42a632b599dafb0d893bd46d7dfbd0c1" prot="public" virt="non-virtual"><scope>graphene::app::network_broadcast_api</scope><name>broadcast_transaction</name></member>
       <member refid="classgraphene_1_1app_1_1network__broadcast__api_1a9a0a971278e597cc9f4f9b1739324285" prot="public" virt="non-virtual"><scope>graphene::app::network_broadcast_api</scope><name>broadcast_transaction_synchronous</name></member>
       <member refid="classgraphene_1_1app_1_1network__broadcast__api_1af2c4b208e2d22fd681738f5e5c832a99" prot="public" virt="non-virtual"><scope>graphene::app::network_broadcast_api</scope><name>broadcast_transaction_with_callback</name></member>
+      <member refid="classgraphene_1_1app_1_1network__broadcast__api_1a222aac121c03f03a719170c36aac0e5c" prot="private" virt="non-virtual"><scope>graphene::app::network_broadcast_api</scope><name>broadcast_transaction_with_callback_impl</name></member>
       <member refid="classgraphene_1_1app_1_1network__broadcast__api_1a75f5f3c8bc1e93b75cf3c8260be9b976" prot="public" virt="non-virtual"><scope>graphene::app::network_broadcast_api</scope><name>confirmation_callback</name></member>
       <member refid="classgraphene_1_1app_1_1network__broadcast__api_1a33713868b546fe67bd32323ec1745ee7" prot="public" virt="non-virtual"><scope>graphene::app::network_broadcast_api</scope><name>network_broadcast_api</name></member>
       <member refid="classgraphene_1_1app_1_1network__broadcast__api_1acadde8137fccf6d482ce7f94bb8c0cbe" prot="public" virt="non-virtual"><scope>graphene::app::network_broadcast_api</scope><name>on_applied_block</name></member>
+      <member refid="classgraphene_1_1app_1_1network__broadcast__api_1ab9931ca3de69e50521561d5e8be5d66c" prot="public" virt="non-virtual"><scope>graphene::app::network_broadcast_api</scope><name>pending_callback_count</name></member>
+      <member refid="classgraphene_1_1app_1_1network__broadcast__api_1aa3cf428ddfcdb9fdc185a8e7d1eb7d6b" prot="private" virt="non-virtual"><scope>graphene::app::network_broadcast_api</scope><name>remove_callback_locked</name></member>
     </listofallmembers>
   </compounddef>
 </doxygen>

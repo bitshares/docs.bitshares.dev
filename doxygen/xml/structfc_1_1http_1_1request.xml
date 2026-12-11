@@ -1,14 +1,15 @@
 <?xml version='1.0' encoding='UTF-8' standalone='no'?>
-<doxygen xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="compound.xsd" version="1.8.17">
+<doxygen xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="compound.xsd" version="1.9.8" xml:lang="en-US">
   <compounddef id="structfc_1_1http_1_1request" kind="struct" language="C++" prot="public">
     <compoundname>fc::http::request</compoundname>
     <includes refid="connection_8hpp" local="no">connection.hpp</includes>
-      <sectiondef kind="public-attrib">
+    <sectiondef kind="public-attrib">
       <memberdef kind="variable" id="structfc_1_1http_1_1request_1ad26694490e3adb3ce390f866a467afe4" prot="public" static="no" mutable="no">
         <type>std::string</type>
         <definition>std::string fc::http::request::remote_endpoint</definition>
         <argsstring></argsstring>
         <name>remote_endpoint</name>
+        <qualifiedname>fc::http::request::remote_endpoint</qualifiedname>
         <briefdescription>
         </briefdescription>
         <detaileddescription>
@@ -22,6 +23,7 @@
         <definition>std::string fc::http::request::method</definition>
         <argsstring></argsstring>
         <name>method</name>
+        <qualifiedname>fc::http::request::method</qualifiedname>
         <briefdescription>
         </briefdescription>
         <detaileddescription>
@@ -35,6 +37,7 @@
         <definition>std::string fc::http::request::domain</definition>
         <argsstring></argsstring>
         <name>domain</name>
+        <qualifiedname>fc::http::request::domain</qualifiedname>
         <briefdescription>
         </briefdescription>
         <detaileddescription>
@@ -48,6 +51,7 @@
         <definition>std::string fc::http::request::path</definition>
         <argsstring></argsstring>
         <name>path</name>
+        <qualifiedname>fc::http::request::path</qualifiedname>
         <briefdescription>
         </briefdescription>
         <detaileddescription>
@@ -61,6 +65,7 @@
         <definition>std::vector&lt;header&gt; fc::http::request::headers</definition>
         <argsstring></argsstring>
         <name>headers</name>
+        <qualifiedname>fc::http::request::headers</qualifiedname>
         <briefdescription>
         </briefdescription>
         <detaileddescription>
@@ -74,6 +79,7 @@
         <definition>std::vector&lt;char&gt; fc::http::request::body</definition>
         <argsstring></argsstring>
         <name>body</name>
+        <qualifiedname>fc::http::request::body</qualifiedname>
         <briefdescription>
         </briefdescription>
         <detaileddescription>
@@ -82,13 +88,14 @@
         </inbodydescription>
         <location file="libraries/fc/include/fc/network/http/connection.hpp" line="50" column="27" bodyfile="libraries/fc/include/fc/network/http/connection.hpp" bodystart="50" bodyend="-1"/>
       </memberdef>
-      </sectiondef>
-      <sectiondef kind="public-func">
+    </sectiondef>
+    <sectiondef kind="public-func">
       <memberdef kind="function" id="structfc_1_1http_1_1request_1a08b8b41e71820f74c4efc6730c36b06a" prot="public" static="no" const="yes" explicit="no" inline="no" virt="non-virtual">
         <type>std::string</type>
         <definition>std::string fc::http::request::get_header</definition>
         <argsstring>(const std::string &amp;key) const</argsstring>
         <name>get_header</name>
+        <qualifiedname>fc::http::request::get_header</qualifiedname>
         <param>
           <type>const std::string &amp;</type>
           <declname>key</declname>
@@ -101,27 +108,27 @@
         </inbodydescription>
         <location file="libraries/fc/include/fc/network/http/connection.hpp" line="44" column="21" bodyfile="libraries/fc/src/network/http/http_connection.cpp" bodystart="174" bodyend="179"/>
       </memberdef>
-      </sectiondef>
+    </sectiondef>
     <briefdescription>
     </briefdescription>
     <detaileddescription>
     </detaileddescription>
     <collaborationgraph>
-      <node id="2">
-        <label>string</label>
-      </node>
       <node id="1">
         <label>fc::http::request</label>
         <link refid="structfc_1_1http_1_1request"/>
         <childnode refid="2" relation="usage">
-          <edgelabel>remote_endpoint</edgelabel>
-          <edgelabel>method</edgelabel>
           <edgelabel>domain</edgelabel>
+          <edgelabel>method</edgelabel>
           <edgelabel>path</edgelabel>
+          <edgelabel>remote_endpoint</edgelabel>
         </childnode>
       </node>
+      <node id="2">
+        <label>string</label>
+      </node>
     </collaborationgraph>
-    <location file="libraries/fc/include/fc/network/http/connection.hpp" line="43" column="1" bodyfile="libraries/fc/include/fc/network/http/connection.hpp" bodystart="42" bodyend="51"/>
+    <location file="libraries/fc/include/fc/network/http/connection.hpp" line="42" column="6" bodyfile="libraries/fc/include/fc/network/http/connection.hpp" bodystart="43" bodyend="51"/>
     <listofallmembers>
       <member refid="structfc_1_1http_1_1request_1ac13d164917a6b1654eda8a76ff0f6e68" prot="public" virt="non-virtual"><scope>fc::http::request</scope><name>body</name></member>
       <member refid="structfc_1_1http_1_1request_1ac1456a26d76fa90778ee67cc41c9473e" prot="public" virt="non-virtual"><scope>fc::http::request</scope><name>domain</name></member>

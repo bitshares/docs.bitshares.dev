@@ -1,11 +1,12 @@
 <?xml version='1.0' encoding='UTF-8' standalone='no'?>
-<doxygen xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="compound.xsd" version="1.8.17">
+<doxygen xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="compound.xsd" version="1.9.8" xml:lang="en-US">
   <compounddef id="namespacegraphene_1_1witness__plugin_1_1block__production__condition" kind="namespace" language="C++">
     <compoundname>graphene::witness_plugin::block_production_condition</compoundname>
-      <sectiondef kind="enum">
+    <sectiondef kind="enum">
       <memberdef kind="enum" id="namespacegraphene_1_1witness__plugin_1_1block__production__condition_1add25f11b2b7e729abdc013acde00d785" prot="public" static="no" strong="no">
         <type></type>
         <name>block_production_condition_enum</name>
+        <qualifiedname>graphene::witness_plugin::block_production_condition::block_production_condition_enum</qualifiedname>
         <enumvalue id="namespacegraphene_1_1witness__plugin_1_1block__production__condition_1add25f11b2b7e729abdc013acde00d785a1e4b335952ffb27c08c5a61f5fc66c32" prot="public">
           <name>produced</name>
           <initializer>= 0</initializer>
@@ -92,13 +93,13 @@
         </detaileddescription>
         <inbodydescription>
         </inbodydescription>
-        <location file="libraries/plugins/witness/include/graphene/witness/witness.hpp" line="36" column="1" bodyfile="libraries/plugins/witness/include/graphene/witness/witness.hpp" bodystart="35" bodyend="47"/>
+        <location file="libraries/plugins/witness/include/graphene/witness/witness.hpp" line="35" column="4" bodyfile="libraries/plugins/witness/include/graphene/witness/witness.hpp" bodystart="36" bodyend="47"/>
       </memberdef>
-      </sectiondef>
+    </sectiondef>
     <briefdescription>
     </briefdescription>
     <detaileddescription>
     </detaileddescription>
-    <location file="libraries/plugins/witness/include/graphene/witness/witness.hpp" line="34" column="1"/>
+    <location file="libraries/plugins/witness/include/graphene/witness/witness.hpp" line="33" column="1"/>
   </compounddef>
 </doxygen>

@@ -1,5 +1,5 @@
 <?xml version='1.0' encoding='UTF-8' standalone='no'?>
-<doxygen xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="compound.xsd" version="1.8.17">
+<doxygen xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="compound.xsd" version="1.9.8" xml:lang="en-US">
   <compounddef id="asio_8hpp" kind="file" language="C++">
     <compoundname>asio.hpp</compoundname>
     <includes local="no">boost/asio.hpp</includes>
@@ -20,12 +20,6 @@
     <includedby refid="udp__socket_8cpp" local="no">libraries/fc/src/network/udp_socket.cpp</includedby>
     <includedby refid="parallel_8cpp" local="no">libraries/fc/src/thread/parallel.cpp</includedby>
     <incdepgraph>
-      <node id="54">
-        <label>atomic</label>
-      </node>
-      <node id="49">
-        <label>boost/endian/buffers.hpp</label>
-      </node>
       <node id="1">
         <label>libraries/fc/include/fc/asio.hpp</label>
         <link refid="asio_8hpp"/>
@@ -39,24 +33,176 @@
         </childnode>
         <childnode refid="6" relation="include">
         </childnode>
-        <childnode refid="55" relation="include">
+        <childnode refid="56" relation="include">
         </childnode>
       </node>
-      <node id="35">
-        <label>functional</label>
-      </node>
-      <node id="20">
-        <label>boost/preprocessor/seq/seq.hpp</label>
-      </node>
-      <node id="33">
+      <node id="34">
         <label>fc/config.hpp</label>
         <link refid="fc_2include_2fc_2config_8hpp"/>
       </node>
-      <node id="11">
-        <label>assert.h</label>
+      <node id="30">
+        <label>fc/container/flat_fwd.hpp</label>
+        <link refid="flat__fwd_8hpp"/>
+        <childnode refid="31" relation="include">
+        </childnode>
+        <childnode refid="32" relation="include">
+        </childnode>
+        <childnode refid="33" relation="include">
+        </childnode>
+        <childnode refid="34" relation="include">
+        </childnode>
       </node>
-      <node id="16">
-        <label>boost/lexical_cast.hpp</label>
+      <node id="49">
+        <label>fc/crypto/hex.hpp</label>
+        <link refid="hex_8hpp"/>
+        <childnode refid="8" relation="include">
+        </childnode>
+        <childnode refid="9" relation="include">
+        </childnode>
+        <childnode refid="5" relation="include">
+        </childnode>
+      </node>
+      <node id="37">
+        <label>fc/exception/exception.hpp</label>
+        <link refid="exception_8hpp"/>
+        <childnode refid="38" relation="include">
+        </childnode>
+        <childnode refid="10" relation="include">
+        </childnode>
+        <childnode refid="53" relation="include">
+        </childnode>
+        <childnode refid="36" relation="include">
+        </childnode>
+        <childnode refid="45" relation="include">
+        </childnode>
+      </node>
+      <node id="15">
+        <label>fc/fwd.hpp</label>
+        <link refid="fwd_8hpp"/>
+      </node>
+      <node id="56">
+        <label>fc/io/iostream.hpp</label>
+        <link refid="iostream_8hpp"/>
+        <childnode refid="40" relation="include">
+        </childnode>
+        <childnode refid="9" relation="include">
+        </childnode>
+      </node>
+      <node id="39">
+        <label>fc/log/appender.hpp</label>
+        <link refid="appender_8hpp"/>
+        <childnode refid="40" relation="include">
+        </childnode>
+        <childnode refid="9" relation="include">
+        </childnode>
+      </node>
+      <node id="41">
+        <label>fc/log/log_message.hpp</label>
+        <link refid="log__message_8hpp"/>
+        <childnode refid="34" relation="include">
+        </childnode>
+        <childnode refid="7" relation="include">
+        </childnode>
+        <childnode refid="42" relation="include">
+        </childnode>
+        <childnode refid="40" relation="include">
+        </childnode>
+        <childnode refid="9" relation="include">
+        </childnode>
+      </node>
+      <node id="38">
+        <label>fc/log/logger.hpp</label>
+        <link refid="logger_8hpp"/>
+        <childnode refid="34" relation="include">
+        </childnode>
+        <childnode refid="7" relation="include">
+        </childnode>
+        <childnode refid="39" relation="include">
+        </childnode>
+        <childnode refid="41" relation="include">
+        </childnode>
+        <childnode refid="44" relation="include">
+        </childnode>
+        <childnode refid="40" relation="include">
+        </childnode>
+        <childnode refid="18" relation="include">
+        </childnode>
+        <childnode refid="19" relation="include">
+        </childnode>
+        <childnode refid="20" relation="include">
+        </childnode>
+        <childnode refid="21" relation="include">
+        </childnode>
+        <childnode refid="22" relation="include">
+        </childnode>
+        <childnode refid="52" relation="include">
+        </childnode>
+      </node>
+      <node id="10">
+        <label>fc/optional.hpp</label>
+        <link refid="optional_8hpp"/>
+        <childnode refid="11" relation="include">
+        </childnode>
+        <childnode refid="12" relation="include">
+        </childnode>
+      </node>
+      <node id="13">
+        <label>fc/reflect/reflect.hpp</label>
+        <link refid="reflect_8hpp"/>
+        <childnode refid="14" relation="include">
+        </childnode>
+        <childnode refid="17" relation="include">
+        </childnode>
+        <childnode refid="18" relation="include">
+        </childnode>
+        <childnode refid="19" relation="include">
+        </childnode>
+        <childnode refid="20" relation="include">
+        </childnode>
+        <childnode refid="21" relation="include">
+        </childnode>
+        <childnode refid="22" relation="include">
+        </childnode>
+        <childnode refid="8" relation="include">
+        </childnode>
+        <childnode refid="23" relation="include">
+        </childnode>
+        <childnode refid="24" relation="include">
+        </childnode>
+        <childnode refid="25" relation="include">
+        </childnode>
+        <childnode refid="35" relation="include">
+        </childnode>
+      </node>
+      <node id="35">
+        <label>fc/reflect/typelist.hpp</label>
+        <link refid="typelist_8hpp"/>
+        <childnode refid="24" relation="include">
+        </childnode>
+        <childnode refid="36" relation="include">
+        </childnode>
+      </node>
+      <node id="25">
+        <label>fc/reflect/typename.hpp</label>
+        <link refid="typename_8hpp"/>
+        <childnode refid="26" relation="include">
+        </childnode>
+        <childnode refid="27" relation="include">
+        </childnode>
+        <childnode refid="28" relation="include">
+        </childnode>
+        <childnode refid="29" relation="include">
+        </childnode>
+        <childnode refid="9" relation="include">
+        </childnode>
+        <childnode refid="5" relation="include">
+        </childnode>
+        <childnode refid="10" relation="include">
+        </childnode>
+        <childnode refid="14" relation="include">
+        </childnode>
+        <childnode refid="30" relation="include">
+        </childnode>
       </node>
       <node id="14">
         <label>fc/string.hpp</label>
@@ -67,320 +213,28 @@
         </childnode>
         <childnode refid="9" relation="include">
         </childnode>
-      </node>
-      <node id="55">
-        <label>fc/io/iostream.hpp</label>
-        <link refid="iostream_8hpp"/>
-        <childnode refid="39" relation="include">
+        <childnode refid="16" relation="include">
         </childnode>
-        <childnode refid="9" relation="include">
-        </childnode>
-      </node>
-      <node id="8">
-        <label>stdint.h</label>
-      </node>
-      <node id="15">
-        <label>fc/fwd.hpp</label>
-        <link refid="fwd_8hpp"/>
-      </node>
-      <node id="53">
-        <label>fc/thread/spin_yield_lock.hpp</label>
-        <link refid="spin__yield__lock_8hpp"/>
-      </node>
-      <node id="37">
-        <label>fc/log/logger.hpp</label>
-        <link refid="logger_8hpp"/>
-        <childnode refid="33" relation="include">
-        </childnode>
-        <childnode refid="7" relation="include">
-        </childnode>
-        <childnode refid="38" relation="include">
-        </childnode>
-        <childnode refid="40" relation="include">
-        </childnode>
-        <childnode refid="43" relation="include">
-        </childnode>
-        <childnode refid="39" relation="include">
-        </childnode>
-        <childnode refid="17" relation="include">
-        </childnode>
-        <childnode refid="18" relation="include">
-        </childnode>
-        <childnode refid="19" relation="include">
-        </childnode>
-        <childnode refid="20" relation="include">
-        </childnode>
-        <childnode refid="21" relation="include">
-        </childnode>
-        <childnode refid="51" relation="include">
-        </childnode>
-      </node>
-      <node id="9">
-        <label>string</label>
-      </node>
-      <node id="27">
-        <label>map</label>
-      </node>
-      <node id="4">
-        <label>boost/thread.hpp</label>
       </node>
       <node id="6">
         <label>fc/thread/future.hpp</label>
         <link refid="future_8hpp"/>
         <childnode refid="7" relation="include">
         </childnode>
-        <childnode refid="36" relation="include">
-        </childnode>
-        <childnode refid="53" relation="include">
-        </childnode>
-        <childnode refid="10" relation="include">
+        <childnode refid="37" relation="include">
         </childnode>
         <childnode refid="54" relation="include">
         </childnode>
-        <childnode refid="39" relation="include">
-        </childnode>
-      </node>
-      <node id="45">
-        <label>unordered_set</label>
-      </node>
-      <node id="38">
-        <label>fc/log/appender.hpp</label>
-        <link refid="appender_8hpp"/>
-        <childnode refid="39" relation="include">
-        </childnode>
-        <childnode refid="9" relation="include">
-        </childnode>
-      </node>
-      <node id="42">
-        <label>fc/variant.hpp</label>
-        <link refid="variant_8hpp"/>
-        <childnode refid="25" relation="include">
-        </childnode>
-        <childnode refid="43" relation="include">
-        </childnode>
-        <childnode refid="26" relation="include">
-        </childnode>
-        <childnode refid="27" relation="include">
-        </childnode>
-        <childnode refid="39" relation="include">
-        </childnode>
-        <childnode refid="28" relation="include">
-        </childnode>
-        <childnode refid="44" relation="include">
-        </childnode>
-        <childnode refid="45" relation="include">
-        </childnode>
-        <childnode refid="5" relation="include">
-        </childnode>
-        <childnode refid="22" relation="include">
-        </childnode>
         <childnode refid="10" relation="include">
         </childnode>
-        <childnode refid="46" relation="include">
+        <childnode refid="55" relation="include">
         </childnode>
-        <childnode refid="29" relation="include">
-        </childnode>
-        <childnode refid="48" relation="include">
-        </childnode>
-        <childnode refid="49" relation="include">
-        </childnode>
-        <childnode refid="50" relation="include">
-        </childnode>
-        <childnode refid="13" relation="include">
+        <childnode refid="40" relation="include">
         </childnode>
       </node>
-      <node id="51">
-        <label>boost/preprocessor/punctuation/paren.hpp</label>
-      </node>
-      <node id="52">
-        <label>exception</label>
-      </node>
-      <node id="34">
-        <label>fc/reflect/typelist.hpp</label>
-        <link refid="typelist_8hpp"/>
-        <childnode refid="23" relation="include">
-        </childnode>
-        <childnode refid="35" relation="include">
-        </childnode>
-      </node>
-      <node id="40">
-        <label>fc/log/log_message.hpp</label>
-        <link refid="log__message_8hpp"/>
-        <childnode refid="33" relation="include">
-        </childnode>
-        <childnode refid="7" relation="include">
-        </childnode>
-        <childnode refid="41" relation="include">
-        </childnode>
-        <childnode refid="39" relation="include">
-        </childnode>
-        <childnode refid="9" relation="include">
-        </childnode>
-      </node>
-      <node id="50">
-        <label>boost/multi_index_container_fwd.hpp</label>
-      </node>
-      <node id="21">
-        <label>boost/preprocessor/stringize.hpp</label>
-      </node>
-      <node id="19">
-        <label>boost/preprocessor/seq/size.hpp</label>
-      </node>
-      <node id="2">
-        <label>boost/asio.hpp</label>
-      </node>
-      <node id="32">
-        <label>boost/interprocess/containers/vector.hpp</label>
-      </node>
-      <node id="29">
-        <label>fc/container/flat_fwd.hpp</label>
-        <link refid="flat__fwd_8hpp"/>
-        <childnode refid="30" relation="include">
-        </childnode>
-        <childnode refid="31" relation="include">
-        </childnode>
-        <childnode refid="32" relation="include">
-        </childnode>
-        <childnode refid="33" relation="include">
-        </childnode>
-      </node>
-      <node id="24">
-        <label>fc/reflect/typename.hpp</label>
-        <link refid="typename_8hpp"/>
-        <childnode refid="25" relation="include">
-        </childnode>
-        <childnode refid="26" relation="include">
-        </childnode>
-        <childnode refid="27" relation="include">
-        </childnode>
-        <childnode refid="28" relation="include">
-        </childnode>
-        <childnode refid="9" relation="include">
-        </childnode>
-        <childnode refid="5" relation="include">
-        </childnode>
-        <childnode refid="10" relation="include">
-        </childnode>
-        <childnode refid="14" relation="include">
-        </childnode>
-        <childnode refid="29" relation="include">
-        </childnode>
-      </node>
-      <node id="22">
-        <label>string.h</label>
-      </node>
-      <node id="31">
-        <label>boost/container/flat_set.hpp</label>
-      </node>
-      <node id="13">
-        <label>fc/reflect/reflect.hpp</label>
-        <link refid="reflect_8hpp"/>
-        <childnode refid="14" relation="include">
-        </childnode>
-        <childnode refid="16" relation="include">
-        </childnode>
-        <childnode refid="17" relation="include">
-        </childnode>
-        <childnode refid="18" relation="include">
-        </childnode>
-        <childnode refid="19" relation="include">
-        </childnode>
-        <childnode refid="20" relation="include">
-        </childnode>
-        <childnode refid="21" relation="include">
-        </childnode>
-        <childnode refid="8" relation="include">
-        </childnode>
-        <childnode refid="22" relation="include">
-        </childnode>
-        <childnode refid="23" relation="include">
-        </childnode>
-        <childnode refid="24" relation="include">
-        </childnode>
-        <childnode refid="34" relation="include">
-        </childnode>
-      </node>
-      <node id="5">
-        <label>vector</label>
-      </node>
-      <node id="12">
-        <label>utility</label>
-      </node>
-      <node id="25">
-        <label>array</label>
-      </node>
-      <node id="46">
-        <label>fc/uint128.hpp</label>
-        <link refid="uint128_8hpp"/>
-        <childnode refid="47" relation="include">
-        </childnode>
-      </node>
-      <node id="47">
-        <label>boost/multiprecision/integer.hpp</label>
-      </node>
-      <node id="41">
-        <label>fc/variant_object.hpp</label>
-        <link refid="variant__object_8hpp"/>
-        <childnode refid="42" relation="include">
-        </childnode>
-        <childnode refid="39" relation="include">
-        </childnode>
-      </node>
-      <node id="36">
-        <label>fc/exception/exception.hpp</label>
-        <link refid="exception_8hpp"/>
-        <childnode refid="37" relation="include">
-        </childnode>
-        <childnode refid="10" relation="include">
-        </childnode>
-        <childnode refid="52" relation="include">
-        </childnode>
-        <childnode refid="35" relation="include">
-        </childnode>
-        <childnode refid="44" relation="include">
-        </childnode>
-      </node>
-      <node id="48">
-        <label>fc/crypto/hex.hpp</label>
-        <link refid="hex_8hpp"/>
-        <childnode refid="8" relation="include">
-        </childnode>
-        <childnode refid="9" relation="include">
-        </childnode>
-        <childnode refid="5" relation="include">
-        </childnode>
-      </node>
-      <node id="43">
-        <label>cstddef</label>
-      </node>
-      <node id="26">
-        <label>deque</label>
-      </node>
-      <node id="44">
-        <label>unordered_map</label>
-      </node>
-      <node id="10">
-        <label>fc/optional.hpp</label>
-        <link refid="optional_8hpp"/>
-        <childnode refid="11" relation="include">
-        </childnode>
-        <childnode refid="12" relation="include">
-        </childnode>
-      </node>
-      <node id="18">
-        <label>boost/preprocessor/seq/enum.hpp</label>
-      </node>
-      <node id="3">
-        <label>boost/bind.hpp</label>
-      </node>
-      <node id="30">
-        <label>boost/container/flat_map.hpp</label>
-      </node>
-      <node id="23">
-        <label>type_traits</label>
-      </node>
-      <node id="28">
-        <label>set</label>
+      <node id="54">
+        <label>fc/thread/spin_yield_lock.hpp</label>
+        <link refid="spin__yield__lock_8hpp"/>
       </node>
       <node id="7">
         <label>fc/time.hpp</label>
@@ -394,14 +248,189 @@
         <childnode refid="13" relation="include">
         </childnode>
       </node>
-      <node id="39">
-        <label>memory</label>
+      <node id="47">
+        <label>fc/uint128.hpp</label>
+        <link refid="uint128_8hpp"/>
+        <childnode refid="48" relation="include">
+        </childnode>
+      </node>
+      <node id="43">
+        <label>fc/variant.hpp</label>
+        <link refid="variant_8hpp"/>
+        <childnode refid="26" relation="include">
+        </childnode>
+        <childnode refid="44" relation="include">
+        </childnode>
+        <childnode refid="27" relation="include">
+        </childnode>
+        <childnode refid="28" relation="include">
+        </childnode>
+        <childnode refid="40" relation="include">
+        </childnode>
+        <childnode refid="29" relation="include">
+        </childnode>
+        <childnode refid="45" relation="include">
+        </childnode>
+        <childnode refid="46" relation="include">
+        </childnode>
+        <childnode refid="5" relation="include">
+        </childnode>
+        <childnode refid="23" relation="include">
+        </childnode>
+        <childnode refid="10" relation="include">
+        </childnode>
+        <childnode refid="47" relation="include">
+        </childnode>
+        <childnode refid="30" relation="include">
+        </childnode>
+        <childnode refid="49" relation="include">
+        </childnode>
+        <childnode refid="50" relation="include">
+        </childnode>
+        <childnode refid="51" relation="include">
+        </childnode>
+        <childnode refid="13" relation="include">
+        </childnode>
+      </node>
+      <node id="42">
+        <label>fc/variant_object.hpp</label>
+        <link refid="variant__object_8hpp"/>
+        <childnode refid="43" relation="include">
+        </childnode>
+        <childnode refid="40" relation="include">
+        </childnode>
+      </node>
+      <node id="26">
+        <label>array</label>
+      </node>
+      <node id="11">
+        <label>assert.h</label>
+      </node>
+      <node id="55">
+        <label>atomic</label>
+      </node>
+      <node id="2">
+        <label>boost/asio.hpp</label>
+      </node>
+      <node id="3">
+        <label>boost/bind.hpp</label>
+      </node>
+      <node id="31">
+        <label>boost/container/flat_map.hpp</label>
+      </node>
+      <node id="32">
+        <label>boost/container/flat_set.hpp</label>
+      </node>
+      <node id="50">
+        <label>boost/endian/buffers.hpp</label>
+      </node>
+      <node id="33">
+        <label>boost/interprocess/containers/vector.hpp</label>
       </node>
       <node id="17">
+        <label>boost/lexical_cast.hpp</label>
+      </node>
+      <node id="51">
+        <label>boost/multi_index_container_fwd.hpp</label>
+      </node>
+      <node id="48">
+        <label>boost/multiprecision/integer.hpp</label>
+      </node>
+      <node id="52">
+        <label>boost/preprocessor/punctuation/paren.hpp</label>
+      </node>
+      <node id="19">
+        <label>boost/preprocessor/seq/enum.hpp</label>
+      </node>
+      <node id="18">
         <label>boost/preprocessor/seq/for_each.hpp</label>
+      </node>
+      <node id="21">
+        <label>boost/preprocessor/seq/seq.hpp</label>
+      </node>
+      <node id="20">
+        <label>boost/preprocessor/seq/size.hpp</label>
+      </node>
+      <node id="22">
+        <label>boost/preprocessor/stringize.hpp</label>
+      </node>
+      <node id="4">
+        <label>boost/thread.hpp</label>
+      </node>
+      <node id="44">
+        <label>cstddef</label>
+      </node>
+      <node id="16">
+        <label>cstdint</label>
+      </node>
+      <node id="27">
+        <label>deque</label>
+      </node>
+      <node id="53">
+        <label>exception</label>
+      </node>
+      <node id="36">
+        <label>functional</label>
+      </node>
+      <node id="28">
+        <label>map</label>
+      </node>
+      <node id="40">
+        <label>memory</label>
+      </node>
+      <node id="29">
+        <label>set</label>
+      </node>
+      <node id="8">
+        <label>stdint.h</label>
+      </node>
+      <node id="9">
+        <label>string</label>
+      </node>
+      <node id="23">
+        <label>string.h</label>
+      </node>
+      <node id="24">
+        <label>type_traits</label>
+      </node>
+      <node id="45">
+        <label>unordered_map</label>
+      </node>
+      <node id="46">
+        <label>unordered_set</label>
+      </node>
+      <node id="12">
+        <label>utility</label>
+      </node>
+      <node id="5">
+        <label>vector</label>
       </node>
     </incdepgraph>
     <invincdepgraph>
+      <node id="2">
+        <label>libraries/app/application.cpp</label>
+        <link refid="application_8cpp"/>
+      </node>
+      <node id="16">
+        <label>libraries/app/application_impl.hxx</label>
+        <link refid="application__impl_8hxx"/>
+        <childnode refid="2" relation="include">
+        </childnode>
+      </node>
+      <node id="18">
+        <label>libraries/chain/database.cpp</label>
+        <link refid="database_8cpp"/>
+      </node>
+      <node id="17">
+        <label>libraries/chain/db_block.cpp</label>
+        <link refid="db__block_8cpp"/>
+        <childnode refid="18" relation="include">
+        </childnode>
+      </node>
+      <node id="19">
+        <label>libraries/db/object_database.cpp</label>
+        <link refid="object__database_8cpp"/>
+      </node>
       <node id="1">
         <label>libraries/fc/include/fc/asio.hpp</label>
         <link refid="asio_8hpp"/>
@@ -424,92 +453,6 @@
         <childnode refid="6" relation="include">
         </childnode>
         <childnode refid="25" relation="include">
-        </childnode>
-        <childnode refid="20" relation="include">
-        </childnode>
-      </node>
-      <node id="5">
-        <label>libraries/fc/src/network/rate_limiting.cpp</label>
-        <link refid="rate__limiting_8cpp"/>
-      </node>
-      <node id="4">
-        <label>libraries/fc/src/network/http/http_connection.cpp</label>
-        <link refid="http__connection_8cpp"/>
-      </node>
-      <node id="7">
-        <label>libraries/net/include/graphene/net/message_oriented_connection.hpp</label>
-        <link refid="message__oriented__connection_8hpp"/>
-        <childnode refid="8" relation="include">
-        </childnode>
-        <childnode refid="12" relation="include">
-        </childnode>
-      </node>
-      <node id="24">
-        <label>libraries/fc/src/network/resolve.cpp</label>
-        <link refid="resolve_8cpp"/>
-      </node>
-      <node id="2">
-        <label>libraries/app/application.cpp</label>
-        <link refid="application_8cpp"/>
-      </node>
-      <node id="10">
-        <label>libraries/net/node_impl.hxx</label>
-        <link refid="node__impl_8hxx"/>
-        <childnode refid="9" relation="include">
-        </childnode>
-      </node>
-      <node id="16">
-        <label>libraries/app/application_impl.hxx</label>
-        <link refid="application__impl_8hxx"/>
-        <childnode refid="2" relation="include">
-        </childnode>
-      </node>
-      <node id="19">
-        <label>libraries/db/object_database.cpp</label>
-        <link refid="object__database_8cpp"/>
-      </node>
-      <node id="6">
-        <label>libraries/fc/src/network/tcp_socket.cpp</label>
-        <link refid="tcp__socket_8cpp"/>
-      </node>
-      <node id="23">
-        <label>libraries/fc/src/network/http/websocket.cpp</label>
-        <link refid="websocket_8cpp"/>
-      </node>
-      <node id="13">
-        <label>libraries/net/include/graphene/net/stcp_socket.hpp</label>
-        <link refid="stcp__socket_8hpp"/>
-        <childnode refid="12" relation="include">
-        </childnode>
-        <childnode refid="9" relation="include">
-        </childnode>
-        <childnode refid="14" relation="include">
-        </childnode>
-      </node>
-      <node id="11">
-        <label>libraries/net/peer_connection.cpp</label>
-        <link refid="peer__connection_8cpp"/>
-      </node>
-      <node id="12">
-        <label>libraries/net/message_oriented_connection.cpp</label>
-        <link refid="message__oriented__connection_8cpp"/>
-      </node>
-      <node id="18">
-        <label>libraries/chain/database.cpp</label>
-        <link refid="database_8cpp"/>
-      </node>
-      <node id="21">
-        <label>libraries/fc/src/asio.cpp</label>
-        <link refid="asio_8cpp"/>
-      </node>
-      <node id="15">
-        <label>libraries/fc/include/fc/thread/parallel.hpp</label>
-        <link refid="parallel_8hpp"/>
-        <childnode refid="16" relation="include">
-        </childnode>
-        <childnode refid="17" relation="include">
-        </childnode>
-        <childnode refid="19" relation="include">
         </childnode>
         <childnode refid="20" relation="include">
         </childnode>
@@ -530,6 +473,62 @@
         <childnode refid="10" relation="include">
         </childnode>
       </node>
+      <node id="15">
+        <label>libraries/fc/include/fc/thread/parallel.hpp</label>
+        <link refid="parallel_8hpp"/>
+        <childnode refid="16" relation="include">
+        </childnode>
+        <childnode refid="17" relation="include">
+        </childnode>
+        <childnode refid="19" relation="include">
+        </childnode>
+        <childnode refid="20" relation="include">
+        </childnode>
+      </node>
+      <node id="21">
+        <label>libraries/fc/src/asio.cpp</label>
+        <link refid="asio_8cpp"/>
+      </node>
+      <node id="22">
+        <label>libraries/fc/src/interprocess/signals.cpp</label>
+        <link refid="signals_8cpp"/>
+      </node>
+      <node id="4">
+        <label>libraries/fc/src/network/http/http_connection.cpp</label>
+        <link refid="http__connection_8cpp"/>
+      </node>
+      <node id="23">
+        <label>libraries/fc/src/network/http/websocket.cpp</label>
+        <link refid="websocket_8cpp"/>
+      </node>
+      <node id="5">
+        <label>libraries/fc/src/network/rate_limiting.cpp</label>
+        <link refid="rate__limiting_8cpp"/>
+      </node>
+      <node id="24">
+        <label>libraries/fc/src/network/resolve.cpp</label>
+        <link refid="resolve_8cpp"/>
+      </node>
+      <node id="6">
+        <label>libraries/fc/src/network/tcp_socket.cpp</label>
+        <link refid="tcp__socket_8cpp"/>
+      </node>
+      <node id="25">
+        <label>libraries/fc/src/network/udp_socket.cpp</label>
+        <link refid="udp__socket_8cpp"/>
+      </node>
+      <node id="20">
+        <label>libraries/fc/src/thread/parallel.cpp</label>
+        <link refid="parallel_8cpp"/>
+      </node>
+      <node id="7">
+        <label>libraries/net/include/graphene/net/message_oriented_connection.hpp</label>
+        <link refid="message__oriented__connection_8hpp"/>
+        <childnode refid="8" relation="include">
+        </childnode>
+        <childnode refid="12" relation="include">
+        </childnode>
+      </node>
       <node id="8">
         <label>libraries/net/include/graphene/net/peer_connection.hpp</label>
         <link refid="peer__connection_8hpp"/>
@@ -540,31 +539,37 @@
         <childnode refid="11" relation="include">
         </childnode>
       </node>
-      <node id="22">
-        <label>libraries/fc/src/interprocess/signals.cpp</label>
-        <link refid="signals_8cpp"/>
-      </node>
-      <node id="25">
-        <label>libraries/fc/src/network/udp_socket.cpp</label>
-        <link refid="udp__socket_8cpp"/>
-      </node>
-      <node id="14">
-        <label>libraries/net/stcp_socket.cpp</label>
-        <link refid="stcp__socket_8cpp"/>
-      </node>
-      <node id="17">
-        <label>libraries/chain/db_block.cpp</label>
-        <link refid="db__block_8cpp"/>
-        <childnode refid="18" relation="include">
+      <node id="13">
+        <label>libraries/net/include/graphene/net/stcp_socket.hpp</label>
+        <link refid="stcp__socket_8hpp"/>
+        <childnode refid="12" relation="include">
         </childnode>
+        <childnode refid="9" relation="include">
+        </childnode>
+        <childnode refid="14" relation="include">
+        </childnode>
+      </node>
+      <node id="12">
+        <label>libraries/net/message_oriented_connection.cpp</label>
+        <link refid="message__oriented__connection_8cpp"/>
       </node>
       <node id="9">
         <label>libraries/net/node.cpp</label>
         <link refid="node_8cpp"/>
       </node>
-      <node id="20">
-        <label>libraries/fc/src/thread/parallel.cpp</label>
-        <link refid="parallel_8cpp"/>
+      <node id="10">
+        <label>libraries/net/node_impl.hxx</label>
+        <link refid="node__impl_8hxx"/>
+        <childnode refid="9" relation="include">
+        </childnode>
+      </node>
+      <node id="11">
+        <label>libraries/net/peer_connection.cpp</label>
+        <link refid="peer__connection_8cpp"/>
+      </node>
+      <node id="14">
+        <label>libraries/net/stcp_socket.cpp</label>
+        <link refid="stcp__socket_8cpp"/>
       </node>
     </invincdepgraph>
     <innerclass refid="classfc_1_1asio_1_1detail_1_1read__write__handler" prot="public">fc::asio::detail::read_write_handler</innerclass>

@@ -1,14 +1,15 @@
 <?xml version='1.0' encoding='UTF-8' standalone='no'?>
-<doxygen xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="compound.xsd" version="1.8.17">
+<doxygen xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="compound.xsd" version="1.9.8" xml:lang="en-US">
   <compounddef id="classfc_1_1log__context" kind="class" language="C++" prot="public">
     <compoundname>fc::log_context</compoundname>
     <includes refid="log__message_8hpp" local="no">log_message.hpp</includes>
-      <sectiondef kind="private-attrib">
+    <sectiondef kind="private-attrib">
       <memberdef kind="variable" id="classfc_1_1log__context_1adf75fc7db228826223c37097a8806f02" prot="private" static="no" mutable="no">
         <type>std::shared_ptr&lt; <ref refid="classfc_1_1detail_1_1log__context__impl" kindref="compound">detail::log_context_impl</ref> &gt;</type>
         <definition>std::shared_ptr&lt;detail::log_context_impl&gt; fc::log_context::my</definition>
         <argsstring></argsstring>
         <name>my</name>
+        <qualifiedname>fc::log_context::my</qualifiedname>
         <briefdescription>
         </briefdescription>
         <detaileddescription>
@@ -17,13 +18,14 @@
         </inbodydescription>
         <location file="libraries/fc/include/fc/log/log_message.hpp" line="82" column="25" bodyfile="libraries/fc/include/fc/log/log_message.hpp" bodystart="82" bodyend="-1"/>
       </memberdef>
-      </sectiondef>
-      <sectiondef kind="public-func">
+    </sectiondef>
+    <sectiondef kind="public-func">
       <memberdef kind="function" id="classfc_1_1log__context_1ae7ab830ecef7dbdb04c67d1075b8006f" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
         <type></type>
         <definition>fc::log_context::log_context</definition>
         <argsstring>()</argsstring>
         <name>log_context</name>
+        <qualifiedname>fc::log_context::log_context</qualifiedname>
         <briefdescription>
         </briefdescription>
         <detaileddescription>
@@ -37,6 +39,7 @@
         <definition>fc::log_context::log_context</definition>
         <argsstring>(log_level ll, const char *file, uint64_t line, const char *method)</argsstring>
         <name>log_context</name>
+        <qualifiedname>fc::log_context::log_context</qualifiedname>
         <param>
           <type><ref refid="classfc_1_1log__level" kindref="compound">log_level</ref></type>
           <declname>ll</declname>
@@ -66,6 +69,7 @@
         <definition>fc::log_context::~log_context</definition>
         <argsstring>()</argsstring>
         <name>~log_context</name>
+        <qualifiedname>fc::log_context::~log_context</qualifiedname>
         <briefdescription>
         </briefdescription>
         <detaileddescription>
@@ -79,6 +83,7 @@
         <definition>fc::log_context::log_context</definition>
         <argsstring>(const variant &amp;v, uint32_t max_depth)</argsstring>
         <name>log_context</name>
+        <qualifiedname>fc::log_context::log_context</qualifiedname>
         <param>
           <type>const <ref refid="classfc_1_1variant" kindref="compound">variant</ref> &amp;</type>
           <declname>v</declname>
@@ -100,6 +105,7 @@
         <definition>variant fc::log_context::to_variant</definition>
         <argsstring>(uint32_t max_depth) const</argsstring>
         <name>to_variant</name>
+        <qualifiedname>fc::log_context::to_variant</qualifiedname>
         <param>
           <type>uint32_t</type>
           <declname>max_depth</declname>
@@ -117,6 +123,7 @@
         <definition>string fc::log_context::get_file</definition>
         <argsstring>() const</argsstring>
         <name>get_file</name>
+        <qualifiedname>fc::log_context::get_file</qualifiedname>
         <briefdescription>
         </briefdescription>
         <detaileddescription>
@@ -130,6 +137,7 @@
         <definition>uint64_t fc::log_context::get_line_number</definition>
         <argsstring>() const</argsstring>
         <name>get_line_number</name>
+        <qualifiedname>fc::log_context::get_line_number</qualifiedname>
         <briefdescription>
         </briefdescription>
         <detaileddescription>
@@ -143,6 +151,7 @@
         <definition>string fc::log_context::get_method</definition>
         <argsstring>() const</argsstring>
         <name>get_method</name>
+        <qualifiedname>fc::log_context::get_method</qualifiedname>
         <briefdescription>
         </briefdescription>
         <detaileddescription>
@@ -156,6 +165,7 @@
         <definition>string fc::log_context::get_thread_name</definition>
         <argsstring>() const</argsstring>
         <name>get_thread_name</name>
+        <qualifiedname>fc::log_context::get_thread_name</qualifiedname>
         <briefdescription>
         </briefdescription>
         <detaileddescription>
@@ -169,6 +179,7 @@
         <definition>string fc::log_context::get_task_name</definition>
         <argsstring>() const</argsstring>
         <name>get_task_name</name>
+        <qualifiedname>fc::log_context::get_task_name</qualifiedname>
         <briefdescription>
         </briefdescription>
         <detaileddescription>
@@ -182,6 +193,7 @@
         <definition>string fc::log_context::get_host_name</definition>
         <argsstring>() const</argsstring>
         <name>get_host_name</name>
+        <qualifiedname>fc::log_context::get_host_name</qualifiedname>
         <briefdescription>
         </briefdescription>
         <detaileddescription>
@@ -195,6 +207,7 @@
         <definition>time_point fc::log_context::get_timestamp</definition>
         <argsstring>() const</argsstring>
         <name>get_timestamp</name>
+        <qualifiedname>fc::log_context::get_timestamp</qualifiedname>
         <briefdescription>
         </briefdescription>
         <detaileddescription>
@@ -208,6 +221,7 @@
         <definition>log_level fc::log_context::get_log_level</definition>
         <argsstring>() const</argsstring>
         <name>get_log_level</name>
+        <qualifiedname>fc::log_context::get_log_level</qualifiedname>
         <briefdescription>
         </briefdescription>
         <detaileddescription>
@@ -221,6 +235,7 @@
         <definition>string fc::log_context::get_context</definition>
         <argsstring>() const</argsstring>
         <name>get_context</name>
+        <qualifiedname>fc::log_context::get_context</qualifiedname>
         <briefdescription>
         </briefdescription>
         <detaileddescription>
@@ -234,6 +249,7 @@
         <definition>void fc::log_context::append_context</definition>
         <argsstring>(const std::string &amp;c)</argsstring>
         <name>append_context</name>
+        <qualifiedname>fc::log_context::append_context</qualifiedname>
         <param>
           <type>const std::string &amp;</type>
           <declname>c</declname>
@@ -251,6 +267,7 @@
         <definition>std::string fc::log_context::to_string</definition>
         <argsstring>() const</argsstring>
         <name>to_string</name>
+        <qualifiedname>fc::log_context::to_string</qualifiedname>
         <briefdescription>
         </briefdescription>
         <detaileddescription>
@@ -259,7 +276,7 @@
         </inbodydescription>
         <location file="libraries/fc/include/fc/log/log_message.hpp" line="80" column="23" bodyfile="libraries/fc/src/log/log_message.cpp" bodystart="78" bodyend="82"/>
       </memberdef>
-      </sectiondef>
+    </sectiondef>
     <briefdescription>
 <para>provides information about where and when a log message was generated. </para>
     </briefdescription>
@@ -268,7 +285,7 @@
 </simplesect>
 </para>
     </detaileddescription>
-    <location file="libraries/fc/include/fc/log/log_message.hpp" line="57" column="1" bodyfile="libraries/fc/include/fc/log/log_message.hpp" bodystart="56" bodyend="83"/>
+    <location file="libraries/fc/include/fc/log/log_message.hpp" line="56" column="4" bodyfile="libraries/fc/include/fc/log/log_message.hpp" bodystart="57" bodyend="83"/>
     <listofallmembers>
       <member refid="classfc_1_1log__context_1a08135b074e6f41cc6480597cec199887" prot="public" virt="non-virtual"><scope>fc::log_context</scope><name>append_context</name></member>
       <member refid="classfc_1_1log__context_1afc2319fe6b9cc7bdbcbab56bc17ac5b4" prot="public" virt="non-virtual"><scope>fc::log_context</scope><name>get_context</name></member>

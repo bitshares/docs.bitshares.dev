@@ -1,16 +1,17 @@
 <?xml version='1.0' encoding='UTF-8' standalone='no'?>
-<doxygen xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="compound.xsd" version="1.8.17">
+<doxygen xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="compound.xsd" version="1.9.8" xml:lang="en-US">
   <compounddef id="structgraphene_1_1protocol_1_1credit__deal__expired__operation" kind="struct" language="C++" prot="public">
     <compoundname>graphene::protocol::credit_deal_expired_operation</compoundname>
     <basecompoundref refid="structgraphene_1_1protocol_1_1base__operation" prot="public" virt="non-virtual">graphene::protocol::base_operation</basecompoundref>
     <includes refid="credit__offer_8hpp" local="no">credit_offer.hpp</includes>
     <innerclass refid="structgraphene_1_1protocol_1_1credit__deal__expired__operation_1_1fee__params__t" prot="public">graphene::protocol::credit_deal_expired_operation::fee_params_t</innerclass>
-      <sectiondef kind="public-attrib">
+    <sectiondef kind="public-attrib">
       <memberdef kind="variable" id="structgraphene_1_1protocol_1_1credit__deal__expired__operation_1a9d8de4330b3293f7dde0aebcfb2d1ee7" prot="public" static="no" mutable="no">
         <type><ref refid="structgraphene_1_1protocol_1_1asset" kindref="compound">asset</ref></type>
         <definition>asset graphene::protocol::credit_deal_expired_operation::fee</definition>
         <argsstring></argsstring>
         <name>fee</name>
+        <qualifiedname>graphene::protocol::credit_deal_expired_operation::fee</qualifiedname>
         <briefdescription>
 <para>Only for compatibility, unused. </para>
         </briefdescription>
@@ -25,6 +26,7 @@
         <definition>credit_deal_id_type graphene::protocol::credit_deal_expired_operation::deal_id</definition>
         <argsstring></argsstring>
         <name>deal_id</name>
+        <qualifiedname>graphene::protocol::credit_deal_expired_operation::deal_id</qualifiedname>
         <briefdescription>
 <para>ID of the credit deal. </para>
         </briefdescription>
@@ -39,6 +41,7 @@
         <definition>credit_offer_id_type graphene::protocol::credit_deal_expired_operation::offer_id</definition>
         <argsstring></argsstring>
         <name>offer_id</name>
+        <qualifiedname>graphene::protocol::credit_deal_expired_operation::offer_id</qualifiedname>
         <briefdescription>
 <para>ID of the credit offer. </para>
         </briefdescription>
@@ -53,6 +56,7 @@
         <definition>account_id_type graphene::protocol::credit_deal_expired_operation::offer_owner</definition>
         <argsstring></argsstring>
         <name>offer_owner</name>
+        <qualifiedname>graphene::protocol::credit_deal_expired_operation::offer_owner</qualifiedname>
         <briefdescription>
 <para>Owner of the credit offer. </para>
         </briefdescription>
@@ -67,6 +71,7 @@
         <definition>account_id_type graphene::protocol::credit_deal_expired_operation::borrower</definition>
         <argsstring></argsstring>
         <name>borrower</name>
+        <qualifiedname>graphene::protocol::credit_deal_expired_operation::borrower</qualifiedname>
         <briefdescription>
 <para>The account who repays to the credit offer. </para>
         </briefdescription>
@@ -81,6 +86,7 @@
         <definition>asset graphene::protocol::credit_deal_expired_operation::unpaid_amount</definition>
         <argsstring></argsstring>
         <name>unpaid_amount</name>
+        <qualifiedname>graphene::protocol::credit_deal_expired_operation::unpaid_amount</qualifiedname>
         <briefdescription>
 <para>The amount that is unpaid. </para>
         </briefdescription>
@@ -95,6 +101,7 @@
         <definition>asset graphene::protocol::credit_deal_expired_operation::collateral</definition>
         <argsstring></argsstring>
         <name>collateral</name>
+        <qualifiedname>graphene::protocol::credit_deal_expired_operation::collateral</qualifiedname>
         <briefdescription>
 <para>The collateral liquidated. </para>
         </briefdescription>
@@ -109,6 +116,7 @@
         <definition>uint32_t graphene::protocol::credit_deal_expired_operation::fee_rate</definition>
         <argsstring></argsstring>
         <name>fee_rate</name>
+        <qualifiedname>graphene::protocol::credit_deal_expired_operation::fee_rate</qualifiedname>
         <initializer>= 0</initializer>
         <briefdescription>
 <para>Fee rate, the demominator is GRAPHENE_FEE_RATE_DENOM. </para>
@@ -119,13 +127,14 @@
         </inbodydescription>
         <location file="libraries/protocol/include/graphene/protocol/credit_offer.hpp" line="202" column="32" bodyfile="libraries/protocol/include/graphene/protocol/credit_offer.hpp" bodystart="202" bodyend="-1"/>
       </memberdef>
-      </sectiondef>
-      <sectiondef kind="public-func">
+    </sectiondef>
+    <sectiondef kind="public-func">
       <memberdef kind="function" id="structgraphene_1_1protocol_1_1credit__deal__expired__operation_1ad9f2745a788b43af0a006fad61f36d1a" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
         <type></type>
         <definition>graphene::protocol::credit_deal_expired_operation::credit_deal_expired_operation</definition>
         <argsstring>()=default</argsstring>
         <name>credit_deal_expired_operation</name>
+        <qualifiedname>graphene::protocol::credit_deal_expired_operation::credit_deal_expired_operation</qualifiedname>
         <briefdescription>
         </briefdescription>
         <detaileddescription>
@@ -139,6 +148,7 @@
         <definition>graphene::protocol::credit_deal_expired_operation::credit_deal_expired_operation</definition>
         <argsstring>(const credit_deal_id_type &amp;did, const credit_offer_id_type &amp;oid, const account_id_type &amp;o, const account_id_type &amp;b, const asset &amp;u, const asset &amp;c, const uint32_t fr)</argsstring>
         <name>credit_deal_expired_operation</name>
+        <qualifiedname>graphene::protocol::credit_deal_expired_operation::credit_deal_expired_operation</qualifiedname>
         <param>
           <type>const credit_deal_id_type &amp;</type>
           <declname>did</declname>
@@ -180,6 +190,7 @@
         <definition>account_id_type graphene::protocol::credit_deal_expired_operation::fee_payer</definition>
         <argsstring>() const</argsstring>
         <name>fee_payer</name>
+        <qualifiedname>graphene::protocol::credit_deal_expired_operation::fee_payer</qualifiedname>
         <briefdescription>
         </briefdescription>
         <detaileddescription>
@@ -193,6 +204,7 @@
         <definition>void graphene::protocol::credit_deal_expired_operation::validate</definition>
         <argsstring>() const override</argsstring>
         <name>validate</name>
+        <qualifiedname>graphene::protocol::credit_deal_expired_operation::validate</qualifiedname>
         <reimplements refid="structgraphene_1_1protocol_1_1base__operation_1a23d617a6fa0921d3f5b51dd5167e7a29">validate</reimplements>
         <briefdescription>
         </briefdescription>
@@ -207,6 +219,7 @@
         <definition>share_type graphene::protocol::credit_deal_expired_operation::calculate_fee</definition>
         <argsstring>(const fee_params_t &amp;) const</argsstring>
         <name>calculate_fee</name>
+        <qualifiedname>graphene::protocol::credit_deal_expired_operation::calculate_fee</qualifiedname>
         <param>
           <type>const <ref refid="structgraphene_1_1protocol_1_1credit__deal__expired__operation_1_1fee__params__t" kindref="compound">fee_params_t</ref> &amp;</type>
         </param>
@@ -219,7 +232,7 @@
         </inbodydescription>
         <location file="libraries/protocol/include/graphene/protocol/credit_offer.hpp" line="208" column="23" bodyfile="libraries/protocol/include/graphene/protocol/credit_offer.hpp" bodystart="208" bodyend="208"/>
       </memberdef>
-      </sectiondef>
+    </sectiondef>
     <briefdescription>
 <para>A credit deal expired without being fully repaid. </para>
     </briefdescription>
@@ -229,49 +242,24 @@
 </para>
     </detaileddescription>
     <inheritancegraph>
-      <node id="1">
-        <label>graphene::protocol::credit_deal_expired_operation</label>
-        <link refid="structgraphene_1_1protocol_1_1credit__deal__expired__operation"/>
-        <childnode refid="2" relation="public-inheritance">
-        </childnode>
-      </node>
       <node id="2">
         <label>graphene::protocol::base_operation</label>
         <link refid="structgraphene_1_1protocol_1_1base__operation"/>
       </node>
-    </inheritancegraph>
-    <collaborationgraph>
       <node id="1">
         <label>graphene::protocol::credit_deal_expired_operation</label>
         <link refid="structgraphene_1_1protocol_1_1credit__deal__expired__operation"/>
         <childnode refid="2" relation="public-inheritance">
         </childnode>
-        <childnode refid="3" relation="usage">
-          <edgelabel>fee</edgelabel>
-          <edgelabel>collateral</edgelabel>
-          <edgelabel>unpaid_amount</edgelabel>
-        </childnode>
-        <childnode refid="6" relation="usage">
-          <edgelabel>borrower</edgelabel>
-          <edgelabel>offer_owner</edgelabel>
-        </childnode>
       </node>
+    </inheritancegraph>
+    <collaborationgraph>
       <node id="5">
-        <label>fc::safe_base&lt; int64_t &gt;</label>
+        <label>fc::safe_base&lt; T, &gt;</label>
         <link refid="structfc_1_1safe__base"/>
       </node>
       <node id="6">
         <label>account_id_type</label>
-      </node>
-      <node id="4">
-        <label>fc::safe&lt; int64_t &gt;</label>
-        <link refid="structfc_1_1safe"/>
-        <childnode refid="5" relation="public-inheritance">
-        </childnode>
-      </node>
-      <node id="2">
-        <label>graphene::protocol::base_operation</label>
-        <link refid="structgraphene_1_1protocol_1_1base__operation"/>
       </node>
       <node id="3">
         <label>graphene::protocol::asset</label>
@@ -280,8 +268,33 @@
           <edgelabel>amount</edgelabel>
         </childnode>
       </node>
+      <node id="2">
+        <label>graphene::protocol::base_operation</label>
+        <link refid="structgraphene_1_1protocol_1_1base__operation"/>
+      </node>
+      <node id="1">
+        <label>graphene::protocol::credit_deal_expired_operation</label>
+        <link refid="structgraphene_1_1protocol_1_1credit__deal__expired__operation"/>
+        <childnode refid="2" relation="public-inheritance">
+        </childnode>
+        <childnode refid="3" relation="usage">
+          <edgelabel>collateral</edgelabel>
+          <edgelabel>fee</edgelabel>
+          <edgelabel>unpaid_amount</edgelabel>
+        </childnode>
+        <childnode refid="6" relation="usage">
+          <edgelabel>borrower</edgelabel>
+          <edgelabel>offer_owner</edgelabel>
+        </childnode>
+      </node>
+      <node id="4">
+        <label>fc::safe&lt; int64_t &gt;</label>
+        <link refid="structfc_1_1safe"/>
+        <childnode refid="5" relation="public-inheritance">
+        </childnode>
+      </node>
     </collaborationgraph>
-    <location file="libraries/protocol/include/graphene/protocol/credit_offer.hpp" line="185" column="1" bodyfile="libraries/protocol/include/graphene/protocol/credit_offer.hpp" bodystart="184" bodyend="209"/>
+    <location file="libraries/protocol/include/graphene/protocol/credit_offer.hpp" line="184" column="4" bodyfile="libraries/protocol/include/graphene/protocol/credit_offer.hpp" bodystart="185" bodyend="209"/>
     <listofallmembers>
       <member refid="structgraphene_1_1protocol_1_1credit__deal__expired__operation_1a7352ce15449c6750b34b4690544f1d1b" prot="public" virt="non-virtual"><scope>graphene::protocol::credit_deal_expired_operation</scope><name>borrower</name></member>
       <member refid="structgraphene_1_1protocol_1_1base__operation_1aaccb0fa71ee529cf62324baaa99988fe" prot="public" virt="non-virtual"><scope>graphene::protocol::credit_deal_expired_operation</scope><name>calculate_data_fee</name></member>

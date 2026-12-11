@@ -1,13 +1,14 @@
 <?xml version='1.0' encoding='UTF-8' standalone='no'?>
-<doxygen xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="compound.xsd" version="1.8.17">
+<doxygen xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="compound.xsd" version="1.9.8" xml:lang="en-US">
   <compounddef id="classfc_1_1exception" kind="class" language="C++" prot="public">
     <compoundname>fc::exception</compoundname>
     <derivedcompoundref refid="classfc_1_1unhandled__exception" prot="public" virt="non-virtual">fc::unhandled_exception</derivedcompoundref>
     <includes refid="exception_8hpp" local="no">exception.hpp</includes>
-      <sectiondef kind="public-type">
+    <sectiondef kind="public-type">
       <memberdef kind="enum" id="classfc_1_1exception_1a2635b9fb22bb7f1471b8353463ef9b66" prot="public" static="no" strong="no">
         <type></type>
         <name>code_enum</name>
+        <qualifiedname>fc::exception::code_enum</qualifiedname>
         <enumvalue id="classfc_1_1exception_1a2635b9fb22bb7f1471b8353463ef9b66a6f4e6d3d84df9d159d7643c8d76a93b0" prot="public">
           <name>code_value</name>
           <initializer>= unspecified_exception_code</initializer>
@@ -22,15 +23,16 @@
         </detaileddescription>
         <inbodydescription>
         </inbodydescription>
-        <location file="libraries/fc/include/fc/exception/exception.hpp" line="60" column="1" bodyfile="libraries/fc/include/fc/exception/exception.hpp" bodystart="59" bodyend="62"/>
+        <location file="libraries/fc/include/fc/exception/exception.hpp" line="59" column="10" bodyfile="libraries/fc/include/fc/exception/exception.hpp" bodystart="60" bodyend="62"/>
       </memberdef>
-      </sectiondef>
-      <sectiondef kind="protected-attrib">
+    </sectiondef>
+    <sectiondef kind="protected-attrib">
       <memberdef kind="variable" id="classfc_1_1exception_1a91cc1ed42499761c2f750de4a89ce627" prot="protected" static="no" mutable="no">
         <type>std::unique_ptr&lt; detail::exception_impl &gt;</type>
         <definition>std::unique_ptr&lt;detail::exception_impl&gt; fc::exception::my</definition>
         <argsstring></argsstring>
         <name>my</name>
+        <qualifiedname>fc::exception::my</qualifiedname>
         <briefdescription>
         </briefdescription>
         <detaileddescription>
@@ -39,13 +41,14 @@
         </inbodydescription>
         <location file="libraries/fc/include/fc/exception/exception.hpp" line="126" column="26" bodyfile="libraries/fc/include/fc/exception/exception.hpp" bodystart="126" bodyend="-1"/>
       </memberdef>
-      </sectiondef>
-      <sectiondef kind="public-func">
+    </sectiondef>
+    <sectiondef kind="public-func">
       <memberdef kind="function" id="classfc_1_1exception_1a438cb875c834068b29e0a6cd3319e7f3" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
         <type></type>
         <definition>fc::exception::exception</definition>
         <argsstring>(int64_t code=unspecified_exception_code, const std::string &amp;name_value=&quot;exception&quot;, const std::string &amp;what_value=&quot;unspecified&quot;)</argsstring>
         <name>exception</name>
+        <qualifiedname>fc::exception::exception</qualifiedname>
         <param>
           <type>int64_t</type>
           <declname>code</declname>
@@ -74,6 +77,7 @@
         <definition>fc::exception::exception</definition>
         <argsstring>(log_message &amp;&amp;, int64_t code=unspecified_exception_code, const std::string &amp;name_value=&quot;exception&quot;, const std::string &amp;what_value=&quot;unspecified&quot;)</argsstring>
         <name>exception</name>
+        <qualifiedname>fc::exception::exception</qualifiedname>
         <param>
           <type><ref refid="classfc_1_1log__message" kindref="compound">log_message</ref> &amp;&amp;</type>
           <defname>msg</defname>
@@ -106,6 +110,7 @@
         <definition>fc::exception::exception</definition>
         <argsstring>(log_messages &amp;&amp;, int64_t code=unspecified_exception_code, const std::string &amp;name_value=&quot;exception&quot;, const std::string &amp;what_value=&quot;unspecified&quot;)</argsstring>
         <name>exception</name>
+        <qualifiedname>fc::exception::exception</qualifiedname>
         <param>
           <type><ref refid="namespacefc_1a54370140f7c964a12e90393d525605d1" kindref="member">log_messages</ref> &amp;&amp;</type>
           <defname>msgs</defname>
@@ -138,6 +143,7 @@
         <definition>fc::exception::exception</definition>
         <argsstring>(const log_messages &amp;, int64_t code=unspecified_exception_code, const std::string &amp;name_value=&quot;exception&quot;, const std::string &amp;what_value=&quot;unspecified&quot;)</argsstring>
         <name>exception</name>
+        <qualifiedname>fc::exception::exception</qualifiedname>
         <param>
           <type>const <ref refid="namespacefc_1a54370140f7c964a12e90393d525605d1" kindref="member">log_messages</ref> &amp;</type>
           <defname>msgs</defname>
@@ -170,6 +176,7 @@
         <definition>fc::exception::exception</definition>
         <argsstring>(const exception &amp;e)</argsstring>
         <name>exception</name>
+        <qualifiedname>fc::exception::exception</qualifiedname>
         <param>
           <type>const <ref refid="classfc_1_1exception" kindref="compound">exception</ref> &amp;</type>
           <declname>e</declname>
@@ -187,6 +194,7 @@
         <definition>fc::exception::exception</definition>
         <argsstring>(exception &amp;&amp;e)</argsstring>
         <name>exception</name>
+        <qualifiedname>fc::exception::exception</qualifiedname>
         <param>
           <type><ref refid="classfc_1_1exception" kindref="compound">exception</ref> &amp;&amp;</type>
           <declname>e</declname>
@@ -204,6 +212,7 @@
         <definition>fc::exception::~exception</definition>
         <argsstring>()</argsstring>
         <name>~exception</name>
+        <qualifiedname>fc::exception::~exception</qualifiedname>
         <briefdescription>
         </briefdescription>
         <detaileddescription>
@@ -217,6 +226,7 @@
         <definition>const char * fc::exception::name</definition>
         <argsstring>() const</argsstring>
         <name>name</name>
+        <qualifiedname>fc::exception::name</qualifiedname>
         <exceptions> throw ()</exceptions>
         <briefdescription>
         </briefdescription>
@@ -231,6 +241,7 @@
         <definition>int64_t fc::exception::code</definition>
         <argsstring>() const</argsstring>
         <name>code</name>
+        <qualifiedname>fc::exception::code</qualifiedname>
         <exceptions> throw ()</exceptions>
         <briefdescription>
         </briefdescription>
@@ -245,6 +256,7 @@
         <definition>const char * fc::exception::what</definition>
         <argsstring>() const</argsstring>
         <name>what</name>
+        <qualifiedname>fc::exception::what</qualifiedname>
         <exceptions> throw ()</exceptions>
         <briefdescription>
         </briefdescription>
@@ -259,6 +271,7 @@
         <definition>const log_messages &amp; fc::exception::get_log</definition>
         <argsstring>() const</argsstring>
         <name>get_log</name>
+        <qualifiedname>fc::exception::get_log</qualifiedname>
         <briefdescription>
         </briefdescription>
         <detaileddescription>
@@ -275,6 +288,7 @@
         <definition>void fc::exception::append_log</definition>
         <argsstring>(log_message m)</argsstring>
         <name>append_log</name>
+        <qualifiedname>fc::exception::append_log</qualifiedname>
         <param>
           <type><ref refid="classfc_1_1log__message" kindref="compound">log_message</ref></type>
           <declname>m</declname>
@@ -292,6 +306,7 @@
         <definition>string fc::exception::to_detail_string</definition>
         <argsstring>(log_level ll=log_level::all) const</argsstring>
         <name>to_detail_string</name>
+        <qualifiedname>fc::exception::to_detail_string</qualifiedname>
         <param>
           <type><ref refid="classfc_1_1log__level" kindref="compound">log_level</ref></type>
           <declname>ll</declname>
@@ -311,6 +326,7 @@
         <definition>string fc::exception::to_string</definition>
         <argsstring>(log_level ll=log_level::info) const</argsstring>
         <name>to_string</name>
+        <qualifiedname>fc::exception::to_string</qualifiedname>
         <param>
           <type><ref refid="classfc_1_1log__level" kindref="compound">log_level</ref></type>
           <declname>ll</declname>
@@ -330,6 +346,7 @@
         <definition>void fc::exception::dynamic_rethrow_exception</definition>
         <argsstring>() const</argsstring>
         <name>dynamic_rethrow_exception</name>
+        <qualifiedname>fc::exception::dynamic_rethrow_exception</qualifiedname>
         <reimplementedby refid="classfc_1_1unhandled__exception_1a9bb61e7f175c2f5c1d461280c794a763">dynamic_rethrow_exception</reimplementedby>
         <briefdescription>
         </briefdescription>
@@ -348,12 +365,13 @@ Rethrows the exception restoring the proper type based upon the error code. This
         <definition>exception_ptr fc::exception::dynamic_copy_exception</definition>
         <argsstring>() const</argsstring>
         <name>dynamic_copy_exception</name>
+        <qualifiedname>fc::exception::dynamic_copy_exception</qualifiedname>
         <reimplementedby refid="classfc_1_1unhandled__exception_1a7946c956fb83ac7167173be9fdcac3e8">dynamic_copy_exception</reimplementedby>
         <briefdescription>
         </briefdescription>
         <detaileddescription>
-<para>This is equivalent to: <programlisting><codeline><highlight class="normal">try<sp/>{<sp/>throwAsDynamic_exception();<sp/>}</highlight></codeline>
-<codeline><highlight class="normal">catch(<sp/>...<sp/>)<sp/>{<sp/>return<sp/>std::current_exception();<sp/>}</highlight></codeline>
+<para>This is equivalent to: <programlisting><codeline><highlight class="keywordflow">try</highlight><highlight class="normal"><sp/>{<sp/>throwAsDynamic_exception();<sp/>}</highlight></codeline>
+<codeline><highlight class="normal"></highlight><highlight class="keywordflow">catch</highlight><highlight class="normal">(<sp/>...<sp/>)<sp/>{<sp/></highlight><highlight class="keywordflow">return</highlight><highlight class="normal"><sp/>std::current_exception();<sp/>}</highlight></codeline>
 </programlisting> </para>
         </detaileddescription>
         <inbodydescription>
@@ -365,6 +383,7 @@ Rethrows the exception restoring the proper type based upon the error code. This
         <definition>exception &amp; fc::exception::operator=</definition>
         <argsstring>(const exception &amp;copy)</argsstring>
         <name>operator=</name>
+        <qualifiedname>fc::exception::operator=</qualifiedname>
         <param>
           <type>const <ref refid="classfc_1_1exception" kindref="compound">exception</ref> &amp;</type>
           <declname>copy</declname>
@@ -382,6 +401,7 @@ Rethrows the exception restoring the proper type based upon the error code. This
         <definition>exception &amp; fc::exception::operator=</definition>
         <argsstring>(exception &amp;&amp;copy)</argsstring>
         <name>operator=</name>
+        <qualifiedname>fc::exception::operator=</qualifiedname>
         <param>
           <type><ref refid="classfc_1_1exception" kindref="compound">exception</ref> &amp;&amp;</type>
           <declname>copy</declname>
@@ -394,13 +414,14 @@ Rethrows the exception restoring the proper type based upon the error code. This
         </inbodydescription>
         <location file="libraries/fc/include/fc/exception/exception.hpp" line="124" column="20" bodyfile="libraries/fc/src/exception.cpp" bodystart="302" bodyend="306"/>
       </memberdef>
-      </sectiondef>
-      <sectiondef kind="friend">
+    </sectiondef>
+    <sectiondef kind="friend">
       <memberdef kind="friend" id="classfc_1_1exception_1a3b92a13e7d31aa508b7830390dc8382b" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
-        <type>friend void</type>
+        <type>void</type>
         <definition>void to_variant</definition>
         <argsstring>(const exception &amp;e, variant &amp;v, uint32_t max_depth)</argsstring>
         <name>to_variant</name>
+        <qualifiedname>fc::exception::to_variant</qualifiedname>
         <param>
           <type>const <ref refid="classfc_1_1exception" kindref="compound">exception</ref> &amp;</type>
           <declname>e</declname>
@@ -422,10 +443,11 @@ Rethrows the exception restoring the proper type based upon the error code. This
         <location file="libraries/fc/include/fc/exception/exception.hpp" line="120" column="22" bodyfile="libraries/fc/src/exception.cpp" bodystart="145" bodyend="157"/>
       </memberdef>
       <memberdef kind="friend" id="classfc_1_1exception_1aa6f65f5d56f4a6a7b2d9107b4bda2e33" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
-        <type>friend void</type>
+        <type>void</type>
         <definition>void from_variant</definition>
         <argsstring>(const variant &amp;e, exception &amp;ll, uint32_t max_depth)</argsstring>
         <name>from_variant</name>
+        <qualifiedname>fc::exception::from_variant</qualifiedname>
         <param>
           <type>const <ref refid="classfc_1_1variant" kindref="compound">variant</ref> &amp;</type>
           <declname>e</declname>
@@ -446,7 +468,7 @@ Rethrows the exception restoring the proper type based upon the error code. This
         </inbodydescription>
         <location file="libraries/fc/include/fc/exception/exception.hpp" line="121" column="22" bodyfile="libraries/fc/src/exception.cpp" bodystart="158" bodyend="170"/>
       </memberdef>
-      </sectiondef>
+    </sectiondef>
     <briefdescription>
 <para>Used to generate a useful error report when an exception is thrown. </para>
     </briefdescription>
@@ -473,7 +495,7 @@ Rethrows the exception restoring the proper type based upon the error code. This
         </childnode>
       </node>
     </inheritancegraph>
-    <location file="libraries/fc/include/fc/exception/exception.hpp" line="57" column="1" bodyfile="libraries/fc/include/fc/exception/exception.hpp" bodystart="56" bodyend="127"/>
+    <location file="libraries/fc/include/fc/exception/exception.hpp" line="56" column="4" bodyfile="libraries/fc/include/fc/exception/exception.hpp" bodystart="57" bodyend="127"/>
     <listofallmembers>
       <member refid="classfc_1_1exception_1a685fab238fa9b86dcf64b35417eb63b2" prot="public" virt="non-virtual"><scope>fc::exception</scope><name>append_log</name></member>
       <member refid="classfc_1_1exception_1a79a36225cde10dcd23057bbe19d3390f" prot="public" virt="non-virtual"><scope>fc::exception</scope><name>code</name></member>

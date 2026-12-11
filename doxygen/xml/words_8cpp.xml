@@ -1,5 +1,5 @@
 <?xml version='1.0' encoding='UTF-8' standalone='no'?>
-<doxygen xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="compound.xsd" version="1.8.17">
+<doxygen xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="compound.xsd" version="1.9.8" xml:lang="en-US">
   <compounddef id="words_8cpp" kind="file" language="C++">
     <compoundname>words.cpp</compoundname>
     <includes local="no">stdint.h</includes>
@@ -9,9 +9,6 @@
         <label>graphene/utilities/words.hpp</label>
         <link refid="words_8hpp"/>
       </node>
-      <node id="2">
-        <label>stdint.h</label>
-      </node>
       <node id="1">
         <label>libraries/utilities/words.cpp</label>
         <link refid="words_8cpp"/>
@@ -19,6 +16,9 @@
         </childnode>
         <childnode refid="3" relation="include">
         </childnode>
+      </node>
+      <node id="2">
+        <label>stdint.h</label>
       </node>
     </incdepgraph>
     <innernamespace refid="namespacegraphene">graphene</innernamespace>

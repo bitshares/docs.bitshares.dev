@@ -1,16 +1,17 @@
 <?xml version='1.0' encoding='UTF-8' standalone='no'?>
-<doxygen xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="compound.xsd" version="1.8.17">
+<doxygen xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="compound.xsd" version="1.9.8" xml:lang="en-US">
   <compounddef id="structgraphene_1_1protocol_1_1fill__order__operation" kind="struct" language="C++" prot="public">
     <compoundname>graphene::protocol::fill_order_operation</compoundname>
     <basecompoundref refid="structgraphene_1_1protocol_1_1base__operation" prot="public" virt="non-virtual">graphene::protocol::base_operation</basecompoundref>
     <includes refid="market_8hpp" local="no">market.hpp</includes>
     <innerclass refid="structgraphene_1_1protocol_1_1fill__order__operation_1_1fee__params__t" prot="public">graphene::protocol::fill_order_operation::fee_params_t</innerclass>
-      <sectiondef kind="public-attrib">
+    <sectiondef kind="public-attrib">
       <memberdef kind="variable" id="structgraphene_1_1protocol_1_1fill__order__operation_1a1f1753a3115b8290a766043347e6cc9d" prot="public" static="no" mutable="no">
         <type><ref refid="structgraphene_1_1db_1_1object__id__type" kindref="compound">object_id_type</ref></type>
         <definition>object_id_type graphene::protocol::fill_order_operation::order_id</definition>
         <argsstring></argsstring>
         <name>order_id</name>
+        <qualifiedname>graphene::protocol::fill_order_operation::order_id</qualifiedname>
         <briefdescription>
         </briefdescription>
         <detaileddescription>
@@ -24,6 +25,7 @@
         <definition>account_id_type graphene::protocol::fill_order_operation::account_id</definition>
         <argsstring></argsstring>
         <name>account_id</name>
+        <qualifiedname>graphene::protocol::fill_order_operation::account_id</qualifiedname>
         <briefdescription>
         </briefdescription>
         <detaileddescription>
@@ -37,6 +39,7 @@
         <definition>asset graphene::protocol::fill_order_operation::pays</definition>
         <argsstring></argsstring>
         <name>pays</name>
+        <qualifiedname>graphene::protocol::fill_order_operation::pays</qualifiedname>
         <briefdescription>
         </briefdescription>
         <detaileddescription>
@@ -50,6 +53,7 @@
         <definition>asset graphene::protocol::fill_order_operation::receives</definition>
         <argsstring></argsstring>
         <name>receives</name>
+        <qualifiedname>graphene::protocol::fill_order_operation::receives</qualifiedname>
         <briefdescription>
         </briefdescription>
         <detaileddescription>
@@ -63,6 +67,7 @@
         <definition>asset graphene::protocol::fill_order_operation::fee</definition>
         <argsstring></argsstring>
         <name>fee</name>
+        <qualifiedname>graphene::protocol::fill_order_operation::fee</qualifiedname>
         <briefdescription>
         </briefdescription>
         <detaileddescription>
@@ -76,6 +81,7 @@
         <definition>price graphene::protocol::fill_order_operation::fill_price</definition>
         <argsstring></argsstring>
         <name>fill_price</name>
+        <qualifiedname>graphene::protocol::fill_order_operation::fill_price</qualifiedname>
         <briefdescription>
         </briefdescription>
         <detaileddescription>
@@ -89,6 +95,7 @@
         <definition>bool graphene::protocol::fill_order_operation::is_maker</definition>
         <argsstring></argsstring>
         <name>is_maker</name>
+        <qualifiedname>graphene::protocol::fill_order_operation::is_maker</qualifiedname>
         <initializer>= true</initializer>
         <briefdescription>
         </briefdescription>
@@ -98,13 +105,14 @@
         </inbodydescription>
         <location file="libraries/protocol/include/graphene/protocol/market.hpp" line="220" column="27" bodyfile="libraries/protocol/include/graphene/protocol/market.hpp" bodystart="220" bodyend="-1"/>
       </memberdef>
-      </sectiondef>
-      <sectiondef kind="public-func">
+    </sectiondef>
+    <sectiondef kind="public-func">
       <memberdef kind="function" id="structgraphene_1_1protocol_1_1fill__order__operation_1a3309775f220b880cc33897bd7a5afa94" prot="public" static="no" const="no" explicit="no" inline="yes" virt="non-virtual">
         <type></type>
         <definition>graphene::protocol::fill_order_operation::fill_order_operation</definition>
         <argsstring>()</argsstring>
         <name>fill_order_operation</name>
+        <qualifiedname>graphene::protocol::fill_order_operation::fill_order_operation</qualifiedname>
         <briefdescription>
         </briefdescription>
         <detaileddescription>
@@ -118,6 +126,7 @@
         <definition>graphene::protocol::fill_order_operation::fill_order_operation</definition>
         <argsstring>(object_id_type o, account_id_type a, asset p, asset r, asset f, price fp, bool m)</argsstring>
         <name>fill_order_operation</name>
+        <qualifiedname>graphene::protocol::fill_order_operation::fill_order_operation</qualifiedname>
         <param>
           <type><ref refid="structgraphene_1_1db_1_1object__id__type" kindref="compound">object_id_type</ref></type>
           <declname>o</declname>
@@ -154,11 +163,12 @@
         </inbodydescription>
         <location file="libraries/protocol/include/graphene/protocol/market.hpp" line="211" column="7" bodyfile="libraries/protocol/include/graphene/protocol/market.hpp" bodystart="211" bodyend="212"/>
       </memberdef>
-      <memberdef kind="function" id="structgraphene_1_1protocol_1_1fill__order__operation_1a64aec50df1c3c205f438d6779d886f16" prot="public" static="no" const="yes" explicit="no" inline="yes" virt="non-virtual">
+      <memberdef kind="function" id="structgraphene_1_1protocol_1_1fill__order__operation_1a805c2d32430ea08bb6322734d81612b8" prot="public" static="no" const="yes" explicit="no" inline="yes" virt="non-virtual">
         <type>pair&lt; asset_id_type, asset_id_type &gt;</type>
-        <definition>pair&lt;asset_id_type,asset_id_type&gt; graphene::protocol::fill_order_operation::get_market</definition>
+        <definition>pair&lt; asset_id_type, asset_id_type &gt; graphene::protocol::fill_order_operation::get_market</definition>
         <argsstring>() const</argsstring>
         <name>get_market</name>
+        <qualifiedname>graphene::protocol::fill_order_operation::get_market</qualifiedname>
         <briefdescription>
         </briefdescription>
         <detaileddescription>
@@ -172,6 +182,7 @@
         <definition>account_id_type graphene::protocol::fill_order_operation::fee_payer</definition>
         <argsstring>() const</argsstring>
         <name>fee_payer</name>
+        <qualifiedname>graphene::protocol::fill_order_operation::fee_payer</qualifiedname>
         <briefdescription>
         </briefdescription>
         <detaileddescription>
@@ -185,6 +196,7 @@
         <definition>void graphene::protocol::fill_order_operation::validate</definition>
         <argsstring>() const</argsstring>
         <name>validate</name>
+        <qualifiedname>graphene::protocol::fill_order_operation::validate</qualifiedname>
         <reimplements refid="structgraphene_1_1protocol_1_1base__operation_1a23d617a6fa0921d3f5b51dd5167e7a29">validate</reimplements>
         <briefdescription>
         </briefdescription>
@@ -199,6 +211,7 @@
         <definition>share_type graphene::protocol::fill_order_operation::calculate_fee</definition>
         <argsstring>(const fee_params_t &amp;) const</argsstring>
         <name>calculate_fee</name>
+        <qualifiedname>graphene::protocol::fill_order_operation::calculate_fee</qualifiedname>
         <param>
           <type>const <ref refid="structgraphene_1_1protocol_1_1fill__order__operation_1_1fee__params__t" kindref="compound">fee_params_t</ref> &amp;</type>
         </param>
@@ -211,7 +224,7 @@
         </inbodydescription>
         <location file="libraries/protocol/include/graphene/protocol/market.hpp" line="232" column="23" bodyfile="libraries/protocol/include/graphene/protocol/market.hpp" bodystart="232" bodyend="232"/>
       </memberdef>
-      </sectiondef>
+    </sectiondef>
     <briefdescription>
     </briefdescription>
     <detaileddescription>
@@ -232,41 +245,27 @@
       </node>
     </inheritancegraph>
     <collaborationgraph>
-      <node id="5">
-        <label>fc::safe_base&lt; int64_t &gt;</label>
+      <node id="7">
+        <label>fc::safe_base&lt; T, &gt;</label>
         <link refid="structfc_1_1safe__base"/>
       </node>
-      <node id="7">
-        <label>graphene::protocol::price</label>
-        <link refid="structgraphene_1_1protocol_1_1price"/>
-        <childnode refid="3" relation="usage">
-          <edgelabel>base</edgelabel>
-          <edgelabel>quote</edgelabel>
-        </childnode>
-      </node>
-      <node id="6">
-        <label>account_id_type</label>
+      <node id="3">
+        <label>graphene::db::object_id_type</label>
+        <link refid="structgraphene_1_1db_1_1object__id__type"/>
       </node>
       <node id="4">
-        <label>fc::safe&lt; int64_t &gt;</label>
-        <link refid="structfc_1_1safe"/>
-        <childnode refid="5" relation="public-inheritance">
+        <label>account_id_type</label>
+      </node>
+      <node id="5">
+        <label>graphene::protocol::asset</label>
+        <link refid="structgraphene_1_1protocol_1_1asset"/>
+        <childnode refid="6" relation="usage">
+          <edgelabel>amount</edgelabel>
         </childnode>
       </node>
       <node id="2">
         <label>graphene::protocol::base_operation</label>
         <link refid="structgraphene_1_1protocol_1_1base__operation"/>
-      </node>
-      <node id="3">
-        <label>graphene::protocol::asset</label>
-        <link refid="structgraphene_1_1protocol_1_1asset"/>
-        <childnode refid="4" relation="usage">
-          <edgelabel>amount</edgelabel>
-        </childnode>
-      </node>
-      <node id="8">
-        <label>graphene::db::object_id_type</label>
-        <link refid="structgraphene_1_1db_1_1object__id__type"/>
       </node>
       <node id="1">
         <label>graphene::protocol::fill_order_operation</label>
@@ -274,22 +273,36 @@
         <childnode refid="2" relation="public-inheritance">
         </childnode>
         <childnode refid="3" relation="usage">
-          <edgelabel>fee</edgelabel>
-          <edgelabel>receives</edgelabel>
-          <edgelabel>pays</edgelabel>
+          <edgelabel>order_id</edgelabel>
         </childnode>
-        <childnode refid="6" relation="usage">
+        <childnode refid="4" relation="usage">
           <edgelabel>account_id</edgelabel>
         </childnode>
-        <childnode refid="7" relation="usage">
-          <edgelabel>fill_price</edgelabel>
+        <childnode refid="5" relation="usage">
+          <edgelabel>fee</edgelabel>
+          <edgelabel>pays</edgelabel>
+          <edgelabel>receives</edgelabel>
         </childnode>
         <childnode refid="8" relation="usage">
-          <edgelabel>order_id</edgelabel>
+          <edgelabel>fill_price</edgelabel>
+        </childnode>
+      </node>
+      <node id="8">
+        <label>graphene::protocol::price</label>
+        <link refid="structgraphene_1_1protocol_1_1price"/>
+        <childnode refid="5" relation="usage">
+          <edgelabel>base</edgelabel>
+          <edgelabel>quote</edgelabel>
+        </childnode>
+      </node>
+      <node id="6">
+        <label>fc::safe&lt; int64_t &gt;</label>
+        <link refid="structfc_1_1safe"/>
+        <childnode refid="7" relation="public-inheritance">
         </childnode>
       </node>
     </collaborationgraph>
-    <location file="libraries/protocol/include/graphene/protocol/market.hpp" line="207" column="1" bodyfile="libraries/protocol/include/graphene/protocol/market.hpp" bodystart="206" bodyend="233"/>
+    <location file="libraries/protocol/include/graphene/protocol/market.hpp" line="206" column="4" bodyfile="libraries/protocol/include/graphene/protocol/market.hpp" bodystart="207" bodyend="233"/>
     <listofallmembers>
       <member refid="structgraphene_1_1protocol_1_1fill__order__operation_1a48f5448e2ac1c4bbca3275b7f4c41a3d" prot="public" virt="non-virtual"><scope>graphene::protocol::fill_order_operation</scope><name>account_id</name></member>
       <member refid="structgraphene_1_1protocol_1_1base__operation_1aaccb0fa71ee529cf62324baaa99988fe" prot="public" virt="non-virtual"><scope>graphene::protocol::fill_order_operation</scope><name>calculate_data_fee</name></member>
@@ -300,7 +313,7 @@
       <member refid="structgraphene_1_1protocol_1_1fill__order__operation_1a3309775f220b880cc33897bd7a5afa94" prot="public" virt="non-virtual"><scope>graphene::protocol::fill_order_operation</scope><name>fill_order_operation</name></member>
       <member refid="structgraphene_1_1protocol_1_1fill__order__operation_1a2c3a48c8e20fefe3218ce76ca430a75c" prot="public" virt="non-virtual"><scope>graphene::protocol::fill_order_operation</scope><name>fill_order_operation</name></member>
       <member refid="structgraphene_1_1protocol_1_1fill__order__operation_1ab82caa75b0166c369f563fb9a6cc10df" prot="public" virt="non-virtual"><scope>graphene::protocol::fill_order_operation</scope><name>fill_price</name></member>
-      <member refid="structgraphene_1_1protocol_1_1fill__order__operation_1a64aec50df1c3c205f438d6779d886f16" prot="public" virt="non-virtual"><scope>graphene::protocol::fill_order_operation</scope><name>get_market</name></member>
+      <member refid="structgraphene_1_1protocol_1_1fill__order__operation_1a805c2d32430ea08bb6322734d81612b8" prot="public" virt="non-virtual"><scope>graphene::protocol::fill_order_operation</scope><name>get_market</name></member>
       <member refid="structgraphene_1_1protocol_1_1base__operation_1a89ed7c6e7da93cd99bb41bc8d7e2627b" prot="public" virt="virtual"><scope>graphene::protocol::fill_order_operation</scope><name>get_required_active_authorities</name></member>
       <member refid="structgraphene_1_1protocol_1_1base__operation_1aabc48ce97877c67ff560b94284a7c0bb" prot="public" virt="virtual"><scope>graphene::protocol::fill_order_operation</scope><name>get_required_authorities</name></member>
       <member refid="structgraphene_1_1protocol_1_1base__operation_1a3251978e7bd0bb2f2fa23bcea5dee95c" prot="public" virt="virtual"><scope>graphene::protocol::fill_order_operation</scope><name>get_required_owner_authorities</name></member>

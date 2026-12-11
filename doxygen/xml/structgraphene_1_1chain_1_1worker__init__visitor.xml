@@ -1,13 +1,14 @@
 <?xml version='1.0' encoding='UTF-8' standalone='no'?>
-<doxygen xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="compound.xsd" version="1.8.17">
+<doxygen xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="compound.xsd" version="1.9.8" xml:lang="en-US">
   <compounddef id="structgraphene_1_1chain_1_1worker__init__visitor" kind="struct" language="C++" prot="public">
     <compoundname>graphene::chain::worker_init_visitor</compoundname>
-      <sectiondef kind="public-type">
+    <sectiondef kind="public-type">
       <memberdef kind="typedef" id="structgraphene_1_1chain_1_1worker__init__visitor_1a0f18ba10c0349df5eb56ce05713ff828" prot="public" static="no">
         <type>void</type>
         <definition>typedef void graphene::chain::worker_init_visitor::result_type</definition>
         <argsstring></argsstring>
         <name>result_type</name>
+        <qualifiedname>graphene::chain::worker_init_visitor::result_type</qualifiedname>
         <briefdescription>
         </briefdescription>
         <detaileddescription>
@@ -16,13 +17,14 @@
         </inbodydescription>
         <location file="libraries/chain/worker_evaluator.cpp" line="48" column="17" bodyfile="libraries/chain/worker_evaluator.cpp" bodystart="48" bodyend="-1"/>
       </memberdef>
-      </sectiondef>
-      <sectiondef kind="public-attrib">
+    </sectiondef>
+    <sectiondef kind="public-attrib">
       <memberdef kind="variable" id="structgraphene_1_1chain_1_1worker__init__visitor_1a359286c4992a381657644c15ee882f72" prot="public" static="no" mutable="no">
         <type><ref refid="classgraphene_1_1chain_1_1worker__object" kindref="compound">worker_object</ref> &amp;</type>
         <definition>worker_object&amp; graphene::chain::worker_init_visitor::worker</definition>
         <argsstring></argsstring>
         <name>worker</name>
+        <qualifiedname>graphene::chain::worker_init_visitor::worker</qualifiedname>
         <briefdescription>
         </briefdescription>
         <detaileddescription>
@@ -36,6 +38,7 @@
         <definition>database&amp; graphene::chain::worker_init_visitor::db</definition>
         <argsstring></argsstring>
         <name>db</name>
+        <qualifiedname>graphene::chain::worker_init_visitor::db</qualifiedname>
         <briefdescription>
         </briefdescription>
         <detaileddescription>
@@ -44,13 +47,14 @@
         </inbodydescription>
         <location file="libraries/chain/worker_evaluator.cpp" line="51" column="18" bodyfile="libraries/chain/worker_evaluator.cpp" bodystart="51" bodyend="-1"/>
       </memberdef>
-      </sectiondef>
-      <sectiondef kind="public-func">
+    </sectiondef>
+    <sectiondef kind="public-func">
       <memberdef kind="function" id="structgraphene_1_1chain_1_1worker__init__visitor_1a270dfb0af92931f2e4ffa1cb0ea36b7d" prot="public" static="no" const="no" explicit="no" inline="yes" virt="non-virtual">
         <type></type>
         <definition>graphene::chain::worker_init_visitor::worker_init_visitor</definition>
         <argsstring>(worker_object &amp;w, database &amp;d)</argsstring>
         <name>worker_init_visitor</name>
+        <qualifiedname>graphene::chain::worker_init_visitor::worker_init_visitor</qualifiedname>
         <param>
           <type><ref refid="classgraphene_1_1chain_1_1worker__object" kindref="compound">worker_object</ref> &amp;</type>
           <declname>w</declname>
@@ -72,6 +76,7 @@
         <definition>result_type graphene::chain::worker_init_visitor::operator()</definition>
         <argsstring>(const vesting_balance_worker_initializer &amp;i) const</argsstring>
         <name>operator()</name>
+        <qualifiedname>graphene::chain::worker_init_visitor::operator()</qualifiedname>
         <param>
           <type>const <ref refid="structgraphene_1_1protocol_1_1vesting__balance__worker__initializer" kindref="compound">vesting_balance_worker_initializer</ref> &amp;</type>
           <declname>i</declname>
@@ -94,6 +99,7 @@
         <definition>result_type graphene::chain::worker_init_visitor::operator()</definition>
         <argsstring>(const T &amp;) const</argsstring>
         <name>operator()</name>
+        <qualifiedname>graphene::chain::worker_init_visitor::operator()</qualifiedname>
         <param>
           <type>const T &amp;</type>
         </param>
@@ -105,7 +111,7 @@
         </inbodydescription>
         <location file="libraries/chain/worker_evaluator.cpp" line="73" column="16" bodyfile="libraries/chain/worker_evaluator.cpp" bodystart="73" bodyend="76"/>
       </memberdef>
-      </sectiondef>
+    </sectiondef>
     <briefdescription>
     </briefdescription>
     <detaileddescription>
@@ -117,35 +123,26 @@
         <childnode refid="4" relation="public-inheritance">
         </childnode>
       </node>
-      <node id="12">
-        <label>fc::safe_base&lt; int64_t &gt;</label>
-        <link refid="structfc_1_1safe__base"/>
-      </node>
-      <node id="13">
-        <label>string</label>
-      </node>
-      <node id="4">
-        <label>graphene::db::base_abstract_object&lt; worker_object &gt;</label>
-        <link refid="classgraphene_1_1db_1_1base__abstract__object"/>
-        <childnode refid="5" relation="public-inheritance">
-        </childnode>
+      <node id="11">
+        <label>fc::impl::dynamic_storage</label>
+        <link refid="classfc_1_1impl_1_1dynamic__storage"/>
       </node>
       <node id="9">
-        <label>graphene::protocol::vote_id_type</label>
-        <link refid="structgraphene_1_1protocol_1_1vote__id__type"/>
-      </node>
-      <node id="10">
-        <label>account_id_type</label>
-      </node>
-      <node id="11">
-        <label>fc::safe&lt; int64_t &gt;</label>
-        <link refid="structfc_1_1safe"/>
-        <childnode refid="12" relation="public-inheritance">
-        </childnode>
+        <label>fc::safe_base&lt; T, &gt;</label>
+        <link refid="structfc_1_1safe__base"/>
       </node>
       <node id="17">
         <label>fc::time_point_sec</label>
         <link refid="classfc_1_1time__point__sec"/>
+      </node>
+      <node id="14">
+        <label>graphene::chain::database</label>
+        <link refid="classgraphene_1_1chain_1_1database"/>
+        <childnode refid="15" relation="public-inheritance">
+        </childnode>
+        <childnode refid="17" relation="usage">
+          <edgelabel>_current_block_time</edgelabel>
+        </childnode>
       </node>
       <node id="1">
         <label>graphene::chain::worker_init_visitor</label>
@@ -155,6 +152,42 @@
         </childnode>
         <childnode refid="14" relation="usage">
           <edgelabel>db</edgelabel>
+        </childnode>
+      </node>
+      <node id="2">
+        <label>graphene::chain::worker_object</label>
+        <link refid="classgraphene_1_1chain_1_1worker__object"/>
+        <childnode refid="3" relation="public-inheritance">
+        </childnode>
+        <childnode refid="7" relation="usage">
+          <edgelabel>worker_account</edgelabel>
+        </childnode>
+        <childnode refid="8" relation="usage">
+          <edgelabel>daily_pay</edgelabel>
+        </childnode>
+        <childnode refid="10" relation="usage">
+          <edgelabel>worker</edgelabel>
+        </childnode>
+        <childnode refid="12" relation="usage">
+          <edgelabel>name</edgelabel>
+          <edgelabel>url</edgelabel>
+        </childnode>
+        <childnode refid="13" relation="usage">
+          <edgelabel>vote_against</edgelabel>
+          <edgelabel>vote_for</edgelabel>
+        </childnode>
+      </node>
+      <node id="4">
+        <label>graphene::db::base_abstract_object&lt; DerivedClass &gt;</label>
+        <link refid="classgraphene_1_1db_1_1base__abstract__object"/>
+        <childnode refid="5" relation="public-inheritance">
+        </childnode>
+      </node>
+      <node id="5">
+        <label>graphene::db::object</label>
+        <link refid="classgraphene_1_1db_1_1object"/>
+        <childnode refid="6" relation="usage">
+          <edgelabel>id</edgelabel>
         </childnode>
       </node>
       <node id="15">
@@ -168,62 +201,35 @@
         <label>graphene::db::object_id_type</label>
         <link refid="structgraphene_1_1db_1_1object__id__type"/>
       </node>
-      <node id="14">
-        <label>graphene::chain::database</label>
-        <link refid="classgraphene_1_1chain_1_1database"/>
-        <childnode refid="15" relation="public-inheritance">
-        </childnode>
-        <childnode refid="17" relation="usage">
-          <edgelabel>_current_block_time</edgelabel>
-        </childnode>
-      </node>
-      <node id="8">
-        <label>fc::impl::dynamic_storage</label>
-        <link refid="classfc_1_1impl_1_1dynamic__storage"/>
-      </node>
-      <node id="5">
-        <label>graphene::db::object</label>
-        <link refid="classgraphene_1_1db_1_1object"/>
-        <childnode refid="6" relation="usage">
-          <edgelabel>id</edgelabel>
-        </childnode>
-      </node>
       <node id="16">
         <label>graphene::db::undo_database</label>
         <link refid="classgraphene_1_1db_1_1undo__database"/>
       </node>
-      <node id="2">
-        <label>graphene::chain::worker_object</label>
-        <link refid="classgraphene_1_1chain_1_1worker__object"/>
-        <childnode refid="3" relation="public-inheritance">
-        </childnode>
-        <childnode refid="7" relation="usage">
-          <edgelabel>worker</edgelabel>
-        </childnode>
-        <childnode refid="9" relation="usage">
-          <edgelabel>vote_for</edgelabel>
-          <edgelabel>vote_against</edgelabel>
-        </childnode>
-        <childnode refid="10" relation="usage">
-          <edgelabel>worker_account</edgelabel>
-        </childnode>
-        <childnode refid="11" relation="usage">
-          <edgelabel>daily_pay</edgelabel>
-        </childnode>
-        <childnode refid="13" relation="usage">
-          <edgelabel>url</edgelabel>
-          <edgelabel>name</edgelabel>
+      <node id="7">
+        <label>account_id_type</label>
+      </node>
+      <node id="13">
+        <label>graphene::protocol::vote_id_type</label>
+        <link refid="structgraphene_1_1protocol_1_1vote__id__type"/>
+      </node>
+      <node id="8">
+        <label>fc::safe&lt; int64_t &gt;</label>
+        <link refid="structfc_1_1safe"/>
+        <childnode refid="9" relation="public-inheritance">
         </childnode>
       </node>
-      <node id="7">
+      <node id="10">
         <label>fc::static_variant&lt; refund_worker_type, vesting_balance_worker_type, burn_worker_type &gt;</label>
         <link refid="classfc_1_1static__variant"/>
-        <childnode refid="8" relation="usage">
+        <childnode refid="11" relation="usage">
           <edgelabel>storage</edgelabel>
         </childnode>
       </node>
+      <node id="12">
+        <label>string</label>
+      </node>
     </collaborationgraph>
-    <location file="libraries/chain/worker_evaluator.cpp" line="47" column="1" bodyfile="libraries/chain/worker_evaluator.cpp" bodystart="46" bodyend="77"/>
+    <location file="libraries/chain/worker_evaluator.cpp" line="46" column="1" bodyfile="libraries/chain/worker_evaluator.cpp" bodystart="47" bodyend="77"/>
     <listofallmembers>
       <member refid="structgraphene_1_1chain_1_1worker__init__visitor_1a9d9ea3fd45960e8f3adac5d68a933488" prot="public" virt="non-virtual"><scope>graphene::chain::worker_init_visitor</scope><name>db</name></member>
       <member refid="structgraphene_1_1chain_1_1worker__init__visitor_1a6abf766c06c3004976a2091e7cd79a2f" prot="public" virt="non-virtual"><scope>graphene::chain::worker_init_visitor</scope><name>operator()</name></member>

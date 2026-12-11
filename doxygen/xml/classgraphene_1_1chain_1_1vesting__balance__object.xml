@@ -1,16 +1,17 @@
 <?xml version='1.0' encoding='UTF-8' standalone='no'?>
-<doxygen xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="compound.xsd" version="1.8.17">
+<doxygen xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="compound.xsd" version="1.9.8" xml:lang="en-US">
   <compounddef id="classgraphene_1_1chain_1_1vesting__balance__object" kind="class" language="C++" prot="public">
     <compoundname>graphene::chain::vesting_balance_object</compoundname>
     <basecompoundref refid="classgraphene_1_1db_1_1abstract__object" prot="public" virt="non-virtual">graphene::db::abstract_object&lt; vesting_balance_object, protocol_ids, vesting_balance_object_type &gt;</basecompoundref>
     <derivedcompoundref refid="structgraphene_1_1wallet_1_1vesting__balance__object__with__info" prot="public" virt="non-virtual">graphene::wallet::vesting_balance_object_with_info</derivedcompoundref>
     <includes refid="vesting__balance__object_8hpp" local="no">vesting_balance_object.hpp</includes>
-      <sectiondef kind="public-attrib">
+    <sectiondef kind="public-attrib">
       <memberdef kind="variable" id="classgraphene_1_1chain_1_1vesting__balance__object_1a67fcfc288de5c0094d1d97ccf4c67108" prot="public" static="no" mutable="no">
         <type>account_id_type</type>
         <definition>account_id_type graphene::chain::vesting_balance_object::owner</definition>
         <argsstring></argsstring>
         <name>owner</name>
+        <qualifiedname>graphene::chain::vesting_balance_object::owner</qualifiedname>
         <briefdescription>
 <para>Account which owns and may withdraw from this vesting balance. </para>
         </briefdescription>
@@ -25,6 +26,7 @@
         <definition>asset graphene::chain::vesting_balance_object::balance</definition>
         <argsstring></argsstring>
         <name>balance</name>
+        <qualifiedname>graphene::chain::vesting_balance_object::balance</qualifiedname>
         <briefdescription>
         </briefdescription>
         <detaileddescription>
@@ -39,6 +41,7 @@
         <definition>vesting_policy graphene::chain::vesting_balance_object::policy</definition>
         <argsstring></argsstring>
         <name>policy</name>
+        <qualifiedname>graphene::chain::vesting_balance_object::policy</qualifiedname>
         <briefdescription>
 <para>The vesting policy stores details on when funds vest, and controls when they may be withdrawn. </para>
         </briefdescription>
@@ -53,6 +56,7 @@
         <definition>vesting_balance_type graphene::chain::vesting_balance_object::balance_type</definition>
         <argsstring></argsstring>
         <name>balance_type</name>
+        <qualifiedname>graphene::chain::vesting_balance_object::balance_type</qualifiedname>
         <initializer>= <ref refid="namespacegraphene_1_1chain_1a4efc4a0f6c3e0ba09fc0091955ed8bc7ad415f0e30c471dfdd9bc4f827329ef48" kindref="member">vesting_balance_type::unspecified</ref></initializer>
         <briefdescription>
 <para>type of the vesting balance </para>
@@ -63,13 +67,14 @@
         </inbodydescription>
         <location file="libraries/chain/include/graphene/chain/vesting_balance_object.hpp" line="163" column="31" bodyfile="libraries/chain/include/graphene/chain/vesting_balance_object.hpp" bodystart="163" bodyend="-1"/>
       </memberdef>
-      </sectiondef>
-      <sectiondef kind="public-func">
+    </sectiondef>
+    <sectiondef kind="public-func">
       <memberdef kind="function" id="classgraphene_1_1chain_1_1vesting__balance__object_1a9e14dd77a333cbcf73bcc814a6dfc9dd" prot="public" static="no" const="no" explicit="no" inline="yes" virt="non-virtual">
         <type></type>
         <definition>graphene::chain::vesting_balance_object::vesting_balance_object</definition>
         <argsstring>()</argsstring>
         <name>vesting_balance_object</name>
+        <qualifiedname>graphene::chain::vesting_balance_object::vesting_balance_object</qualifiedname>
         <briefdescription>
         </briefdescription>
         <detaileddescription>
@@ -83,6 +88,7 @@
         <definition>void graphene::chain::vesting_balance_object::deposit</definition>
         <argsstring>(const fc::time_point_sec &amp;now, const asset &amp;amount)</argsstring>
         <name>deposit</name>
+        <qualifiedname>graphene::chain::vesting_balance_object::deposit</qualifiedname>
         <param>
           <type>const <ref refid="classfc_1_1time__point__sec" kindref="compound">fc::time_point_sec</ref> &amp;</type>
           <declname>now</declname>
@@ -105,6 +111,7 @@
         <definition>bool graphene::chain::vesting_balance_object::is_deposit_allowed</definition>
         <argsstring>(const fc::time_point_sec &amp;now, const asset &amp;amount) const</argsstring>
         <name>is_deposit_allowed</name>
+        <qualifiedname>graphene::chain::vesting_balance_object::is_deposit_allowed</qualifiedname>
         <param>
           <type>const <ref refid="classfc_1_1time__point__sec" kindref="compound">fc::time_point_sec</ref> &amp;</type>
           <declname>now</declname>
@@ -126,6 +133,7 @@
         <definition>void graphene::chain::vesting_balance_object::deposit_vested</definition>
         <argsstring>(const fc::time_point_sec &amp;now, const asset &amp;amount)</argsstring>
         <name>deposit_vested</name>
+        <qualifiedname>graphene::chain::vesting_balance_object::deposit_vested</qualifiedname>
         <param>
           <type>const <ref refid="classfc_1_1time__point__sec" kindref="compound">fc::time_point_sec</ref> &amp;</type>
           <declname>now</declname>
@@ -148,6 +156,7 @@
         <definition>bool graphene::chain::vesting_balance_object::is_deposit_vested_allowed</definition>
         <argsstring>(const fc::time_point_sec &amp;now, const asset &amp;amount) const</argsstring>
         <name>is_deposit_vested_allowed</name>
+        <qualifiedname>graphene::chain::vesting_balance_object::is_deposit_vested_allowed</qualifiedname>
         <param>
           <type>const <ref refid="classfc_1_1time__point__sec" kindref="compound">fc::time_point_sec</ref> &amp;</type>
           <declname>now</declname>
@@ -169,6 +178,7 @@
         <definition>void graphene::chain::vesting_balance_object::withdraw</definition>
         <argsstring>(const fc::time_point_sec &amp;now, const asset &amp;amount)</argsstring>
         <name>withdraw</name>
+        <qualifiedname>graphene::chain::vesting_balance_object::withdraw</qualifiedname>
         <param>
           <type>const <ref refid="classfc_1_1time__point__sec" kindref="compound">fc::time_point_sec</ref> &amp;</type>
           <declname>now</declname>
@@ -192,6 +202,7 @@
         <definition>bool graphene::chain::vesting_balance_object::is_withdraw_allowed</definition>
         <argsstring>(const fc::time_point_sec &amp;now, const asset &amp;amount) const</argsstring>
         <name>is_withdraw_allowed</name>
+        <qualifiedname>graphene::chain::vesting_balance_object::is_withdraw_allowed</qualifiedname>
         <param>
           <type>const <ref refid="classfc_1_1time__point__sec" kindref="compound">fc::time_point_sec</ref> &amp;</type>
           <declname>now</declname>
@@ -213,6 +224,7 @@
         <definition>asset graphene::chain::vesting_balance_object::get_allowed_withdraw</definition>
         <argsstring>(const time_point_sec &amp;now) const</argsstring>
         <name>get_allowed_withdraw</name>
+        <qualifiedname>graphene::chain::vesting_balance_object::get_allowed_withdraw</qualifiedname>
         <param>
           <type>const time_point_sec &amp;</type>
           <declname>now</declname>
@@ -226,7 +238,7 @@
         </inbodydescription>
         <location file="libraries/chain/include/graphene/chain/vesting_balance_object.hpp" line="189" column="16" bodyfile="libraries/chain/vesting_balance_object.cpp" bodystart="267" bodyend="271"/>
       </memberdef>
-      </sectiondef>
+    </sectiondef>
     <briefdescription>
     </briefdescription>
     <detaileddescription>
@@ -246,20 +258,20 @@
         </childnode>
       </node>
       <node id="3">
-        <label>graphene::db::base_abstract_object&lt; vesting_balance_object &gt;</label>
+        <label>graphene::db::base_abstract_object&lt; DerivedClass &gt;</label>
         <link refid="classgraphene_1_1db_1_1base__abstract__object"/>
         <childnode refid="4" relation="public-inheritance">
         </childnode>
+      </node>
+      <node id="4">
+        <label>graphene::db::object</label>
+        <link refid="classgraphene_1_1db_1_1object"/>
       </node>
       <node id="5">
         <label>graphene::wallet::vesting_balance_object_with_info</label>
         <link refid="structgraphene_1_1wallet_1_1vesting__balance__object__with__info"/>
         <childnode refid="1" relation="public-inheritance">
         </childnode>
-      </node>
-      <node id="4">
-        <label>graphene::db::object</label>
-        <link refid="classgraphene_1_1db_1_1object"/>
       </node>
     </inheritancegraph>
     <collaborationgraph>
@@ -269,19 +281,60 @@
         <childnode refid="3" relation="public-inheritance">
         </childnode>
       </node>
+      <node id="11">
+        <label>fc::impl::dynamic_storage</label>
+        <link refid="classfc_1_1impl_1_1dynamic__storage"/>
+      </node>
+      <node id="9">
+        <label>fc::safe_base&lt; T, &gt;</label>
+        <link refid="structfc_1_1safe__base"/>
+      </node>
       <node id="1">
         <label>graphene::chain::vesting_balance_object</label>
         <link refid="classgraphene_1_1chain_1_1vesting__balance__object"/>
         <childnode refid="2" relation="public-inheritance">
         </childnode>
         <childnode refid="6" relation="usage">
-          <edgelabel>balance</edgelabel>
-        </childnode>
-        <childnode refid="9" relation="usage">
           <edgelabel>owner</edgelabel>
+        </childnode>
+        <childnode refid="7" relation="usage">
+          <edgelabel>balance</edgelabel>
         </childnode>
         <childnode refid="10" relation="usage">
           <edgelabel>policy</edgelabel>
+        </childnode>
+      </node>
+      <node id="3">
+        <label>graphene::db::base_abstract_object&lt; DerivedClass &gt;</label>
+        <link refid="classgraphene_1_1db_1_1base__abstract__object"/>
+        <childnode refid="4" relation="public-inheritance">
+        </childnode>
+      </node>
+      <node id="4">
+        <label>graphene::db::object</label>
+        <link refid="classgraphene_1_1db_1_1object"/>
+        <childnode refid="5" relation="usage">
+          <edgelabel>id</edgelabel>
+        </childnode>
+      </node>
+      <node id="5">
+        <label>graphene::db::object_id_type</label>
+        <link refid="structgraphene_1_1db_1_1object__id__type"/>
+      </node>
+      <node id="6">
+        <label>account_id_type</label>
+      </node>
+      <node id="7">
+        <label>graphene::protocol::asset</label>
+        <link refid="structgraphene_1_1protocol_1_1asset"/>
+        <childnode refid="8" relation="usage">
+          <edgelabel>amount</edgelabel>
+        </childnode>
+      </node>
+      <node id="8">
+        <label>fc::safe&lt; int64_t &gt;</label>
+        <link refid="structfc_1_1safe"/>
+        <childnode refid="9" relation="public-inheritance">
         </childnode>
       </node>
       <node id="10">
@@ -291,59 +344,17 @@
           <edgelabel>storage</edgelabel>
         </childnode>
       </node>
-      <node id="8">
-        <label>fc::safe_base&lt; int64_t &gt;</label>
-        <link refid="structfc_1_1safe__base"/>
-      </node>
-      <node id="9">
-        <label>account_id_type</label>
-      </node>
-      <node id="3">
-        <label>graphene::db::base_abstract_object&lt; vesting_balance_object &gt;</label>
-        <link refid="classgraphene_1_1db_1_1base__abstract__object"/>
-        <childnode refid="4" relation="public-inheritance">
-        </childnode>
-      </node>
-      <node id="7">
-        <label>fc::safe&lt; int64_t &gt;</label>
-        <link refid="structfc_1_1safe"/>
-        <childnode refid="8" relation="public-inheritance">
-        </childnode>
-      </node>
-      <node id="6">
-        <label>graphene::protocol::asset</label>
-        <link refid="structgraphene_1_1protocol_1_1asset"/>
-        <childnode refid="7" relation="usage">
-          <edgelabel>amount</edgelabel>
-        </childnode>
-      </node>
-      <node id="5">
-        <label>graphene::db::object_id_type</label>
-        <link refid="structgraphene_1_1db_1_1object__id__type"/>
-      </node>
-      <node id="11">
-        <label>fc::impl::dynamic_storage</label>
-        <link refid="classfc_1_1impl_1_1dynamic__storage"/>
-      </node>
-      <node id="4">
-        <label>graphene::db::object</label>
-        <link refid="classgraphene_1_1db_1_1object"/>
-        <childnode refid="5" relation="usage">
-          <edgelabel>id</edgelabel>
-        </childnode>
-      </node>
     </collaborationgraph>
-    <location file="libraries/chain/include/graphene/chain/vesting_balance_object.hpp" line="153" column="1" bodyfile="libraries/chain/include/graphene/chain/vesting_balance_object.hpp" bodystart="151" bodyend="190"/>
+    <location file="libraries/chain/include/graphene/chain/vesting_balance_object.hpp" line="151" column="4" bodyfile="libraries/chain/include/graphene/chain/vesting_balance_object.hpp" bodystart="153" bodyend="190"/>
     <listofallmembers>
       <member refid="classgraphene_1_1db_1_1abstract__object_1a62b6a9a9290a38dc05763d920186872c" prot="public" virt="non-virtual"><scope>graphene::chain::vesting_balance_object</scope><name>abstract_object</name></member>
       <member refid="classgraphene_1_1chain_1_1vesting__balance__object_1ad0a453c90b0555f470fe04692400a770" prot="public" virt="non-virtual"><scope>graphene::chain::vesting_balance_object</scope><name>balance</name></member>
       <member refid="classgraphene_1_1chain_1_1vesting__balance__object_1ad15f7f3af98203d3968486d6d5acbbe7" prot="public" virt="non-virtual"><scope>graphene::chain::vesting_balance_object</scope><name>balance_type</name></member>
-      <member refid="classgraphene_1_1db_1_1base__abstract__object_1af3a4c0e78138f72a0e5fd120f4105488" prot="public" virt="non-virtual"><scope>graphene::chain::vesting_balance_object</scope><name>clone</name></member>
-      <member refid="classgraphene_1_1db_1_1object_1a338c362d7ad8dec65847ed1621b0364a" prot="public" virt="pure-virtual" ambiguityscope="graphene::db::object::"><scope>graphene::chain::vesting_balance_object</scope><name>clone</name></member>
+      <member refid="classgraphene_1_1db_1_1base__abstract__object_1a32b25226081a4f28a1f0a45d78d037e9" prot="public" virt="virtual"><scope>graphene::chain::vesting_balance_object</scope><name>clone</name></member>
       <member refid="classgraphene_1_1chain_1_1vesting__balance__object_1a178b417cc5b0124693b0137b057be8fb" prot="public" virt="non-virtual"><scope>graphene::chain::vesting_balance_object</scope><name>deposit</name></member>
       <member refid="classgraphene_1_1chain_1_1vesting__balance__object_1a0abf048f7d0c3b1dc5fd20a528862c79" prot="public" virt="non-virtual"><scope>graphene::chain::vesting_balance_object</scope><name>deposit_vested</name></member>
       <member refid="classgraphene_1_1chain_1_1vesting__balance__object_1ac603d34434a36d083c4220f4ee90bb45" prot="public" virt="non-virtual"><scope>graphene::chain::vesting_balance_object</scope><name>get_allowed_withdraw</name></member>
-      <member refid="classgraphene_1_1db_1_1abstract__object_1abdd95dc811d3bf7dbdc9aa0251129f81" prot="public" virt="non-virtual"><scope>graphene::chain::vesting_balance_object</scope><name>get_id</name></member>
+      <member refid="classgraphene_1_1db_1_1abstract__object_1a2b7b4acd9b0a2166b51e89eca89910f8" prot="public" virt="non-virtual"><scope>graphene::chain::vesting_balance_object</scope><name>get_id</name></member>
       <member refid="classgraphene_1_1db_1_1object_1a2ce812569d565a45dda1420cfbdf79ad" prot="public" virt="non-virtual"><scope>graphene::chain::vesting_balance_object</scope><name>id</name></member>
       <member refid="classgraphene_1_1chain_1_1vesting__balance__object_1aa5ee63be625ac79eb18fa545a8e9aa4d" prot="public" virt="non-virtual"><scope>graphene::chain::vesting_balance_object</scope><name>is_deposit_allowed</name></member>
       <member refid="classgraphene_1_1chain_1_1vesting__balance__object_1abe28f237ac1ead090a9d64d10fa30af2" prot="public" virt="non-virtual"><scope>graphene::chain::vesting_balance_object</scope><name>is_deposit_vested_allowed</name></member>
@@ -351,14 +362,11 @@
       <member refid="classgraphene_1_1db_1_1base__abstract__object_1ae411f8719b1a5d32781c71a06c2b9386" prot="public" virt="virtual"><scope>graphene::chain::vesting_balance_object</scope><name>move_from</name></member>
       <member refid="classgraphene_1_1db_1_1base__abstract__object_1ae57a6f64a9444b2f0fa0c937be480f54" prot="public" virt="non-virtual"><scope>graphene::chain::vesting_balance_object</scope><name>object</name></member>
       <member refid="classgraphene_1_1db_1_1base__abstract__object_1abc6d16d10de6c2e780d62918a458276f" prot="public" virt="non-virtual"><scope>graphene::chain::vesting_balance_object</scope><name>object</name></member>
-      <member refid="classgraphene_1_1db_1_1object_1abc6d16d10de6c2e780d62918a458276f" prot="public" virt="non-virtual" ambiguityscope="graphene::db::object::"><scope>graphene::chain::vesting_balance_object</scope><name>object</name></member>
       <member refid="classgraphene_1_1chain_1_1vesting__balance__object_1a67fcfc288de5c0094d1d97ccf4c67108" prot="public" virt="non-virtual"><scope>graphene::chain::vesting_balance_object</scope><name>owner</name></member>
-      <member refid="classgraphene_1_1db_1_1base__abstract__object_1a9ba1e81bf5d130ad4f61cc95c8c9861f" prot="public" virt="non-virtual"><scope>graphene::chain::vesting_balance_object</scope><name>pack</name></member>
-      <member refid="classgraphene_1_1db_1_1object_1ae0ac940716e76ee0876fbfc3023b26eb" prot="public" virt="pure-virtual" ambiguityscope="graphene::db::object::"><scope>graphene::chain::vesting_balance_object</scope><name>pack</name></member>
+      <member refid="classgraphene_1_1db_1_1base__abstract__object_1aaf29b584b66304ef97e11eb45cc39b31" prot="public" virt="virtual"><scope>graphene::chain::vesting_balance_object</scope><name>pack</name></member>
       <member refid="classgraphene_1_1chain_1_1vesting__balance__object_1a9c40157fb6d2fb86c6f158437aece76d" prot="public" virt="non-virtual"><scope>graphene::chain::vesting_balance_object</scope><name>policy</name></member>
       <member refid="classgraphene_1_1db_1_1abstract__object_1afb1fe30941a4e9e6d3ca3f4a55c9e59b" prot="public" virt="non-virtual"><scope>graphene::chain::vesting_balance_object</scope><name>space_id</name></member>
-      <member refid="classgraphene_1_1db_1_1base__abstract__object_1a7dd7f3ea796b0f3ec9b4899b3e33e4b2" prot="public" virt="non-virtual"><scope>graphene::chain::vesting_balance_object</scope><name>to_variant</name></member>
-      <member refid="classgraphene_1_1db_1_1object_1aca896a32d67ffbcddd2a831c87c24644" prot="public" virt="pure-virtual" ambiguityscope="graphene::db::object::"><scope>graphene::chain::vesting_balance_object</scope><name>to_variant</name></member>
+      <member refid="classgraphene_1_1db_1_1base__abstract__object_1a7dd7f3ea796b0f3ec9b4899b3e33e4b2" prot="public" virt="virtual"><scope>graphene::chain::vesting_balance_object</scope><name>to_variant</name></member>
       <member refid="classgraphene_1_1db_1_1abstract__object_1ab3d8c613dd39c1b04abfb7ac758246e6" prot="public" virt="non-virtual"><scope>graphene::chain::vesting_balance_object</scope><name>type_id</name></member>
       <member refid="classgraphene_1_1chain_1_1vesting__balance__object_1a9e14dd77a333cbcf73bcc814a6dfc9dd" prot="public" virt="non-virtual"><scope>graphene::chain::vesting_balance_object</scope><name>vesting_balance_object</name></member>
       <member refid="classgraphene_1_1chain_1_1vesting__balance__object_1a132a8aeae6d15ca91bcd6a78966f4919" prot="public" virt="non-virtual"><scope>graphene::chain::vesting_balance_object</scope><name>withdraw</name></member>

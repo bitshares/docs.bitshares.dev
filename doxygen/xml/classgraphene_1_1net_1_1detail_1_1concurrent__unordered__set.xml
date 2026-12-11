@@ -1,5 +1,5 @@
 <?xml version='1.0' encoding='UTF-8' standalone='no'?>
-<doxygen xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="compound.xsd" version="1.8.17">
+<doxygen xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="compound.xsd" version="1.9.8" xml:lang="en-US">
   <compounddef id="classgraphene_1_1net_1_1detail_1_1concurrent__unordered__set" kind="class" language="C++" prot="public">
     <compoundname>graphene::net::detail::concurrent_unordered_set</compoundname>
     <basecompoundref prot="private" virt="non-virtual">std::unordered_set&lt; Key, std::hash&lt; Key &gt;, std::equal_to&lt; Key &gt; &gt;</basecompoundref>
@@ -17,12 +17,13 @@
         <defval>std::equal_to&lt;Key&gt;</defval>
       </param>
     </templateparamlist>
-      <sectiondef kind="user-defined">
-      <memberdef kind="function" id="classgraphene_1_1net_1_1detail_1_1concurrent__unordered__set_1a764661936b80e24649862738c39c0de0" prot="public" static="no" const="no" explicit="no" inline="yes" virt="non-virtual">
+    <sectiondef kind="user-defined">
+      <memberdef kind="function" id="classgraphene_1_1net_1_1detail_1_1concurrent__unordered__set_1ae638d328b585e199ae58839540780cf4" prot="public" static="no" const="no" explicit="no" inline="yes" virt="non-virtual">
         <type>std::pair&lt; typename std::unordered_set&lt; Key, Hash, Pred &gt;::iterator, bool &gt;</type>
-        <definition>std::pair&lt; typename std::unordered_set&lt;Key, Hash, Pred&gt;::iterator, bool&gt; graphene::net::detail::concurrent_unordered_set&lt; Key, Hash, Pred &gt;::emplace</definition>
+        <definition>std::pair&lt; typename std::unordered_set&lt; Key, Hash, Pred &gt;::iterator, bool &gt; graphene::net::detail::concurrent_unordered_set&lt; Key, Hash, Pred &gt;::emplace</definition>
         <argsstring>(Key key)</argsstring>
         <name>emplace</name>
+        <qualifiedname>graphene::net::detail::concurrent_unordered_set::emplace</qualifiedname>
         <param>
           <type>Key</type>
           <declname>key</declname>
@@ -34,13 +35,14 @@
         </detaileddescription>
         <inbodydescription>
         </inbodydescription>
-        <location file="libraries/net/node_impl.hxx" line="79" column="15" bodyfile="libraries/net/node_impl.hxx" bodystart="79" bodyend="83"/>
+        <location file="libraries/net/node_impl.hxx" line="77" column="15" bodyfile="libraries/net/node_impl.hxx" bodystart="77" bodyend="81"/>
       </memberdef>
-      <memberdef kind="function" id="classgraphene_1_1net_1_1detail_1_1concurrent__unordered__set_1a505b387d3d14c9d759b26c5246fc5a00" prot="public" static="no" const="no" explicit="no" inline="yes" virt="non-virtual">
+      <memberdef kind="function" id="classgraphene_1_1net_1_1detail_1_1concurrent__unordered__set_1ace8d7e056c10f6d19d6b493ba69e9e18" prot="public" static="no" const="no" explicit="no" inline="yes" virt="non-virtual">
         <type>std::pair&lt; typename std::unordered_set&lt; Key, Hash, Pred &gt;::iterator, bool &gt;</type>
-        <definition>std::pair&lt; typename std::unordered_set&lt;Key, Hash, Pred&gt;::iterator, bool&gt; graphene::net::detail::concurrent_unordered_set&lt; Key, Hash, Pred &gt;::insert</definition>
+        <definition>std::pair&lt; typename std::unordered_set&lt; Key, Hash, Pred &gt;::iterator, bool &gt; graphene::net::detail::concurrent_unordered_set&lt; Key, Hash, Pred &gt;::insert</definition>
         <argsstring>(const Key &amp;val)</argsstring>
         <name>insert</name>
+        <qualifiedname>graphene::net::detail::concurrent_unordered_set::insert</qualifiedname>
         <param>
           <type>const Key &amp;</type>
           <declname>val</declname>
@@ -51,15 +53,16 @@
         </detaileddescription>
         <inbodydescription>
         </inbodydescription>
-        <location file="libraries/net/node_impl.hxx" line="84" column="15" bodyfile="libraries/net/node_impl.hxx" bodystart="84" bodyend="88"/>
+        <location file="libraries/net/node_impl.hxx" line="82" column="15" bodyfile="libraries/net/node_impl.hxx" bodystart="82" bodyend="86"/>
       </memberdef>
-      </sectiondef>
-      <sectiondef kind="user-defined">
+    </sectiondef>
+    <sectiondef kind="user-defined">
       <memberdef kind="function" id="classgraphene_1_1net_1_1detail_1_1concurrent__unordered__set_1a4c4c9c35c51e2e2caa8f83c9206bb6d5" prot="public" static="no" const="yes" explicit="no" inline="yes" virt="non-virtual">
         <type>size_t</type>
         <definition>size_t graphene::net::detail::concurrent_unordered_set&lt; Key, Hash, Pred &gt;::size</definition>
         <argsstring>() const</argsstring>
         <name>size</name>
+        <qualifiedname>graphene::net::detail::concurrent_unordered_set::size</qualifiedname>
         <briefdescription>
         </briefdescription>
         <detaileddescription>
@@ -67,28 +70,30 @@
         </detaileddescription>
         <inbodydescription>
         </inbodydescription>
-        <location file="libraries/net/node_impl.hxx" line="92" column="11" bodyfile="libraries/net/node_impl.hxx" bodystart="92" bodyend="96"/>
+        <location file="libraries/net/node_impl.hxx" line="90" column="11" bodyfile="libraries/net/node_impl.hxx" bodystart="90" bodyend="94"/>
       </memberdef>
       <memberdef kind="function" id="classgraphene_1_1net_1_1detail_1_1concurrent__unordered__set_1ae1ca0b55b21d5994e184db6bea9a30a1" prot="public" static="no" const="yes" explicit="no" inline="yes" noexcept="yes" virt="non-virtual">
         <type>bool</type>
         <definition>bool graphene::net::detail::concurrent_unordered_set&lt; Key, Hash, Pred &gt;::empty</definition>
         <argsstring>() const noexcept</argsstring>
         <name>empty</name>
+        <qualifiedname>graphene::net::detail::concurrent_unordered_set::empty</qualifiedname>
         <briefdescription>
         </briefdescription>
         <detaileddescription>
         </detaileddescription>
         <inbodydescription>
         </inbodydescription>
-        <location file="libraries/net/node_impl.hxx" line="97" column="9" bodyfile="libraries/net/node_impl.hxx" bodystart="97" bodyend="101"/>
+        <location file="libraries/net/node_impl.hxx" line="95" column="9" bodyfile="libraries/net/node_impl.hxx" bodystart="95" bodyend="99"/>
       </memberdef>
-      </sectiondef>
-      <sectiondef kind="user-defined">
+    </sectiondef>
+    <sectiondef kind="user-defined">
       <memberdef kind="function" id="classgraphene_1_1net_1_1detail_1_1concurrent__unordered__set_1afa3ade3b60effcec2222e1ebbe0317e6" prot="public" static="no" const="no" explicit="no" inline="yes" noexcept="yes" virt="non-virtual">
         <type>void</type>
         <definition>void graphene::net::detail::concurrent_unordered_set&lt; Key, Hash, Pred &gt;::clear</definition>
         <argsstring>() noexcept</argsstring>
         <name>clear</name>
+        <qualifiedname>graphene::net::detail::concurrent_unordered_set::clear</qualifiedname>
         <briefdescription>
         </briefdescription>
         <detaileddescription>
@@ -96,13 +101,14 @@
         </detaileddescription>
         <inbodydescription>
         </inbodydescription>
-        <location file="libraries/net/node_impl.hxx" line="105" column="9" bodyfile="libraries/net/node_impl.hxx" bodystart="105" bodyend="109"/>
+        <location file="libraries/net/node_impl.hxx" line="103" column="9" bodyfile="libraries/net/node_impl.hxx" bodystart="103" bodyend="107"/>
       </memberdef>
-      <memberdef kind="function" id="classgraphene_1_1net_1_1detail_1_1concurrent__unordered__set_1aeb6ef607525ea70e6fea08a131d01622" prot="public" static="no" const="no" explicit="no" inline="yes" virt="non-virtual">
+      <memberdef kind="function" id="classgraphene_1_1net_1_1detail_1_1concurrent__unordered__set_1a1059781cd2ce373c7ae6a6a1c3ba5342" prot="public" static="no" const="no" explicit="no" inline="yes" virt="non-virtual">
         <type>std::unordered_set&lt; Key, Hash, Pred &gt;::iterator</type>
-        <definition>std::unordered_set&lt;Key, Hash, Pred&gt;::iterator graphene::net::detail::concurrent_unordered_set&lt; Key, Hash, Pred &gt;::erase</definition>
+        <definition>std::unordered_set&lt; Key, Hash, Pred &gt;::iterator graphene::net::detail::concurrent_unordered_set&lt; Key, Hash, Pred &gt;::erase</definition>
         <argsstring>(typename std::unordered_set&lt; Key, Hash, Pred &gt;::const_iterator itr)</argsstring>
         <name>erase</name>
+        <qualifiedname>graphene::net::detail::concurrent_unordered_set::erase</qualifiedname>
         <param>
           <type>typename std::unordered_set&lt; Key, Hash, Pred &gt;::const_iterator</type>
           <declname>itr</declname>
@@ -113,13 +119,14 @@
         </detaileddescription>
         <inbodydescription>
         </inbodydescription>
-        <location file="libraries/net/node_impl.hxx" line="110" column="43" bodyfile="libraries/net/node_impl.hxx" bodystart="110" bodyend="115"/>
+        <location file="libraries/net/node_impl.hxx" line="108" column="43" bodyfile="libraries/net/node_impl.hxx" bodystart="108" bodyend="113"/>
       </memberdef>
       <memberdef kind="function" id="classgraphene_1_1net_1_1detail_1_1concurrent__unordered__set_1a51e53473fda3fb57acc7927c332fdfb9" prot="public" static="no" const="no" explicit="no" inline="yes" virt="non-virtual">
         <type>size_t</type>
         <definition>size_t graphene::net::detail::concurrent_unordered_set&lt; Key, Hash, Pred &gt;::erase</definition>
         <argsstring>(const Key &amp;key)</argsstring>
         <name>erase</name>
+        <qualifiedname>graphene::net::detail::concurrent_unordered_set::erase</qualifiedname>
         <param>
           <type>const Key &amp;</type>
           <declname>key</declname>
@@ -130,15 +137,16 @@
         </detaileddescription>
         <inbodydescription>
         </inbodydescription>
-        <location file="libraries/net/node_impl.hxx" line="116" column="11" bodyfile="libraries/net/node_impl.hxx" bodystart="116" bodyend="120"/>
+        <location file="libraries/net/node_impl.hxx" line="114" column="11" bodyfile="libraries/net/node_impl.hxx" bodystart="114" bodyend="118"/>
       </memberdef>
-      </sectiondef>
-      <sectiondef kind="user-defined">
+    </sectiondef>
+    <sectiondef kind="user-defined">
       <memberdef kind="function" id="classgraphene_1_1net_1_1detail_1_1concurrent__unordered__set_1aba8aefe79e31c2c2a649ace60f0bcd93" prot="public" static="no" const="no" explicit="no" inline="yes" noexcept="yes" virt="non-virtual">
         <type>void</type>
         <definition>void graphene::net::detail::concurrent_unordered_set&lt; Key, Hash, Pred &gt;::swap</definition>
         <argsstring>(typename std::unordered_set&lt; Key, Hash, Pred &gt; &amp;other) noexcept</argsstring>
         <name>swap</name>
+        <qualifiedname>graphene::net::detail::concurrent_unordered_set::swap</qualifiedname>
         <param>
           <type>typename std::unordered_set&lt; Key, Hash, Pred &gt; &amp;</type>
           <declname>other</declname>
@@ -150,15 +158,16 @@
         </detaileddescription>
         <inbodydescription>
         </inbodydescription>
-        <location file="libraries/net/node_impl.hxx" line="124" column="9" bodyfile="libraries/net/node_impl.hxx" bodystart="124" bodyend="128"/>
+        <location file="libraries/net/node_impl.hxx" line="122" column="9" bodyfile="libraries/net/node_impl.hxx" bodystart="122" bodyend="126"/>
       </memberdef>
-      </sectiondef>
-      <sectiondef kind="user-defined">
-      <memberdef kind="function" id="classgraphene_1_1net_1_1detail_1_1concurrent__unordered__set_1a1630ae81e3d1a6942544effb4c78fead" prot="public" static="no" const="no" explicit="no" inline="yes" noexcept="yes" virt="non-virtual">
+    </sectiondef>
+    <sectiondef kind="user-defined">
+      <memberdef kind="function" id="classgraphene_1_1net_1_1detail_1_1concurrent__unordered__set_1a5976bf6c1ee8fcf7793a126f5323a6f6" prot="public" static="no" const="no" explicit="no" inline="yes" noexcept="yes" virt="non-virtual">
         <type>std::unordered_set&lt; Key, Hash, Pred &gt;::iterator</type>
-        <definition>std::unordered_set&lt;Key, Hash, Pred&gt;::iterator graphene::net::detail::concurrent_unordered_set&lt; Key, Hash, Pred &gt;::begin</definition>
+        <definition>std::unordered_set&lt; Key, Hash, Pred &gt;::iterator graphene::net::detail::concurrent_unordered_set&lt; Key, Hash, Pred &gt;::begin</definition>
         <argsstring>() noexcept</argsstring>
         <name>begin</name>
+        <qualifiedname>graphene::net::detail::concurrent_unordered_set::begin</qualifiedname>
         <briefdescription>
         </briefdescription>
         <detaileddescription>
@@ -166,26 +175,28 @@
         </detaileddescription>
         <inbodydescription>
         </inbodydescription>
-        <location file="libraries/net/node_impl.hxx" line="132" column="43" bodyfile="libraries/net/node_impl.hxx" bodystart="132" bodyend="136"/>
+        <location file="libraries/net/node_impl.hxx" line="130" column="43" bodyfile="libraries/net/node_impl.hxx" bodystart="130" bodyend="134"/>
       </memberdef>
-      <memberdef kind="function" id="classgraphene_1_1net_1_1detail_1_1concurrent__unordered__set_1aa390cbb6e754286921189d0e6b799397" prot="public" static="no" const="yes" explicit="no" inline="yes" noexcept="yes" virt="non-virtual">
+      <memberdef kind="function" id="classgraphene_1_1net_1_1detail_1_1concurrent__unordered__set_1aea263e9d0dee8bfd7bb4f7e7269f8420" prot="public" static="no" const="yes" explicit="no" inline="yes" noexcept="yes" virt="non-virtual">
         <type>std::unordered_set&lt; Key, Hash, Pred &gt;::const_iterator</type>
-        <definition>std::unordered_set&lt;Key, Hash, Pred&gt;::const_iterator graphene::net::detail::concurrent_unordered_set&lt; Key, Hash, Pred &gt;::begin</definition>
+        <definition>std::unordered_set&lt; Key, Hash, Pred &gt;::const_iterator graphene::net::detail::concurrent_unordered_set&lt; Key, Hash, Pred &gt;::begin</definition>
         <argsstring>() const noexcept</argsstring>
         <name>begin</name>
+        <qualifiedname>graphene::net::detail::concurrent_unordered_set::begin</qualifiedname>
         <briefdescription>
         </briefdescription>
         <detaileddescription>
         </detaileddescription>
         <inbodydescription>
         </inbodydescription>
-        <location file="libraries/net/node_impl.hxx" line="137" column="49" bodyfile="libraries/net/node_impl.hxx" bodystart="137" bodyend="141"/>
+        <location file="libraries/net/node_impl.hxx" line="135" column="49" bodyfile="libraries/net/node_impl.hxx" bodystart="135" bodyend="139"/>
       </memberdef>
-      <memberdef kind="function" id="classgraphene_1_1net_1_1detail_1_1concurrent__unordered__set_1af47fd03f532a485a2b0ddd2b82877b73" prot="public" static="no" const="no" explicit="no" inline="yes" virt="non-virtual">
+      <memberdef kind="function" id="classgraphene_1_1net_1_1detail_1_1concurrent__unordered__set_1a86e97df1419dac94fbd815d1b9949401" prot="public" static="no" const="no" explicit="no" inline="yes" virt="non-virtual">
         <type>std::unordered_set&lt; Key, Hash, Pred &gt;::local_iterator</type>
-        <definition>std::unordered_set&lt;Key, Hash, Pred&gt;::local_iterator graphene::net::detail::concurrent_unordered_set&lt; Key, Hash, Pred &gt;::begin</definition>
+        <definition>std::unordered_set&lt; Key, Hash, Pred &gt;::local_iterator graphene::net::detail::concurrent_unordered_set&lt; Key, Hash, Pred &gt;::begin</definition>
         <argsstring>(size_t n)</argsstring>
         <name>begin</name>
+        <qualifiedname>graphene::net::detail::concurrent_unordered_set::begin</qualifiedname>
         <param>
           <type>size_t</type>
           <declname>n</declname>
@@ -196,13 +207,14 @@
         </detaileddescription>
         <inbodydescription>
         </inbodydescription>
-        <location file="libraries/net/node_impl.hxx" line="142" column="49" bodyfile="libraries/net/node_impl.hxx" bodystart="142" bodyend="146"/>
+        <location file="libraries/net/node_impl.hxx" line="140" column="49" bodyfile="libraries/net/node_impl.hxx" bodystart="140" bodyend="144"/>
       </memberdef>
-      <memberdef kind="function" id="classgraphene_1_1net_1_1detail_1_1concurrent__unordered__set_1a74b1c84746570ea7ccf6e1e402da9254" prot="public" static="no" const="yes" explicit="no" inline="yes" virt="non-virtual">
+      <memberdef kind="function" id="classgraphene_1_1net_1_1detail_1_1concurrent__unordered__set_1af257cf53300549806669629e019ae87f" prot="public" static="no" const="yes" explicit="no" inline="yes" virt="non-virtual">
         <type>std::unordered_set&lt; Key, Hash, Pred &gt;::const_local_iterator</type>
-        <definition>std::unordered_set&lt;Key, Hash, Pred&gt;::const_local_iterator graphene::net::detail::concurrent_unordered_set&lt; Key, Hash, Pred &gt;::begin</definition>
+        <definition>std::unordered_set&lt; Key, Hash, Pred &gt;::const_local_iterator graphene::net::detail::concurrent_unordered_set&lt; Key, Hash, Pred &gt;::begin</definition>
         <argsstring>(size_t n) const</argsstring>
         <name>begin</name>
+        <qualifiedname>graphene::net::detail::concurrent_unordered_set::begin</qualifiedname>
         <param>
           <type>size_t</type>
           <declname>n</declname>
@@ -213,39 +225,42 @@
         </detaileddescription>
         <inbodydescription>
         </inbodydescription>
-        <location file="libraries/net/node_impl.hxx" line="147" column="55" bodyfile="libraries/net/node_impl.hxx" bodystart="147" bodyend="151"/>
+        <location file="libraries/net/node_impl.hxx" line="145" column="55" bodyfile="libraries/net/node_impl.hxx" bodystart="145" bodyend="149"/>
       </memberdef>
-      <memberdef kind="function" id="classgraphene_1_1net_1_1detail_1_1concurrent__unordered__set_1aa91dc409366865c5bf97369eb3120f68" prot="public" static="no" const="no" explicit="no" inline="yes" noexcept="yes" virt="non-virtual">
+      <memberdef kind="function" id="classgraphene_1_1net_1_1detail_1_1concurrent__unordered__set_1abaad25528303f6f14d7116120a2b0861" prot="public" static="no" const="no" explicit="no" inline="yes" noexcept="yes" virt="non-virtual">
         <type>std::unordered_set&lt; Key, Hash, Pred &gt;::iterator</type>
-        <definition>std::unordered_set&lt;Key, Hash, Pred&gt;::iterator graphene::net::detail::concurrent_unordered_set&lt; Key, Hash, Pred &gt;::end</definition>
+        <definition>std::unordered_set&lt; Key, Hash, Pred &gt;::iterator graphene::net::detail::concurrent_unordered_set&lt; Key, Hash, Pred &gt;::end</definition>
         <argsstring>() noexcept</argsstring>
         <name>end</name>
+        <qualifiedname>graphene::net::detail::concurrent_unordered_set::end</qualifiedname>
         <briefdescription>
         </briefdescription>
         <detaileddescription>
         </detaileddescription>
         <inbodydescription>
         </inbodydescription>
-        <location file="libraries/net/node_impl.hxx" line="152" column="43" bodyfile="libraries/net/node_impl.hxx" bodystart="152" bodyend="156"/>
+        <location file="libraries/net/node_impl.hxx" line="150" column="43" bodyfile="libraries/net/node_impl.hxx" bodystart="150" bodyend="154"/>
       </memberdef>
-      <memberdef kind="function" id="classgraphene_1_1net_1_1detail_1_1concurrent__unordered__set_1a0a06da0c50e88c4269bb447db8a8ca81" prot="public" static="no" const="yes" explicit="no" inline="yes" noexcept="yes" virt="non-virtual">
+      <memberdef kind="function" id="classgraphene_1_1net_1_1detail_1_1concurrent__unordered__set_1a58202ca69b363fe9f8aa718b07eaf4f5" prot="public" static="no" const="yes" explicit="no" inline="yes" noexcept="yes" virt="non-virtual">
         <type>std::unordered_set&lt; Key, Hash, Pred &gt;::const_iterator</type>
-        <definition>std::unordered_set&lt;Key, Hash, Pred&gt;::const_iterator graphene::net::detail::concurrent_unordered_set&lt; Key, Hash, Pred &gt;::end</definition>
+        <definition>std::unordered_set&lt; Key, Hash, Pred &gt;::const_iterator graphene::net::detail::concurrent_unordered_set&lt; Key, Hash, Pred &gt;::end</definition>
         <argsstring>() const noexcept</argsstring>
         <name>end</name>
+        <qualifiedname>graphene::net::detail::concurrent_unordered_set::end</qualifiedname>
         <briefdescription>
         </briefdescription>
         <detaileddescription>
         </detaileddescription>
         <inbodydescription>
         </inbodydescription>
-        <location file="libraries/net/node_impl.hxx" line="157" column="49" bodyfile="libraries/net/node_impl.hxx" bodystart="157" bodyend="161"/>
+        <location file="libraries/net/node_impl.hxx" line="155" column="49" bodyfile="libraries/net/node_impl.hxx" bodystart="155" bodyend="159"/>
       </memberdef>
-      <memberdef kind="function" id="classgraphene_1_1net_1_1detail_1_1concurrent__unordered__set_1af4c5b1f54de3b8b65af5d6711ff8a143" prot="public" static="no" const="no" explicit="no" inline="yes" virt="non-virtual">
+      <memberdef kind="function" id="classgraphene_1_1net_1_1detail_1_1concurrent__unordered__set_1a4a10875980e77012a5eb8eefb424ddfc" prot="public" static="no" const="no" explicit="no" inline="yes" virt="non-virtual">
         <type>std::unordered_set&lt; Key, Hash, Pred &gt;::local_iterator</type>
-        <definition>std::unordered_set&lt;Key, Hash, Pred&gt;::local_iterator graphene::net::detail::concurrent_unordered_set&lt; Key, Hash, Pred &gt;::end</definition>
+        <definition>std::unordered_set&lt; Key, Hash, Pred &gt;::local_iterator graphene::net::detail::concurrent_unordered_set&lt; Key, Hash, Pred &gt;::end</definition>
         <argsstring>(size_t n)</argsstring>
         <name>end</name>
+        <qualifiedname>graphene::net::detail::concurrent_unordered_set::end</qualifiedname>
         <param>
           <type>size_t</type>
           <declname>n</declname>
@@ -256,13 +271,14 @@
         </detaileddescription>
         <inbodydescription>
         </inbodydescription>
-        <location file="libraries/net/node_impl.hxx" line="162" column="49" bodyfile="libraries/net/node_impl.hxx" bodystart="162" bodyend="166"/>
+        <location file="libraries/net/node_impl.hxx" line="160" column="49" bodyfile="libraries/net/node_impl.hxx" bodystart="160" bodyend="164"/>
       </memberdef>
-      <memberdef kind="function" id="classgraphene_1_1net_1_1detail_1_1concurrent__unordered__set_1a8b3db18e4fc573a2ffe29e618a8cfbac" prot="public" static="no" const="yes" explicit="no" inline="yes" virt="non-virtual">
+      <memberdef kind="function" id="classgraphene_1_1net_1_1detail_1_1concurrent__unordered__set_1a43d527d581bd71ee4d5a5844926c420d" prot="public" static="no" const="yes" explicit="no" inline="yes" virt="non-virtual">
         <type>std::unordered_set&lt; Key, Hash, Pred &gt;::const_local_iterator</type>
-        <definition>std::unordered_set&lt;Key, Hash, Pred&gt;::const_local_iterator graphene::net::detail::concurrent_unordered_set&lt; Key, Hash, Pred &gt;::end</definition>
+        <definition>std::unordered_set&lt; Key, Hash, Pred &gt;::const_local_iterator graphene::net::detail::concurrent_unordered_set&lt; Key, Hash, Pred &gt;::end</definition>
         <argsstring>(size_t n) const</argsstring>
         <name>end</name>
+        <qualifiedname>graphene::net::detail::concurrent_unordered_set::end</qualifiedname>
         <param>
           <type>size_t</type>
           <declname>n</declname>
@@ -273,30 +289,32 @@
         </detaileddescription>
         <inbodydescription>
         </inbodydescription>
-        <location file="libraries/net/node_impl.hxx" line="167" column="55" bodyfile="libraries/net/node_impl.hxx" bodystart="167" bodyend="171"/>
+        <location file="libraries/net/node_impl.hxx" line="165" column="55" bodyfile="libraries/net/node_impl.hxx" bodystart="165" bodyend="169"/>
       </memberdef>
-      </sectiondef>
-      <sectiondef kind="private-attrib">
+    </sectiondef>
+    <sectiondef kind="private-attrib">
       <memberdef kind="variable" id="classgraphene_1_1net_1_1detail_1_1concurrent__unordered__set_1aa85547714531770f0a74e3834fce8374" prot="private" static="no" mutable="yes">
         <type><ref refid="classfc_1_1mutex" kindref="compound">fc::mutex</ref></type>
         <definition>fc::mutex graphene::net::detail::concurrent_unordered_set&lt; Key, Hash, Pred &gt;::mux</definition>
         <argsstring></argsstring>
         <name>mux</name>
+        <qualifiedname>graphene::net::detail::concurrent_unordered_set::mux</qualifiedname>
         <briefdescription>
         </briefdescription>
         <detaileddescription>
         </detaileddescription>
         <inbodydescription>
         </inbodydescription>
-        <location file="libraries/net/node_impl.hxx" line="71" column="22" bodyfile="libraries/net/node_impl.hxx" bodystart="71" bodyend="-1"/>
+        <location file="libraries/net/node_impl.hxx" line="69" column="22" bodyfile="libraries/net/node_impl.hxx" bodystart="69" bodyend="-1"/>
       </memberdef>
-      </sectiondef>
-      <sectiondef kind="public-func">
-      <memberdef kind="function" id="classgraphene_1_1net_1_1detail_1_1concurrent__unordered__set_1aaa10202ae400b4fc1096f3e7c8c5e307" prot="public" static="no" const="yes" explicit="no" inline="yes" virt="non-virtual">
+    </sectiondef>
+    <sectiondef kind="public-func">
+      <memberdef kind="function" id="classgraphene_1_1net_1_1detail_1_1concurrent__unordered__set_1a28cc8115e5f32bfe7b1e39ac684eca19" prot="public" static="no" const="yes" explicit="no" inline="yes" virt="non-virtual">
         <type><ref refid="classfc_1_1mutex" kindref="compound">fc::mutex</ref> &amp;</type>
-        <definition>fc::mutex&amp; graphene::net::detail::concurrent_unordered_set&lt; Key, Hash, Pred &gt;::get_mutex</definition>
+        <definition>fc::mutex &amp; graphene::net::detail::concurrent_unordered_set&lt; Key, Hash, Pred &gt;::get_mutex</definition>
         <argsstring>() const</argsstring>
         <name>get_mutex</name>
+        <qualifiedname>graphene::net::detail::concurrent_unordered_set::get_mutex</qualifiedname>
         <briefdescription>
 <para>Iterations require a lock. This exposes the mutex. Use with care (i.e. lock_guard) </para>
         </briefdescription>
@@ -304,13 +322,14 @@
         </detaileddescription>
         <inbodydescription>
         </inbodydescription>
-        <location file="libraries/net/node_impl.hxx" line="75" column="14" bodyfile="libraries/net/node_impl.hxx" bodystart="75" bodyend="75"/>
+        <location file="libraries/net/node_impl.hxx" line="73" column="14" bodyfile="libraries/net/node_impl.hxx" bodystart="73" bodyend="73"/>
       </memberdef>
-      <memberdef kind="function" id="classgraphene_1_1net_1_1detail_1_1concurrent__unordered__set_1a101ef4148815748060b51cdb5b5b4ae6" prot="public" static="no" const="no" explicit="no" inline="yes" virt="non-virtual">
+      <memberdef kind="function" id="classgraphene_1_1net_1_1detail_1_1concurrent__unordered__set_1ae03bcd81bd6f672b3b77548649e25a41" prot="public" static="no" const="no" explicit="no" inline="yes" virt="non-virtual">
         <type>std::unordered_set&lt; Key, Hash, Pred &gt;::const_iterator</type>
-        <definition>std::unordered_set&lt;Key, Hash, Pred&gt;::const_iterator graphene::net::detail::concurrent_unordered_set&lt; Key, Hash, Pred &gt;::find</definition>
+        <definition>std::unordered_set&lt; Key, Hash, Pred &gt;::const_iterator graphene::net::detail::concurrent_unordered_set&lt; Key, Hash, Pred &gt;::find</definition>
         <argsstring>(Key key)</argsstring>
         <name>find</name>
+        <qualifiedname>graphene::net::detail::concurrent_unordered_set::find</qualifiedname>
         <param>
           <type>Key</type>
           <declname>key</declname>
@@ -322,53 +341,53 @@
         </detaileddescription>
         <inbodydescription>
         </inbodydescription>
-        <location file="libraries/net/node_impl.hxx" line="174" column="49" bodyfile="libraries/net/node_impl.hxx" bodystart="174" bodyend="178"/>
+        <location file="libraries/net/node_impl.hxx" line="172" column="49" bodyfile="libraries/net/node_impl.hxx" bodystart="172" bodyend="176"/>
       </memberdef>
-      </sectiondef>
+    </sectiondef>
     <briefdescription>
     </briefdescription>
     <detaileddescription>
     </detaileddescription>
     <inheritancegraph>
-      <node id="2">
-        <label>std::unordered_set&lt; Key, std::hash&lt; Key &gt;, std::equal_to&lt; Key &gt; &gt;</label>
-      </node>
       <node id="1">
         <label>graphene::net::detail::concurrent_unordered_set&lt; Key, Hash, Pred &gt;</label>
         <link refid="classgraphene_1_1net_1_1detail_1_1concurrent__unordered__set"/>
         <childnode refid="2" relation="private-inheritance">
         </childnode>
+      </node>
+      <node id="2">
+        <label>std::unordered_set&lt; Key, std::hash&lt; Key &gt;, std::equal_to&lt; Key &gt; &gt;</label>
       </node>
     </inheritancegraph>
     <collaborationgraph>
-      <node id="2">
-        <label>std::unordered_set&lt; Key, std::hash&lt; Key &gt;, std::equal_to&lt; Key &gt; &gt;</label>
-      </node>
       <node id="1">
         <label>graphene::net::detail::concurrent_unordered_set&lt; Key, Hash, Pred &gt;</label>
         <link refid="classgraphene_1_1net_1_1detail_1_1concurrent__unordered__set"/>
         <childnode refid="2" relation="private-inheritance">
         </childnode>
       </node>
+      <node id="2">
+        <label>std::unordered_set&lt; Key, std::hash&lt; Key &gt;, std::equal_to&lt; Key &gt; &gt;</label>
+      </node>
     </collaborationgraph>
-    <location file="libraries/net/node_impl.hxx" line="67" column="1" bodyfile="libraries/net/node_impl.hxx" bodystart="66" bodyend="177"/>
+    <location file="libraries/net/node_impl.hxx" line="66" column="1" bodyfile="libraries/net/node_impl.hxx" bodystart="67" bodyend="177"/>
     <listofallmembers>
-      <member refid="classgraphene_1_1net_1_1detail_1_1concurrent__unordered__set_1a1630ae81e3d1a6942544effb4c78fead" prot="public" virt="non-virtual"><scope>graphene::net::detail::concurrent_unordered_set</scope><name>begin</name></member>
-      <member refid="classgraphene_1_1net_1_1detail_1_1concurrent__unordered__set_1aa390cbb6e754286921189d0e6b799397" prot="public" virt="non-virtual"><scope>graphene::net::detail::concurrent_unordered_set</scope><name>begin</name></member>
-      <member refid="classgraphene_1_1net_1_1detail_1_1concurrent__unordered__set_1af47fd03f532a485a2b0ddd2b82877b73" prot="public" virt="non-virtual"><scope>graphene::net::detail::concurrent_unordered_set</scope><name>begin</name></member>
-      <member refid="classgraphene_1_1net_1_1detail_1_1concurrent__unordered__set_1a74b1c84746570ea7ccf6e1e402da9254" prot="public" virt="non-virtual"><scope>graphene::net::detail::concurrent_unordered_set</scope><name>begin</name></member>
+      <member refid="classgraphene_1_1net_1_1detail_1_1concurrent__unordered__set_1a5976bf6c1ee8fcf7793a126f5323a6f6" prot="public" virt="non-virtual"><scope>graphene::net::detail::concurrent_unordered_set</scope><name>begin</name></member>
+      <member refid="classgraphene_1_1net_1_1detail_1_1concurrent__unordered__set_1aea263e9d0dee8bfd7bb4f7e7269f8420" prot="public" virt="non-virtual"><scope>graphene::net::detail::concurrent_unordered_set</scope><name>begin</name></member>
+      <member refid="classgraphene_1_1net_1_1detail_1_1concurrent__unordered__set_1a86e97df1419dac94fbd815d1b9949401" prot="public" virt="non-virtual"><scope>graphene::net::detail::concurrent_unordered_set</scope><name>begin</name></member>
+      <member refid="classgraphene_1_1net_1_1detail_1_1concurrent__unordered__set_1af257cf53300549806669629e019ae87f" prot="public" virt="non-virtual"><scope>graphene::net::detail::concurrent_unordered_set</scope><name>begin</name></member>
       <member refid="classgraphene_1_1net_1_1detail_1_1concurrent__unordered__set_1afa3ade3b60effcec2222e1ebbe0317e6" prot="public" virt="non-virtual"><scope>graphene::net::detail::concurrent_unordered_set</scope><name>clear</name></member>
-      <member refid="classgraphene_1_1net_1_1detail_1_1concurrent__unordered__set_1a764661936b80e24649862738c39c0de0" prot="public" virt="non-virtual"><scope>graphene::net::detail::concurrent_unordered_set</scope><name>emplace</name></member>
+      <member refid="classgraphene_1_1net_1_1detail_1_1concurrent__unordered__set_1ae638d328b585e199ae58839540780cf4" prot="public" virt="non-virtual"><scope>graphene::net::detail::concurrent_unordered_set</scope><name>emplace</name></member>
       <member refid="classgraphene_1_1net_1_1detail_1_1concurrent__unordered__set_1ae1ca0b55b21d5994e184db6bea9a30a1" prot="public" virt="non-virtual"><scope>graphene::net::detail::concurrent_unordered_set</scope><name>empty</name></member>
-      <member refid="classgraphene_1_1net_1_1detail_1_1concurrent__unordered__set_1aa91dc409366865c5bf97369eb3120f68" prot="public" virt="non-virtual"><scope>graphene::net::detail::concurrent_unordered_set</scope><name>end</name></member>
-      <member refid="classgraphene_1_1net_1_1detail_1_1concurrent__unordered__set_1a0a06da0c50e88c4269bb447db8a8ca81" prot="public" virt="non-virtual"><scope>graphene::net::detail::concurrent_unordered_set</scope><name>end</name></member>
-      <member refid="classgraphene_1_1net_1_1detail_1_1concurrent__unordered__set_1af4c5b1f54de3b8b65af5d6711ff8a143" prot="public" virt="non-virtual"><scope>graphene::net::detail::concurrent_unordered_set</scope><name>end</name></member>
-      <member refid="classgraphene_1_1net_1_1detail_1_1concurrent__unordered__set_1a8b3db18e4fc573a2ffe29e618a8cfbac" prot="public" virt="non-virtual"><scope>graphene::net::detail::concurrent_unordered_set</scope><name>end</name></member>
-      <member refid="classgraphene_1_1net_1_1detail_1_1concurrent__unordered__set_1aeb6ef607525ea70e6fea08a131d01622" prot="public" virt="non-virtual"><scope>graphene::net::detail::concurrent_unordered_set</scope><name>erase</name></member>
+      <member refid="classgraphene_1_1net_1_1detail_1_1concurrent__unordered__set_1abaad25528303f6f14d7116120a2b0861" prot="public" virt="non-virtual"><scope>graphene::net::detail::concurrent_unordered_set</scope><name>end</name></member>
+      <member refid="classgraphene_1_1net_1_1detail_1_1concurrent__unordered__set_1a58202ca69b363fe9f8aa718b07eaf4f5" prot="public" virt="non-virtual"><scope>graphene::net::detail::concurrent_unordered_set</scope><name>end</name></member>
+      <member refid="classgraphene_1_1net_1_1detail_1_1concurrent__unordered__set_1a4a10875980e77012a5eb8eefb424ddfc" prot="public" virt="non-virtual"><scope>graphene::net::detail::concurrent_unordered_set</scope><name>end</name></member>
+      <member refid="classgraphene_1_1net_1_1detail_1_1concurrent__unordered__set_1a43d527d581bd71ee4d5a5844926c420d" prot="public" virt="non-virtual"><scope>graphene::net::detail::concurrent_unordered_set</scope><name>end</name></member>
+      <member refid="classgraphene_1_1net_1_1detail_1_1concurrent__unordered__set_1a1059781cd2ce373c7ae6a6a1c3ba5342" prot="public" virt="non-virtual"><scope>graphene::net::detail::concurrent_unordered_set</scope><name>erase</name></member>
       <member refid="classgraphene_1_1net_1_1detail_1_1concurrent__unordered__set_1a51e53473fda3fb57acc7927c332fdfb9" prot="public" virt="non-virtual"><scope>graphene::net::detail::concurrent_unordered_set</scope><name>erase</name></member>
-      <member refid="classgraphene_1_1net_1_1detail_1_1concurrent__unordered__set_1a101ef4148815748060b51cdb5b5b4ae6" prot="public" virt="non-virtual"><scope>graphene::net::detail::concurrent_unordered_set</scope><name>find</name></member>
-      <member refid="classgraphene_1_1net_1_1detail_1_1concurrent__unordered__set_1aaa10202ae400b4fc1096f3e7c8c5e307" prot="public" virt="non-virtual"><scope>graphene::net::detail::concurrent_unordered_set</scope><name>get_mutex</name></member>
-      <member refid="classgraphene_1_1net_1_1detail_1_1concurrent__unordered__set_1a505b387d3d14c9d759b26c5246fc5a00" prot="public" virt="non-virtual"><scope>graphene::net::detail::concurrent_unordered_set</scope><name>insert</name></member>
+      <member refid="classgraphene_1_1net_1_1detail_1_1concurrent__unordered__set_1ae03bcd81bd6f672b3b77548649e25a41" prot="public" virt="non-virtual"><scope>graphene::net::detail::concurrent_unordered_set</scope><name>find</name></member>
+      <member refid="classgraphene_1_1net_1_1detail_1_1concurrent__unordered__set_1a28cc8115e5f32bfe7b1e39ac684eca19" prot="public" virt="non-virtual"><scope>graphene::net::detail::concurrent_unordered_set</scope><name>get_mutex</name></member>
+      <member refid="classgraphene_1_1net_1_1detail_1_1concurrent__unordered__set_1ace8d7e056c10f6d19d6b493ba69e9e18" prot="public" virt="non-virtual"><scope>graphene::net::detail::concurrent_unordered_set</scope><name>insert</name></member>
       <member refid="classgraphene_1_1net_1_1detail_1_1concurrent__unordered__set_1aa85547714531770f0a74e3834fce8374" prot="private" virt="non-virtual"><scope>graphene::net::detail::concurrent_unordered_set</scope><name>mux</name></member>
       <member refid="classgraphene_1_1net_1_1detail_1_1concurrent__unordered__set_1a4c4c9c35c51e2e2caa8f83c9206bb6d5" prot="public" virt="non-virtual"><scope>graphene::net::detail::concurrent_unordered_set</scope><name>size</name></member>
       <member refid="classgraphene_1_1net_1_1detail_1_1concurrent__unordered__set_1aba8aefe79e31c2c2a649ace60f0bcd93" prot="public" virt="non-virtual"><scope>graphene::net::detail::concurrent_unordered_set</scope><name>swap</name></member>

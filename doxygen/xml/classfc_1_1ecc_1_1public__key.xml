@@ -1,28 +1,33 @@
 <?xml version='1.0' encoding='UTF-8' standalone='no'?>
-<doxygen xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="compound.xsd" version="1.8.17">
+<doxygen xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="compound.xsd" version="1.9.8" xml:lang="en-US">
   <compounddef id="classfc_1_1ecc_1_1public__key" kind="class" language="C++" prot="public">
     <compoundname>fc::ecc::public_key</compoundname>
     <derivedcompoundref refid="classfc_1_1ecc_1_1extended__public__key" prot="public" virt="non-virtual">fc::ecc::extended_public_key</derivedcompoundref>
     <includes refid="elliptic_8hpp" local="no">elliptic.hpp</includes>
-      <sectiondef kind="friend">
+    <sectiondef kind="friend">
       <memberdef kind="friend" id="classfc_1_1ecc_1_1public__key_1ae1389c6c19ec8630ce31970de2294915" prot="private" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
-        <type>friend class</type>
+        <type>class</type>
         <definition>friend class private_key</definition>
         <argsstring></argsstring>
         <name>private_key</name>
+        <qualifiedname>fc::ecc::public_key::private_key</qualifiedname>
+        <param>
+          <type><ref refid="classfc_1_1ecc_1_1private__key" kindref="compound">private_key</ref></type>
+        </param>
         <briefdescription>
         </briefdescription>
         <detaileddescription>
         </detaileddescription>
         <inbodydescription>
         </inbodydescription>
-        <location file="libraries/fc/include/fc/crypto/elliptic.hpp" line="79" column="11" bodyfile="libraries/fc/include/fc/crypto/elliptic.hpp" bodystart="79" bodyend="-1"/>
+        <location file="libraries/fc/include/fc/crypto/elliptic.hpp" line="79" column="24" bodyfile="libraries/fc/include/fc/crypto/elliptic.hpp" bodystart="79" bodyend="-1"/>
       </memberdef>
       <memberdef kind="friend" id="classfc_1_1ecc_1_1public__key_1a4f2610bdec460bf2b0203684a9599da5" prot="public" static="no" const="no" explicit="no" inline="yes" virt="non-virtual">
-        <type>friend bool</type>
+        <type>bool</type>
         <definition>bool operator==</definition>
         <argsstring>(const public_key &amp;a, const public_key &amp;b)</argsstring>
         <name>operator==</name>
+        <qualifiedname>fc::ecc::public_key::operator==</qualifiedname>
         <param>
           <type>const <ref refid="classfc_1_1ecc_1_1public__key" kindref="compound">public_key</ref> &amp;</type>
           <declname>a</declname>
@@ -40,10 +45,11 @@
         <location file="libraries/fc/include/fc/crypto/elliptic.hpp" line="62" column="31" bodyfile="libraries/fc/include/fc/crypto/elliptic.hpp" bodystart="62" bodyend="65"/>
       </memberdef>
       <memberdef kind="friend" id="classfc_1_1ecc_1_1public__key_1a5faa639eb95ed12c1be5d8ae65c7cb54" prot="public" static="no" const="no" explicit="no" inline="yes" virt="non-virtual">
-        <type>friend bool</type>
+        <type>bool</type>
         <definition>bool operator!=</definition>
         <argsstring>(const public_key &amp;a, const public_key &amp;b)</argsstring>
         <name>operator!=</name>
+        <qualifiedname>fc::ecc::public_key::operator!=</qualifiedname>
         <param>
           <type>const <ref refid="classfc_1_1ecc_1_1public__key" kindref="compound">public_key</ref> &amp;</type>
           <declname>a</declname>
@@ -60,13 +66,14 @@
         </inbodydescription>
         <location file="libraries/fc/include/fc/crypto/elliptic.hpp" line="66" column="31" bodyfile="libraries/fc/include/fc/crypto/elliptic.hpp" bodystart="66" bodyend="69"/>
       </memberdef>
-      </sectiondef>
-      <sectiondef kind="private-attrib">
+    </sectiondef>
+    <sectiondef kind="private-attrib">
       <memberdef kind="variable" id="classfc_1_1ecc_1_1public__key_1a1df849a787f93cceef0d23222fdd4482" prot="private" static="no" mutable="no">
         <type><ref refid="classfc_1_1fwd" kindref="compound">fc::fwd</ref>&lt; <ref refid="classfc_1_1ecc_1_1detail_1_1public__key__impl" kindref="compound">detail::public_key_impl</ref>, 33 &gt;</type>
         <definition>fc::fwd&lt;detail::public_key_impl,33&gt; fc::ecc::public_key::my</definition>
         <argsstring></argsstring>
         <name>my</name>
+        <qualifiedname>fc::ecc::public_key::my</qualifiedname>
         <briefdescription>
         </briefdescription>
         <detaileddescription>
@@ -75,26 +82,28 @@
         </inbodydescription>
         <location file="libraries/fc/include/fc/crypto/elliptic.hpp" line="82" column="19" bodyfile="libraries/fc/include/fc/crypto/elliptic.hpp" bodystart="82" bodyend="-1"/>
       </memberdef>
-      </sectiondef>
-      <sectiondef kind="public-func">
+    </sectiondef>
+    <sectiondef kind="public-func">
       <memberdef kind="function" id="classfc_1_1ecc_1_1public__key_1a36809db96f0dd7c702da3d80d512a24c" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
         <type></type>
         <definition>fc::ecc::public_key::public_key</definition>
         <argsstring>()</argsstring>
         <name>public_key</name>
+        <qualifiedname>fc::ecc::public_key::public_key</qualifiedname>
         <briefdescription>
         </briefdescription>
         <detaileddescription>
         </detaileddescription>
         <inbodydescription>
         </inbodydescription>
-        <location file="libraries/fc/include/fc/crypto/elliptic.hpp" line="38" column="12" bodyfile="libraries/fc/src/crypto/elliptic_secp256k1.cpp" bodystart="77" bodyend="77"/>
+        <location file="libraries/fc/include/fc/crypto/elliptic.hpp" line="38" column="12" bodyfile="libraries/fc/src/crypto/elliptic_secp256k1.cpp" bodystart="94" bodyend="94"/>
       </memberdef>
       <memberdef kind="function" id="classfc_1_1ecc_1_1public__key_1ae8fa92fd81301f57adccdbfa307c05b6" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
         <type></type>
         <definition>fc::ecc::public_key::public_key</definition>
         <argsstring>(const public_key &amp;k)</argsstring>
         <name>public_key</name>
+        <qualifiedname>fc::ecc::public_key::public_key</qualifiedname>
         <param>
           <type>const <ref refid="classfc_1_1ecc_1_1public__key" kindref="compound">public_key</ref> &amp;</type>
           <declname>k</declname>
@@ -105,52 +114,56 @@
         </detaileddescription>
         <inbodydescription>
         </inbodydescription>
-        <location file="libraries/fc/include/fc/crypto/elliptic.hpp" line="39" column="12" bodyfile="libraries/fc/src/crypto/elliptic_secp256k1.cpp" bodystart="79" bodyend="79"/>
+        <location file="libraries/fc/include/fc/crypto/elliptic.hpp" line="39" column="12" bodyfile="libraries/fc/src/crypto/elliptic_secp256k1.cpp" bodystart="96" bodyend="96"/>
       </memberdef>
       <memberdef kind="function" id="classfc_1_1ecc_1_1public__key_1a66dc1c404c6ff1d91d49eecf2e53a501" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
         <type></type>
         <definition>fc::ecc::public_key::~public_key</definition>
         <argsstring>()</argsstring>
         <name>~public_key</name>
+        <qualifiedname>fc::ecc::public_key::~public_key</qualifiedname>
         <briefdescription>
         </briefdescription>
         <detaileddescription>
         </detaileddescription>
         <inbodydescription>
         </inbodydescription>
-        <location file="libraries/fc/include/fc/crypto/elliptic.hpp" line="40" column="12" bodyfile="libraries/fc/src/crypto/elliptic_secp256k1.cpp" bodystart="83" bodyend="83"/>
+        <location file="libraries/fc/include/fc/crypto/elliptic.hpp" line="40" column="12" bodyfile="libraries/fc/src/crypto/elliptic_secp256k1.cpp" bodystart="100" bodyend="100"/>
       </memberdef>
       <memberdef kind="function" id="classfc_1_1ecc_1_1public__key_1a066502d87da28f82ccc3c6942491cd48" prot="public" static="no" const="yes" explicit="no" inline="no" virt="non-virtual">
         <type><ref refid="namespacefc_1_1ecc_1a050b3233b3000ad6098af37f768aae7a" kindref="member">public_key_data</ref></type>
         <definition>public_key_data fc::ecc::public_key::serialize</definition>
         <argsstring>() const</argsstring>
         <name>serialize</name>
+        <qualifiedname>fc::ecc::public_key::serialize</qualifiedname>
         <briefdescription>
         </briefdescription>
         <detaileddescription>
         </detaileddescription>
         <inbodydescription>
         </inbodydescription>
-        <location file="libraries/fc/include/fc/crypto/elliptic.hpp" line="41" column="28" bodyfile="libraries/fc/src/crypto/elliptic_secp256k1.cpp" bodystart="118" bodyend="122"/>
+        <location file="libraries/fc/include/fc/crypto/elliptic.hpp" line="41" column="28" bodyfile="libraries/fc/src/crypto/elliptic_secp256k1.cpp" bodystart="135" bodyend="139"/>
       </memberdef>
       <memberdef kind="function" id="classfc_1_1ecc_1_1public__key_1ad66e70893ee796b7553b9c430dfc9b01" prot="public" static="no" const="yes" explicit="no" inline="no" virt="non-virtual">
         <type><ref refid="namespacefc_1_1ecc_1a8d57c2b874d06c2f9e82f5161fdba5ca" kindref="member">public_key_point_data</ref></type>
         <definition>public_key_point_data fc::ecc::public_key::serialize_ecc_point</definition>
         <argsstring>() const</argsstring>
         <name>serialize_ecc_point</name>
+        <qualifiedname>fc::ecc::public_key::serialize_ecc_point</qualifiedname>
         <briefdescription>
         </briefdescription>
         <detaileddescription>
         </detaileddescription>
         <inbodydescription>
         </inbodydescription>
-        <location file="libraries/fc/include/fc/crypto/elliptic.hpp" line="42" column="34" bodyfile="libraries/fc/src/crypto/elliptic_secp256k1.cpp" bodystart="124" bodyend="133"/>
+        <location file="libraries/fc/include/fc/crypto/elliptic.hpp" line="42" column="34" bodyfile="libraries/fc/src/crypto/elliptic_secp256k1.cpp" bodystart="141" bodyend="150"/>
       </memberdef>
       <memberdef kind="function" id="classfc_1_1ecc_1_1public__key_1a4123143ccd9ce438a44a88738fc5e493" prot="public" static="no" const="yes" explicit="no" inline="yes" virt="non-virtual">
         <type></type>
         <definition>fc::ecc::public_key::operator public_key_data</definition>
         <argsstring>() const</argsstring>
         <name>operator public_key_data</name>
+        <qualifiedname>fc::ecc::public_key::operator public_key_data</qualifiedname>
         <briefdescription>
         </briefdescription>
         <detaileddescription>
@@ -164,6 +177,7 @@
         <definition>fc::ecc::public_key::public_key</definition>
         <argsstring>(const public_key_data &amp;v)</argsstring>
         <name>public_key</name>
+        <qualifiedname>fc::ecc::public_key::public_key</qualifiedname>
         <param>
           <type>const <ref refid="namespacefc_1_1ecc_1a050b3233b3000ad6098af37f768aae7a" kindref="member">public_key_data</ref> &amp;</type>
           <declname>v</declname>
@@ -174,13 +188,14 @@
         </detaileddescription>
         <inbodydescription>
         </inbodydescription>
-        <location file="libraries/fc/include/fc/crypto/elliptic.hpp" line="47" column="12" bodyfile="libraries/fc/src/crypto/elliptic_secp256k1.cpp" bodystart="151" bodyend="154"/>
+        <location file="libraries/fc/include/fc/crypto/elliptic.hpp" line="47" column="12" bodyfile="libraries/fc/src/crypto/elliptic_secp256k1.cpp" bodystart="168" bodyend="171"/>
       </memberdef>
       <memberdef kind="function" id="classfc_1_1ecc_1_1public__key_1ad2d07d406b637abe5d58767f501829a1" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
         <type></type>
         <definition>fc::ecc::public_key::public_key</definition>
         <argsstring>(const public_key_point_data &amp;v)</argsstring>
         <name>public_key</name>
+        <qualifiedname>fc::ecc::public_key::public_key</qualifiedname>
         <param>
           <type>const <ref refid="namespacefc_1_1ecc_1a8d57c2b874d06c2f9e82f5161fdba5ca" kindref="member">public_key_point_data</ref> &amp;</type>
           <declname>v</declname>
@@ -191,13 +206,14 @@
         </detaileddescription>
         <inbodydescription>
         </inbodydescription>
-        <location file="libraries/fc/include/fc/crypto/elliptic.hpp" line="48" column="12" bodyfile="libraries/fc/src/crypto/elliptic_secp256k1.cpp" bodystart="135" bodyend="149"/>
+        <location file="libraries/fc/include/fc/crypto/elliptic.hpp" line="48" column="12" bodyfile="libraries/fc/src/crypto/elliptic_secp256k1.cpp" bodystart="152" bodyend="166"/>
       </memberdef>
       <memberdef kind="function" id="classfc_1_1ecc_1_1public__key_1a9bddb3f771958bbeefd71f3177640998" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
         <type></type>
         <definition>fc::ecc::public_key::public_key</definition>
         <argsstring>(const compact_signature &amp;c, const fc::sha256 &amp;digest, bool check_canonical=true)</argsstring>
         <name>public_key</name>
+        <qualifiedname>fc::ecc::public_key::public_key</qualifiedname>
         <param>
           <type>const <ref refid="namespacefc_1_1ecc_1a8ac51b98c1c16deb73d228874c5294af" kindref="member">compact_signature</ref> &amp;</type>
           <declname>c</declname>
@@ -217,13 +233,14 @@
         </detaileddescription>
         <inbodydescription>
         </inbodydescription>
-        <location file="libraries/fc/include/fc/crypto/elliptic.hpp" line="49" column="12" bodyfile="libraries/fc/src/crypto/elliptic_secp256k1.cpp" bodystart="156" bodyend="172"/>
+        <location file="libraries/fc/include/fc/crypto/elliptic.hpp" line="49" column="12" bodyfile="libraries/fc/src/crypto/elliptic_secp256k1.cpp" bodystart="173" bodyend="189"/>
       </memberdef>
       <memberdef kind="function" id="classfc_1_1ecc_1_1public__key_1a18b332ed5ccee4bea959fb85120b2837" prot="public" static="no" const="yes" explicit="no" inline="no" virt="non-virtual">
         <type><ref refid="classfc_1_1ecc_1_1public__key" kindref="compound">public_key</ref></type>
         <definition>public_key fc::ecc::public_key::child</definition>
         <argsstring>(const fc::sha256 &amp;offset) const</argsstring>
         <name>child</name>
+        <qualifiedname>fc::ecc::public_key::child</qualifiedname>
         <param>
           <type>const <ref refid="classfc_1_1sha256" kindref="compound">fc::sha256</ref> &amp;</type>
           <declname>offset</declname>
@@ -241,19 +258,21 @@
         <definition>bool fc::ecc::public_key::valid</definition>
         <argsstring>() const</argsstring>
         <name>valid</name>
+        <qualifiedname>fc::ecc::public_key::valid</qualifiedname>
         <briefdescription>
         </briefdescription>
         <detaileddescription>
         </detaileddescription>
         <inbodydescription>
         </inbodydescription>
-        <location file="libraries/fc/include/fc/crypto/elliptic.hpp" line="53" column="17" bodyfile="libraries/fc/src/crypto/elliptic_secp256k1.cpp" bodystart="97" bodyend="100"/>
+        <location file="libraries/fc/include/fc/crypto/elliptic.hpp" line="53" column="17" bodyfile="libraries/fc/src/crypto/elliptic_secp256k1.cpp" bodystart="114" bodyend="117"/>
       </memberdef>
       <memberdef kind="function" id="classfc_1_1ecc_1_1public__key_1a5ae20818f3a50b2c14811378cd9e7c5a" prot="public" static="no" const="yes" explicit="no" inline="no" virt="non-virtual">
         <type><ref refid="classfc_1_1ecc_1_1public__key" kindref="compound">public_key</ref></type>
         <definition>public_key fc::ecc::public_key::add</definition>
         <argsstring>(const fc::sha256 &amp;offset) const</argsstring>
         <name>add</name>
+        <qualifiedname>fc::ecc::public_key::add</qualifiedname>
         <param>
           <type>const <ref refid="classfc_1_1sha256" kindref="compound">fc::sha256</ref> &amp;</type>
           <declname>offset</declname>
@@ -265,13 +284,14 @@
         </detaileddescription>
         <inbodydescription>
         </inbodydescription>
-        <location file="libraries/fc/include/fc/crypto/elliptic.hpp" line="56" column="23" bodyfile="libraries/fc/src/crypto/elliptic_secp256k1.cpp" bodystart="102" bodyend="110"/>
+        <location file="libraries/fc/include/fc/crypto/elliptic.hpp" line="56" column="23" bodyfile="libraries/fc/src/crypto/elliptic_secp256k1.cpp" bodystart="119" bodyend="127"/>
       </memberdef>
       <memberdef kind="function" id="classfc_1_1ecc_1_1public__key_1ac5218540b5d2ef38d8b13fa1a00a54f3" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
         <type></type>
         <definition>fc::ecc::public_key::public_key</definition>
         <argsstring>(public_key &amp;&amp;pk)</argsstring>
         <name>public_key</name>
+        <qualifiedname>fc::ecc::public_key::public_key</qualifiedname>
         <param>
           <type><ref refid="classfc_1_1ecc_1_1public__key" kindref="compound">public_key</ref> &amp;&amp;</type>
           <declname>pk</declname>
@@ -282,13 +302,14 @@
         </detaileddescription>
         <inbodydescription>
         </inbodydescription>
-        <location file="libraries/fc/include/fc/crypto/elliptic.hpp" line="58" column="12" bodyfile="libraries/fc/src/crypto/elliptic_secp256k1.cpp" bodystart="81" bodyend="81"/>
+        <location file="libraries/fc/include/fc/crypto/elliptic.hpp" line="58" column="12" bodyfile="libraries/fc/src/crypto/elliptic_secp256k1.cpp" bodystart="98" bodyend="98"/>
       </memberdef>
       <memberdef kind="function" id="classfc_1_1ecc_1_1public__key_1a896c349b93b67c049c5f08c4cbb2b70f" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
         <type><ref refid="classfc_1_1ecc_1_1public__key" kindref="compound">public_key</ref> &amp;</type>
         <definition>public_key &amp; fc::ecc::public_key::operator=</definition>
         <argsstring>(public_key &amp;&amp;pk)</argsstring>
         <name>operator=</name>
+        <qualifiedname>fc::ecc::public_key::operator=</qualifiedname>
         <param>
           <type><ref refid="classfc_1_1ecc_1_1public__key" kindref="compound">public_key</ref> &amp;&amp;</type>
           <declname>pk</declname>
@@ -299,13 +320,14 @@
         </detaileddescription>
         <inbodydescription>
         </inbodydescription>
-        <location file="libraries/fc/include/fc/crypto/elliptic.hpp" line="59" column="23" bodyfile="libraries/fc/src/crypto/elliptic_secp256k1.cpp" bodystart="91" bodyend="95"/>
+        <location file="libraries/fc/include/fc/crypto/elliptic.hpp" line="59" column="23" bodyfile="libraries/fc/src/crypto/elliptic_secp256k1.cpp" bodystart="108" bodyend="112"/>
       </memberdef>
       <memberdef kind="function" id="classfc_1_1ecc_1_1public__key_1a22e892436cb6e8d7e56b5125e32b9e9d" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
         <type><ref refid="classfc_1_1ecc_1_1public__key" kindref="compound">public_key</ref> &amp;</type>
         <definition>public_key &amp; fc::ecc::public_key::operator=</definition>
         <argsstring>(const public_key &amp;pk)</argsstring>
         <name>operator=</name>
+        <qualifiedname>fc::ecc::public_key::operator=</qualifiedname>
         <param>
           <type>const <ref refid="classfc_1_1ecc_1_1public__key" kindref="compound">public_key</ref> &amp;</type>
           <declname>pk</declname>
@@ -316,13 +338,14 @@
         </detaileddescription>
         <inbodydescription>
         </inbodydescription>
-        <location file="libraries/fc/include/fc/crypto/elliptic.hpp" line="60" column="23" bodyfile="libraries/fc/src/crypto/elliptic_secp256k1.cpp" bodystart="85" bodyend="89"/>
+        <location file="libraries/fc/include/fc/crypto/elliptic.hpp" line="60" column="23" bodyfile="libraries/fc/src/crypto/elliptic_secp256k1.cpp" bodystart="102" bodyend="106"/>
       </memberdef>
       <memberdef kind="function" id="classfc_1_1ecc_1_1public__key_1a21a7c7923e874f8e93410fdc6301a205" prot="public" static="no" const="yes" explicit="no" inline="no" virt="non-virtual">
         <type>std::string</type>
         <definition>std::string fc::ecc::public_key::to_base58</definition>
         <argsstring>() const</argsstring>
         <name>to_base58</name>
+        <qualifiedname>fc::ecc::public_key::to_base58</qualifiedname>
         <briefdescription>
 <para>Allows to convert current public key object into base58 number. </para>
         </briefdescription>
@@ -330,13 +353,14 @@
         </detaileddescription>
         <inbodydescription>
         </inbodydescription>
-        <location file="libraries/fc/include/fc/crypto/elliptic.hpp" line="72" column="24" bodyfile="libraries/fc/src/crypto/elliptic_secp256k1.cpp" bodystart="112" bodyend="116"/>
+        <location file="libraries/fc/include/fc/crypto/elliptic.hpp" line="72" column="24" bodyfile="libraries/fc/src/crypto/elliptic_secp256k1.cpp" bodystart="129" bodyend="133"/>
       </memberdef>
       <memberdef kind="function" id="classfc_1_1ecc_1_1public__key_1a3d7851242d88d7927653efcc3cd8c0ca" prot="public" static="no" const="yes" explicit="no" inline="no" virt="non-virtual">
         <type>unsigned int</type>
         <definition>unsigned int fc::ecc::public_key::fingerprint</definition>
         <argsstring>() const</argsstring>
         <name>fingerprint</name>
+        <qualifiedname>fc::ecc::public_key::fingerprint</qualifiedname>
         <briefdescription>
         </briefdescription>
         <detaileddescription>
@@ -345,13 +369,14 @@
         </inbodydescription>
         <location file="libraries/fc/include/fc/crypto/elliptic.hpp" line="76" column="25" bodyfile="libraries/fc/src/crypto/elliptic_common.cpp" bodystart="161" bodyend="167"/>
       </memberdef>
-      </sectiondef>
-      <sectiondef kind="public-static-func">
+    </sectiondef>
+    <sectiondef kind="public-static-func">
       <memberdef kind="function" id="classfc_1_1ecc_1_1public__key_1a83b654848353a7b8a76c1d8ffc99f72d" prot="public" static="yes" const="no" explicit="no" inline="no" virt="non-virtual">
         <type>std::string</type>
         <definition>std::string fc::ecc::public_key::to_base58</definition>
         <argsstring>(const public_key_data &amp;key)</argsstring>
         <name>to_base58</name>
+        <qualifiedname>fc::ecc::public_key::to_base58</qualifiedname>
         <param>
           <type>const <ref refid="namespacefc_1_1ecc_1a050b3233b3000ad6098af37f768aae7a" kindref="member">public_key_data</ref> &amp;</type>
           <declname>key</declname>
@@ -369,6 +394,7 @@
         <definition>public_key fc::ecc::public_key::from_base58</definition>
         <argsstring>(const std::string &amp;b58)</argsstring>
         <name>from_base58</name>
+        <qualifiedname>fc::ecc::public_key::from_base58</qualifiedname>
         <param>
           <type>const std::string &amp;</type>
           <declname>b58</declname>
@@ -381,13 +407,14 @@
         </inbodydescription>
         <location file="libraries/fc/include/fc/crypto/elliptic.hpp" line="74" column="30" bodyfile="libraries/fc/src/crypto/elliptic_common.cpp" bodystart="148" bodyend="159"/>
       </memberdef>
-      </sectiondef>
-      <sectiondef kind="private-static-func">
+    </sectiondef>
+    <sectiondef kind="private-static-func">
       <memberdef kind="function" id="classfc_1_1ecc_1_1public__key_1ab7b2750d0d495c6626eb4db478d10804" prot="private" static="yes" const="no" explicit="no" inline="no" virt="non-virtual">
         <type><ref refid="classfc_1_1ecc_1_1public__key" kindref="compound">public_key</ref></type>
         <definition>public_key fc::ecc::public_key::from_key_data</definition>
         <argsstring>(const public_key_data &amp;v)</argsstring>
         <name>from_key_data</name>
+        <qualifiedname>fc::ecc::public_key::from_key_data</qualifiedname>
         <param>
           <type>const <ref refid="namespacefc_1_1ecc_1a050b3233b3000ad6098af37f768aae7a" kindref="member">public_key_data</ref> &amp;</type>
           <declname>v</declname>
@@ -405,6 +432,7 @@
         <definition>bool fc::ecc::public_key::is_canonical</definition>
         <argsstring>(const compact_signature &amp;c)</argsstring>
         <name>is_canonical</name>
+        <qualifiedname>fc::ecc::public_key::is_canonical</qualifiedname>
         <param>
           <type>const <ref refid="namespacefc_1_1ecc_1a8ac51b98c1c16deb73d228874c5294af" kindref="member">compact_signature</ref> &amp;</type>
           <declname>c</declname>
@@ -417,7 +445,7 @@
         </inbodydescription>
         <location file="libraries/fc/include/fc/crypto/elliptic.hpp" line="81" column="23" bodyfile="libraries/fc/src/crypto/elliptic_common.cpp" bodystart="169" bodyend="174"/>
       </memberdef>
-      </sectiondef>
+    </sectiondef>
     <briefdescription>
 <para>contains only the public point of an elliptic curve key. </para>
     </briefdescription>
@@ -435,7 +463,7 @@
         <link refid="classfc_1_1ecc_1_1public__key"/>
       </node>
     </inheritancegraph>
-    <location file="libraries/fc/include/fc/crypto/elliptic.hpp" line="36" column="1" bodyfile="libraries/fc/include/fc/crypto/elliptic.hpp" bodystart="35" bodyend="83"/>
+    <location file="libraries/fc/include/fc/crypto/elliptic.hpp" line="35" column="5" bodyfile="libraries/fc/include/fc/crypto/elliptic.hpp" bodystart="36" bodyend="83"/>
     <listofallmembers>
       <member refid="classfc_1_1ecc_1_1public__key_1a5ae20818f3a50b2c14811378cd9e7c5a" prot="public" virt="non-virtual"><scope>fc::ecc::public_key</scope><name>add</name></member>
       <member refid="classfc_1_1ecc_1_1public__key_1a18b332ed5ccee4bea959fb85120b2837" prot="public" virt="non-virtual"><scope>fc::ecc::public_key</scope><name>child</name></member>

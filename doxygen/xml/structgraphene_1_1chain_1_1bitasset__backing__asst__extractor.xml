@@ -1,14 +1,15 @@
 <?xml version='1.0' encoding='UTF-8' standalone='no'?>
-<doxygen xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="compound.xsd" version="1.8.17">
+<doxygen xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="compound.xsd" version="1.9.8" xml:lang="en-US">
   <compounddef id="structgraphene_1_1chain_1_1bitasset__backing__asst__extractor" kind="struct" language="C++" prot="public">
     <compoundname>graphene::chain::bitasset_backing_asst_extractor</compoundname>
     <includes refid="asset__object_8hpp" local="no">asset_object.hpp</includes>
-      <sectiondef kind="public-type">
+    <sectiondef kind="public-type">
       <memberdef kind="typedef" id="structgraphene_1_1chain_1_1bitasset__backing__asst__extractor_1ac0d66828e86a2196700d5d36cf1803e1" prot="public" static="no">
         <type>asset_id_type</type>
         <definition>using graphene::chain::bitasset_backing_asst_extractor::result_type =  asset_id_type</definition>
         <argsstring></argsstring>
         <name>result_type</name>
+        <qualifiedname>graphene::chain::bitasset_backing_asst_extractor::result_type</qualifiedname>
         <briefdescription>
         </briefdescription>
         <detaileddescription>
@@ -17,13 +18,14 @@
         </inbodydescription>
         <location file="libraries/chain/include/graphene/chain/asset_object.hpp" line="425" column="7" bodyfile="libraries/chain/include/graphene/chain/asset_object.hpp" bodystart="425" bodyend="-1"/>
       </memberdef>
-      </sectiondef>
-      <sectiondef kind="public-func">
+    </sectiondef>
+    <sectiondef kind="public-func">
       <memberdef kind="function" id="structgraphene_1_1chain_1_1bitasset__backing__asst__extractor_1a1c1ffe31978cc95c34a2fb2d886a1665" prot="public" static="no" const="yes" explicit="no" inline="yes" virt="non-virtual">
         <type><ref refid="structgraphene_1_1chain_1_1bitasset__backing__asst__extractor_1ac0d66828e86a2196700d5d36cf1803e1" kindref="member">result_type</ref></type>
         <definition>result_type graphene::chain::bitasset_backing_asst_extractor::operator()</definition>
         <argsstring>(const asset_bitasset_data_object &amp;obj) const</argsstring>
         <name>operator()</name>
+        <qualifiedname>graphene::chain::bitasset_backing_asst_extractor::operator()</qualifiedname>
         <param>
           <type>const <ref refid="classgraphene_1_1chain_1_1asset__bitasset__data__object" kindref="compound">asset_bitasset_data_object</ref> &amp;</type>
           <declname>obj</declname>
@@ -36,13 +38,13 @@
         </inbodydescription>
         <location file="libraries/chain/include/graphene/chain/asset_object.hpp" line="426" column="19" bodyfile="libraries/chain/include/graphene/chain/asset_object.hpp" bodystart="426" bodyend="429"/>
       </memberdef>
-      </sectiondef>
+    </sectiondef>
     <briefdescription>
 <para>Key extractor for short backing asset. </para>
     </briefdescription>
     <detaileddescription>
     </detaileddescription>
-    <location file="libraries/chain/include/graphene/chain/asset_object.hpp" line="424" column="1" bodyfile="libraries/chain/include/graphene/chain/asset_object.hpp" bodystart="423" bodyend="430"/>
+    <location file="libraries/chain/include/graphene/chain/asset_object.hpp" line="423" column="4" bodyfile="libraries/chain/include/graphene/chain/asset_object.hpp" bodystart="424" bodyend="430"/>
     <listofallmembers>
       <member refid="structgraphene_1_1chain_1_1bitasset__backing__asst__extractor_1a1c1ffe31978cc95c34a2fb2d886a1665" prot="public" virt="non-virtual"><scope>graphene::chain::bitasset_backing_asst_extractor</scope><name>operator()</name></member>
       <member refid="structgraphene_1_1chain_1_1bitasset__backing__asst__extractor_1ac0d66828e86a2196700d5d36cf1803e1" prot="public" virt="non-virtual"><scope>graphene::chain::bitasset_backing_asst_extractor</scope><name>result_type</name></member>

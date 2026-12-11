@@ -1,15 +1,16 @@
 <?xml version='1.0' encoding='UTF-8' standalone='no'?>
-<doxygen xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="compound.xsd" version="1.8.17">
+<doxygen xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="compound.xsd" version="1.9.8" xml:lang="en-US">
   <compounddef id="structgraphene_1_1net_1_1get__current__connections__request__message" kind="struct" language="C++" prot="public">
     <compoundname>graphene::net::get_current_connections_request_message</compoundname>
     <includes refid="core__messages_8hpp" local="no">core_messages.hpp</includes>
-      <sectiondef kind="public-static-attrib">
+    <sectiondef kind="public-static-attrib">
       <memberdef kind="variable" id="structgraphene_1_1net_1_1get__current__connections__request__message_1ad31a204d5934303230e27bfc45cfbef1" prot="public" static="yes" mutable="no">
         <type>const <ref refid="namespacegraphene_1_1net_1ae369e2f6008e2c298de0e7542501a754" kindref="member">core_message_type_enum</ref></type>
         <definition>const core_message_type_enum graphene::net::get_current_connections_request_message::type</definition>
         <argsstring></argsstring>
         <name>type</name>
-        <initializer>= core_message_type_enum::get_current_connections_request_message_type</initializer>
+        <qualifiedname>graphene::net::get_current_connections_request_message::type</qualifiedname>
+        <initializer>= <ref refid="namespacegraphene_1_1net_1ae369e2f6008e2c298de0e7542501a754aa4a69eebb51585d5cafe2d794951cdfa" kindref="member">core_message_type_enum::get_current_connections_request_message_type</ref></initializer>
         <briefdescription>
         </briefdescription>
         <detaileddescription>
@@ -18,12 +19,12 @@
         </inbodydescription>
         <location file="libraries/net/include/graphene/net/core_messages.hpp" line="375" column="41" bodyfile="libraries/net/include/graphene/net/core_messages.hpp" bodystart="375" bodyend="-1"/>
       </memberdef>
-      </sectiondef>
+    </sectiondef>
     <briefdescription>
     </briefdescription>
     <detaileddescription>
     </detaileddescription>
-    <location file="libraries/net/include/graphene/net/core_messages.hpp" line="374" column="1" bodyfile="libraries/net/include/graphene/net/core_messages.hpp" bodystart="373" bodyend="376"/>
+    <location file="libraries/net/include/graphene/net/core_messages.hpp" line="373" column="3" bodyfile="libraries/net/include/graphene/net/core_messages.hpp" bodystart="374" bodyend="376"/>
     <listofallmembers>
       <member refid="structgraphene_1_1net_1_1get__current__connections__request__message_1ad31a204d5934303230e27bfc45cfbef1" prot="public" virt="non-virtual"><scope>graphene::net::get_current_connections_request_message</scope><name>type</name></member>
     </listofallmembers>

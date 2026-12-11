@@ -1,15 +1,16 @@
 <?xml version='1.0' encoding='UTF-8' standalone='no'?>
-<doxygen xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="compound.xsd" version="1.8.17">
+<doxygen xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="compound.xsd" version="1.9.8" xml:lang="en-US">
   <compounddef id="classgraphene_1_1chain_1_1account__object" kind="class" language="C++" prot="public">
     <compoundname>graphene::chain::account_object</compoundname>
     <basecompoundref refid="classgraphene_1_1db_1_1abstract__object" prot="public" virt="non-virtual">graphene::db::abstract_object&lt; account_object, protocol_ids, account_object_type &gt;</basecompoundref>
     <includes refid="account__object_8hpp" local="no">account_object.hpp</includes>
-      <sectiondef kind="user-defined">
+    <sectiondef kind="user-defined">
       <memberdef kind="variable" id="classgraphene_1_1chain_1_1account__object_1a3e1bd4c318ce23cb83eb74c07af73af7" prot="public" static="no" mutable="no">
         <type>set&lt; account_id_type &gt;</type>
         <definition>set&lt;account_id_type&gt; graphene::chain::account_object::whitelisted_accounts</definition>
         <argsstring></argsstring>
         <name>whitelisted_accounts</name>
+        <qualifiedname>graphene::chain::account_object::whitelisted_accounts</qualifiedname>
         <briefdescription>
         </briefdescription>
         <detaileddescription>
@@ -25,6 +26,7 @@
         <definition>set&lt;account_id_type&gt; graphene::chain::account_object::blacklisted_accounts</definition>
         <argsstring></argsstring>
         <name>blacklisted_accounts</name>
+        <qualifiedname>graphene::chain::account_object::blacklisted_accounts</qualifiedname>
         <briefdescription>
         </briefdescription>
         <detaileddescription>
@@ -33,13 +35,14 @@
         </inbodydescription>
         <location file="libraries/chain/include/graphene/chain/account_object.hpp" line="250" column="14" bodyfile="libraries/chain/include/graphene/chain/account_object.hpp" bodystart="250" bodyend="-1"/>
       </memberdef>
-      </sectiondef>
-      <sectiondef kind="public-attrib">
+    </sectiondef>
+    <sectiondef kind="public-attrib">
       <memberdef kind="variable" id="classgraphene_1_1chain_1_1account__object_1a901b57f630eaa3f077f8d29e317b70ed" prot="public" static="no" mutable="no">
         <type><ref refid="classfc_1_1time__point__sec" kindref="compound">time_point_sec</ref></type>
         <definition>time_point_sec graphene::chain::account_object::membership_expiration_date</definition>
         <argsstring></argsstring>
         <name>membership_expiration_date</name>
+        <qualifiedname>graphene::chain::account_object::membership_expiration_date</qualifiedname>
         <briefdescription>
         </briefdescription>
         <detaileddescription>
@@ -55,6 +58,7 @@
         <definition>account_id_type graphene::chain::account_object::registrar</definition>
         <argsstring></argsstring>
         <name>registrar</name>
+        <qualifiedname>graphene::chain::account_object::registrar</qualifiedname>
         <briefdescription>
 <para>The account that paid the fee to register this account. Receives a percentage of referral rewards. </para>
         </briefdescription>
@@ -69,6 +73,7 @@
         <definition>account_id_type graphene::chain::account_object::referrer</definition>
         <argsstring></argsstring>
         <name>referrer</name>
+        <qualifiedname>graphene::chain::account_object::referrer</qualifiedname>
         <briefdescription>
 <para>The account credited as referring this account. Receives a percentage of referral rewards. </para>
         </briefdescription>
@@ -83,6 +88,7 @@
         <definition>account_id_type graphene::chain::account_object::lifetime_referrer</definition>
         <argsstring></argsstring>
         <name>lifetime_referrer</name>
+        <qualifiedname>graphene::chain::account_object::lifetime_referrer</qualifiedname>
         <briefdescription>
 <para>The lifetime member at the top of the referral tree. Receives a percentage of referral rewards. </para>
         </briefdescription>
@@ -97,6 +103,7 @@
         <definition>uint16_t graphene::chain::account_object::network_fee_percentage</definition>
         <argsstring></argsstring>
         <name>network_fee_percentage</name>
+        <qualifiedname>graphene::chain::account_object::network_fee_percentage</qualifiedname>
         <initializer>= <ref refid="protocol_2include_2graphene_2protocol_2config_8hpp_1a04d434b39c86e609cc0de005f99f57c4" kindref="member">GRAPHENE_DEFAULT_NETWORK_PERCENT_OF_FEE</ref></initializer>
         <briefdescription>
 <para>Percentage of fee which should go to network. </para>
@@ -112,6 +119,7 @@
         <definition>uint16_t graphene::chain::account_object::lifetime_referrer_fee_percentage</definition>
         <argsstring></argsstring>
         <name>lifetime_referrer_fee_percentage</name>
+        <qualifiedname>graphene::chain::account_object::lifetime_referrer_fee_percentage</qualifiedname>
         <initializer>= 0</initializer>
         <briefdescription>
 <para>Percentage of fee which should go to lifetime referrer. </para>
@@ -127,6 +135,7 @@
         <definition>uint16_t graphene::chain::account_object::referrer_rewards_percentage</definition>
         <argsstring></argsstring>
         <name>referrer_rewards_percentage</name>
+        <qualifiedname>graphene::chain::account_object::referrer_rewards_percentage</qualifiedname>
         <initializer>= 0</initializer>
         <briefdescription>
         </briefdescription>
@@ -142,6 +151,7 @@
         <definition>string graphene::chain::account_object::name</definition>
         <argsstring></argsstring>
         <name>name</name>
+        <qualifiedname>graphene::chain::account_object::name</qualifiedname>
         <briefdescription>
 <para>The account&apos;s name. This name must be unique among all account names on the graph. May not be empty. </para>
         </briefdescription>
@@ -156,6 +166,7 @@
         <definition>authority graphene::chain::account_object::owner</definition>
         <argsstring></argsstring>
         <name>owner</name>
+        <qualifiedname>graphene::chain::account_object::owner</qualifiedname>
         <briefdescription>
         </briefdescription>
         <detaileddescription>
@@ -170,6 +181,7 @@
         <definition>authority graphene::chain::account_object::active</definition>
         <argsstring></argsstring>
         <name>active</name>
+        <qualifiedname>graphene::chain::account_object::active</qualifiedname>
         <briefdescription>
         </briefdescription>
         <detaileddescription>
@@ -184,6 +196,7 @@
         <definition>account_options graphene::chain::account_object::options</definition>
         <argsstring></argsstring>
         <name>options</name>
+        <qualifiedname>graphene::chain::account_object::options</qualifiedname>
         <briefdescription>
         </briefdescription>
         <detaileddescription>
@@ -197,6 +210,8 @@
         <definition>uint16_t graphene::chain::account_object::num_committee_voted</definition>
         <argsstring></argsstring>
         <name>num_committee_voted</name>
+        <qualifiedname>graphene::chain::account_object::num_committee_voted</qualifiedname>
+        <initializer>= 0</initializer>
         <briefdescription>
 <para>Pre-calculated for better performance on chain maintenance. </para>
         </briefdescription>
@@ -211,6 +226,7 @@
         <definition>account_statistics_id_type graphene::chain::account_object::statistics</definition>
         <argsstring></argsstring>
         <name>statistics</name>
+        <qualifiedname>graphene::chain::account_object::statistics</qualifiedname>
         <briefdescription>
         </briefdescription>
         <detaileddescription>
@@ -225,6 +241,7 @@
         <definition>flat_set&lt;account_id_type&gt; graphene::chain::account_object::whitelisting_accounts</definition>
         <argsstring></argsstring>
         <name>whitelisting_accounts</name>
+        <qualifiedname>graphene::chain::account_object::whitelisting_accounts</qualifiedname>
         <briefdescription>
         </briefdescription>
         <detaileddescription>
@@ -239,6 +256,7 @@
         <definition>flat_set&lt;account_id_type&gt; graphene::chain::account_object::blacklisting_accounts</definition>
         <argsstring></argsstring>
         <name>blacklisting_accounts</name>
+        <qualifiedname>graphene::chain::account_object::blacklisting_accounts</qualifiedname>
         <briefdescription>
         </briefdescription>
         <detaileddescription>
@@ -253,6 +271,7 @@
         <definition>optional&lt;vesting_balance_id_type&gt; graphene::chain::account_object::cashback_vb</definition>
         <argsstring></argsstring>
         <name>cashback_vb</name>
+        <qualifiedname>graphene::chain::account_object::cashback_vb</qualifiedname>
         <briefdescription>
         </briefdescription>
         <detaileddescription>
@@ -267,6 +286,7 @@
         <definition>special_authority graphene::chain::account_object::owner_special_authority</definition>
         <argsstring></argsstring>
         <name>owner_special_authority</name>
+        <qualifiedname>graphene::chain::account_object::owner_special_authority</qualifiedname>
         <initializer>= <ref refid="structgraphene_1_1protocol_1_1no__special__authority" kindref="compound">no_special_authority</ref>()</initializer>
         <briefdescription>
         </briefdescription>
@@ -281,6 +301,7 @@
         <definition>special_authority graphene::chain::account_object::active_special_authority</definition>
         <argsstring></argsstring>
         <name>active_special_authority</name>
+        <qualifiedname>graphene::chain::account_object::active_special_authority</qualifiedname>
         <initializer>= <ref refid="structgraphene_1_1protocol_1_1no__special__authority" kindref="compound">no_special_authority</ref>()</initializer>
         <briefdescription>
         </briefdescription>
@@ -295,6 +316,7 @@
         <definition>uint8_t graphene::chain::account_object::top_n_control_flags</definition>
         <argsstring></argsstring>
         <name>top_n_control_flags</name>
+        <qualifiedname>graphene::chain::account_object::top_n_control_flags</qualifiedname>
         <initializer>= 0</initializer>
         <briefdescription>
         </briefdescription>
@@ -310,6 +332,7 @@
         <definition>optional&lt; flat_set&lt;asset_id_type&gt; &gt; graphene::chain::account_object::allowed_assets</definition>
         <argsstring></argsstring>
         <name>allowed_assets</name>
+        <qualifiedname>graphene::chain::account_object::allowed_assets</qualifiedname>
         <briefdescription>
         </briefdescription>
         <detaileddescription>
@@ -324,6 +347,7 @@
         <definition>uint32_t graphene::chain::account_object::creation_block_num</definition>
         <argsstring></argsstring>
         <name>creation_block_num</name>
+        <qualifiedname>graphene::chain::account_object::creation_block_num</qualifiedname>
         <initializer>= 0</initializer>
         <briefdescription>
 <para>The block number when the account was created. </para>
@@ -339,6 +363,7 @@
         <definition>time_point_sec graphene::chain::account_object::creation_time</definition>
         <argsstring></argsstring>
         <name>creation_time</name>
+        <qualifiedname>graphene::chain::account_object::creation_time</qualifiedname>
         <briefdescription>
 <para>The time when the account was created. </para>
         </briefdescription>
@@ -348,13 +373,14 @@
         </inbodydescription>
         <location file="libraries/chain/include/graphene/chain/account_object.hpp" line="288" column="25" bodyfile="libraries/chain/include/graphene/chain/account_object.hpp" bodystart="288" bodyend="-1"/>
       </memberdef>
-      </sectiondef>
-      <sectiondef kind="public-static-attrib">
+    </sectiondef>
+    <sectiondef kind="public-static-attrib">
       <memberdef kind="variable" id="classgraphene_1_1chain_1_1account__object_1a78c917dcdc4060163e7be0ae2348f301" prot="public" static="yes" mutable="no">
         <type>const uint8_t</type>
         <definition>const uint8_t graphene::chain::account_object::top_n_control_owner</definition>
         <argsstring></argsstring>
         <name>top_n_control_owner</name>
+        <qualifiedname>graphene::chain::account_object::top_n_control_owner</qualifiedname>
         <initializer>= 1</initializer>
         <briefdescription>
         </briefdescription>
@@ -369,6 +395,7 @@
         <definition>const uint8_t graphene::chain::account_object::top_n_control_active</definition>
         <argsstring></argsstring>
         <name>top_n_control_active</name>
+        <qualifiedname>graphene::chain::account_object::top_n_control_active</qualifiedname>
         <initializer>= 2</initializer>
         <briefdescription>
         </briefdescription>
@@ -378,13 +405,14 @@
         </inbodydescription>
         <location file="libraries/chain/include/graphene/chain/account_object.hpp" line="276" column="31" bodyfile="libraries/chain/include/graphene/chain/account_object.hpp" bodystart="276" bodyend="-1"/>
       </memberdef>
-      </sectiondef>
-      <sectiondef kind="public-func">
+    </sectiondef>
+    <sectiondef kind="public-func">
       <memberdef kind="function" id="classgraphene_1_1chain_1_1account__object_1a01cd90355b340dd46817f917155750d9" prot="public" static="no" const="yes" explicit="no" inline="yes" virt="non-virtual">
         <type>bool</type>
         <definition>bool graphene::chain::account_object::has_special_authority</definition>
         <argsstring>() const</argsstring>
         <name>has_special_authority</name>
+        <qualifiedname>graphene::chain::account_object::has_special_authority</qualifiedname>
         <briefdescription>
         </briefdescription>
         <detaileddescription>
@@ -393,16 +421,17 @@
         </inbodydescription>
         <location file="libraries/chain/include/graphene/chain/account_object.hpp" line="290" column="15" bodyfile="libraries/chain/include/graphene/chain/account_object.hpp" bodystart="290" bodyend="294"/>
       </memberdef>
-      <memberdef kind="function" id="classgraphene_1_1chain_1_1account__object_1aca4f45e72c944f9920d85ead4201c827" prot="public" static="no" const="yes" explicit="no" inline="yes" virt="non-virtual">
+      <memberdef kind="function" id="classgraphene_1_1chain_1_1account__object_1a129af35d05d2cbe716890122bd2d3cd7" prot="public" static="no" const="yes" explicit="no" inline="yes" virt="non-virtual">
         <templateparamlist>
           <param>
             <type>typename DB</type>
           </param>
         </templateparamlist>
         <type>const <ref refid="classgraphene_1_1chain_1_1vesting__balance__object" kindref="compound">vesting_balance_object</ref> &amp;</type>
-        <definition>const vesting_balance_object&amp; graphene::chain::account_object::cashback_balance</definition>
+        <definition>const vesting_balance_object &amp; graphene::chain::account_object::cashback_balance</definition>
         <argsstring>(const DB &amp;db) const</argsstring>
         <name>cashback_balance</name>
+        <qualifiedname>graphene::chain::account_object::cashback_balance</qualifiedname>
         <param>
           <type>const DB &amp;</type>
           <declname>db</declname>
@@ -420,6 +449,7 @@
         <definition>bool graphene::chain::account_object::is_lifetime_member</definition>
         <argsstring>() const</argsstring>
         <name>is_lifetime_member</name>
+        <qualifiedname>graphene::chain::account_object::is_lifetime_member</qualifiedname>
         <briefdescription>
         </briefdescription>
         <detaileddescription>
@@ -436,6 +466,7 @@
         <definition>bool graphene::chain::account_object::is_basic_account</definition>
         <argsstring>(time_point_sec now) const</argsstring>
         <name>is_basic_account</name>
+        <qualifiedname>graphene::chain::account_object::is_basic_account</qualifiedname>
         <param>
           <type><ref refid="classfc_1_1time__point__sec" kindref="compound">time_point_sec</ref></type>
           <declname>now</declname>
@@ -456,6 +487,7 @@
         <definition>bool graphene::chain::account_object::is_annual_member</definition>
         <argsstring>(time_point_sec now) const</argsstring>
         <name>is_annual_member</name>
+        <qualifiedname>graphene::chain::account_object::is_annual_member</qualifiedname>
         <param>
           <type><ref refid="classfc_1_1time__point__sec" kindref="compound">time_point_sec</ref></type>
           <declname>now</declname>
@@ -478,6 +510,7 @@
         <definition>bool graphene::chain::account_object::is_member</definition>
         <argsstring>(time_point_sec now) const</argsstring>
         <name>is_member</name>
+        <qualifiedname>graphene::chain::account_object::is_member</qualifiedname>
         <param>
           <type><ref refid="classfc_1_1time__point__sec" kindref="compound">time_point_sec</ref></type>
           <declname>now</declname>
@@ -493,7 +526,7 @@
         </inbodydescription>
         <location file="libraries/chain/include/graphene/chain/account_object.hpp" line="320" column="15" bodyfile="libraries/chain/include/graphene/chain/account_object.hpp" bodystart="320" bodyend="323"/>
       </memberdef>
-      </sectiondef>
+    </sectiondef>
     <briefdescription>
 <para>This class represents an account on the object graph. </para>
     </briefdescription>
@@ -507,16 +540,16 @@
         <childnode refid="3" relation="public-inheritance">
         </childnode>
       </node>
-      <node id="3">
-        <label>graphene::db::base_abstract_object&lt; account_object &gt;</label>
-        <link refid="classgraphene_1_1db_1_1base__abstract__object"/>
-        <childnode refid="4" relation="public-inheritance">
-        </childnode>
-      </node>
       <node id="1">
         <label>graphene::chain::account_object</label>
         <link refid="classgraphene_1_1chain_1_1account__object"/>
         <childnode refid="2" relation="public-inheritance">
+        </childnode>
+      </node>
+      <node id="3">
+        <label>graphene::db::base_abstract_object&lt; DerivedClass &gt;</label>
+        <link refid="classgraphene_1_1db_1_1base__abstract__object"/>
+        <childnode refid="4" relation="public-inheritance">
         </childnode>
       </node>
       <node id="4">
@@ -525,47 +558,27 @@
       </node>
     </inheritancegraph>
     <collaborationgraph>
-      <node id="7">
-        <label>fc::static_variant&lt; no_special_authority, top_holders_special_authority &gt;</label>
-        <link refid="classfc_1_1static__variant"/>
-        <childnode refid="8" relation="usage">
-          <edgelabel>storage</edgelabel>
-        </childnode>
-      </node>
       <node id="2">
         <label>graphene::db::abstract_object&lt; account_object, protocol_ids, account_object_type &gt;</label>
         <link refid="classgraphene_1_1db_1_1abstract__object"/>
         <childnode refid="3" relation="public-inheritance">
         </childnode>
       </node>
-      <node id="10">
-        <label>graphene::protocol::account_options</label>
-        <link refid="structgraphene_1_1protocol_1_1account__options"/>
-        <childnode refid="11" relation="usage">
-          <edgelabel>votes</edgelabel>
-        </childnode>
-        <childnode refid="12" relation="usage">
-          <edgelabel>voting_account</edgelabel>
-        </childnode>
-        <childnode refid="13" relation="usage">
-          <edgelabel>memo_key</edgelabel>
-        </childnode>
-      </node>
-      <node id="3">
-        <label>graphene::db::base_abstract_object&lt; account_object &gt;</label>
-        <link refid="classgraphene_1_1db_1_1base__abstract__object"/>
-        <childnode refid="4" relation="public-inheritance">
-        </childnode>
-      </node>
-      <node id="15">
-        <label>string</label>
+      <node id="19">
+        <label>fc::impl::dynamic_storage</label>
+        <link refid="classfc_1_1impl_1_1dynamic__storage"/>
       </node>
       <node id="9">
-        <label>fc::optional&lt; vesting_balance_id_type &gt;</label>
-        <link refid="classfc_1_1optional"/>
+        <label>flat_map&lt; account_id_type, weight_type &gt;</label>
       </node>
-      <node id="19">
+      <node id="11">
         <label>flat_map&lt; graphene::protocol::address, weight_type &gt;</label>
+      </node>
+      <node id="10">
+        <label>flat_map&lt; graphene::protocol::public_key_type, weight_type &gt;</label>
+      </node>
+      <node id="15">
+        <label>flat_set&lt; graphene::protocol::vote_id_type &gt;</label>
       </node>
       <node id="1">
         <label>graphene::chain::account_object</label>
@@ -573,65 +586,79 @@
         <childnode refid="2" relation="public-inheritance">
         </childnode>
         <childnode refid="6" relation="usage">
-          <edgelabel>allowed_assets</edgelabel>
+          <edgelabel>lifetime_referrer</edgelabel>
+          <edgelabel>referrer</edgelabel>
+          <edgelabel>registrar</edgelabel>
         </childnode>
         <childnode refid="7" relation="usage">
-          <edgelabel>owner_special_authority</edgelabel>
-          <edgelabel>active_special_authority</edgelabel>
-        </childnode>
-        <childnode refid="9" relation="usage">
-          <edgelabel>cashback_vb</edgelabel>
-        </childnode>
-        <childnode refid="10" relation="usage">
-          <edgelabel>options</edgelabel>
-        </childnode>
-        <childnode refid="12" relation="usage">
-          <edgelabel>lifetime_referrer</edgelabel>
-          <edgelabel>registrar</edgelabel>
-          <edgelabel>referrer</edgelabel>
-        </childnode>
-        <childnode refid="15" relation="usage">
           <edgelabel>name</edgelabel>
         </childnode>
-        <childnode refid="16" relation="usage">
+        <childnode refid="8" relation="usage">
           <edgelabel>active</edgelabel>
           <edgelabel>owner</edgelabel>
         </childnode>
-        <childnode refid="20" relation="usage">
-          <edgelabel>whitelisted_accounts</edgelabel>
+        <childnode refid="12" relation="usage">
+          <edgelabel>options</edgelabel>
+        </childnode>
+        <childnode refid="16" relation="usage">
           <edgelabel>blacklisted_accounts</edgelabel>
+          <edgelabel>whitelisted_accounts</edgelabel>
+        </childnode>
+        <childnode refid="17" relation="usage">
+          <edgelabel>cashback_vb</edgelabel>
+        </childnode>
+        <childnode refid="18" relation="usage">
+          <edgelabel>active_special_authority</edgelabel>
+          <edgelabel>owner_special_authority</edgelabel>
+        </childnode>
+        <childnode refid="20" relation="usage">
+          <edgelabel>allowed_assets</edgelabel>
         </childnode>
       </node>
-      <node id="20">
-        <label>set&lt; account_id_type &gt;</label>
-      </node>
-      <node id="12">
-        <label>account_id_type</label>
-      </node>
-      <node id="17">
-        <label>flat_map&lt; graphene::protocol::public_key_type, weight_type &gt;</label>
-      </node>
-      <node id="14">
-        <label>fc::zero_initialized_array&lt; unsigned char, 33 &gt;</label>
-        <link refid="classfc_1_1zero__initialized__array"/>
-      </node>
-      <node id="5">
-        <label>graphene::db::object_id_type</label>
-        <link refid="structgraphene_1_1db_1_1object__id__type"/>
-      </node>
-      <node id="6">
-        <label>fc::optional&lt; flat_set&lt; asset_id_type &gt; &gt;</label>
-        <link refid="classfc_1_1optional"/>
-      </node>
-      <node id="8">
-        <label>fc::impl::dynamic_storage</label>
-        <link refid="classfc_1_1impl_1_1dynamic__storage"/>
+      <node id="3">
+        <label>graphene::db::base_abstract_object&lt; DerivedClass &gt;</label>
+        <link refid="classgraphene_1_1db_1_1base__abstract__object"/>
+        <childnode refid="4" relation="public-inheritance">
+        </childnode>
       </node>
       <node id="4">
         <label>graphene::db::object</label>
         <link refid="classgraphene_1_1db_1_1object"/>
         <childnode refid="5" relation="usage">
           <edgelabel>id</edgelabel>
+        </childnode>
+      </node>
+      <node id="5">
+        <label>graphene::db::object_id_type</label>
+        <link refid="structgraphene_1_1db_1_1object__id__type"/>
+      </node>
+      <node id="6">
+        <label>account_id_type</label>
+      </node>
+      <node id="12">
+        <label>graphene::protocol::account_options</label>
+        <link refid="structgraphene_1_1protocol_1_1account__options"/>
+        <childnode refid="13" relation="usage">
+          <edgelabel>memo_key</edgelabel>
+        </childnode>
+        <childnode refid="6" relation="usage">
+          <edgelabel>voting_account</edgelabel>
+        </childnode>
+        <childnode refid="15" relation="usage">
+          <edgelabel>votes</edgelabel>
+        </childnode>
+      </node>
+      <node id="8">
+        <label>graphene::protocol::authority</label>
+        <link refid="structgraphene_1_1protocol_1_1authority"/>
+        <childnode refid="9" relation="usage">
+          <edgelabel>account_auths</edgelabel>
+        </childnode>
+        <childnode refid="10" relation="usage">
+          <edgelabel>key_auths</edgelabel>
+        </childnode>
+        <childnode refid="11" relation="usage">
+          <edgelabel>address_auths</edgelabel>
         </childnode>
       </node>
       <node id="13">
@@ -641,27 +668,33 @@
           <edgelabel>key_data</edgelabel>
         </childnode>
       </node>
-      <node id="11">
-        <label>flat_set&lt; graphene::protocol::vote_id_type &gt;</label>
+      <node id="20">
+        <label>fc::optional&lt; flat_set&lt; asset_id_type &gt; &gt;</label>
+        <link refid="classfc_1_1optional"/>
+      </node>
+      <node id="17">
+        <label>fc::optional&lt; vesting_balance_id_type &gt;</label>
+        <link refid="classfc_1_1optional"/>
       </node>
       <node id="16">
-        <label>graphene::protocol::authority</label>
-        <link refid="structgraphene_1_1protocol_1_1authority"/>
-        <childnode refid="17" relation="usage">
-          <edgelabel>key_auths</edgelabel>
-        </childnode>
-        <childnode refid="18" relation="usage">
-          <edgelabel>account_auths</edgelabel>
-        </childnode>
-        <childnode refid="19" relation="usage">
-          <edgelabel>address_auths</edgelabel>
-        </childnode>
+        <label>set&lt; account_id_type &gt;</label>
       </node>
       <node id="18">
-        <label>flat_map&lt; account_id_type, weight_type &gt;</label>
+        <label>fc::static_variant&lt; no_special_authority, top_holders_special_authority &gt;</label>
+        <link refid="classfc_1_1static__variant"/>
+        <childnode refid="19" relation="usage">
+          <edgelabel>storage</edgelabel>
+        </childnode>
+      </node>
+      <node id="7">
+        <label>string</label>
+      </node>
+      <node id="14">
+        <label>fc::zero_initialized_array&lt; unsigned char, 33 &gt;</label>
+        <link refid="classfc_1_1zero__initialized__array"/>
       </node>
     </collaborationgraph>
-    <location file="libraries/chain/include/graphene/chain/account_object.hpp" line="181" column="1" bodyfile="libraries/chain/include/graphene/chain/account_object.hpp" bodystart="180" bodyend="324"/>
+    <location file="libraries/chain/include/graphene/chain/account_object.hpp" line="180" column="4" bodyfile="libraries/chain/include/graphene/chain/account_object.hpp" bodystart="181" bodyend="324"/>
     <listofallmembers>
       <member refid="classgraphene_1_1db_1_1abstract__object_1a62b6a9a9290a38dc05763d920186872c" prot="public" virt="non-virtual"><scope>graphene::chain::account_object</scope><name>abstract_object</name></member>
       <member refid="classgraphene_1_1chain_1_1account__object_1a79351f998d3b4fee35d07c168d469e3e" prot="public" virt="non-virtual"><scope>graphene::chain::account_object</scope><name>active</name></member>
@@ -669,13 +702,12 @@
       <member refid="classgraphene_1_1chain_1_1account__object_1a59356089d7ecad86e4ccacdd495da699" prot="public" virt="non-virtual"><scope>graphene::chain::account_object</scope><name>allowed_assets</name></member>
       <member refid="classgraphene_1_1chain_1_1account__object_1a4be78ed6ac2d40a5e3cea18d907bf3e5" prot="public" virt="non-virtual"><scope>graphene::chain::account_object</scope><name>blacklisted_accounts</name></member>
       <member refid="classgraphene_1_1chain_1_1account__object_1aa89c8709baa83afd446a8314179b100e" prot="public" virt="non-virtual"><scope>graphene::chain::account_object</scope><name>blacklisting_accounts</name></member>
-      <member refid="classgraphene_1_1chain_1_1account__object_1aca4f45e72c944f9920d85ead4201c827" prot="public" virt="non-virtual"><scope>graphene::chain::account_object</scope><name>cashback_balance</name></member>
+      <member refid="classgraphene_1_1chain_1_1account__object_1a129af35d05d2cbe716890122bd2d3cd7" prot="public" virt="non-virtual"><scope>graphene::chain::account_object</scope><name>cashback_balance</name></member>
       <member refid="classgraphene_1_1chain_1_1account__object_1a3b37b7a13d7ac82f5fae1f903cb12063" prot="public" virt="non-virtual"><scope>graphene::chain::account_object</scope><name>cashback_vb</name></member>
-      <member refid="classgraphene_1_1db_1_1base__abstract__object_1af3a4c0e78138f72a0e5fd120f4105488" prot="public" virt="non-virtual"><scope>graphene::chain::account_object</scope><name>clone</name></member>
-      <member refid="classgraphene_1_1db_1_1object_1a338c362d7ad8dec65847ed1621b0364a" prot="public" virt="pure-virtual" ambiguityscope="graphene::db::object::"><scope>graphene::chain::account_object</scope><name>clone</name></member>
+      <member refid="classgraphene_1_1db_1_1base__abstract__object_1a32b25226081a4f28a1f0a45d78d037e9" prot="public" virt="virtual"><scope>graphene::chain::account_object</scope><name>clone</name></member>
       <member refid="classgraphene_1_1chain_1_1account__object_1a5f83d7da9ca947fdbe40d1dd6f8b4928" prot="public" virt="non-virtual"><scope>graphene::chain::account_object</scope><name>creation_block_num</name></member>
       <member refid="classgraphene_1_1chain_1_1account__object_1a39664401dd9b46b244fe821a548d9091" prot="public" virt="non-virtual"><scope>graphene::chain::account_object</scope><name>creation_time</name></member>
-      <member refid="classgraphene_1_1db_1_1abstract__object_1abdd95dc811d3bf7dbdc9aa0251129f81" prot="public" virt="non-virtual"><scope>graphene::chain::account_object</scope><name>get_id</name></member>
+      <member refid="classgraphene_1_1db_1_1abstract__object_1a2b7b4acd9b0a2166b51e89eca89910f8" prot="public" virt="non-virtual"><scope>graphene::chain::account_object</scope><name>get_id</name></member>
       <member refid="classgraphene_1_1chain_1_1account__object_1a01cd90355b340dd46817f917155750d9" prot="public" virt="non-virtual"><scope>graphene::chain::account_object</scope><name>has_special_authority</name></member>
       <member refid="classgraphene_1_1db_1_1object_1a2ce812569d565a45dda1420cfbdf79ad" prot="public" virt="non-virtual"><scope>graphene::chain::account_object</scope><name>id</name></member>
       <member refid="classgraphene_1_1chain_1_1account__object_1a2c666ee5bfeb9263cfbfa1c161798c69" prot="public" virt="non-virtual"><scope>graphene::chain::account_object</scope><name>is_annual_member</name></member>
@@ -691,19 +723,16 @@
       <member refid="classgraphene_1_1chain_1_1account__object_1af0056afaf987d2a4564a313f2d923725" prot="public" virt="non-virtual"><scope>graphene::chain::account_object</scope><name>num_committee_voted</name></member>
       <member refid="classgraphene_1_1db_1_1base__abstract__object_1ae57a6f64a9444b2f0fa0c937be480f54" prot="public" virt="non-virtual"><scope>graphene::chain::account_object</scope><name>object</name></member>
       <member refid="classgraphene_1_1db_1_1base__abstract__object_1abc6d16d10de6c2e780d62918a458276f" prot="public" virt="non-virtual"><scope>graphene::chain::account_object</scope><name>object</name></member>
-      <member refid="classgraphene_1_1db_1_1object_1abc6d16d10de6c2e780d62918a458276f" prot="public" virt="non-virtual" ambiguityscope="graphene::db::object::"><scope>graphene::chain::account_object</scope><name>object</name></member>
       <member refid="classgraphene_1_1chain_1_1account__object_1ab15b79929ed63aba6deb911a0deb1b9a" prot="public" virt="non-virtual"><scope>graphene::chain::account_object</scope><name>options</name></member>
       <member refid="classgraphene_1_1chain_1_1account__object_1ada7ca7476e6e2a03d061329089a5ae7a" prot="public" virt="non-virtual"><scope>graphene::chain::account_object</scope><name>owner</name></member>
       <member refid="classgraphene_1_1chain_1_1account__object_1adabd5026637a5adc416eb8a45371921c" prot="public" virt="non-virtual"><scope>graphene::chain::account_object</scope><name>owner_special_authority</name></member>
-      <member refid="classgraphene_1_1db_1_1base__abstract__object_1a9ba1e81bf5d130ad4f61cc95c8c9861f" prot="public" virt="non-virtual"><scope>graphene::chain::account_object</scope><name>pack</name></member>
-      <member refid="classgraphene_1_1db_1_1object_1ae0ac940716e76ee0876fbfc3023b26eb" prot="public" virt="pure-virtual" ambiguityscope="graphene::db::object::"><scope>graphene::chain::account_object</scope><name>pack</name></member>
+      <member refid="classgraphene_1_1db_1_1base__abstract__object_1aaf29b584b66304ef97e11eb45cc39b31" prot="public" virt="virtual"><scope>graphene::chain::account_object</scope><name>pack</name></member>
       <member refid="classgraphene_1_1chain_1_1account__object_1a6ff595cad0456a433b37e30b966e9200" prot="public" virt="non-virtual"><scope>graphene::chain::account_object</scope><name>referrer</name></member>
       <member refid="classgraphene_1_1chain_1_1account__object_1a9320e6656f81097554c1a9d51d50d5d5" prot="public" virt="non-virtual"><scope>graphene::chain::account_object</scope><name>referrer_rewards_percentage</name></member>
       <member refid="classgraphene_1_1chain_1_1account__object_1ae3e5ea3b236ea984eeaa49e9304361ce" prot="public" virt="non-virtual"><scope>graphene::chain::account_object</scope><name>registrar</name></member>
       <member refid="classgraphene_1_1db_1_1abstract__object_1afb1fe30941a4e9e6d3ca3f4a55c9e59b" prot="public" virt="non-virtual"><scope>graphene::chain::account_object</scope><name>space_id</name></member>
       <member refid="classgraphene_1_1chain_1_1account__object_1a5b9bfe461d65d269fb054e7e1dbe8b48" prot="public" virt="non-virtual"><scope>graphene::chain::account_object</scope><name>statistics</name></member>
-      <member refid="classgraphene_1_1db_1_1base__abstract__object_1a7dd7f3ea796b0f3ec9b4899b3e33e4b2" prot="public" virt="non-virtual"><scope>graphene::chain::account_object</scope><name>to_variant</name></member>
-      <member refid="classgraphene_1_1db_1_1object_1aca896a32d67ffbcddd2a831c87c24644" prot="public" virt="pure-virtual" ambiguityscope="graphene::db::object::"><scope>graphene::chain::account_object</scope><name>to_variant</name></member>
+      <member refid="classgraphene_1_1db_1_1base__abstract__object_1a7dd7f3ea796b0f3ec9b4899b3e33e4b2" prot="public" virt="virtual"><scope>graphene::chain::account_object</scope><name>to_variant</name></member>
       <member refid="classgraphene_1_1chain_1_1account__object_1a2c020b43bc5610c258f423c373f4528e" prot="public" virt="non-virtual"><scope>graphene::chain::account_object</scope><name>top_n_control_active</name></member>
       <member refid="classgraphene_1_1chain_1_1account__object_1a657d9d5d3206edc25b7a9790ad277abc" prot="public" virt="non-virtual"><scope>graphene::chain::account_object</scope><name>top_n_control_flags</name></member>
       <member refid="classgraphene_1_1chain_1_1account__object_1a78c917dcdc4060163e7be0ae2348f301" prot="public" virt="non-virtual"><scope>graphene::chain::account_object</scope><name>top_n_control_owner</name></member>

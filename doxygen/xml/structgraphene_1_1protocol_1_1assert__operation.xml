@@ -1,16 +1,17 @@
 <?xml version='1.0' encoding='UTF-8' standalone='no'?>
-<doxygen xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="compound.xsd" version="1.8.17">
+<doxygen xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="compound.xsd" version="1.9.8" xml:lang="en-US">
   <compounddef id="structgraphene_1_1protocol_1_1assert__operation" kind="struct" language="C++" prot="public">
     <compoundname>graphene::protocol::assert_operation</compoundname>
     <basecompoundref refid="structgraphene_1_1protocol_1_1base__operation" prot="public" virt="non-virtual">graphene::protocol::base_operation</basecompoundref>
     <includes refid="assert_8hpp" local="no">assert.hpp</includes>
     <innerclass refid="structgraphene_1_1protocol_1_1assert__operation_1_1fee__params__t" prot="public">graphene::protocol::assert_operation::fee_params_t</innerclass>
-      <sectiondef kind="public-attrib">
+    <sectiondef kind="public-attrib">
       <memberdef kind="variable" id="structgraphene_1_1protocol_1_1assert__operation_1a710eb01d74bbbe646523a9937730166c" prot="public" static="no" mutable="no">
         <type><ref refid="structgraphene_1_1protocol_1_1asset" kindref="compound">asset</ref></type>
         <definition>asset graphene::protocol::assert_operation::fee</definition>
         <argsstring></argsstring>
         <name>fee</name>
+        <qualifiedname>graphene::protocol::assert_operation::fee</qualifiedname>
         <briefdescription>
         </briefdescription>
         <detaileddescription>
@@ -24,6 +25,7 @@
         <definition>account_id_type graphene::protocol::assert_operation::fee_paying_account</definition>
         <argsstring></argsstring>
         <name>fee_paying_account</name>
+        <qualifiedname>graphene::protocol::assert_operation::fee_paying_account</qualifiedname>
         <briefdescription>
         </briefdescription>
         <detaileddescription>
@@ -37,6 +39,7 @@
         <definition>vector&lt;predicate&gt; graphene::protocol::assert_operation::predicates</definition>
         <argsstring></argsstring>
         <name>predicates</name>
+        <qualifiedname>graphene::protocol::assert_operation::predicates</qualifiedname>
         <briefdescription>
         </briefdescription>
         <detaileddescription>
@@ -50,6 +53,7 @@
         <definition>flat_set&lt;account_id_type&gt; graphene::protocol::assert_operation::required_auths</definition>
         <argsstring></argsstring>
         <name>required_auths</name>
+        <qualifiedname>graphene::protocol::assert_operation::required_auths</qualifiedname>
         <briefdescription>
         </briefdescription>
         <detaileddescription>
@@ -63,6 +67,7 @@
         <definition>extensions_type graphene::protocol::assert_operation::extensions</definition>
         <argsstring></argsstring>
         <name>extensions</name>
+        <qualifiedname>graphene::protocol::assert_operation::extensions</qualifiedname>
         <briefdescription>
         </briefdescription>
         <detaileddescription>
@@ -71,13 +76,14 @@
         </inbodydescription>
         <location file="libraries/protocol/include/graphene/protocol/assert.hpp" line="101" column="34" bodyfile="libraries/protocol/include/graphene/protocol/assert.hpp" bodystart="101" bodyend="-1"/>
       </memberdef>
-      </sectiondef>
-      <sectiondef kind="public-func">
+    </sectiondef>
+    <sectiondef kind="public-func">
       <memberdef kind="function" id="structgraphene_1_1protocol_1_1assert__operation_1a6a890bfc1d7c98e9fa4e3de95ac01556" prot="public" static="no" const="yes" explicit="no" inline="yes" virt="non-virtual">
         <type>account_id_type</type>
         <definition>account_id_type graphene::protocol::assert_operation::fee_payer</definition>
         <argsstring>() const</argsstring>
         <name>fee_payer</name>
+        <qualifiedname>graphene::protocol::assert_operation::fee_payer</qualifiedname>
         <briefdescription>
         </briefdescription>
         <detaileddescription>
@@ -91,6 +97,7 @@
         <definition>void graphene::protocol::assert_operation::validate</definition>
         <argsstring>() const</argsstring>
         <name>validate</name>
+        <qualifiedname>graphene::protocol::assert_operation::validate</qualifiedname>
         <reimplements refid="structgraphene_1_1protocol_1_1base__operation_1a23d617a6fa0921d3f5b51dd5167e7a29">validate</reimplements>
         <briefdescription>
         </briefdescription>
@@ -105,6 +112,7 @@
         <definition>share_type graphene::protocol::assert_operation::calculate_fee</definition>
         <argsstring>(const fee_params_t &amp;k) const</argsstring>
         <name>calculate_fee</name>
+        <qualifiedname>graphene::protocol::assert_operation::calculate_fee</qualifiedname>
         <param>
           <type>const <ref refid="structgraphene_1_1protocol_1_1assert__operation_1_1fee__params__t" kindref="compound">fee_params_t</ref> &amp;</type>
           <declname>k</declname>
@@ -118,7 +126,7 @@
         </inbodydescription>
         <location file="libraries/protocol/include/graphene/protocol/assert.hpp" line="105" column="23" bodyfile="libraries/protocol/assert.cpp" bodystart="64" bodyend="67"/>
       </memberdef>
-      </sectiondef>
+    </sectiondef>
     <briefdescription>
 <para>assert that some conditions are true. </para>
     </briefdescription>
@@ -139,8 +147,14 @@
     </inheritancegraph>
     <collaborationgraph>
       <node id="5">
-        <label>fc::safe_base&lt; int64_t &gt;</label>
+        <label>fc::safe_base&lt; T, &gt;</label>
         <link refid="structfc_1_1safe__base"/>
+      </node>
+      <node id="8">
+        <label>flat_set&lt; account_id_type &gt;</label>
+      </node>
+      <node id="6">
+        <label>account_id_type</label>
       </node>
       <node id="1">
         <label>graphene::protocol::assert_operation</label>
@@ -160,25 +174,6 @@
           <edgelabel>required_auths</edgelabel>
         </childnode>
       </node>
-      <node id="6">
-        <label>account_id_type</label>
-      </node>
-      <node id="8">
-        <label>flat_set&lt; account_id_type &gt;</label>
-      </node>
-      <node id="4">
-        <label>fc::safe&lt; int64_t &gt;</label>
-        <link refid="structfc_1_1safe"/>
-        <childnode refid="5" relation="public-inheritance">
-        </childnode>
-      </node>
-      <node id="2">
-        <label>graphene::protocol::base_operation</label>
-        <link refid="structgraphene_1_1protocol_1_1base__operation"/>
-      </node>
-      <node id="7">
-        <label>vector&lt; fc::static_variant &gt;</label>
-      </node>
       <node id="3">
         <label>graphene::protocol::asset</label>
         <link refid="structgraphene_1_1protocol_1_1asset"/>
@@ -186,8 +181,21 @@
           <edgelabel>amount</edgelabel>
         </childnode>
       </node>
+      <node id="2">
+        <label>graphene::protocol::base_operation</label>
+        <link refid="structgraphene_1_1protocol_1_1base__operation"/>
+      </node>
+      <node id="4">
+        <label>fc::safe&lt; int64_t &gt;</label>
+        <link refid="structfc_1_1safe"/>
+        <childnode refid="5" relation="public-inheritance">
+        </childnode>
+      </node>
+      <node id="7">
+        <label>vector&lt; fc::static_variant &gt;</label>
+      </node>
     </collaborationgraph>
-    <location file="libraries/protocol/include/graphene/protocol/assert.hpp" line="94" column="1" bodyfile="libraries/protocol/include/graphene/protocol/assert.hpp" bodystart="93" bodyend="106"/>
+    <location file="libraries/protocol/include/graphene/protocol/assert.hpp" line="93" column="4" bodyfile="libraries/protocol/include/graphene/protocol/assert.hpp" bodystart="94" bodyend="106"/>
     <listofallmembers>
       <member refid="structgraphene_1_1protocol_1_1base__operation_1aaccb0fa71ee529cf62324baaa99988fe" prot="public" virt="non-virtual"><scope>graphene::protocol::assert_operation</scope><name>calculate_data_fee</name></member>
       <member refid="structgraphene_1_1protocol_1_1assert__operation_1afe24bf986a9c0756c586ff901c5dcf0a" prot="public" virt="non-virtual"><scope>graphene::protocol::assert_operation</scope><name>calculate_fee</name></member>

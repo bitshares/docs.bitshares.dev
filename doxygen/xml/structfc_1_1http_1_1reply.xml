@@ -1,12 +1,13 @@
 <?xml version='1.0' encoding='UTF-8' standalone='no'?>
-<doxygen xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="compound.xsd" version="1.8.17">
+<doxygen xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="compound.xsd" version="1.9.8" xml:lang="en-US">
   <compounddef id="structfc_1_1http_1_1reply" kind="struct" language="C++" prot="public">
     <compoundname>fc::http::reply</compoundname>
     <includes refid="connection_8hpp" local="no">connection.hpp</includes>
-      <sectiondef kind="public-type">
+    <sectiondef kind="public-type">
       <memberdef kind="enum" id="structfc_1_1http_1_1reply_1abcd43db4a13e11cef4cae85c5dbe1b5c" prot="public" static="no" strong="no">
         <type></type>
         <name>status_code</name>
+        <qualifiedname>fc::http::reply::status_code</qualifiedname>
         <enumvalue id="structfc_1_1http_1_1reply_1abcd43db4a13e11cef4cae85c5dbe1b5ca1f8933ee7542a84863be70662b12a634" prot="public">
           <name>OK</name>
           <initializer>= 200</initializer>
@@ -77,15 +78,16 @@
         </detaileddescription>
         <inbodydescription>
         </inbodydescription>
-        <location file="libraries/fc/include/fc/network/http/connection.hpp" line="25" column="25" bodyfile="libraries/fc/include/fc/network/http/connection.hpp" bodystart="25" bodyend="34"/>
+        <location file="libraries/fc/include/fc/network/http/connection.hpp" line="25" column="9" bodyfile="libraries/fc/include/fc/network/http/connection.hpp" bodystart="25" bodyend="34"/>
       </memberdef>
-      </sectiondef>
-      <sectiondef kind="public-attrib">
+    </sectiondef>
+    <sectiondef kind="public-attrib">
       <memberdef kind="variable" id="structfc_1_1http_1_1reply_1adf846a23dce6087c1671a800fb6941e9" prot="public" static="no" mutable="no">
         <type>int</type>
         <definition>int fc::http::reply::status</definition>
         <argsstring></argsstring>
         <name>status</name>
+        <qualifiedname>fc::http::reply::status</qualifiedname>
         <briefdescription>
         </briefdescription>
         <detaileddescription>
@@ -99,6 +101,7 @@
         <definition>std::vector&lt;header&gt; fc::http::reply::headers</definition>
         <argsstring></argsstring>
         <name>headers</name>
+        <qualifiedname>fc::http::reply::headers</qualifiedname>
         <briefdescription>
         </briefdescription>
         <detaileddescription>
@@ -112,6 +115,7 @@
         <definition>std::vector&lt;char&gt; fc::http::reply::body</definition>
         <argsstring></argsstring>
         <name>body</name>
+        <qualifiedname>fc::http::reply::body</qualifiedname>
         <briefdescription>
         </briefdescription>
         <detaileddescription>
@@ -125,6 +129,7 @@
         <definition>std::string fc::http::reply::body_as_string</definition>
         <argsstring></argsstring>
         <name>body_as_string</name>
+        <qualifiedname>fc::http::reply::body_as_string</qualifiedname>
         <briefdescription>
         </briefdescription>
         <detaileddescription>
@@ -133,13 +138,14 @@
         </inbodydescription>
         <location file="libraries/fc/include/fc/network/http/connection.hpp" line="39" column="34" bodyfile="libraries/fc/include/fc/network/http/connection.hpp" bodystart="39" bodyend="-1"/>
       </memberdef>
-      </sectiondef>
-      <sectiondef kind="public-func">
+    </sectiondef>
+    <sectiondef kind="public-func">
       <memberdef kind="function" id="structfc_1_1http_1_1reply_1aa00fb6a18b2fefd485345ccf1eed91c8" prot="public" static="no" const="no" explicit="no" inline="yes" virt="non-virtual">
         <type></type>
         <definition>fc::http::reply::reply</definition>
         <argsstring>(status_code c=OK)</argsstring>
         <name>reply</name>
+        <qualifiedname>fc::http::reply::reply</qualifiedname>
         <param>
           <type><ref refid="structfc_1_1http_1_1reply_1abcd43db4a13e11cef4cae85c5dbe1b5c" kindref="member">status_code</ref></type>
           <declname>c</declname>
@@ -153,15 +159,12 @@
         </inbodydescription>
         <location file="libraries/fc/include/fc/network/http/connection.hpp" line="35" column="9" bodyfile="libraries/fc/include/fc/network/http/connection.hpp" bodystart="35" bodyend="35"/>
       </memberdef>
-      </sectiondef>
+    </sectiondef>
     <briefdescription>
     </briefdescription>
     <detaileddescription>
     </detaileddescription>
     <collaborationgraph>
-      <node id="2">
-        <label>string</label>
-      </node>
       <node id="1">
         <label>fc::http::reply</label>
         <link refid="structfc_1_1http_1_1reply"/>
@@ -169,8 +172,11 @@
           <edgelabel>body_as_string</edgelabel>
         </childnode>
       </node>
+      <node id="2">
+        <label>string</label>
+      </node>
     </collaborationgraph>
-    <location file="libraries/fc/include/fc/network/http/connection.hpp" line="24" column="1" bodyfile="libraries/fc/include/fc/network/http/connection.hpp" bodystart="23" bodyend="40"/>
+    <location file="libraries/fc/include/fc/network/http/connection.hpp" line="23" column="6" bodyfile="libraries/fc/include/fc/network/http/connection.hpp" bodystart="24" bodyend="40"/>
     <listofallmembers>
       <member refid="structfc_1_1http_1_1reply_1abcd43db4a13e11cef4cae85c5dbe1b5caf87be97346a08c011fd8ff9f5e4fb36a" prot="public" virt="non-virtual"><scope>fc::http::reply</scope><name>BadRequest</name></member>
       <member refid="structfc_1_1http_1_1reply_1a7470c779e673a9baf0dd2489da32886a" prot="public" virt="non-virtual"><scope>fc::http::reply</scope><name>body</name></member>

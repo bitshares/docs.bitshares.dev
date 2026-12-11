@@ -1,14 +1,15 @@
 <?xml version='1.0' encoding='UTF-8' standalone='no'?>
-<doxygen xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="compound.xsd" version="1.8.17">
+<doxygen xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="compound.xsd" version="1.9.8" xml:lang="en-US">
   <compounddef id="structgraphene_1_1wallet_1_1impl_1_1static__variant__map__visitor" kind="struct" language="C++" prot="public">
     <compoundname>graphene::wallet::impl::static_variant_map_visitor</compoundname>
     <includes refid="reflect__util_8hpp" local="no">reflect_util.hpp</includes>
-      <sectiondef kind="public-type">
+    <sectiondef kind="public-type">
       <memberdef kind="typedef" id="structgraphene_1_1wallet_1_1impl_1_1static__variant__map__visitor_1a6949d1eea00e38b36e035d71e1616563" prot="public" static="no">
         <type>void</type>
         <definition>typedef void graphene::wallet::impl::static_variant_map_visitor::result_type</definition>
         <argsstring></argsstring>
         <name>result_type</name>
+        <qualifiedname>graphene::wallet::impl::static_variant_map_visitor::result_type</qualifiedname>
         <briefdescription>
         </briefdescription>
         <detaileddescription>
@@ -17,13 +18,14 @@
         </inbodydescription>
         <location file="libraries/wallet/include/graphene/wallet/reflect_util.hpp" line="57" column="17" bodyfile="libraries/wallet/include/graphene/wallet/reflect_util.hpp" bodystart="57" bodyend="-1"/>
       </memberdef>
-      </sectiondef>
-      <sectiondef kind="public-attrib">
+    </sectiondef>
+    <sectiondef kind="public-attrib">
       <memberdef kind="variable" id="structgraphene_1_1wallet_1_1impl_1_1static__variant__map__visitor_1a8479ea7a59d720e08d3b5ad46862a4bc" prot="public" static="no" mutable="no">
         <type><ref refid="structgraphene_1_1wallet_1_1static__variant__map" kindref="compound">static_variant_map</ref></type>
         <definition>static_variant_map graphene::wallet::impl::static_variant_map_visitor::m</definition>
         <argsstring></argsstring>
         <name>m</name>
+        <qualifiedname>graphene::wallet::impl::static_variant_map_visitor::m</qualifiedname>
         <briefdescription>
         </briefdescription>
         <detaileddescription>
@@ -37,6 +39,7 @@
         <definition>uint16_t graphene::wallet::impl::static_variant_map_visitor::which</definition>
         <argsstring></argsstring>
         <name>which</name>
+        <qualifiedname>graphene::wallet::impl::static_variant_map_visitor::which</qualifiedname>
         <briefdescription>
         </briefdescription>
         <detaileddescription>
@@ -45,13 +48,14 @@
         </inbodydescription>
         <location file="libraries/wallet/include/graphene/wallet/reflect_util.hpp" line="69" column="13" bodyfile="libraries/wallet/include/graphene/wallet/reflect_util.hpp" bodystart="69" bodyend="-1"/>
       </memberdef>
-      </sectiondef>
-      <sectiondef kind="public-func">
+    </sectiondef>
+    <sectiondef kind="public-func">
       <memberdef kind="function" id="structgraphene_1_1wallet_1_1impl_1_1static__variant__map__visitor_1a51fc16ef6f9bc2deecb27016ca6c9db5" prot="public" static="no" const="no" explicit="no" inline="yes" virt="non-virtual">
         <type></type>
         <definition>graphene::wallet::impl::static_variant_map_visitor::static_variant_map_visitor</definition>
         <argsstring>()</argsstring>
         <name>static_variant_map_visitor</name>
+        <qualifiedname>graphene::wallet::impl::static_variant_map_visitor::static_variant_map_visitor</qualifiedname>
         <briefdescription>
         </briefdescription>
         <detaileddescription>
@@ -70,6 +74,7 @@
         <definition>result_type graphene::wallet::impl::static_variant_map_visitor::operator()</definition>
         <argsstring>(const T &amp;dummy)</argsstring>
         <name>operator()</name>
+        <qualifiedname>graphene::wallet::impl::static_variant_map_visitor::operator()</qualifiedname>
         <param>
           <type>const T &amp;</type>
           <declname>dummy</declname>
@@ -82,14 +87,18 @@
         </inbodydescription>
         <location file="libraries/wallet/include/graphene/wallet/reflect_util.hpp" line="60" column="16" bodyfile="libraries/wallet/include/graphene/wallet/reflect_util.hpp" bodystart="60" bodyend="66"/>
       </memberdef>
-      </sectiondef>
+    </sectiondef>
     <briefdescription>
     </briefdescription>
     <detaileddescription>
     </detaileddescription>
     <collaborationgraph>
-      <node id="3">
-        <label>vector&lt; string &gt;</label>
+      <node id="1">
+        <label>graphene::wallet::impl::static_variant_map_visitor</label>
+        <link refid="structgraphene_1_1wallet_1_1impl_1_1static__variant__map__visitor"/>
+        <childnode refid="2" relation="usage">
+          <edgelabel>m</edgelabel>
+        </childnode>
       </node>
       <node id="2">
         <label>graphene::wallet::static_variant_map</label>
@@ -98,15 +107,11 @@
           <edgelabel>which_to_name</edgelabel>
         </childnode>
       </node>
-      <node id="1">
-        <label>graphene::wallet::impl::static_variant_map_visitor</label>
-        <link refid="structgraphene_1_1wallet_1_1impl_1_1static__variant__map__visitor"/>
-        <childnode refid="2" relation="usage">
-          <edgelabel>m</edgelabel>
-        </childnode>
+      <node id="3">
+        <label>vector&lt; string &gt;</label>
       </node>
     </collaborationgraph>
-    <location file="libraries/wallet/include/graphene/wallet/reflect_util.hpp" line="54" column="1" bodyfile="libraries/wallet/include/graphene/wallet/reflect_util.hpp" bodystart="53" bodyend="70"/>
+    <location file="libraries/wallet/include/graphene/wallet/reflect_util.hpp" line="53" column="1" bodyfile="libraries/wallet/include/graphene/wallet/reflect_util.hpp" bodystart="54" bodyend="70"/>
     <listofallmembers>
       <member refid="structgraphene_1_1wallet_1_1impl_1_1static__variant__map__visitor_1a8479ea7a59d720e08d3b5ad46862a4bc" prot="public" virt="non-virtual"><scope>graphene::wallet::impl::static_variant_map_visitor</scope><name>m</name></member>
       <member refid="structgraphene_1_1wallet_1_1impl_1_1static__variant__map__visitor_1a7019e28f29d1b210a0d496bcd3e39a97" prot="public" virt="non-virtual"><scope>graphene::wallet::impl::static_variant_map_visitor</scope><name>operator()</name></member>

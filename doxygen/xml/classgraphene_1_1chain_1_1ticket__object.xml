@@ -1,15 +1,16 @@
 <?xml version='1.0' encoding='UTF-8' standalone='no'?>
-<doxygen xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="compound.xsd" version="1.8.17">
+<doxygen xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="compound.xsd" version="1.9.8" xml:lang="en-US">
   <compounddef id="classgraphene_1_1chain_1_1ticket__object" kind="class" language="C++" prot="public">
     <compoundname>graphene::chain::ticket_object</compoundname>
     <basecompoundref refid="classgraphene_1_1db_1_1abstract__object" prot="public" virt="non-virtual">graphene::db::abstract_object&lt; ticket_object, protocol_ids, ticket_object_type &gt;</basecompoundref>
     <includes refid="ticket__object_8hpp" local="no">ticket_object.hpp</includes>
-      <sectiondef kind="public-attrib">
+    <sectiondef kind="public-attrib">
       <memberdef kind="variable" id="classgraphene_1_1chain_1_1ticket__object_1afd8ce168e046126173ff6cbb9389bad5" prot="public" static="no" mutable="no">
         <type>account_id_type</type>
         <definition>account_id_type graphene::chain::ticket_object::account</definition>
         <argsstring></argsstring>
         <name>account</name>
+        <qualifiedname>graphene::chain::ticket_object::account</qualifiedname>
         <briefdescription>
 <para>The account who owns the ticket. </para>
         </briefdescription>
@@ -24,6 +25,7 @@
         <definition>ticket_type graphene::chain::ticket_object::target_type</definition>
         <argsstring></argsstring>
         <name>target_type</name>
+        <qualifiedname>graphene::chain::ticket_object::target_type</qualifiedname>
         <briefdescription>
 <para>The target type of the ticket. </para>
         </briefdescription>
@@ -38,6 +40,7 @@
         <definition>asset graphene::chain::ticket_object::amount</definition>
         <argsstring></argsstring>
         <name>amount</name>
+        <qualifiedname>graphene::chain::ticket_object::amount</qualifiedname>
         <briefdescription>
 <para>The token type and amount in the ticket. </para>
         </briefdescription>
@@ -52,6 +55,7 @@
         <definition>ticket_type graphene::chain::ticket_object::current_type</definition>
         <argsstring></argsstring>
         <name>current_type</name>
+        <qualifiedname>graphene::chain::ticket_object::current_type</qualifiedname>
         <briefdescription>
 <para>The current type of the ticket. </para>
         </briefdescription>
@@ -66,6 +70,7 @@
         <definition>ticket_status graphene::chain::ticket_object::status</definition>
         <argsstring></argsstring>
         <name>status</name>
+        <qualifiedname>graphene::chain::ticket_object::status</qualifiedname>
         <briefdescription>
 <para>The status of the ticket. </para>
         </briefdescription>
@@ -80,6 +85,7 @@
         <definition>share_type graphene::chain::ticket_object::value</definition>
         <argsstring></argsstring>
         <name>value</name>
+        <qualifiedname>graphene::chain::ticket_object::value</qualifiedname>
         <briefdescription>
 <para>The current value of the ticket. </para>
         </briefdescription>
@@ -90,10 +96,11 @@
         <location file="libraries/chain/include/graphene/chain/ticket_object.hpp" line="71" column="24" bodyfile="libraries/chain/include/graphene/chain/ticket_object.hpp" bodystart="71" bodyend="-1"/>
       </memberdef>
       <memberdef kind="variable" id="classgraphene_1_1chain_1_1ticket__object_1a2f5e76a3a11a8524c6974d4f9c93c3a5" prot="public" static="no" mutable="no">
-        <type><ref refid="classfc_1_1time__point__sec" kindref="compound">time_point_sec</ref></type>
+        <type>time_point_sec</type>
         <definition>time_point_sec graphene::chain::ticket_object::next_auto_update_time</definition>
         <argsstring></argsstring>
         <name>next_auto_update_time</name>
+        <qualifiedname>graphene::chain::ticket_object::next_auto_update_time</qualifiedname>
         <briefdescription>
 <para>The next time that the ticket will be automatically updated. </para>
         </briefdescription>
@@ -104,10 +111,11 @@
         <location file="libraries/chain/include/graphene/chain/ticket_object.hpp" line="72" column="24" bodyfile="libraries/chain/include/graphene/chain/ticket_object.hpp" bodystart="72" bodyend="-1"/>
       </memberdef>
       <memberdef kind="variable" id="classgraphene_1_1chain_1_1ticket__object_1a41d594e12a44e544602f66c160659243" prot="public" static="no" mutable="no">
-        <type><ref refid="classfc_1_1time__point__sec" kindref="compound">time_point_sec</ref></type>
+        <type>time_point_sec</type>
         <definition>time_point_sec graphene::chain::ticket_object::next_type_downgrade_time</definition>
         <argsstring></argsstring>
         <name>next_type_downgrade_time</name>
+        <qualifiedname>graphene::chain::ticket_object::next_type_downgrade_time</qualifiedname>
         <initializer>= <ref refid="classfc_1_1time__point__sec_1a45d3b7342e76cfb07ef1845d75b57a39" kindref="member">time_point_sec::maximum</ref>()</initializer>
         <briefdescription>
 <para>When the account has ever started a downgrade or withdrawal, the scheduled auto-update time is stored here. </para>
@@ -118,13 +126,14 @@
         </inbodydescription>
         <location file="libraries/chain/include/graphene/chain/ticket_object.hpp" line="75" column="24" bodyfile="libraries/chain/include/graphene/chain/ticket_object.hpp" bodystart="75" bodyend="-1"/>
       </memberdef>
-      </sectiondef>
-      <sectiondef kind="public-static-attrib">
+    </sectiondef>
+    <sectiondef kind="public-static-attrib">
       <memberdef kind="variable" id="classgraphene_1_1chain_1_1ticket__object_1ad57bbc521c9ecf40120d3e1378420bba" prot="public" static="yes" constexpr="yes" mutable="no">
         <type>constexpr uint32_t</type>
         <definition>constexpr uint32_t graphene::chain::ticket_object::lock_forever_update_steps</definition>
         <argsstring></argsstring>
         <name>lock_forever_update_steps</name>
+        <qualifiedname>graphene::chain::ticket_object::lock_forever_update_steps</qualifiedname>
         <initializer>= 4</initializer>
         <briefdescription>
         </briefdescription>
@@ -139,6 +148,7 @@
         <definition>constexpr uint32_t graphene::chain::ticket_object::seconds_per_lock_forever_update_step</definition>
         <argsstring></argsstring>
         <name>seconds_per_lock_forever_update_step</name>
+        <qualifiedname>graphene::chain::ticket_object::seconds_per_lock_forever_update_step</qualifiedname>
         <initializer>= 180 * 86400</initializer>
         <briefdescription>
         </briefdescription>
@@ -153,6 +163,7 @@
         <definition>constexpr uint32_t graphene::chain::ticket_object::seconds_per_charging_step</definition>
         <argsstring></argsstring>
         <name>seconds_per_charging_step</name>
+        <qualifiedname>graphene::chain::ticket_object::seconds_per_charging_step</qualifiedname>
         <initializer>= 15 * 86400</initializer>
         <briefdescription>
         </briefdescription>
@@ -167,6 +178,7 @@
         <definition>constexpr uint32_t graphene::chain::ticket_object::seconds_to_cancel_charging</definition>
         <argsstring></argsstring>
         <name>seconds_to_cancel_charging</name>
+        <qualifiedname>graphene::chain::ticket_object::seconds_to_cancel_charging</qualifiedname>
         <initializer>= 7 * 86400</initializer>
         <briefdescription>
         </briefdescription>
@@ -176,13 +188,14 @@
         </inbodydescription>
         <location file="libraries/chain/include/graphene/chain/ticket_object.hpp" line="81" column="33" bodyfile="libraries/chain/include/graphene/chain/ticket_object.hpp" bodystart="81" bodyend="-1"/>
       </memberdef>
-      </sectiondef>
-      <sectiondef kind="public-static-func">
+    </sectiondef>
+    <sectiondef kind="public-static-func">
       <memberdef kind="function" id="classgraphene_1_1chain_1_1ticket__object_1a66d93694adfb4691713b517aafdbd8cd" prot="public" static="yes" const="no" explicit="no" inline="yes" virt="non-virtual">
         <type>uint32_t</type>
         <definition>static uint32_t graphene::chain::ticket_object::seconds_to_downgrade</definition>
         <argsstring>(ticket_type i)</argsstring>
         <name>seconds_to_downgrade</name>
+        <qualifiedname>graphene::chain::ticket_object::seconds_to_downgrade</qualifiedname>
         <param>
           <type><ref refid="namespacegraphene_1_1protocol_1af90f1034c9ac27d8290e0fa8120c8269" kindref="member">ticket_type</ref></type>
           <declname>i</declname>
@@ -200,6 +213,7 @@
         <definition>static uint8_t graphene::chain::ticket_object::value_multiplier</definition>
         <argsstring>(ticket_type i, ticket_version version)</argsstring>
         <name>value_multiplier</name>
+        <qualifiedname>graphene::chain::ticket_object::value_multiplier</qualifiedname>
         <param>
           <type><ref refid="namespacegraphene_1_1protocol_1af90f1034c9ac27d8290e0fa8120c8269" kindref="member">ticket_type</ref></type>
           <declname>i</declname>
@@ -216,13 +230,14 @@
         </inbodydescription>
         <location file="libraries/chain/include/graphene/chain/ticket_object.hpp" line="86" column="22" bodyfile="libraries/chain/include/graphene/chain/ticket_object.hpp" bodystart="86" bodyend="91"/>
       </memberdef>
-      </sectiondef>
-      <sectiondef kind="public-func">
+    </sectiondef>
+    <sectiondef kind="public-func">
       <memberdef kind="function" id="classgraphene_1_1chain_1_1ticket__object_1a1e1766002bf5aaaf8076c513d40e3f48" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
         <type>void</type>
         <definition>void ticket_object::init_new</definition>
         <argsstring>(time_point_sec now, account_id_type new_account, ticket_type new_target_type, const asset &amp;new_amount, ticket_version version)</argsstring>
         <name>init_new</name>
+        <qualifiedname>graphene::chain::ticket_object::init_new</qualifiedname>
         <param>
           <type>time_point_sec</type>
           <declname>now</declname>
@@ -257,6 +272,7 @@
         <definition>void ticket_object::init_split</definition>
         <argsstring>(time_point_sec now, const ticket_object &amp;old_ticket, ticket_type new_target_type, const asset &amp;new_amount, ticket_version version)</argsstring>
         <name>init_split</name>
+        <qualifiedname>graphene::chain::ticket_object::init_split</qualifiedname>
         <param>
           <type>time_point_sec</type>
           <declname>now</declname>
@@ -291,6 +307,7 @@
         <definition>void ticket_object::update_target_type</definition>
         <argsstring>(time_point_sec now, ticket_type new_target_type, ticket_version version)</argsstring>
         <name>update_target_type</name>
+        <qualifiedname>graphene::chain::ticket_object::update_target_type</qualifiedname>
         <param>
           <type>time_point_sec</type>
           <declname>now</declname>
@@ -317,6 +334,7 @@
         <definition>void ticket_object::adjust_amount</definition>
         <argsstring>(const asset &amp;delta_amount, ticket_version version)</argsstring>
         <name>adjust_amount</name>
+        <qualifiedname>graphene::chain::ticket_object::adjust_amount</qualifiedname>
         <param>
           <type>const <ref refid="structgraphene_1_1protocol_1_1asset" kindref="compound">asset</ref> &amp;</type>
           <declname>delta_amount</declname>
@@ -339,6 +357,7 @@
         <definition>void ticket_object::auto_update</definition>
         <argsstring>(ticket_version version)</argsstring>
         <name>auto_update</name>
+        <qualifiedname>graphene::chain::ticket_object::auto_update</qualifiedname>
         <param>
           <type><ref refid="namespacegraphene_1_1chain_1ac49190472e16bef0beceb9b63d326c96" kindref="member">ticket_version</ref></type>
           <declname>version</declname>
@@ -352,13 +371,14 @@
         </inbodydescription>
         <location file="libraries/chain/include/graphene/chain/ticket_object.hpp" line="108" column="12" bodyfile="libraries/chain/ticket_object.cpp" bodystart="101" bodyend="162"/>
       </memberdef>
-      </sectiondef>
-      <sectiondef kind="private-func">
+    </sectiondef>
+    <sectiondef kind="private-func">
       <memberdef kind="function" id="classgraphene_1_1chain_1_1ticket__object_1a34ab687d4a9d9f43bf612f289eb68d49" prot="private" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
         <type>void</type>
         <definition>void ticket_object::update_value</definition>
         <argsstring>(ticket_version version)</argsstring>
         <name>update_value</name>
+        <qualifiedname>graphene::chain::ticket_object::update_value</qualifiedname>
         <param>
           <type><ref refid="namespacegraphene_1_1chain_1ac49190472e16bef0beceb9b63d326c96" kindref="member">ticket_version</ref></type>
           <declname>version</declname>
@@ -372,15 +392,27 @@
         </inbodydescription>
         <location file="libraries/chain/include/graphene/chain/ticket_object.hpp" line="112" column="12" bodyfile="libraries/chain/ticket_object.cpp" bodystart="164" bodyend="171"/>
       </memberdef>
-      </sectiondef>
+    </sectiondef>
     <briefdescription>
 <para>a ticket for governance voting </para>
     </briefdescription>
     <detaileddescription>
     </detaileddescription>
     <inheritancegraph>
+      <node id="2">
+        <label>graphene::db::abstract_object&lt; ticket_object, protocol_ids, ticket_object_type &gt;</label>
+        <link refid="classgraphene_1_1db_1_1abstract__object"/>
+        <childnode refid="3" relation="public-inheritance">
+        </childnode>
+      </node>
+      <node id="1">
+        <label>graphene::chain::ticket_object</label>
+        <link refid="classgraphene_1_1chain_1_1ticket__object"/>
+        <childnode refid="2" relation="public-inheritance">
+        </childnode>
+      </node>
       <node id="3">
-        <label>graphene::db::base_abstract_object&lt; ticket_object &gt;</label>
+        <label>graphene::db::base_abstract_object&lt; DerivedClass &gt;</label>
         <link refid="classgraphene_1_1db_1_1base__abstract__object"/>
         <childnode refid="4" relation="public-inheritance">
         </childnode>
@@ -389,49 +421,38 @@
         <label>graphene::db::object</label>
         <link refid="classgraphene_1_1db_1_1object"/>
       </node>
-      <node id="1">
-        <label>graphene::chain::ticket_object</label>
-        <link refid="classgraphene_1_1chain_1_1ticket__object"/>
-        <childnode refid="2" relation="public-inheritance">
-        </childnode>
-      </node>
+    </inheritancegraph>
+    <collaborationgraph>
       <node id="2">
         <label>graphene::db::abstract_object&lt; ticket_object, protocol_ids, ticket_object_type &gt;</label>
         <link refid="classgraphene_1_1db_1_1abstract__object"/>
         <childnode refid="3" relation="public-inheritance">
         </childnode>
       </node>
-    </inheritancegraph>
-    <collaborationgraph>
-      <node id="8">
-        <label>fc::safe_base&lt; int64_t &gt;</label>
+      <node id="9">
+        <label>fc::safe_base&lt; T, &gt;</label>
         <link refid="structfc_1_1safe__base"/>
       </node>
-      <node id="3">
-        <label>graphene::db::base_abstract_object&lt; ticket_object &gt;</label>
-        <link refid="classgraphene_1_1db_1_1base__abstract__object"/>
-        <childnode refid="4" relation="public-inheritance">
+      <node id="1">
+        <label>graphene::chain::ticket_object</label>
+        <link refid="classgraphene_1_1chain_1_1ticket__object"/>
+        <childnode refid="2" relation="public-inheritance">
         </childnode>
-      </node>
-      <node id="9">
-        <label>account_id_type</label>
-      </node>
-      <node id="7">
-        <label>fc::safe&lt; int64_t &gt;</label>
-        <link refid="structfc_1_1safe"/>
-        <childnode refid="8" relation="public-inheritance">
+        <childnode refid="6" relation="usage">
+          <edgelabel>account</edgelabel>
         </childnode>
-      </node>
-      <node id="6">
-        <label>graphene::protocol::asset</label>
-        <link refid="structgraphene_1_1protocol_1_1asset"/>
         <childnode refid="7" relation="usage">
           <edgelabel>amount</edgelabel>
         </childnode>
+        <childnode refid="8" relation="usage">
+          <edgelabel>value</edgelabel>
+        </childnode>
       </node>
-      <node id="5">
-        <label>graphene::db::object_id_type</label>
-        <link refid="structgraphene_1_1db_1_1object__id__type"/>
+      <node id="3">
+        <label>graphene::db::base_abstract_object&lt; DerivedClass &gt;</label>
+        <link refid="classgraphene_1_1db_1_1base__abstract__object"/>
+        <childnode refid="4" relation="public-inheritance">
+        </childnode>
       </node>
       <node id="4">
         <label>graphene::db::object</label>
@@ -440,39 +461,37 @@
           <edgelabel>id</edgelabel>
         </childnode>
       </node>
-      <node id="1">
-        <label>graphene::chain::ticket_object</label>
-        <link refid="classgraphene_1_1chain_1_1ticket__object"/>
-        <childnode refid="2" relation="public-inheritance">
-        </childnode>
-        <childnode refid="6" relation="usage">
+      <node id="5">
+        <label>graphene::db::object_id_type</label>
+        <link refid="structgraphene_1_1db_1_1object__id__type"/>
+      </node>
+      <node id="6">
+        <label>account_id_type</label>
+      </node>
+      <node id="7">
+        <label>graphene::protocol::asset</label>
+        <link refid="structgraphene_1_1protocol_1_1asset"/>
+        <childnode refid="8" relation="usage">
           <edgelabel>amount</edgelabel>
         </childnode>
-        <childnode refid="9" relation="usage">
-          <edgelabel>account</edgelabel>
-        </childnode>
-        <childnode refid="7" relation="usage">
-          <edgelabel>value</edgelabel>
-        </childnode>
       </node>
-      <node id="2">
-        <label>graphene::db::abstract_object&lt; ticket_object, protocol_ids, ticket_object_type &gt;</label>
-        <link refid="classgraphene_1_1db_1_1abstract__object"/>
-        <childnode refid="3" relation="public-inheritance">
+      <node id="8">
+        <label>fc::safe&lt; int64_t &gt;</label>
+        <link refid="structfc_1_1safe"/>
+        <childnode refid="9" relation="public-inheritance">
         </childnode>
       </node>
     </collaborationgraph>
-    <location file="libraries/chain/include/graphene/chain/ticket_object.hpp" line="63" column="1" bodyfile="libraries/chain/include/graphene/chain/ticket_object.hpp" bodystart="62" bodyend="114"/>
+    <location file="libraries/chain/include/graphene/chain/ticket_object.hpp" line="62" column="1" bodyfile="libraries/chain/include/graphene/chain/ticket_object.hpp" bodystart="63" bodyend="114"/>
     <listofallmembers>
       <member refid="classgraphene_1_1db_1_1abstract__object_1a62b6a9a9290a38dc05763d920186872c" prot="public" virt="non-virtual"><scope>graphene::chain::ticket_object</scope><name>abstract_object</name></member>
       <member refid="classgraphene_1_1chain_1_1ticket__object_1afd8ce168e046126173ff6cbb9389bad5" prot="public" virt="non-virtual"><scope>graphene::chain::ticket_object</scope><name>account</name></member>
       <member refid="classgraphene_1_1chain_1_1ticket__object_1a42270c0b526dedf32373be96123bcf28" prot="public" virt="non-virtual"><scope>graphene::chain::ticket_object</scope><name>adjust_amount</name></member>
       <member refid="classgraphene_1_1chain_1_1ticket__object_1a0dbcb6884ad59e634f29333051483838" prot="public" virt="non-virtual"><scope>graphene::chain::ticket_object</scope><name>amount</name></member>
       <member refid="classgraphene_1_1chain_1_1ticket__object_1a1f0c90dd2a708fe54103c82732bbee19" prot="public" virt="non-virtual"><scope>graphene::chain::ticket_object</scope><name>auto_update</name></member>
-      <member refid="classgraphene_1_1db_1_1base__abstract__object_1af3a4c0e78138f72a0e5fd120f4105488" prot="public" virt="non-virtual"><scope>graphene::chain::ticket_object</scope><name>clone</name></member>
-      <member refid="classgraphene_1_1db_1_1object_1a338c362d7ad8dec65847ed1621b0364a" prot="public" virt="pure-virtual" ambiguityscope="graphene::db::object::"><scope>graphene::chain::ticket_object</scope><name>clone</name></member>
+      <member refid="classgraphene_1_1db_1_1base__abstract__object_1a32b25226081a4f28a1f0a45d78d037e9" prot="public" virt="virtual"><scope>graphene::chain::ticket_object</scope><name>clone</name></member>
       <member refid="classgraphene_1_1chain_1_1ticket__object_1ac4a3e19f1e5279930888dcb396ea863f" prot="public" virt="non-virtual"><scope>graphene::chain::ticket_object</scope><name>current_type</name></member>
-      <member refid="classgraphene_1_1db_1_1abstract__object_1abdd95dc811d3bf7dbdc9aa0251129f81" prot="public" virt="non-virtual"><scope>graphene::chain::ticket_object</scope><name>get_id</name></member>
+      <member refid="classgraphene_1_1db_1_1abstract__object_1a2b7b4acd9b0a2166b51e89eca89910f8" prot="public" virt="non-virtual"><scope>graphene::chain::ticket_object</scope><name>get_id</name></member>
       <member refid="classgraphene_1_1db_1_1object_1a2ce812569d565a45dda1420cfbdf79ad" prot="public" virt="non-virtual"><scope>graphene::chain::ticket_object</scope><name>id</name></member>
       <member refid="classgraphene_1_1chain_1_1ticket__object_1a1e1766002bf5aaaf8076c513d40e3f48" prot="public" virt="non-virtual"><scope>graphene::chain::ticket_object</scope><name>init_new</name></member>
       <member refid="classgraphene_1_1chain_1_1ticket__object_1a16e3b43471be05489a191579a6fe9d18" prot="public" virt="non-virtual"><scope>graphene::chain::ticket_object</scope><name>init_split</name></member>
@@ -482,9 +501,7 @@
       <member refid="classgraphene_1_1chain_1_1ticket__object_1a41d594e12a44e544602f66c160659243" prot="public" virt="non-virtual"><scope>graphene::chain::ticket_object</scope><name>next_type_downgrade_time</name></member>
       <member refid="classgraphene_1_1db_1_1base__abstract__object_1ae57a6f64a9444b2f0fa0c937be480f54" prot="public" virt="non-virtual"><scope>graphene::chain::ticket_object</scope><name>object</name></member>
       <member refid="classgraphene_1_1db_1_1base__abstract__object_1abc6d16d10de6c2e780d62918a458276f" prot="public" virt="non-virtual"><scope>graphene::chain::ticket_object</scope><name>object</name></member>
-      <member refid="classgraphene_1_1db_1_1object_1abc6d16d10de6c2e780d62918a458276f" prot="public" virt="non-virtual" ambiguityscope="graphene::db::object::"><scope>graphene::chain::ticket_object</scope><name>object</name></member>
-      <member refid="classgraphene_1_1db_1_1base__abstract__object_1a9ba1e81bf5d130ad4f61cc95c8c9861f" prot="public" virt="non-virtual"><scope>graphene::chain::ticket_object</scope><name>pack</name></member>
-      <member refid="classgraphene_1_1db_1_1object_1ae0ac940716e76ee0876fbfc3023b26eb" prot="public" virt="pure-virtual" ambiguityscope="graphene::db::object::"><scope>graphene::chain::ticket_object</scope><name>pack</name></member>
+      <member refid="classgraphene_1_1db_1_1base__abstract__object_1aaf29b584b66304ef97e11eb45cc39b31" prot="public" virt="virtual"><scope>graphene::chain::ticket_object</scope><name>pack</name></member>
       <member refid="classgraphene_1_1chain_1_1ticket__object_1acafff7cd00fc42dec2be2f1815f2b25f" prot="public" virt="non-virtual"><scope>graphene::chain::ticket_object</scope><name>seconds_per_charging_step</name></member>
       <member refid="classgraphene_1_1chain_1_1ticket__object_1a2d44f6925e6df56056f633d1d850aa1f" prot="public" virt="non-virtual"><scope>graphene::chain::ticket_object</scope><name>seconds_per_lock_forever_update_step</name></member>
       <member refid="classgraphene_1_1chain_1_1ticket__object_1a465d5223bf5cd0ca69827aaa7b8e1592" prot="public" virt="non-virtual"><scope>graphene::chain::ticket_object</scope><name>seconds_to_cancel_charging</name></member>
@@ -492,8 +509,7 @@
       <member refid="classgraphene_1_1db_1_1abstract__object_1afb1fe30941a4e9e6d3ca3f4a55c9e59b" prot="public" virt="non-virtual"><scope>graphene::chain::ticket_object</scope><name>space_id</name></member>
       <member refid="classgraphene_1_1chain_1_1ticket__object_1a5b1461ed92ad031fee393fccdbda5661" prot="public" virt="non-virtual"><scope>graphene::chain::ticket_object</scope><name>status</name></member>
       <member refid="classgraphene_1_1chain_1_1ticket__object_1a8dcdf761b7a74f06a3245fdf49c1f0cd" prot="public" virt="non-virtual"><scope>graphene::chain::ticket_object</scope><name>target_type</name></member>
-      <member refid="classgraphene_1_1db_1_1base__abstract__object_1a7dd7f3ea796b0f3ec9b4899b3e33e4b2" prot="public" virt="non-virtual"><scope>graphene::chain::ticket_object</scope><name>to_variant</name></member>
-      <member refid="classgraphene_1_1db_1_1object_1aca896a32d67ffbcddd2a831c87c24644" prot="public" virt="pure-virtual" ambiguityscope="graphene::db::object::"><scope>graphene::chain::ticket_object</scope><name>to_variant</name></member>
+      <member refid="classgraphene_1_1db_1_1base__abstract__object_1a7dd7f3ea796b0f3ec9b4899b3e33e4b2" prot="public" virt="virtual"><scope>graphene::chain::ticket_object</scope><name>to_variant</name></member>
       <member refid="classgraphene_1_1db_1_1abstract__object_1ab3d8c613dd39c1b04abfb7ac758246e6" prot="public" virt="non-virtual"><scope>graphene::chain::ticket_object</scope><name>type_id</name></member>
       <member refid="classgraphene_1_1chain_1_1ticket__object_1a0391dbf387d4d3cecf0a73ae1c8f6b86" prot="public" virt="non-virtual"><scope>graphene::chain::ticket_object</scope><name>update_target_type</name></member>
       <member refid="classgraphene_1_1chain_1_1ticket__object_1a34ab687d4a9d9f43bf612f289eb68d49" prot="private" virt="non-virtual"><scope>graphene::chain::ticket_object</scope><name>update_value</name></member>

@@ -1,14 +1,15 @@
 <?xml version='1.0' encoding='UTF-8' standalone='no'?>
-<doxygen xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="compound.xsd" version="1.8.17">
+<doxygen xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="compound.xsd" version="1.9.8" xml:lang="en-US">
   <compounddef id="classfc_1_1bloom__filter" kind="class" language="C++" prot="public">
     <compoundname>fc::bloom_filter</compoundname>
     <includes refid="bloom__filter_8hpp" local="no">bloom_filter.hpp</includes>
-      <sectiondef kind="protected-type">
+    <sectiondef kind="protected-type">
       <memberdef kind="typedef" id="classfc_1_1bloom__filter_1af12d535213b1ff5966b9a61b4237a5d4" prot="protected" static="no">
         <type>unsigned int</type>
         <definition>typedef unsigned int fc::bloom_filter::bloom_type</definition>
         <argsstring></argsstring>
         <name>bloom_type</name>
+        <qualifiedname>fc::bloom_filter::bloom_type</qualifiedname>
         <briefdescription>
         </briefdescription>
         <detaileddescription>
@@ -22,6 +23,7 @@
         <definition>typedef unsigned char fc::bloom_filter::cell_type</definition>
         <argsstring></argsstring>
         <name>cell_type</name>
+        <qualifiedname>fc::bloom_filter::cell_type</qualifiedname>
         <briefdescription>
         </briefdescription>
         <detaileddescription>
@@ -35,6 +37,7 @@
         <definition>typedef std::vector&lt;unsigned char&gt; fc::bloom_filter::table_type</definition>
         <argsstring></argsstring>
         <name>table_type</name>
+        <qualifiedname>fc::bloom_filter::table_type</qualifiedname>
         <briefdescription>
         </briefdescription>
         <detaileddescription>
@@ -43,13 +46,14 @@
         </inbodydescription>
         <location file="libraries/fc/include/fc/bloom_filter.hpp" line="185" column="24" bodyfile="libraries/fc/include/fc/bloom_filter.hpp" bodystart="185" bodyend="-1"/>
       </memberdef>
-      </sectiondef>
-      <sectiondef kind="public-attrib">
+    </sectiondef>
+    <sectiondef kind="public-attrib">
       <memberdef kind="variable" id="classfc_1_1bloom__filter_1a4aa68713801e124ed96fdeb6acdc91da" prot="public" static="no" mutable="no">
         <type>std::vector&lt; <ref refid="classfc_1_1bloom__filter_1af12d535213b1ff5966b9a61b4237a5d4" kindref="member">bloom_type</ref> &gt;</type>
         <definition>std::vector&lt;bloom_type&gt; fc::bloom_filter::salt_</definition>
         <argsstring></argsstring>
         <name>salt_</name>
+        <qualifiedname>fc::bloom_filter::salt_</qualifiedname>
         <briefdescription>
         </briefdescription>
         <detaileddescription>
@@ -63,6 +67,7 @@
         <definition>std::vector&lt;unsigned char&gt; fc::bloom_filter::bit_table_</definition>
         <argsstring></argsstring>
         <name>bit_table_</name>
+        <qualifiedname>fc::bloom_filter::bit_table_</qualifiedname>
         <briefdescription>
         </briefdescription>
         <detaileddescription>
@@ -76,6 +81,7 @@
         <definition>unsigned int fc::bloom_filter::salt_count_</definition>
         <argsstring></argsstring>
         <name>salt_count_</name>
+        <qualifiedname>fc::bloom_filter::salt_count_</qualifiedname>
         <briefdescription>
         </briefdescription>
         <detaileddescription>
@@ -89,6 +95,7 @@
         <definition>unsigned long long int fc::bloom_filter::table_size_</definition>
         <argsstring></argsstring>
         <name>table_size_</name>
+        <qualifiedname>fc::bloom_filter::table_size_</qualifiedname>
         <briefdescription>
         </briefdescription>
         <detaileddescription>
@@ -102,6 +109,7 @@
         <definition>unsigned long long int fc::bloom_filter::projected_element_count_</definition>
         <argsstring></argsstring>
         <name>projected_element_count_</name>
+        <qualifiedname>fc::bloom_filter::projected_element_count_</qualifiedname>
         <briefdescription>
         </briefdescription>
         <detaileddescription>
@@ -115,6 +123,7 @@
         <definition>unsigned long long int fc::bloom_filter::inserted_element_count_</definition>
         <argsstring></argsstring>
         <name>inserted_element_count_</name>
+        <qualifiedname>fc::bloom_filter::inserted_element_count_</qualifiedname>
         <briefdescription>
         </briefdescription>
         <detaileddescription>
@@ -128,6 +137,7 @@
         <definition>unsigned long long int fc::bloom_filter::random_seed_</definition>
         <argsstring></argsstring>
         <name>random_seed_</name>
+        <qualifiedname>fc::bloom_filter::random_seed_</qualifiedname>
         <briefdescription>
         </briefdescription>
         <detaileddescription>
@@ -141,6 +151,7 @@
         <definition>double fc::bloom_filter::desired_false_positive_probability_</definition>
         <argsstring></argsstring>
         <name>desired_false_positive_probability_</name>
+        <qualifiedname>fc::bloom_filter::desired_false_positive_probability_</qualifiedname>
         <briefdescription>
         </briefdescription>
         <detaileddescription>
@@ -149,13 +160,14 @@
         </inbodydescription>
         <location file="libraries/fc/include/fc/bloom_filter.hpp" line="633" column="31" bodyfile="libraries/fc/include/fc/bloom_filter.hpp" bodystart="633" bodyend="-1"/>
       </memberdef>
-      </sectiondef>
-      <sectiondef kind="public-func">
+    </sectiondef>
+    <sectiondef kind="public-func">
       <memberdef kind="function" id="classfc_1_1bloom__filter_1a7e7427cbb9e7cf1fe3b293ed18db0a8e" prot="public" static="no" const="no" explicit="no" inline="yes" virt="non-virtual">
         <type></type>
         <definition>fc::bloom_filter::bloom_filter</definition>
         <argsstring>()</argsstring>
         <name>bloom_filter</name>
+        <qualifiedname>fc::bloom_filter::bloom_filter</qualifiedname>
         <briefdescription>
         </briefdescription>
         <detaileddescription>
@@ -169,6 +181,7 @@
         <definition>fc::bloom_filter::bloom_filter</definition>
         <argsstring>(const bloom_parameters &amp;p)</argsstring>
         <name>bloom_filter</name>
+        <qualifiedname>fc::bloom_filter::bloom_filter</qualifiedname>
         <param>
           <type>const <ref refid="classfc_1_1bloom__parameters" kindref="compound">bloom_parameters</ref> &amp;</type>
           <declname>p</declname>
@@ -186,6 +199,7 @@
         <definition>fc::bloom_filter::bloom_filter</definition>
         <argsstring>(const bloom_filter &amp;filter)</argsstring>
         <name>bloom_filter</name>
+        <qualifiedname>fc::bloom_filter::bloom_filter</qualifiedname>
         <param>
           <type>const <ref refid="classfc_1_1bloom__filter" kindref="compound">bloom_filter</ref> &amp;</type>
           <declname>filter</declname>
@@ -203,6 +217,7 @@
         <definition>bool fc::bloom_filter::operator==</definition>
         <argsstring>(const bloom_filter &amp;f) const</argsstring>
         <name>operator==</name>
+        <qualifiedname>fc::bloom_filter::operator==</qualifiedname>
         <param>
           <type>const <ref refid="classfc_1_1bloom__filter" kindref="compound">bloom_filter</ref> &amp;</type>
           <declname>f</declname>
@@ -220,6 +235,7 @@
         <definition>bool fc::bloom_filter::operator!=</definition>
         <argsstring>(const bloom_filter &amp;f) const</argsstring>
         <name>operator!=</name>
+        <qualifiedname>fc::bloom_filter::operator!=</qualifiedname>
         <param>
           <type>const <ref refid="classfc_1_1bloom__filter" kindref="compound">bloom_filter</ref> &amp;</type>
           <declname>f</declname>
@@ -232,11 +248,12 @@
         </inbodydescription>
         <location file="libraries/fc/include/fc/bloom_filter.hpp" line="236" column="16" bodyfile="libraries/fc/include/fc/bloom_filter.hpp" bodystart="236" bodyend="239"/>
       </memberdef>
-      <memberdef kind="function" id="classfc_1_1bloom__filter_1aaa5d5b00255f6b03da2f46d49524eeda" prot="public" static="no" const="no" explicit="no" inline="yes" virt="non-virtual">
+      <memberdef kind="function" id="classfc_1_1bloom__filter_1a5a32b81e9f0ff5824c6760d5a7fac63d" prot="public" static="no" const="no" explicit="no" inline="yes" virt="non-virtual">
         <type><ref refid="classfc_1_1bloom__filter" kindref="compound">bloom_filter</ref> &amp;</type>
-        <definition>bloom_filter&amp; fc::bloom_filter::operator=</definition>
+        <definition>bloom_filter &amp; fc::bloom_filter::operator=</definition>
         <argsstring>(const bloom_filter &amp;f)</argsstring>
         <name>operator=</name>
+        <qualifiedname>fc::bloom_filter::operator=</qualifiedname>
         <param>
           <type>const <ref refid="classfc_1_1bloom__filter" kindref="compound">bloom_filter</ref> &amp;</type>
           <declname>f</declname>
@@ -254,6 +271,7 @@
         <definition>virtual fc::bloom_filter::~bloom_filter</definition>
         <argsstring>()</argsstring>
         <name>~bloom_filter</name>
+        <qualifiedname>fc::bloom_filter::~bloom_filter</qualifiedname>
         <briefdescription>
         </briefdescription>
         <detaileddescription>
@@ -267,6 +285,7 @@
         <definition>bool fc::bloom_filter::operator!</definition>
         <argsstring>() const</argsstring>
         <name>operator!</name>
+        <qualifiedname>fc::bloom_filter::operator!</qualifiedname>
         <briefdescription>
         </briefdescription>
         <detaileddescription>
@@ -280,6 +299,7 @@
         <definition>void fc::bloom_filter::clear</definition>
         <argsstring>()</argsstring>
         <name>clear</name>
+        <qualifiedname>fc::bloom_filter::clear</qualifiedname>
         <briefdescription>
         </briefdescription>
         <detaileddescription>
@@ -293,6 +313,7 @@
         <definition>void fc::bloom_filter::insert</definition>
         <argsstring>(const unsigned char *key_begin, const std::size_t &amp;length)</argsstring>
         <name>insert</name>
+        <qualifiedname>fc::bloom_filter::insert</qualifiedname>
         <param>
           <type>const unsigned char *</type>
           <declname>key_begin</declname>
@@ -319,6 +340,7 @@
         <definition>void fc::bloom_filter::insert</definition>
         <argsstring>(const T &amp;t)</argsstring>
         <name>insert</name>
+        <qualifiedname>fc::bloom_filter::insert</qualifiedname>
         <param>
           <type>const T &amp;</type>
           <declname>t</declname>
@@ -336,6 +358,7 @@
         <definition>void fc::bloom_filter::insert</definition>
         <argsstring>(const std::string &amp;key)</argsstring>
         <name>insert</name>
+        <qualifiedname>fc::bloom_filter::insert</qualifiedname>
         <param>
           <type>const std::string &amp;</type>
           <declname>key</declname>
@@ -353,6 +376,7 @@
         <definition>void fc::bloom_filter::insert</definition>
         <argsstring>(const char *data, const std::size_t &amp;length)</argsstring>
         <name>insert</name>
+        <qualifiedname>fc::bloom_filter::insert</qualifiedname>
         <param>
           <type>const char *</type>
           <declname>data</declname>
@@ -379,6 +403,7 @@
         <definition>void fc::bloom_filter::insert</definition>
         <argsstring>(const InputIterator begin, const InputIterator end)</argsstring>
         <name>insert</name>
+        <qualifiedname>fc::bloom_filter::insert</qualifiedname>
         <param>
           <type>const InputIterator</type>
           <declname>begin</declname>
@@ -400,6 +425,7 @@
         <definition>virtual bool fc::bloom_filter::contains</definition>
         <argsstring>(const unsigned char *key_begin, const std::size_t length) const</argsstring>
         <name>contains</name>
+        <qualifiedname>fc::bloom_filter::contains</qualifiedname>
         <param>
           <type>const unsigned char *</type>
           <declname>key_begin</declname>
@@ -426,6 +452,7 @@
         <definition>bool fc::bloom_filter::contains</definition>
         <argsstring>(const T &amp;t) const</argsstring>
         <name>contains</name>
+        <qualifiedname>fc::bloom_filter::contains</qualifiedname>
         <param>
           <type>const T &amp;</type>
           <declname>t</declname>
@@ -443,6 +470,7 @@
         <definition>bool fc::bloom_filter::contains</definition>
         <argsstring>(const std::string &amp;key) const</argsstring>
         <name>contains</name>
+        <qualifiedname>fc::bloom_filter::contains</qualifiedname>
         <param>
           <type>const std::string &amp;</type>
           <declname>key</declname>
@@ -460,6 +488,7 @@
         <definition>bool fc::bloom_filter::contains</definition>
         <argsstring>(const char *data, const std::size_t &amp;length) const</argsstring>
         <name>contains</name>
+        <qualifiedname>fc::bloom_filter::contains</qualifiedname>
         <param>
           <type>const char *</type>
           <declname>data</declname>
@@ -486,6 +515,7 @@
         <definition>InputIterator fc::bloom_filter::contains_all</definition>
         <argsstring>(const InputIterator begin, const InputIterator end) const</argsstring>
         <name>contains_all</name>
+        <qualifiedname>fc::bloom_filter::contains_all</qualifiedname>
         <param>
           <type>const InputIterator</type>
           <declname>begin</declname>
@@ -512,6 +542,7 @@
         <definition>InputIterator fc::bloom_filter::contains_none</definition>
         <argsstring>(const InputIterator begin, const InputIterator end) const</argsstring>
         <name>contains_none</name>
+        <qualifiedname>fc::bloom_filter::contains_none</qualifiedname>
         <param>
           <type>const InputIterator</type>
           <declname>begin</declname>
@@ -533,6 +564,7 @@
         <definition>virtual unsigned long long int fc::bloom_filter::size</definition>
         <argsstring>() const</argsstring>
         <name>size</name>
+        <qualifiedname>fc::bloom_filter::size</qualifiedname>
         <briefdescription>
         </briefdescription>
         <detaileddescription>
@@ -546,6 +578,7 @@
         <definition>unsigned long long int fc::bloom_filter::element_count</definition>
         <argsstring>() const</argsstring>
         <name>element_count</name>
+        <qualifiedname>fc::bloom_filter::element_count</qualifiedname>
         <briefdescription>
         </briefdescription>
         <detaileddescription>
@@ -559,6 +592,7 @@
         <definition>double fc::bloom_filter::effective_fpp</definition>
         <argsstring>() const</argsstring>
         <name>effective_fpp</name>
+        <qualifiedname>fc::bloom_filter::effective_fpp</qualifiedname>
         <briefdescription>
         </briefdescription>
         <detaileddescription>
@@ -567,11 +601,12 @@
         </inbodydescription>
         <location file="libraries/fc/include/fc/bloom_filter.hpp" line="398" column="18" bodyfile="libraries/fc/include/fc/bloom_filter.hpp" bodystart="398" bodyend="408"/>
       </memberdef>
-      <memberdef kind="function" id="classfc_1_1bloom__filter_1a99524f6420c7bceaa538d5e24f3d5c00" prot="public" static="no" const="no" explicit="no" inline="yes" virt="non-virtual">
+      <memberdef kind="function" id="classfc_1_1bloom__filter_1ae55df09a4236a9fffdf07c9a90641d7d" prot="public" static="no" const="no" explicit="no" inline="yes" virt="non-virtual">
         <type><ref refid="classfc_1_1bloom__filter" kindref="compound">bloom_filter</ref> &amp;</type>
-        <definition>bloom_filter&amp; fc::bloom_filter::operator&amp;=</definition>
+        <definition>bloom_filter &amp; fc::bloom_filter::operator&amp;=</definition>
         <argsstring>(const bloom_filter &amp;f)</argsstring>
         <name>operator&amp;=</name>
+        <qualifiedname>fc::bloom_filter::operator&amp;=</qualifiedname>
         <param>
           <type>const <ref refid="classfc_1_1bloom__filter" kindref="compound">bloom_filter</ref> &amp;</type>
           <declname>f</declname>
@@ -584,11 +619,12 @@
         </inbodydescription>
         <location file="libraries/fc/include/fc/bloom_filter.hpp" line="410" column="24" bodyfile="libraries/fc/include/fc/bloom_filter.hpp" bodystart="410" bodyend="426"/>
       </memberdef>
-      <memberdef kind="function" id="classfc_1_1bloom__filter_1a5814c50d4a7ef4f75289c5e8b187cb62" prot="public" static="no" const="no" explicit="no" inline="yes" virt="non-virtual">
+      <memberdef kind="function" id="classfc_1_1bloom__filter_1ae05028039e60a840ec19bbbd7065a352" prot="public" static="no" const="no" explicit="no" inline="yes" virt="non-virtual">
         <type><ref refid="classfc_1_1bloom__filter" kindref="compound">bloom_filter</ref> &amp;</type>
-        <definition>bloom_filter&amp; fc::bloom_filter::operator|=</definition>
+        <definition>bloom_filter &amp; fc::bloom_filter::operator|=</definition>
         <argsstring>(const bloom_filter &amp;f)</argsstring>
         <name>operator|=</name>
+        <qualifiedname>fc::bloom_filter::operator|=</qualifiedname>
         <param>
           <type>const <ref refid="classfc_1_1bloom__filter" kindref="compound">bloom_filter</ref> &amp;</type>
           <declname>f</declname>
@@ -601,11 +637,12 @@
         </inbodydescription>
         <location file="libraries/fc/include/fc/bloom_filter.hpp" line="428" column="24" bodyfile="libraries/fc/include/fc/bloom_filter.hpp" bodystart="428" bodyend="444"/>
       </memberdef>
-      <memberdef kind="function" id="classfc_1_1bloom__filter_1a3050a30e8b36af958818961ab826d439" prot="public" static="no" const="no" explicit="no" inline="yes" virt="non-virtual">
+      <memberdef kind="function" id="classfc_1_1bloom__filter_1adce1d4bcc09ee5a68b92b1ac2b8ad52c" prot="public" static="no" const="no" explicit="no" inline="yes" virt="non-virtual">
         <type><ref refid="classfc_1_1bloom__filter" kindref="compound">bloom_filter</ref> &amp;</type>
-        <definition>bloom_filter&amp; fc::bloom_filter::operator^=</definition>
+        <definition>bloom_filter &amp; fc::bloom_filter::operator^=</definition>
         <argsstring>(const bloom_filter &amp;f)</argsstring>
         <name>operator^=</name>
+        <qualifiedname>fc::bloom_filter::operator^=</qualifiedname>
         <param>
           <type>const <ref refid="classfc_1_1bloom__filter" kindref="compound">bloom_filter</ref> &amp;</type>
           <declname>f</declname>
@@ -618,11 +655,12 @@
         </inbodydescription>
         <location file="libraries/fc/include/fc/bloom_filter.hpp" line="446" column="24" bodyfile="libraries/fc/include/fc/bloom_filter.hpp" bodystart="446" bodyend="462"/>
       </memberdef>
-      <memberdef kind="function" id="classfc_1_1bloom__filter_1a9887b49deeaa1ccaad2aee40b86dddbd" prot="public" static="no" const="yes" explicit="no" inline="yes" virt="non-virtual">
+      <memberdef kind="function" id="classfc_1_1bloom__filter_1a50def5a412b272a559aeff90a30da282" prot="public" static="no" const="yes" explicit="no" inline="yes" virt="non-virtual">
         <type>const <ref refid="classfc_1_1bloom__filter_1a543c4ce28a4fedb25557bd977a657ac7" kindref="member">cell_type</ref> *</type>
-        <definition>const cell_type* fc::bloom_filter::table</definition>
+        <definition>const cell_type * fc::bloom_filter::table</definition>
         <argsstring>() const</argsstring>
         <name>table</name>
+        <qualifiedname>fc::bloom_filter::table</qualifiedname>
         <briefdescription>
         </briefdescription>
         <detaileddescription>
@@ -636,6 +674,7 @@
         <definition>std::size_t fc::bloom_filter::hash_count</definition>
         <argsstring>()</argsstring>
         <name>hash_count</name>
+        <qualifiedname>fc::bloom_filter::hash_count</qualifiedname>
         <briefdescription>
         </briefdescription>
         <detaileddescription>
@@ -644,13 +683,14 @@
         </inbodydescription>
         <location file="libraries/fc/include/fc/bloom_filter.hpp" line="469" column="23" bodyfile="libraries/fc/include/fc/bloom_filter.hpp" bodystart="469" bodyend="472"/>
       </memberdef>
-      </sectiondef>
-      <sectiondef kind="protected-func">
+    </sectiondef>
+    <sectiondef kind="protected-func">
       <memberdef kind="function" id="classfc_1_1bloom__filter_1a782a4ca932e2f8a03b11dd41652a5e69" prot="protected" static="no" const="yes" explicit="no" inline="yes" virt="virtual">
         <type>void</type>
         <definition>virtual void fc::bloom_filter::compute_indices</definition>
         <argsstring>(const bloom_type &amp;hash, std::size_t &amp;bit_index, std::size_t &amp;bit) const</argsstring>
         <name>compute_indices</name>
+        <qualifiedname>fc::bloom_filter::compute_indices</qualifiedname>
         <param>
           <type>const <ref refid="classfc_1_1bloom__filter_1af12d535213b1ff5966b9a61b4237a5d4" kindref="member">bloom_type</ref> &amp;</type>
           <declname>hash</declname>
@@ -676,6 +716,7 @@
         <definition>void fc::bloom_filter::generate_unique_salt</definition>
         <argsstring>()</argsstring>
         <name>generate_unique_salt</name>
+        <qualifiedname>fc::bloom_filter::generate_unique_salt</qualifiedname>
         <briefdescription>
         </briefdescription>
         <detaileddescription>
@@ -689,6 +730,7 @@
         <definition>bloom_type fc::bloom_filter::hash_ap</definition>
         <argsstring>(const unsigned char *begin, std::size_t remaining_length, bloom_type hash) const</argsstring>
         <name>hash_ap</name>
+        <qualifiedname>fc::bloom_filter::hash_ap</qualifiedname>
         <param>
           <type>const unsigned char *</type>
           <declname>begin</declname>
@@ -709,12 +751,12 @@
         </inbodydescription>
         <location file="libraries/fc/include/fc/bloom_filter.hpp" line="566" column="22" bodyfile="libraries/fc/include/fc/bloom_filter.hpp" bodystart="566" bodyend="623"/>
       </memberdef>
-      </sectiondef>
+    </sectiondef>
     <briefdescription>
     </briefdescription>
     <detaileddescription>
     </detaileddescription>
-    <location file="libraries/fc/include/fc/bloom_filter.hpp" line="180" column="1" bodyfile="libraries/fc/include/fc/bloom_filter.hpp" bodystart="179" bodyend="634"/>
+    <location file="libraries/fc/include/fc/bloom_filter.hpp" line="179" column="1" bodyfile="libraries/fc/include/fc/bloom_filter.hpp" bodystart="180" bodyend="634"/>
     <listofallmembers>
       <member refid="classfc_1_1bloom__filter_1a1456955c8ec72e48d83454a3a82a7a59" prot="public" virt="non-virtual"><scope>fc::bloom_filter</scope><name>bit_table_</name></member>
       <member refid="classfc_1_1bloom__filter_1a7e7427cbb9e7cf1fe3b293ed18db0a8e" prot="public" virt="non-virtual"><scope>fc::bloom_filter</scope><name>bloom_filter</name></member>
@@ -744,17 +786,17 @@
       <member refid="classfc_1_1bloom__filter_1a5c91c898da96b03393c5dc6e88b673a0" prot="public" virt="non-virtual"><scope>fc::bloom_filter</scope><name>inserted_element_count_</name></member>
       <member refid="classfc_1_1bloom__filter_1a948856dcae6bdd746147a2e7ffa6e09b" prot="public" virt="non-virtual"><scope>fc::bloom_filter</scope><name>operator!</name></member>
       <member refid="classfc_1_1bloom__filter_1ae8f909c2a5c07dfeb84438dfbacbadd5" prot="public" virt="non-virtual"><scope>fc::bloom_filter</scope><name>operator!=</name></member>
-      <member refid="classfc_1_1bloom__filter_1a99524f6420c7bceaa538d5e24f3d5c00" prot="public" virt="non-virtual"><scope>fc::bloom_filter</scope><name>operator&amp;=</name></member>
-      <member refid="classfc_1_1bloom__filter_1aaa5d5b00255f6b03da2f46d49524eeda" prot="public" virt="non-virtual"><scope>fc::bloom_filter</scope><name>operator=</name></member>
+      <member refid="classfc_1_1bloom__filter_1ae55df09a4236a9fffdf07c9a90641d7d" prot="public" virt="non-virtual"><scope>fc::bloom_filter</scope><name>operator&amp;=</name></member>
+      <member refid="classfc_1_1bloom__filter_1a5a32b81e9f0ff5824c6760d5a7fac63d" prot="public" virt="non-virtual"><scope>fc::bloom_filter</scope><name>operator=</name></member>
       <member refid="classfc_1_1bloom__filter_1a84ebbb3010a0ec2bfba07738deb7990b" prot="public" virt="non-virtual"><scope>fc::bloom_filter</scope><name>operator==</name></member>
-      <member refid="classfc_1_1bloom__filter_1a3050a30e8b36af958818961ab826d439" prot="public" virt="non-virtual"><scope>fc::bloom_filter</scope><name>operator^=</name></member>
-      <member refid="classfc_1_1bloom__filter_1a5814c50d4a7ef4f75289c5e8b187cb62" prot="public" virt="non-virtual"><scope>fc::bloom_filter</scope><name>operator|=</name></member>
+      <member refid="classfc_1_1bloom__filter_1adce1d4bcc09ee5a68b92b1ac2b8ad52c" prot="public" virt="non-virtual"><scope>fc::bloom_filter</scope><name>operator^=</name></member>
+      <member refid="classfc_1_1bloom__filter_1ae05028039e60a840ec19bbbd7065a352" prot="public" virt="non-virtual"><scope>fc::bloom_filter</scope><name>operator|=</name></member>
       <member refid="classfc_1_1bloom__filter_1aa60f2c26fc7e77e3757e11649ddb68df" prot="public" virt="non-virtual"><scope>fc::bloom_filter</scope><name>projected_element_count_</name></member>
       <member refid="classfc_1_1bloom__filter_1afca8eb2c8812ac907106407a5e9324da" prot="public" virt="non-virtual"><scope>fc::bloom_filter</scope><name>random_seed_</name></member>
       <member refid="classfc_1_1bloom__filter_1a4aa68713801e124ed96fdeb6acdc91da" prot="public" virt="non-virtual"><scope>fc::bloom_filter</scope><name>salt_</name></member>
       <member refid="classfc_1_1bloom__filter_1a0ce6a19263b4df2b9b8ef1170603507b" prot="public" virt="non-virtual"><scope>fc::bloom_filter</scope><name>salt_count_</name></member>
       <member refid="classfc_1_1bloom__filter_1a2ce933340ddf63a8c99599d26877d62b" prot="public" virt="virtual"><scope>fc::bloom_filter</scope><name>size</name></member>
-      <member refid="classfc_1_1bloom__filter_1a9887b49deeaa1ccaad2aee40b86dddbd" prot="public" virt="non-virtual"><scope>fc::bloom_filter</scope><name>table</name></member>
+      <member refid="classfc_1_1bloom__filter_1a50def5a412b272a559aeff90a30da282" prot="public" virt="non-virtual"><scope>fc::bloom_filter</scope><name>table</name></member>
       <member refid="classfc_1_1bloom__filter_1a7288d926a8bfe6e783b65641e84b4c64" prot="public" virt="non-virtual"><scope>fc::bloom_filter</scope><name>table_size_</name></member>
       <member refid="classfc_1_1bloom__filter_1ac99e2ef002b052ed88d03acdb50f0ced" prot="protected" virt="non-virtual"><scope>fc::bloom_filter</scope><name>table_type</name></member>
       <member refid="classfc_1_1bloom__filter_1ad2dae7aae11aad2bc1d7399eaa4692fd" prot="public" virt="virtual"><scope>fc::bloom_filter</scope><name>~bloom_filter</name></member>

@@ -1,14 +1,15 @@
 <?xml version='1.0' encoding='UTF-8' standalone='no'?>
-<doxygen xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="compound.xsd" version="1.8.17">
+<doxygen xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="compound.xsd" version="1.9.8" xml:lang="en-US">
   <compounddef id="structfc_1_1file__appender_1_1config" kind="struct" language="C++" prot="public">
     <compoundname>fc::file_appender::config</compoundname>
     <includes refid="file__appender_8hpp" local="no">file_appender.hpp</includes>
-      <sectiondef kind="public-attrib">
+    <sectiondef kind="public-attrib">
       <memberdef kind="variable" id="structfc_1_1file__appender_1_1config_1aa13ee16546874471c0a166b7d4c85508" prot="public" static="no" mutable="no">
         <type>std::string</type>
         <definition>std::string fc::file_appender::config::format</definition>
         <argsstring></argsstring>
         <name>format</name>
+        <qualifiedname>fc::file_appender::config::format</qualifiedname>
         <briefdescription>
         </briefdescription>
         <detaileddescription>
@@ -22,6 +23,7 @@
         <definition>fc::path fc::file_appender::config::filename</definition>
         <argsstring></argsstring>
         <name>filename</name>
+        <qualifiedname>fc::file_appender::config::filename</qualifiedname>
         <briefdescription>
         </briefdescription>
         <detaileddescription>
@@ -35,6 +37,7 @@
         <definition>bool fc::file_appender::config::flush</definition>
         <argsstring></argsstring>
         <name>flush</name>
+        <qualifiedname>fc::file_appender::config::flush</qualifiedname>
         <initializer>= true</initializer>
         <briefdescription>
         </briefdescription>
@@ -49,6 +52,7 @@
         <definition>bool fc::file_appender::config::rotate</definition>
         <argsstring></argsstring>
         <name>rotate</name>
+        <qualifiedname>fc::file_appender::config::rotate</qualifiedname>
         <initializer>= false</initializer>
         <briefdescription>
         </briefdescription>
@@ -63,6 +67,7 @@
         <definition>microseconds fc::file_appender::config::rotation_interval</definition>
         <argsstring></argsstring>
         <name>rotation_interval</name>
+        <qualifiedname>fc::file_appender::config::rotation_interval</qualifiedname>
         <briefdescription>
         </briefdescription>
         <detaileddescription>
@@ -76,6 +81,7 @@
         <definition>microseconds fc::file_appender::config::rotation_limit</definition>
         <argsstring></argsstring>
         <name>rotation_limit</name>
+        <qualifiedname>fc::file_appender::config::rotation_limit</qualifiedname>
         <briefdescription>
         </briefdescription>
         <detaileddescription>
@@ -89,6 +95,7 @@
         <definition>uint32_t fc::file_appender::config::max_object_depth</definition>
         <argsstring></argsstring>
         <name>max_object_depth</name>
+        <qualifiedname>fc::file_appender::config::max_object_depth</qualifiedname>
         <initializer>= <ref refid="fc_2include_2fc_2config_8hpp_1a4857a78b3f5c48bebfafb1970516ec88" kindref="member">FC_MAX_LOG_OBJECT_DEPTH</ref></initializer>
         <briefdescription>
         </briefdescription>
@@ -98,13 +105,14 @@
         </inbodydescription>
         <location file="libraries/fc/include/fc/log/file_appender.hpp" line="21" column="48" bodyfile="libraries/fc/include/fc/log/file_appender.hpp" bodystart="21" bodyend="-1"/>
       </memberdef>
-      </sectiondef>
-      <sectiondef kind="public-func">
+    </sectiondef>
+    <sectiondef kind="public-func">
       <memberdef kind="function" id="structfc_1_1file__appender_1_1config_1a5926e35e7dce2a8ec393d50672634fb4" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
         <type></type>
         <definition>fc::file_appender::config::config</definition>
         <argsstring>(const fc::path &amp;p=&quot;log.txt&quot;)</argsstring>
         <name>config</name>
+        <qualifiedname>fc::file_appender::config::config</qualifiedname>
         <param>
           <type>const <ref refid="classfc_1_1path" kindref="compound">fc::path</ref> &amp;</type>
           <declname>p</declname>
@@ -118,7 +126,7 @@
         </inbodydescription>
         <location file="libraries/fc/include/fc/log/file_appender.hpp" line="13" column="13" bodyfile="libraries/fc/src/log/file_appender.cpp" bodystart="143" bodyend="148"/>
       </memberdef>
-      </sectiondef>
+    </sectiondef>
     <briefdescription>
     </briefdescription>
     <detaileddescription>
@@ -128,29 +136,29 @@
         <label>fc::file_appender::config</label>
         <link refid="structfc_1_1file__appender_1_1config"/>
         <childnode refid="2" relation="usage">
-          <edgelabel>filename</edgelabel>
+          <edgelabel>format</edgelabel>
         </childnode>
         <childnode refid="3" relation="usage">
-          <edgelabel>rotation_limit</edgelabel>
-          <edgelabel>rotation_interval</edgelabel>
+          <edgelabel>filename</edgelabel>
         </childnode>
         <childnode refid="4" relation="usage">
-          <edgelabel>format</edgelabel>
+          <edgelabel>rotation_interval</edgelabel>
+          <edgelabel>rotation_limit</edgelabel>
         </childnode>
       </node>
       <node id="4">
-        <label>string</label>
-      </node>
-      <node id="3">
         <label>fc::microseconds</label>
         <link refid="classfc_1_1microseconds"/>
       </node>
-      <node id="2">
+      <node id="3">
         <label>fc::path</label>
         <link refid="classfc_1_1path"/>
       </node>
+      <node id="2">
+        <label>string</label>
+      </node>
     </collaborationgraph>
-    <location file="libraries/fc/include/fc/log/file_appender.hpp" line="12" column="22" bodyfile="libraries/fc/include/fc/log/file_appender.hpp" bodystart="12" bodyend="22"/>
+    <location file="libraries/fc/include/fc/log/file_appender.hpp" line="12" column="10" bodyfile="libraries/fc/include/fc/log/file_appender.hpp" bodystart="12" bodyend="22"/>
     <listofallmembers>
       <member refid="structfc_1_1file__appender_1_1config_1a5926e35e7dce2a8ec393d50672634fb4" prot="public" virt="non-virtual"><scope>fc::file_appender::config</scope><name>config</name></member>
       <member refid="structfc_1_1file__appender_1_1config_1acfd0ca45af92423954f29c3376591161" prot="public" virt="non-virtual"><scope>fc::file_appender::config</scope><name>filename</name></member>

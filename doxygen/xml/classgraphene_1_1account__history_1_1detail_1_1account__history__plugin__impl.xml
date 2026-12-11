@@ -1,28 +1,33 @@
 <?xml version='1.0' encoding='UTF-8' standalone='no'?>
-<doxygen xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="compound.xsd" version="1.8.17">
+<doxygen xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="compound.xsd" version="1.9.8" xml:lang="en-US">
   <compounddef id="classgraphene_1_1account__history_1_1detail_1_1account__history__plugin__impl" kind="class" language="C++" prot="public">
     <compoundname>graphene::account_history::detail::account_history_plugin_impl</compoundname>
-      <sectiondef kind="friend">
+    <sectiondef kind="friend">
       <memberdef kind="friend" id="classgraphene_1_1account__history_1_1detail_1_1account__history__plugin__impl_1ae8a46ca2d211f59cd1f874b7c583927e" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
-        <type>friend class</type>
+        <type>class</type>
         <definition>friend class graphene::account_history::account_history_plugin</definition>
         <argsstring></argsstring>
         <name>graphene::account_history::account_history_plugin</name>
+        <qualifiedname>graphene::account_history::detail::account_history_plugin_impl::account_history_plugin</qualifiedname>
+        <param>
+          <type><ref refid="classgraphene_1_1account__history_1_1account__history__plugin" kindref="compound">graphene::account_history::account_history_plugin</ref></type>
+        </param>
         <briefdescription>
         </briefdescription>
         <detaileddescription>
         </detaileddescription>
         <inbodydescription>
         </inbodydescription>
-        <location file="libraries/plugins/account_history/account_history_plugin.cpp" line="66" column="7" bodyfile="libraries/plugins/account_history/account_history_plugin.cpp" bodystart="66" bodyend="-1"/>
+        <location file="libraries/plugins/account_history/account_history_plugin.cpp" line="66" column="20" bodyfile="libraries/plugins/account_history/account_history_plugin.cpp" bodystart="66" bodyend="-1"/>
       </memberdef>
-      </sectiondef>
-      <sectiondef kind="private-attrib">
+    </sectiondef>
+    <sectiondef kind="private-attrib">
       <memberdef kind="variable" id="classgraphene_1_1account__history_1_1detail_1_1account__history__plugin__impl_1a18b10fac17a7c72fa038c8e04e1f41a0" prot="private" static="no" mutable="no">
         <type><ref refid="classgraphene_1_1account__history_1_1account__history__plugin" kindref="compound">account_history_plugin</ref> &amp;</type>
         <definition>account_history_plugin&amp; graphene::account_history::detail::account_history_plugin_impl::_self</definition>
         <argsstring></argsstring>
         <name>_self</name>
+        <qualifiedname>graphene::account_history::detail::account_history_plugin_impl::_self</qualifiedname>
         <briefdescription>
         </briefdescription>
         <detaileddescription>
@@ -36,6 +41,7 @@
         <definition>flat_set&lt;account_id_type&gt; graphene::account_history::detail::account_history_plugin_impl::_tracked_accounts</definition>
         <argsstring></argsstring>
         <name>_tracked_accounts</name>
+        <qualifiedname>graphene::account_history::detail::account_history_plugin_impl::_tracked_accounts</qualifiedname>
         <briefdescription>
         </briefdescription>
         <detaileddescription>
@@ -49,6 +55,7 @@
         <definition>flat_set&lt;account_id_type&gt; graphene::account_history::detail::account_history_plugin_impl::_extended_history_accounts</definition>
         <argsstring></argsstring>
         <name>_extended_history_accounts</name>
+        <qualifiedname>graphene::account_history::detail::account_history_plugin_impl::_extended_history_accounts</qualifiedname>
         <briefdescription>
         </briefdescription>
         <detaileddescription>
@@ -62,6 +69,7 @@
         <definition>flat_set&lt;account_id_type&gt; graphene::account_history::detail::account_history_plugin_impl::_extended_history_registrars</definition>
         <argsstring></argsstring>
         <name>_extended_history_registrars</name>
+        <qualifiedname>graphene::account_history::detail::account_history_plugin_impl::_extended_history_registrars</qualifiedname>
         <briefdescription>
         </briefdescription>
         <detaileddescription>
@@ -75,6 +83,7 @@
         <definition>bool graphene::account_history::detail::account_history_plugin_impl::_partial_operations</definition>
         <argsstring></argsstring>
         <name>_partial_operations</name>
+        <qualifiedname>graphene::account_history::detail::account_history_plugin_impl::_partial_operations</qualifiedname>
         <initializer>= false</initializer>
         <briefdescription>
         </briefdescription>
@@ -89,6 +98,7 @@
         <definition>primary_index&lt; operation_history_index &gt;* graphene::account_history::detail::account_history_plugin_impl::_oho_index</definition>
         <argsstring></argsstring>
         <name>_oho_index</name>
+        <qualifiedname>graphene::account_history::detail::account_history_plugin_impl::_oho_index</qualifiedname>
         <briefdescription>
         </briefdescription>
         <detaileddescription>
@@ -102,6 +112,7 @@
         <definition>uint64_t graphene::account_history::detail::account_history_plugin_impl::_max_ops_per_account</definition>
         <argsstring></argsstring>
         <name>_max_ops_per_account</name>
+        <qualifiedname>graphene::account_history::detail::account_history_plugin_impl::_max_ops_per_account</qualifiedname>
         <initializer>= -1</initializer>
         <briefdescription>
         </briefdescription>
@@ -116,6 +127,7 @@
         <definition>uint64_t graphene::account_history::detail::account_history_plugin_impl::_extended_max_ops_per_account</definition>
         <argsstring></argsstring>
         <name>_extended_max_ops_per_account</name>
+        <qualifiedname>graphene::account_history::detail::account_history_plugin_impl::_extended_max_ops_per_account</qualifiedname>
         <initializer>= -1</initializer>
         <briefdescription>
         </briefdescription>
@@ -130,6 +142,7 @@
         <definition>uint32_t graphene::account_history::detail::account_history_plugin_impl::_min_blocks_to_keep</definition>
         <argsstring></argsstring>
         <name>_min_blocks_to_keep</name>
+        <qualifiedname>graphene::account_history::detail::account_history_plugin_impl::_min_blocks_to_keep</qualifiedname>
         <initializer>= 30000</initializer>
         <briefdescription>
         </briefdescription>
@@ -144,6 +157,7 @@
         <definition>uint64_t graphene::account_history::detail::account_history_plugin_impl::_max_ops_per_acc_by_min_blocks</definition>
         <argsstring></argsstring>
         <name>_max_ops_per_acc_by_min_blocks</name>
+        <qualifiedname>graphene::account_history::detail::account_history_plugin_impl::_max_ops_per_acc_by_min_blocks</qualifiedname>
         <initializer>= 1000</initializer>
         <briefdescription>
         </briefdescription>
@@ -158,6 +172,7 @@
         <definition>uint32_t graphene::account_history::detail::account_history_plugin_impl::_latest_block_number_to_remove</definition>
         <argsstring></argsstring>
         <name>_latest_block_number_to_remove</name>
+        <qualifiedname>graphene::account_history::detail::account_history_plugin_impl::_latest_block_number_to_remove</qualifiedname>
         <initializer>= 0</initializer>
         <briefdescription>
         </briefdescription>
@@ -167,13 +182,14 @@
         </inbodydescription>
         <location file="libraries/plugins/account_history/account_history_plugin.cpp" line="79" column="16" bodyfile="libraries/plugins/account_history/account_history_plugin.cpp" bodystart="79" bodyend="-1"/>
       </memberdef>
-      </sectiondef>
-      <sectiondef kind="public-func">
+    </sectiondef>
+    <sectiondef kind="public-func">
       <memberdef kind="function" id="classgraphene_1_1account__history_1_1detail_1_1account__history__plugin__impl_1ac494085c49bbcf47d52912c072c44dc7" prot="public" static="no" const="no" explicit="yes" inline="yes" virt="non-virtual">
         <type></type>
         <definition>graphene::account_history::detail::account_history_plugin_impl::account_history_plugin_impl</definition>
         <argsstring>(account_history_plugin &amp;_plugin)</argsstring>
         <name>account_history_plugin_impl</name>
+        <qualifiedname>graphene::account_history::detail::account_history_plugin_impl::account_history_plugin_impl</qualifiedname>
         <param>
           <type><ref refid="classgraphene_1_1account__history_1_1account__history__plugin" kindref="compound">account_history_plugin</ref> &amp;</type>
           <declname>_plugin</declname>
@@ -186,15 +202,16 @@
         </inbodydescription>
         <location file="libraries/plugins/account_history/account_history_plugin.cpp" line="51" column="16" bodyfile="libraries/plugins/account_history/account_history_plugin.cpp" bodystart="51" bodyend="53"/>
       </memberdef>
-      </sectiondef>
-      <sectiondef kind="private-func">
+    </sectiondef>
+    <sectiondef kind="private-func">
       <memberdef kind="function" id="classgraphene_1_1account__history_1_1detail_1_1account__history__plugin__impl_1ae9cbcd5fbfe7d6802a33ba9c641d0ce8" prot="private" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
         <type>void</type>
         <definition>void graphene::account_history::detail::account_history_plugin_impl::update_account_histories</definition>
         <argsstring>(const signed_block &amp;b)</argsstring>
         <name>update_account_histories</name>
+        <qualifiedname>graphene::account_history::detail::account_history_plugin_impl::update_account_histories</qualifiedname>
         <param>
-          <type>const signed_block &amp;</type>
+          <type>const <ref refid="classgraphene_1_1protocol_1_1signed__block" kindref="compound">signed_block</ref> &amp;</type>
           <declname>b</declname>
         </param>
         <briefdescription>
@@ -206,11 +223,12 @@
         </inbodydescription>
         <location file="libraries/plugins/account_history/account_history_plugin.cpp" line="59" column="12" bodyfile="libraries/plugins/account_history/account_history_plugin.cpp" bodystart="104" bodyend="241"/>
       </memberdef>
-      <memberdef kind="function" id="classgraphene_1_1account__history_1_1detail_1_1account__history__plugin__impl_1a0d358c78ecad47aad90267189c16b645" prot="private" static="no" const="no" explicit="no" inline="yes" virt="non-virtual">
+      <memberdef kind="function" id="classgraphene_1_1account__history_1_1detail_1_1account__history__plugin__impl_1a3304f5ab2074fc02f8ea0f2e53c0e04c" prot="private" static="no" const="no" explicit="no" inline="yes" virt="non-virtual">
         <type><ref refid="classgraphene_1_1chain_1_1database" kindref="compound">graphene::chain::database</ref> &amp;</type>
-        <definition>graphene::chain::database&amp; graphene::account_history::detail::account_history_plugin_impl::database</definition>
+        <definition>graphene::chain::database &amp; graphene::account_history::detail::account_history_plugin_impl::database</definition>
         <argsstring>()</argsstring>
         <name>database</name>
+        <qualifiedname>graphene::account_history::detail::account_history_plugin_impl::database</qualifiedname>
         <briefdescription>
         </briefdescription>
         <detaileddescription>
@@ -224,6 +242,7 @@
         <definition>uint64_t graphene::account_history::detail::account_history_plugin_impl::get_max_ops_to_keep</definition>
         <argsstring>(const account_id_type &amp;account_id)</argsstring>
         <name>get_max_ops_to_keep</name>
+        <qualifiedname>graphene::account_history::detail::account_history_plugin_impl::get_max_ops_to_keep</qualifiedname>
         <param>
           <type>const account_id_type &amp;</type>
           <declname>account_id</declname>
@@ -241,6 +260,7 @@
         <definition>void graphene::account_history::detail::account_history_plugin_impl::add_account_history</definition>
         <argsstring>(const account_id_type &amp;account_id, const operation_history_object &amp;op)</argsstring>
         <name>add_account_history</name>
+        <qualifiedname>graphene::account_history::detail::account_history_plugin_impl::add_account_history</qualifiedname>
         <param>
           <type>const account_id_type &amp;</type>
           <declname>account_id</declname>
@@ -263,6 +283,7 @@
         <definition>void graphene::account_history::detail::account_history_plugin_impl::remove_old_histories_by_account</definition>
         <argsstring>(const account_statistics_object &amp;stats_obj, const exceeded_account_object *p_exa_obj=nullptr)</argsstring>
         <name>remove_old_histories_by_account</name>
+        <qualifiedname>graphene::account_history::detail::account_history_plugin_impl::remove_old_histories_by_account</qualifiedname>
         <param>
           <type>const <ref refid="classgraphene_1_1chain_1_1account__statistics__object" kindref="compound">account_statistics_object</ref> &amp;</type>
           <declname>stats_obj</declname>
@@ -285,6 +306,7 @@
         <definition>void graphene::account_history::detail::account_history_plugin_impl::remove_old_histories</definition>
         <argsstring>()</argsstring>
         <name>remove_old_histories</name>
+        <qualifiedname>graphene::account_history::detail::account_history_plugin_impl::remove_old_histories</qualifiedname>
         <briefdescription>
         </briefdescription>
         <detaileddescription>
@@ -298,6 +320,7 @@
         <definition>void graphene::account_history::detail::account_history_plugin_impl::check_and_remove_op_history_obj</definition>
         <argsstring>(const operation_history_object &amp;op)</argsstring>
         <name>check_and_remove_op_history_obj</name>
+        <qualifiedname>graphene::account_history::detail::account_history_plugin_impl::check_and_remove_op_history_obj</qualifiedname>
         <param>
           <type>const <ref refid="classgraphene_1_1chain_1_1operation__history__object" kindref="compound">operation_history_object</ref> &amp;</type>
           <declname>op</declname>
@@ -316,6 +339,7 @@
         <definition>void graphene::account_history::detail::account_history_plugin_impl::init_program_options</definition>
         <argsstring>(const boost::program_options::variables_map &amp;options)</argsstring>
         <name>init_program_options</name>
+        <qualifiedname>graphene::account_history::detail::account_history_plugin_impl::init_program_options</qualifiedname>
         <param>
           <type>const boost::program_options::variables_map &amp;</type>
           <declname>options</declname>
@@ -328,12 +352,12 @@
         </inbodydescription>
         <location file="libraries/plugins/account_history/account_history_plugin.cpp" line="95" column="12" bodyfile="libraries/plugins/account_history/account_history_plugin.cpp" bodystart="468" bodyend="487"/>
       </memberdef>
-      </sectiondef>
+    </sectiondef>
     <briefdescription>
     </briefdescription>
     <detaileddescription>
     </detaileddescription>
-    <location file="libraries/plugins/account_history/account_history_plugin.cpp" line="49" column="1" bodyfile="libraries/plugins/account_history/account_history_plugin.cpp" bodystart="48" bodyend="96"/>
+    <location file="libraries/plugins/account_history/account_history_plugin.cpp" line="48" column="1" bodyfile="libraries/plugins/account_history/account_history_plugin.cpp" bodystart="49" bodyend="96"/>
     <listofallmembers>
       <member refid="classgraphene_1_1account__history_1_1detail_1_1account__history__plugin__impl_1a80f4651453e024ad6d43e1f696dfdc72" prot="private" virt="non-virtual"><scope>graphene::account_history::detail::account_history_plugin_impl</scope><name>_extended_history_accounts</name></member>
       <member refid="classgraphene_1_1account__history_1_1detail_1_1account__history__plugin__impl_1afbfee5184f056d8f68737110981818ac" prot="private" virt="non-virtual"><scope>graphene::account_history::detail::account_history_plugin_impl</scope><name>_extended_history_registrars</name></member>
@@ -349,7 +373,7 @@
       <member refid="classgraphene_1_1account__history_1_1detail_1_1account__history__plugin__impl_1ac494085c49bbcf47d52912c072c44dc7" prot="public" virt="non-virtual"><scope>graphene::account_history::detail::account_history_plugin_impl</scope><name>account_history_plugin_impl</name></member>
       <member refid="classgraphene_1_1account__history_1_1detail_1_1account__history__plugin__impl_1abe8de0530bb84748f0d3e68f0808bf45" prot="private" virt="non-virtual"><scope>graphene::account_history::detail::account_history_plugin_impl</scope><name>add_account_history</name></member>
       <member refid="classgraphene_1_1account__history_1_1detail_1_1account__history__plugin__impl_1a8d25034cf8f28e84cbf26602efec718c" prot="private" virt="non-virtual"><scope>graphene::account_history::detail::account_history_plugin_impl</scope><name>check_and_remove_op_history_obj</name></member>
-      <member refid="classgraphene_1_1account__history_1_1detail_1_1account__history__plugin__impl_1a0d358c78ecad47aad90267189c16b645" prot="private" virt="non-virtual"><scope>graphene::account_history::detail::account_history_plugin_impl</scope><name>database</name></member>
+      <member refid="classgraphene_1_1account__history_1_1detail_1_1account__history__plugin__impl_1a3304f5ab2074fc02f8ea0f2e53c0e04c" prot="private" virt="non-virtual"><scope>graphene::account_history::detail::account_history_plugin_impl</scope><name>database</name></member>
       <member refid="classgraphene_1_1account__history_1_1detail_1_1account__history__plugin__impl_1ad277f7cc264176377e8ce83c38a1acd8" prot="private" virt="non-virtual"><scope>graphene::account_history::detail::account_history_plugin_impl</scope><name>get_max_ops_to_keep</name></member>
       <member refid="classgraphene_1_1account__history_1_1detail_1_1account__history__plugin__impl_1ae8a46ca2d211f59cd1f874b7c583927e" prot="public" virt="non-virtual"><scope>graphene::account_history::detail::account_history_plugin_impl</scope><name>graphene::account_history::account_history_plugin</name></member>
       <member refid="classgraphene_1_1account__history_1_1detail_1_1account__history__plugin__impl_1ae7a5aae3cf5f39f8c624df6b530357fc" prot="private" virt="non-virtual"><scope>graphene::account_history::detail::account_history_plugin_impl</scope><name>init_program_options</name></member>

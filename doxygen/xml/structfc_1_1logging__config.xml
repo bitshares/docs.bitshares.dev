@@ -1,14 +1,15 @@
 <?xml version='1.0' encoding='UTF-8' standalone='no'?>
-<doxygen xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="compound.xsd" version="1.8.17">
+<doxygen xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="compound.xsd" version="1.9.8" xml:lang="en-US">
   <compounddef id="structfc_1_1logging__config" kind="struct" language="C++" prot="public">
     <compoundname>fc::logging_config</compoundname>
     <includes refid="logger__config_8hpp" local="no">logger_config.hpp</includes>
-      <sectiondef kind="public-attrib">
+    <sectiondef kind="public-attrib">
       <memberdef kind="variable" id="structfc_1_1logging__config_1a7e30a543b2d4aec4324c6ec958a2dd13" prot="public" static="no" mutable="no">
         <type>std::vector&lt; string &gt;</type>
         <definition>std::vector&lt;string&gt; fc::logging_config::includes</definition>
         <argsstring></argsstring>
         <name>includes</name>
+        <qualifiedname>fc::logging_config::includes</qualifiedname>
         <briefdescription>
         </briefdescription>
         <detaileddescription>
@@ -22,6 +23,7 @@
         <definition>std::vector&lt;appender_config&gt; fc::logging_config::appenders</definition>
         <argsstring></argsstring>
         <name>appenders</name>
+        <qualifiedname>fc::logging_config::appenders</qualifiedname>
         <briefdescription>
         </briefdescription>
         <detaileddescription>
@@ -35,6 +37,7 @@
         <definition>std::vector&lt;logger_config&gt; fc::logging_config::loggers</definition>
         <argsstring></argsstring>
         <name>loggers</name>
+        <qualifiedname>fc::logging_config::loggers</qualifiedname>
         <briefdescription>
         </briefdescription>
         <detaileddescription>
@@ -43,13 +46,14 @@
         </inbodydescription>
         <location file="libraries/fc/include/fc/log/logger_config.hpp" line="39" column="21" bodyfile="libraries/fc/include/fc/log/logger_config.hpp" bodystart="39" bodyend="-1"/>
       </memberdef>
-      </sectiondef>
-      <sectiondef kind="public-static-func">
+    </sectiondef>
+    <sectiondef kind="public-static-func">
       <memberdef kind="function" id="structfc_1_1logging__config_1a8af01d185dda6259354f127c526902d5" prot="public" static="yes" const="no" explicit="no" inline="no" virt="non-virtual">
         <type><ref refid="structfc_1_1logging__config" kindref="compound">logging_config</ref></type>
         <definition>logging_config fc::logging_config::default_config</definition>
         <argsstring>()</argsstring>
         <name>default_config</name>
+        <qualifiedname>fc::logging_config::default_config</qualifiedname>
         <briefdescription>
         </briefdescription>
         <detaileddescription>
@@ -58,12 +62,12 @@
         </inbodydescription>
         <location file="libraries/fc/include/fc/log/logger_config.hpp" line="36" column="29" bodyfile="libraries/fc/src/log/logger_config.cpp" bodystart="58" bodyend="86"/>
       </memberdef>
-      </sectiondef>
+    </sectiondef>
     <briefdescription>
     </briefdescription>
     <detaileddescription>
     </detaileddescription>
-    <location file="libraries/fc/include/fc/log/logger_config.hpp" line="35" column="24" bodyfile="libraries/fc/include/fc/log/logger_config.hpp" bodystart="35" bodyend="40"/>
+    <location file="libraries/fc/include/fc/log/logger_config.hpp" line="35" column="4" bodyfile="libraries/fc/include/fc/log/logger_config.hpp" bodystart="35" bodyend="40"/>
     <listofallmembers>
       <member refid="structfc_1_1logging__config_1ab703540d495cdbc67828de6b6dd6aec3" prot="public" virt="non-virtual"><scope>fc::logging_config</scope><name>appenders</name></member>
       <member refid="structfc_1_1logging__config_1a8af01d185dda6259354f127c526902d5" prot="public" virt="non-virtual"><scope>fc::logging_config</scope><name>default_config</name></member>

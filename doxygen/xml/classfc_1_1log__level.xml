@@ -1,12 +1,13 @@
 <?xml version='1.0' encoding='UTF-8' standalone='no'?>
-<doxygen xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="compound.xsd" version="1.8.17">
+<doxygen xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="compound.xsd" version="1.9.8" xml:lang="en-US">
   <compounddef id="classfc_1_1log__level" kind="class" language="C++" prot="public">
     <compoundname>fc::log_level</compoundname>
     <includes refid="log__message_8hpp" local="no">log_message.hpp</includes>
-      <sectiondef kind="public-type">
+    <sectiondef kind="public-type">
       <memberdef kind="enum" id="classfc_1_1log__level_1a5a5e31c4c1f38d9115ecbe44927fb2e4" prot="public" static="no" strong="no">
         <type></type>
         <name>values</name>
+        <qualifiedname>fc::log_level::values</qualifiedname>
         <enumvalue id="classfc_1_1log__level_1a5a5e31c4c1f38d9115ecbe44927fb2e4a890e233ab2c5d4db2a1c26a10bd2de7d" prot="public">
           <name>all</name>
           <briefdescription>
@@ -57,15 +58,16 @@
         </detaileddescription>
         <inbodydescription>
         </inbodydescription>
-        <location file="libraries/fc/include/fc/log/log_message.hpp" line="33" column="1" bodyfile="libraries/fc/include/fc/log/log_message.hpp" bodystart="32" bodyend="40"/>
+        <location file="libraries/fc/include/fc/log/log_message.hpp" line="32" column="10" bodyfile="libraries/fc/include/fc/log/log_message.hpp" bodystart="33" bodyend="40"/>
       </memberdef>
-      </sectiondef>
-      <sectiondef kind="public-attrib">
+    </sectiondef>
+    <sectiondef kind="public-attrib">
       <memberdef kind="variable" id="classfc_1_1log__level_1af8a08a5fdd2be399f80fc81707638194" prot="public" static="no" mutable="no">
         <type><ref refid="classfc_1_1log__level_1a5a5e31c4c1f38d9115ecbe44927fb2e4" kindref="member">values</ref></type>
         <definition>values fc::log_level::value</definition>
         <argsstring></argsstring>
         <name>value</name>
+        <qualifiedname>fc::log_level::value</qualifiedname>
         <briefdescription>
         </briefdescription>
         <detaileddescription>
@@ -74,13 +76,14 @@
         </inbodydescription>
         <location file="libraries/fc/include/fc/log/log_message.hpp" line="44" column="17" bodyfile="libraries/fc/include/fc/log/log_message.hpp" bodystart="44" bodyend="-1"/>
       </memberdef>
-      </sectiondef>
-      <sectiondef kind="public-func">
+    </sectiondef>
+    <sectiondef kind="public-func">
       <memberdef kind="function" id="classfc_1_1log__level_1ae561572fae60950899c484f3909ddbbd" prot="public" static="no" const="no" explicit="no" inline="yes" virt="non-virtual">
         <type></type>
         <definition>fc::log_level::log_level</definition>
         <argsstring>(values v=off)</argsstring>
         <name>log_level</name>
+        <qualifiedname>fc::log_level::log_level</qualifiedname>
         <param>
           <type><ref refid="classfc_1_1log__level_1a5a5e31c4c1f38d9115ecbe44927fb2e4" kindref="member">values</ref></type>
           <declname>v</declname>
@@ -99,6 +102,7 @@
         <definition>fc::log_level::log_level</definition>
         <argsstring>(int v)</argsstring>
         <name>log_level</name>
+        <qualifiedname>fc::log_level::log_level</qualifiedname>
         <param>
           <type>int</type>
           <declname>v</declname>
@@ -116,6 +120,7 @@
         <definition>fc::log_level::operator int</definition>
         <argsstring>() const</argsstring>
         <name>operator int</name>
+        <qualifiedname>fc::log_level::operator int</qualifiedname>
         <briefdescription>
         </briefdescription>
         <detaileddescription>
@@ -124,13 +129,13 @@
         </inbodydescription>
         <location file="libraries/fc/include/fc/log/log_message.hpp" line="43" column="10" bodyfile="libraries/fc/include/fc/log/log_message.hpp" bodystart="43" bodyend="43"/>
       </memberdef>
-      </sectiondef>
+    </sectiondef>
     <briefdescription>
     </briefdescription>
     <detaileddescription>
 <para>Named scope for <ref refid="classfc_1_1log__level" kindref="compound">log_level</ref> enumeration. </para>
     </detaileddescription>
-    <location file="libraries/fc/include/fc/log/log_message.hpp" line="24" column="1" bodyfile="libraries/fc/include/fc/log/log_message.hpp" bodystart="23" bodyend="45"/>
+    <location file="libraries/fc/include/fc/log/log_message.hpp" line="23" column="4" bodyfile="libraries/fc/include/fc/log/log_message.hpp" bodystart="24" bodyend="45"/>
     <listofallmembers>
       <member refid="classfc_1_1log__level_1a5a5e31c4c1f38d9115ecbe44927fb2e4a890e233ab2c5d4db2a1c26a10bd2de7d" prot="public" virt="non-virtual"><scope>fc::log_level</scope><name>all</name></member>
       <member refid="classfc_1_1log__level_1a5a5e31c4c1f38d9115ecbe44927fb2e4a30d2de77e71beb8d09d530cac04efa25" prot="public" virt="non-virtual"><scope>fc::log_level</scope><name>debug</name></member>

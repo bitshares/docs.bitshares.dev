@@ -1,30 +1,32 @@
 <?xml version='1.0' encoding='UTF-8' standalone='no'?>
-<doxygen xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="compound.xsd" version="1.8.17">
+<doxygen xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="compound.xsd" version="1.9.8" xml:lang="en-US">
   <compounddef id="classgraphene_1_1app_1_1orders__api" kind="class" language="C++" prot="public">
     <compoundname>graphene::app::orders_api</compoundname>
     <includes refid="app_2include_2graphene_2app_2api_8hpp" local="no">api.hpp</includes>
     <innerclass refid="structgraphene_1_1app_1_1orders__api_1_1limit__order__group" prot="public">graphene::app::orders_api::limit_order_group</innerclass>
-      <sectiondef kind="private-attrib">
+    <sectiondef kind="private-attrib">
       <memberdef kind="variable" id="classgraphene_1_1app_1_1orders__api_1a6c967505a58b0d56ea6ac2ee28328d7f" prot="private" static="no" mutable="no">
         <type><ref refid="classgraphene_1_1app_1_1application" kindref="compound">application</ref> &amp;</type>
         <definition>application&amp; graphene::app::orders_api::_app</definition>
         <argsstring></argsstring>
         <name>_app</name>
+        <qualifiedname>graphene::app::orders_api::_app</qualifiedname>
         <briefdescription>
         </briefdescription>
         <detaileddescription>
         </detaileddescription>
         <inbodydescription>
         </inbodydescription>
-        <location file="libraries/app/include/graphene/app/api.hpp" line="643" column="22" bodyfile="libraries/app/include/graphene/app/api.hpp" bodystart="643" bodyend="-1"/>
+        <location file="libraries/app/include/graphene/app/api.hpp" line="696" column="22" bodyfile="libraries/app/include/graphene/app/api.hpp" bodystart="696" bodyend="-1"/>
       </memberdef>
-      </sectiondef>
-      <sectiondef kind="public-func">
+    </sectiondef>
+    <sectiondef kind="public-func">
       <memberdef kind="function" id="classgraphene_1_1app_1_1orders__api_1a1c1a0920781506af3b59128c6f8912aa" prot="public" static="no" const="no" explicit="yes" inline="no" virt="non-virtual">
         <type></type>
         <definition>graphene::app::orders_api::orders_api</definition>
         <argsstring>(application &amp;app)</argsstring>
         <name>orders_api</name>
+        <qualifiedname>graphene::app::orders_api::orders_api</qualifiedname>
         <param>
           <type><ref refid="classgraphene_1_1app_1_1application" kindref="compound">application</ref> &amp;</type>
           <declname>app</declname>
@@ -35,13 +37,14 @@
         </detaileddescription>
         <inbodydescription>
         </inbodydescription>
-        <location file="libraries/app/include/graphene/app/api.hpp" line="600" column="19" bodyfile="libraries/app/api.cpp" bodystart="968" bodyend="971"/>
+        <location file="libraries/app/include/graphene/app/api.hpp" line="653" column="19" bodyfile="libraries/app/api.cpp" bodystart="1137" bodyend="1140"/>
       </memberdef>
       <memberdef kind="function" id="classgraphene_1_1app_1_1orders__api_1ac03c7b822ceec55577ff9470b6a4ce3c" prot="public" static="no" const="yes" explicit="no" inline="no" virt="non-virtual">
         <type>flat_set&lt; uint16_t &gt;</type>
         <definition>flat_set&lt; uint16_t &gt; graphene::app::orders_api::get_tracked_groups</definition>
         <argsstring>() const</argsstring>
         <name>get_tracked_groups</name>
+        <qualifiedname>graphene::app::orders_api::get_tracked_groups</qualifiedname>
         <briefdescription>
 <para>Get tracked groups configured by the server. </para>
         </briefdescription>
@@ -52,13 +55,14 @@
         </detaileddescription>
         <inbodydescription>
         </inbodydescription>
-        <location file="libraries/app/include/graphene/app/api.hpp" line="623" column="19" bodyfile="libraries/app/api.cpp" bodystart="973" bodyend="978"/>
+        <location file="libraries/app/include/graphene/app/api.hpp" line="676" column="19" bodyfile="libraries/app/api.cpp" bodystart="1142" bodyend="1147"/>
       </memberdef>
       <memberdef kind="function" id="classgraphene_1_1app_1_1orders__api_1a14e9779eb1f492cd20e506b0e9e19004" prot="public" static="no" const="yes" explicit="no" inline="no" virt="non-virtual">
         <type>vector&lt; <ref refid="structgraphene_1_1app_1_1orders__api_1_1limit__order__group" kindref="compound">limit_order_group</ref> &gt;</type>
         <definition>vector&lt; orders_api::limit_order_group &gt; graphene::app::orders_api::get_grouped_limit_orders</definition>
         <argsstring>(const std::string &amp;base_asset, const std::string &amp;quote_asset, uint16_t group, const optional&lt; price &gt; &amp;start, uint32_t limit) const</argsstring>
         <name>get_grouped_limit_orders</name>
+        <qualifiedname>graphene::app::orders_api::get_grouped_limit_orders</qualifiedname>
         <param>
           <type>const std::string &amp;</type>
           <declname>base_asset</declname>
@@ -72,7 +76,7 @@
           <declname>group</declname>
         </param>
         <param>
-          <type>const optional&lt; price &gt; &amp;</type>
+          <type>const <ref refid="classfc_1_1optional" kindref="compound">optional</ref>&lt; <ref refid="structgraphene_1_1protocol_1_1price" kindref="compound">price</ref> &gt; &amp;</type>
           <declname>start</declname>
         </param>
         <param>
@@ -130,15 +134,15 @@
         </detaileddescription>
         <inbodydescription>
         </inbodydescription>
-        <location file="libraries/app/include/graphene/app/api.hpp" line="636" column="17" bodyfile="libraries/app/api.cpp" bodystart="980" bodyend="1014"/>
+        <location file="libraries/app/include/graphene/app/api.hpp" line="689" column="17" bodyfile="libraries/app/api.cpp" bodystart="1149" bodyend="1183"/>
       </memberdef>
-      </sectiondef>
+    </sectiondef>
     <briefdescription>
 <para>the <ref refid="classgraphene_1_1app_1_1orders__api" kindref="compound">orders_api</ref> class exposes access to data processed with grouped orders plugin. </para>
     </briefdescription>
     <detaileddescription>
     </detaileddescription>
-    <location file="libraries/app/include/graphene/app/api.hpp" line="598" column="1" bodyfile="libraries/app/include/graphene/app/api.hpp" bodystart="597" bodyend="644"/>
+    <location file="libraries/app/include/graphene/app/api.hpp" line="650" column="4" bodyfile="libraries/app/include/graphene/app/api.hpp" bodystart="651" bodyend="697"/>
     <listofallmembers>
       <member refid="classgraphene_1_1app_1_1orders__api_1a6c967505a58b0d56ea6ac2ee28328d7f" prot="private" virt="non-virtual"><scope>graphene::app::orders_api</scope><name>_app</name></member>
       <member refid="classgraphene_1_1app_1_1orders__api_1a14e9779eb1f492cd20e506b0e9e19004" prot="public" virt="non-virtual"><scope>graphene::app::orders_api</scope><name>get_grouped_limit_orders</name></member>

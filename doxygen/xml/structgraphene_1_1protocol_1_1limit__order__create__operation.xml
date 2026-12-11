@@ -1,17 +1,18 @@
 <?xml version='1.0' encoding='UTF-8' standalone='no'?>
-<doxygen xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="compound.xsd" version="1.8.17">
+<doxygen xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="compound.xsd" version="1.9.8" xml:lang="en-US">
   <compounddef id="structgraphene_1_1protocol_1_1limit__order__create__operation" kind="class" language="C++" prot="public">
     <compoundname>graphene::protocol::limit_order_create_operation</compoundname>
     <basecompoundref refid="structgraphene_1_1protocol_1_1base__operation" prot="public" virt="non-virtual">graphene::protocol::base_operation</basecompoundref>
     <includes refid="market_8hpp" local="no">market.hpp</includes>
     <innerclass refid="structgraphene_1_1protocol_1_1limit__order__create__operation_1_1fee__params__t" prot="public">graphene::protocol::limit_order_create_operation::fee_params_t</innerclass>
     <innerclass refid="structgraphene_1_1protocol_1_1limit__order__create__operation_1_1options__type" prot="public">graphene::protocol::limit_order_create_operation::options_type</innerclass>
-      <sectiondef kind="public-type">
+    <sectiondef kind="public-type">
       <memberdef kind="typedef" id="structgraphene_1_1protocol_1_1limit__order__create__operation_1a6b79f21f67b9d7672136061407c77387" prot="public" static="no">
         <type><ref refid="structgraphene_1_1protocol_1_1extension" kindref="compound">extension</ref>&lt; <ref refid="structgraphene_1_1protocol_1_1limit__order__create__operation_1_1options__type" kindref="compound">options_type</ref> &gt;</type>
         <definition>using graphene::protocol::limit_order_create_operation::extensions_type =  extension&lt;options_type&gt;</definition>
         <argsstring></argsstring>
         <name>extensions_type</name>
+        <qualifiedname>graphene::protocol::limit_order_create_operation::extensions_type</qualifiedname>
         <briefdescription>
         </briefdescription>
         <detaileddescription>
@@ -20,13 +21,14 @@
         </inbodydescription>
         <location file="libraries/protocol/include/graphene/protocol/market.hpp" line="99" column="7" bodyfile="libraries/protocol/include/graphene/protocol/market.hpp" bodystart="99" bodyend="-1"/>
       </memberdef>
-      </sectiondef>
-      <sectiondef kind="public-attrib">
+    </sectiondef>
+    <sectiondef kind="public-attrib">
       <memberdef kind="variable" id="structgraphene_1_1protocol_1_1limit__order__create__operation_1a36d8f9a14a04609924813f4b113f386d" prot="public" static="no" mutable="no">
         <type><ref refid="structgraphene_1_1protocol_1_1asset" kindref="compound">asset</ref></type>
         <definition>asset graphene::protocol::limit_order_create_operation::fee</definition>
         <argsstring></argsstring>
         <name>fee</name>
+        <qualifiedname>graphene::protocol::limit_order_create_operation::fee</qualifiedname>
         <briefdescription>
         </briefdescription>
         <detaileddescription>
@@ -40,6 +42,7 @@
         <definition>account_id_type graphene::protocol::limit_order_create_operation::seller</definition>
         <argsstring></argsstring>
         <name>seller</name>
+        <qualifiedname>graphene::protocol::limit_order_create_operation::seller</qualifiedname>
         <briefdescription>
         </briefdescription>
         <detaileddescription>
@@ -53,6 +56,7 @@
         <definition>asset graphene::protocol::limit_order_create_operation::amount_to_sell</definition>
         <argsstring></argsstring>
         <name>amount_to_sell</name>
+        <qualifiedname>graphene::protocol::limit_order_create_operation::amount_to_sell</qualifiedname>
         <briefdescription>
         </briefdescription>
         <detaileddescription>
@@ -66,6 +70,7 @@
         <definition>asset graphene::protocol::limit_order_create_operation::min_to_receive</definition>
         <argsstring></argsstring>
         <name>min_to_receive</name>
+        <qualifiedname>graphene::protocol::limit_order_create_operation::min_to_receive</qualifiedname>
         <briefdescription>
         </briefdescription>
         <detaileddescription>
@@ -79,6 +84,7 @@
         <definition>time_point_sec graphene::protocol::limit_order_create_operation::expiration</definition>
         <argsstring></argsstring>
         <name>expiration</name>
+        <qualifiedname>graphene::protocol::limit_order_create_operation::expiration</qualifiedname>
         <initializer>= <ref refid="classfc_1_1time__point__sec_1a45d3b7342e76cfb07ef1845d75b57a39" kindref="member">time_point_sec::maximum</ref>()</initializer>
         <briefdescription>
         </briefdescription>
@@ -94,6 +100,7 @@
         <definition>bool graphene::protocol::limit_order_create_operation::fill_or_kill</definition>
         <argsstring></argsstring>
         <name>fill_or_kill</name>
+        <qualifiedname>graphene::protocol::limit_order_create_operation::fill_or_kill</qualifiedname>
         <initializer>= false</initializer>
         <briefdescription>
 <para>If this flag is set the entire order must be filled or the operation is rejected. </para>
@@ -109,6 +116,7 @@
         <definition>extensions_type graphene::protocol::limit_order_create_operation::extensions</definition>
         <argsstring></argsstring>
         <name>extensions</name>
+        <qualifiedname>graphene::protocol::limit_order_create_operation::extensions</qualifiedname>
         <briefdescription>
         </briefdescription>
         <detaileddescription>
@@ -117,13 +125,14 @@
         </inbodydescription>
         <location file="libraries/protocol/include/graphene/protocol/market.hpp" line="100" column="25" bodyfile="libraries/protocol/include/graphene/protocol/market.hpp" bodystart="100" bodyend="-1"/>
       </memberdef>
-      </sectiondef>
-      <sectiondef kind="public-func">
-      <memberdef kind="function" id="structgraphene_1_1protocol_1_1limit__order__create__operation_1a81bb8699ab6d7551d4a88dfbaa62eed6" prot="public" static="no" const="yes" explicit="no" inline="yes" virt="non-virtual">
+    </sectiondef>
+    <sectiondef kind="public-func">
+      <memberdef kind="function" id="structgraphene_1_1protocol_1_1limit__order__create__operation_1aa07bf6219073396c69b89aecb16ab2e0" prot="public" static="no" const="yes" explicit="no" inline="yes" virt="non-virtual">
         <type>pair&lt; asset_id_type, asset_id_type &gt;</type>
-        <definition>pair&lt;asset_id_type,asset_id_type&gt; graphene::protocol::limit_order_create_operation::get_market</definition>
+        <definition>pair&lt; asset_id_type, asset_id_type &gt; graphene::protocol::limit_order_create_operation::get_market</definition>
         <argsstring>() const</argsstring>
         <name>get_market</name>
+        <qualifiedname>graphene::protocol::limit_order_create_operation::get_market</qualifiedname>
         <briefdescription>
         </briefdescription>
         <detaileddescription>
@@ -137,6 +146,7 @@
         <definition>account_id_type graphene::protocol::limit_order_create_operation::fee_payer</definition>
         <argsstring>() const</argsstring>
         <name>fee_payer</name>
+        <qualifiedname>graphene::protocol::limit_order_create_operation::fee_payer</qualifiedname>
         <briefdescription>
         </briefdescription>
         <detaileddescription>
@@ -150,6 +160,7 @@
         <definition>void graphene::protocol::limit_order_create_operation::validate</definition>
         <argsstring>() const</argsstring>
         <name>validate</name>
+        <qualifiedname>graphene::protocol::limit_order_create_operation::validate</qualifiedname>
         <reimplements refid="structgraphene_1_1protocol_1_1base__operation_1a23d617a6fa0921d3f5b51dd5167e7a29">validate</reimplements>
         <briefdescription>
         </briefdescription>
@@ -164,6 +175,7 @@
         <definition>price graphene::protocol::limit_order_create_operation::get_price</definition>
         <argsstring>() const</argsstring>
         <name>get_price</name>
+        <qualifiedname>graphene::protocol::limit_order_create_operation::get_price</qualifiedname>
         <briefdescription>
         </briefdescription>
         <detaileddescription>
@@ -172,7 +184,7 @@
         </inbodydescription>
         <location file="libraries/protocol/include/graphene/protocol/market.hpp" line="110" column="23" bodyfile="libraries/protocol/include/graphene/protocol/market.hpp" bodystart="110" bodyend="110"/>
       </memberdef>
-      </sectiondef>
+    </sectiondef>
     <briefdescription>
 <para>instructs the blockchain to attempt to sell one asset for another </para>
     </briefdescription>
@@ -194,33 +206,23 @@
       </node>
     </inheritancegraph>
     <collaborationgraph>
+      <node id="8">
+        <label>graphene::protocol::extension&lt; options_type &gt;</label>
+        <link refid="structgraphene_1_1protocol_1_1extension"/>
+        <childnode refid="9" relation="usage">
+          <edgelabel>value</edgelabel>
+        </childnode>
+      </node>
       <node id="5">
-        <label>fc::safe_base&lt; int64_t &gt;</label>
+        <label>fc::safe_base&lt; T, &gt;</label>
         <link refid="structfc_1_1safe__base"/>
       </node>
       <node id="7">
-        <label>graphene::protocol::call_order_update_operation::options_type</label>
-        <link refid="structgraphene_1_1protocol_1_1call__order__update__operation_1_1options__type"/>
-        <childnode refid="8" relation="usage">
-          <edgelabel>target_collateral_ratio</edgelabel>
-        </childnode>
-      </node>
-      <node id="10">
-        <label>account_id_type</label>
-      </node>
-      <node id="4">
-        <label>fc::safe&lt; int64_t &gt;</label>
-        <link refid="structfc_1_1safe"/>
-        <childnode refid="5" relation="public-inheritance">
-        </childnode>
-      </node>
-      <node id="9">
         <label>fc::time_point_sec</label>
         <link refid="classfc_1_1time__point__sec"/>
       </node>
-      <node id="2">
-        <label>graphene::protocol::base_operation</label>
-        <link refid="structgraphene_1_1protocol_1_1base__operation"/>
+      <node id="6">
+        <label>account_id_type</label>
       </node>
       <node id="3">
         <label>graphene::protocol::asset</label>
@@ -229,39 +231,49 @@
           <edgelabel>amount</edgelabel>
         </childnode>
       </node>
+      <node id="2">
+        <label>graphene::protocol::base_operation</label>
+        <link refid="structgraphene_1_1protocol_1_1base__operation"/>
+      </node>
+      <node id="9">
+        <label>graphene::protocol::call_order_update_operation::options_type</label>
+        <link refid="structgraphene_1_1protocol_1_1call__order__update__operation_1_1options__type"/>
+        <childnode refid="10" relation="usage">
+          <edgelabel>target_collateral_ratio</edgelabel>
+        </childnode>
+      </node>
       <node id="1">
         <label>graphene::protocol::limit_order_create_operation</label>
         <link refid="structgraphene_1_1protocol_1_1limit__order__create__operation"/>
         <childnode refid="2" relation="public-inheritance">
         </childnode>
         <childnode refid="3" relation="usage">
+          <edgelabel>amount_to_sell</edgelabel>
           <edgelabel>fee</edgelabel>
           <edgelabel>min_to_receive</edgelabel>
-          <edgelabel>amount_to_sell</edgelabel>
         </childnode>
         <childnode refid="6" relation="usage">
-          <edgelabel>extensions</edgelabel>
-        </childnode>
-        <childnode refid="9" relation="usage">
-          <edgelabel>expiration</edgelabel>
-        </childnode>
-        <childnode refid="10" relation="usage">
           <edgelabel>seller</edgelabel>
         </childnode>
-      </node>
-      <node id="6">
-        <label>graphene::protocol::extension&lt; options_type &gt;</label>
-        <link refid="structgraphene_1_1protocol_1_1extension"/>
         <childnode refid="7" relation="usage">
-          <edgelabel>value</edgelabel>
+          <edgelabel>expiration</edgelabel>
+        </childnode>
+        <childnode refid="8" relation="usage">
+          <edgelabel>extensions</edgelabel>
         </childnode>
       </node>
-      <node id="8">
+      <node id="10">
         <label>fc::optional&lt; uint16_t &gt;</label>
         <link refid="classfc_1_1optional"/>
       </node>
+      <node id="4">
+        <label>fc::safe&lt; int64_t &gt;</label>
+        <link refid="structfc_1_1safe"/>
+        <childnode refid="5" relation="public-inheritance">
+        </childnode>
+      </node>
     </collaborationgraph>
-    <location file="libraries/protocol/include/graphene/protocol/market.hpp" line="73" column="1" bodyfile="libraries/protocol/include/graphene/protocol/market.hpp" bodystart="72" bodyend="111"/>
+    <location file="libraries/protocol/include/graphene/protocol/market.hpp" line="72" column="4" bodyfile="libraries/protocol/include/graphene/protocol/market.hpp" bodystart="73" bodyend="111"/>
     <listofallmembers>
       <member refid="structgraphene_1_1protocol_1_1limit__order__create__operation_1ad92e268075a9c7ea51aaecc6e9670951" prot="public" virt="non-virtual"><scope>graphene::protocol::limit_order_create_operation</scope><name>amount_to_sell</name></member>
       <member refid="structgraphene_1_1protocol_1_1base__operation_1aaccb0fa71ee529cf62324baaa99988fe" prot="public" virt="non-virtual"><scope>graphene::protocol::limit_order_create_operation</scope><name>calculate_data_fee</name></member>
@@ -272,7 +284,7 @@
       <member refid="structgraphene_1_1protocol_1_1limit__order__create__operation_1a36d8f9a14a04609924813f4b113f386d" prot="public" virt="non-virtual"><scope>graphene::protocol::limit_order_create_operation</scope><name>fee</name></member>
       <member refid="structgraphene_1_1protocol_1_1limit__order__create__operation_1ab554dacf9269d09d2d75c2d4fbee9d9f" prot="public" virt="non-virtual"><scope>graphene::protocol::limit_order_create_operation</scope><name>fee_payer</name></member>
       <member refid="structgraphene_1_1protocol_1_1limit__order__create__operation_1a09ea86a0713585349cd0653f73d90f4c" prot="public" virt="non-virtual"><scope>graphene::protocol::limit_order_create_operation</scope><name>fill_or_kill</name></member>
-      <member refid="structgraphene_1_1protocol_1_1limit__order__create__operation_1a81bb8699ab6d7551d4a88dfbaa62eed6" prot="public" virt="non-virtual"><scope>graphene::protocol::limit_order_create_operation</scope><name>get_market</name></member>
+      <member refid="structgraphene_1_1protocol_1_1limit__order__create__operation_1aa07bf6219073396c69b89aecb16ab2e0" prot="public" virt="non-virtual"><scope>graphene::protocol::limit_order_create_operation</scope><name>get_market</name></member>
       <member refid="structgraphene_1_1protocol_1_1limit__order__create__operation_1a954051a74dfaadb6b06719ac366f769c" prot="public" virt="non-virtual"><scope>graphene::protocol::limit_order_create_operation</scope><name>get_price</name></member>
       <member refid="structgraphene_1_1protocol_1_1base__operation_1a89ed7c6e7da93cd99bb41bc8d7e2627b" prot="public" virt="virtual"><scope>graphene::protocol::limit_order_create_operation</scope><name>get_required_active_authorities</name></member>
       <member refid="structgraphene_1_1protocol_1_1base__operation_1aabc48ce97877c67ff560b94284a7c0bb" prot="public" virt="virtual"><scope>graphene::protocol::limit_order_create_operation</scope><name>get_required_authorities</name></member>

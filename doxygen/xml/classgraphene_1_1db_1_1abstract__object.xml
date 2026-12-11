@@ -1,5 +1,5 @@
 <?xml version='1.0' encoding='UTF-8' standalone='no'?>
-<doxygen xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="compound.xsd" version="1.8.17">
+<doxygen xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="compound.xsd" version="1.9.8" xml:lang="en-US">
   <compounddef id="classgraphene_1_1db_1_1abstract__object" kind="class" language="C++" prot="public">
     <compoundname>graphene::db::abstract_object</compoundname>
     <basecompoundref refid="classgraphene_1_1db_1_1base__abstract__object" prot="public" virt="non-virtual">graphene::db::base_abstract_object&lt; DerivedClass &gt;</basecompoundref>
@@ -19,12 +19,13 @@
         <defname>TypeID</defname>
       </param>
     </templateparamlist>
-      <sectiondef kind="public-static-attrib">
+    <sectiondef kind="public-static-attrib">
       <memberdef kind="variable" id="classgraphene_1_1db_1_1abstract__object_1afb1fe30941a4e9e6d3ca3f4a55c9e59b" prot="public" static="yes" constexpr="yes" mutable="no">
         <type>constexpr uint8_t</type>
         <definition>constexpr uint8_t graphene::db::abstract_object&lt; DerivedClass, SpaceID, TypeID &gt;::space_id</definition>
         <argsstring></argsstring>
         <name>space_id</name>
+        <qualifiedname>graphene::db::abstract_object::space_id</qualifiedname>
         <initializer>= SpaceID</initializer>
         <briefdescription>
         </briefdescription>
@@ -39,6 +40,7 @@
         <definition>constexpr uint8_t graphene::db::abstract_object&lt; DerivedClass, SpaceID, TypeID &gt;::type_id</definition>
         <argsstring></argsstring>
         <name>type_id</name>
+        <qualifiedname>graphene::db::abstract_object::type_id</qualifiedname>
         <initializer>= TypeID</initializer>
         <briefdescription>
         </briefdescription>
@@ -48,13 +50,14 @@
         </inbodydescription>
         <location file="libraries/db/include/graphene/db/object.hpp" line="111" column="32" bodyfile="libraries/db/include/graphene/db/object.hpp" bodystart="111" bodyend="-1"/>
       </memberdef>
-      </sectiondef>
-      <sectiondef kind="public-func">
+    </sectiondef>
+    <sectiondef kind="public-func">
       <memberdef kind="function" id="classgraphene_1_1db_1_1abstract__object_1a62b6a9a9290a38dc05763d920186872c" prot="public" static="no" const="no" explicit="no" inline="yes" virt="non-virtual">
         <type></type>
         <definition>graphene::db::abstract_object&lt; DerivedClass, SpaceID, TypeID &gt;::abstract_object</definition>
         <argsstring>()</argsstring>
         <name>abstract_object</name>
+        <qualifiedname>graphene::db::abstract_object::abstract_object</qualifiedname>
         <briefdescription>
         </briefdescription>
         <detaileddescription>
@@ -63,11 +66,12 @@
         </inbodydescription>
         <location file="libraries/db/include/graphene/db/object.hpp" line="112" column="7" bodyfile="libraries/db/include/graphene/db/object.hpp" bodystart="112" bodyend="112"/>
       </memberdef>
-      <memberdef kind="function" id="classgraphene_1_1db_1_1abstract__object_1abdd95dc811d3bf7dbdc9aa0251129f81" prot="public" static="no" const="yes" explicit="no" inline="yes" virt="non-virtual">
+      <memberdef kind="function" id="classgraphene_1_1db_1_1abstract__object_1a2b7b4acd9b0a2166b51e89eca89910f8" prot="public" static="no" const="yes" explicit="no" inline="yes" virt="non-virtual">
         <type><ref refid="structgraphene_1_1db_1_1object__id" kindref="compound">object_id</ref>&lt; SpaceID, TypeID &gt;</type>
-        <definition>object_id&lt;SpaceID,TypeID&gt; graphene::db::abstract_object&lt; DerivedClass, SpaceID, TypeID &gt;::get_id</definition>
+        <definition>object_id&lt; SpaceID, TypeID &gt; graphene::db::abstract_object&lt; DerivedClass, SpaceID, TypeID &gt;::get_id</definition>
         <argsstring>() const</argsstring>
         <name>get_id</name>
+        <qualifiedname>graphene::db::abstract_object::get_id</qualifiedname>
         <briefdescription>
         </briefdescription>
         <detaileddescription>
@@ -76,22 +80,22 @@
         </inbodydescription>
         <location file="libraries/db/include/graphene/db/object.hpp" line="113" column="17" bodyfile="libraries/db/include/graphene/db/object.hpp" bodystart="113" bodyend="113"/>
       </memberdef>
-      </sectiondef>
+    </sectiondef>
     <briefdescription>
     </briefdescription>
     <detaileddescription>
     </detaileddescription>
     <inheritancegraph>
-      <node id="2">
-        <label>graphene::db::base_abstract_object&lt; DerivedClass &gt;</label>
-        <link refid="classgraphene_1_1db_1_1base__abstract__object"/>
-        <childnode refid="3" relation="public-inheritance">
-        </childnode>
-      </node>
       <node id="1">
         <label>graphene::db::abstract_object&lt; DerivedClass, SpaceID, TypeID &gt;</label>
         <link refid="classgraphene_1_1db_1_1abstract__object"/>
         <childnode refid="2" relation="public-inheritance">
+        </childnode>
+      </node>
+      <node id="2">
+        <label>graphene::db::base_abstract_object&lt; DerivedClass &gt;</label>
+        <link refid="classgraphene_1_1db_1_1base__abstract__object"/>
+        <childnode refid="3" relation="public-inheritance">
         </childnode>
       </node>
       <node id="3">
@@ -100,21 +104,17 @@
       </node>
     </inheritancegraph>
     <collaborationgraph>
-      <node id="2">
-        <label>graphene::db::base_abstract_object&lt; DerivedClass &gt;</label>
-        <link refid="classgraphene_1_1db_1_1base__abstract__object"/>
-        <childnode refid="3" relation="public-inheritance">
-        </childnode>
-      </node>
       <node id="1">
         <label>graphene::db::abstract_object&lt; DerivedClass, SpaceID, TypeID &gt;</label>
         <link refid="classgraphene_1_1db_1_1abstract__object"/>
         <childnode refid="2" relation="public-inheritance">
         </childnode>
       </node>
-      <node id="4">
-        <label>graphene::db::object_id_type</label>
-        <link refid="structgraphene_1_1db_1_1object__id__type"/>
+      <node id="2">
+        <label>graphene::db::base_abstract_object&lt; DerivedClass &gt;</label>
+        <link refid="classgraphene_1_1db_1_1base__abstract__object"/>
+        <childnode refid="3" relation="public-inheritance">
+        </childnode>
       </node>
       <node id="3">
         <label>graphene::db::object</label>
@@ -123,18 +123,21 @@
           <edgelabel>id</edgelabel>
         </childnode>
       </node>
+      <node id="4">
+        <label>graphene::db::object_id_type</label>
+        <link refid="structgraphene_1_1db_1_1object__id__type"/>
+      </node>
     </collaborationgraph>
-    <location file="libraries/db/include/graphene/db/object.hpp" line="108" column="1" bodyfile="libraries/db/include/graphene/db/object.hpp" bodystart="107" bodyend="114"/>
+    <location file="libraries/db/include/graphene/db/object.hpp" line="107" column="4" bodyfile="libraries/db/include/graphene/db/object.hpp" bodystart="108" bodyend="114"/>
     <listofallmembers>
       <member refid="classgraphene_1_1db_1_1abstract__object_1a62b6a9a9290a38dc05763d920186872c" prot="public" virt="non-virtual"><scope>graphene::db::abstract_object</scope><name>abstract_object</name></member>
-      <member refid="classgraphene_1_1db_1_1base__abstract__object_1af3a4c0e78138f72a0e5fd120f4105488" prot="public" virt="virtual"><scope>graphene::db::abstract_object</scope><name>clone</name></member>
-      <member refid="classgraphene_1_1db_1_1abstract__object_1abdd95dc811d3bf7dbdc9aa0251129f81" prot="public" virt="non-virtual"><scope>graphene::db::abstract_object</scope><name>get_id</name></member>
+      <member refid="classgraphene_1_1db_1_1base__abstract__object_1a32b25226081a4f28a1f0a45d78d037e9" prot="public" virt="virtual"><scope>graphene::db::abstract_object</scope><name>clone</name></member>
+      <member refid="classgraphene_1_1db_1_1abstract__object_1a2b7b4acd9b0a2166b51e89eca89910f8" prot="public" virt="non-virtual"><scope>graphene::db::abstract_object</scope><name>get_id</name></member>
       <member refid="classgraphene_1_1db_1_1object_1a2ce812569d565a45dda1420cfbdf79ad" prot="public" virt="non-virtual"><scope>graphene::db::abstract_object</scope><name>id</name></member>
       <member refid="classgraphene_1_1db_1_1base__abstract__object_1ae411f8719b1a5d32781c71a06c2b9386" prot="public" virt="virtual"><scope>graphene::db::abstract_object</scope><name>move_from</name></member>
       <member refid="classgraphene_1_1db_1_1base__abstract__object_1ae57a6f64a9444b2f0fa0c937be480f54" prot="public" virt="non-virtual"><scope>graphene::db::abstract_object</scope><name>object</name></member>
       <member refid="classgraphene_1_1db_1_1base__abstract__object_1abc6d16d10de6c2e780d62918a458276f" prot="public" virt="non-virtual"><scope>graphene::db::abstract_object</scope><name>object</name></member>
-      <member refid="classgraphene_1_1db_1_1object_1abc6d16d10de6c2e780d62918a458276f" prot="public" virt="non-virtual" ambiguityscope="graphene::db::object::"><scope>graphene::db::abstract_object</scope><name>object</name></member>
-      <member refid="classgraphene_1_1db_1_1base__abstract__object_1a9ba1e81bf5d130ad4f61cc95c8c9861f" prot="public" virt="virtual"><scope>graphene::db::abstract_object</scope><name>pack</name></member>
+      <member refid="classgraphene_1_1db_1_1base__abstract__object_1aaf29b584b66304ef97e11eb45cc39b31" prot="public" virt="virtual"><scope>graphene::db::abstract_object</scope><name>pack</name></member>
       <member refid="classgraphene_1_1db_1_1abstract__object_1afb1fe30941a4e9e6d3ca3f4a55c9e59b" prot="public" virt="non-virtual"><scope>graphene::db::abstract_object</scope><name>space_id</name></member>
       <member refid="classgraphene_1_1db_1_1base__abstract__object_1a7dd7f3ea796b0f3ec9b4899b3e33e4b2" prot="public" virt="virtual"><scope>graphene::db::abstract_object</scope><name>to_variant</name></member>
       <member refid="classgraphene_1_1db_1_1abstract__object_1ab3d8c613dd39c1b04abfb7ac758246e6" prot="public" virt="non-virtual"><scope>graphene::db::abstract_object</scope><name>type_id</name></member>

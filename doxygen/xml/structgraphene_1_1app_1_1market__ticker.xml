@@ -1,14 +1,15 @@
 <?xml version='1.0' encoding='UTF-8' standalone='no'?>
-<doxygen xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="compound.xsd" version="1.8.17">
+<doxygen xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="compound.xsd" version="1.9.8" xml:lang="en-US">
   <compounddef id="structgraphene_1_1app_1_1market__ticker" kind="struct" language="C++" prot="public">
     <compoundname>graphene::app::market_ticker</compoundname>
     <includes refid="api__objects_8hpp" local="no">api_objects.hpp</includes>
-      <sectiondef kind="public-attrib">
+    <sectiondef kind="public-attrib">
       <memberdef kind="variable" id="structgraphene_1_1app_1_1market__ticker_1aa935d5133c12332b9c749372e1a27063" prot="public" static="no" mutable="no">
         <type><ref refid="classfc_1_1time__point__sec" kindref="compound">time_point_sec</ref></type>
         <definition>time_point_sec graphene::app::market_ticker::time</definition>
         <argsstring></argsstring>
         <name>time</name>
+        <qualifiedname>graphene::app::market_ticker::time</qualifiedname>
         <briefdescription>
         </briefdescription>
         <detaileddescription>
@@ -22,6 +23,7 @@
         <definition>string graphene::app::market_ticker::base</definition>
         <argsstring></argsstring>
         <name>base</name>
+        <qualifiedname>graphene::app::market_ticker::base</qualifiedname>
         <briefdescription>
         </briefdescription>
         <detaileddescription>
@@ -35,6 +37,7 @@
         <definition>string graphene::app::market_ticker::quote</definition>
         <argsstring></argsstring>
         <name>quote</name>
+        <qualifiedname>graphene::app::market_ticker::quote</qualifiedname>
         <briefdescription>
         </briefdescription>
         <detaileddescription>
@@ -48,6 +51,7 @@
         <definition>string graphene::app::market_ticker::latest</definition>
         <argsstring></argsstring>
         <name>latest</name>
+        <qualifiedname>graphene::app::market_ticker::latest</qualifiedname>
         <briefdescription>
         </briefdescription>
         <detaileddescription>
@@ -61,6 +65,7 @@
         <definition>string graphene::app::market_ticker::lowest_ask</definition>
         <argsstring></argsstring>
         <name>lowest_ask</name>
+        <qualifiedname>graphene::app::market_ticker::lowest_ask</qualifiedname>
         <briefdescription>
         </briefdescription>
         <detaileddescription>
@@ -74,6 +79,7 @@
         <definition>string graphene::app::market_ticker::lowest_ask_base_size</definition>
         <argsstring></argsstring>
         <name>lowest_ask_base_size</name>
+        <qualifiedname>graphene::app::market_ticker::lowest_ask_base_size</qualifiedname>
         <briefdescription>
         </briefdescription>
         <detaileddescription>
@@ -87,6 +93,7 @@
         <definition>string graphene::app::market_ticker::lowest_ask_quote_size</definition>
         <argsstring></argsstring>
         <name>lowest_ask_quote_size</name>
+        <qualifiedname>graphene::app::market_ticker::lowest_ask_quote_size</qualifiedname>
         <briefdescription>
         </briefdescription>
         <detaileddescription>
@@ -100,6 +107,7 @@
         <definition>string graphene::app::market_ticker::highest_bid</definition>
         <argsstring></argsstring>
         <name>highest_bid</name>
+        <qualifiedname>graphene::app::market_ticker::highest_bid</qualifiedname>
         <briefdescription>
         </briefdescription>
         <detaileddescription>
@@ -113,6 +121,7 @@
         <definition>string graphene::app::market_ticker::highest_bid_base_size</definition>
         <argsstring></argsstring>
         <name>highest_bid_base_size</name>
+        <qualifiedname>graphene::app::market_ticker::highest_bid_base_size</qualifiedname>
         <briefdescription>
         </briefdescription>
         <detaileddescription>
@@ -126,6 +135,7 @@
         <definition>string graphene::app::market_ticker::highest_bid_quote_size</definition>
         <argsstring></argsstring>
         <name>highest_bid_quote_size</name>
+        <qualifiedname>graphene::app::market_ticker::highest_bid_quote_size</qualifiedname>
         <briefdescription>
         </briefdescription>
         <detaileddescription>
@@ -139,6 +149,7 @@
         <definition>string graphene::app::market_ticker::percent_change</definition>
         <argsstring></argsstring>
         <name>percent_change</name>
+        <qualifiedname>graphene::app::market_ticker::percent_change</qualifiedname>
         <briefdescription>
         </briefdescription>
         <detaileddescription>
@@ -152,6 +163,7 @@
         <definition>string graphene::app::market_ticker::base_volume</definition>
         <argsstring></argsstring>
         <name>base_volume</name>
+        <qualifiedname>graphene::app::market_ticker::base_volume</qualifiedname>
         <briefdescription>
         </briefdescription>
         <detaileddescription>
@@ -165,6 +177,7 @@
         <definition>string graphene::app::market_ticker::quote_volume</definition>
         <argsstring></argsstring>
         <name>quote_volume</name>
+        <qualifiedname>graphene::app::market_ticker::quote_volume</qualifiedname>
         <briefdescription>
         </briefdescription>
         <detaileddescription>
@@ -178,6 +191,7 @@
         <definition>optional&lt;object_id_type&gt; graphene::app::market_ticker::mto_id</definition>
         <argsstring></argsstring>
         <name>mto_id</name>
+        <qualifiedname>graphene::app::market_ticker::mto_id</qualifiedname>
         <briefdescription>
         </briefdescription>
         <detaileddescription>
@@ -186,13 +200,14 @@
         </inbodydescription>
         <location file="libraries/app/include/graphene/app/api_objects.hpp" line="127" column="18" bodyfile="libraries/app/include/graphene/app/api_objects.hpp" bodystart="127" bodyend="-1"/>
       </memberdef>
-      </sectiondef>
-      <sectiondef kind="public-func">
+    </sectiondef>
+    <sectiondef kind="public-func">
       <memberdef kind="function" id="structgraphene_1_1app_1_1market__ticker_1aac8446e8d175180399eecc5098a7c9e7" prot="public" static="no" const="no" explicit="no" inline="yes" virt="non-virtual">
         <type></type>
         <definition>graphene::app::market_ticker::market_ticker</definition>
         <argsstring>()</argsstring>
         <name>market_ticker</name>
+        <qualifiedname>graphene::app::market_ticker::market_ticker</qualifiedname>
         <briefdescription>
         </briefdescription>
         <detaileddescription>
@@ -206,6 +221,7 @@
         <definition>graphene::app::market_ticker::market_ticker</definition>
         <argsstring>(const market_ticker_object &amp;mto, const fc::time_point_sec &amp;now, const asset_object &amp;asset_base, const asset_object &amp;asset_quote, const order_book &amp;orders)</argsstring>
         <name>market_ticker</name>
+        <qualifiedname>graphene::app::market_ticker::market_ticker</qualifiedname>
         <param>
           <type>const <ref refid="structgraphene_1_1market__history_1_1market__ticker__object" kindref="compound">market_ticker_object</ref> &amp;</type>
           <declname>mto</declname>
@@ -239,6 +255,7 @@
         <definition>graphene::app::market_ticker::market_ticker</definition>
         <argsstring>(const fc::time_point_sec &amp;now, const asset_object &amp;asset_base, const asset_object &amp;asset_quote)</argsstring>
         <name>market_ticker</name>
+        <qualifiedname>graphene::app::market_ticker::market_ticker</qualifiedname>
         <param>
           <type>const <ref refid="classfc_1_1time__point__sec" kindref="compound">fc::time_point_sec</ref> &amp;</type>
           <declname>now</declname>
@@ -259,41 +276,41 @@
         </inbodydescription>
         <location file="libraries/app/include/graphene/app/api_objects.hpp" line="135" column="7" bodyfile="libraries/app/api_objects.cpp" bodystart="114" bodyend="131"/>
       </memberdef>
-      </sectiondef>
+    </sectiondef>
     <briefdescription>
     </briefdescription>
     <detaileddescription>
     </detaileddescription>
     <collaborationgraph>
-      <node id="3">
-        <label>string</label>
-      </node>
       <node id="1">
         <label>graphene::app::market_ticker</label>
         <link refid="structgraphene_1_1app_1_1market__ticker"/>
         <childnode refid="2" relation="usage">
-          <edgelabel>mto_id</edgelabel>
-        </childnode>
-        <childnode refid="3" relation="usage">
-          <edgelabel>quote_volume</edgelabel>
-          <edgelabel>percent_change</edgelabel>
           <edgelabel>base</edgelabel>
+          <edgelabel>base_volume</edgelabel>
+          <edgelabel>highest_bid</edgelabel>
           <edgelabel>highest_bid_base_size</edgelabel>
           <edgelabel>highest_bid_quote_size</edgelabel>
-          <edgelabel>highest_bid</edgelabel>
-          <edgelabel>quote</edgelabel>
           <edgelabel>latest</edgelabel>
+          <edgelabel>lowest_ask</edgelabel>
           <edgelabel>lowest_ask_base_size</edgelabel>
           <edgelabel>lowest_ask_quote_size</edgelabel>
+          <edgelabel>percent_change</edgelabel>
           <edgelabel>...</edgelabel>
         </childnode>
+        <childnode refid="3" relation="usage">
+          <edgelabel>mto_id</edgelabel>
+        </childnode>
       </node>
-      <node id="2">
-        <label>fc::optional&lt; object_id_type &gt;</label>
+      <node id="3">
+        <label>fc::optional&lt; graphene::db::object_id_type &gt;</label>
         <link refid="classfc_1_1optional"/>
       </node>
+      <node id="2">
+        <label>string</label>
+      </node>
     </collaborationgraph>
-    <location file="libraries/app/include/graphene/app/api_objects.hpp" line="113" column="1" bodyfile="libraries/app/include/graphene/app/api_objects.hpp" bodystart="112" bodyend="138"/>
+    <location file="libraries/app/include/graphene/app/api_objects.hpp" line="112" column="4" bodyfile="libraries/app/include/graphene/app/api_objects.hpp" bodystart="113" bodyend="138"/>
     <listofallmembers>
       <member refid="structgraphene_1_1app_1_1market__ticker_1a1b081d7add2171cbb6f39987027822ec" prot="public" virt="non-virtual"><scope>graphene::app::market_ticker</scope><name>base</name></member>
       <member refid="structgraphene_1_1app_1_1market__ticker_1a68716d2cda93076c1dcdfe236f6bab83" prot="public" virt="non-virtual"><scope>graphene::app::market_ticker</scope><name>base_volume</name></member>

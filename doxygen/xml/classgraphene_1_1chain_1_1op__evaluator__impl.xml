@@ -1,5 +1,5 @@
 <?xml version='1.0' encoding='UTF-8' standalone='no'?>
-<doxygen xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="compound.xsd" version="1.8.17">
+<doxygen xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="compound.xsd" version="1.9.8" xml:lang="en-US">
   <compounddef id="classgraphene_1_1chain_1_1op__evaluator__impl" kind="class" language="C++" prot="public">
     <compoundname>graphene::chain::op_evaluator_impl</compoundname>
     <basecompoundref refid="classgraphene_1_1chain_1_1op__evaluator" prot="public" virt="non-virtual">graphene::chain::op_evaluator</basecompoundref>
@@ -9,12 +9,13 @@
         <type>typename T</type>
       </param>
     </templateparamlist>
-      <sectiondef kind="public-func">
+    <sectiondef kind="public-func">
       <memberdef kind="function" id="classgraphene_1_1chain_1_1op__evaluator__impl_1a079b4d922e538043bb52ed19d3480cb2" prot="public" static="no" const="no" explicit="no" inline="yes" virt="virtual">
         <type><ref refid="group__operations_1gaa71296d574534eaf5315415023d64eeb" kindref="member">operation_result</ref></type>
         <definition>virtual operation_result graphene::chain::op_evaluator_impl&lt; T &gt;::evaluate</definition>
         <argsstring>(transaction_evaluation_state &amp;eval_state, const operation &amp;op, bool apply=true) override</argsstring>
         <name>evaluate</name>
+        <qualifiedname>graphene::chain::op_evaluator_impl::evaluate</qualifiedname>
         <reimplements refid="classgraphene_1_1chain_1_1op__evaluator_1a79c65072344302133ca8c44a3ce7559c">evaluate</reimplements>
         <param>
           <type><ref refid="classgraphene_1_1chain_1_1transaction__evaluation__state" kindref="compound">transaction_evaluation_state</ref> &amp;</type>
@@ -37,36 +38,36 @@
         </inbodydescription>
         <location file="libraries/chain/include/graphene/chain/evaluator.hpp" line="134" column="32" bodyfile="libraries/chain/include/graphene/chain/evaluator.hpp" bodystart="134" bodyend="138"/>
       </memberdef>
-      </sectiondef>
+    </sectiondef>
     <briefdescription>
     </briefdescription>
     <detaileddescription>
     </detaileddescription>
     <inheritancegraph>
+      <node id="2">
+        <label>graphene::chain::op_evaluator</label>
+        <link refid="classgraphene_1_1chain_1_1op__evaluator"/>
+      </node>
       <node id="1">
         <label>graphene::chain::op_evaluator_impl&lt; T &gt;</label>
         <link refid="classgraphene_1_1chain_1_1op__evaluator__impl"/>
         <childnode refid="2" relation="public-inheritance">
         </childnode>
-      </node>
-      <node id="2">
-        <label>graphene::chain::op_evaluator</label>
-        <link refid="classgraphene_1_1chain_1_1op__evaluator"/>
       </node>
     </inheritancegraph>
     <collaborationgraph>
+      <node id="2">
+        <label>graphene::chain::op_evaluator</label>
+        <link refid="classgraphene_1_1chain_1_1op__evaluator"/>
+      </node>
       <node id="1">
         <label>graphene::chain::op_evaluator_impl&lt; T &gt;</label>
         <link refid="classgraphene_1_1chain_1_1op__evaluator__impl"/>
         <childnode refid="2" relation="public-inheritance">
         </childnode>
       </node>
-      <node id="2">
-        <label>graphene::chain::op_evaluator</label>
-        <link refid="classgraphene_1_1chain_1_1op__evaluator"/>
-      </node>
     </collaborationgraph>
-    <location file="libraries/chain/include/graphene/chain/evaluator.hpp" line="132" column="1" bodyfile="libraries/chain/include/graphene/chain/evaluator.hpp" bodystart="131" bodyend="139"/>
+    <location file="libraries/chain/include/graphene/chain/evaluator.hpp" line="131" column="4" bodyfile="libraries/chain/include/graphene/chain/evaluator.hpp" bodystart="132" bodyend="139"/>
     <listofallmembers>
       <member refid="classgraphene_1_1chain_1_1op__evaluator__impl_1a079b4d922e538043bb52ed19d3480cb2" prot="public" virt="virtual"><scope>graphene::chain::op_evaluator_impl</scope><name>evaluate</name></member>
       <member refid="classgraphene_1_1chain_1_1op__evaluator_1a2324fb8242dc8a8bf4b5ac04c24822a6" prot="public" virt="virtual"><scope>graphene::chain::op_evaluator_impl</scope><name>~op_evaluator</name></member>

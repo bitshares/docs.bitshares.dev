@@ -1,5 +1,5 @@
 <?xml version='1.0' encoding='UTF-8' standalone='no'?>
-<doxygen xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="compound.xsd" version="1.8.17">
+<doxygen xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="compound.xsd" version="1.9.8" xml:lang="en-US">
   <compounddef id="structfc_1_1graphene__extension__from__variant__visitor" kind="struct" language="C++" prot="public">
     <compoundname>fc::graphene_extension_from_variant_visitor</compoundname>
     <includes refid="ext_8hpp" local="no">ext.hpp</includes>
@@ -8,12 +8,13 @@
         <type>typename T</type>
       </param>
     </templateparamlist>
-      <sectiondef kind="public-attrib">
+    <sectiondef kind="public-attrib">
       <memberdef kind="variable" id="structfc_1_1graphene__extension__from__variant__visitor_1abac4c6c46451d2d8cc15fe99161adc86" prot="public" static="no" mutable="no">
         <type>const <ref refid="classfc_1_1variant__object" kindref="compound">variant_object</ref> &amp;</type>
         <definition>const variant_object&amp; fc::graphene_extension_from_variant_visitor&lt; T &gt;::vo</definition>
         <argsstring></argsstring>
         <name>vo</name>
+        <qualifiedname>fc::graphene_extension_from_variant_visitor::vo</qualifiedname>
         <briefdescription>
         </briefdescription>
         <detaileddescription>
@@ -27,6 +28,7 @@
         <definition>T&amp; fc::graphene_extension_from_variant_visitor&lt; T &gt;::value</definition>
         <argsstring></argsstring>
         <name>value</name>
+        <qualifiedname>fc::graphene_extension_from_variant_visitor::value</qualifiedname>
         <briefdescription>
         </briefdescription>
         <detaileddescription>
@@ -40,6 +42,7 @@
         <definition>const uint32_t fc::graphene_extension_from_variant_visitor&lt; T &gt;::_max_depth</definition>
         <argsstring></argsstring>
         <name>_max_depth</name>
+        <qualifiedname>fc::graphene_extension_from_variant_visitor::_max_depth</qualifiedname>
         <briefdescription>
         </briefdescription>
         <detaileddescription>
@@ -53,6 +56,7 @@
         <definition>uint32_t fc::graphene_extension_from_variant_visitor&lt; T &gt;::count_left</definition>
         <argsstring></argsstring>
         <name>count_left</name>
+        <qualifiedname>fc::graphene_extension_from_variant_visitor::count_left</qualifiedname>
         <initializer>= 0</initializer>
         <briefdescription>
         </briefdescription>
@@ -62,13 +66,14 @@
         </inbodydescription>
         <location file="libraries/protocol/include/graphene/protocol/ext.hpp" line="162" column="21" bodyfile="libraries/protocol/include/graphene/protocol/ext.hpp" bodystart="162" bodyend="-1"/>
       </memberdef>
-      </sectiondef>
-      <sectiondef kind="public-func">
+    </sectiondef>
+    <sectiondef kind="public-func">
       <memberdef kind="function" id="structfc_1_1graphene__extension__from__variant__visitor_1aec39eee3796a89cc896b42029c84fd56" prot="public" static="no" const="no" explicit="no" inline="yes" virt="non-virtual">
         <type></type>
         <definition>fc::graphene_extension_from_variant_visitor&lt; T &gt;::graphene_extension_from_variant_visitor</definition>
         <argsstring>(const variant_object &amp;v, T &amp;val, uint32_t max_depth)</argsstring>
         <name>graphene_extension_from_variant_visitor</name>
+        <qualifiedname>fc::graphene_extension_from_variant_visitor::graphene_extension_from_variant_visitor</qualifiedname>
         <param>
           <type>const <ref refid="classfc_1_1variant__object" kindref="compound">variant_object</ref> &amp;</type>
           <declname>v</declname>
@@ -107,6 +112,7 @@
         <definition>void fc::graphene_extension_from_variant_visitor&lt; T &gt;::operator()</definition>
         <argsstring>(const char *name) const</argsstring>
         <name>operator()</name>
+        <qualifiedname>fc::graphene_extension_from_variant_visitor::operator()</qualifiedname>
         <param>
           <type>const char *</type>
           <declname>name</declname>
@@ -119,7 +125,7 @@
         </inbodydescription>
         <location file="libraries/protocol/include/graphene/protocol/ext.hpp" line="148" column="9" bodyfile="libraries/protocol/include/graphene/protocol/ext.hpp" bodystart="148" bodyend="157"/>
       </memberdef>
-      </sectiondef>
+    </sectiondef>
     <briefdescription>
     </briefdescription>
     <detaileddescription>
@@ -137,7 +143,7 @@
         <link refid="classfc_1_1variant__object"/>
       </node>
     </collaborationgraph>
-    <location file="libraries/protocol/include/graphene/protocol/ext.hpp" line="139" column="1" bodyfile="libraries/protocol/include/graphene/protocol/ext.hpp" bodystart="138" bodyend="163"/>
+    <location file="libraries/protocol/include/graphene/protocol/ext.hpp" line="138" column="1" bodyfile="libraries/protocol/include/graphene/protocol/ext.hpp" bodystart="139" bodyend="163"/>
     <listofallmembers>
       <member refid="structfc_1_1graphene__extension__from__variant__visitor_1aec7bc14cef781f743989103f68a36e19" prot="public" virt="non-virtual"><scope>fc::graphene_extension_from_variant_visitor</scope><name>_max_depth</name></member>
       <member refid="structfc_1_1graphene__extension__from__variant__visitor_1a7964be60b6df8c3e063f16ead5d3aeba" prot="public" virt="non-virtual"><scope>fc::graphene_extension_from_variant_visitor</scope><name>count_left</name></member>

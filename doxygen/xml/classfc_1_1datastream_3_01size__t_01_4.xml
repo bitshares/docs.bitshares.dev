@@ -1,16 +1,17 @@
 <?xml version='1.0' encoding='UTF-8' standalone='no'?>
-<doxygen xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="compound.xsd" version="1.8.17">
+<doxygen xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="compound.xsd" version="1.9.8" xml:lang="en-US">
   <compounddef id="classfc_1_1datastream_3_01size__t_01_4" kind="class" language="C++" prot="public">
     <compoundname>fc::datastream&lt; size_t &gt;</compoundname>
     <includes refid="datastream_8hpp" local="no">datastream.hpp</includes>
     <templateparamlist>
     </templateparamlist>
-      <sectiondef kind="private-attrib">
+    <sectiondef kind="private-attrib">
       <memberdef kind="variable" id="classfc_1_1datastream_3_01size__t_01_4_1ab30d0f9d1c9399070927fa77d71fe89f" prot="private" static="no" mutable="no">
         <type>size_t</type>
         <definition>size_t fc::datastream&lt; size_t &gt;::_size</definition>
         <argsstring></argsstring>
         <name>_size</name>
+        <qualifiedname>fc::datastream&lt; size_t &gt;::_size</qualifiedname>
         <briefdescription>
         </briefdescription>
         <detaileddescription>
@@ -19,13 +20,14 @@
         </inbodydescription>
         <location file="libraries/fc/include/fc/io/datastream.hpp" line="88" column="13" bodyfile="libraries/fc/include/fc/io/datastream.hpp" bodystart="88" bodyend="-1"/>
       </memberdef>
-      </sectiondef>
-      <sectiondef kind="public-func">
+    </sectiondef>
+    <sectiondef kind="public-func">
       <memberdef kind="function" id="classfc_1_1datastream_3_01size__t_01_4_1a2a0a18d2b5e9491bbdb7104ce68577ed" prot="public" static="no" const="no" explicit="no" inline="yes" virt="non-virtual">
         <type></type>
         <definition>fc::datastream&lt; size_t &gt;::datastream</definition>
         <argsstring>(size_t init_size=0)</argsstring>
         <name>datastream</name>
+        <qualifiedname>fc::datastream&lt; size_t &gt;::datastream</qualifiedname>
         <param>
           <type>size_t</type>
           <declname>init_size</declname>
@@ -44,6 +46,7 @@
         <definition>bool fc::datastream&lt; size_t &gt;::skip</definition>
         <argsstring>(size_t s)</argsstring>
         <name>skip</name>
+        <qualifiedname>fc::datastream&lt; size_t &gt;::skip</qualifiedname>
         <param>
           <type>size_t</type>
           <declname>s</declname>
@@ -61,6 +64,7 @@
         <definition>bool fc::datastream&lt; size_t &gt;::write</definition>
         <argsstring>(const char *, size_t s)</argsstring>
         <name>write</name>
+        <qualifiedname>fc::datastream&lt; size_t &gt;::write</qualifiedname>
         <param>
           <type>const char *</type>
         </param>
@@ -81,6 +85,7 @@
         <definition>bool fc::datastream&lt; size_t &gt;::put</definition>
         <argsstring>(char)</argsstring>
         <name>put</name>
+        <qualifiedname>fc::datastream&lt; size_t &gt;::put</qualifiedname>
         <param>
           <type>char</type>
         </param>
@@ -97,6 +102,7 @@
         <definition>bool fc::datastream&lt; size_t &gt;::valid</definition>
         <argsstring>() const</argsstring>
         <name>valid</name>
+        <qualifiedname>fc::datastream&lt; size_t &gt;::valid</qualifiedname>
         <briefdescription>
         </briefdescription>
         <detaileddescription>
@@ -110,6 +116,7 @@
         <definition>bool fc::datastream&lt; size_t &gt;::seekp</definition>
         <argsstring>(size_t p)</argsstring>
         <name>seekp</name>
+        <qualifiedname>fc::datastream&lt; size_t &gt;::seekp</qualifiedname>
         <param>
           <type>size_t</type>
           <declname>p</declname>
@@ -127,6 +134,7 @@
         <definition>size_t fc::datastream&lt; size_t &gt;::tellp</definition>
         <argsstring>() const</argsstring>
         <name>tellp</name>
+        <qualifiedname>fc::datastream&lt; size_t &gt;::tellp</qualifiedname>
         <briefdescription>
         </briefdescription>
         <detaileddescription>
@@ -140,6 +148,7 @@
         <definition>size_t fc::datastream&lt; size_t &gt;::remaining</definition>
         <argsstring>() const</argsstring>
         <name>remaining</name>
+        <qualifiedname>fc::datastream&lt; size_t &gt;::remaining</qualifiedname>
         <briefdescription>
         </briefdescription>
         <detaileddescription>
@@ -148,12 +157,12 @@
         </inbodydescription>
         <location file="libraries/fc/include/fc/io/datastream.hpp" line="86" column="22" bodyfile="libraries/fc/include/fc/io/datastream.hpp" bodystart="86" bodyend="86"/>
       </memberdef>
-      </sectiondef>
+    </sectiondef>
     <briefdescription>
     </briefdescription>
     <detaileddescription>
     </detaileddescription>
-    <location file="libraries/fc/include/fc/io/datastream.hpp" line="77" column="18" bodyfile="libraries/fc/include/fc/io/datastream.hpp" bodystart="77" bodyend="89"/>
+    <location file="libraries/fc/include/fc/io/datastream.hpp" line="77" column="1" bodyfile="libraries/fc/include/fc/io/datastream.hpp" bodystart="77" bodyend="89"/>
     <listofallmembers>
       <member refid="classfc_1_1datastream_3_01size__t_01_4_1ab30d0f9d1c9399070927fa77d71fe89f" prot="private" virt="non-virtual"><scope>fc::datastream&lt; size_t &gt;</scope><name>_size</name></member>
       <member refid="classfc_1_1datastream_3_01size__t_01_4_1a2a0a18d2b5e9491bbdb7104ce68577ed" prot="public" virt="non-virtual"><scope>fc::datastream&lt; size_t &gt;</scope><name>datastream</name></member>

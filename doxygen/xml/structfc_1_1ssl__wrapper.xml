@@ -1,5 +1,5 @@
 <?xml version='1.0' encoding='UTF-8' standalone='no'?>
-<doxygen xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="compound.xsd" version="1.8.17">
+<doxygen xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="compound.xsd" version="1.9.8" xml:lang="en-US">
   <compounddef id="structfc_1_1ssl__wrapper" kind="struct" language="C++" prot="public">
     <compoundname>fc::ssl_wrapper</compoundname>
     <includes refid="openssl_8hpp" local="no">openssl.hpp</includes>
@@ -8,12 +8,13 @@
         <type>typename ssl_type</type>
       </param>
     </templateparamlist>
-      <sectiondef kind="public-attrib">
+    <sectiondef kind="public-attrib">
       <memberdef kind="variable" id="structfc_1_1ssl__wrapper_1af517281239c6c54085bc526c8a2b425c" prot="public" static="no" mutable="no">
         <type>ssl_type *</type>
         <definition>ssl_type* fc::ssl_wrapper&lt; ssl_type &gt;::obj</definition>
         <argsstring></argsstring>
         <name>obj</name>
+        <qualifiedname>fc::ssl_wrapper::obj</qualifiedname>
         <briefdescription>
         </briefdescription>
         <detaileddescription>
@@ -22,13 +23,14 @@
         </inbodydescription>
         <location file="libraries/fc/include/fc/crypto/openssl.hpp" line="33" column="18" bodyfile="libraries/fc/include/fc/crypto/openssl.hpp" bodystart="33" bodyend="-1"/>
       </memberdef>
-      </sectiondef>
-      <sectiondef kind="public-func">
+    </sectiondef>
+    <sectiondef kind="public-func">
       <memberdef kind="function" id="structfc_1_1ssl__wrapper_1aa4d9c90bf8249d05161c0970985ac932" prot="public" static="no" const="no" explicit="no" inline="yes" virt="non-virtual">
         <type></type>
         <definition>fc::ssl_wrapper&lt; ssl_type &gt;::ssl_wrapper</definition>
         <argsstring>(ssl_type *obj)</argsstring>
         <name>ssl_wrapper</name>
+        <qualifiedname>fc::ssl_wrapper::ssl_wrapper</qualifiedname>
         <param>
           <type>ssl_type *</type>
           <declname>obj</declname>
@@ -46,6 +48,7 @@
         <definition>fc::ssl_wrapper&lt; ssl_type &gt;::ssl_wrapper</definition>
         <argsstring>(ssl_wrapper &amp;copy)=delete</argsstring>
         <name>ssl_wrapper</name>
+        <qualifiedname>fc::ssl_wrapper::ssl_wrapper</qualifiedname>
         <param>
           <type><ref refid="structfc_1_1ssl__wrapper" kindref="compound">ssl_wrapper</ref> &amp;</type>
           <declname>copy</declname>
@@ -58,11 +61,12 @@
         </inbodydescription>
         <location file="libraries/fc/include/fc/crypto/openssl.hpp" line="25" column="9"/>
       </memberdef>
-      <memberdef kind="function" id="structfc_1_1ssl__wrapper_1ac5cac2bbcbe01bfae7a23cec13812c5c" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+      <memberdef kind="function" id="structfc_1_1ssl__wrapper_1a666e614f4e6eea9b24249aaa4af3f5f8" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
         <type><ref refid="structfc_1_1ssl__wrapper" kindref="compound">ssl_wrapper</ref> &amp;</type>
-        <definition>ssl_wrapper&amp; fc::ssl_wrapper&lt; ssl_type &gt;::operator=</definition>
+        <definition>ssl_wrapper &amp; fc::ssl_wrapper&lt; ssl_type &gt;::operator=</definition>
         <argsstring>(ssl_wrapper &amp;copy)=delete</argsstring>
         <name>operator=</name>
+        <qualifiedname>fc::ssl_wrapper::operator=</qualifiedname>
         <param>
           <type><ref refid="structfc_1_1ssl__wrapper" kindref="compound">ssl_wrapper</ref> &amp;</type>
           <declname>copy</declname>
@@ -80,6 +84,7 @@
         <definition>fc::ssl_wrapper&lt; ssl_type &gt;::operator ssl_type *</definition>
         <argsstring>()</argsstring>
         <name>operator ssl_type *</name>
+        <qualifiedname>fc::ssl_wrapper::operator ssl_type *</qualifiedname>
         <briefdescription>
         </briefdescription>
         <detaileddescription>
@@ -93,6 +98,7 @@
         <definition>fc::ssl_wrapper&lt; ssl_type &gt;::operator const ssl_type *</definition>
         <argsstring>() const</argsstring>
         <name>operator const ssl_type *</name>
+        <qualifiedname>fc::ssl_wrapper::operator const ssl_type *</qualifiedname>
         <briefdescription>
         </briefdescription>
         <detaileddescription>
@@ -101,11 +107,12 @@
         </inbodydescription>
         <location file="libraries/fc/include/fc/crypto/openssl.hpp" line="29" column="9" bodyfile="libraries/fc/include/fc/crypto/openssl.hpp" bodystart="29" bodyend="29"/>
       </memberdef>
-      <memberdef kind="function" id="structfc_1_1ssl__wrapper_1ac4a546f41e95361042ddf0ca87cb38e1" prot="public" static="no" const="no" explicit="no" inline="yes" virt="non-virtual">
+      <memberdef kind="function" id="structfc_1_1ssl__wrapper_1a9418e18dac19c2984b371ce86f36a118" prot="public" static="no" const="no" explicit="no" inline="yes" virt="non-virtual">
         <type>ssl_type *</type>
-        <definition>ssl_type* fc::ssl_wrapper&lt; ssl_type &gt;::operator-&gt;</definition>
+        <definition>ssl_type * fc::ssl_wrapper&lt; ssl_type &gt;::operator-&gt;</definition>
         <argsstring>()</argsstring>
         <name>operator-&gt;</name>
+        <qualifiedname>fc::ssl_wrapper::operator-&gt;</qualifiedname>
         <briefdescription>
         </briefdescription>
         <detaileddescription>
@@ -114,11 +121,12 @@
         </inbodydescription>
         <location file="libraries/fc/include/fc/crypto/openssl.hpp" line="30" column="18" bodyfile="libraries/fc/include/fc/crypto/openssl.hpp" bodystart="30" bodyend="30"/>
       </memberdef>
-      <memberdef kind="function" id="structfc_1_1ssl__wrapper_1a443ccf97d9ca7365c2638295a41e9d44" prot="public" static="no" const="yes" explicit="no" inline="yes" virt="non-virtual">
+      <memberdef kind="function" id="structfc_1_1ssl__wrapper_1a165367c9f7f384a88c2259ac63ed5c87" prot="public" static="no" const="yes" explicit="no" inline="yes" virt="non-virtual">
         <type>const ssl_type *</type>
-        <definition>const ssl_type* fc::ssl_wrapper&lt; ssl_type &gt;::operator-&gt;</definition>
+        <definition>const ssl_type * fc::ssl_wrapper&lt; ssl_type &gt;::operator-&gt;</definition>
         <argsstring>() const</argsstring>
         <name>operator-&gt;</name>
+        <qualifiedname>fc::ssl_wrapper::operator-&gt;</qualifiedname>
         <briefdescription>
         </briefdescription>
         <detaileddescription>
@@ -127,19 +135,19 @@
         </inbodydescription>
         <location file="libraries/fc/include/fc/crypto/openssl.hpp" line="31" column="24" bodyfile="libraries/fc/include/fc/crypto/openssl.hpp" bodystart="31" bodyend="31"/>
       </memberdef>
-      </sectiondef>
+    </sectiondef>
     <briefdescription>
     </briefdescription>
     <detaileddescription>
     </detaileddescription>
-    <location file="libraries/fc/include/fc/crypto/openssl.hpp" line="23" column="1" bodyfile="libraries/fc/include/fc/crypto/openssl.hpp" bodystart="22" bodyend="34"/>
+    <location file="libraries/fc/include/fc/crypto/openssl.hpp" line="22" column="5" bodyfile="libraries/fc/include/fc/crypto/openssl.hpp" bodystart="23" bodyend="34"/>
     <listofallmembers>
       <member refid="structfc_1_1ssl__wrapper_1af517281239c6c54085bc526c8a2b425c" prot="public" virt="non-virtual"><scope>fc::ssl_wrapper</scope><name>obj</name></member>
       <member refid="structfc_1_1ssl__wrapper_1a5fbccf113824c9904bb1cb86e57eac2a" prot="public" virt="non-virtual"><scope>fc::ssl_wrapper</scope><name>operator const ssl_type *</name></member>
       <member refid="structfc_1_1ssl__wrapper_1acdf3448c036a48686cd098d52be8b982" prot="public" virt="non-virtual"><scope>fc::ssl_wrapper</scope><name>operator ssl_type *</name></member>
-      <member refid="structfc_1_1ssl__wrapper_1ac4a546f41e95361042ddf0ca87cb38e1" prot="public" virt="non-virtual"><scope>fc::ssl_wrapper</scope><name>operator-&gt;</name></member>
-      <member refid="structfc_1_1ssl__wrapper_1a443ccf97d9ca7365c2638295a41e9d44" prot="public" virt="non-virtual"><scope>fc::ssl_wrapper</scope><name>operator-&gt;</name></member>
-      <member refid="structfc_1_1ssl__wrapper_1ac5cac2bbcbe01bfae7a23cec13812c5c" prot="public" virt="non-virtual"><scope>fc::ssl_wrapper</scope><name>operator=</name></member>
+      <member refid="structfc_1_1ssl__wrapper_1a9418e18dac19c2984b371ce86f36a118" prot="public" virt="non-virtual"><scope>fc::ssl_wrapper</scope><name>operator-&gt;</name></member>
+      <member refid="structfc_1_1ssl__wrapper_1a165367c9f7f384a88c2259ac63ed5c87" prot="public" virt="non-virtual"><scope>fc::ssl_wrapper</scope><name>operator-&gt;</name></member>
+      <member refid="structfc_1_1ssl__wrapper_1a666e614f4e6eea9b24249aaa4af3f5f8" prot="public" virt="non-virtual"><scope>fc::ssl_wrapper</scope><name>operator=</name></member>
       <member refid="structfc_1_1ssl__wrapper_1aa4d9c90bf8249d05161c0970985ac932" prot="public" virt="non-virtual"><scope>fc::ssl_wrapper</scope><name>ssl_wrapper</name></member>
       <member refid="structfc_1_1ssl__wrapper_1a83b7d5b492eea12e53cb0925fd3e4115" prot="public" virt="non-virtual"><scope>fc::ssl_wrapper</scope><name>ssl_wrapper</name></member>
     </listofallmembers>

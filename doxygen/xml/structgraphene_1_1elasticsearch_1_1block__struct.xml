@@ -1,57 +1,57 @@
 <?xml version='1.0' encoding='UTF-8' standalone='no'?>
-<doxygen xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="compound.xsd" version="1.8.17">
+<doxygen xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="compound.xsd" version="1.9.8" xml:lang="en-US">
   <compounddef id="structgraphene_1_1elasticsearch_1_1block__struct" kind="struct" language="C++" prot="public">
     <compoundname>graphene::elasticsearch::block_struct</compoundname>
     <includes refid="elasticsearch__plugin_8hpp" local="no">elasticsearch_plugin.hpp</includes>
-      <sectiondef kind="public-attrib">
+    <sectiondef kind="public-attrib">
       <memberdef kind="variable" id="structgraphene_1_1elasticsearch_1_1block__struct_1a095baaf80b8a804d70332a3c2ae35dad" prot="public" static="no" mutable="no">
         <type>uint32_t</type>
         <definition>uint32_t graphene::elasticsearch::block_struct::block_num</definition>
         <argsstring></argsstring>
         <name>block_num</name>
+        <qualifiedname>graphene::elasticsearch::block_struct::block_num</qualifiedname>
         <briefdescription>
         </briefdescription>
         <detaileddescription>
         </detaileddescription>
         <inbodydescription>
         </inbodydescription>
-        <location file="libraries/plugins/elasticsearch/include/graphene/elasticsearch/elasticsearch_plugin.hpp" line="95" column="13" bodyfile="libraries/plugins/elasticsearch/include/graphene/elasticsearch/elasticsearch_plugin.hpp" bodystart="95" bodyend="-1"/>
+        <location file="libraries/plugins/elasticsearch/include/graphene/elasticsearch/elasticsearch_plugin.hpp" line="93" column="13" bodyfile="libraries/plugins/elasticsearch/include/graphene/elasticsearch/elasticsearch_plugin.hpp" bodystart="93" bodyend="-1"/>
       </memberdef>
       <memberdef kind="variable" id="structgraphene_1_1elasticsearch_1_1block__struct_1a4a3aff196fde7b94f84202582406d547" prot="public" static="no" mutable="no">
         <type><ref refid="classfc_1_1time__point__sec" kindref="compound">fc::time_point_sec</ref></type>
         <definition>fc::time_point_sec graphene::elasticsearch::block_struct::block_time</definition>
         <argsstring></argsstring>
         <name>block_time</name>
+        <qualifiedname>graphene::elasticsearch::block_struct::block_time</qualifiedname>
         <briefdescription>
         </briefdescription>
         <detaileddescription>
         </detaileddescription>
         <inbodydescription>
         </inbodydescription>
-        <location file="libraries/plugins/elasticsearch/include/graphene/elasticsearch/elasticsearch_plugin.hpp" line="96" column="23" bodyfile="libraries/plugins/elasticsearch/include/graphene/elasticsearch/elasticsearch_plugin.hpp" bodystart="96" bodyend="-1"/>
+        <location file="libraries/plugins/elasticsearch/include/graphene/elasticsearch/elasticsearch_plugin.hpp" line="94" column="23" bodyfile="libraries/plugins/elasticsearch/include/graphene/elasticsearch/elasticsearch_plugin.hpp" bodystart="94" bodyend="-1"/>
       </memberdef>
       <memberdef kind="variable" id="structgraphene_1_1elasticsearch_1_1block__struct_1af5abb7b689252fa846babf10fecbd10b" prot="public" static="no" mutable="no">
         <type>std::string</type>
         <definition>std::string graphene::elasticsearch::block_struct::trx_id</definition>
         <argsstring></argsstring>
         <name>trx_id</name>
+        <qualifiedname>graphene::elasticsearch::block_struct::trx_id</qualifiedname>
         <briefdescription>
         </briefdescription>
         <detaileddescription>
         </detaileddescription>
         <inbodydescription>
         </inbodydescription>
-        <location file="libraries/plugins/elasticsearch/include/graphene/elasticsearch/elasticsearch_plugin.hpp" line="97" column="16" bodyfile="libraries/plugins/elasticsearch/include/graphene/elasticsearch/elasticsearch_plugin.hpp" bodystart="97" bodyend="-1"/>
+        <location file="libraries/plugins/elasticsearch/include/graphene/elasticsearch/elasticsearch_plugin.hpp" line="95" column="16" bodyfile="libraries/plugins/elasticsearch/include/graphene/elasticsearch/elasticsearch_plugin.hpp" bodystart="95" bodyend="-1"/>
       </memberdef>
-      </sectiondef>
+    </sectiondef>
     <briefdescription>
     </briefdescription>
     <detaileddescription>
     </detaileddescription>
     <collaborationgraph>
-      <node id="3">
-        <label>string</label>
-      </node>
       <node id="2">
         <label>fc::time_point_sec</label>
         <link refid="classfc_1_1time__point__sec"/>
@@ -66,8 +66,11 @@
           <edgelabel>trx_id</edgelabel>
         </childnode>
       </node>
+      <node id="3">
+        <label>string</label>
+      </node>
     </collaborationgraph>
-    <location file="libraries/plugins/elasticsearch/include/graphene/elasticsearch/elasticsearch_plugin.hpp" line="94" column="19" bodyfile="libraries/plugins/elasticsearch/include/graphene/elasticsearch/elasticsearch_plugin.hpp" bodystart="94" bodyend="98"/>
+    <location file="libraries/plugins/elasticsearch/include/graphene/elasticsearch/elasticsearch_plugin.hpp" line="92" column="1" bodyfile="libraries/plugins/elasticsearch/include/graphene/elasticsearch/elasticsearch_plugin.hpp" bodystart="92" bodyend="96"/>
     <listofallmembers>
       <member refid="structgraphene_1_1elasticsearch_1_1block__struct_1a095baaf80b8a804d70332a3c2ae35dad" prot="public" virt="non-virtual"><scope>graphene::elasticsearch::block_struct</scope><name>block_num</name></member>
       <member refid="structgraphene_1_1elasticsearch_1_1block__struct_1a4a3aff196fde7b94f84202582406d547" prot="public" virt="non-virtual"><scope>graphene::elasticsearch::block_struct</scope><name>block_time</name></member>

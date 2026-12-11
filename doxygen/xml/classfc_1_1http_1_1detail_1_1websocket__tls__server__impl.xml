@@ -1,14 +1,15 @@
 <?xml version='1.0' encoding='UTF-8' standalone='no'?>
-<doxygen xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="compound.xsd" version="1.8.17">
+<doxygen xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="compound.xsd" version="1.9.8" xml:lang="en-US">
   <compounddef id="classfc_1_1http_1_1detail_1_1websocket__tls__server__impl" kind="class" language="C++" prot="public">
     <compoundname>fc::http::detail::websocket_tls_server_impl</compoundname>
     <basecompoundref refid="classfc_1_1http_1_1detail_1_1generic__websocket__server__impl" prot="public" virt="non-virtual">fc::http::detail::generic_websocket_server_impl&lt; asio_tls_stub_log &gt;</basecompoundref>
-      <sectiondef kind="public-func">
+    <sectiondef kind="public-func">
       <memberdef kind="function" id="classfc_1_1http_1_1detail_1_1websocket__tls__server__impl_1ab325aeb70bb8fd8c4ceef53b55540a77" prot="public" static="no" const="no" explicit="no" inline="yes" virt="non-virtual">
         <type></type>
         <definition>fc::http::detail::websocket_tls_server_impl::websocket_tls_server_impl</definition>
         <argsstring>(const string &amp;server_pem, const string &amp;ssl_password, const std::string &amp;forward_header_key)</argsstring>
         <name>websocket_tls_server_impl</name>
+        <qualifiedname>fc::http::detail::websocket_tls_server_impl::websocket_tls_server_impl</qualifiedname>
         <param>
           <type>const string &amp;</type>
           <declname>server_pem</declname>
@@ -34,6 +35,7 @@
         <definition>virtual fc::http::detail::websocket_tls_server_impl::~websocket_tls_server_impl</definition>
         <argsstring>()</argsstring>
         <name>~websocket_tls_server_impl</name>
+        <qualifiedname>fc::http::detail::websocket_tls_server_impl::~websocket_tls_server_impl</qualifiedname>
         <briefdescription>
         </briefdescription>
         <detaileddescription>
@@ -42,7 +44,7 @@
         </inbodydescription>
         <location file="libraries/fc/src/network/http/websocket.cpp" line="443" column="21" bodyfile="libraries/fc/src/network/http/websocket.cpp" bodystart="443" bodyend="443"/>
       </memberdef>
-      </sectiondef>
+    </sectiondef>
     <briefdescription>
     </briefdescription>
     <detaileddescription>
@@ -60,18 +62,27 @@
       </node>
     </inheritancegraph>
     <collaborationgraph>
-      <node id="3">
-        <label>fc::thread</label>
-        <link refid="classfc_1_1thread"/>
-      </node>
-      <node id="4">
-        <label>string</label>
-      </node>
       <node id="1">
         <label>fc::http::detail::websocket_tls_server_impl</label>
         <link refid="classfc_1_1http_1_1detail_1_1websocket__tls__server__impl"/>
         <childnode refid="2" relation="public-inheritance">
         </childnode>
+      </node>
+      <node id="4">
+        <label>fc::promise&lt; void &gt;</label>
+        <link refid="classfc_1_1promise_3_01void_01_4"/>
+        <childnode refid="5" relation="public-inheritance">
+        </childnode>
+      </node>
+      <node id="5">
+        <label>fc::promise_base</label>
+        <link refid="classfc_1_1promise__base"/>
+        <childnode refid="6" relation="public-inheritance">
+        </childnode>
+      </node>
+      <node id="3">
+        <label>fc::thread</label>
+        <link refid="classfc_1_1thread"/>
       </node>
       <node id="2">
         <label>fc::http::detail::generic_websocket_server_impl&lt; asio_tls_stub_log &gt;</label>
@@ -80,11 +91,21 @@
           <edgelabel>_server_thread</edgelabel>
         </childnode>
         <childnode refid="4" relation="usage">
+          <edgelabel>_all_connections_closed</edgelabel>
+          <edgelabel>_server_socket_closed</edgelabel>
+        </childnode>
+        <childnode refid="7" relation="usage">
           <edgelabel>_forward_header_key</edgelabel>
         </childnode>
       </node>
+      <node id="6">
+        <label>std::enable_shared_from_this&lt; promise_base &gt;</label>
+      </node>
+      <node id="7">
+        <label>string</label>
+      </node>
     </collaborationgraph>
-    <location file="libraries/fc/src/network/http/websocket.cpp" line="414" column="1" bodyfile="libraries/fc/src/network/http/websocket.cpp" bodystart="413" bodyend="445"/>
+    <location file="libraries/fc/src/network/http/websocket.cpp" line="413" column="7" bodyfile="libraries/fc/src/network/http/websocket.cpp" bodystart="414" bodyend="445"/>
     <listofallmembers>
       <member refid="classfc_1_1http_1_1detail_1_1generic__websocket__server__impl_1aed014f55d8bf2f6d1bbd35013dd71b60" prot="public" virt="non-virtual"><scope>fc::http::detail::websocket_tls_server_impl</scope><name>_all_connections_closed</name></member>
       <member refid="classfc_1_1http_1_1detail_1_1generic__websocket__server__impl_1a1db794aec77baee02aabf925b1567beb" prot="public" virt="non-virtual"><scope>fc::http::detail::websocket_tls_server_impl</scope><name>_connections</name></member>

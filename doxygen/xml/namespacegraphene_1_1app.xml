@@ -1,5 +1,5 @@
 <?xml version='1.0' encoding='UTF-8' standalone='no'?>
-<doxygen xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="compound.xsd" version="1.8.17">
+<doxygen xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="compound.xsd" version="1.9.8" xml:lang="en-US">
   <compounddef id="namespacegraphene_1_1app" kind="namespace" language="C++">
     <compoundname>graphene::app</compoundname>
     <innerclass refid="classgraphene_1_1app_1_1abstract__plugin" prot="public">graphene::app::abstract_plugin</innerclass>
@@ -34,7 +34,7 @@
     <innerclass refid="classgraphene_1_1app_1_1plugin" prot="public">graphene::app::plugin</innerclass>
     <innernamespace refid="namespacegraphene_1_1app_1_1detail">graphene::app::detail</innernamespace>
     <innernamespace refid="namespacegraphene_1_1app_1_1impl">graphene::app::impl</innernamespace>
-      <sectiondef kind="user-defined">
+    <sectiondef kind="user-defined">
       <memberdef kind="function" id="namespacegraphene_1_1app_1a0d7b9dd9560bcbbbfe65c4562a17ceb8" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
         <templateparamlist>
           <param>
@@ -45,6 +45,7 @@
         <definition>T graphene::app::dejsonify</definition>
         <argsstring>(const string &amp;s, uint32_t max_depth)</argsstring>
         <name>dejsonify</name>
+        <qualifiedname>graphene::app::dejsonify</qualifiedname>
         <param>
           <type>const string &amp;</type>
           <declname>s</declname>
@@ -62,13 +63,14 @@
         </inbodydescription>
         <location file="libraries/app/include/graphene/app/plugin.hpp" line="123" column="3" bodyfile="libraries/app/include/graphene/app/plugin.hpp" bodystart="123" bodyend="126"/>
       </memberdef>
-      </sectiondef>
-      <sectiondef kind="typedef">
+    </sectiondef>
+    <sectiondef kind="typedef">
       <memberdef kind="typedef" id="namespacegraphene_1_1app_1a2cf28592987d2d9365802435969eb2f6" prot="public" static="no">
         <type>std::map&lt; std::pair&lt; graphene::chain::asset_id_type, graphene::chain::asset_id_type &gt;, std::vector&lt; <ref refid="classfc_1_1variant" kindref="compound">fc::variant</ref> &gt; &gt;</type>
         <definition>using graphene::app::market_queue_type = typedef std::map&lt; std::pair&lt;graphene::chain::asset_id_type, graphene::chain::asset_id_type&gt;, std::vector&lt;fc::variant&gt; &gt;</definition>
         <argsstring></argsstring>
         <name>market_queue_type</name>
+        <qualifiedname>graphene::app::market_queue_type</qualifiedname>
         <briefdescription>
         </briefdescription>
         <detaileddescription>
@@ -77,13 +79,40 @@
         </inbodydescription>
         <location file="libraries/app/database_api_impl.hxx" line="33" column="1" bodyfile="libraries/app/database_api_impl.hxx" bodystart="34" bodyend="-1"/>
       </memberdef>
-      </sectiondef>
-      <sectiondef kind="func">
+    </sectiondef>
+    <sectiondef kind="func">
+      <memberdef kind="function" id="namespacegraphene_1_1app_1adef73130c379503ff8e2d060d2db9021" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+        <type></type>
+        <definition>graphene::app::FC_IMPLEMENT_DERIVED_EXCEPTION</definition>
+        <argsstring>(tx_expired, network_broadcast_exception, 3110001, &quot;transaction expired before inclusion&quot;) login_api</argsstring>
+        <name>FC_IMPLEMENT_DERIVED_EXCEPTION</name>
+        <qualifiedname>graphene::app::FC_IMPLEMENT_DERIVED_EXCEPTION</qualifiedname>
+        <param>
+          <type>tx_expired</type>
+        </param>
+        <param>
+          <type>network_broadcast_exception</type>
+        </param>
+        <param>
+          <type>3110001</type>
+        </param>
+        <param>
+          <type>&quot;transaction expired before inclusion&quot;</type>
+        </param>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="libraries/app/api.cpp" line="56" column="5" bodyfile="libraries/app/api.cpp" bodystart="56" bodyend="63"/>
+      </memberdef>
       <memberdef kind="function" id="namespacegraphene_1_1app_1aa81b868f263cb80a190a0a372fc8853c" prot="public" static="yes" const="no" explicit="no" inline="no" virt="non-virtual">
         <type>uint32_t</type>
         <definition>static uint32_t graphene::app::validate_get_lp_history_params</definition>
         <argsstring>(const application &amp;_app, const optional&lt; uint32_t &gt; &amp;olimit)</argsstring>
         <name>validate_get_lp_history_params</name>
+        <qualifiedname>graphene::app::validate_get_lp_history_params</qualifiedname>
         <param>
           <type>const <ref refid="classgraphene_1_1app_1_1application" kindref="compound">application</ref> &amp;</type>
           <declname>_app</declname>
@@ -98,13 +127,14 @@
         </detaileddescription>
         <inbodydescription>
         </inbodydescription>
-        <location file="libraries/app/api.cpp" line="699" column="21" bodyfile="libraries/app/api.cpp" bodystart="699" bodyend="712"/>
+        <location file="libraries/app/api.cpp" line="868" column="21" bodyfile="libraries/app/api.cpp" bodystart="868" bodyend="881"/>
       </memberdef>
-      <memberdef kind="function" id="namespacegraphene_1_1app_1acff79f90fbb15c501c462c2621c052b7" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+      <memberdef kind="function" id="namespacegraphene_1_1app_1acff79f90fbb15c501c462c2621c052b7" prot="private" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
         <type>void</type>
         <definition>void graphene::app::load_configuration_options</definition>
         <argsstring>(const fc::path &amp;data_dir, const bpo::options_description &amp;cfg_options, bpo::variables_map &amp;options)</argsstring>
         <name>load_configuration_options</name>
+        <qualifiedname>graphene::app::load_configuration_options</qualifiedname>
         <param>
           <type>const <ref refid="classfc_1_1path" kindref="compound">fc::path</ref> &amp;</type>
           <declname>data_dir</declname>
@@ -130,6 +160,7 @@
         <definition>void graphene::app::load_configuration_options</definition>
         <argsstring>(const fc::path &amp;data_dir, const boost::program_options::options_description &amp;cfg_options, boost::program_options::variables_map &amp;options)</argsstring>
         <name>load_configuration_options</name>
+        <qualifiedname>graphene::app::load_configuration_options</qualifiedname>
         <param>
           <type>const <ref refid="classfc_1_1path" kindref="compound">fc::path</ref> &amp;</type>
           <declname>data_dir</declname>
@@ -155,6 +186,7 @@
         <definition>std::string graphene::app::uint128_amount_to_string</definition>
         <argsstring>(const fc::uint128_t &amp;amount, const uint8_t precision)</argsstring>
         <name>uint128_amount_to_string</name>
+        <qualifiedname>graphene::app::uint128_amount_to_string</qualifiedname>
         <param>
           <type>const fc::uint128_t &amp;</type>
           <declname>amount</declname>
@@ -176,6 +208,7 @@
         <definition>std::string graphene::app::price_to_string</definition>
         <argsstring>(const graphene::protocol::price &amp;_price, const uint8_t base_precision, const uint8_t quote_precision)</argsstring>
         <name>price_to_string</name>
+        <qualifiedname>graphene::app::price_to_string</qualifiedname>
         <param>
           <type>const <ref refid="structgraphene_1_1protocol_1_1price" kindref="compound">graphene::protocol::price</ref> &amp;</type>
           <declname>_price</declname>
@@ -201,6 +234,7 @@
         <definition>std::string graphene::app::price_to_string</definition>
         <argsstring>(const graphene::protocol::price &amp;_price, const graphene::chain::asset_object &amp;_base, const graphene::chain::asset_object &amp;_quote)</argsstring>
         <name>price_to_string</name>
+        <qualifiedname>graphene::app::price_to_string</qualifiedname>
         <param>
           <type>const <ref refid="structgraphene_1_1protocol_1_1price" kindref="compound">graphene::protocol::price</ref> &amp;</type>
           <declname>_price</declname>
@@ -226,6 +260,7 @@
         <definition>std::string graphene::app::price_diff_percent_string</definition>
         <argsstring>(const graphene::protocol::price &amp;old_price, const graphene::protocol::price &amp;new_price)</argsstring>
         <name>price_diff_percent_string</name>
+        <qualifiedname>graphene::app::price_diff_percent_string</qualifiedname>
         <param>
           <type>const <ref refid="structgraphene_1_1protocol_1_1price" kindref="compound">graphene::protocol::price</ref> &amp;</type>
           <declname>old_price</declname>
@@ -247,6 +282,7 @@
         <definition>static fc::uint128_t graphene::app::to_capped_128</definition>
         <argsstring>(const uint256_t &amp;t)</argsstring>
         <name>to_capped_128</name>
+        <qualifiedname>graphene::app::to_capped_128</qualifiedname>
         <param>
           <type>const uint256_t &amp;</type>
           <declname>t</declname>
@@ -259,11 +295,11 @@
         </inbodydescription>
         <location file="libraries/app/util.cpp" line="35" column="22" bodyfile="libraries/app/util.cpp" bodystart="35" bodyend="40"/>
       </memberdef>
-      </sectiondef>
+    </sectiondef>
     <briefdescription>
     </briefdescription>
     <detaileddescription>
     </detaileddescription>
-    <location file="libraries/app/api.cpp" line="48" column="30"/>
+    <location file="libraries/app/api.cpp" line="53" column="18"/>
   </compounddef>
 </doxygen>

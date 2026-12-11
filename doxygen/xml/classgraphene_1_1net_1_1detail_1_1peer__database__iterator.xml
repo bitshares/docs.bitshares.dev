@@ -1,15 +1,16 @@
 <?xml version='1.0' encoding='UTF-8' standalone='no'?>
-<doxygen xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="compound.xsd" version="1.8.17">
+<doxygen xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="compound.xsd" version="1.9.8" xml:lang="en-US">
   <compounddef id="classgraphene_1_1net_1_1detail_1_1peer__database__iterator" kind="class" language="C++" prot="public">
     <compoundname>graphene::net::detail::peer_database_iterator</compoundname>
     <basecompoundref prot="public" virt="non-virtual">boost::iterator_facade&lt; peer_database_iterator, const potential_peer_record, boost::forward_traversal_tag &gt;</basecompoundref>
     <includes refid="peer__database_8hpp" local="no">peer_database.hpp</includes>
-      <sectiondef kind="private-attrib">
+    <sectiondef kind="private-attrib">
       <memberdef kind="variable" id="classgraphene_1_1net_1_1detail_1_1peer__database__iterator_1a773bb1969844933ce5111c2d38d924dc" prot="private" static="no" mutable="no">
         <type>std::unique_ptr&lt; <ref refid="classgraphene_1_1net_1_1detail_1_1peer__database__iterator__impl" kindref="compound">peer_database_iterator_impl</ref> &gt;</type>
         <definition>std::unique_ptr&lt;peer_database_iterator_impl&gt; graphene::net::detail::peer_database_iterator::my</definition>
         <argsstring></argsstring>
         <name>my</name>
+        <qualifiedname>graphene::net::detail::peer_database_iterator::my</qualifiedname>
         <briefdescription>
         </briefdescription>
         <detaileddescription>
@@ -18,13 +19,14 @@
         </inbodydescription>
         <location file="libraries/net/include/graphene/net/peer_database.hpp" line="90" column="23" bodyfile="libraries/net/include/graphene/net/peer_database.hpp" bodystart="90" bodyend="-1"/>
       </memberdef>
-      </sectiondef>
-      <sectiondef kind="public-func">
+    </sectiondef>
+    <sectiondef kind="public-func">
       <memberdef kind="function" id="classgraphene_1_1net_1_1detail_1_1peer__database__iterator_1a1006ffef5253043a3728f6b4700205f2" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
         <type></type>
         <definition>graphene::net::detail::peer_database_iterator::peer_database_iterator</definition>
         <argsstring>()</argsstring>
         <name>peer_database_iterator</name>
+        <qualifiedname>graphene::net::detail::peer_database_iterator::peer_database_iterator</qualifiedname>
         <briefdescription>
         </briefdescription>
         <detaileddescription>
@@ -38,6 +40,7 @@
         <definition>graphene::net::detail::peer_database_iterator::~peer_database_iterator</definition>
         <argsstring>()</argsstring>
         <name>~peer_database_iterator</name>
+        <qualifiedname>graphene::net::detail::peer_database_iterator::~peer_database_iterator</qualifiedname>
         <briefdescription>
         </briefdescription>
         <detaileddescription>
@@ -51,6 +54,7 @@
         <definition>graphene::net::detail::peer_database_iterator::peer_database_iterator</definition>
         <argsstring>(std::unique_ptr&lt; peer_database_iterator_impl &gt; &amp;&amp;impl)</argsstring>
         <name>peer_database_iterator</name>
+        <qualifiedname>graphene::net::detail::peer_database_iterator::peer_database_iterator</qualifiedname>
         <param>
           <type>std::unique_ptr&lt; <ref refid="classgraphene_1_1net_1_1detail_1_1peer__database__iterator__impl" kindref="compound">peer_database_iterator_impl</ref> &gt; &amp;&amp;</type>
           <declname>impl</declname>
@@ -68,6 +72,7 @@
         <definition>graphene::net::detail::peer_database_iterator::peer_database_iterator</definition>
         <argsstring>(const peer_database_iterator &amp;c)</argsstring>
         <name>peer_database_iterator</name>
+        <qualifiedname>graphene::net::detail::peer_database_iterator::peer_database_iterator</qualifiedname>
         <param>
           <type>const <ref refid="classgraphene_1_1net_1_1detail_1_1peer__database__iterator" kindref="compound">peer_database_iterator</ref> &amp;</type>
           <declname>c</declname>
@@ -80,13 +85,14 @@
         </inbodydescription>
         <location file="libraries/net/include/graphene/net/peer_database.hpp" line="82" column="7" bodyfile="libraries/net/peer_database.cpp" bodystart="88" bodyend="89"/>
       </memberdef>
-      </sectiondef>
-      <sectiondef kind="private-func">
+    </sectiondef>
+    <sectiondef kind="private-func">
       <memberdef kind="function" id="classgraphene_1_1net_1_1detail_1_1peer__database__iterator_1a201ed9b0547a572480fc523f78307a37" prot="private" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
         <type>void</type>
         <definition>void graphene::net::detail::peer_database_iterator::increment</definition>
         <argsstring>()</argsstring>
         <name>increment</name>
+        <qualifiedname>graphene::net::detail::peer_database_iterator::increment</qualifiedname>
         <briefdescription>
         </briefdescription>
         <detaileddescription>
@@ -100,6 +106,7 @@
         <definition>bool graphene::net::detail::peer_database_iterator::equal</definition>
         <argsstring>(const peer_database_iterator &amp;other) const</argsstring>
         <name>equal</name>
+        <qualifiedname>graphene::net::detail::peer_database_iterator::equal</qualifiedname>
         <param>
           <type>const <ref refid="classgraphene_1_1net_1_1detail_1_1peer__database__iterator" kindref="compound">peer_database_iterator</ref> &amp;</type>
           <declname>other</declname>
@@ -117,6 +124,7 @@
         <definition>const potential_peer_record &amp; graphene::net::detail::peer_database_iterator::dereference</definition>
         <argsstring>() const</argsstring>
         <name>dereference</name>
+        <qualifiedname>graphene::net::detail::peer_database_iterator::dereference</qualifiedname>
         <briefdescription>
         </briefdescription>
         <detaileddescription>
@@ -125,7 +133,7 @@
         </inbodydescription>
         <location file="libraries/net/include/graphene/net/peer_database.hpp" line="88" column="35" bodyfile="libraries/net/peer_database.cpp" bodystart="217" bodyend="220"/>
       </memberdef>
-      </sectiondef>
+    </sectiondef>
     <briefdescription>
     </briefdescription>
     <detaileddescription>
@@ -152,7 +160,7 @@
         </childnode>
       </node>
     </collaborationgraph>
-    <location file="libraries/net/include/graphene/net/peer_database.hpp" line="77" column="1" bodyfile="libraries/net/include/graphene/net/peer_database.hpp" bodystart="74" bodyend="91"/>
+    <location file="libraries/net/include/graphene/net/peer_database.hpp" line="74" column="5" bodyfile="libraries/net/include/graphene/net/peer_database.hpp" bodystart="77" bodyend="91"/>
     <listofallmembers>
       <member refid="classgraphene_1_1net_1_1detail_1_1peer__database__iterator_1a4191f1955468d0bb6824ef6b195de303" prot="private" virt="non-virtual"><scope>graphene::net::detail::peer_database_iterator</scope><name>dereference</name></member>
       <member refid="classgraphene_1_1net_1_1detail_1_1peer__database__iterator_1a050580c74e08bed38027fdfdda661926" prot="private" virt="non-virtual"><scope>graphene::net::detail::peer_database_iterator</scope><name>equal</name></member>

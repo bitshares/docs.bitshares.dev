@@ -1,16 +1,17 @@
 <?xml version='1.0' encoding='UTF-8' standalone='no'?>
-<doxygen xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="compound.xsd" version="1.8.17">
+<doxygen xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="compound.xsd" version="1.9.8" xml:lang="en-US">
   <compounddef id="classgraphene_1_1net_1_1detail_1_1generic__list__address__builder" kind="class" language="C++" prot="public">
     <compoundname>graphene::net::detail::generic_list_address_builder</compoundname>
     <basecompoundref refid="classgraphene_1_1net_1_1detail_1_1node__impl_1_1address__builder" prot="public" virt="non-virtual">graphene::net::detail::node_impl::address_builder</basecompoundref>
     <derivedcompoundref refid="classgraphene_1_1net_1_1detail_1_1exclude__address__builder" prot="public" virt="non-virtual">graphene::net::detail::exclude_address_builder</derivedcompoundref>
     <derivedcompoundref refid="classgraphene_1_1net_1_1detail_1_1list__address__builder" prot="public" virt="non-virtual">graphene::net::detail::list_address_builder</derivedcompoundref>
-      <sectiondef kind="public-attrib">
+    <sectiondef kind="public-attrib">
       <memberdef kind="variable" id="classgraphene_1_1net_1_1detail_1_1generic__list__address__builder_1a53a46f163f8bf53f28288f32d8de1d1f" prot="public" static="no" mutable="no">
         <type>fc::flat_set&lt; <ref refid="classfc_1_1ip_1_1endpoint" kindref="compound">fc::ip::endpoint</ref> &gt;</type>
         <definition>fc::flat_set&lt;fc::ip::endpoint&gt; graphene::net::detail::generic_list_address_builder::list</definition>
         <argsstring></argsstring>
         <name>list</name>
+        <qualifiedname>graphene::net::detail::generic_list_address_builder::list</qualifiedname>
         <briefdescription>
         </briefdescription>
         <detaileddescription>
@@ -19,13 +20,14 @@
         </inbodydescription>
         <location file="libraries/net/node.cpp" line="206" column="20" bodyfile="libraries/net/node.cpp" bodystart="206" bodyend="-1"/>
       </memberdef>
-      </sectiondef>
-      <sectiondef kind="public-func">
+    </sectiondef>
+    <sectiondef kind="public-func">
       <memberdef kind="function" id="classgraphene_1_1net_1_1detail_1_1generic__list__address__builder_1a1afee0692aa19d8db453175130e66b2b" prot="public" static="no" const="no" explicit="yes" inline="yes" virt="non-virtual">
         <type></type>
         <definition>graphene::net::detail::generic_list_address_builder::generic_list_address_builder</definition>
         <argsstring>(const std::vector&lt; std::string &gt; &amp;address_list)</argsstring>
         <name>generic_list_address_builder</name>
+        <qualifiedname>graphene::net::detail::generic_list_address_builder::generic_list_address_builder</qualifiedname>
         <param>
           <type>const std::vector&lt; std::string &gt; &amp;</type>
           <declname>address_list</declname>
@@ -38,7 +40,7 @@
         </inbodydescription>
         <location file="libraries/net/node.cpp" line="208" column="16" bodyfile="libraries/net/node.cpp" bodystart="208" bodyend="224"/>
       </memberdef>
-      </sectiondef>
+    </sectiondef>
     <briefdescription>
 <para>Base class for list address builder and exclude_list address builder. </para>
     </briefdescription>
@@ -50,10 +52,6 @@
         <link refid="classgraphene_1_1net_1_1detail_1_1exclude__address__builder"/>
         <childnode refid="1" relation="public-inheritance">
         </childnode>
-      </node>
-      <node id="2">
-        <label>graphene::net::detail::node_impl::address_builder</label>
-        <link refid="classgraphene_1_1net_1_1detail_1_1node__impl_1_1address__builder"/>
       </node>
       <node id="1">
         <label>graphene::net::detail::generic_list_address_builder</label>
@@ -67,20 +65,24 @@
         <childnode refid="1" relation="public-inheritance">
         </childnode>
       </node>
-    </inheritancegraph>
-    <collaborationgraph>
       <node id="2">
         <label>graphene::net::detail::node_impl::address_builder</label>
         <link refid="classgraphene_1_1net_1_1detail_1_1node__impl_1_1address__builder"/>
       </node>
+    </inheritancegraph>
+    <collaborationgraph>
       <node id="1">
         <label>graphene::net::detail::generic_list_address_builder</label>
         <link refid="classgraphene_1_1net_1_1detail_1_1generic__list__address__builder"/>
         <childnode refid="2" relation="public-inheritance">
         </childnode>
       </node>
+      <node id="2">
+        <label>graphene::net::detail::node_impl::address_builder</label>
+        <link refid="classgraphene_1_1net_1_1detail_1_1node__impl_1_1address__builder"/>
+      </node>
     </collaborationgraph>
-    <location file="libraries/net/node.cpp" line="204" column="1" bodyfile="libraries/net/node.cpp" bodystart="203" bodyend="225"/>
+    <location file="libraries/net/node.cpp" line="203" column="4" bodyfile="libraries/net/node.cpp" bodystart="204" bodyend="225"/>
     <listofallmembers>
       <member refid="classgraphene_1_1net_1_1detail_1_1node__impl_1_1address__builder_1a9dfb813a47597866aa00b5e2ccbd5ad2" prot="public" virt="non-virtual"><scope>graphene::net::detail::generic_list_address_builder</scope><name>build</name></member>
       <member refid="classgraphene_1_1net_1_1detail_1_1node__impl_1_1address__builder_1a6841489a03f21223a7423efd033ee96c" prot="public" virt="non-virtual"><scope>graphene::net::detail::generic_list_address_builder</scope><name>create_default_address_builder</name></member>

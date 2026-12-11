@@ -1,29 +1,34 @@
 <?xml version='1.0' encoding='UTF-8' standalone='no'?>
-<doxygen xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="compound.xsd" version="1.8.17">
+<doxygen xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="compound.xsd" version="1.9.8" xml:lang="en-US">
   <compounddef id="classfc_1_1http_1_1websocket__tls__server" kind="class" language="C++" prot="public">
     <compoundname>fc::http::websocket_tls_server</compoundname>
     <includes refid="websocket_8hpp" local="no">websocket.hpp</includes>
-      <sectiondef kind="friend">
+    <sectiondef kind="friend">
       <memberdef kind="friend" id="classfc_1_1http_1_1websocket__tls__server_1a1c38f1ee54b3699d9d129716eb735dfb" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
-        <type>friend class</type>
+        <type>class</type>
         <definition>friend class detail::websocket_tls_server_impl</definition>
         <argsstring></argsstring>
         <name>detail::websocket_tls_server_impl</name>
+        <qualifiedname>fc::http::websocket_tls_server::websocket_tls_server_impl</qualifiedname>
+        <param>
+          <type><ref refid="classfc_1_1http_1_1detail_1_1websocket__tls__server__impl" kindref="compound">detail::websocket_tls_server_impl</ref></type>
+        </param>
         <briefdescription>
         </briefdescription>
         <detaileddescription>
         </detaileddescription>
         <inbodydescription>
         </inbodydescription>
-        <location file="libraries/fc/include/fc/network/http/websocket.hpp" line="94" column="10" bodyfile="libraries/fc/include/fc/network/http/websocket.hpp" bodystart="94" bodyend="-1"/>
+        <location file="libraries/fc/include/fc/network/http/websocket.hpp" line="94" column="23" bodyfile="libraries/fc/include/fc/network/http/websocket.hpp" bodystart="94" bodyend="-1"/>
       </memberdef>
-      </sectiondef>
-      <sectiondef kind="private-attrib">
+    </sectiondef>
+    <sectiondef kind="private-attrib">
       <memberdef kind="variable" id="classfc_1_1http_1_1websocket__tls__server_1add106d98fda4464546bad4742305acfb" prot="private" static="no" mutable="no">
         <type>std::unique_ptr&lt; <ref refid="classfc_1_1http_1_1detail_1_1websocket__tls__server__impl" kindref="compound">detail::websocket_tls_server_impl</ref> &gt;</type>
         <definition>std::unique_ptr&lt;detail::websocket_tls_server_impl&gt; fc::http::websocket_tls_server::my</definition>
         <argsstring></argsstring>
         <name>my</name>
+        <qualifiedname>fc::http::websocket_tls_server::my</qualifiedname>
         <briefdescription>
         </briefdescription>
         <detaileddescription>
@@ -32,13 +37,14 @@
         </inbodydescription>
         <location file="libraries/fc/include/fc/network/http/websocket.hpp" line="95" column="26" bodyfile="libraries/fc/include/fc/network/http/websocket.hpp" bodystart="95" bodyend="-1"/>
       </memberdef>
-      </sectiondef>
-      <sectiondef kind="public-func">
+    </sectiondef>
+    <sectiondef kind="public-func">
       <memberdef kind="function" id="classfc_1_1http_1_1websocket__tls__server_1a2120d7b3d181893fd3aab5c2c0314107" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
         <type></type>
         <definition>fc::http::websocket_tls_server::websocket_tls_server</definition>
         <argsstring>(const std::string &amp;server_pem, const std::string &amp;ssl_password, const std::string &amp;forward_header_key)</argsstring>
         <name>websocket_tls_server</name>
+        <qualifiedname>fc::http::websocket_tls_server::websocket_tls_server</qualifiedname>
         <param>
           <type>const std::string &amp;</type>
           <declname>server_pem</declname>
@@ -64,6 +70,7 @@
         <definition>fc::http::websocket_tls_server::~websocket_tls_server</definition>
         <argsstring>()</argsstring>
         <name>~websocket_tls_server</name>
+        <qualifiedname>fc::http::websocket_tls_server::~websocket_tls_server</qualifiedname>
         <briefdescription>
         </briefdescription>
         <detaileddescription>
@@ -77,6 +84,7 @@
         <definition>void fc::http::websocket_tls_server::on_connection</definition>
         <argsstring>(const on_connection_handler &amp;handler)</argsstring>
         <name>on_connection</name>
+        <qualifiedname>fc::http::websocket_tls_server::on_connection</qualifiedname>
         <param>
           <type>const <ref refid="namespacefc_1_1http_1a033a516ca47ae9cbe33095798672033d" kindref="member">on_connection_handler</ref> &amp;</type>
           <declname>handler</declname>
@@ -94,6 +102,7 @@
         <definition>void fc::http::websocket_tls_server::listen</definition>
         <argsstring>(uint16_t port)</argsstring>
         <name>listen</name>
+        <qualifiedname>fc::http::websocket_tls_server::listen</qualifiedname>
         <param>
           <type>uint16_t</type>
           <declname>port</declname>
@@ -111,6 +120,7 @@
         <definition>void fc::http::websocket_tls_server::listen</definition>
         <argsstring>(const fc::ip::endpoint &amp;ep)</argsstring>
         <name>listen</name>
+        <qualifiedname>fc::http::websocket_tls_server::listen</qualifiedname>
         <param>
           <type>const <ref refid="classfc_1_1ip_1_1endpoint" kindref="compound">fc::ip::endpoint</ref> &amp;</type>
           <declname>ep</declname>
@@ -128,6 +138,7 @@
         <definition>uint16_t fc::http::websocket_tls_server::get_listening_port</definition>
         <argsstring>()</argsstring>
         <name>get_listening_port</name>
+        <qualifiedname>fc::http::websocket_tls_server::get_listening_port</qualifiedname>
         <briefdescription>
         </briefdescription>
         <detaileddescription>
@@ -141,6 +152,7 @@
         <definition>void fc::http::websocket_tls_server::start_accept</definition>
         <argsstring>()</argsstring>
         <name>start_accept</name>
+        <qualifiedname>fc::http::websocket_tls_server::start_accept</qualifiedname>
         <briefdescription>
         </briefdescription>
         <detaileddescription>
@@ -154,6 +166,7 @@
         <definition>void fc::http::websocket_tls_server::stop_listening</definition>
         <argsstring>()</argsstring>
         <name>stop_listening</name>
+        <qualifiedname>fc::http::websocket_tls_server::stop_listening</qualifiedname>
         <briefdescription>
         </briefdescription>
         <detaileddescription>
@@ -167,6 +180,7 @@
         <definition>void fc::http::websocket_tls_server::close</definition>
         <argsstring>()</argsstring>
         <name>close</name>
+        <qualifiedname>fc::http::websocket_tls_server::close</qualifiedname>
         <briefdescription>
         </briefdescription>
         <detaileddescription>
@@ -175,12 +189,12 @@
         </inbodydescription>
         <location file="libraries/fc/include/fc/network/http/websocket.hpp" line="91" column="15" bodyfile="libraries/fc/src/network/http/websocket.cpp" bodystart="715" bodyend="721"/>
       </memberdef>
-      </sectiondef>
+    </sectiondef>
     <briefdescription>
     </briefdescription>
     <detaileddescription>
     </detaileddescription>
-    <location file="libraries/fc/include/fc/network/http/websocket.hpp" line="77" column="1" bodyfile="libraries/fc/include/fc/network/http/websocket.hpp" bodystart="76" bodyend="96"/>
+    <location file="libraries/fc/include/fc/network/http/websocket.hpp" line="76" column="4" bodyfile="libraries/fc/include/fc/network/http/websocket.hpp" bodystart="77" bodyend="96"/>
     <listofallmembers>
       <member refid="classfc_1_1http_1_1websocket__tls__server_1a007add9227f256c9f7e81631614e66af" prot="public" virt="non-virtual"><scope>fc::http::websocket_tls_server</scope><name>close</name></member>
       <member refid="classfc_1_1http_1_1websocket__tls__server_1a1c38f1ee54b3699d9d129716eb735dfb" prot="public" virt="non-virtual"><scope>fc::http::websocket_tls_server</scope><name>detail::websocket_tls_server_impl</name></member>

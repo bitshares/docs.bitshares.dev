@@ -1,14 +1,15 @@
 <?xml version='1.0' encoding='UTF-8' standalone='no'?>
-<doxygen xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="compound.xsd" version="1.8.17">
+<doxygen xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="compound.xsd" version="1.9.8" xml:lang="en-US">
   <compounddef id="structgraphene_1_1protocol_1_1public__key__type_1_1binary__key" kind="struct" language="C++" prot="public">
     <compoundname>graphene::protocol::public_key_type::binary_key</compoundname>
     <includes refid="protocol_2include_2graphene_2protocol_2types_8hpp" local="no">types.hpp</includes>
-      <sectiondef kind="public-attrib">
+    <sectiondef kind="public-attrib">
       <memberdef kind="variable" id="structgraphene_1_1protocol_1_1public__key__type_1_1binary__key_1a2c29a1497470f63a242d5a83262839d7" prot="public" static="no" mutable="no">
         <type>uint32_t</type>
         <definition>uint32_t graphene::protocol::public_key_type::binary_key::check</definition>
         <argsstring></argsstring>
         <name>check</name>
+        <qualifiedname>graphene::protocol::public_key_type::binary_key::check</qualifiedname>
         <initializer>= 0</initializer>
         <briefdescription>
         </briefdescription>
@@ -23,6 +24,7 @@
         <definition>fc::ecc::public_key_data graphene::protocol::public_key_type::binary_key::data</definition>
         <argsstring></argsstring>
         <name>data</name>
+        <qualifiedname>graphene::protocol::public_key_type::binary_key::data</qualifiedname>
         <briefdescription>
         </briefdescription>
         <detaileddescription>
@@ -31,13 +33,14 @@
         </inbodydescription>
         <location file="libraries/protocol/include/graphene/protocol/types.hpp" line="316" column="34" bodyfile="libraries/protocol/include/graphene/protocol/types.hpp" bodystart="316" bodyend="-1"/>
       </memberdef>
-      </sectiondef>
-      <sectiondef kind="public-func">
+    </sectiondef>
+    <sectiondef kind="public-func">
       <memberdef kind="function" id="structgraphene_1_1protocol_1_1public__key__type_1_1binary__key_1a1e01aff9dba16dcca5c8606eb6d81a64" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
         <type></type>
         <definition>graphene::protocol::public_key_type::binary_key::binary_key</definition>
         <argsstring>()=default</argsstring>
         <name>binary_key</name>
+        <qualifiedname>graphene::protocol::public_key_type::binary_key::binary_key</qualifiedname>
         <briefdescription>
         </briefdescription>
         <detaileddescription>
@@ -46,7 +49,7 @@
         </inbodydescription>
         <location file="libraries/protocol/include/graphene/protocol/types.hpp" line="314" column="9"/>
       </memberdef>
-      </sectiondef>
+    </sectiondef>
     <briefdescription>
     </briefdescription>
     <detaileddescription>
@@ -64,7 +67,7 @@
         <link refid="classfc_1_1zero__initialized__array"/>
       </node>
     </collaborationgraph>
-    <location file="libraries/protocol/include/graphene/protocol/types.hpp" line="313" column="21" bodyfile="libraries/protocol/include/graphene/protocol/types.hpp" bodystart="313" bodyend="317"/>
+    <location file="libraries/protocol/include/graphene/protocol/types.hpp" line="313" column="5" bodyfile="libraries/protocol/include/graphene/protocol/types.hpp" bodystart="313" bodyend="317"/>
     <listofallmembers>
       <member refid="structgraphene_1_1protocol_1_1public__key__type_1_1binary__key_1a1e01aff9dba16dcca5c8606eb6d81a64" prot="public" virt="non-virtual"><scope>graphene::protocol::public_key_type::binary_key</scope><name>binary_key</name></member>
       <member refid="structgraphene_1_1protocol_1_1public__key__type_1_1binary__key_1a2c29a1497470f63a242d5a83262839d7" prot="public" virt="non-virtual"><scope>graphene::protocol::public_key_type::binary_key</scope><name>check</name></member>

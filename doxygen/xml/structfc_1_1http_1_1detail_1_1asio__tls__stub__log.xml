@@ -1,16 +1,17 @@
 <?xml version='1.0' encoding='UTF-8' standalone='no'?>
-<doxygen xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="compound.xsd" version="1.8.17">
+<doxygen xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="compound.xsd" version="1.9.8" xml:lang="en-US">
   <compounddef id="structfc_1_1http_1_1detail_1_1asio__tls__stub__log" kind="struct" language="C++" prot="public">
     <compoundname>fc::http::detail::asio_tls_stub_log</compoundname>
-    <basecompoundref prot="public" virt="non-virtual">asio_tls</basecompoundref>
+    <basecompoundref prot="public" virt="non-virtual">websocketpp::config::asio_tls</basecompoundref>
     <innerclass refid="structfc_1_1http_1_1detail_1_1asio__tls__stub__log_1_1permessage__deflate__config" prot="public">fc::http::detail::asio_tls_stub_log::permessage_deflate_config</innerclass>
     <innerclass refid="structfc_1_1http_1_1detail_1_1asio__tls__stub__log_1_1transport__config" prot="public">fc::http::detail::asio_tls_stub_log::transport_config</innerclass>
-      <sectiondef kind="public-type">
+    <sectiondef kind="public-type">
       <memberdef kind="typedef" id="structfc_1_1http_1_1detail_1_1asio__tls__stub__log_1a00f74a98bb4a4f7d9e25699a13501703" prot="public" static="no">
         <type><ref refid="structfc_1_1http_1_1detail_1_1asio__tls__stub__log" kindref="compound">asio_tls_stub_log</ref></type>
         <definition>typedef asio_tls_stub_log fc::http::detail::asio_tls_stub_log::type</definition>
         <argsstring></argsstring>
         <name>type</name>
+        <qualifiedname>fc::http::detail::asio_tls_stub_log::type</qualifiedname>
         <briefdescription>
         </briefdescription>
         <detaileddescription>
@@ -24,6 +25,7 @@
         <definition>typedef asio_tls fc::http::detail::asio_tls_stub_log::base</definition>
         <argsstring></argsstring>
         <name>base</name>
+        <qualifiedname>fc::http::detail::asio_tls_stub_log::base</qualifiedname>
         <briefdescription>
         </briefdescription>
         <detaileddescription>
@@ -37,6 +39,7 @@
         <definition>typedef base::concurrency_type fc::http::detail::asio_tls_stub_log::concurrency_type</definition>
         <argsstring></argsstring>
         <name>concurrency_type</name>
+        <qualifiedname>fc::http::detail::asio_tls_stub_log::concurrency_type</qualifiedname>
         <briefdescription>
         </briefdescription>
         <detaileddescription>
@@ -50,6 +53,7 @@
         <definition>typedef base::request_type fc::http::detail::asio_tls_stub_log::request_type</definition>
         <argsstring></argsstring>
         <name>request_type</name>
+        <qualifiedname>fc::http::detail::asio_tls_stub_log::request_type</qualifiedname>
         <briefdescription>
         </briefdescription>
         <detaileddescription>
@@ -63,6 +67,7 @@
         <definition>typedef base::response_type fc::http::detail::asio_tls_stub_log::response_type</definition>
         <argsstring></argsstring>
         <name>response_type</name>
+        <qualifiedname>fc::http::detail::asio_tls_stub_log::response_type</qualifiedname>
         <briefdescription>
         </briefdescription>
         <detaileddescription>
@@ -76,6 +81,7 @@
         <definition>typedef base::message_type fc::http::detail::asio_tls_stub_log::message_type</definition>
         <argsstring></argsstring>
         <name>message_type</name>
+        <qualifiedname>fc::http::detail::asio_tls_stub_log::message_type</qualifiedname>
         <briefdescription>
         </briefdescription>
         <detaileddescription>
@@ -89,6 +95,7 @@
         <definition>typedef base::con_msg_manager_type fc::http::detail::asio_tls_stub_log::con_msg_manager_type</definition>
         <argsstring></argsstring>
         <name>con_msg_manager_type</name>
+        <qualifiedname>fc::http::detail::asio_tls_stub_log::con_msg_manager_type</qualifiedname>
         <briefdescription>
         </briefdescription>
         <detaileddescription>
@@ -102,6 +109,7 @@
         <definition>typedef base::endpoint_msg_manager_type fc::http::detail::asio_tls_stub_log::endpoint_msg_manager_type</definition>
         <argsstring></argsstring>
         <name>endpoint_msg_manager_type</name>
+        <qualifiedname>fc::http::detail::asio_tls_stub_log::endpoint_msg_manager_type</qualifiedname>
         <briefdescription>
         </briefdescription>
         <detaileddescription>
@@ -115,6 +123,7 @@
         <definition>typedef websocketpp::log::stub fc::http::detail::asio_tls_stub_log::elog_type</definition>
         <argsstring></argsstring>
         <name>elog_type</name>
+        <qualifiedname>fc::http::detail::asio_tls_stub_log::elog_type</qualifiedname>
         <briefdescription>
         </briefdescription>
         <detaileddescription>
@@ -128,6 +137,7 @@
         <definition>typedef websocketpp::log::stub fc::http::detail::asio_tls_stub_log::alog_type</definition>
         <argsstring></argsstring>
         <name>alog_type</name>
+        <qualifiedname>fc::http::detail::asio_tls_stub_log::alog_type</qualifiedname>
         <briefdescription>
         </briefdescription>
         <detaileddescription>
@@ -141,6 +151,7 @@
         <definition>typedef base::rng_type fc::http::detail::asio_tls_stub_log::rng_type</definition>
         <argsstring></argsstring>
         <name>rng_type</name>
+        <qualifiedname>fc::http::detail::asio_tls_stub_log::rng_type</qualifiedname>
         <briefdescription>
         </briefdescription>
         <detaileddescription>
@@ -154,6 +165,7 @@
         <definition>typedef websocketpp::transport::asio::endpoint&lt;transport_config&gt; fc::http::detail::asio_tls_stub_log::transport_type</definition>
         <argsstring></argsstring>
         <name>transport_type</name>
+        <qualifiedname>fc::http::detail::asio_tls_stub_log::transport_type</qualifiedname>
         <briefdescription>
         </briefdescription>
         <detaileddescription>
@@ -167,6 +179,7 @@
         <definition>typedef websocketpp::extensions::permessage_deflate::disabled&lt;permessage_deflate_config&gt; fc::http::detail::asio_tls_stub_log::permessage_deflate_type</definition>
         <argsstring></argsstring>
         <name>permessage_deflate_type</name>
+        <qualifiedname>fc::http::detail::asio_tls_stub_log::permessage_deflate_type</qualifiedname>
         <briefdescription>
         </briefdescription>
         <detaileddescription>
@@ -175,7 +188,7 @@
         </inbodydescription>
         <location file="libraries/fc/src/network/http/websocket.cpp" line="178" column="16" bodyfile="libraries/fc/src/network/http/websocket.cpp" bodystart="178" bodyend="-1"/>
       </memberdef>
-      </sectiondef>
+    </sectiondef>
     <briefdescription>
     </briefdescription>
     <detaileddescription>
@@ -202,7 +215,7 @@
         <label>websocketpp::config::asio_tls</label>
       </node>
     </collaborationgraph>
-    <location file="libraries/fc/src/network/http/websocket.cpp" line="142" column="67" bodyfile="libraries/fc/src/network/http/websocket.cpp" bodystart="142" bodyend="180"/>
+    <location file="libraries/fc/src/network/http/websocket.cpp" line="142" column="7" bodyfile="libraries/fc/src/network/http/websocket.cpp" bodystart="142" bodyend="180"/>
     <listofallmembers>
       <member refid="structfc_1_1http_1_1detail_1_1asio__tls__stub__log_1ab44b7a9c2a1a60f99663f12eb59b6b07" prot="public" virt="non-virtual"><scope>fc::http::detail::asio_tls_stub_log</scope><name>alog_type</name></member>
       <member refid="structfc_1_1http_1_1detail_1_1asio__tls__stub__log_1a5e4d189581e2c48bdd1670c1f46e0883" prot="public" virt="non-virtual"><scope>fc::http::detail::asio_tls_stub_log</scope><name>base</name></member>

@@ -1,14 +1,11 @@
 <?xml version='1.0' encoding='UTF-8' standalone='no'?>
-<doxygen xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="compound.xsd" version="1.8.17">
+<doxygen xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="compound.xsd" version="1.9.8" xml:lang="en-US">
   <compounddef id="safe__compare_8hpp" kind="file" language="C++">
     <compoundname>safe_compare.hpp</compoundname>
     <includes local="no">type_traits</includes>
     <includes local="no">limits</includes>
     <includedby refid="restriction__predicate_8hxx" local="yes">libraries/protocol/custom_authorities/restriction_predicate.hxx</includedby>
     <incdepgraph>
-      <node id="3">
-        <label>limits</label>
-      </node>
       <node id="1">
         <label>libraries/protocol/custom_authorities/safe_compare.hpp</label>
         <link refid="safe__compare_8hpp"/>
@@ -17,11 +14,62 @@
         <childnode refid="3" relation="include">
         </childnode>
       </node>
+      <node id="3">
+        <label>limits</label>
+      </node>
       <node id="2">
         <label>type_traits</label>
       </node>
     </incdepgraph>
     <invincdepgraph>
+      <node id="3">
+        <label>libraries/protocol/custom_authorities/create_predicate_fwd_1.cpp</label>
+        <link refid="create__predicate__fwd__1_8cpp"/>
+      </node>
+      <node id="4">
+        <label>libraries/protocol/custom_authorities/create_predicate_fwd_2.cpp</label>
+        <link refid="create__predicate__fwd__2_8cpp"/>
+      </node>
+      <node id="5">
+        <label>libraries/protocol/custom_authorities/create_predicate_fwd_3.cpp</label>
+        <link refid="create__predicate__fwd__3_8cpp"/>
+      </node>
+      <node id="6">
+        <label>libraries/protocol/custom_authorities/list_1.cpp</label>
+        <link refid="list__1_8cpp"/>
+      </node>
+      <node id="7">
+        <label>libraries/protocol/custom_authorities/list_10.cpp</label>
+        <link refid="list__10_8cpp"/>
+      </node>
+      <node id="8">
+        <label>libraries/protocol/custom_authorities/list_11.cpp</label>
+        <link refid="list__11_8cpp"/>
+      </node>
+      <node id="9">
+        <label>libraries/protocol/custom_authorities/list_2.cpp</label>
+        <link refid="list__2_8cpp"/>
+      </node>
+      <node id="10">
+        <label>libraries/protocol/custom_authorities/list_3.cpp</label>
+        <link refid="list__3_8cpp"/>
+      </node>
+      <node id="11">
+        <label>libraries/protocol/custom_authorities/list_5.cpp</label>
+        <link refid="list__5_8cpp"/>
+      </node>
+      <node id="12">
+        <label>libraries/protocol/custom_authorities/list_6.cpp</label>
+        <link refid="list__6_8cpp"/>
+      </node>
+      <node id="13">
+        <label>libraries/protocol/custom_authorities/list_9.cpp</label>
+        <link refid="list__9_8cpp"/>
+      </node>
+      <node id="14">
+        <label>libraries/protocol/custom_authorities/restriction_predicate.cpp</label>
+        <link refid="restriction__predicate_8cpp"/>
+      </node>
       <node id="2">
         <label>libraries/protocol/custom_authorities/restriction_predicate.hxx</label>
         <link refid="restriction__predicate_8hxx"/>
@@ -50,59 +98,11 @@
         <childnode refid="14" relation="include">
         </childnode>
       </node>
-      <node id="6">
-        <label>libraries/protocol/custom_authorities/list_1.cpp</label>
-        <link refid="list__1_8cpp"/>
-      </node>
       <node id="1">
         <label>libraries/protocol/custom_authorities/safe_compare.hpp</label>
         <link refid="safe__compare_8hpp"/>
         <childnode refid="2" relation="include">
         </childnode>
-      </node>
-      <node id="8">
-        <label>libraries/protocol/custom_authorities/list_11.cpp</label>
-        <link refid="list__11_8cpp"/>
-      </node>
-      <node id="7">
-        <label>libraries/protocol/custom_authorities/list_10.cpp</label>
-        <link refid="list__10_8cpp"/>
-      </node>
-      <node id="12">
-        <label>libraries/protocol/custom_authorities/list_6.cpp</label>
-        <link refid="list__6_8cpp"/>
-      </node>
-      <node id="4">
-        <label>libraries/protocol/custom_authorities/create_predicate_fwd_2.cpp</label>
-        <link refid="create__predicate__fwd__2_8cpp"/>
-      </node>
-      <node id="5">
-        <label>libraries/protocol/custom_authorities/create_predicate_fwd_3.cpp</label>
-        <link refid="create__predicate__fwd__3_8cpp"/>
-      </node>
-      <node id="14">
-        <label>libraries/protocol/custom_authorities/restriction_predicate.cpp</label>
-        <link refid="restriction__predicate_8cpp"/>
-      </node>
-      <node id="13">
-        <label>libraries/protocol/custom_authorities/list_9.cpp</label>
-        <link refid="list__9_8cpp"/>
-      </node>
-      <node id="9">
-        <label>libraries/protocol/custom_authorities/list_2.cpp</label>
-        <link refid="list__2_8cpp"/>
-      </node>
-      <node id="10">
-        <label>libraries/protocol/custom_authorities/list_3.cpp</label>
-        <link refid="list__3_8cpp"/>
-      </node>
-      <node id="11">
-        <label>libraries/protocol/custom_authorities/list_5.cpp</label>
-        <link refid="list__5_8cpp"/>
-      </node>
-      <node id="3">
-        <label>libraries/protocol/custom_authorities/create_predicate_fwd_1.cpp</label>
-        <link refid="create__predicate__fwd__1_8cpp"/>
       </node>
     </invincdepgraph>
     <briefdescription>

@@ -1,15 +1,16 @@
 <?xml version='1.0' encoding='UTF-8' standalone='no'?>
-<doxygen xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="compound.xsd" version="1.8.17">
+<doxygen xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="compound.xsd" version="1.9.8" xml:lang="en-US">
   <compounddef id="structgraphene_1_1net_1_1blockchain__item__ids__inventory__message" kind="struct" language="C++" prot="public">
     <compoundname>graphene::net::blockchain_item_ids_inventory_message</compoundname>
     <includes refid="core__messages_8hpp" local="no">core_messages.hpp</includes>
-      <sectiondef kind="public-static-attrib">
+    <sectiondef kind="public-static-attrib">
       <memberdef kind="variable" id="structgraphene_1_1net_1_1blockchain__item__ids__inventory__message_1a1035fe0b2ca252cfd0f3cf8f72460e6c" prot="public" static="yes" mutable="no">
         <type>const <ref refid="namespacegraphene_1_1net_1ae369e2f6008e2c298de0e7542501a754" kindref="member">core_message_type_enum</ref></type>
         <definition>const core_message_type_enum graphene::net::blockchain_item_ids_inventory_message::type</definition>
         <argsstring></argsstring>
         <name>type</name>
-        <initializer>= core_message_type_enum::blockchain_item_ids_inventory_message_type</initializer>
+        <qualifiedname>graphene::net::blockchain_item_ids_inventory_message::type</qualifiedname>
+        <initializer>= <ref refid="namespacegraphene_1_1net_1ae369e2f6008e2c298de0e7542501a754a2a80829e7fe01418d0f85a638ba99aa6" kindref="member">core_message_type_enum::blockchain_item_ids_inventory_message_type</ref></initializer>
         <briefdescription>
         </briefdescription>
         <detaileddescription>
@@ -18,13 +19,14 @@
         </inbodydescription>
         <location file="libraries/net/include/graphene/net/core_messages.hpp" line="133" column="41" bodyfile="libraries/net/include/graphene/net/core_messages.hpp" bodystart="133" bodyend="-1"/>
       </memberdef>
-      </sectiondef>
-      <sectiondef kind="public-attrib">
+    </sectiondef>
+    <sectiondef kind="public-attrib">
       <memberdef kind="variable" id="structgraphene_1_1net_1_1blockchain__item__ids__inventory__message_1aafe8a5cd230de1844f85629929ea8bf2" prot="public" static="no" mutable="no">
         <type>uint32_t</type>
         <definition>uint32_t graphene::net::blockchain_item_ids_inventory_message::total_remaining_item_count</definition>
         <argsstring></argsstring>
         <name>total_remaining_item_count</name>
+        <qualifiedname>graphene::net::blockchain_item_ids_inventory_message::total_remaining_item_count</qualifiedname>
         <briefdescription>
         </briefdescription>
         <detaileddescription>
@@ -38,6 +40,7 @@
         <definition>uint32_t graphene::net::blockchain_item_ids_inventory_message::item_type</definition>
         <argsstring></argsstring>
         <name>item_type</name>
+        <qualifiedname>graphene::net::blockchain_item_ids_inventory_message::item_type</qualifiedname>
         <briefdescription>
         </briefdescription>
         <detaileddescription>
@@ -51,6 +54,7 @@
         <definition>std::vector&lt;item_hash_t&gt; graphene::net::blockchain_item_ids_inventory_message::item_hashes_available</definition>
         <argsstring></argsstring>
         <name>item_hashes_available</name>
+        <qualifiedname>graphene::net::blockchain_item_ids_inventory_message::item_hashes_available</qualifiedname>
         <briefdescription>
         </briefdescription>
         <detaileddescription>
@@ -59,13 +63,14 @@
         </inbodydescription>
         <location file="libraries/net/include/graphene/net/core_messages.hpp" line="137" column="17" bodyfile="libraries/net/include/graphene/net/core_messages.hpp" bodystart="137" bodyend="-1"/>
       </memberdef>
-      </sectiondef>
-      <sectiondef kind="public-func">
+    </sectiondef>
+    <sectiondef kind="public-func">
       <memberdef kind="function" id="structgraphene_1_1net_1_1blockchain__item__ids__inventory__message_1a27ba8a489753c35575e21b2bdd5c7b0d" prot="public" static="no" const="no" explicit="no" inline="yes" virt="non-virtual">
         <type></type>
         <definition>graphene::net::blockchain_item_ids_inventory_message::blockchain_item_ids_inventory_message</definition>
         <argsstring>()</argsstring>
         <name>blockchain_item_ids_inventory_message</name>
+        <qualifiedname>graphene::net::blockchain_item_ids_inventory_message::blockchain_item_ids_inventory_message</qualifiedname>
         <briefdescription>
         </briefdescription>
         <detaileddescription>
@@ -79,6 +84,7 @@
         <definition>graphene::net::blockchain_item_ids_inventory_message::blockchain_item_ids_inventory_message</definition>
         <argsstring>(uint32_t total_remaining_item_count, uint32_t item_type, const std::vector&lt; item_hash_t &gt; &amp;item_hashes_available)</argsstring>
         <name>blockchain_item_ids_inventory_message</name>
+        <qualifiedname>graphene::net::blockchain_item_ids_inventory_message::blockchain_item_ids_inventory_message</qualifiedname>
         <param>
           <type>uint32_t</type>
           <declname>total_remaining_item_count</declname>
@@ -99,12 +105,12 @@
         </inbodydescription>
         <location file="libraries/net/include/graphene/net/core_messages.hpp" line="140" column="5" bodyfile="libraries/net/include/graphene/net/core_messages.hpp" bodystart="140" bodyend="146"/>
       </memberdef>
-      </sectiondef>
+    </sectiondef>
     <briefdescription>
     </briefdescription>
     <detaileddescription>
     </detaileddescription>
-    <location file="libraries/net/include/graphene/net/core_messages.hpp" line="132" column="1" bodyfile="libraries/net/include/graphene/net/core_messages.hpp" bodystart="131" bodyend="147"/>
+    <location file="libraries/net/include/graphene/net/core_messages.hpp" line="131" column="3" bodyfile="libraries/net/include/graphene/net/core_messages.hpp" bodystart="132" bodyend="147"/>
     <listofallmembers>
       <member refid="structgraphene_1_1net_1_1blockchain__item__ids__inventory__message_1a27ba8a489753c35575e21b2bdd5c7b0d" prot="public" virt="non-virtual"><scope>graphene::net::blockchain_item_ids_inventory_message</scope><name>blockchain_item_ids_inventory_message</name></member>
       <member refid="structgraphene_1_1net_1_1blockchain__item__ids__inventory__message_1a2417c2500e350438dbf1afb660d6a843" prot="public" virt="non-virtual"><scope>graphene::net::blockchain_item_ids_inventory_message</scope><name>blockchain_item_ids_inventory_message</name></member>

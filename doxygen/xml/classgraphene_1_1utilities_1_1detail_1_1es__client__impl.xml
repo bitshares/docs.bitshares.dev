@@ -1,0 +1,43 @@
+<?xml version='1.0' encoding='UTF-8' standalone='no'?>
+<doxygen xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="compound.xsd" version="1.9.8" xml:lang="en-US">
+  <compounddef id="classgraphene_1_1utilities_1_1detail_1_1es__client__impl" kind="class" language="C++" prot="public">
+    <compoundname>graphene::utilities::detail::es_client_impl</compoundname>
+    <sectiondef kind="public-attrib">
+      <memberdef kind="variable" id="classgraphene_1_1utilities_1_1detail_1_1es__client__impl_1af877eb719c8993ae41f49260964b3a70" prot="public" static="no" mutable="no">
+        <type><ref refid="classgraphene_1_1utilities_1_1detail_1_1curl__wrapper" kindref="compound">curl_wrapper</ref></type>
+        <definition>curl_wrapper graphene::utilities::detail::es_client_impl::curl</definition>
+        <argsstring></argsstring>
+        <name>curl</name>
+        <qualifiedname>graphene::utilities::detail::es_client_impl::curl</qualifiedname>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="libraries/utilities/elasticsearch.cpp" line="253" column="17" bodyfile="libraries/utilities/elasticsearch.cpp" bodystart="253" bodyend="-1"/>
+      </memberdef>
+    </sectiondef>
+    <briefdescription>
+    </briefdescription>
+    <detaileddescription>
+    </detaileddescription>
+    <collaborationgraph>
+      <node id="2">
+        <label>graphene::utilities::detail::curl_wrapper</label>
+        <link refid="classgraphene_1_1utilities_1_1detail_1_1curl__wrapper"/>
+      </node>
+      <node id="1">
+        <label>graphene::utilities::detail::es_client_impl</label>
+        <link refid="classgraphene_1_1utilities_1_1detail_1_1es__client__impl"/>
+        <childnode refid="2" relation="usage">
+          <edgelabel>curl</edgelabel>
+        </childnode>
+      </node>
+    </collaborationgraph>
+    <location file="libraries/utilities/elasticsearch.cpp" line="250" column="1" bodyfile="libraries/utilities/elasticsearch.cpp" bodystart="251" bodyend="254"/>
+    <listofallmembers>
+      <member refid="classgraphene_1_1utilities_1_1detail_1_1es__client__impl_1af877eb719c8993ae41f49260964b3a70" prot="public" virt="non-virtual"><scope>graphene::utilities::detail::es_client_impl</scope><name>curl</name></member>
+    </listofallmembers>
+  </compounddef>
+</doxygen>

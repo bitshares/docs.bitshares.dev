@@ -1,5 +1,5 @@
 <?xml version='1.0' encoding='UTF-8' standalone='no'?>
-<doxygen xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="compound.xsd" version="1.8.17">
+<doxygen xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="compound.xsd" version="1.9.8" xml:lang="en-US">
   <compounddef id="is__authorized__asset_8hpp" kind="file" language="C++">
     <compoundname>is_authorized_asset.hpp</compoundname>
     <includedby refid="asset__evaluator_8cpp" local="no">libraries/chain/asset_evaluator.cpp</includedby>
@@ -14,21 +14,17 @@
     <includedby refid="vesting__balance__evaluator_8cpp" local="no">libraries/chain/vesting_balance_evaluator.cpp</includedby>
     <includedby refid="withdraw__permission__evaluator_8cpp" local="no">libraries/chain/withdraw_permission_evaluator.cpp</includedby>
     <invincdepgraph>
-      <node id="6">
-        <label>libraries/chain/evaluator.cpp</label>
-        <link refid="evaluator_8cpp"/>
+      <node id="2">
+        <label>libraries/chain/asset_evaluator.cpp</label>
+        <link refid="asset__evaluator_8cpp"/>
       </node>
       <node id="3">
         <label>libraries/chain/credit_offer_evaluator.cpp</label>
         <link refid="credit__offer__evaluator_8cpp"/>
       </node>
-      <node id="12">
-        <label>libraries/chain/vesting_balance_evaluator.cpp</label>
-        <link refid="vesting__balance__evaluator_8cpp"/>
-      </node>
-      <node id="9">
-        <label>libraries/chain/market_evaluator.cpp</label>
-        <link refid="market__evaluator_8cpp"/>
+      <node id="5">
+        <label>libraries/chain/database.cpp</label>
+        <link refid="database_8cpp"/>
       </node>
       <node id="4">
         <label>libraries/chain/db_market.cpp</label>
@@ -36,29 +32,13 @@
         <childnode refid="5" relation="include">
         </childnode>
       </node>
-      <node id="2">
-        <label>libraries/chain/asset_evaluator.cpp</label>
-        <link refid="asset__evaluator_8cpp"/>
-      </node>
-      <node id="5">
-        <label>libraries/chain/database.cpp</label>
-        <link refid="database_8cpp"/>
-      </node>
-      <node id="11">
-        <label>libraries/chain/transfer_evaluator.cpp</label>
-        <link refid="transfer__evaluator_8cpp"/>
+      <node id="6">
+        <label>libraries/chain/evaluator.cpp</label>
+        <link refid="evaluator_8cpp"/>
       </node>
       <node id="7">
         <label>libraries/chain/htlc_evaluator.cpp</label>
         <link refid="htlc__evaluator_8cpp"/>
-      </node>
-      <node id="10">
-        <label>libraries/chain/samet_fund_evaluator.cpp</label>
-        <link refid="samet__fund__evaluator_8cpp"/>
-      </node>
-      <node id="8">
-        <label>libraries/chain/liquidity_pool_evaluator.cpp</label>
-        <link refid="liquidity__pool__evaluator_8cpp"/>
       </node>
       <node id="1">
         <label>libraries/chain/include/graphene/chain/is_authorized_asset.hpp</label>
@@ -85,6 +65,26 @@
         </childnode>
         <childnode refid="13" relation="include">
         </childnode>
+      </node>
+      <node id="8">
+        <label>libraries/chain/liquidity_pool_evaluator.cpp</label>
+        <link refid="liquidity__pool__evaluator_8cpp"/>
+      </node>
+      <node id="9">
+        <label>libraries/chain/market_evaluator.cpp</label>
+        <link refid="market__evaluator_8cpp"/>
+      </node>
+      <node id="10">
+        <label>libraries/chain/samet_fund_evaluator.cpp</label>
+        <link refid="samet__fund__evaluator_8cpp"/>
+      </node>
+      <node id="11">
+        <label>libraries/chain/transfer_evaluator.cpp</label>
+        <link refid="transfer__evaluator_8cpp"/>
+      </node>
+      <node id="12">
+        <label>libraries/chain/vesting_balance_evaluator.cpp</label>
+        <link refid="vesting__balance__evaluator_8cpp"/>
       </node>
       <node id="13">
         <label>libraries/chain/withdraw_permission_evaluator.cpp</label>

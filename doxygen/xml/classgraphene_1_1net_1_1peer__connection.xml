@@ -1,5 +1,5 @@
 <?xml version='1.0' encoding='UTF-8' standalone='no'?>
-<doxygen xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="compound.xsd" version="1.8.17">
+<doxygen xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="compound.xsd" version="1.9.8" xml:lang="en-US">
   <compounddef id="classgraphene_1_1net_1_1peer__connection" kind="class" language="C++" prot="public">
     <compoundname>graphene::net::peer_connection</compoundname>
     <basecompoundref refid="classgraphene_1_1net_1_1message__oriented__connection__delegate" prot="public" virt="non-virtual">graphene::net::message_oriented_connection_delegate</basecompoundref>
@@ -10,12 +10,72 @@
     <innerclass refid="structgraphene_1_1net_1_1peer__connection_1_1timestamp__index" prot="public">graphene::net::peer_connection::timestamp_index</innerclass>
     <innerclass refid="structgraphene_1_1net_1_1peer__connection_1_1timestamped__item__id" prot="public">graphene::net::peer_connection::timestamped_item_id</innerclass>
     <innerclass refid="structgraphene_1_1net_1_1peer__connection_1_1virtual__queued__message" prot="private">graphene::net::peer_connection::virtual_queued_message</innerclass>
-      <sectiondef kind="user-defined">
+    <sectiondef kind="user-defined">
+      <memberdef kind="typedef" id="classgraphene_1_1net_1_1peer__connection_1adfbfaaccd42ac5fb5e713acbeb34724b" prot="public" static="no">
+        <type>boost::multi_index_container&lt; <ref refid="structgraphene_1_1net_1_1peer__connection_1_1timestamped__item__id" kindref="compound">timestamped_item_id</ref>, boost::multi_index::indexed_by&lt; boost::multi_index::hashed_unique&lt; boost::multi_index::member&lt; <ref refid="structgraphene_1_1net_1_1peer__connection_1_1timestamped__item__id" kindref="compound">timestamped_item_id</ref>, <ref refid="structgraphene_1_1net_1_1item__id" kindref="compound">item_id</ref>, &amp;<ref refid="structgraphene_1_1net_1_1peer__connection_1_1timestamped__item__id_1ac4a4a62b942bf54aa72a36c819605476" kindref="member">timestamped_item_id::item</ref> &gt;, std::hash&lt; <ref refid="structgraphene_1_1net_1_1item__id" kindref="compound">item_id</ref> &gt; &gt;, boost::multi_index::ordered_non_unique&lt; boost::multi_index::tag&lt; <ref refid="structgraphene_1_1net_1_1peer__connection_1_1timestamp__index" kindref="compound">timestamp_index</ref> &gt;, boost::multi_index::member&lt; <ref refid="structgraphene_1_1net_1_1peer__connection_1_1timestamped__item__id" kindref="compound">timestamped_item_id</ref>, <ref refid="classfc_1_1time__point__sec" kindref="compound">fc::time_point_sec</ref>, &amp;<ref refid="structgraphene_1_1net_1_1peer__connection_1_1timestamped__item__id_1a12d7dbe2948bc86b9149327ee4500f45" kindref="member">timestamped_item_id::timestamp</ref> &gt; &gt; &gt; &gt;</type>
+        <definition>using graphene::net::peer_connection::timestamped_items_set_type =  boost::multi_index_container&lt; timestamped_item_id, boost::multi_index::indexed_by&lt; boost::multi_index::hashed_unique&lt; boost::multi_index::member&lt;timestamped_item_id, item_id, &amp;timestamped_item_id::item&gt;, std::hash&lt;item_id&gt; &gt;, boost::multi_index::ordered_non_unique&lt; boost::multi_index::tag&lt;timestamp_index&gt;, boost::multi_index::member&lt;timestamped_item_id, fc::time_point_sec, &amp;timestamped_item_id::timestamp&gt; &gt; &gt; &gt;</definition>
+        <argsstring></argsstring>
+        <name>timestamped_items_set_type</name>
+        <qualifiedname>graphene::net::peer_connection::timestamped_items_set_type</qualifiedname>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="libraries/net/include/graphene/net/peer_connection.hpp" line="246" column="7" bodyfile="libraries/net/include/graphene/net/peer_connection.hpp" bodystart="257" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="variable" id="classgraphene_1_1net_1_1peer__connection_1ac004cc3b646a35365075ec71c679e6d4" prot="public" static="no" mutable="no">
+        <type><ref refid="classgraphene_1_1net_1_1peer__connection_1adfbfaaccd42ac5fb5e713acbeb34724b" kindref="member">timestamped_items_set_type</ref></type>
+        <definition>timestamped_items_set_type graphene::net::peer_connection::inventory_peer_advertised_to_us</definition>
+        <argsstring></argsstring>
+        <name>inventory_peer_advertised_to_us</name>
+        <qualifiedname>graphene::net::peer_connection::inventory_peer_advertised_to_us</qualifiedname>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="libraries/net/include/graphene/net/peer_connection.hpp" line="258" column="34" bodyfile="libraries/net/include/graphene/net/peer_connection.hpp" bodystart="258" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="variable" id="classgraphene_1_1net_1_1peer__connection_1a5900c7867a7e8687c65a25bdcb1604ff" prot="public" static="no" mutable="no">
+        <type><ref refid="classgraphene_1_1net_1_1peer__connection_1adfbfaaccd42ac5fb5e713acbeb34724b" kindref="member">timestamped_items_set_type</ref></type>
+        <definition>timestamped_items_set_type graphene::net::peer_connection::inventory_advertised_to_peer</definition>
+        <argsstring></argsstring>
+        <name>inventory_advertised_to_peer</name>
+        <qualifiedname>graphene::net::peer_connection::inventory_advertised_to_peer</qualifiedname>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="libraries/net/include/graphene/net/peer_connection.hpp" line="259" column="34" bodyfile="libraries/net/include/graphene/net/peer_connection.hpp" bodystart="259" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="variable" id="classgraphene_1_1net_1_1peer__connection_1a64a25e3df43e06723c9fa2c28b707e4a" prot="public" static="no" mutable="no">
+        <type><ref refid="classgraphene_1_1net_1_1peer__connection_1a6a09e1bed8c49cadef9bc1d7b614413a" kindref="member">item_to_time_map_type</ref></type>
+        <definition>item_to_time_map_type graphene::net::peer_connection::items_requested_from_peer</definition>
+        <argsstring></argsstring>
+        <name>items_requested_from_peer</name>
+        <qualifiedname>graphene::net::peer_connection::items_requested_from_peer</qualifiedname>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+<para>Items we&apos;ve requested from this peer during normal operation. Fetch from another peer if this peer disconnects </para>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="libraries/net/include/graphene/net/peer_connection.hpp" line="263" column="29" bodyfile="libraries/net/include/graphene/net/peer_connection.hpp" bodystart="263" bodyend="-1"/>
+      </memberdef>
+    </sectiondef>
+    <sectiondef kind="user-defined">
       <memberdef kind="variable" id="classgraphene_1_1net_1_1peer__connection_1a170d09091433c2c32c601f15fc6a448a" prot="public" static="no" mutable="no">
         <type><ref refid="namespacegraphene_1_1net_1a557da170930e273d5a42e3541bd768e0" kindref="member">node_id_t</ref></type>
         <definition>node_id_t graphene::net::peer_connection::node_public_key</definition>
         <argsstring></argsstring>
         <name>node_public_key</name>
+        <qualifiedname>graphene::net::peer_connection::node_public_key</qualifiedname>
         <briefdescription>
         </briefdescription>
         <detaileddescription>
@@ -30,6 +90,7 @@
         <definition>node_id_t graphene::net::peer_connection::node_id</definition>
         <argsstring></argsstring>
         <name>node_id</name>
+        <qualifiedname>graphene::net::peer_connection::node_id</qualifiedname>
         <briefdescription>
         </briefdescription>
         <detaileddescription>
@@ -44,6 +105,7 @@
         <definition>uint32_t graphene::net::peer_connection::core_protocol_version</definition>
         <argsstring></argsstring>
         <name>core_protocol_version</name>
+        <qualifiedname>graphene::net::peer_connection::core_protocol_version</qualifiedname>
         <initializer>= 0</initializer>
         <briefdescription>
         </briefdescription>
@@ -58,6 +120,7 @@
         <definition>std::string graphene::net::peer_connection::user_agent</definition>
         <argsstring></argsstring>
         <name>user_agent</name>
+        <qualifiedname>graphene::net::peer_connection::user_agent</qualifiedname>
         <briefdescription>
         </briefdescription>
         <detaileddescription>
@@ -71,6 +134,7 @@
         <definition>fc::optional&lt;std::string&gt; graphene::net::peer_connection::graphene_git_revision_sha</definition>
         <argsstring></argsstring>
         <name>graphene_git_revision_sha</name>
+        <qualifiedname>graphene::net::peer_connection::graphene_git_revision_sha</qualifiedname>
         <briefdescription>
         </briefdescription>
         <detaileddescription>
@@ -84,6 +148,7 @@
         <definition>fc::optional&lt;fc::time_point_sec&gt; graphene::net::peer_connection::graphene_git_revision_unix_timestamp</definition>
         <argsstring></argsstring>
         <name>graphene_git_revision_unix_timestamp</name>
+        <qualifiedname>graphene::net::peer_connection::graphene_git_revision_unix_timestamp</qualifiedname>
         <briefdescription>
         </briefdescription>
         <detaileddescription>
@@ -97,6 +162,7 @@
         <definition>fc::optional&lt;std::string&gt; graphene::net::peer_connection::fc_git_revision_sha</definition>
         <argsstring></argsstring>
         <name>fc_git_revision_sha</name>
+        <qualifiedname>graphene::net::peer_connection::fc_git_revision_sha</qualifiedname>
         <briefdescription>
         </briefdescription>
         <detaileddescription>
@@ -110,6 +176,7 @@
         <definition>fc::optional&lt;fc::time_point_sec&gt; graphene::net::peer_connection::fc_git_revision_unix_timestamp</definition>
         <argsstring></argsstring>
         <name>fc_git_revision_unix_timestamp</name>
+        <qualifiedname>graphene::net::peer_connection::fc_git_revision_unix_timestamp</qualifiedname>
         <briefdescription>
         </briefdescription>
         <detaileddescription>
@@ -123,6 +190,7 @@
         <definition>fc::optional&lt;std::string&gt; graphene::net::peer_connection::platform</definition>
         <argsstring></argsstring>
         <name>platform</name>
+        <qualifiedname>graphene::net::peer_connection::platform</qualifiedname>
         <briefdescription>
         </briefdescription>
         <detaileddescription>
@@ -136,6 +204,7 @@
         <definition>fc::optional&lt;uint32_t&gt; graphene::net::peer_connection::bitness</definition>
         <argsstring></argsstring>
         <name>bitness</name>
+        <qualifiedname>graphene::net::peer_connection::bitness</qualifiedname>
         <briefdescription>
         </briefdescription>
         <detaileddescription>
@@ -149,6 +218,7 @@
         <definition>fc::ip::address graphene::net::peer_connection::inbound_address</definition>
         <argsstring></argsstring>
         <name>inbound_address</name>
+        <qualifiedname>graphene::net::peer_connection::inbound_address</qualifiedname>
         <briefdescription>
         </briefdescription>
         <detaileddescription>
@@ -162,6 +232,7 @@
         <definition>uint16_t graphene::net::peer_connection::inbound_port</definition>
         <argsstring></argsstring>
         <name>inbound_port</name>
+        <qualifiedname>graphene::net::peer_connection::inbound_port</qualifiedname>
         <initializer>= 0</initializer>
         <briefdescription>
         </briefdescription>
@@ -176,6 +247,7 @@
         <definition>uint16_t graphene::net::peer_connection::outbound_port</definition>
         <argsstring></argsstring>
         <name>outbound_port</name>
+        <qualifiedname>graphene::net::peer_connection::outbound_port</qualifiedname>
         <initializer>= 0</initializer>
         <briefdescription>
         </briefdescription>
@@ -190,6 +262,7 @@
         <definition>fc::optional&lt;fc::ip::endpoint&gt; graphene::net::peer_connection::remote_inbound_endpoint</definition>
         <argsstring></argsstring>
         <name>remote_inbound_endpoint</name>
+        <qualifiedname>graphene::net::peer_connection::remote_inbound_endpoint</qualifiedname>
         <briefdescription>
 <para>The inbound endpoint of the remote peer (our best guess) </para>
         </briefdescription>
@@ -204,6 +277,7 @@
         <definition>fc::flat_set&lt;fc::ip::endpoint&gt; graphene::net::peer_connection::additional_inbound_endpoints</definition>
         <argsstring></argsstring>
         <name>additional_inbound_endpoints</name>
+        <qualifiedname>graphene::net::peer_connection::additional_inbound_endpoints</qualifiedname>
         <briefdescription>
 <para>Some nodes may be listening on multiple endpoints. </para>
         </briefdescription>
@@ -218,6 +292,7 @@
         <definition>fc::flat_map&lt;fc::ip::endpoint, firewalled_state&gt; graphene::net::peer_connection::potential_inbound_endpoints</definition>
         <argsstring></argsstring>
         <name>potential_inbound_endpoints</name>
+        <qualifiedname>graphene::net::peer_connection::potential_inbound_endpoints</qualifiedname>
         <briefdescription>
 <para>Potential inbound endpoints of the peer. </para>
         </briefdescription>
@@ -227,13 +302,14 @@
         </inbodydescription>
         <location file="libraries/net/include/graphene/net/peer_connection.hpp" line="205" column="20" bodyfile="libraries/net/include/graphene/net/peer_connection.hpp" bodystart="205" bodyend="-1"/>
       </memberdef>
-      </sectiondef>
-      <sectiondef kind="user-defined">
+    </sectiondef>
+    <sectiondef kind="user-defined">
       <memberdef kind="variable" id="classgraphene_1_1net_1_1peer__connection_1a34dbf395eb7b5b7695944bb941891a36" prot="public" static="no" mutable="no">
         <type>boost::container::deque&lt; <ref refid="namespacegraphene_1_1net_1ae6a74bd458bbef0d6d21dd35c74c6235" kindref="member">item_hash_t</ref> &gt;</type>
         <definition>boost::container::deque&lt;item_hash_t&gt; graphene::net::peer_connection::ids_of_items_to_get</definition>
         <argsstring></argsstring>
         <name>ids_of_items_to_get</name>
+        <qualifiedname>graphene::net::peer_connection::ids_of_items_to_get</qualifiedname>
         <briefdescription>
         </briefdescription>
         <detaileddescription>
@@ -249,6 +325,7 @@
         <definition>std::set&lt;item_hash_t&gt; graphene::net::peer_connection::ids_of_items_being_processed</definition>
         <argsstring></argsstring>
         <name>ids_of_items_being_processed</name>
+        <qualifiedname>graphene::net::peer_connection::ids_of_items_being_processed</qualifiedname>
         <briefdescription>
         </briefdescription>
         <detaileddescription>
@@ -263,6 +340,7 @@
         <definition>uint32_t graphene::net::peer_connection::number_of_unfetched_item_ids</definition>
         <argsstring></argsstring>
         <name>number_of_unfetched_item_ids</name>
+        <qualifiedname>graphene::net::peer_connection::number_of_unfetched_item_ids</qualifiedname>
         <initializer>= 0</initializer>
         <briefdescription>
 <para>Number of items in the blockchain that follow ids_of_items_to_get but the peer hasn&apos;t yet told us their IDs. </para>
@@ -278,6 +356,7 @@
         <definition>bool graphene::net::peer_connection::peer_needs_sync_items_from_us</definition>
         <argsstring></argsstring>
         <name>peer_needs_sync_items_from_us</name>
+        <qualifiedname>graphene::net::peer_connection::peer_needs_sync_items_from_us</qualifiedname>
         <initializer>= false</initializer>
         <briefdescription>
         </briefdescription>
@@ -292,6 +371,7 @@
         <definition>bool graphene::net::peer_connection::we_need_sync_items_from_peer</definition>
         <argsstring></argsstring>
         <name>we_need_sync_items_from_peer</name>
+        <qualifiedname>graphene::net::peer_connection::we_need_sync_items_from_peer</qualifiedname>
         <initializer>= false</initializer>
         <briefdescription>
         </briefdescription>
@@ -306,6 +386,7 @@
         <definition>fc::optional&lt;boost::tuple&lt;std::vector&lt;item_hash_t&gt;, fc::time_point&gt; &gt; graphene::net::peer_connection::item_ids_requested_from_peer</definition>
         <argsstring></argsstring>
         <name>item_ids_requested_from_peer</name>
+        <qualifiedname>graphene::net::peer_connection::item_ids_requested_from_peer</qualifiedname>
         <briefdescription>
 <para>We check this to detect a timed-out request and in <ref refid="classgraphene_1_1net_1_1peer__connection_1ad5fa3495b64326d612adb120e7d4f5b0" kindref="member">busy()</ref> </para>
         </briefdescription>
@@ -320,6 +401,7 @@
         <definition>fc::time_point graphene::net::peer_connection::last_sync_item_received_time</definition>
         <argsstring></argsstring>
         <name>last_sync_item_received_time</name>
+        <qualifiedname>graphene::net::peer_connection::last_sync_item_received_time</qualifiedname>
         <briefdescription>
         </briefdescription>
         <detaileddescription>
@@ -334,6 +416,7 @@
         <definition>std::set&lt;item_hash_t&gt; graphene::net::peer_connection::sync_items_requested_from_peer</definition>
         <argsstring></argsstring>
         <name>sync_items_requested_from_peer</name>
+        <qualifiedname>graphene::net::peer_connection::sync_items_requested_from_peer</qualifiedname>
         <briefdescription>
 <para>IDs of blocks we&apos;ve requested from this peer during sync. Fetch from another peer if this peer disconnects. </para>
         </briefdescription>
@@ -348,6 +431,7 @@
         <definition>item_hash_t graphene::net::peer_connection::last_block_delegate_has_seen</definition>
         <argsstring></argsstring>
         <name>last_block_delegate_has_seen</name>
+        <qualifiedname>graphene::net::peer_connection::last_block_delegate_has_seen</qualifiedname>
         <briefdescription>
 <para>The hash of the last block this peer has told us about that the peer knows. </para>
         </briefdescription>
@@ -362,6 +446,7 @@
         <definition>fc::time_point_sec graphene::net::peer_connection::last_block_time_delegate_has_seen</definition>
         <argsstring></argsstring>
         <name>last_block_time_delegate_has_seen</name>
+        <qualifiedname>graphene::net::peer_connection::last_block_time_delegate_has_seen</qualifiedname>
         <briefdescription>
         </briefdescription>
         <detaileddescription>
@@ -375,6 +460,7 @@
         <definition>bool graphene::net::peer_connection::inhibit_fetching_sync_blocks</definition>
         <argsstring></argsstring>
         <name>inhibit_fetching_sync_blocks</name>
+        <qualifiedname>graphene::net::peer_connection::inhibit_fetching_sync_blocks</qualifiedname>
         <initializer>= false</initializer>
         <briefdescription>
         </briefdescription>
@@ -384,66 +470,12 @@
         </inbodydescription>
         <location file="libraries/net/include/graphene/net/peer_connection.hpp" line="231" column="12" bodyfile="libraries/net/include/graphene/net/peer_connection.hpp" bodystart="231" bodyend="-1"/>
       </memberdef>
-      </sectiondef>
-      <sectiondef kind="user-defined">
-      <memberdef kind="typedef" id="classgraphene_1_1net_1_1peer__connection_1adfbfaaccd42ac5fb5e713acbeb34724b" prot="public" static="no">
-        <type>boost::multi_index_container&lt; <ref refid="structgraphene_1_1net_1_1peer__connection_1_1timestamped__item__id" kindref="compound">timestamped_item_id</ref>, boost::multi_index::indexed_by&lt; boost::multi_index::hashed_unique&lt; boost::multi_index::member&lt; <ref refid="structgraphene_1_1net_1_1peer__connection_1_1timestamped__item__id" kindref="compound">timestamped_item_id</ref>, <ref refid="structgraphene_1_1net_1_1item__id" kindref="compound">item_id</ref>, &amp;<ref refid="structgraphene_1_1net_1_1peer__connection_1_1timestamped__item__id_1ac4a4a62b942bf54aa72a36c819605476" kindref="member">timestamped_item_id::item</ref> &gt;, std::hash&lt; <ref refid="structgraphene_1_1net_1_1item__id" kindref="compound">item_id</ref> &gt; &gt;, boost::multi_index::ordered_non_unique&lt; boost::multi_index::tag&lt; <ref refid="structgraphene_1_1net_1_1peer__connection_1_1timestamp__index" kindref="compound">timestamp_index</ref> &gt;, boost::multi_index::member&lt; <ref refid="structgraphene_1_1net_1_1peer__connection_1_1timestamped__item__id" kindref="compound">timestamped_item_id</ref>, <ref refid="classfc_1_1time__point__sec" kindref="compound">fc::time_point_sec</ref>, &amp;<ref refid="structgraphene_1_1net_1_1peer__connection_1_1timestamped__item__id_1a12d7dbe2948bc86b9149327ee4500f45" kindref="member">timestamped_item_id::timestamp</ref> &gt; &gt; &gt; &gt;</type>
-        <definition>using graphene::net::peer_connection::timestamped_items_set_type =  boost::multi_index_container&lt; timestamped_item_id, boost::multi_index::indexed_by&lt; boost::multi_index::hashed_unique&lt; boost::multi_index::member&lt;timestamped_item_id, item_id, &amp;timestamped_item_id::item&gt;, std::hash&lt;item_id&gt; &gt;, boost::multi_index::ordered_non_unique&lt; boost::multi_index::tag&lt;timestamp_index&gt;, boost::multi_index::member&lt;timestamped_item_id, fc::time_point_sec, &amp;timestamped_item_id::timestamp&gt; &gt; &gt; &gt;</definition>
-        <argsstring></argsstring>
-        <name>timestamped_items_set_type</name>
-        <briefdescription>
-        </briefdescription>
-        <detaileddescription>
-        </detaileddescription>
-        <inbodydescription>
-        </inbodydescription>
-        <location file="libraries/net/include/graphene/net/peer_connection.hpp" line="246" column="7" bodyfile="libraries/net/include/graphene/net/peer_connection.hpp" bodystart="257" bodyend="-1"/>
-      </memberdef>
-      <memberdef kind="variable" id="classgraphene_1_1net_1_1peer__connection_1ac004cc3b646a35365075ec71c679e6d4" prot="public" static="no" mutable="no">
-        <type><ref refid="classgraphene_1_1net_1_1peer__connection_1adfbfaaccd42ac5fb5e713acbeb34724b" kindref="member">timestamped_items_set_type</ref></type>
-        <definition>timestamped_items_set_type graphene::net::peer_connection::inventory_peer_advertised_to_us</definition>
-        <argsstring></argsstring>
-        <name>inventory_peer_advertised_to_us</name>
-        <briefdescription>
-        </briefdescription>
-        <detaileddescription>
-        </detaileddescription>
-        <inbodydescription>
-        </inbodydescription>
-        <location file="libraries/net/include/graphene/net/peer_connection.hpp" line="258" column="34" bodyfile="libraries/net/include/graphene/net/peer_connection.hpp" bodystart="258" bodyend="-1"/>
-      </memberdef>
-      <memberdef kind="variable" id="classgraphene_1_1net_1_1peer__connection_1a5900c7867a7e8687c65a25bdcb1604ff" prot="public" static="no" mutable="no">
-        <type><ref refid="classgraphene_1_1net_1_1peer__connection_1adfbfaaccd42ac5fb5e713acbeb34724b" kindref="member">timestamped_items_set_type</ref></type>
-        <definition>timestamped_items_set_type graphene::net::peer_connection::inventory_advertised_to_peer</definition>
-        <argsstring></argsstring>
-        <name>inventory_advertised_to_peer</name>
-        <briefdescription>
-        </briefdescription>
-        <detaileddescription>
-        </detaileddescription>
-        <inbodydescription>
-        </inbodydescription>
-        <location file="libraries/net/include/graphene/net/peer_connection.hpp" line="259" column="34" bodyfile="libraries/net/include/graphene/net/peer_connection.hpp" bodystart="259" bodyend="-1"/>
-      </memberdef>
-      <memberdef kind="variable" id="classgraphene_1_1net_1_1peer__connection_1a64a25e3df43e06723c9fa2c28b707e4a" prot="public" static="no" mutable="no">
-        <type><ref refid="classgraphene_1_1net_1_1peer__connection_1a6a09e1bed8c49cadef9bc1d7b614413a" kindref="member">item_to_time_map_type</ref></type>
-        <definition>item_to_time_map_type graphene::net::peer_connection::items_requested_from_peer</definition>
-        <argsstring></argsstring>
-        <name>items_requested_from_peer</name>
-        <briefdescription>
-        </briefdescription>
-        <detaileddescription>
-<para>Items we&apos;ve requested from this peer during normal operation. Fetch from another peer if this peer disconnects </para>
-        </detaileddescription>
-        <inbodydescription>
-        </inbodydescription>
-        <location file="libraries/net/include/graphene/net/peer_connection.hpp" line="263" column="29" bodyfile="libraries/net/include/graphene/net/peer_connection.hpp" bodystart="263" bodyend="-1"/>
-      </memberdef>
-      </sectiondef>
-      <sectiondef kind="public-type">
+    </sectiondef>
+    <sectiondef kind="public-type">
       <memberdef kind="enum" id="classgraphene_1_1net_1_1peer__connection_1a91930a9842bffe62e6727f16d74c720b" prot="public" static="no" strong="yes">
         <type></type>
         <name>our_connection_state</name>
+        <qualifiedname>graphene::net::peer_connection::our_connection_state</qualifiedname>
         <enumvalue id="classgraphene_1_1net_1_1peer__connection_1a91930a9842bffe62e6727f16d74c720ba3a561116f0c9675a3c83d21fa365050d" prot="public">
           <name>disconnected</name>
           <briefdescription>
@@ -481,11 +513,12 @@
         </detaileddescription>
         <inbodydescription>
         </inbodydescription>
-        <location file="libraries/net/include/graphene/net/peer_connection.hpp" line="63" column="1" bodyfile="libraries/net/include/graphene/net/peer_connection.hpp" bodystart="62" bodyend="70"/>
+        <location file="libraries/net/include/graphene/net/peer_connection.hpp" line="62" column="7" bodyfile="libraries/net/include/graphene/net/peer_connection.hpp" bodystart="63" bodyend="70"/>
       </memberdef>
       <memberdef kind="enum" id="classgraphene_1_1net_1_1peer__connection_1af1fa5c4e1ef1bcad5f3e0c1743786eff" prot="public" static="no" strong="yes">
         <type></type>
         <name>their_connection_state</name>
+        <qualifiedname>graphene::net::peer_connection::their_connection_state</qualifiedname>
         <enumvalue id="classgraphene_1_1net_1_1peer__connection_1af1fa5c4e1ef1bcad5f3e0c1743786effa3a561116f0c9675a3c83d21fa365050d" prot="public">
           <name>disconnected</name>
           <briefdescription>
@@ -523,11 +556,12 @@
         </detaileddescription>
         <inbodydescription>
         </inbodydescription>
-        <location file="libraries/net/include/graphene/net/peer_connection.hpp" line="72" column="1" bodyfile="libraries/net/include/graphene/net/peer_connection.hpp" bodystart="71" bodyend="77"/>
+        <location file="libraries/net/include/graphene/net/peer_connection.hpp" line="71" column="7" bodyfile="libraries/net/include/graphene/net/peer_connection.hpp" bodystart="72" bodyend="77"/>
       </memberdef>
       <memberdef kind="enum" id="classgraphene_1_1net_1_1peer__connection_1a1fc3e7d2bae4008c4c67164995f8c560" prot="public" static="no" strong="yes">
         <type></type>
         <name>connection_negotiation_status</name>
+        <qualifiedname>graphene::net::peer_connection::connection_negotiation_status</qualifiedname>
         <enumvalue id="classgraphene_1_1net_1_1peer__connection_1a1fc3e7d2bae4008c4c67164995f8c560a3a561116f0c9675a3c83d21fa365050d" prot="public">
           <name>disconnected</name>
           <briefdescription>
@@ -611,13 +645,14 @@
         </detaileddescription>
         <inbodydescription>
         </inbodydescription>
-        <location file="libraries/net/include/graphene/net/peer_connection.hpp" line="79" column="1" bodyfile="libraries/net/include/graphene/net/peer_connection.hpp" bodystart="78" bodyend="91"/>
+        <location file="libraries/net/include/graphene/net/peer_connection.hpp" line="78" column="7" bodyfile="libraries/net/include/graphene/net/peer_connection.hpp" bodystart="79" bodyend="91"/>
       </memberdef>
       <memberdef kind="typedef" id="classgraphene_1_1net_1_1peer__connection_1a6a09e1bed8c49cadef9bc1d7b614413a" prot="public" static="no">
         <type>std::unordered_map&lt; <ref refid="structgraphene_1_1net_1_1item__id" kindref="compound">item_id</ref>, <ref refid="classfc_1_1time__point" kindref="compound">fc::time_point</ref> &gt;</type>
         <definition>using graphene::net::peer_connection::item_to_time_map_type =  std::unordered_map&lt;item_id, fc::time_point&gt;</definition>
         <argsstring></argsstring>
         <name>item_to_time_map_type</name>
+        <qualifiedname>graphene::net::peer_connection::item_to_time_map_type</qualifiedname>
         <briefdescription>
         </briefdescription>
         <detaileddescription>
@@ -626,13 +661,14 @@
         </inbodydescription>
         <location file="libraries/net/include/graphene/net/peer_connection.hpp" line="208" column="7" bodyfile="libraries/net/include/graphene/net/peer_connection.hpp" bodystart="208" bodyend="-1"/>
       </memberdef>
-      </sectiondef>
-      <sectiondef kind="private-attrib">
+    </sectiondef>
+    <sectiondef kind="private-attrib">
       <memberdef kind="variable" id="classgraphene_1_1net_1_1peer__connection_1a0e4da88f650a48944d0eb5de7bd9ff27" prot="private" static="no" mutable="no">
         <type><ref refid="classgraphene_1_1net_1_1peer__connection__delegate" kindref="compound">peer_connection_delegate</ref> *</type>
         <definition>peer_connection_delegate* graphene::net::peer_connection::_node</definition>
         <argsstring></argsstring>
         <name>_node</name>
+        <qualifiedname>graphene::net::peer_connection::_node</qualifiedname>
         <briefdescription>
         </briefdescription>
         <detaileddescription>
@@ -646,6 +682,7 @@
         <definition>fc::optional&lt;fc::ip::endpoint&gt; graphene::net::peer_connection::_remote_endpoint</definition>
         <argsstring></argsstring>
         <name>_remote_endpoint</name>
+        <qualifiedname>graphene::net::peer_connection::_remote_endpoint</qualifiedname>
         <briefdescription>
         </briefdescription>
         <detaileddescription>
@@ -659,6 +696,7 @@
         <definition>message_oriented_connection graphene::net::peer_connection::_message_connection</definition>
         <argsstring></argsstring>
         <name>_message_connection</name>
+        <qualifiedname>graphene::net::peer_connection::_message_connection</qualifiedname>
         <briefdescription>
         </briefdescription>
         <detaileddescription>
@@ -672,6 +710,7 @@
         <definition>size_t graphene::net::peer_connection::_total_queued_messages_size</definition>
         <argsstring></argsstring>
         <name>_total_queued_messages_size</name>
+        <qualifiedname>graphene::net::peer_connection::_total_queued_messages_size</qualifiedname>
         <initializer>= 0</initializer>
         <briefdescription>
         </briefdescription>
@@ -686,6 +725,7 @@
         <definition>std::queue&lt;std::unique_ptr&lt;queued_message&gt;, std::list&lt;std::unique_ptr&lt;queued_message&gt; &gt; &gt; graphene::net::peer_connection::_queued_messages</definition>
         <argsstring></argsstring>
         <name>_queued_messages</name>
+        <qualifiedname>graphene::net::peer_connection::_queued_messages</qualifiedname>
         <briefdescription>
         </briefdescription>
         <detaileddescription>
@@ -699,6 +739,7 @@
         <definition>fc::future&lt;void&gt; graphene::net::peer_connection::_send_queued_messages_done</definition>
         <argsstring></argsstring>
         <name>_send_queued_messages_done</name>
+        <qualifiedname>graphene::net::peer_connection::_send_queued_messages_done</qualifiedname>
         <briefdescription>
         </briefdescription>
         <detaileddescription>
@@ -712,6 +753,7 @@
         <definition>fc::thread* graphene::net::peer_connection::_thread</definition>
         <argsstring></argsstring>
         <name>_thread</name>
+        <qualifiedname>graphene::net::peer_connection::_thread</qualifiedname>
         <initializer>= nullptr</initializer>
         <briefdescription>
         </briefdescription>
@@ -726,6 +768,7 @@
         <definition>unsigned graphene::net::peer_connection::_send_message_queue_tasks_running</definition>
         <argsstring></argsstring>
         <name>_send_message_queue_tasks_running</name>
+        <qualifiedname>graphene::net::peer_connection::_send_message_queue_tasks_running</qualifiedname>
         <initializer>= 0</initializer>
         <briefdescription>
         </briefdescription>
@@ -740,6 +783,7 @@
         <definition>bool graphene::net::peer_connection::_currently_handling_message</definition>
         <argsstring></argsstring>
         <name>_currently_handling_message</name>
+        <qualifiedname>graphene::net::peer_connection::_currently_handling_message</qualifiedname>
         <initializer>= false</initializer>
         <briefdescription>
 <para>true while we&apos;re in the middle of handling a message from the remote system </para>
@@ -750,13 +794,14 @@
         </inbodydescription>
         <location file="libraries/net/include/graphene/net/peer_connection.hpp" line="283" column="12" bodyfile="libraries/net/include/graphene/net/peer_connection.hpp" bodystart="283" bodyend="-1"/>
       </memberdef>
-      </sectiondef>
-      <sectiondef kind="public-attrib">
+    </sectiondef>
+    <sectiondef kind="public-attrib">
       <memberdef kind="variable" id="classgraphene_1_1net_1_1peer__connection_1a2fffa50d9cb428e8df165fef2d85de4a" prot="public" static="no" mutable="no">
         <type><ref refid="classfc_1_1time__point" kindref="compound">fc::time_point</ref></type>
         <definition>fc::time_point graphene::net::peer_connection::connection_initiation_time</definition>
         <argsstring></argsstring>
         <name>connection_initiation_time</name>
+        <qualifiedname>graphene::net::peer_connection::connection_initiation_time</qualifiedname>
         <briefdescription>
         </briefdescription>
         <detaileddescription>
@@ -770,6 +815,7 @@
         <definition>fc::time_point graphene::net::peer_connection::connection_closed_time</definition>
         <argsstring></argsstring>
         <name>connection_closed_time</name>
+        <qualifiedname>graphene::net::peer_connection::connection_closed_time</qualifiedname>
         <briefdescription>
         </briefdescription>
         <detaileddescription>
@@ -783,6 +829,7 @@
         <definition>fc::time_point graphene::net::peer_connection::connection_terminated_time</definition>
         <argsstring></argsstring>
         <name>connection_terminated_time</name>
+        <qualifiedname>graphene::net::peer_connection::connection_terminated_time</qualifiedname>
         <briefdescription>
         </briefdescription>
         <detaileddescription>
@@ -796,6 +843,7 @@
         <definition>peer_connection_direction graphene::net::peer_connection::direction</definition>
         <argsstring></argsstring>
         <name>direction</name>
+        <qualifiedname>graphene::net::peer_connection::direction</qualifiedname>
         <initializer>= <ref refid="namespacegraphene_1_1net_1ad0fa02c07eb80a168befc6c5931d6cccaad921d60486366258809553a3db49a4a" kindref="member">peer_connection_direction::unknown</ref></initializer>
         <briefdescription>
         </briefdescription>
@@ -810,6 +858,7 @@
         <definition>firewalled_state graphene::net::peer_connection::is_firewalled</definition>
         <argsstring></argsstring>
         <name>is_firewalled</name>
+        <qualifiedname>graphene::net::peer_connection::is_firewalled</qualifiedname>
         <initializer>= <ref refid="namespacegraphene_1_1net_1a9a91847dec341192d7a7ae1104cb4aa2aad921d60486366258809553a3db49a4a" kindref="member">firewalled_state::unknown</ref></initializer>
         <briefdescription>
         </briefdescription>
@@ -824,6 +873,7 @@
         <definition>fc::microseconds graphene::net::peer_connection::clock_offset</definition>
         <argsstring></argsstring>
         <name>clock_offset</name>
+        <qualifiedname>graphene::net::peer_connection::clock_offset</qualifiedname>
         <briefdescription>
         </briefdescription>
         <detaileddescription>
@@ -837,6 +887,7 @@
         <definition>fc::microseconds graphene::net::peer_connection::round_trip_delay</definition>
         <argsstring></argsstring>
         <name>round_trip_delay</name>
+        <qualifiedname>graphene::net::peer_connection::round_trip_delay</qualifiedname>
         <briefdescription>
         </briefdescription>
         <detaileddescription>
@@ -850,6 +901,7 @@
         <definition>our_connection_state graphene::net::peer_connection::our_state</definition>
         <argsstring></argsstring>
         <name>our_state</name>
+        <qualifiedname>graphene::net::peer_connection::our_state</qualifiedname>
         <initializer>= <ref refid="classgraphene_1_1net_1_1peer__connection_1a91930a9842bffe62e6727f16d74c720ba3a561116f0c9675a3c83d21fa365050d" kindref="member">our_connection_state::disconnected</ref></initializer>
         <briefdescription>
         </briefdescription>
@@ -864,6 +916,7 @@
         <definition>bool graphene::net::peer_connection::they_have_requested_close</definition>
         <argsstring></argsstring>
         <name>they_have_requested_close</name>
+        <qualifiedname>graphene::net::peer_connection::they_have_requested_close</qualifiedname>
         <initializer>= false</initializer>
         <briefdescription>
         </briefdescription>
@@ -878,6 +931,7 @@
         <definition>their_connection_state graphene::net::peer_connection::their_state</definition>
         <argsstring></argsstring>
         <name>their_state</name>
+        <qualifiedname>graphene::net::peer_connection::their_state</qualifiedname>
         <initializer>= <ref refid="classgraphene_1_1net_1_1peer__connection_1af1fa5c4e1ef1bcad5f3e0c1743786effa3a561116f0c9675a3c83d21fa365050d" kindref="member">their_connection_state::disconnected</ref></initializer>
         <briefdescription>
         </briefdescription>
@@ -892,6 +946,7 @@
         <definition>bool graphene::net::peer_connection::we_have_requested_close</definition>
         <argsstring></argsstring>
         <name>we_have_requested_close</name>
+        <qualifiedname>graphene::net::peer_connection::we_have_requested_close</qualifiedname>
         <initializer>= false</initializer>
         <briefdescription>
         </briefdescription>
@@ -906,6 +961,7 @@
         <definition>connection_negotiation_status graphene::net::peer_connection::negotiation_status</definition>
         <argsstring></argsstring>
         <name>negotiation_status</name>
+        <qualifiedname>graphene::net::peer_connection::negotiation_status</qualifiedname>
         <initializer>= <ref refid="classgraphene_1_1net_1_1peer__connection_1a1fc3e7d2bae4008c4c67164995f8c560a3a561116f0c9675a3c83d21fa365050d" kindref="member">connection_negotiation_status::disconnected</ref></initializer>
         <briefdescription>
         </briefdescription>
@@ -920,6 +976,7 @@
         <definition>fc::oexception graphene::net::peer_connection::connection_closed_error</definition>
         <argsstring></argsstring>
         <name>connection_closed_error</name>
+        <qualifiedname>graphene::net::peer_connection::connection_closed_error</qualifiedname>
         <briefdescription>
         </briefdescription>
         <detaileddescription>
@@ -933,6 +990,7 @@
         <definition>fc::time_point graphene::net::peer_connection::transaction_fetching_inhibited_until</definition>
         <argsstring></argsstring>
         <name>transaction_fetching_inhibited_until</name>
+        <qualifiedname>graphene::net::peer_connection::transaction_fetching_inhibited_until</qualifiedname>
         <briefdescription>
         </briefdescription>
         <detaileddescription>
@@ -946,6 +1004,7 @@
         <definition>uint32_t graphene::net::peer_connection::last_known_fork_block_number</definition>
         <argsstring></argsstring>
         <name>last_known_fork_block_number</name>
+        <qualifiedname>graphene::net::peer_connection::last_known_fork_block_number</qualifiedname>
         <initializer>= 0</initializer>
         <briefdescription>
         </briefdescription>
@@ -960,6 +1019,7 @@
         <definition>fc::future&lt;void&gt; graphene::net::peer_connection::accept_or_connect_task_done</definition>
         <argsstring></argsstring>
         <name>accept_or_connect_task_done</name>
+        <qualifiedname>graphene::net::peer_connection::accept_or_connect_task_done</qualifiedname>
         <briefdescription>
         </briefdescription>
         <detaileddescription>
@@ -973,6 +1033,7 @@
         <definition>bool graphene::net::peer_connection::expecting_address_message</definition>
         <argsstring></argsstring>
         <name>expecting_address_message</name>
+        <qualifiedname>graphene::net::peer_connection::expecting_address_message</qualifiedname>
         <initializer>= false</initializer>
         <briefdescription>
 <para>Whether we&apos;re waiting for an address message. </para>
@@ -983,13 +1044,14 @@
         </inbodydescription>
         <location file="libraries/net/include/graphene/net/peer_connection.hpp" line="275" column="12" bodyfile="libraries/net/include/graphene/net/peer_connection.hpp" bodystart="275" bodyend="-1"/>
       </memberdef>
-      </sectiondef>
-      <sectiondef kind="public-func">
+    </sectiondef>
+    <sectiondef kind="public-func">
       <memberdef kind="function" id="classgraphene_1_1net_1_1peer__connection_1afb2e0dc62da3a264459bdfb791445435" prot="public" static="no" const="yes" explicit="no" inline="yes" virt="non-virtual">
         <type><ref refid="classfc_1_1time__point" kindref="compound">fc::time_point</ref></type>
         <definition>fc::time_point graphene::net::peer_connection::get_connection_time</definition>
         <argsstring>() const</argsstring>
         <name>get_connection_time</name>
+        <qualifiedname>graphene::net::peer_connection::get_connection_time</qualifiedname>
         <briefdescription>
         </briefdescription>
         <detaileddescription>
@@ -1003,6 +1065,7 @@
         <definition>fc::time_point graphene::net::peer_connection::get_connection_terminated_time</definition>
         <argsstring>() const</argsstring>
         <name>get_connection_terminated_time</name>
+        <qualifiedname>graphene::net::peer_connection::get_connection_terminated_time</qualifiedname>
         <briefdescription>
         </briefdescription>
         <detaileddescription>
@@ -1016,6 +1079,7 @@
         <definition>graphene::net::peer_connection::~peer_connection</definition>
         <argsstring>()</argsstring>
         <name>~peer_connection</name>
+        <qualifiedname>graphene::net::peer_connection::~peer_connection</qualifiedname>
         <briefdescription>
         </briefdescription>
         <detaileddescription>
@@ -1029,6 +1093,7 @@
         <definition>fc::tcp_socket &amp; graphene::net::peer_connection::get_socket</definition>
         <argsstring>()</argsstring>
         <name>get_socket</name>
+        <qualifiedname>graphene::net::peer_connection::get_socket</qualifiedname>
         <briefdescription>
         </briefdescription>
         <detaileddescription>
@@ -1042,6 +1107,7 @@
         <definition>void graphene::net::peer_connection::accept_connection</definition>
         <argsstring>()</argsstring>
         <name>accept_connection</name>
+        <qualifiedname>graphene::net::peer_connection::accept_connection</qualifiedname>
         <briefdescription>
         </briefdescription>
         <detaileddescription>
@@ -1055,6 +1121,7 @@
         <definition>void graphene::net::peer_connection::connect_to</definition>
         <argsstring>(const fc::ip::endpoint &amp;remote_endpoint, const fc::optional&lt; fc::ip::endpoint &gt; &amp;local_endpoint=fc::optional&lt; fc::ip::endpoint &gt;())</argsstring>
         <name>connect_to</name>
+        <qualifiedname>graphene::net::peer_connection::connect_to</qualifiedname>
         <param>
           <type>const <ref refid="classfc_1_1ip_1_1endpoint" kindref="compound">fc::ip::endpoint</ref> &amp;</type>
           <declname>remote_endpoint</declname>
@@ -1077,6 +1144,7 @@
         <definition>void graphene::net::peer_connection::on_message</definition>
         <argsstring>(message_oriented_connection *originating_connection, const message &amp;received_message) override</argsstring>
         <name>on_message</name>
+        <qualifiedname>graphene::net::peer_connection::on_message</qualifiedname>
         <reimplements refid="classgraphene_1_1net_1_1message__oriented__connection__delegate_1a6aa4b95d232e1af0be578e3b5796d73a">on_message</reimplements>
         <param>
           <type><ref refid="classgraphene_1_1net_1_1message__oriented__connection" kindref="compound">message_oriented_connection</ref> *</type>
@@ -1099,6 +1167,7 @@
         <definition>void graphene::net::peer_connection::on_connection_closed</definition>
         <argsstring>(message_oriented_connection *originating_connection) override</argsstring>
         <name>on_connection_closed</name>
+        <qualifiedname>graphene::net::peer_connection::on_connection_closed</qualifiedname>
         <reimplements refid="classgraphene_1_1net_1_1message__oriented__connection__delegate_1a04d990b17b898a3562a5ca77738eaa67">on_connection_closed</reimplements>
         <param>
           <type><ref refid="classgraphene_1_1net_1_1message__oriented__connection" kindref="compound">message_oriented_connection</ref> *</type>
@@ -1117,6 +1186,7 @@
         <definition>void graphene::net::peer_connection::send_queueable_message</definition>
         <argsstring>(std::unique_ptr&lt; queued_message &gt; &amp;&amp;message_to_send)</argsstring>
         <name>send_queueable_message</name>
+        <qualifiedname>graphene::net::peer_connection::send_queueable_message</qualifiedname>
         <param>
           <type>std::unique_ptr&lt; queued_message &gt; &amp;&amp;</type>
           <declname>message_to_send</declname>
@@ -1134,6 +1204,7 @@
         <definition>void graphene::net::peer_connection::send_message</definition>
         <argsstring>(const message &amp;message_to_send, size_t message_send_time_field_offset=(size_t) -1)</argsstring>
         <name>send_message</name>
+        <qualifiedname>graphene::net::peer_connection::send_message</qualifiedname>
         <param>
           <type>const <ref refid="structgraphene_1_1net_1_1message" kindref="compound">message</ref> &amp;</type>
           <declname>message_to_send</declname>
@@ -1156,6 +1227,7 @@
         <definition>void graphene::net::peer_connection::send_item</definition>
         <argsstring>(const item_id &amp;item_to_send)</argsstring>
         <name>send_item</name>
+        <qualifiedname>graphene::net::peer_connection::send_item</qualifiedname>
         <param>
           <type>const <ref refid="structgraphene_1_1net_1_1item__id" kindref="compound">item_id</ref> &amp;</type>
           <declname>item_to_send</declname>
@@ -1173,6 +1245,7 @@
         <definition>void graphene::net::peer_connection::close_connection</definition>
         <argsstring>()</argsstring>
         <name>close_connection</name>
+        <qualifiedname>graphene::net::peer_connection::close_connection</qualifiedname>
         <briefdescription>
         </briefdescription>
         <detaileddescription>
@@ -1186,6 +1259,7 @@
         <definition>void graphene::net::peer_connection::destroy_connection</definition>
         <argsstring>()</argsstring>
         <name>destroy_connection</name>
+        <qualifiedname>graphene::net::peer_connection::destroy_connection</qualifiedname>
         <briefdescription>
         </briefdescription>
         <detaileddescription>
@@ -1199,6 +1273,7 @@
         <definition>uint64_t graphene::net::peer_connection::get_total_bytes_sent</definition>
         <argsstring>() const</argsstring>
         <name>get_total_bytes_sent</name>
+        <qualifiedname>graphene::net::peer_connection::get_total_bytes_sent</qualifiedname>
         <briefdescription>
         </briefdescription>
         <detaileddescription>
@@ -1212,6 +1287,7 @@
         <definition>uint64_t graphene::net::peer_connection::get_total_bytes_received</definition>
         <argsstring>() const</argsstring>
         <name>get_total_bytes_received</name>
+        <qualifiedname>graphene::net::peer_connection::get_total_bytes_received</qualifiedname>
         <briefdescription>
         </briefdescription>
         <detaileddescription>
@@ -1225,6 +1301,7 @@
         <definition>fc::time_point graphene::net::peer_connection::get_last_message_sent_time</definition>
         <argsstring>() const</argsstring>
         <name>get_last_message_sent_time</name>
+        <qualifiedname>graphene::net::peer_connection::get_last_message_sent_time</qualifiedname>
         <briefdescription>
         </briefdescription>
         <detaileddescription>
@@ -1238,6 +1315,7 @@
         <definition>fc::time_point graphene::net::peer_connection::get_last_message_received_time</definition>
         <argsstring>() const</argsstring>
         <name>get_last_message_received_time</name>
+        <qualifiedname>graphene::net::peer_connection::get_last_message_received_time</qualifiedname>
         <briefdescription>
         </briefdescription>
         <detaileddescription>
@@ -1251,6 +1329,7 @@
         <definition>fc::optional&lt; fc::ip::endpoint &gt; graphene::net::peer_connection::get_remote_endpoint</definition>
         <argsstring>()</argsstring>
         <name>get_remote_endpoint</name>
+        <qualifiedname>graphene::net::peer_connection::get_remote_endpoint</qualifiedname>
         <briefdescription>
         </briefdescription>
         <detaileddescription>
@@ -1264,6 +1343,7 @@
         <definition>fc::ip::endpoint graphene::net::peer_connection::get_local_endpoint</definition>
         <argsstring>()</argsstring>
         <name>get_local_endpoint</name>
+        <qualifiedname>graphene::net::peer_connection::get_local_endpoint</qualifiedname>
         <briefdescription>
         </briefdescription>
         <detaileddescription>
@@ -1277,6 +1357,7 @@
         <definition>void graphene::net::peer_connection::set_remote_endpoint</definition>
         <argsstring>(fc::optional&lt; fc::ip::endpoint &gt; new_remote_endpoint)</argsstring>
         <name>set_remote_endpoint</name>
+        <qualifiedname>graphene::net::peer_connection::set_remote_endpoint</qualifiedname>
         <param>
           <type><ref refid="classfc_1_1optional" kindref="compound">fc::optional</ref>&lt; <ref refid="classfc_1_1ip_1_1endpoint" kindref="compound">fc::ip::endpoint</ref> &gt;</type>
           <declname>new_remote_endpoint</declname>
@@ -1294,6 +1375,7 @@
         <definition>bool graphene::net::peer_connection::busy</definition>
         <argsstring>() const</argsstring>
         <name>busy</name>
+        <qualifiedname>graphene::net::peer_connection::busy</qualifiedname>
         <briefdescription>
         </briefdescription>
         <detaileddescription>
@@ -1307,6 +1389,7 @@
         <definition>bool graphene::net::peer_connection::idle</definition>
         <argsstring>() const</argsstring>
         <name>idle</name>
+        <qualifiedname>graphene::net::peer_connection::idle</qualifiedname>
         <briefdescription>
         </briefdescription>
         <detaileddescription>
@@ -1320,6 +1403,7 @@
         <definition>bool graphene::net::peer_connection::is_currently_handling_message</definition>
         <argsstring>() const</argsstring>
         <name>is_currently_handling_message</name>
+        <qualifiedname>graphene::net::peer_connection::is_currently_handling_message</qualifiedname>
         <briefdescription>
         </briefdescription>
         <detaileddescription>
@@ -1333,6 +1417,7 @@
         <definition>bool graphene::net::peer_connection::is_transaction_fetching_inhibited</definition>
         <argsstring>() const</argsstring>
         <name>is_transaction_fetching_inhibited</name>
+        <qualifiedname>graphene::net::peer_connection::is_transaction_fetching_inhibited</qualifiedname>
         <briefdescription>
         </briefdescription>
         <detaileddescription>
@@ -1346,6 +1431,7 @@
         <definition>fc::sha512 graphene::net::peer_connection::get_shared_secret</definition>
         <argsstring>() const</argsstring>
         <name>get_shared_secret</name>
+        <qualifiedname>graphene::net::peer_connection::get_shared_secret</qualifiedname>
         <briefdescription>
         </briefdescription>
         <detaileddescription>
@@ -1359,6 +1445,7 @@
         <definition>void graphene::net::peer_connection::clear_old_inventory</definition>
         <argsstring>()</argsstring>
         <name>clear_old_inventory</name>
+        <qualifiedname>graphene::net::peer_connection::clear_old_inventory</qualifiedname>
         <briefdescription>
         </briefdescription>
         <detaileddescription>
@@ -1372,6 +1459,7 @@
         <definition>bool graphene::net::peer_connection::is_inventory_advertised_to_us_list_full_for_transactions</definition>
         <argsstring>() const</argsstring>
         <name>is_inventory_advertised_to_us_list_full_for_transactions</name>
+        <qualifiedname>graphene::net::peer_connection::is_inventory_advertised_to_us_list_full_for_transactions</qualifiedname>
         <briefdescription>
         </briefdescription>
         <detaileddescription>
@@ -1385,6 +1473,7 @@
         <definition>bool graphene::net::peer_connection::is_inventory_advertised_to_us_list_full</definition>
         <argsstring>() const</argsstring>
         <name>is_inventory_advertised_to_us_list_full</name>
+        <qualifiedname>graphene::net::peer_connection::is_inventory_advertised_to_us_list_full</qualifiedname>
         <briefdescription>
         </briefdescription>
         <detaileddescription>
@@ -1398,6 +1487,7 @@
         <definition>fc::optional&lt; fc::ip::endpoint &gt; graphene::net::peer_connection::get_endpoint_for_connecting</definition>
         <argsstring>() const</argsstring>
         <name>get_endpoint_for_connecting</name>
+        <qualifiedname>graphene::net::peer_connection::get_endpoint_for_connecting</qualifiedname>
         <briefdescription>
         </briefdescription>
         <detaileddescription>
@@ -1406,13 +1496,14 @@
         </inbodydescription>
         <location file="libraries/net/include/graphene/net/peer_connection.hpp" line="326" column="20" bodyfile="libraries/net/peer_connection.cpp" bodystart="558" bodyend="561"/>
       </memberdef>
-      </sectiondef>
-      <sectiondef kind="protected-func">
+    </sectiondef>
+    <sectiondef kind="protected-func">
       <memberdef kind="function" id="classgraphene_1_1net_1_1peer__connection_1a9279ba8b94f89d4db5e5bbc934750a53" prot="protected" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
         <type></type>
         <definition>graphene::net::peer_connection::peer_connection</definition>
         <argsstring>(peer_connection_delegate *delegate)</argsstring>
         <name>peer_connection</name>
+        <qualifiedname>graphene::net::peer_connection::peer_connection</qualifiedname>
         <param>
           <type><ref refid="classgraphene_1_1net_1_1peer__connection__delegate" kindref="compound">peer_connection_delegate</ref> *</type>
           <declname>delegate</declname>
@@ -1425,13 +1516,14 @@
         </inbodydescription>
         <location file="libraries/net/include/graphene/net/peer_connection.hpp" line="285" column="7" bodyfile="libraries/net/peer_connection.cpp" bodystart="74" bodyend="96"/>
       </memberdef>
-      </sectiondef>
-      <sectiondef kind="private-func">
+    </sectiondef>
+    <sectiondef kind="private-func">
       <memberdef kind="function" id="classgraphene_1_1net_1_1peer__connection_1a62baa52eacb5210fe8fa823b36604d20" prot="private" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
         <type>void</type>
         <definition>void graphene::net::peer_connection::destroy</definition>
         <argsstring>()</argsstring>
         <name>destroy</name>
+        <qualifiedname>graphene::net::peer_connection::destroy</qualifiedname>
         <briefdescription>
         </briefdescription>
         <detaileddescription>
@@ -1445,6 +1537,7 @@
         <definition>void graphene::net::peer_connection::send_queued_messages_task</definition>
         <argsstring>()</argsstring>
         <name>send_queued_messages_task</name>
+        <qualifiedname>graphene::net::peer_connection::send_queued_messages_task</qualifiedname>
         <briefdescription>
         </briefdescription>
         <detaileddescription>
@@ -1458,6 +1551,7 @@
         <definition>void graphene::net::peer_connection::accept_connection_task</definition>
         <argsstring>()</argsstring>
         <name>accept_connection_task</name>
+        <qualifiedname>graphene::net::peer_connection::accept_connection_task</qualifiedname>
         <briefdescription>
         </briefdescription>
         <detaileddescription>
@@ -1471,6 +1565,7 @@
         <definition>void graphene::net::peer_connection::connect_to_task</definition>
         <argsstring>(const fc::ip::endpoint &amp;remote_endpoint)</argsstring>
         <name>connect_to_task</name>
+        <qualifiedname>graphene::net::peer_connection::connect_to_task</qualifiedname>
         <param>
           <type>const <ref refid="classfc_1_1ip_1_1endpoint" kindref="compound">fc::ip::endpoint</ref> &amp;</type>
           <declname>remote_endpoint</declname>
@@ -1483,13 +1578,14 @@
         </inbodydescription>
         <location file="libraries/net/include/graphene/net/peer_connection.hpp" line="330" column="12"/>
       </memberdef>
-      </sectiondef>
-      <sectiondef kind="public-static-func">
+    </sectiondef>
+    <sectiondef kind="public-static-func">
       <memberdef kind="function" id="classgraphene_1_1net_1_1peer__connection_1ad790314e7c5d51a572132fd9eb399f15" prot="public" static="yes" const="no" explicit="no" inline="no" virt="non-virtual">
         <type><ref refid="namespacegraphene_1_1net_1a7c2063384e09cb0fc4191590fa004b89" kindref="member">peer_connection_ptr</ref></type>
         <definition>peer_connection_ptr graphene::net::peer_connection::make_shared</definition>
         <argsstring>(peer_connection_delegate *delegate)</argsstring>
         <name>make_shared</name>
+        <qualifiedname>graphene::net::peer_connection::make_shared</qualifiedname>
         <param>
           <type><ref refid="classgraphene_1_1net_1_1peer__connection__delegate" kindref="compound">peer_connection_delegate</ref> *</type>
           <declname>delegate</declname>
@@ -1503,15 +1599,12 @@
         </inbodydescription>
         <location file="libraries/net/include/graphene/net/peer_connection.hpp" line="290" column="34" bodyfile="libraries/net/peer_connection.cpp" bodystart="98" bodyend="116"/>
       </memberdef>
-      </sectiondef>
+    </sectiondef>
     <briefdescription>
     </briefdescription>
     <detaileddescription>
     </detaileddescription>
     <inheritancegraph>
-      <node id="3">
-        <label>std::enable_shared_from_this&lt; peer_connection &gt;</label>
-      </node>
       <node id="2">
         <label>graphene::net::message_oriented_connection_delegate</label>
         <link refid="classgraphene_1_1net_1_1message__oriented__connection__delegate"/>
@@ -1524,60 +1617,42 @@
         <childnode refid="3" relation="public-inheritance">
         </childnode>
       </node>
-    </inheritancegraph>
-    <collaborationgraph>
-      <node id="5">
-        <label>fc::ripemd160</label>
-        <link refid="classfc_1_1ripemd160"/>
-      </node>
-      <node id="15">
-        <label>fc::optional&lt; fc::time_point_sec &gt;</label>
-        <link refid="classfc_1_1optional"/>
-      </node>
-      <node id="7">
-        <label>fc::optional&lt; uint32_t &gt;</label>
-        <link refid="classfc_1_1optional"/>
-      </node>
-      <node id="10">
-        <label>fc::optional&lt; boost::tuple&lt; std::vector&lt; fc::ripemd160 &gt;, fc::time_point &gt; &gt;</label>
-      </node>
-      <node id="13">
-        <label>string</label>
-      </node>
-      <node id="16">
-        <label>fc::time_point</label>
-        <link refid="classfc_1_1time__point"/>
-      </node>
-      <node id="11">
-        <label>fc::microseconds</label>
-        <link refid="classfc_1_1microseconds"/>
-      </node>
       <node id="3">
         <label>std::enable_shared_from_this&lt; peer_connection &gt;</label>
       </node>
-      <node id="4">
+    </inheritancegraph>
+    <collaborationgraph>
+      <node id="16">
         <label>fc::future&lt; void &gt;</label>
         <link refid="classfc_1_1future_3_01void_01_4"/>
       </node>
-      <node id="2">
-        <label>graphene::net::message_oriented_connection_delegate</label>
-        <link refid="classgraphene_1_1net_1_1message__oriented__connection__delegate"/>
+      <node id="11">
+        <label>fc::ip::address</label>
+        <link refid="classfc_1_1ip_1_1address"/>
       </node>
-      <node id="12">
-        <label>fc::optional&lt; std::string &gt;</label>
-        <link refid="classfc_1_1optional"/>
+      <node id="5">
+        <label>fc::microseconds</label>
+        <link refid="classfc_1_1microseconds"/>
       </node>
-      <node id="8">
+      <node id="14">
+        <label>fc::ripemd160</label>
+        <link refid="classfc_1_1ripemd160"/>
+      </node>
+      <node id="4">
+        <label>fc::time_point</label>
+        <link refid="classfc_1_1time__point"/>
+      </node>
+      <node id="15">
         <label>fc::time_point_sec</label>
         <link refid="classfc_1_1time__point__sec"/>
       </node>
       <node id="6">
-        <label>fc::ip::address</label>
-        <link refid="classfc_1_1ip_1_1address"/>
-      </node>
-      <node id="9">
         <label>fc::zero_initialized_array&lt; T, N &gt;</label>
         <link refid="classfc_1_1zero__initialized__array"/>
+      </node>
+      <node id="2">
+        <label>graphene::net::message_oriented_connection_delegate</label>
+        <link refid="classgraphene_1_1net_1_1message__oriented__connection__delegate"/>
       </node>
       <node id="1">
         <label>graphene::net::peer_connection</label>
@@ -1587,60 +1662,81 @@
         <childnode refid="3" relation="public-inheritance">
         </childnode>
         <childnode refid="4" relation="usage">
-          <edgelabel>accept_or_connect_task_done</edgelabel>
-        </childnode>
-        <childnode refid="5" relation="usage">
-          <edgelabel>last_block_delegate_has_seen</edgelabel>
-        </childnode>
-        <childnode refid="6" relation="usage">
-          <edgelabel>inbound_address</edgelabel>
-        </childnode>
-        <childnode refid="7" relation="usage">
-          <edgelabel>bitness</edgelabel>
-        </childnode>
-        <childnode refid="8" relation="usage">
-          <edgelabel>last_block_time_delegate_has_seen</edgelabel>
-        </childnode>
-        <childnode refid="9" relation="usage">
-          <edgelabel>node_id</edgelabel>
-          <edgelabel>node_public_key</edgelabel>
-        </childnode>
-        <childnode refid="10" relation="usage">
-          <edgelabel>item_ids_requested_from_peer</edgelabel>
-        </childnode>
-        <childnode refid="11" relation="usage">
-          <edgelabel>round_trip_delay</edgelabel>
-          <edgelabel>clock_offset</edgelabel>
-        </childnode>
-        <childnode refid="12" relation="usage">
-          <edgelabel>platform</edgelabel>
-          <edgelabel>fc_git_revision_sha</edgelabel>
-          <edgelabel>graphene_git_revision_sha</edgelabel>
-        </childnode>
-        <childnode refid="13" relation="usage">
-          <edgelabel>user_agent</edgelabel>
-        </childnode>
-        <childnode refid="14" relation="usage">
-          <edgelabel>remote_inbound_endpoint</edgelabel>
-        </childnode>
-        <childnode refid="15" relation="usage">
-          <edgelabel>graphene_git_revision_unix_timestamp</edgelabel>
-          <edgelabel>fc_git_revision_unix_timestamp</edgelabel>
-        </childnode>
-        <childnode refid="16" relation="usage">
-          <edgelabel>transaction_fetching_inhibited_until</edgelabel>
           <edgelabel>connection_closed_time</edgelabel>
           <edgelabel>connection_initiation_time</edgelabel>
           <edgelabel>connection_terminated_time</edgelabel>
           <edgelabel>last_sync_item_received_time</edgelabel>
+          <edgelabel>transaction_fetching_inhibited_until</edgelabel>
+        </childnode>
+        <childnode refid="5" relation="usage">
+          <edgelabel>clock_offset</edgelabel>
+          <edgelabel>round_trip_delay</edgelabel>
+        </childnode>
+        <childnode refid="6" relation="usage">
+          <edgelabel>node_id</edgelabel>
+          <edgelabel>node_public_key</edgelabel>
+        </childnode>
+        <childnode refid="7" relation="usage">
+          <edgelabel>user_agent</edgelabel>
+        </childnode>
+        <childnode refid="8" relation="usage">
+          <edgelabel>fc_git_revision_sha</edgelabel>
+          <edgelabel>graphene_git_revision_sha</edgelabel>
+          <edgelabel>platform</edgelabel>
+        </childnode>
+        <childnode refid="9" relation="usage">
+          <edgelabel>fc_git_revision_unix_timestamp</edgelabel>
+          <edgelabel>graphene_git_revision_unix_timestamp</edgelabel>
+        </childnode>
+        <childnode refid="10" relation="usage">
+          <edgelabel>bitness</edgelabel>
+        </childnode>
+        <childnode refid="11" relation="usage">
+          <edgelabel>inbound_address</edgelabel>
+        </childnode>
+        <childnode refid="12" relation="usage">
+          <edgelabel>remote_inbound_endpoint</edgelabel>
+        </childnode>
+        <childnode refid="13" relation="usage">
+          <edgelabel>item_ids_requested_from_peer</edgelabel>
+        </childnode>
+        <childnode refid="14" relation="usage">
+          <edgelabel>last_block_delegate_has_seen</edgelabel>
+        </childnode>
+        <childnode refid="15" relation="usage">
+          <edgelabel>last_block_time_delegate_has_seen</edgelabel>
+        </childnode>
+        <childnode refid="16" relation="usage">
+          <edgelabel>accept_or_connect_task_done</edgelabel>
         </childnode>
       </node>
-      <node id="14">
+      <node id="13">
+        <label>fc::optional&lt; boost::tuple&lt; std::vector&lt; fc::ripemd160 &gt;, fc::time_point &gt; &gt;</label>
+      </node>
+      <node id="12">
         <label>fc::optional&lt; fc::ip::endpoint &gt;</label>
         <link refid="classfc_1_1optional"/>
       </node>
+      <node id="9">
+        <label>fc::optional&lt; fc::time_point_sec &gt;</label>
+        <link refid="classfc_1_1optional"/>
+      </node>
+      <node id="8">
+        <label>fc::optional&lt; std::string &gt;</label>
+        <link refid="classfc_1_1optional"/>
+      </node>
+      <node id="10">
+        <label>fc::optional&lt; uint32_t &gt;</label>
+        <link refid="classfc_1_1optional"/>
+      </node>
+      <node id="3">
+        <label>std::enable_shared_from_this&lt; peer_connection &gt;</label>
+      </node>
+      <node id="7">
+        <label>string</label>
+      </node>
     </collaborationgraph>
-    <location file="libraries/net/include/graphene/net/peer_connection.hpp" line="60" column="1" bodyfile="libraries/net/include/graphene/net/peer_connection.hpp" bodystart="58" bodyend="331"/>
+    <location file="libraries/net/include/graphene/net/peer_connection.hpp" line="58" column="5" bodyfile="libraries/net/include/graphene/net/peer_connection.hpp" bodystart="60" bodyend="331"/>
     <listofallmembers>
       <member refid="classgraphene_1_1net_1_1peer__connection_1ac2c1f52c490e29af2812ba3f7a961a0f" prot="private" virt="non-virtual"><scope>graphene::net::peer_connection</scope><name>_currently_handling_message</name></member>
       <member refid="classgraphene_1_1net_1_1peer__connection_1a959cc588ef786b5b5b24e6c187fd21b0" prot="private" virt="non-virtual"><scope>graphene::net::peer_connection</scope><name>_message_connection</name></member>

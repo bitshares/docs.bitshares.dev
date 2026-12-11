@@ -1,16 +1,17 @@
 <?xml version='1.0' encoding='UTF-8' standalone='no'?>
-<doxygen xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="compound.xsd" version="1.8.17">
+<doxygen xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="compound.xsd" version="1.9.8" xml:lang="en-US">
   <compounddef id="structgraphene_1_1protocol_1_1proposal__create__operation" kind="struct" language="C++" prot="public">
     <compoundname>graphene::protocol::proposal_create_operation</compoundname>
     <basecompoundref refid="structgraphene_1_1protocol_1_1base__operation" prot="public" virt="non-virtual">graphene::protocol::base_operation</basecompoundref>
     <includes refid="proposal_8hpp" local="no">proposal.hpp</includes>
     <innerclass refid="structgraphene_1_1protocol_1_1proposal__create__operation_1_1fee__params__t" prot="public">graphene::protocol::proposal_create_operation::fee_params_t</innerclass>
-      <sectiondef kind="public-attrib">
+    <sectiondef kind="public-attrib">
       <memberdef kind="variable" id="structgraphene_1_1protocol_1_1proposal__create__operation_1af97c84e7d2f9bdcc0d631e3122c169f3" prot="public" static="no" mutable="no">
         <type><ref refid="structgraphene_1_1protocol_1_1asset" kindref="compound">asset</ref></type>
         <definition>asset graphene::protocol::proposal_create_operation::fee</definition>
         <argsstring></argsstring>
         <name>fee</name>
+        <qualifiedname>graphene::protocol::proposal_create_operation::fee</qualifiedname>
         <briefdescription>
         </briefdescription>
         <detaileddescription>
@@ -24,6 +25,7 @@
         <definition>account_id_type graphene::protocol::proposal_create_operation::fee_paying_account</definition>
         <argsstring></argsstring>
         <name>fee_paying_account</name>
+        <qualifiedname>graphene::protocol::proposal_create_operation::fee_paying_account</qualifiedname>
         <briefdescription>
         </briefdescription>
         <detaileddescription>
@@ -37,6 +39,7 @@
         <definition>vector&lt;op_wrapper&gt; graphene::protocol::proposal_create_operation::proposed_ops</definition>
         <argsstring></argsstring>
         <name>proposed_ops</name>
+        <qualifiedname>graphene::protocol::proposal_create_operation::proposed_ops</qualifiedname>
         <briefdescription>
         </briefdescription>
         <detaileddescription>
@@ -50,6 +53,7 @@
         <definition>time_point_sec graphene::protocol::proposal_create_operation::expiration_time</definition>
         <argsstring></argsstring>
         <name>expiration_time</name>
+        <qualifiedname>graphene::protocol::proposal_create_operation::expiration_time</qualifiedname>
         <briefdescription>
         </briefdescription>
         <detaileddescription>
@@ -63,6 +67,7 @@
         <definition>optional&lt;uint32_t&gt; graphene::protocol::proposal_create_operation::review_period_seconds</definition>
         <argsstring></argsstring>
         <name>review_period_seconds</name>
+        <qualifiedname>graphene::protocol::proposal_create_operation::review_period_seconds</qualifiedname>
         <briefdescription>
         </briefdescription>
         <detaileddescription>
@@ -76,6 +81,7 @@
         <definition>extensions_type graphene::protocol::proposal_create_operation::extensions</definition>
         <argsstring></argsstring>
         <name>extensions</name>
+        <qualifiedname>graphene::protocol::proposal_create_operation::extensions</qualifiedname>
         <briefdescription>
         </briefdescription>
         <detaileddescription>
@@ -84,13 +90,14 @@
         </inbodydescription>
         <location file="libraries/protocol/include/graphene/protocol/proposal.hpp" line="82" column="27" bodyfile="libraries/protocol/include/graphene/protocol/proposal.hpp" bodystart="82" bodyend="-1"/>
       </memberdef>
-      </sectiondef>
-      <sectiondef kind="public-static-func">
+    </sectiondef>
+    <sectiondef kind="public-static-func">
       <memberdef kind="function" id="structgraphene_1_1protocol_1_1proposal__create__operation_1a90d9894dffb1c5f83984e993772df134" prot="public" static="yes" const="no" explicit="no" inline="no" virt="non-virtual">
         <type><ref refid="structgraphene_1_1protocol_1_1proposal__create__operation" kindref="compound">proposal_create_operation</ref></type>
         <definition>proposal_create_operation graphene::protocol::proposal_create_operation::committee_proposal</definition>
         <argsstring>(const chain_parameters &amp;param, fc::time_point_sec head_block_time)</argsstring>
         <name>committee_proposal</name>
+        <qualifiedname>graphene::protocol::proposal_create_operation::committee_proposal</qualifiedname>
         <param>
           <type>const <ref refid="structgraphene_1_1protocol_1_1chain__parameters" kindref="compound">chain_parameters</ref> &amp;</type>
           <declname>param</declname>
@@ -108,13 +115,14 @@
         </inbodydescription>
         <location file="libraries/protocol/include/graphene/protocol/proposal.hpp" line="94" column="41" bodyfile="libraries/protocol/proposal.cpp" bodystart="31" bodyend="38"/>
       </memberdef>
-      </sectiondef>
-      <sectiondef kind="public-func">
+    </sectiondef>
+    <sectiondef kind="public-func">
       <memberdef kind="function" id="structgraphene_1_1protocol_1_1proposal__create__operation_1a8e4d49d2a9cc8e5ef7cd4fcc8b4cdbc0" prot="public" static="no" const="yes" explicit="no" inline="yes" virt="non-virtual">
         <type>account_id_type</type>
         <definition>account_id_type graphene::protocol::proposal_create_operation::fee_payer</definition>
         <argsstring>() const</argsstring>
         <name>fee_payer</name>
+        <qualifiedname>graphene::protocol::proposal_create_operation::fee_payer</qualifiedname>
         <briefdescription>
         </briefdescription>
         <detaileddescription>
@@ -128,6 +136,7 @@
         <definition>void graphene::protocol::proposal_create_operation::validate</definition>
         <argsstring>() const</argsstring>
         <name>validate</name>
+        <qualifiedname>graphene::protocol::proposal_create_operation::validate</qualifiedname>
         <reimplements refid="structgraphene_1_1protocol_1_1base__operation_1a23d617a6fa0921d3f5b51dd5167e7a29">validate</reimplements>
         <briefdescription>
         </briefdescription>
@@ -142,6 +151,7 @@
         <definition>share_type graphene::protocol::proposal_create_operation::calculate_fee</definition>
         <argsstring>(const fee_params_t &amp;k) const</argsstring>
         <name>calculate_fee</name>
+        <qualifiedname>graphene::protocol::proposal_create_operation::calculate_fee</qualifiedname>
         <param>
           <type>const <ref refid="structgraphene_1_1protocol_1_1proposal__create__operation_1_1fee__params__t" kindref="compound">fee_params_t</ref> &amp;</type>
           <declname>k</declname>
@@ -154,7 +164,7 @@
         </inbodydescription>
         <location file="libraries/protocol/include/graphene/protocol/proposal.hpp" line="98" column="24" bodyfile="libraries/protocol/proposal.cpp" bodystart="46" bodyend="49"/>
       </memberdef>
-      </sectiondef>
+    </sectiondef>
     <briefdescription>
 <para>The <ref refid="structgraphene_1_1protocol_1_1proposal__create__operation" kindref="compound">proposal_create_operation</ref> creates a transaction proposal, for use in multi-sig scenarios. </para>
     </briefdescription>
@@ -162,31 +172,39 @@
 <para>Creates a transaction proposal. The operations which compose the transaction are listed in order in proposed_ops, and expiration_time specifies the time by which the proposal must be accepted or it will fail permanently. The expiration_time cannot be farther in the future than the maximum expiration time set in the global properties object. </para>
     </detaileddescription>
     <inheritancegraph>
+      <node id="2">
+        <label>graphene::protocol::base_operation</label>
+        <link refid="structgraphene_1_1protocol_1_1base__operation"/>
+      </node>
       <node id="1">
         <label>graphene::protocol::proposal_create_operation</label>
         <link refid="structgraphene_1_1protocol_1_1proposal__create__operation"/>
         <childnode refid="2" relation="public-inheritance">
         </childnode>
       </node>
+    </inheritancegraph>
+    <collaborationgraph>
+      <node id="5">
+        <label>fc::safe_base&lt; T, &gt;</label>
+        <link refid="structfc_1_1safe__base"/>
+      </node>
+      <node id="8">
+        <label>fc::time_point_sec</label>
+        <link refid="classfc_1_1time__point__sec"/>
+      </node>
+      <node id="6">
+        <label>account_id_type</label>
+      </node>
+      <node id="3">
+        <label>graphene::protocol::asset</label>
+        <link refid="structgraphene_1_1protocol_1_1asset"/>
+        <childnode refid="4" relation="usage">
+          <edgelabel>amount</edgelabel>
+        </childnode>
+      </node>
       <node id="2">
         <label>graphene::protocol::base_operation</label>
         <link refid="structgraphene_1_1protocol_1_1base__operation"/>
-      </node>
-    </inheritancegraph>
-    <collaborationgraph>
-      <node id="3">
-        <label>vector&lt; graphene::protocol::op_wrapper &gt;</label>
-      </node>
-      <node id="7">
-        <label>fc::optional&lt; uint32_t &gt;</label>
-        <link refid="classfc_1_1optional"/>
-      </node>
-      <node id="6">
-        <label>fc::safe_base&lt; int64_t &gt;</label>
-        <link refid="structfc_1_1safe__base"/>
-      </node>
-      <node id="9">
-        <label>account_id_type</label>
       </node>
       <node id="1">
         <label>graphene::protocol::proposal_create_operation</label>
@@ -194,44 +212,36 @@
         <childnode refid="2" relation="public-inheritance">
         </childnode>
         <childnode refid="3" relation="usage">
-          <edgelabel>proposed_ops</edgelabel>
-        </childnode>
-        <childnode refid="4" relation="usage">
           <edgelabel>fee</edgelabel>
         </childnode>
+        <childnode refid="6" relation="usage">
+          <edgelabel>fee_paying_account</edgelabel>
+        </childnode>
         <childnode refid="7" relation="usage">
-          <edgelabel>review_period_seconds</edgelabel>
+          <edgelabel>proposed_ops</edgelabel>
         </childnode>
         <childnode refid="8" relation="usage">
           <edgelabel>expiration_time</edgelabel>
         </childnode>
         <childnode refid="9" relation="usage">
-          <edgelabel>fee_paying_account</edgelabel>
+          <edgelabel>review_period_seconds</edgelabel>
         </childnode>
       </node>
-      <node id="5">
-        <label>fc::safe&lt; int64_t &gt;</label>
-        <link refid="structfc_1_1safe"/>
-        <childnode refid="6" relation="public-inheritance">
-        </childnode>
-      </node>
-      <node id="8">
-        <label>fc::time_point_sec</label>
-        <link refid="classfc_1_1time__point__sec"/>
-      </node>
-      <node id="2">
-        <label>graphene::protocol::base_operation</label>
-        <link refid="structgraphene_1_1protocol_1_1base__operation"/>
+      <node id="9">
+        <label>fc::optional&lt; uint32_t &gt;</label>
+        <link refid="classfc_1_1optional"/>
       </node>
       <node id="4">
-        <label>graphene::protocol::asset</label>
-        <link refid="structgraphene_1_1protocol_1_1asset"/>
-        <childnode refid="5" relation="usage">
-          <edgelabel>amount</edgelabel>
+        <label>fc::safe&lt; int64_t &gt;</label>
+        <link refid="structfc_1_1safe"/>
+        <childnode refid="5" relation="public-inheritance">
         </childnode>
       </node>
+      <node id="7">
+        <label>vector&lt; graphene::protocol::op_wrapper &gt;</label>
+      </node>
     </collaborationgraph>
-    <location file="libraries/protocol/include/graphene/protocol/proposal.hpp" line="71" column="1" bodyfile="libraries/protocol/include/graphene/protocol/proposal.hpp" bodystart="70" bodyend="99"/>
+    <location file="libraries/protocol/include/graphene/protocol/proposal.hpp" line="70" column="4" bodyfile="libraries/protocol/include/graphene/protocol/proposal.hpp" bodystart="71" bodyend="99"/>
     <listofallmembers>
       <member refid="structgraphene_1_1protocol_1_1base__operation_1aaccb0fa71ee529cf62324baaa99988fe" prot="public" virt="non-virtual"><scope>graphene::protocol::proposal_create_operation</scope><name>calculate_data_fee</name></member>
       <member refid="structgraphene_1_1protocol_1_1proposal__create__operation_1a38206b39a6e827005f4c5d39bfcf8a2a" prot="public" virt="non-virtual"><scope>graphene::protocol::proposal_create_operation</scope><name>calculate_fee</name></member>

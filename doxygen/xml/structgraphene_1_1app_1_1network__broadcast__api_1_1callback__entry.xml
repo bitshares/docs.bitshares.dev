@@ -1,0 +1,93 @@
+<?xml version='1.0' encoding='UTF-8' standalone='no'?>
+<doxygen xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="compound.xsd" version="1.9.8" xml:lang="en-US">
+  <compounddef id="structgraphene_1_1app_1_1network__broadcast__api_1_1callback__entry" kind="struct" language="C++" prot="private">
+    <compoundname>graphene::app::network_broadcast_api::callback_entry</compoundname>
+    <sectiondef kind="public-attrib">
+      <memberdef kind="variable" id="structgraphene_1_1app_1_1network__broadcast__api_1_1callback__entry_1ad4513829df0ddf3699fc0f38d3614c39" prot="public" static="no" mutable="no">
+        <type>uint64_t</type>
+        <definition>uint64_t graphene::app::network_broadcast_api::callback_entry::ticket</definition>
+        <argsstring></argsstring>
+        <name>ticket</name>
+        <qualifiedname>graphene::app::network_broadcast_api::callback_entry::ticket</qualifiedname>
+        <initializer>= 0</initializer>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="libraries/app/include/graphene/app/api.hpp" line="416" column="47" bodyfile="libraries/app/include/graphene/app/api.hpp" bodystart="416" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="variable" id="structgraphene_1_1app_1_1network__broadcast__api_1_1callback__entry_1a505a8350b141a0bea202b0219f4b9a10" prot="public" static="no" mutable="no">
+        <type><ref refid="classgraphene_1_1app_1_1network__broadcast__api_1a75f5f3c8bc1e93b75cf3c8260be9b976" kindref="member">confirmation_callback</ref></type>
+        <definition>confirmation_callback graphene::app::network_broadcast_api::callback_entry::on_confirm</definition>
+        <argsstring></argsstring>
+        <name>on_confirm</name>
+        <qualifiedname>graphene::app::network_broadcast_api::callback_entry::on_confirm</qualifiedname>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="libraries/app/include/graphene/app/api.hpp" line="417" column="47" bodyfile="libraries/app/include/graphene/app/api.hpp" bodystart="417" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="variable" id="structgraphene_1_1app_1_1network__broadcast__api_1_1callback__entry_1a5fd132cd93eb5de5f96eb17688879a85" prot="public" static="no" mutable="no">
+        <type><ref refid="classfc_1_1promise" kindref="compound">fc::promise</ref>&lt; <ref refid="classfc_1_1variant" kindref="compound">variant</ref> &gt;::ptr</type>
+        <definition>fc::promise&lt;variant&gt;::ptr graphene::app::network_broadcast_api::callback_entry::result</definition>
+        <argsstring></argsstring>
+        <name>result</name>
+        <qualifiedname>graphene::app::network_broadcast_api::callback_entry::result</qualifiedname>
+        <briefdescription>
+<para>Set by broadcast_transaction_synchronous so expiration can reject the waiter. </para>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="libraries/app/include/graphene/app/api.hpp" line="419" column="39" bodyfile="libraries/app/include/graphene/app/api.hpp" bodystart="419" bodyend="-1"/>
+      </memberdef>
+    </sectiondef>
+    <briefdescription>
+<para>One waiter for a broadcast transaction. Several may share one transaction id. </para>
+    </briefdescription>
+    <detaileddescription>
+    </detaileddescription>
+    <collaborationgraph>
+      <node id="3">
+        <label>fc::promise_base</label>
+        <link refid="classfc_1_1promise__base"/>
+        <childnode refid="4" relation="public-inheritance">
+        </childnode>
+      </node>
+      <node id="1">
+        <label>graphene::app::network_broadcast_api::callback_entry</label>
+        <childnode refid="2" relation="usage">
+          <edgelabel>result</edgelabel>
+        </childnode>
+      </node>
+      <node id="5">
+        <label>fc::optional&lt; variant &gt;</label>
+        <link refid="classfc_1_1optional"/>
+      </node>
+      <node id="2">
+        <label>fc::promise&lt; variant &gt;</label>
+        <link refid="classfc_1_1promise"/>
+        <childnode refid="3" relation="public-inheritance">
+        </childnode>
+        <childnode refid="5" relation="usage">
+          <edgelabel>result</edgelabel>
+        </childnode>
+      </node>
+      <node id="4">
+        <label>std::enable_shared_from_this&lt; promise_base &gt;</label>
+      </node>
+    </collaborationgraph>
+    <location file="libraries/app/include/graphene/app/api.hpp" line="414" column="10" bodyfile="libraries/app/include/graphene/app/api.hpp" bodystart="415" bodyend="420"/>
+    <listofallmembers>
+      <member refid="structgraphene_1_1app_1_1network__broadcast__api_1_1callback__entry_1a505a8350b141a0bea202b0219f4b9a10" prot="public" virt="non-virtual"><scope>graphene::app::network_broadcast_api::callback_entry</scope><name>on_confirm</name></member>
+      <member refid="structgraphene_1_1app_1_1network__broadcast__api_1_1callback__entry_1a5fd132cd93eb5de5f96eb17688879a85" prot="public" virt="non-virtual"><scope>graphene::app::network_broadcast_api::callback_entry</scope><name>result</name></member>
+      <member refid="structgraphene_1_1app_1_1network__broadcast__api_1_1callback__entry_1ad4513829df0ddf3699fc0f38d3614c39" prot="public" virt="non-virtual"><scope>graphene::app::network_broadcast_api::callback_entry</scope><name>ticket</name></member>
+    </listofallmembers>
+  </compounddef>
+</doxygen>

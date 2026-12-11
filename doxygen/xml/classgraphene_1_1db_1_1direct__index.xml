@@ -1,5 +1,5 @@
 <?xml version='1.0' encoding='UTF-8' standalone='no'?>
-<doxygen xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="compound.xsd" version="1.8.17">
+<doxygen xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="compound.xsd" version="1.9.8" xml:lang="en-US">
   <compounddef id="classgraphene_1_1db_1_1direct__index" kind="class" language="C++" prot="public">
     <compoundname>graphene::db::direct_index</compoundname>
     <basecompoundref refid="classgraphene_1_1db_1_1secondary__index" prot="public" virt="non-virtual">graphene::db::secondary_index</basecompoundref>
@@ -14,12 +14,13 @@
         <defname>chunkbits</defname>
       </param>
     </templateparamlist>
-      <sectiondef kind="private-static-attrib">
+    <sectiondef kind="private-static-attrib">
       <memberdef kind="variable" id="classgraphene_1_1db_1_1direct__index_1a89bb4d560bc0bdcaafffcec3f9227448" prot="private" static="yes" mutable="no">
         <type>const size_t</type>
         <definition>const size_t graphene::db::direct_index&lt; Object, chunkbits &gt;::MAX_HOLE</definition>
         <argsstring></argsstring>
         <name>MAX_HOLE</name>
+        <qualifiedname>graphene::db::direct_index::MAX_HOLE</qualifiedname>
         <initializer>= 100</initializer>
         <briefdescription>
         </briefdescription>
@@ -34,6 +35,7 @@
         <definition>const size_t graphene::db::direct_index&lt; Object, chunkbits &gt;::_mask</definition>
         <argsstring></argsstring>
         <name>_mask</name>
+        <qualifiedname>graphene::db::direct_index::_mask</qualifiedname>
         <initializer>= ((1ULL &lt;&lt; chunkbits) - 1)</initializer>
         <briefdescription>
         </briefdescription>
@@ -43,13 +45,14 @@
         </inbodydescription>
         <location file="libraries/db/include/graphene/db/index.hpp" line="213" column="30" bodyfile="libraries/db/include/graphene/db/index.hpp" bodystart="213" bodyend="-1"/>
       </memberdef>
-      </sectiondef>
-      <sectiondef kind="private-attrib">
+    </sectiondef>
+    <sectiondef kind="private-attrib">
       <memberdef kind="variable" id="classgraphene_1_1db_1_1direct__index_1a388b32b5ec176d03a616c5fee90058d3" prot="private" static="no" mutable="no">
         <type>uint64_t</type>
         <definition>uint64_t graphene::db::direct_index&lt; Object, chunkbits &gt;::next</definition>
         <argsstring></argsstring>
         <name>next</name>
+        <qualifiedname>graphene::db::direct_index::next</qualifiedname>
         <initializer>= 0</initializer>
         <briefdescription>
         </briefdescription>
@@ -64,6 +67,7 @@
         <definition>std::vector&lt; std::vector&lt; const Object* &gt; &gt; graphene::db::direct_index&lt; Object, chunkbits &gt;::content</definition>
         <argsstring></argsstring>
         <name>content</name>
+        <qualifiedname>graphene::db::direct_index::content</qualifiedname>
         <briefdescription>
         </briefdescription>
         <detaileddescription>
@@ -77,6 +81,7 @@
         <definition>std::stack&lt; object_id_type &gt; graphene::db::direct_index&lt; Object, chunkbits &gt;::ids_being_modified</definition>
         <argsstring></argsstring>
         <name>ids_being_modified</name>
+        <qualifiedname>graphene::db::direct_index::ids_being_modified</qualifiedname>
         <briefdescription>
         </briefdescription>
         <detaileddescription>
@@ -85,13 +90,14 @@
         </inbodydescription>
         <location file="libraries/db/include/graphene/db/index.hpp" line="216" column="21" bodyfile="libraries/db/include/graphene/db/index.hpp" bodystart="216" bodyend="-1"/>
       </memberdef>
-      </sectiondef>
-      <sectiondef kind="public-func">
+    </sectiondef>
+    <sectiondef kind="public-func">
       <memberdef kind="function" id="classgraphene_1_1db_1_1direct__index_1a6cfaf5353b896a54c075433dc357e4ae" prot="public" static="no" const="no" explicit="no" inline="yes" virt="non-virtual">
         <type></type>
         <definition>graphene::db::direct_index&lt; Object, chunkbits &gt;::direct_index</definition>
         <argsstring>()</argsstring>
         <name>direct_index</name>
+        <qualifiedname>graphene::db::direct_index::direct_index</qualifiedname>
         <briefdescription>
         </briefdescription>
         <detaileddescription>
@@ -105,6 +111,7 @@
         <definition>void graphene::db::direct_index&lt; Object, chunkbits &gt;::object_inserted</definition>
         <argsstring>(const object &amp;obj) override</argsstring>
         <name>object_inserted</name>
+        <qualifiedname>graphene::db::direct_index::object_inserted</qualifiedname>
         <reimplements refid="classgraphene_1_1db_1_1secondary__index_1a1547c2ff1f51b54cc58fa35c458f0b88">object_inserted</reimplements>
         <param>
           <type>const <ref refid="classgraphene_1_1db_1_1object" kindref="compound">object</ref> &amp;</type>
@@ -123,6 +130,7 @@
         <definition>void graphene::db::direct_index&lt; Object, chunkbits &gt;::object_removed</definition>
         <argsstring>(const object &amp;obj) override</argsstring>
         <name>object_removed</name>
+        <qualifiedname>graphene::db::direct_index::object_removed</qualifiedname>
         <reimplements refid="classgraphene_1_1db_1_1secondary__index_1ab0fb2b00a61cf3c56525bc4c11307493">object_removed</reimplements>
         <param>
           <type>const <ref refid="classgraphene_1_1db_1_1object" kindref="compound">object</ref> &amp;</type>
@@ -141,6 +149,7 @@
         <definition>void graphene::db::direct_index&lt; Object, chunkbits &gt;::about_to_modify</definition>
         <argsstring>(const object &amp;before) override</argsstring>
         <name>about_to_modify</name>
+        <qualifiedname>graphene::db::direct_index::about_to_modify</qualifiedname>
         <reimplements refid="classgraphene_1_1db_1_1secondary__index_1a7818dbe861f44645884766c3b125856d">about_to_modify</reimplements>
         <param>
           <type>const <ref refid="classgraphene_1_1db_1_1object" kindref="compound">object</ref> &amp;</type>
@@ -159,6 +168,7 @@
         <definition>void graphene::db::direct_index&lt; Object, chunkbits &gt;::object_modified</definition>
         <argsstring>(const object &amp;after) override</argsstring>
         <name>object_modified</name>
+        <qualifiedname>graphene::db::direct_index::object_modified</qualifiedname>
         <reimplements refid="classgraphene_1_1db_1_1secondary__index_1a3e21e2a429a0993b9c14052451c6d549">object_modified</reimplements>
         <param>
           <type>const <ref refid="classgraphene_1_1db_1_1object" kindref="compound">object</ref> &amp;</type>
@@ -172,16 +182,17 @@
         </inbodydescription>
         <location file="libraries/db/include/graphene/db/index.hpp" line="272" column="15" bodyfile="libraries/db/include/graphene/db/index.hpp" bodystart="272" bodyend="276"/>
       </memberdef>
-      <memberdef kind="function" id="classgraphene_1_1db_1_1direct__index_1a2155c21dda8838ed66cb8f42485fe99c" prot="public" static="no" const="yes" explicit="no" inline="yes" virt="non-virtual">
+      <memberdef kind="function" id="classgraphene_1_1db_1_1direct__index_1a0d11c44140bd82b35ab21c5e28df70d0" prot="public" static="no" const="yes" explicit="no" inline="yes" virt="non-virtual">
         <templateparamlist>
           <param>
             <type>typename <ref refid="structgraphene_1_1db_1_1object__id" kindref="compound">object_id</ref></type>
           </param>
         </templateparamlist>
         <type>const Object *</type>
-        <definition>const Object* graphene::db::direct_index&lt; Object, chunkbits &gt;::find</definition>
+        <definition>const Object * graphene::db::direct_index&lt; Object, chunkbits &gt;::find</definition>
         <argsstring>(const object_id &amp;id) const</argsstring>
         <name>find</name>
+        <qualifiedname>graphene::db::direct_index::find</qualifiedname>
         <param>
           <type>const <ref refid="structgraphene_1_1db_1_1object__id" kindref="compound">object_id</ref> &amp;</type>
           <declname>id</declname>
@@ -194,16 +205,17 @@
         </inbodydescription>
         <location file="libraries/db/include/graphene/db/index.hpp" line="279" column="23" bodyfile="libraries/db/include/graphene/db/index.hpp" bodystart="279" bodyend="285"/>
       </memberdef>
-      <memberdef kind="function" id="classgraphene_1_1db_1_1direct__index_1a30fd3ff5cd1c25123766dc2577ef4cc1" prot="public" static="no" const="yes" explicit="no" inline="yes" virt="non-virtual">
+      <memberdef kind="function" id="classgraphene_1_1db_1_1direct__index_1a6d2d71a19f22a463c4c4d2470ffcca8a" prot="public" static="no" const="yes" explicit="no" inline="yes" virt="non-virtual">
         <templateparamlist>
           <param>
             <type>typename <ref refid="structgraphene_1_1db_1_1object__id" kindref="compound">object_id</ref></type>
           </param>
         </templateparamlist>
         <type>const Object &amp;</type>
-        <definition>const Object&amp; graphene::db::direct_index&lt; Object, chunkbits &gt;::get</definition>
+        <definition>const Object &amp; graphene::db::direct_index&lt; Object, chunkbits &gt;::get</definition>
         <argsstring>(const object_id &amp;id) const</argsstring>
         <name>get</name>
+        <qualifiedname>graphene::db::direct_index::get</qualifiedname>
         <param>
           <type>const <ref refid="structgraphene_1_1db_1_1object__id" kindref="compound">object_id</ref> &amp;</type>
           <declname>id</declname>
@@ -216,11 +228,12 @@
         </inbodydescription>
         <location file="libraries/db/include/graphene/db/index.hpp" line="288" column="23" bodyfile="libraries/db/include/graphene/db/index.hpp" bodystart="288" bodyend="293"/>
       </memberdef>
-      <memberdef kind="function" id="classgraphene_1_1db_1_1direct__index_1a19fbf612d0854fccff5efa6ad2e1f71c" prot="public" static="no" const="yes" explicit="no" inline="yes" virt="non-virtual">
+      <memberdef kind="function" id="classgraphene_1_1db_1_1direct__index_1a2bae44d8befb56dbc059481633db4fb7" prot="public" static="no" const="yes" explicit="no" inline="yes" virt="non-virtual">
         <type>const Object *</type>
-        <definition>const Object* graphene::db::direct_index&lt; Object, chunkbits &gt;::find</definition>
+        <definition>const Object * graphene::db::direct_index&lt; Object, chunkbits &gt;::find</definition>
         <argsstring>(const object_id_type &amp;id) const</argsstring>
         <name>find</name>
+        <qualifiedname>graphene::db::direct_index::find</qualifiedname>
         <param>
           <type>const <ref refid="structgraphene_1_1db_1_1object__id__type" kindref="compound">object_id_type</ref> &amp;</type>
           <declname>id</declname>
@@ -233,7 +246,7 @@
         </inbodydescription>
         <location file="libraries/db/include/graphene/db/index.hpp" line="295" column="23" bodyfile="libraries/db/include/graphene/db/index.hpp" bodystart="295" bodyend="301"/>
       </memberdef>
-      </sectiondef>
+    </sectiondef>
     <briefdescription>
 <para>A secondary index that tracks objects in vectors indexed by object id. It is meant for fully (or almost fully) populated indexes only (will fail when loading an <ref refid="classgraphene_1_1db_1_1object__database" kindref="compound">object_database</ref> with large gaps). </para>
     </briefdescription>
@@ -264,15 +277,15 @@
         <link refid="classgraphene_1_1db_1_1secondary__index"/>
       </node>
     </collaborationgraph>
-    <location file="libraries/db/include/graphene/db/index.hpp" line="208" column="1" bodyfile="libraries/db/include/graphene/db/index.hpp" bodystart="207" bodyend="302"/>
+    <location file="libraries/db/include/graphene/db/index.hpp" line="207" column="4" bodyfile="libraries/db/include/graphene/db/index.hpp" bodystart="208" bodyend="302"/>
     <listofallmembers>
       <member refid="classgraphene_1_1db_1_1direct__index_1aeaf026fb847f1af232473294414c5ce5" prot="private" virt="non-virtual"><scope>graphene::db::direct_index</scope><name>_mask</name></member>
       <member refid="classgraphene_1_1db_1_1direct__index_1a161584634658231069f2c501b43674ca" prot="public" virt="virtual"><scope>graphene::db::direct_index</scope><name>about_to_modify</name></member>
       <member refid="classgraphene_1_1db_1_1direct__index_1aaef9d68d825e8ecac7b850e573c92644" prot="private" virt="non-virtual"><scope>graphene::db::direct_index</scope><name>content</name></member>
       <member refid="classgraphene_1_1db_1_1direct__index_1a6cfaf5353b896a54c075433dc357e4ae" prot="public" virt="non-virtual"><scope>graphene::db::direct_index</scope><name>direct_index</name></member>
-      <member refid="classgraphene_1_1db_1_1direct__index_1a2155c21dda8838ed66cb8f42485fe99c" prot="public" virt="non-virtual"><scope>graphene::db::direct_index</scope><name>find</name></member>
-      <member refid="classgraphene_1_1db_1_1direct__index_1a19fbf612d0854fccff5efa6ad2e1f71c" prot="public" virt="non-virtual"><scope>graphene::db::direct_index</scope><name>find</name></member>
-      <member refid="classgraphene_1_1db_1_1direct__index_1a30fd3ff5cd1c25123766dc2577ef4cc1" prot="public" virt="non-virtual"><scope>graphene::db::direct_index</scope><name>get</name></member>
+      <member refid="classgraphene_1_1db_1_1direct__index_1a0d11c44140bd82b35ab21c5e28df70d0" prot="public" virt="non-virtual"><scope>graphene::db::direct_index</scope><name>find</name></member>
+      <member refid="classgraphene_1_1db_1_1direct__index_1a2bae44d8befb56dbc059481633db4fb7" prot="public" virt="non-virtual"><scope>graphene::db::direct_index</scope><name>find</name></member>
+      <member refid="classgraphene_1_1db_1_1direct__index_1a6d2d71a19f22a463c4c4d2470ffcca8a" prot="public" virt="non-virtual"><scope>graphene::db::direct_index</scope><name>get</name></member>
       <member refid="classgraphene_1_1db_1_1direct__index_1aaa06c24c669ef0261946d17b1905c834" prot="private" virt="non-virtual"><scope>graphene::db::direct_index</scope><name>ids_being_modified</name></member>
       <member refid="classgraphene_1_1db_1_1direct__index_1a89bb4d560bc0bdcaafffcec3f9227448" prot="private" virt="non-virtual"><scope>graphene::db::direct_index</scope><name>MAX_HOLE</name></member>
       <member refid="classgraphene_1_1db_1_1direct__index_1a388b32b5ec176d03a616c5fee90058d3" prot="private" virt="non-virtual"><scope>graphene::db::direct_index</scope><name>next</name></member>

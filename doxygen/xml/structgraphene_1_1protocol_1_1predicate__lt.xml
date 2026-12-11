@@ -1,5 +1,5 @@
 <?xml version='1.0' encoding='UTF-8' standalone='no'?>
-<doxygen xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="compound.xsd" version="1.8.17">
+<doxygen xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="compound.xsd" version="1.9.8" xml:lang="en-US">
   <compounddef id="structgraphene_1_1protocol_1_1predicate__lt" kind="struct" language="C++" prot="public">
     <compoundname>graphene::protocol::predicate_lt</compoundname>
     <basecompoundref refid="structgraphene_1_1protocol_1_1predicate__compare" prot="public" virt="non-virtual">graphene::protocol::predicate_compare&lt; Field, Argument &gt;</basecompoundref>
@@ -12,12 +12,13 @@
         <type>typename Argument</type>
       </param>
     </templateparamlist>
-      <sectiondef kind="public-type">
+    <sectiondef kind="public-type">
       <memberdef kind="typedef" id="structgraphene_1_1protocol_1_1predicate__lt_1a928c202289e6c57da7b6c4a44a348a61" prot="public" static="no">
         <type><ref refid="structgraphene_1_1protocol_1_1predicate__compare" kindref="compound">predicate_compare</ref>&lt; Field, Argument &gt;</type>
         <definition>using graphene::protocol::predicate_lt&lt; Field, Argument &gt;::base =  predicate_compare&lt;Field, Argument&gt;</definition>
         <argsstring></argsstring>
         <name>base</name>
+        <qualifiedname>graphene::protocol::predicate_lt::base</qualifiedname>
         <briefdescription>
         </briefdescription>
         <detaileddescription>
@@ -26,13 +27,14 @@
         </inbodydescription>
         <location file="libraries/protocol/custom_authorities/restriction_predicate.hxx" line="225" column="4" bodyfile="libraries/protocol/custom_authorities/restriction_predicate.hxx" bodystart="225" bodyend="-1"/>
       </memberdef>
-      </sectiondef>
-      <sectiondef kind="public-func">
+    </sectiondef>
+    <sectiondef kind="public-func">
       <memberdef kind="function" id="structgraphene_1_1protocol_1_1predicate__lt_1acb005ed7c94d2a27485aac9f36c54b09" prot="public" static="no" constexpr="yes" const="yes" explicit="no" inline="yes" virt="non-virtual">
         <type>constexpr bool</type>
         <definition>constexpr bool graphene::protocol::predicate_lt&lt; Field, Argument &gt;::operator()</definition>
         <argsstring>(const Field &amp;f, const Argument &amp;a) const</argsstring>
         <name>operator()</name>
+        <qualifiedname>graphene::protocol::predicate_lt::operator()</qualifiedname>
         <param>
           <type>const Field &amp;</type>
           <declname>f</declname>
@@ -49,21 +51,21 @@
         </inbodydescription>
         <location file="libraries/protocol/custom_authorities/restriction_predicate.hxx" line="226" column="19" bodyfile="libraries/protocol/custom_authorities/restriction_predicate.hxx" bodystart="226" bodyend="226"/>
       </memberdef>
-      </sectiondef>
+    </sectiondef>
     <briefdescription>
     </briefdescription>
     <detaileddescription>
     </detaileddescription>
     <inheritancegraph>
+      <node id="3">
+        <label>graphene::protocol::predicate_invalid&lt; A, B &gt;</label>
+        <link refid="structgraphene_1_1protocol_1_1predicate__invalid"/>
+      </node>
       <node id="1">
         <label>graphene::protocol::predicate_lt&lt; Field, Argument &gt;</label>
         <link refid="structgraphene_1_1protocol_1_1predicate__lt"/>
         <childnode refid="2" relation="public-inheritance">
         </childnode>
-      </node>
-      <node id="3">
-        <label>graphene::protocol::predicate_invalid&lt; Field, Argument &gt;</label>
-        <link refid="structgraphene_1_1protocol_1_1predicate__invalid"/>
       </node>
       <node id="2">
         <label>graphene::protocol::predicate_compare&lt; Field, Argument &gt;</label>
@@ -73,15 +75,15 @@
       </node>
     </inheritancegraph>
     <collaborationgraph>
+      <node id="3">
+        <label>graphene::protocol::predicate_invalid&lt; A, B &gt;</label>
+        <link refid="structgraphene_1_1protocol_1_1predicate__invalid"/>
+      </node>
       <node id="1">
         <label>graphene::protocol::predicate_lt&lt; Field, Argument &gt;</label>
         <link refid="structgraphene_1_1protocol_1_1predicate__lt"/>
         <childnode refid="2" relation="public-inheritance">
         </childnode>
-      </node>
-      <node id="3">
-        <label>graphene::protocol::predicate_invalid&lt; Field, Argument &gt;</label>
-        <link refid="structgraphene_1_1protocol_1_1predicate__invalid"/>
       </node>
       <node id="2">
         <label>graphene::protocol::predicate_compare&lt; Field, Argument &gt;</label>
@@ -90,12 +92,13 @@
         </childnode>
       </node>
     </collaborationgraph>
-    <location file="libraries/protocol/custom_authorities/restriction_predicate.hxx" line="224" column="52" bodyfile="libraries/protocol/custom_authorities/restriction_predicate.hxx" bodystart="224" bodyend="227"/>
+    <location file="libraries/protocol/custom_authorities/restriction_predicate.hxx" line="224" column="13" bodyfile="libraries/protocol/custom_authorities/restriction_predicate.hxx" bodystart="224" bodyend="227"/>
     <listofallmembers>
       <member refid="structgraphene_1_1protocol_1_1predicate__lt_1a928c202289e6c57da7b6c4a44a348a61" prot="public" virt="non-virtual"><scope>graphene::protocol::predicate_lt</scope><name>base</name></member>
       <member refid="structgraphene_1_1protocol_1_1predicate__lt_1acb005ed7c94d2a27485aac9f36c54b09" prot="public" virt="non-virtual"><scope>graphene::protocol::predicate_lt</scope><name>operator()</name></member>
+      <member refid="structgraphene_1_1protocol_1_1predicate__invalid_1a4e6e8d1fe6da36dcd34b75312318c35e" prot="public" virt="non-virtual" ambiguityscope="predicate_compare&lt; Field, Argument &gt;::"><scope>graphene::protocol::predicate_lt</scope><name>operator()</name></member>
       <member refid="structgraphene_1_1protocol_1_1predicate__invalid_1ab93fc74601f7eab21fb9cc0a10b69014" prot="public" virt="non-virtual"><scope>graphene::protocol::predicate_lt</scope><name>predicate_invalid</name></member>
-      <member refid="structgraphene_1_1protocol_1_1predicate__invalid_1a372e87e1c8fa0f2d6343e7a1561ba039" prot="public" virt="non-virtual"><scope>graphene::protocol::predicate_lt</scope><name>valid</name></member>
+      <member refid="structgraphene_1_1protocol_1_1predicate__invalid_1a8286fe372c0741e853098abd64535f23" prot="public" virt="non-virtual"><scope>graphene::protocol::predicate_lt</scope><name>valid</name></member>
     </listofallmembers>
   </compounddef>
 </doxygen>

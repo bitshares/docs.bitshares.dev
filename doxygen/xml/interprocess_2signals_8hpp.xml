@@ -1,16 +1,10 @@
 <?xml version='1.0' encoding='UTF-8' standalone='no'?>
-<doxygen xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="compound.xsd" version="1.8.17">
+<doxygen xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="compound.xsd" version="1.9.8" xml:lang="en-US">
   <compounddef id="interprocess_2signals_8hpp" kind="file" language="C++">
     <compoundname>signals.hpp</compoundname>
     <includes local="no">functional</includes>
     <includes local="no">boost/asio/signal_set.hpp</includes>
     <incdepgraph>
-      <node id="2">
-        <label>functional</label>
-      </node>
-      <node id="3">
-        <label>boost/asio/signal_set.hpp</label>
-      </node>
       <node id="1">
         <label>libraries/fc/include/fc/interprocess/signals.hpp</label>
         <link refid="interprocess_2signals_8hpp"/>
@@ -18,6 +12,12 @@
         </childnode>
         <childnode refid="3" relation="include">
         </childnode>
+      </node>
+      <node id="3">
+        <label>boost/asio/signal_set.hpp</label>
+      </node>
+      <node id="2">
+        <label>functional</label>
       </node>
     </incdepgraph>
     <innernamespace refid="namespacefc">fc</innernamespace>

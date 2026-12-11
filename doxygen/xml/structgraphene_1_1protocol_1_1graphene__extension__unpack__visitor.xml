@@ -1,5 +1,5 @@
 <?xml version='1.0' encoding='UTF-8' standalone='no'?>
-<doxygen xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="compound.xsd" version="1.8.17">
+<doxygen xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="compound.xsd" version="1.9.8" xml:lang="en-US">
   <compounddef id="structgraphene_1_1protocol_1_1graphene__extension__unpack__visitor" kind="struct" language="C++" prot="public">
     <compoundname>graphene::protocol::graphene_extension_unpack_visitor</compoundname>
     <includes refid="ext_8hpp" local="no">ext.hpp</includes>
@@ -11,12 +11,13 @@
         <type>typename T</type>
       </param>
     </templateparamlist>
-      <sectiondef kind="public-attrib">
+    <sectiondef kind="public-attrib">
       <memberdef kind="variable" id="structgraphene_1_1protocol_1_1graphene__extension__unpack__visitor_1a31bf1fa4d8c6fdef1d25e5755e679225" prot="public" static="no" mutable="yes">
         <type>uint32_t</type>
         <definition>uint32_t graphene::protocol::graphene_extension_unpack_visitor&lt; Stream, T &gt;::which</definition>
         <argsstring></argsstring>
         <name>which</name>
+        <qualifiedname>graphene::protocol::graphene_extension_unpack_visitor::which</qualifiedname>
         <initializer>= 0</initializer>
         <briefdescription>
         </briefdescription>
@@ -31,6 +32,7 @@
         <definition>uint32_t graphene::protocol::graphene_extension_unpack_visitor&lt; Stream, T &gt;::next_which</definition>
         <argsstring></argsstring>
         <name>next_which</name>
+        <qualifiedname>graphene::protocol::graphene_extension_unpack_visitor::next_which</qualifiedname>
         <initializer>= 0</initializer>
         <briefdescription>
         </briefdescription>
@@ -45,6 +47,7 @@
         <definition>uint32_t graphene::protocol::graphene_extension_unpack_visitor&lt; Stream, T &gt;::count_left</definition>
         <argsstring></argsstring>
         <name>count_left</name>
+        <qualifiedname>graphene::protocol::graphene_extension_unpack_visitor::count_left</qualifiedname>
         <initializer>= 0</initializer>
         <briefdescription>
         </briefdescription>
@@ -59,6 +62,7 @@
         <definition>Stream&amp; graphene::protocol::graphene_extension_unpack_visitor&lt; Stream, T &gt;::stream</definition>
         <argsstring></argsstring>
         <name>stream</name>
+        <qualifiedname>graphene::protocol::graphene_extension_unpack_visitor::stream</qualifiedname>
         <briefdescription>
         </briefdescription>
         <detaileddescription>
@@ -72,6 +76,7 @@
         <definition>T&amp; graphene::protocol::graphene_extension_unpack_visitor&lt; Stream, T &gt;::value</definition>
         <argsstring></argsstring>
         <name>value</name>
+        <qualifiedname>graphene::protocol::graphene_extension_unpack_visitor::value</qualifiedname>
         <briefdescription>
         </briefdescription>
         <detaileddescription>
@@ -85,6 +90,7 @@
         <definition>const uint32_t graphene::protocol::graphene_extension_unpack_visitor&lt; Stream, T &gt;::max_depth</definition>
         <argsstring></argsstring>
         <name>max_depth</name>
+        <qualifiedname>graphene::protocol::graphene_extension_unpack_visitor::max_depth</qualifiedname>
         <briefdescription>
         </briefdescription>
         <detaileddescription>
@@ -93,13 +99,14 @@
         </inbodydescription>
         <location file="libraries/protocol/include/graphene/protocol/ext.hpp" line="130" column="19" bodyfile="libraries/protocol/include/graphene/protocol/ext.hpp" bodystart="130" bodyend="-1"/>
       </memberdef>
-      </sectiondef>
-      <sectiondef kind="public-func">
+    </sectiondef>
+    <sectiondef kind="public-func">
       <memberdef kind="function" id="structgraphene_1_1protocol_1_1graphene__extension__unpack__visitor_1a599745380fb0af813e0fe44f5c96d43a" prot="public" static="no" const="no" explicit="no" inline="yes" virt="non-virtual">
         <type></type>
         <definition>graphene::protocol::graphene_extension_unpack_visitor&lt; Stream, T &gt;::graphene_extension_unpack_visitor</definition>
         <argsstring>(Stream &amp;s, T &amp;v, uint32_t _max_depth)</argsstring>
         <name>graphene_extension_unpack_visitor</name>
+        <qualifiedname>graphene::protocol::graphene_extension_unpack_visitor::graphene_extension_unpack_visitor</qualifiedname>
         <param>
           <type>Stream &amp;</type>
           <declname>s</declname>
@@ -125,6 +132,7 @@
         <definition>void graphene::protocol::graphene_extension_unpack_visitor&lt; Stream, T &gt;::maybe_read_next_which</definition>
         <argsstring>() const</argsstring>
         <name>maybe_read_next_which</name>
+        <qualifiedname>graphene::protocol::graphene_extension_unpack_visitor::maybe_read_next_which</qualifiedname>
         <briefdescription>
         </briefdescription>
         <detaileddescription>
@@ -151,6 +159,7 @@
         <definition>void graphene::protocol::graphene_extension_unpack_visitor&lt; Stream, T &gt;::operator()</definition>
         <argsstring>(const char *name) const</argsstring>
         <name>operator()</name>
+        <qualifiedname>graphene::protocol::graphene_extension_unpack_visitor::operator()</qualifiedname>
         <param>
           <type>const char *</type>
           <declname>name</declname>
@@ -163,12 +172,12 @@
         </inbodydescription>
         <location file="libraries/protocol/include/graphene/protocol/ext.hpp" line="109" column="9" bodyfile="libraries/protocol/include/graphene/protocol/ext.hpp" bodystart="109" bodyend="122"/>
       </memberdef>
-      </sectiondef>
+    </sectiondef>
     <briefdescription>
     </briefdescription>
     <detaileddescription>
     </detaileddescription>
-    <location file="libraries/protocol/include/graphene/protocol/ext.hpp" line="87" column="1" bodyfile="libraries/protocol/include/graphene/protocol/ext.hpp" bodystart="86" bodyend="131"/>
+    <location file="libraries/protocol/include/graphene/protocol/ext.hpp" line="86" column="1" bodyfile="libraries/protocol/include/graphene/protocol/ext.hpp" bodystart="87" bodyend="131"/>
     <listofallmembers>
       <member refid="structgraphene_1_1protocol_1_1graphene__extension__unpack__visitor_1ac18b9e389e09cf224ecfc93f6bb492c2" prot="public" virt="non-virtual"><scope>graphene::protocol::graphene_extension_unpack_visitor</scope><name>count_left</name></member>
       <member refid="structgraphene_1_1protocol_1_1graphene__extension__unpack__visitor_1a599745380fb0af813e0fe44f5c96d43a" prot="public" virt="non-virtual"><scope>graphene::protocol::graphene_extension_unpack_visitor</scope><name>graphene_extension_unpack_visitor</name></member>

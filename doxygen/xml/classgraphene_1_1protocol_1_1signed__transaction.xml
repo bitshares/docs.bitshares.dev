@@ -1,16 +1,17 @@
 <?xml version='1.0' encoding='UTF-8' standalone='no'?>
-<doxygen xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="compound.xsd" version="1.8.17">
+<doxygen xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="compound.xsd" version="1.9.8" xml:lang="en-US">
   <compounddef id="classgraphene_1_1protocol_1_1signed__transaction" kind="class" language="C++" prot="public">
     <compoundname>graphene::protocol::signed_transaction</compoundname>
     <basecompoundref refid="classgraphene_1_1protocol_1_1transaction" prot="public" virt="non-virtual">graphene::protocol::transaction</basecompoundref>
     <derivedcompoundref refid="classgraphene_1_1protocol_1_1precomputable__transaction" prot="public" virt="non-virtual">graphene::protocol::precomputable_transaction</derivedcompoundref>
     <includes refid="transaction_8hpp" local="no">transaction.hpp</includes>
-      <sectiondef kind="public-attrib">
+    <sectiondef kind="public-attrib">
       <memberdef kind="variable" id="classgraphene_1_1protocol_1_1signed__transaction_1a0ead94f9c1deaef5710d072f9da8f75b" prot="public" static="no" mutable="no">
         <type>vector&lt; <ref refid="namespacegraphene_1_1protocol_1ade0535fb9b29fcc7de372c0f1ff5d218" kindref="member">signature_type</ref> &gt;</type>
         <definition>vector&lt;signature_type&gt; graphene::protocol::signed_transaction::signatures</definition>
         <argsstring></argsstring>
         <name>signatures</name>
+        <qualifiedname>graphene::protocol::signed_transaction::signatures</qualifiedname>
         <briefdescription>
         </briefdescription>
         <detaileddescription>
@@ -20,13 +21,14 @@
         </inbodydescription>
         <location file="libraries/protocol/include/graphene/protocol/transaction.hpp" line="217" column="14" bodyfile="libraries/protocol/include/graphene/protocol/transaction.hpp" bodystart="217" bodyend="-1"/>
       </memberdef>
-      </sectiondef>
-      <sectiondef kind="protected-attrib">
+    </sectiondef>
+    <sectiondef kind="protected-attrib">
       <memberdef kind="variable" id="classgraphene_1_1protocol_1_1signed__transaction_1aadfd54dd910b56c969cfbae3a09f4da9" prot="protected" static="no" mutable="yes">
         <type>flat_set&lt; <ref refid="structgraphene_1_1protocol_1_1public__key__type" kindref="compound">public_key_type</ref> &gt;</type>
         <definition>flat_set&lt;public_key_type&gt; graphene::protocol::signed_transaction::_signees</definition>
         <argsstring></argsstring>
         <name>_signees</name>
+        <qualifiedname>graphene::protocol::signed_transaction::_signees</qualifiedname>
         <briefdescription>
         </briefdescription>
         <detaileddescription>
@@ -36,13 +38,14 @@
         </inbodydescription>
         <location file="libraries/protocol/include/graphene/protocol/transaction.hpp" line="226" column="24" bodyfile="libraries/protocol/include/graphene/protocol/transaction.hpp" bodystart="226" bodyend="-1"/>
       </memberdef>
-      </sectiondef>
-      <sectiondef kind="public-func">
+    </sectiondef>
+    <sectiondef kind="public-func">
       <memberdef kind="function" id="classgraphene_1_1protocol_1_1signed__transaction_1a4f868c01c731aed8174809f502de5d9f" prot="public" static="no" const="no" explicit="no" inline="yes" virt="non-virtual">
         <type></type>
         <definition>graphene::protocol::signed_transaction::signed_transaction</definition>
         <argsstring>(const transaction &amp;trx=transaction())</argsstring>
         <name>signed_transaction</name>
+        <qualifiedname>graphene::protocol::signed_transaction::signed_transaction</qualifiedname>
         <param>
           <type>const <ref refid="classgraphene_1_1protocol_1_1transaction" kindref="compound">transaction</ref> &amp;</type>
           <declname>trx</declname>
@@ -61,6 +64,7 @@
         <definition>virtual graphene::protocol::signed_transaction::~signed_transaction</definition>
         <argsstring>()=default</argsstring>
         <name>~signed_transaction</name>
+        <qualifiedname>graphene::protocol::signed_transaction::~signed_transaction</qualifiedname>
         <briefdescription>
         </briefdescription>
         <detaileddescription>
@@ -74,6 +78,7 @@
         <definition>const signature_type &amp; graphene::protocol::signed_transaction::sign</definition>
         <argsstring>(const private_key_type &amp;key, const chain_id_type &amp;chain_id)</argsstring>
         <name>sign</name>
+        <qualifiedname>graphene::protocol::signed_transaction::sign</qualifiedname>
         <param>
           <type>const <ref refid="namespacegraphene_1_1protocol_1a73d07cdf7c96887580ecfab2909ae548" kindref="member">private_key_type</ref> &amp;</type>
           <declname>key</declname>
@@ -96,6 +101,7 @@
         <definition>signature_type graphene::protocol::signed_transaction::sign</definition>
         <argsstring>(const private_key_type &amp;key, const chain_id_type &amp;chain_id) const</argsstring>
         <name>sign</name>
+        <qualifiedname>graphene::protocol::signed_transaction::sign</qualifiedname>
         <param>
           <type>const <ref refid="namespacegraphene_1_1protocol_1a73d07cdf7c96887580ecfab2909ae548" kindref="member">private_key_type</ref> &amp;</type>
           <declname>key</declname>
@@ -118,6 +124,7 @@
         <definition>set&lt; public_key_type &gt; graphene::protocol::signed_transaction::get_required_signatures</definition>
         <argsstring>(const chain_id_type &amp;chain_id, const flat_set&lt; public_key_type &gt; &amp;available_keys, const std::function&lt; const authority *(account_id_type)&gt; &amp;get_active, const std::function&lt; const authority *(account_id_type)&gt; &amp;get_owner, bool allow_non_immediate_owner, bool ignore_custom_operation_required_authorities, uint32_t max_recursion=GRAPHENE_MAX_SIG_CHECK_DEPTH) const</argsstring>
         <name>get_required_signatures</name>
+        <qualifiedname>graphene::protocol::signed_transaction::get_required_signatures</qualifiedname>
         <param>
           <type>const <ref refid="namespacegraphene_1_1protocol_1a56354f39ed89f6a0a13fe90ba8228809" kindref="member">chain_id_type</ref> &amp;</type>
           <declname>chain_id</declname>
@@ -161,6 +168,7 @@
         <definition>void graphene::protocol::signed_transaction::verify_authority</definition>
         <argsstring>(const chain_id_type &amp;chain_id, const std::function&lt; const authority *(account_id_type)&gt; &amp;get_active, const std::function&lt; const authority *(account_id_type)&gt; &amp;get_owner, const custom_authority_lookup &amp;get_custom, bool allow_non_immediate_owner, bool ignore_custom_operation_required_auths, uint32_t max_recursion=GRAPHENE_MAX_SIG_CHECK_DEPTH) const</argsstring>
         <name>verify_authority</name>
+        <qualifiedname>graphene::protocol::signed_transaction::verify_authority</qualifiedname>
         <param>
           <type>const <ref refid="namespacegraphene_1_1protocol_1a56354f39ed89f6a0a13fe90ba8228809" kindref="member">chain_id_type</ref> &amp;</type>
           <declname>chain_id</declname>
@@ -262,6 +270,7 @@
         <definition>set&lt; public_key_type &gt; graphene::protocol::signed_transaction::minimize_required_signatures</definition>
         <argsstring>(const chain_id_type &amp;chain_id, const flat_set&lt; public_key_type &gt; &amp;available_keys, const std::function&lt; const authority *(account_id_type)&gt; &amp;get_active, const std::function&lt; const authority *(account_id_type)&gt; &amp;get_owner, const custom_authority_lookup &amp;get_custom, bool allow_non_immediate_owner, bool ignore_custom_operation_required_auths, uint32_t max_recursion=GRAPHENE_MAX_SIG_CHECK_DEPTH) const</argsstring>
         <name>minimize_required_signatures</name>
+        <qualifiedname>graphene::protocol::signed_transaction::minimize_required_signatures</qualifiedname>
         <param>
           <type>const <ref refid="namespacegraphene_1_1protocol_1a56354f39ed89f6a0a13fe90ba8228809" kindref="member">chain_id_type</ref> &amp;</type>
           <declname>chain_id</declname>
@@ -309,6 +318,7 @@
         <definition>const flat_set&lt; public_key_type &gt; &amp; graphene::protocol::signed_transaction::get_signature_keys</definition>
         <argsstring>(const chain_id_type &amp;chain_id) const</argsstring>
         <name>get_signature_keys</name>
+        <qualifiedname>graphene::protocol::signed_transaction::get_signature_keys</qualifiedname>
         <reimplementedby refid="classgraphene_1_1protocol_1_1precomputable__transaction_1adb185966f6f81112f7ad707931617d85">get_signature_keys</reimplementedby>
         <param>
           <type>const <ref refid="namespacegraphene_1_1protocol_1a56354f39ed89f6a0a13fe90ba8228809" kindref="member">chain_id_type</ref> &amp;</type>
@@ -342,6 +352,7 @@
         <definition>void graphene::protocol::signed_transaction::clear</definition>
         <argsstring>()</argsstring>
         <name>clear</name>
+        <qualifiedname>graphene::protocol::signed_transaction::clear</qualifiedname>
         <briefdescription>
         </briefdescription>
         <detaileddescription>
@@ -356,6 +367,7 @@
         <definition>void graphene::protocol::signed_transaction::clear_signatures</definition>
         <argsstring>()</argsstring>
         <name>clear_signatures</name>
+        <qualifiedname>graphene::protocol::signed_transaction::clear_signatures</qualifiedname>
         <briefdescription>
         </briefdescription>
         <detaileddescription>
@@ -365,7 +377,7 @@
         </inbodydescription>
         <location file="libraries/protocol/include/graphene/protocol/transaction.hpp" line="223" column="12" bodyfile="libraries/protocol/include/graphene/protocol/transaction.hpp" bodystart="223" bodyend="223"/>
       </memberdef>
-      </sectiondef>
+    </sectiondef>
     <briefdescription>
 <para>adds a signature to a transaction </para>
     </briefdescription>
@@ -396,22 +408,16 @@
       </node>
     </inheritancegraph>
     <collaborationgraph>
-      <node id="3">
+      <node id="5">
         <label>fc::ripemd160</label>
         <link refid="classfc_1_1ripemd160"/>
       </node>
-      <node id="7">
-        <label>flat_set&lt; graphene::protocol::public_key_type &gt;</label>
-      </node>
-      <node id="4">
+      <node id="3">
         <label>fc::time_point_sec</label>
         <link refid="classfc_1_1time__point__sec"/>
       </node>
-      <node id="5">
-        <label>vector&lt; fc::static_variant &gt;</label>
-      </node>
-      <node id="6">
-        <label>vector&lt; fc::zero_initialized_array &gt;</label>
+      <node id="7">
+        <label>flat_set&lt; graphene::protocol::public_key_type &gt;</label>
       </node>
       <node id="1">
         <label>graphene::protocol::signed_transaction</label>
@@ -429,17 +435,23 @@
         <label>graphene::protocol::transaction</label>
         <link refid="classgraphene_1_1protocol_1_1transaction"/>
         <childnode refid="3" relation="usage">
-          <edgelabel>_tx_id_buffer</edgelabel>
-        </childnode>
-        <childnode refid="4" relation="usage">
           <edgelabel>expiration</edgelabel>
         </childnode>
-        <childnode refid="5" relation="usage">
+        <childnode refid="4" relation="usage">
           <edgelabel>operations</edgelabel>
         </childnode>
+        <childnode refid="5" relation="usage">
+          <edgelabel>_tx_id_buffer</edgelabel>
+        </childnode>
+      </node>
+      <node id="4">
+        <label>vector&lt; fc::static_variant &gt;</label>
+      </node>
+      <node id="6">
+        <label>vector&lt; fc::zero_initialized_array &gt;</label>
       </node>
     </collaborationgraph>
-    <location file="libraries/protocol/include/graphene/protocol/transaction.hpp" line="135" column="1" bodyfile="libraries/protocol/include/graphene/protocol/transaction.hpp" bodystart="134" bodyend="227"/>
+    <location file="libraries/protocol/include/graphene/protocol/transaction.hpp" line="134" column="4" bodyfile="libraries/protocol/include/graphene/protocol/transaction.hpp" bodystart="135" bodyend="227"/>
     <listofallmembers>
       <member refid="classgraphene_1_1protocol_1_1signed__transaction_1aadfd54dd910b56c969cfbae3a09f4da9" prot="protected" virt="non-virtual"><scope>graphene::protocol::signed_transaction</scope><name>_signees</name></member>
       <member refid="classgraphene_1_1protocol_1_1transaction_1ab8a7d50e9abe892ac8d8c9edfa407743" prot="protected" virt="non-virtual"><scope>graphene::protocol::signed_transaction</scope><name>_tx_id_buffer</name></member>
@@ -466,8 +478,8 @@
       <member refid="classgraphene_1_1protocol_1_1signed__transaction_1a4f868c01c731aed8174809f502de5d9f" prot="public" virt="non-virtual"><scope>graphene::protocol::signed_transaction</scope><name>signed_transaction</name></member>
       <member refid="classgraphene_1_1protocol_1_1transaction_1ae691d92c2a4cbc1264ea5b698fd4df60" prot="public" virt="virtual"><scope>graphene::protocol::signed_transaction</scope><name>validate</name></member>
       <member refid="classgraphene_1_1protocol_1_1signed__transaction_1a00e34f26eb30033c2d1afdfb9c573a94" prot="public" virt="non-virtual"><scope>graphene::protocol::signed_transaction</scope><name>verify_authority</name></member>
-      <member refid="classgraphene_1_1protocol_1_1transaction_1a00813917deaf56177dc010944765f8c4" prot="public" virt="non-virtual"><scope>graphene::protocol::signed_transaction</scope><name>visit</name></member>
-      <member refid="classgraphene_1_1protocol_1_1transaction_1add3323f0daeb3d5ccf3e222e5a2de9ce" prot="public" virt="non-virtual"><scope>graphene::protocol::signed_transaction</scope><name>visit</name></member>
+      <member refid="classgraphene_1_1protocol_1_1transaction_1a27f9b50d45f48f83d4b53c0d6195c32b" prot="public" virt="non-virtual"><scope>graphene::protocol::signed_transaction</scope><name>visit</name></member>
+      <member refid="classgraphene_1_1protocol_1_1transaction_1a15689b43610531bbe218fa729a2259a9" prot="public" virt="non-virtual"><scope>graphene::protocol::signed_transaction</scope><name>visit</name></member>
       <member refid="classgraphene_1_1protocol_1_1signed__transaction_1ab5bd7fee46143f039152df1ce313786a" prot="public" virt="virtual"><scope>graphene::protocol::signed_transaction</scope><name>~signed_transaction</name></member>
       <member refid="classgraphene_1_1protocol_1_1transaction_1a03d9df4aeb611d900a8d18787056e682" prot="public" virt="virtual"><scope>graphene::protocol::signed_transaction</scope><name>~transaction</name></member>
     </listofallmembers>

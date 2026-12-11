@@ -1,5 +1,5 @@
 <?xml version='1.0' encoding='UTF-8' standalone='no'?>
-<doxygen xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="compound.xsd" version="1.8.17">
+<doxygen xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="compound.xsd" version="1.9.8" xml:lang="en-US">
   <compounddef id="namespacegraphene_1_1db" kind="namespace" language="C++">
     <compoundname>graphene::db</compoundname>
     <innerclass refid="classgraphene_1_1db_1_1abstract__object" prot="public">graphene::db::abstract_object</innerclass>
@@ -21,12 +21,13 @@
     <innerclass refid="structgraphene_1_1db_1_1sparse__index" prot="public">graphene::db::sparse_index</innerclass>
     <innerclass refid="classgraphene_1_1db_1_1undo__database" prot="public">graphene::db::undo_database</innerclass>
     <innerclass refid="structgraphene_1_1db_1_1undo__state" prot="public">graphene::db::undo_state</innerclass>
-      <sectiondef kind="typedef">
+    <sectiondef kind="typedef">
       <memberdef kind="typedef" id="namespacegraphene_1_1db_1af3bf9f711511db0410d053ecb87a1003" prot="public" static="no">
         <type>fc::flat_map&lt; uint8_t, <ref refid="structgraphene_1_1db_1_1object__id__type" kindref="compound">object_id_type</ref> &gt;</type>
         <definition>using graphene::db::annotation_map = typedef fc::flat_map&lt;uint8_t, object_id_type&gt;</definition>
         <argsstring></argsstring>
         <name>annotation_map</name>
+        <qualifiedname>graphene::db::annotation_map</qualifiedname>
         <briefdescription>
         </briefdescription>
         <detaileddescription>
@@ -45,6 +46,7 @@
         <definition>using graphene::db::object_downcast_t = typedef typename object_downcast&lt;ObjectID&gt;::type</definition>
         <argsstring></argsstring>
         <name>object_downcast_t</name>
+        <qualifiedname>graphene::db::object_downcast_t</qualifiedname>
         <briefdescription>
         </briefdescription>
         <detaileddescription>
@@ -53,11 +55,11 @@
         </inbodydescription>
         <location file="libraries/protocol/include/graphene/protocol/object_id.hpp" line="100" column="4" bodyfile="libraries/protocol/include/graphene/protocol/object_id.hpp" bodystart="100" bodyend="-1"/>
       </memberdef>
-      </sectiondef>
+    </sectiondef>
     <briefdescription>
     </briefdescription>
     <detaileddescription>
     </detaileddescription>
-    <location file="libraries/db/include/graphene/db/generic_index.hpp" line="31" column="29"/>
+    <location file="libraries/db/include/graphene/db/generic_index.hpp" line="31" column="18"/>
   </compounddef>
 </doxygen>

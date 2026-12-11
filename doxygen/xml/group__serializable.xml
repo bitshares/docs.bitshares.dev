@@ -1,5 +1,5 @@
 <?xml version='1.0' encoding='UTF-8' standalone='no'?>
-<doxygen xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="compound.xsd" version="1.8.17">
+<doxygen xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="compound.xsd" version="1.9.8" xml:lang="en-US">
   <compounddef id="group__serializable" kind="group">
     <compoundname>serializable</compoundname>
     <title>Serializable _types</title>
@@ -10,8 +10,8 @@
     </briefdescription>
     <detaileddescription>
 <para>To make a class &apos;serializable&apos; the following methods must be available for your Serializable_type</para>
-<para><programlisting><codeline><highlight class="normal">void<sp/><sp/><sp/>to_variant(<sp/>const<sp/>Serializable_type&amp;<sp/>e,<sp/>variant&amp;<sp/>v,<sp/>uint32_t<sp/>max_depth<sp/>);</highlight></codeline>
-<codeline><highlight class="normal">void<sp/><sp/><sp/>from_variant(<sp/>const<sp/>variant&amp;<sp/>e,<sp/>Serializable_type&amp;<sp/>ll,<sp/>uint32_t<sp/>max_depth<sp/>);</highlight></codeline>
+<para><programlisting><codeline><highlight class="keywordtype">void</highlight><highlight class="normal"><sp/><sp/><sp/><ref refid="namespacefc_1add1e54b0e6cdefb3544f58e6888d29ad" kindref="member">to_variant</ref>(<sp/></highlight><highlight class="keyword">const</highlight><highlight class="normal"><sp/>Serializable_type&amp;<sp/>e,<sp/><ref refid="classfc_1_1variant" kindref="compound">variant</ref>&amp;<sp/>v,<sp/>uint32_t<sp/>max_depth<sp/>);</highlight></codeline>
+<codeline><highlight class="normal"></highlight><highlight class="keywordtype">void</highlight><highlight class="normal"><sp/><sp/><sp/><ref refid="namespacefc_1a7fad1781925faf69eca1fc23228158cf" kindref="member">from_variant</ref>(<sp/></highlight><highlight class="keyword">const</highlight><highlight class="normal"><sp/><ref refid="classfc_1_1variant" kindref="compound">variant</ref>&amp;<sp/>e,<sp/>Serializable_type&amp;<sp/>ll,<sp/>uint32_t<sp/>max_depth<sp/>);</highlight></codeline>
 </programlisting> </para>
     </detaileddescription>
   </compounddef>

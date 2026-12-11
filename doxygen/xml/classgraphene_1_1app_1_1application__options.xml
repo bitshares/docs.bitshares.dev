@@ -1,14 +1,15 @@
 <?xml version='1.0' encoding='UTF-8' standalone='no'?>
-<doxygen xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="compound.xsd" version="1.8.17">
+<doxygen xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="compound.xsd" version="1.9.8" xml:lang="en-US">
   <compounddef id="classgraphene_1_1app_1_1application__options" kind="class" language="C++" prot="public">
     <compoundname>graphene::app::application_options</compoundname>
     <includes refid="application_8hpp" local="no">application.hpp</includes>
-      <sectiondef kind="public-attrib">
+    <sectiondef kind="public-attrib">
       <memberdef kind="variable" id="classgraphene_1_1app_1_1application__options_1a6d0f973fa33e5e4fb7544b2437681f63" prot="public" static="no" mutable="no">
         <type>bool</type>
         <definition>bool graphene::app::application_options::enable_subscribe_to_all</definition>
         <argsstring></argsstring>
         <name>enable_subscribe_to_all</name>
+        <qualifiedname>graphene::app::application_options::enable_subscribe_to_all</qualifiedname>
         <initializer>= false</initializer>
         <briefdescription>
         </briefdescription>
@@ -23,6 +24,7 @@
         <definition>bool graphene::app::application_options::has_api_helper_indexes_plugin</definition>
         <argsstring></argsstring>
         <name>has_api_helper_indexes_plugin</name>
+        <qualifiedname>graphene::app::application_options::has_api_helper_indexes_plugin</qualifiedname>
         <initializer>= false</initializer>
         <briefdescription>
         </briefdescription>
@@ -37,6 +39,7 @@
         <definition>bool graphene::app::application_options::has_market_history_plugin</definition>
         <argsstring></argsstring>
         <name>has_market_history_plugin</name>
+        <qualifiedname>graphene::app::application_options::has_market_history_plugin</qualifiedname>
         <initializer>= false</initializer>
         <briefdescription>
         </briefdescription>
@@ -51,6 +54,7 @@
         <definition>uint32_t graphene::app::application_options::api_limit_get_account_history</definition>
         <argsstring></argsstring>
         <name>api_limit_get_account_history</name>
+        <qualifiedname>graphene::app::application_options::api_limit_get_account_history</qualifiedname>
         <initializer>= 100</initializer>
         <briefdescription>
         </briefdescription>
@@ -65,6 +69,7 @@
         <definition>uint32_t graphene::app::application_options::api_limit_get_account_history_operations</definition>
         <argsstring></argsstring>
         <name>api_limit_get_account_history_operations</name>
+        <qualifiedname>graphene::app::application_options::api_limit_get_account_history_operations</qualifiedname>
         <initializer>= 100</initializer>
         <briefdescription>
         </briefdescription>
@@ -79,6 +84,7 @@
         <definition>uint32_t graphene::app::application_options::api_limit_get_account_history_by_operations</definition>
         <argsstring></argsstring>
         <name>api_limit_get_account_history_by_operations</name>
+        <qualifiedname>graphene::app::application_options::api_limit_get_account_history_by_operations</qualifiedname>
         <initializer>= 100</initializer>
         <briefdescription>
         </briefdescription>
@@ -93,6 +99,7 @@
         <definition>uint32_t graphene::app::application_options::api_limit_get_relative_account_history</definition>
         <argsstring></argsstring>
         <name>api_limit_get_relative_account_history</name>
+        <qualifiedname>graphene::app::application_options::api_limit_get_relative_account_history</qualifiedname>
         <initializer>= 100</initializer>
         <briefdescription>
         </briefdescription>
@@ -107,6 +114,7 @@
         <definition>uint32_t graphene::app::application_options::api_limit_get_market_history</definition>
         <argsstring></argsstring>
         <name>api_limit_get_market_history</name>
+        <qualifiedname>graphene::app::application_options::api_limit_get_market_history</qualifiedname>
         <initializer>= 200</initializer>
         <briefdescription>
         </briefdescription>
@@ -121,6 +129,7 @@
         <definition>uint32_t graphene::app::application_options::api_limit_get_trade_history</definition>
         <argsstring></argsstring>
         <name>api_limit_get_trade_history</name>
+        <qualifiedname>graphene::app::application_options::api_limit_get_trade_history</qualifiedname>
         <initializer>= 100</initializer>
         <briefdescription>
         </briefdescription>
@@ -135,6 +144,7 @@
         <definition>uint32_t graphene::app::application_options::api_limit_get_trade_history_by_sequence</definition>
         <argsstring></argsstring>
         <name>api_limit_get_trade_history_by_sequence</name>
+        <qualifiedname>graphene::app::application_options::api_limit_get_trade_history_by_sequence</qualifiedname>
         <initializer>= 100</initializer>
         <briefdescription>
         </briefdescription>
@@ -149,6 +159,7 @@
         <definition>uint32_t graphene::app::application_options::api_limit_get_liquidity_pool_history</definition>
         <argsstring></argsstring>
         <name>api_limit_get_liquidity_pool_history</name>
+        <qualifiedname>graphene::app::application_options::api_limit_get_liquidity_pool_history</qualifiedname>
         <initializer>= 101</initializer>
         <briefdescription>
         </briefdescription>
@@ -163,6 +174,7 @@
         <definition>uint32_t graphene::app::application_options::api_limit_get_top_markets</definition>
         <argsstring></argsstring>
         <name>api_limit_get_top_markets</name>
+        <qualifiedname>graphene::app::application_options::api_limit_get_top_markets</qualifiedname>
         <initializer>= 100</initializer>
         <briefdescription>
         </briefdescription>
@@ -177,6 +189,7 @@
         <definition>uint32_t graphene::app::application_options::api_limit_get_assets</definition>
         <argsstring></argsstring>
         <name>api_limit_get_assets</name>
+        <qualifiedname>graphene::app::application_options::api_limit_get_assets</qualifiedname>
         <initializer>= 101</initializer>
         <briefdescription>
         </briefdescription>
@@ -191,6 +204,7 @@
         <definition>uint32_t graphene::app::application_options::api_limit_get_asset_holders</definition>
         <argsstring></argsstring>
         <name>api_limit_get_asset_holders</name>
+        <qualifiedname>graphene::app::application_options::api_limit_get_asset_holders</qualifiedname>
         <initializer>= 100</initializer>
         <briefdescription>
         </briefdescription>
@@ -205,6 +219,7 @@
         <definition>uint32_t graphene::app::application_options::api_limit_get_key_references</definition>
         <argsstring></argsstring>
         <name>api_limit_get_key_references</name>
+        <qualifiedname>graphene::app::application_options::api_limit_get_key_references</qualifiedname>
         <initializer>= 100</initializer>
         <briefdescription>
         </briefdescription>
@@ -219,6 +234,7 @@
         <definition>uint32_t graphene::app::application_options::api_limit_get_full_accounts</definition>
         <argsstring></argsstring>
         <name>api_limit_get_full_accounts</name>
+        <qualifiedname>graphene::app::application_options::api_limit_get_full_accounts</qualifiedname>
         <initializer>= 50</initializer>
         <briefdescription>
         </briefdescription>
@@ -233,6 +249,7 @@
         <definition>uint32_t graphene::app::application_options::api_limit_get_full_accounts_lists</definition>
         <argsstring></argsstring>
         <name>api_limit_get_full_accounts_lists</name>
+        <qualifiedname>graphene::app::application_options::api_limit_get_full_accounts_lists</qualifiedname>
         <initializer>= 500</initializer>
         <briefdescription>
         </briefdescription>
@@ -247,6 +264,7 @@
         <definition>uint32_t graphene::app::application_options::api_limit_get_full_accounts_subscribe</definition>
         <argsstring></argsstring>
         <name>api_limit_get_full_accounts_subscribe</name>
+        <qualifiedname>graphene::app::application_options::api_limit_get_full_accounts_subscribe</qualifiedname>
         <initializer>= 100</initializer>
         <briefdescription>
         </briefdescription>
@@ -261,6 +279,7 @@
         <definition>uint32_t graphene::app::application_options::api_limit_get_top_voters</definition>
         <argsstring></argsstring>
         <name>api_limit_get_top_voters</name>
+        <qualifiedname>graphene::app::application_options::api_limit_get_top_voters</qualifiedname>
         <initializer>= 200</initializer>
         <briefdescription>
         </briefdescription>
@@ -275,6 +294,7 @@
         <definition>uint32_t graphene::app::application_options::api_limit_get_limit_orders</definition>
         <argsstring></argsstring>
         <name>api_limit_get_limit_orders</name>
+        <qualifiedname>graphene::app::application_options::api_limit_get_limit_orders</qualifiedname>
         <initializer>= 300</initializer>
         <briefdescription>
         </briefdescription>
@@ -289,6 +309,7 @@
         <definition>uint32_t graphene::app::application_options::api_limit_get_limit_orders_by_account</definition>
         <argsstring></argsstring>
         <name>api_limit_get_limit_orders_by_account</name>
+        <qualifiedname>graphene::app::application_options::api_limit_get_limit_orders_by_account</qualifiedname>
         <initializer>= 101</initializer>
         <briefdescription>
         </briefdescription>
@@ -303,6 +324,7 @@
         <definition>uint32_t graphene::app::application_options::api_limit_get_account_limit_orders</definition>
         <argsstring></argsstring>
         <name>api_limit_get_account_limit_orders</name>
+        <qualifiedname>graphene::app::application_options::api_limit_get_account_limit_orders</qualifiedname>
         <initializer>= 101</initializer>
         <briefdescription>
         </briefdescription>
@@ -317,6 +339,7 @@
         <definition>uint32_t graphene::app::application_options::api_limit_get_grouped_limit_orders</definition>
         <argsstring></argsstring>
         <name>api_limit_get_grouped_limit_orders</name>
+        <qualifiedname>graphene::app::application_options::api_limit_get_grouped_limit_orders</qualifiedname>
         <initializer>= 101</initializer>
         <briefdescription>
         </briefdescription>
@@ -331,6 +354,7 @@
         <definition>uint32_t graphene::app::application_options::api_limit_get_order_book</definition>
         <argsstring></argsstring>
         <name>api_limit_get_order_book</name>
+        <qualifiedname>graphene::app::application_options::api_limit_get_order_book</qualifiedname>
         <initializer>= 50</initializer>
         <briefdescription>
         </briefdescription>
@@ -345,6 +369,7 @@
         <definition>uint32_t graphene::app::application_options::api_limit_get_call_orders</definition>
         <argsstring></argsstring>
         <name>api_limit_get_call_orders</name>
+        <qualifiedname>graphene::app::application_options::api_limit_get_call_orders</qualifiedname>
         <initializer>= 300</initializer>
         <briefdescription>
         </briefdescription>
@@ -359,6 +384,7 @@
         <definition>uint32_t graphene::app::application_options::api_limit_get_settle_orders</definition>
         <argsstring></argsstring>
         <name>api_limit_get_settle_orders</name>
+        <qualifiedname>graphene::app::application_options::api_limit_get_settle_orders</qualifiedname>
         <initializer>= 300</initializer>
         <briefdescription>
         </briefdescription>
@@ -373,6 +399,7 @@
         <definition>uint32_t graphene::app::application_options::api_limit_get_collateral_bids</definition>
         <argsstring></argsstring>
         <name>api_limit_get_collateral_bids</name>
+        <qualifiedname>graphene::app::application_options::api_limit_get_collateral_bids</qualifiedname>
         <initializer>= 100</initializer>
         <briefdescription>
         </briefdescription>
@@ -387,6 +414,7 @@
         <definition>uint32_t graphene::app::application_options::api_limit_lookup_accounts</definition>
         <argsstring></argsstring>
         <name>api_limit_lookup_accounts</name>
+        <qualifiedname>graphene::app::application_options::api_limit_lookup_accounts</qualifiedname>
         <initializer>= 1000</initializer>
         <briefdescription>
         </briefdescription>
@@ -401,6 +429,7 @@
         <definition>uint32_t graphene::app::application_options::api_limit_lookup_witness_accounts</definition>
         <argsstring></argsstring>
         <name>api_limit_lookup_witness_accounts</name>
+        <qualifiedname>graphene::app::application_options::api_limit_lookup_witness_accounts</qualifiedname>
         <initializer>= 1000</initializer>
         <briefdescription>
         </briefdescription>
@@ -415,6 +444,7 @@
         <definition>uint32_t graphene::app::application_options::api_limit_lookup_committee_member_accounts</definition>
         <argsstring></argsstring>
         <name>api_limit_lookup_committee_member_accounts</name>
+        <qualifiedname>graphene::app::application_options::api_limit_lookup_committee_member_accounts</qualifiedname>
         <initializer>= 1000</initializer>
         <briefdescription>
         </briefdescription>
@@ -429,6 +459,7 @@
         <definition>uint32_t graphene::app::application_options::api_limit_lookup_vote_ids</definition>
         <argsstring></argsstring>
         <name>api_limit_lookup_vote_ids</name>
+        <qualifiedname>graphene::app::application_options::api_limit_lookup_vote_ids</qualifiedname>
         <initializer>= 1000</initializer>
         <briefdescription>
         </briefdescription>
@@ -443,6 +474,7 @@
         <definition>uint32_t graphene::app::application_options::api_limit_list_htlcs</definition>
         <argsstring></argsstring>
         <name>api_limit_list_htlcs</name>
+        <qualifiedname>graphene::app::application_options::api_limit_list_htlcs</qualifiedname>
         <initializer>= 100</initializer>
         <briefdescription>
         </briefdescription>
@@ -457,6 +489,7 @@
         <definition>uint32_t graphene::app::application_options::api_limit_get_htlc_by</definition>
         <argsstring></argsstring>
         <name>api_limit_get_htlc_by</name>
+        <qualifiedname>graphene::app::application_options::api_limit_get_htlc_by</qualifiedname>
         <initializer>= 100</initializer>
         <briefdescription>
         </briefdescription>
@@ -471,6 +504,7 @@
         <definition>uint32_t graphene::app::application_options::api_limit_get_withdraw_permissions_by_giver</definition>
         <argsstring></argsstring>
         <name>api_limit_get_withdraw_permissions_by_giver</name>
+        <qualifiedname>graphene::app::application_options::api_limit_get_withdraw_permissions_by_giver</qualifiedname>
         <initializer>= 101</initializer>
         <briefdescription>
         </briefdescription>
@@ -485,6 +519,7 @@
         <definition>uint32_t graphene::app::application_options::api_limit_get_withdraw_permissions_by_recipient</definition>
         <argsstring></argsstring>
         <name>api_limit_get_withdraw_permissions_by_recipient</name>
+        <qualifiedname>graphene::app::application_options::api_limit_get_withdraw_permissions_by_recipient</qualifiedname>
         <initializer>= 101</initializer>
         <briefdescription>
         </briefdescription>
@@ -499,6 +534,7 @@
         <definition>uint32_t graphene::app::application_options::api_limit_get_tickets</definition>
         <argsstring></argsstring>
         <name>api_limit_get_tickets</name>
+        <qualifiedname>graphene::app::application_options::api_limit_get_tickets</qualifiedname>
         <initializer>= 101</initializer>
         <briefdescription>
         </briefdescription>
@@ -513,6 +549,7 @@
         <definition>uint32_t graphene::app::application_options::api_limit_get_liquidity_pools</definition>
         <argsstring></argsstring>
         <name>api_limit_get_liquidity_pools</name>
+        <qualifiedname>graphene::app::application_options::api_limit_get_liquidity_pools</qualifiedname>
         <initializer>= 101</initializer>
         <briefdescription>
         </briefdescription>
@@ -527,6 +564,7 @@
         <definition>uint32_t graphene::app::application_options::api_limit_get_samet_funds</definition>
         <argsstring></argsstring>
         <name>api_limit_get_samet_funds</name>
+        <qualifiedname>graphene::app::application_options::api_limit_get_samet_funds</qualifiedname>
         <initializer>= 101</initializer>
         <briefdescription>
         </briefdescription>
@@ -541,6 +579,7 @@
         <definition>uint32_t graphene::app::application_options::api_limit_get_credit_offers</definition>
         <argsstring></argsstring>
         <name>api_limit_get_credit_offers</name>
+        <qualifiedname>graphene::app::application_options::api_limit_get_credit_offers</qualifiedname>
         <initializer>= 101</initializer>
         <briefdescription>
         </briefdescription>
@@ -555,6 +594,7 @@
         <definition>uint32_t graphene::app::application_options::api_limit_get_storage_info</definition>
         <argsstring></argsstring>
         <name>api_limit_get_storage_info</name>
+        <qualifiedname>graphene::app::application_options::api_limit_get_storage_info</qualifiedname>
         <initializer>= 101</initializer>
         <briefdescription>
         </briefdescription>
@@ -564,13 +604,14 @@
         </inbodydescription>
         <location file="libraries/app/include/graphene/app/application.hpp" line="82" column="19" bodyfile="libraries/app/include/graphene/app/application.hpp" bodystart="82" bodyend="-1"/>
       </memberdef>
-      </sectiondef>
-      <sectiondef kind="public-static-func">
+    </sectiondef>
+    <sectiondef kind="public-static-func">
       <memberdef kind="function" id="classgraphene_1_1app_1_1application__options_1a81caf0c8ace863de19903484f0166e0b" prot="public" static="yes" constexpr="yes" const="no" explicit="no" inline="yes" virt="non-virtual">
         <type>constexpr <ref refid="classgraphene_1_1app_1_1application__options" kindref="compound">application_options</ref></type>
         <definition>static constexpr application_options graphene::app::application_options::get_default</definition>
         <argsstring>()</argsstring>
         <name>get_default</name>
+        <qualifiedname>graphene::app::application_options::get_default</qualifiedname>
         <briefdescription>
         </briefdescription>
         <detaileddescription>
@@ -579,12 +620,12 @@
         </inbodydescription>
         <location file="libraries/app/include/graphene/app/application.hpp" line="84" column="47" bodyfile="libraries/app/include/graphene/app/application.hpp" bodystart="84" bodyend="88"/>
       </memberdef>
-      </sectiondef>
+    </sectiondef>
     <briefdescription>
     </briefdescription>
     <detaileddescription>
     </detaileddescription>
-    <location file="libraries/app/include/graphene/app/application.hpp" line="39" column="1" bodyfile="libraries/app/include/graphene/app/application.hpp" bodystart="38" bodyend="89"/>
+    <location file="libraries/app/include/graphene/app/application.hpp" line="38" column="4" bodyfile="libraries/app/include/graphene/app/application.hpp" bodystart="39" bodyend="89"/>
     <listofallmembers>
       <member refid="classgraphene_1_1app_1_1application__options_1ad544dac2c938088893313cbf65010c87" prot="public" virt="non-virtual"><scope>graphene::app::application_options</scope><name>api_limit_get_account_history</name></member>
       <member refid="classgraphene_1_1app_1_1application__options_1ab73b29175393682ea95b3e9426a6c16c" prot="public" virt="non-virtual"><scope>graphene::app::application_options</scope><name>api_limit_get_account_history_by_operations</name></member>

@@ -1,14 +1,15 @@
 <?xml version='1.0' encoding='UTF-8' standalone='no'?>
-<doxygen xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="compound.xsd" version="1.8.17">
+<doxygen xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="compound.xsd" version="1.9.8" xml:lang="en-US">
   <compounddef id="structgraphene_1_1protocol_1_1account__whitelist__operation" kind="struct" language="C++" prot="public">
     <compoundname>graphene::protocol::account_whitelist_operation</compoundname>
     <basecompoundref refid="structgraphene_1_1protocol_1_1base__operation" prot="public" virt="non-virtual">graphene::protocol::base_operation</basecompoundref>
     <includes refid="account_8hpp" local="no">account.hpp</includes>
     <innerclass refid="structgraphene_1_1protocol_1_1account__whitelist__operation_1_1fee__params__t" prot="public">graphene::protocol::account_whitelist_operation::fee_params_t</innerclass>
-      <sectiondef kind="public-type">
+    <sectiondef kind="public-type">
       <memberdef kind="enum" id="structgraphene_1_1protocol_1_1account__whitelist__operation_1acb692ec2700ef810d69e85e302aaa63a" prot="public" static="no" strong="no">
         <type></type>
         <name>account_listing</name>
+        <qualifiedname>graphene::protocol::account_whitelist_operation::account_listing</qualifiedname>
         <enumvalue id="structgraphene_1_1protocol_1_1account__whitelist__operation_1acb692ec2700ef810d69e85e302aaa63aad3cfc59733275fdbcb7e4f6fbdf15e32" prot="public">
           <name>no_listing</name>
           <initializer>= 0x0</initializer>
@@ -51,15 +52,16 @@
         </detaileddescription>
         <inbodydescription>
         </inbodydescription>
-        <location file="libraries/protocol/include/graphene/protocol/account.hpp" line="200" column="27" bodyfile="libraries/protocol/include/graphene/protocol/account.hpp" bodystart="200" bodyend="205"/>
+        <location file="libraries/protocol/include/graphene/protocol/account.hpp" line="200" column="7" bodyfile="libraries/protocol/include/graphene/protocol/account.hpp" bodystart="200" bodyend="205"/>
       </memberdef>
-      </sectiondef>
-      <sectiondef kind="public-attrib">
+    </sectiondef>
+    <sectiondef kind="public-attrib">
       <memberdef kind="variable" id="structgraphene_1_1protocol_1_1account__whitelist__operation_1a65a341cf795d6ed665520411d530649f" prot="public" static="no" mutable="no">
         <type><ref refid="structgraphene_1_1protocol_1_1asset" kindref="compound">asset</ref></type>
         <definition>asset graphene::protocol::account_whitelist_operation::fee</definition>
         <argsstring></argsstring>
         <name>fee</name>
+        <qualifiedname>graphene::protocol::account_whitelist_operation::fee</qualifiedname>
         <briefdescription>
 <para>Paid by authorizing_account. </para>
         </briefdescription>
@@ -74,6 +76,7 @@
         <definition>account_id_type graphene::protocol::account_whitelist_operation::authorizing_account</definition>
         <argsstring></argsstring>
         <name>authorizing_account</name>
+        <qualifiedname>graphene::protocol::account_whitelist_operation::authorizing_account</qualifiedname>
         <briefdescription>
 <para>The account which is specifying an opinion of another account. </para>
         </briefdescription>
@@ -88,6 +91,7 @@
         <definition>account_id_type graphene::protocol::account_whitelist_operation::account_to_list</definition>
         <argsstring></argsstring>
         <name>account_to_list</name>
+        <qualifiedname>graphene::protocol::account_whitelist_operation::account_to_list</qualifiedname>
         <briefdescription>
 <para>The account being opined about. </para>
         </briefdescription>
@@ -102,6 +106,7 @@
         <definition>uint8_t graphene::protocol::account_whitelist_operation::new_listing</definition>
         <argsstring></argsstring>
         <name>new_listing</name>
+        <qualifiedname>graphene::protocol::account_whitelist_operation::new_listing</qualifiedname>
         <initializer>= <ref refid="structgraphene_1_1protocol_1_1account__whitelist__operation_1acb692ec2700ef810d69e85e302aaa63aad3cfc59733275fdbcb7e4f6fbdf15e32" kindref="member">no_listing</ref></initializer>
         <briefdescription>
         </briefdescription>
@@ -117,6 +122,7 @@
         <definition>extensions_type graphene::protocol::account_whitelist_operation::extensions</definition>
         <argsstring></argsstring>
         <name>extensions</name>
+        <qualifiedname>graphene::protocol::account_whitelist_operation::extensions</qualifiedname>
         <briefdescription>
         </briefdescription>
         <detaileddescription>
@@ -125,13 +131,14 @@
         </inbodydescription>
         <location file="libraries/protocol/include/graphene/protocol/account.hpp" line="216" column="23" bodyfile="libraries/protocol/include/graphene/protocol/account.hpp" bodystart="216" bodyend="-1"/>
       </memberdef>
-      </sectiondef>
-      <sectiondef kind="public-func">
+    </sectiondef>
+    <sectiondef kind="public-func">
       <memberdef kind="function" id="structgraphene_1_1protocol_1_1account__whitelist__operation_1aeb549d8a66511799a35e5a6727291547" prot="public" static="no" const="yes" explicit="no" inline="yes" virt="non-virtual">
         <type>account_id_type</type>
         <definition>account_id_type graphene::protocol::account_whitelist_operation::fee_payer</definition>
         <argsstring>() const</argsstring>
         <name>fee_payer</name>
+        <qualifiedname>graphene::protocol::account_whitelist_operation::fee_payer</qualifiedname>
         <briefdescription>
         </briefdescription>
         <detaileddescription>
@@ -145,6 +152,7 @@
         <definition>void graphene::protocol::account_whitelist_operation::validate</definition>
         <argsstring>() const</argsstring>
         <name>validate</name>
+        <qualifiedname>graphene::protocol::account_whitelist_operation::validate</qualifiedname>
         <reimplements refid="structgraphene_1_1protocol_1_1base__operation_1a23d617a6fa0921d3f5b51dd5167e7a29">validate</reimplements>
         <briefdescription>
         </briefdescription>
@@ -154,7 +162,7 @@
         </inbodydescription>
         <location file="libraries/protocol/include/graphene/protocol/account.hpp" line="219" column="12" bodyfile="libraries/protocol/include/graphene/protocol/account.hpp" bodystart="219" bodyend="219"/>
       </memberdef>
-      </sectiondef>
+    </sectiondef>
     <briefdescription>
 <para>This operation is used to whitelist and blacklist accounts, primarily for transacting in whitelisted assets. </para>
     </briefdescription>
@@ -177,17 +185,11 @@
     </inheritancegraph>
     <collaborationgraph>
       <node id="5">
-        <label>fc::safe_base&lt; int64_t &gt;</label>
+        <label>fc::safe_base&lt; T, &gt;</label>
         <link refid="structfc_1_1safe__base"/>
       </node>
       <node id="6">
         <label>account_id_type</label>
-      </node>
-      <node id="4">
-        <label>fc::safe&lt; int64_t &gt;</label>
-        <link refid="structfc_1_1safe"/>
-        <childnode refid="5" relation="public-inheritance">
-        </childnode>
       </node>
       <node id="1">
         <label>graphene::protocol::account_whitelist_operation</label>
@@ -198,13 +200,9 @@
           <edgelabel>fee</edgelabel>
         </childnode>
         <childnode refid="6" relation="usage">
-          <edgelabel>authorizing_account</edgelabel>
           <edgelabel>account_to_list</edgelabel>
+          <edgelabel>authorizing_account</edgelabel>
         </childnode>
-      </node>
-      <node id="2">
-        <label>graphene::protocol::base_operation</label>
-        <link refid="structgraphene_1_1protocol_1_1base__operation"/>
       </node>
       <node id="3">
         <label>graphene::protocol::asset</label>
@@ -213,8 +211,18 @@
           <edgelabel>amount</edgelabel>
         </childnode>
       </node>
+      <node id="2">
+        <label>graphene::protocol::base_operation</label>
+        <link refid="structgraphene_1_1protocol_1_1base__operation"/>
+      </node>
+      <node id="4">
+        <label>fc::safe&lt; int64_t &gt;</label>
+        <link refid="structfc_1_1safe"/>
+        <childnode refid="5" relation="public-inheritance">
+        </childnode>
+      </node>
     </collaborationgraph>
-    <location file="libraries/protocol/include/graphene/protocol/account.hpp" line="198" column="1" bodyfile="libraries/protocol/include/graphene/protocol/account.hpp" bodystart="197" bodyend="220"/>
+    <location file="libraries/protocol/include/graphene/protocol/account.hpp" line="197" column="4" bodyfile="libraries/protocol/include/graphene/protocol/account.hpp" bodystart="198" bodyend="220"/>
     <listofallmembers>
       <member refid="structgraphene_1_1protocol_1_1account__whitelist__operation_1acb692ec2700ef810d69e85e302aaa63a" prot="public" virt="non-virtual"><scope>graphene::protocol::account_whitelist_operation</scope><name>account_listing</name></member>
       <member refid="structgraphene_1_1protocol_1_1account__whitelist__operation_1a272bf5c964e34de19e7b853f51926128" prot="public" virt="non-virtual"><scope>graphene::protocol::account_whitelist_operation</scope><name>account_to_list</name></member>

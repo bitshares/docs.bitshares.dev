@@ -1,9 +1,9 @@
 <?xml version='1.0' encoding='UTF-8' standalone='no'?>
-<doxygen xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="compound.xsd" version="1.8.17">
+<doxygen xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="compound.xsd" version="1.9.8" xml:lang="en-US">
   <compounddef id="namespacefc_1_1typelist_1_1runtime" kind="namespace" language="C++">
     <compoundname>fc::typelist::runtime</compoundname>
     <innerclass refid="structfc_1_1typelist_1_1runtime_1_1wrapper" prot="public">fc::typelist::runtime::wrapper</innerclass>
-      <sectiondef kind="func">
+    <sectiondef kind="func">
       <memberdef kind="function" id="namespacefc_1_1typelist_1_1runtime_1afd0713814f79da840d921eaf56dff588" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
         <templateparamlist>
           <param>
@@ -27,6 +27,7 @@
         <definition>Return fc::typelist::runtime::dispatch</definition>
         <argsstring>(list&lt; Types... &gt;, std::size_t index, Callable c)</argsstring>
         <name>dispatch</name>
+        <qualifiedname>fc::typelist::runtime::dispatch</qualifiedname>
         <param>
           <type><ref refid="structfc_1_1typelist_1_1list" kindref="compound">list</ref>&lt; Types... &gt;</type>
         </param>
@@ -82,6 +83,7 @@ If index is out of bounds, throws std::out_of_range exception </para>
         <definition>auto fc::typelist::runtime::dispatch</definition>
         <argsstring>(List l, int64_t index, Callable c)</argsstring>
         <name>dispatch</name>
+        <qualifiedname>fc::typelist::runtime::dispatch</qualifiedname>
         <param>
           <type>List</type>
           <declname>l</declname>
@@ -117,6 +119,7 @@ If index is out of bounds, throws std::out_of_range exception </para>
         <definition>void fc::typelist::runtime::for_each</definition>
         <argsstring>(list&lt; Types... &gt;, Callable c)</argsstring>
         <name>for_each</name>
+        <qualifiedname>fc::typelist::runtime::for_each</qualifiedname>
         <param>
           <type><ref refid="structfc_1_1typelist_1_1list" kindref="compound">list</ref>&lt; Types... &gt;</type>
         </param>
@@ -133,12 +136,12 @@ If index is out of bounds, throws std::out_of_range exception </para>
         </inbodydescription>
         <location file="libraries/fc/include/fc/reflect/typelist.hpp" line="257" column="6" bodyfile="libraries/fc/include/fc/reflect/typelist.hpp" bodystart="257" bodyend="260"/>
       </memberdef>
-      </sectiondef>
+    </sectiondef>
     <briefdescription>
 <para>This namespace contains some utilities that provide runtime operations on typelists. </para>
     </briefdescription>
     <detaileddescription>
     </detaileddescription>
-    <location file="libraries/fc/include/fc/reflect/typelist.hpp" line="228" column="17"/>
+    <location file="libraries/fc/include/fc/reflect/typelist.hpp" line="228" column="1"/>
   </compounddef>
 </doxygen>

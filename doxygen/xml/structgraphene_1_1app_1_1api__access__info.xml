@@ -1,14 +1,15 @@
 <?xml version='1.0' encoding='UTF-8' standalone='no'?>
-<doxygen xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="compound.xsd" version="1.8.17">
+<doxygen xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="compound.xsd" version="1.9.8" xml:lang="en-US">
   <compounddef id="structgraphene_1_1app_1_1api__access__info" kind="struct" language="C++" prot="public">
     <compoundname>graphene::app::api_access_info</compoundname>
     <includes refid="api__access_8hpp" local="no">api_access.hpp</includes>
-      <sectiondef kind="public-attrib">
+    <sectiondef kind="public-attrib">
       <memberdef kind="variable" id="structgraphene_1_1app_1_1api__access__info_1a865aa2218ef2bd04e008e4dd930f2b38" prot="public" static="no" mutable="no">
         <type>std::string</type>
         <definition>std::string graphene::app::api_access_info::password_hash_b64</definition>
         <argsstring></argsstring>
         <name>password_hash_b64</name>
+        <qualifiedname>graphene::app::api_access_info::password_hash_b64</qualifiedname>
         <briefdescription>
         </briefdescription>
         <detaileddescription>
@@ -22,6 +23,7 @@
         <definition>std::string graphene::app::api_access_info::password_salt_b64</definition>
         <argsstring></argsstring>
         <name>password_salt_b64</name>
+        <qualifiedname>graphene::app::api_access_info::password_salt_b64</qualifiedname>
         <briefdescription>
         </briefdescription>
         <detaileddescription>
@@ -35,6 +37,7 @@
         <definition>boost::container::flat_set&lt; std::string &gt; graphene::app::api_access_info::allowed_apis</definition>
         <argsstring></argsstring>
         <name>allowed_apis</name>
+        <qualifiedname>graphene::app::api_access_info::allowed_apis</qualifiedname>
         <briefdescription>
         </briefdescription>
         <detaileddescription>
@@ -43,13 +46,14 @@
         </inbodydescription>
         <location file="libraries/app/include/graphene/app/api_access.hpp" line="45" column="31" bodyfile="libraries/app/include/graphene/app/api_access.hpp" bodystart="45" bodyend="-1"/>
       </memberdef>
-      </sectiondef>
-      <sectiondef kind="public-func">
+    </sectiondef>
+    <sectiondef kind="public-func">
       <memberdef kind="function" id="structgraphene_1_1app_1_1api__access__info_1ab252ba24a4dce2f3a0d8c7b4caf89260" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
         <type></type>
         <definition>graphene::app::api_access_info::api_access_info</definition>
         <argsstring>()=default</argsstring>
         <name>api_access_info</name>
+        <qualifiedname>graphene::app::api_access_info::api_access_info</qualifiedname>
         <briefdescription>
         </briefdescription>
         <detaileddescription>
@@ -63,6 +67,7 @@
         <definition>graphene::app::api_access_info::api_access_info</definition>
         <argsstring>(const std::string &amp;hash, const std::string &amp;salt)</argsstring>
         <name>api_access_info</name>
+        <qualifiedname>graphene::app::api_access_info::api_access_info</qualifiedname>
         <param>
           <type>const std::string &amp;</type>
           <declname>hash</declname>
@@ -79,25 +84,25 @@
         </inbodydescription>
         <location file="libraries/app/include/graphene/app/api_access.hpp" line="39" column="4" bodyfile="libraries/app/include/graphene/app/api_access.hpp" bodystart="39" bodyend="41"/>
       </memberdef>
-      </sectiondef>
+    </sectiondef>
     <briefdescription>
     </briefdescription>
     <detaileddescription>
     </detaileddescription>
     <collaborationgraph>
-      <node id="2">
-        <label>string</label>
-      </node>
       <node id="1">
         <label>graphene::app::api_access_info</label>
         <link refid="structgraphene_1_1app_1_1api__access__info"/>
         <childnode refid="2" relation="usage">
-          <edgelabel>password_salt_b64</edgelabel>
           <edgelabel>password_hash_b64</edgelabel>
+          <edgelabel>password_salt_b64</edgelabel>
         </childnode>
       </node>
+      <node id="2">
+        <label>string</label>
+      </node>
     </collaborationgraph>
-    <location file="libraries/app/include/graphene/app/api_access.hpp" line="37" column="1" bodyfile="libraries/app/include/graphene/app/api_access.hpp" bodystart="36" bodyend="46"/>
+    <location file="libraries/app/include/graphene/app/api_access.hpp" line="36" column="1" bodyfile="libraries/app/include/graphene/app/api_access.hpp" bodystart="37" bodyend="46"/>
     <listofallmembers>
       <member refid="structgraphene_1_1app_1_1api__access__info_1a37850555e3177e2d4dcf8a8ffd301d55" prot="public" virt="non-virtual"><scope>graphene::app::api_access_info</scope><name>allowed_apis</name></member>
       <member refid="structgraphene_1_1app_1_1api__access__info_1ab252ba24a4dce2f3a0d8c7b4caf89260" prot="public" virt="non-virtual"><scope>graphene::app::api_access_info</scope><name>api_access_info</name></member>

@@ -1,15 +1,16 @@
 <?xml version='1.0' encoding='UTF-8' standalone='no'?>
-<doxygen xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="compound.xsd" version="1.8.17">
+<doxygen xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="compound.xsd" version="1.9.8" xml:lang="en-US">
   <compounddef id="structgraphene_1_1protocol_1_1public__key__type" kind="struct" language="C++" prot="public">
     <compoundname>graphene::protocol::public_key_type</compoundname>
     <includes refid="protocol_2include_2graphene_2protocol_2types_8hpp" local="no">types.hpp</includes>
     <innerclass refid="structgraphene_1_1protocol_1_1public__key__type_1_1binary__key" prot="public">graphene::protocol::public_key_type::binary_key</innerclass>
-      <sectiondef kind="public-attrib">
+    <sectiondef kind="public-attrib">
       <memberdef kind="variable" id="structgraphene_1_1protocol_1_1public__key__type_1a2be7525f8b91c5e1b858f3d64e32707d" prot="public" static="no" mutable="no">
         <type><ref refid="namespacefc_1_1ecc_1a050b3233b3000ad6098af37f768aae7a" kindref="member">fc::ecc::public_key_data</ref></type>
         <definition>fc::ecc::public_key_data graphene::protocol::public_key_type::key_data</definition>
         <argsstring></argsstring>
         <name>key_data</name>
+        <qualifiedname>graphene::protocol::public_key_type::key_data</qualifiedname>
         <briefdescription>
         </briefdescription>
         <detaileddescription>
@@ -18,13 +19,14 @@
         </inbodydescription>
         <location file="libraries/protocol/include/graphene/protocol/types.hpp" line="318" column="30" bodyfile="libraries/protocol/include/graphene/protocol/types.hpp" bodystart="318" bodyend="-1"/>
       </memberdef>
-      </sectiondef>
-      <sectiondef kind="public-func">
+    </sectiondef>
+    <sectiondef kind="public-func">
       <memberdef kind="function" id="structgraphene_1_1protocol_1_1public__key__type_1a22259e15681273389e9909e952181e18" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
         <type></type>
         <definition>graphene::protocol::public_key_type::public_key_type</definition>
         <argsstring>()</argsstring>
         <name>public_key_type</name>
+        <qualifiedname>graphene::protocol::public_key_type::public_key_type</qualifiedname>
         <briefdescription>
         </briefdescription>
         <detaileddescription>
@@ -38,6 +40,7 @@
         <definition>graphene::protocol::public_key_type::public_key_type</definition>
         <argsstring>(const fc::ecc::public_key_data &amp;data)</argsstring>
         <name>public_key_type</name>
+        <qualifiedname>graphene::protocol::public_key_type::public_key_type</qualifiedname>
         <param>
           <type>const <ref refid="namespacefc_1_1ecc_1a050b3233b3000ad6098af37f768aae7a" kindref="member">fc::ecc::public_key_data</ref> &amp;</type>
           <declname>data</declname>
@@ -55,6 +58,7 @@
         <definition>graphene::protocol::public_key_type::public_key_type</definition>
         <argsstring>(const fc::ecc::public_key &amp;pubkey)</argsstring>
         <name>public_key_type</name>
+        <qualifiedname>graphene::protocol::public_key_type::public_key_type</qualifiedname>
         <param>
           <type>const <ref refid="classfc_1_1ecc_1_1public__key" kindref="compound">fc::ecc::public_key</ref> &amp;</type>
           <declname>pubkey</declname>
@@ -72,6 +76,7 @@
         <definition>graphene::protocol::public_key_type::public_key_type</definition>
         <argsstring>(const std::string &amp;base58str)</argsstring>
         <name>public_key_type</name>
+        <qualifiedname>graphene::protocol::public_key_type::public_key_type</qualifiedname>
         <param>
           <type>const std::string &amp;</type>
           <declname>base58str</declname>
@@ -89,6 +94,7 @@
         <definition>graphene::protocol::public_key_type::operator fc::ecc::public_key_data</definition>
         <argsstring>() const</argsstring>
         <name>operator fc::ecc::public_key_data</name>
+        <qualifiedname>graphene::protocol::public_key_type::public_key_data</qualifiedname>
         <briefdescription>
         </briefdescription>
         <detaileddescription>
@@ -102,6 +108,7 @@
         <definition>graphene::protocol::public_key_type::operator fc::ecc::public_key</definition>
         <argsstring>() const</argsstring>
         <name>operator fc::ecc::public_key</name>
+        <qualifiedname>graphene::protocol::public_key_type::public_key</qualifiedname>
         <briefdescription>
         </briefdescription>
         <detaileddescription>
@@ -115,6 +122,7 @@
         <definition>graphene::protocol::public_key_type::operator std::string</definition>
         <argsstring>() const</argsstring>
         <name>operator std::string</name>
+        <qualifiedname>graphene::protocol::public_key_type::string</qualifiedname>
         <briefdescription>
         </briefdescription>
         <detaileddescription>
@@ -123,13 +131,14 @@
         </inbodydescription>
         <location file="libraries/protocol/include/graphene/protocol/types.hpp" line="325" column="14" bodyfile="libraries/protocol/types.cpp" bodystart="67" bodyend="74"/>
       </memberdef>
-      </sectiondef>
-      <sectiondef kind="friend">
+    </sectiondef>
+    <sectiondef kind="friend">
       <memberdef kind="friend" id="structgraphene_1_1protocol_1_1public__key__type_1ae45fc6ccbbe67e543035c2e029c11d9a" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
-        <type>friend bool</type>
+        <type>bool</type>
         <definition>bool operator==</definition>
         <argsstring>(const public_key_type &amp;p1, const fc::ecc::public_key &amp;p2)</argsstring>
         <name>operator==</name>
+        <qualifiedname>graphene::protocol::public_key_type::operator==</qualifiedname>
         <param>
           <type>const <ref refid="structgraphene_1_1protocol_1_1public__key__type" kindref="compound">public_key_type</ref> &amp;</type>
           <declname>p1</declname>
@@ -147,10 +156,11 @@
         <location file="libraries/protocol/include/graphene/protocol/types.hpp" line="326" column="17" bodyfile="libraries/protocol/types.cpp" bodystart="76" bodyend="79"/>
       </memberdef>
       <memberdef kind="friend" id="structgraphene_1_1protocol_1_1public__key__type_1a250831242b09f812d0623bdd6f2c81b3" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
-        <type>friend bool</type>
+        <type>bool</type>
         <definition>bool operator==</definition>
         <argsstring>(const public_key_type &amp;p1, const public_key_type &amp;p2)</argsstring>
         <name>operator==</name>
+        <qualifiedname>graphene::protocol::public_key_type::operator==</qualifiedname>
         <param>
           <type>const <ref refid="structgraphene_1_1protocol_1_1public__key__type" kindref="compound">public_key_type</ref> &amp;</type>
           <declname>p1</declname>
@@ -168,10 +178,11 @@
         <location file="libraries/protocol/include/graphene/protocol/types.hpp" line="327" column="17" bodyfile="libraries/protocol/types.cpp" bodystart="81" bodyend="84"/>
       </memberdef>
       <memberdef kind="friend" id="structgraphene_1_1protocol_1_1public__key__type_1a74a83df5416e37eed8ecc6fd8955ae14" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
-        <type>friend bool</type>
+        <type>bool</type>
         <definition>bool operator!=</definition>
         <argsstring>(const public_key_type &amp;p1, const public_key_type &amp;p2)</argsstring>
         <name>operator!=</name>
+        <qualifiedname>graphene::protocol::public_key_type::operator!=</qualifiedname>
         <param>
           <type>const <ref refid="structgraphene_1_1protocol_1_1public__key__type" kindref="compound">public_key_type</ref> &amp;</type>
           <declname>p1</declname>
@@ -189,10 +200,11 @@
         <location file="libraries/protocol/include/graphene/protocol/types.hpp" line="328" column="17" bodyfile="libraries/protocol/types.cpp" bodystart="86" bodyend="89"/>
       </memberdef>
       <memberdef kind="friend" id="structgraphene_1_1protocol_1_1public__key__type_1af40276b4a4d1f9ced2fa68f8603a8a9a" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
-        <type>friend bool</type>
+        <type>bool</type>
         <definition>bool operator&lt;</definition>
         <argsstring>(const public_key_type &amp;p1, const public_key_type &amp;p2)</argsstring>
         <name>operator&lt;</name>
+        <qualifiedname>graphene::protocol::public_key_type::operator&lt;</qualifiedname>
         <param>
           <type>const <ref refid="structgraphene_1_1protocol_1_1public__key__type" kindref="compound">public_key_type</ref> &amp;</type>
           <declname>p1</declname>
@@ -209,16 +221,12 @@
         </inbodydescription>
         <location file="libraries/protocol/include/graphene/protocol/types.hpp" line="329" column="12" bodyfile="libraries/protocol/types.cpp" bodystart="91" bodyend="94"/>
       </memberdef>
-      </sectiondef>
+    </sectiondef>
     <briefdescription>
     </briefdescription>
     <detaileddescription>
     </detaileddescription>
     <collaborationgraph>
-      <node id="2">
-        <label>fc::zero_initialized_array&lt; unsigned char, 33 &gt;</label>
-        <link refid="classfc_1_1zero__initialized__array"/>
-      </node>
       <node id="1">
         <label>graphene::protocol::public_key_type</label>
         <link refid="structgraphene_1_1protocol_1_1public__key__type"/>
@@ -226,8 +234,12 @@
           <edgelabel>key_data</edgelabel>
         </childnode>
       </node>
+      <node id="2">
+        <label>fc::zero_initialized_array&lt; unsigned char, 33 &gt;</label>
+        <link refid="classfc_1_1zero__initialized__array"/>
+      </node>
     </collaborationgraph>
-    <location file="libraries/protocol/include/graphene/protocol/types.hpp" line="312" column="22" bodyfile="libraries/protocol/include/graphene/protocol/types.hpp" bodystart="312" bodyend="330"/>
+    <location file="libraries/protocol/include/graphene/protocol/types.hpp" line="312" column="1" bodyfile="libraries/protocol/include/graphene/protocol/types.hpp" bodystart="312" bodyend="330"/>
     <listofallmembers>
       <member refid="structgraphene_1_1protocol_1_1public__key__type_1a2be7525f8b91c5e1b858f3d64e32707d" prot="public" virt="non-virtual"><scope>graphene::protocol::public_key_type</scope><name>key_data</name></member>
       <member refid="structgraphene_1_1protocol_1_1public__key__type_1ab77b28cf07dde21c39ac3b68e4f11f9c" prot="public" virt="non-virtual"><scope>graphene::protocol::public_key_type</scope><name>operator fc::ecc::public_key</name></member>

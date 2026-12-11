@@ -1,5 +1,5 @@
 <?xml version='1.0' encoding='UTF-8' standalone='no'?>
-<doxygen xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="compound.xsd" version="1.8.17">
+<doxygen xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="compound.xsd" version="1.9.8" xml:lang="en-US">
   <compounddef id="structfc_1_1vtable" kind="struct" language="C++" prot="public">
     <compoundname>fc::vtable</compoundname>
     <basecompoundref prot="public" virt="non-virtual">std::enable_shared_from_this&lt; vtable&lt; Interface, Transform &gt; &gt;</basecompoundref>
@@ -12,12 +12,13 @@
         <type>typename Transform</type>
       </param>
     </templateparamlist>
-      <sectiondef kind="private-func">
+    <sectiondef kind="private-func">
       <memberdef kind="function" id="structfc_1_1vtable_1a9fda23496e1faebfd461e2ba7336c716" prot="private" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
         <type></type>
         <definition>fc::vtable&lt; Interface, Transform &gt;::vtable</definition>
         <argsstring>()</argsstring>
         <name>vtable</name>
+        <qualifiedname>fc::vtable::vtable</qualifiedname>
         <briefdescription>
         </briefdescription>
         <detaileddescription>
@@ -26,7 +27,7 @@
         </inbodydescription>
         <location file="libraries/fc/include/fc/api.hpp" line="103" column="10"/>
       </memberdef>
-      </sectiondef>
+    </sectiondef>
     <briefdescription>
     </briefdescription>
     <detaileddescription>
@@ -53,7 +54,7 @@
         <label>std::enable_shared_from_this&lt; vtable&lt; Interface, Transform &gt; &gt;</label>
       </node>
     </collaborationgraph>
-    <location file="libraries/fc/include/fc/api.hpp" line="103" column="1" bodyfile="libraries/fc/include/fc/api.hpp" bodystart="102" bodyend="103"/>
+    <location file="libraries/fc/include/fc/api.hpp" line="102" column="3" bodyfile="libraries/fc/include/fc/api.hpp" bodystart="103" bodyend="103"/>
     <listofallmembers>
       <member refid="structfc_1_1vtable_1a9fda23496e1faebfd461e2ba7336c716" prot="private" virt="non-virtual"><scope>fc::vtable</scope><name>vtable</name></member>
     </listofallmembers>
